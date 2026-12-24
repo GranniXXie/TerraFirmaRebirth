@@ -3172,7 +3172,7 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "committed_partial_fix",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_queued",
       "commit_shas": [
         "99866b650a82c2d6f1d4a1d61c10f32f2bc7740c",
         "7b76dd592bbfadd5a41385065b3c67b135ff59ee",
@@ -3181,9 +3181,10 @@
       "evidence_links": [
         "evidence/not-rotten-local-analysis.json",
         "RESULT-MEMORY-NOT-ROTTEN.md",
-        "tools/check-not-rotten.py"
+        "tools/check-not-rotten.py",
+        "evidence/memory-jar-ab-20261224.json"
       ],
-      "resolution_or_next_step": "已修复 helper、10 份同 ID 数据及两附属配方的全表展开路径；隔离 JVM 验证非腐败判定与展示缓存。未实测整包内存；按报告做对照、重连／换维和 reload，比较 GC 后堆与旧世界、配方的强引用链。"
+      "resolution_or_next_step": "保留现有 KubeJS not_rotten_display.js / tfc:and 修复（避免 intersection 展开 not_rotten），并叠装玩家给的 tfcnotrottenfix-1.0.0.jar（全局共享 NotRottenIngredient getItems/stackingIds 缓存，外加跨会话第三方静态缓存清理）。隔离沙盒同设置 A/B（两组均带 tfcr-fixes 1.7.17、Voxy 关）：GC 后 ItemStack 存活实例从 5,056,626 降到 645,783（-87.2%），堆占用 3,943,600K 降到 3,546,035K（约省 388MB，第二次采样约省 378MB）；3 个 Mixin 注入 0 错，client-level 5 步、client-disconnect 3 步、server 8 步清理均执行且 tfcnotrottenfix 0 报错，两组均干净退出 rc=0。另查明 AllTheLeaks 1.1.12 的 JEI RecipeTransferManagerAccessor 因 JEI 19.76.1.484 删掉 unsupportedContainers 字段而注入失败却挂接口，UntrackedIssue001.clear() 只 catch Exception，在 LevelEvent.Unload（重生/切维 setLevel）抛 AbstractMethodError 崩客户端并中断后续卸载监听器；已在 tfcr-fixes 1.7.17（main 9dd354f）用 Mixin 在 clear() 头部取消并实测触发无崩溃。仍需按多轮重连/换世界/换维协议做完整多代泄漏对照。"
     },
     {
       "id": "F132",

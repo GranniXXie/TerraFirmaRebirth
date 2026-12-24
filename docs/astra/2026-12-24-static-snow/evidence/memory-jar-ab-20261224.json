@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-24",
+  "environment": "isolated sandbox1, MC 1.21.1, NeoForge 21.1.268, -Xmx4G, Voxy disabled in both",
+  "common_to_both_groups": "tfcr-fixes-1.7.17.jar (includes JeilegacyTransferCleanupGuardMixin); existing KubeJS not_rotten_display.js / tfc:and F131 fixes active",
+  "player_jar": {
+    "file": "tfcnotrottenfix-1.0.0.jar",
+    "bytes": 16650,
+    "sha256": "84e734bf95623c83c21210b933ebdc7d21c9a673083c7af2023d046bf7891b7f",
+    "mod_id": "tfcnotrottenfix",
+    "license": "MIT"
+  },
+  "A_without_player_jar": [
+    {
+      "point": "in_world_ready",
+      "heap_info": "19936:\n garbage-first heap   total 4194304K, used 3943600K [0x0000000700000000, 0x0000000800000000)\n  region size 2048K, 121 young (247808K), 3 survivors (6144K)\n Metaspace       used 633312K, committed 639872K, reserved 1638400K\n  class space    used 107003K, committed 110208K, reserved 1048576K\n",
+      "itemstack_objs": 5056658,
+      "itemstack_bytes": 242718560,
+      "itemstack_arrays": 92887,
+      "itemstack_array_bytes": 22303976,
+      "hist_itemstack_sample": [
+        "3:       5056626      242718048  net.minecraft.world.item.ItemStack (minecraft@1.21.1)",
+        "23:         92887       22303976  [Lnet.minecraft.world.item.ItemStack; (minecraft@1.21.1)",
+        "333:         11876         285024  net.dries007.tfc.common.recipes.outputs.ItemStackProvider (tfc@4.2.16)",
+        "654:          2294          55056  mezz.jei.common.ingredients.itemStacks.NormalizedTypedItemStack (jei@19.76.1.484)",
+        "982:          1317          21072  vazkii.patchouli.common.util.ItemStackUtil$StackWrapper (patchouli@1.21.1-93-NEOFORGE)",
+        "2447:            32           2560  net.dries007.tfc.compat.emi.widgets.ItemStackProviderWidget (tfc@4.2.16)"
+      ]
+    },
+    {
+      "point": "after_dim_window_done",
+      "heap_info": "19936:\n garbage-first heap   total 4194304K, used 3855670K [0x0000000700000000, 0x0000000800000000)\n  region size 2048K, 79 young (161792K), 3 survivors (6144K)\n Metaspace       used 634998K, committed 641088K, reserved 1638400K\n  class space    used 107026K, committed 110208K, reserved 1048576K\n",
+      "itemstack_objs": 5056669,
+      "itemstack_bytes": 242719088,
+      "itemstack_arrays": 92887,
+      "itemstack_array_bytes": 22303976,
+      "hist_itemstack_sample": [
+        "3:       5056637      242718576  net.minecraft.world.item.ItemStack (minecraft@1.21.1)",
+        "23:         92887       22303976  [Lnet.minecraft.world.item.ItemStack; (minecraft@1.21.1)",
+        "335:         11876         285024  net.dries007.tfc.common.recipes.outputs.ItemStackProvider (tfc@4.2.16)",
+        "654:          2294          55056  mezz.jei.common.ingredients.itemStacks.NormalizedTypedItemStack (jei@19.76.1.484)",
+        "982:          1317          21072  vazkii.patchouli.common.util.ItemStackUtil$StackWrapper (patchouli@1.21.1-93-NEOFORGE)",
+        "2449:            32           2560  net.dries007.tfc.compat.emi.widgets.ItemStackProviderWidget (tfc@4.2.16)"
+      ]
+    }
+  ],
+  "B_with_player_jar": [
+    {
+      "point": "in_world_ready",
+      "heap_info": "7084:\n garbage-first heap   total 4194304K, used 3546035K [0x0000000700000000, 0x0000000800000000)\n  region size 2048K, 224 young (458752K), 5 survivors (10240K)\n Metaspace       used 634314K, committed 640704K, reserved 1638400K\n  class space    used 107381K, committed 110272K, reserved 1048576K\n",
+      "itemstack_objs": 645815,
+      "itemstack_bytes": 30998096,
+      "itemstack_arrays": 92567,
+      "itemstack_array_bytes": 4655440,
+      "hist_itemstack_sample": [
+        "15:        645783       30997584  net.minecraft.world.item.ItemStack (minecraft@1.21.1)",
+        "72:         92567        4655440  [Lnet.minecraft.world.item.ItemStack; (minecraft@1.21.1)",
+        "338:         11876         285024  net.dries007.tfc.common.recipes.outputs.ItemStackProvider (tfc@4.2.16)",
+        "662:          2294          55056  mezz.jei.common.ingredients.itemStacks.NormalizedTypedItemStack (jei@19.76.1.484)",
+        "990:          1317          21072  vazkii.patchouli.common.util.ItemStackUtil$StackWrapper (patchouli@1.21.1-93-NEOFORGE)",
+        "2466:            32           2560  net.dries007.tfc.compat.emi.widgets.ItemStackProviderWidget (tfc@4.2.16)"
+      ]
+    },
+    {
+      "point": "after_dim_window_done",
+      "heap_info": "7084:\n garbage-first heap   total 4194304K, used 3468618K [0x0000000700000000, 0x0000000800000000)\n  region size 2048K, 204 young (417792K), 3 survivors (6144K)\n Metaspace       used 637481K, committed 643904K, reserved 1638400K\n  class space    used 107563K, committed 110528K, reserved 1048576K\n",
+      "itemstack_objs": 645783,
+      "itemstack_bytes": 30996560,
+      "itemstack_arrays": 92567,
+      "itemstack_array_bytes": 4655440,
+      "hist_itemstack_sample": [
+        "15:        645751       30996048  net.minecraft.world.item.ItemStack (minecraft@1.21.1)",
+        "72:         92567        4655440  [Lnet.minecraft.world.item.ItemStack; (minecraft@1.21.1)",
+        "328:         11876         285024  net.dries007.tfc.common.recipes.outputs.ItemStackProvider (tfc@4.2.16)",
+        "644:          2294          55056  mezz.jei.common.ingredients.itemStacks.NormalizedTypedItemStack (jei@19.76.1.484)",
+        "970:          1317          21072  vazkii.patchouli.common.util.ItemStackUtil$StackWrapper (patchouli@1.21.1-93-NEOFORGE)",
+        "2409:            32           2560  net.dries007.tfc.compat.emi.widgets.ItemStackProviderWidget (tfc@4.2.16)"
+      ]
+    }
+  ],
+  "comparison_summary": {
+    "itemstack_live_instances_A": 5056658,
+    "itemstack_live_instances_B": 645815,
+    "itemstack_live_reduction_pct": 87.23,
+    "heap_used_K_after_GC_A_KB": 3943600,
+    "heap_used_K_after_GC_B_KB": 3546035,
+    "heap_used_delta_K": 397565,
+    "second_point_itemstack_live_A": 5056669,
+    "second_point_itemstack_live_B": 645783,
+    "both_groups_clean_exit_rc": [
+      "0",
+      "0"
+    ],
+    "both_groups_mixin_apply_errors": [
+      0,
+      0
+    ],
+    "both_groups_new_crash_reports": [
+      0,
+      0
+    ]
+  },
+  "cleanup_observed_in_B": {
+    "client_level_5_steps": true,
+    "client_disconnect_3_steps": true,
+    "server_8_steps_runs_twice": true,
+    "tfcnotrottenfix_errors_or_warnings": 0
+  },
+  "alltheleaks_crash_guard_verification": {
+    "issue": "JEI 19.76.1.484 removed RecipeTransferManager.unsupportedContainers field; AllTheLeaks 1.1.12 RecipeTransferManagerAccessor failed InvalidAccessorException with required=false, adding interface without method body. UntrackedIssue001.clear() catches Exception only, so AbstractMethodError escaped on LevelEvent.Unload.",
+    "reproduced_crash_report_in_sandbox": "crash-2026-12-24_17.35.17-client.txt (before tfcr-fixes 1.7.17 guard, Minecraft.setLevel LevelEvent.Unload)",
+    "fix_mixin": "com.tfcr.tfcrfixes.mixin.JeilegacyTransferCleanupGuardMixin in tfcr-fixes 1.7.17",
+    "tfcr_fixes_commit": "9dd354fac696015b925f59cf99db76da5abda67b",
+    "tfcr_fixes_1_7_17_jar_sha256": "ce55474e705211121c9481b290214fde8311a905772df8c6a744050ac50257ca",
+    "runtime_cancel_log_seen": "[TFCR] Cancelled legacy AllTheLeaks JEI clear() at level unload (17:54:45.989), no crash, clean exit rc=0",
+    "kubejs_load_with_both_jars": "startup 6/6, client 7/7 (6 repo + 1 sandbox probe), server 94/94 with 0 errors and 0 warnings; 0 failed recipes; 0 RecipeManager errors; 0 bad tags"
+  },
+  "limits": "Within-session heap and ItemStack live counts measured in one isolated save. Multi-generation reconnect/rejoin leak growth over many cycles and AllTheLeaks full memory reports were not exhaustively re-run; ItemStack live counts were flat within each run."
+}

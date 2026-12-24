@@ -30,6 +30,21 @@ All Rights Reserved: do not put the JAR in overrides or mirror the binary. See t
   (Chinese replies in all locales). The archive has no `pack.mcmeta`; check
   the receiver tag and actual hive temperatures on the target server.
 
+## 1.1.0release: TFC NotRotten Memory Fix 1.0.0 (player-provided MIT, both sides)
+
+- `tfcnotrottenfix` · `tfcnotrottenfix-1.0.0.jar` · 16,650 bytes · display name "TFC NotRotten Memory Fix".
+  SHA-256: `84e734bf95623c83c21210b933ebdc7d21c9a673083c7af2023d046bf7891b7f`.
+- Ship in `overrides/mods/` (install into `mods/` on client **and** server), not in `manifest.json` or Git.
+- Keep the existing KubeJS F131 changes (`tfc:and` + `not_rotten_display.js`) alongside this jar: they complement
+  each other (KubeJS avoids expanding `not_rotten` inside those recipes; the jar shares one global
+  `getItems()`/`getStackingIds()` result for every `NotRottenIngredient` wrapper and clears selected static caches on level/world teardown).
+- Isolated sandbox A/B evidence: `docs/astra/2026-12-24-static-snow/evidence/memory-jar-ab-20261224.json`
+  (live ItemStack instances 5.06M -> 0.65M, GC-after heap ~388 MB lower, clean exit, zero mixin/script errors).
+- **Requires `tfcr-fixes` 1.7.17+ on both sides.** Also fixes an independent pre-existing crash: AllTheLeaks 1.1.12
+  `UntrackedIssue001` vs JEI 19.76.1.484 `AbstractMethodError` on `LevelEvent.Unload` (dimension switch / respawn).
+  `tfcr-fixes` 1.7.17 source is on `tfcr-fixes` `main` (`9dd354f`); local verified jar SHA-256 is
+  `ce55474e705211121c9481b290214fde8311a905772df8c6a744050ac50257ca` (54,157 bytes) — upload/publish it via the normal release flow.
+
 ## Our own builds (GitHub Releases)
 
 | Jar | Where to get it |
