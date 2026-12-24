@@ -1,0 +1,17 @@
+{
+  "name": "高炉保温板",
+  "category": "tfc:mechanics",
+  "icon": "tfcbetterbf:insulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)高炉保温板$()可用于另一种$(l:metalworking/blast_furnace)高炉$()烟囱。每层在中心的东、西、南、北各放 1 块$(l:metalworking/fire_clay#fire_bricks)耐火砖块$()，留空中心。手持保温板，对每块砖按$(item)$(k:key.use)$()，得到 4 块$(thing)保温耐火砖$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcbetterbf:crafting/insulation",
+      "text": "每板用 3 张锻铁薄板和 1 份助焊剂。每层用 4 板，合计 12 张薄板和 4 份助焊剂，不再另算普通烟囱的用量。"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Blast Furnace Insulation",
+  "category": "tfc:mechanics",
+  "icon": "tfcbetterbf:insulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "For an alternative $(l:metalworking/blast_furnace)Blast Furnace$() chimney, place 1 $(l:metalworking/fire_clay#fire_bricks)Fire Bricks$() block north, south, east and west of the open center on each layer. Use $(item)$(k:key.use)$() with $(thing)Blast Furnace Insulation$() on each block to make 4 insulated blocks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcbetterbf:crafting/insulation",
+      "text": "Each piece takes 3 wrought iron sheets and 1 flux. Use 4 per layer: 12 sheets and 4 flux instead of the standard ring."
+    }
+  ],
+  "read_by_default": true
+}

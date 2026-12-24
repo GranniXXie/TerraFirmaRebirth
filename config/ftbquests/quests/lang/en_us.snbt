@@ -1093,9 +1093,7 @@
 		"When forging metal tools, fewer steps mean higher quality: crude, common, fine, perfect. Higher quality means more durability and faster work. Forged tools generally outperform cast ones."
 	]
 	quest.23024DC07BA44C91.title: "Smithing Guide: Advanced"
-	quest.2323C0FFE654EBC9.quest_desc: [
-		"The other thing the blast furnace needs is the tuyere — the furnace only works with a tuyere placed inside the blast furnace block."
-	]
+	quest.2323C0FFE654EBC9.quest_desc: ["Forge a Wrought Iron Tuyere from 1 wrought iron double sheet on a tier 3 or better anvil. Set aside another 8 double sheets for the furnace block. Fit the tuyere inside the furnace so it can take air from the bellows."]
 	quest.237003BA6B1A4983.quest_desc: [
 		"Craft a gem with a magnifying glass and sandpaper to get a cut gem."
 	]
@@ -1593,9 +1591,13 @@
 		"To make wine, grapes must first be crushed in the stomping basin. Put grapes in and jump on them 16 times to get crushed grapes, then seal them in a barrel for 5 days to ferment."
 	]
 	quest.3384CC87F75CE3D8.quest_desc: [
-		"The blast furnace block — made from a crucible and wrought iron sheets — is the core of the blast furnace multiblock. See the Field Guide for assembly."
-		"The chimney is built from reinforced fire bricks: craft fire brick blocks one-to-one with wrought iron sheets. Each chimney layer needs 8 reinforced fire bricks, i.e. 8 fire brick blocks and 8 sheets; all five layers total 40 of each."
-		"Each extra chimney layer lets the furnace smelt 4 more items at once, up to five layers. Once you have steel, steel sheets work identically in the recipe — purely for prestige."
+		"Surround a crucible with 8 wrought iron double sheets to craft the blast furnace block. If you want to collect molten pig iron in a crucible below the furnace, make a second one."
+		""
+		"The standard chimney in the Field Guide is a hollow 3×3 ring. Combine one fire brick block and one wrought iron or steel sheet for each reinforced block. You need 8 blocks per layer, or 40 for five layers."
+		""
+		"For the alternative chimney, place a fire brick block on each of the four sides of the central opening. Right-click each with Blast Furnace Insulation to make insulated fire bricks. Keep the center clear."
+		""
+		"Each layer adds room for 4 ore items, up to five layers."
 	]
 	quest.3384CC87F75CE3D8.quest_subtitle: "The Great Leap Forward"
 	quest.33A7DF6877E1156F.quest_desc: [
@@ -2476,9 +2478,7 @@
 		"A funnel can accept unlimited items at once, but only outputs one item at a time."
 	]
 	quest.4DC9620F74CF73F0.title: "Basic Logistics"
-	quest.4DECDC947436829D.quest_desc: [
-		"Chromium is a steel-tier metal. It can be obtained through normal ore processing, but must be forged on a steel anvil. Chromium sheets can replace wrought iron sheets for cladding the blast furnace."
-	]
+	quest.4DECDC947436829D.quest_desc: ["Use chromium to alloy stainless steel. Forging a chromium double ingot into a sheet takes a steel anvil or better. For reinforced fire bricks, set aside wrought iron or steel sheets, not chromium sheets."]
 	quest.4DECDC947436829D.title: "Chromium Ingot"
 	quest.4E1DA53A0BC4CEF5.quest_desc: [
 		"Water can't exist as a block in the Nether, yet you still need to drink. Luckily, water sealed in a barrel won't vanish there — so carry a full barrel of water, even though it speeds up hunger and thirst drain."
@@ -3473,9 +3473,13 @@
 	]
 	quest.6B58C0FBF30A5BFD.title: "Finding Copper"
 	quest.6B782E8668D1B1DC.quest_desc: [
-		"The blast furnace needs up to 68 wrought iron sheets — but only 20 to start with, and 60 of those 68 can later be replaced by chromium sheets."
+		"Collect 20 Wrought Iron Sheets in your inventory before you weld any. That’s the quest target, not a shopping list for the whole furnace. Blast Furnace Insulation is optional."
 		""
-		"You can also craft blast furnace insulation from three wrought iron sheets and one flux — though that doesn't reduce your total sheet usage."
+		"Weld two sheets into one double sheet. The furnace block takes 8 wrought iron double sheets and the wrought iron tuyere takes 1 more: 18 single sheets in all."
+		""
+		"A standard chimney takes 8 reinforced fire brick blocks per layer, each costing one more sheet. With wrought iron throughout, including the furnace and one tuyere, that’s 26 sheets for one layer or 58 for five."
+		""
+		"Alternatively, use 4 insulated fire brick blocks per layer, one on each side of the flue. Each needs one Blast Furnace Insulation made from 3 wrought iron sheets and 1 flux. That adds 12 sheets per layer instead of 8, not on top of them."
 	]
 	quest.6B782E8668D1B1DC.quest_subtitle: "Keep smelting, keep forging"
 	quest.6B782E8668D1B1DC.title: "More Wrought Iron"

@@ -1093,9 +1093,7 @@
 		"Al forjar herramientas de metal, menos pasos significan mayor calidad: tosca, común, fina, perfecta. Mayor calidad significa más durabilidad y trabajo más rápido. Las herramientas forjadas suelen superar a las fundidas."
 	]
 	quest.23024DC07BA44C91.title: "Guía de forja: avanzado"
-	quest.2323C0FFE654EBC9.quest_desc: [
-		"Lo otro que necesita el alto horno es la tobera: el horno solo funciona con una tobera colocada dentro del bloque del alto horno."
-	]
+	quest.2323C0FFE654EBC9.quest_desc: ["Forja la tobera con 1 chapa doble de hierro forjado en un yunque de nivel 3 o superior. Reserva otras 8 chapas dobles para el bloque del alto horno. Instala la tobera en el horno para que entre el aire del fuelle."]
 	quest.237003BA6B1A4983.quest_desc: [
 		"Fabrica una gema con una lupa y papel de lija para obtener una gema tallada."
 	]
@@ -1593,9 +1591,13 @@
 		"Para hacer vino, las uvas deben primero pisarse en la cubeta de pisado. Mete uvas y salta sobre ellas 16 veces para obtener uvas machacadas, luego séllalas en un barril 5 días para fermentar."
 	]
 	quest.3384CC87F75CE3D8.quest_desc: [
-		"El bloque de alto horno — hecho de un crisol y planchas de hierro forjado — es el núcleo del multibloque del alto horno. Ver la Guía de campo para el montaje."
-		"La chimenea se construye con ladrillos refractarios reforzados: fabrica bloques de ladrillo refractario uno a uno con planchas de hierro forjado. Cada capa de chimenea necesita 8 ladrillos refractarios reforzados, es decir, 8 bloques de ladrillo y 8 planchas; las cinco capas suman 40 de cada."
-		"Cada capa extra de chimenea permite al horno fundir 4 objetos más a la vez, hasta cinco capas. Cuando tengas acero, las planchas de acero funcionan igual en la receta — puramente por prestigio."
+		"Rodea un crisol con 8 chapas dobles de hierro forjado para fabricar el bloque del alto horno. Si quieres recoger el arrabio fundido en un crisol bajo el horno, prepara otro."
+		""
+		"La chimenea normal de la Guía de campo forma un anillo de 3×3 con el centro hueco. Combina un bloque de ladrillos refractarios y una chapa de hierro forjado o acero para reforzarlo. Necesitas 8 bloques reforzados por nivel o 40 para cinco niveles."
+		""
+		"Como alternativa, pon un bloque de ladrillos refractarios a cada uno de los cuatro lados del hueco central. Haz clic derecho en cada bloque con el aislamiento del alto horno para aislarlo. Deja el centro libre."
+		""
+		"Cada nivel añade capacidad para 4 unidades de mena, hasta un máximo de cinco niveles."
 	]
 	quest.3384CC87F75CE3D8.quest_subtitle: "El Gran Salto Adelante"
 	quest.33A7DF6877E1156F.quest_desc: [
@@ -2476,9 +2478,7 @@
 		"Una tolva puede aceptar objetos ilimitados a la vez, pero solo saca un objeto por vez."
 	]
 	quest.4DC9620F74CF73F0.title: "Logística básica"
-	quest.4DECDC947436829D.quest_desc: [
-		"El cromo es un metal de nivel acero. Puede obtenerse por el procesamiento de menas normal, pero debe forjarse en un yunque de acero. Las planchas de cromo pueden sustituir a las de hierro forjado para revestir el alto horno."
-	]
+	quest.4DECDC947436829D.quest_desc: ["El cromo sirve para alear acero inoxidable. Para forjar una chapa a partir de un lingote doble de cromo necesitas un yunque de acero o superior. Para reforzar ladrillos refractarios, reserva chapas de hierro forjado o de acero, no de cromo."]
 	quest.4DECDC947436829D.title: "Lingote de cromo"
 	quest.4E1DA53A0BC4CEF5.quest_desc: [
 		"El agua no puede existir como bloque en el Nether, pero aún necesitas beber. Por suerte, el agua sellada en un barril no desaparece allí — así que lleva un barril lleno de agua, aunque acelere el vaciado del hambre y la sed."
@@ -3473,9 +3473,13 @@
 	]
 	quest.6B58C0FBF30A5BFD.title: "Encontrar cobre"
 	quest.6B782E8668D1B1DC.quest_desc: [
-		"El alto horno necesita hasta 68 planchas de hierro forjado — pero solo 20 para empezar, y 60 de esas 68 pueden luego reemplazarse por planchas de cromo."
+		"Reúne 20 chapas de hierro forjado en el inventario antes de soldarlas. Es el objetivo de la misión, no el coste de todo el alto horno. El aislamiento es opcional."
 		""
-		"También puedes craftear aislamiento de alto horno con tres planchas de hierro forjado y un fundente — aunque eso no reduce tu uso total de planchas."
+		"Suelda dos chapas para obtener una doble. El bloque del alto horno requiere 8 chapas dobles de hierro forjado y la tobera de hierro forjado otra más. Equivalen a 18 chapas simples."
+		""
+		"Una chimenea normal lleva 8 bloques de ladrillos refractarios reforzados por nivel. Cada bloque cuesta otra chapa. Usando solo hierro forjado y contando el horno y una tobera, son 26 chapas para un nivel o 58 para cinco."
+		""
+		"Otra opción es colocar 4 bloques de ladrillos aislados por nivel, uno a cada lado del conducto. Cada bloque necesita un aislante hecho con 3 chapas de hierro forjado y 1 de fundente. Son 12 chapas por nivel en lugar de 8. No sumes ambas opciones."
 	]
 	quest.6B782E8668D1B1DC.quest_subtitle: "Sigue fundiendo, sigue forjando"
 	quest.6B782E8668D1B1DC.title: "Más hierro forjado"
