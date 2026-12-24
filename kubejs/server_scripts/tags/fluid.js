@@ -28,6 +28,19 @@ ServerEvents.tags('fluid', event => {
         'electroenergetics:plant_oil'
     ])
 
+    // CDG 源流体：和沉浸油品一样可转运；不扩大饮用、火箭或超级燃料标签。
+    const oils = [
+        'createdieselgenerators:crude_oil', 'createdieselgenerators:diesel',
+        'createdieselgenerators:gasoline', 'createdieselgenerators:plant_oil',
+        'createdieselgenerators:ethanol', 'createdieselgenerators:biodiesel'
+    ]
+    event.add('tfc:usable_in_wooden_bucket', oils)
+    event.add('tfc:usable_in_barrel', oils)
+    event.add('tfc:usable_in_red_steel_bucket', oils)
+    event.add('tfc:usable_in_blue_steel_bucket', oils.concat([
+        'immersiveengineering:biodiesel', 'immersiveengineering:high_power_biodiesel'
+    ]))
+
     // 森罗果盆与酒桶使用同一个源流体。仅开放转运和储存，不把果汁加入饮用/葡萄汁标签。
     event.add('tfc:usable_in_wooden_bucket', 'kaleidoscope_tavern:sweet_berries_juice')
     event.add('tfc:usable_in_barrel', 'kaleidoscope_tavern:sweet_berries_juice')

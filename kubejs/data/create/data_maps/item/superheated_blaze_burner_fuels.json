@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": {},
+  "remove": [
+    "createdieselgenerators:diesel_bucket",
+    "createdieselgenerators:gasoline_bucket",
+    "createdieselgenerators:biodiesel_bucket"
+  ]
+}

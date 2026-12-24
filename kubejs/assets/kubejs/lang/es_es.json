@@ -1,4 +1,6 @@
 {
+  "message.kubejs.portable_engine.filled": "Se han añadido 1000 mB de combustible al depósito del motor.",
+  "message.kubejs.portable_engine.full": "No cabe un cubo entero en el depósito del motor.",
   "message.kubejs.portal_clamp.blocked": "No hay sitio para aterrizar en el borde del mapa. Teletransporte cancelado. Acércate al centro e inténtalo de nuevo.",
   "message.kubejs.portal_clamp.redirected": "El punto de regreso quedaba fuera de la proyección del mapa. Te hemos trasladado a la superficie dentro de sus límites.",
   "tooltip.kubejs.goat_fur": "Usa 8 unidades de pelaje de cabra en la mesa de trabajo para hacer un abrigo",

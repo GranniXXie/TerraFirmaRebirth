@@ -9,6 +9,8 @@
 	# Default: 3
 	# Range: 2 ~ 7
 	"Distillation Tower Minimum Height" = 3
+	#Maximum oil barrel length for each unit of width
+	"Max Oil Barrel Length (per width)" = 4
 
 	["Server Configs"."Diesel Engines"]
 		#Turbocharged Diesel Engine Speed Multiplier

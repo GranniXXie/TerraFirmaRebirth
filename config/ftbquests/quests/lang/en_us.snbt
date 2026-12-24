@@ -361,8 +361,8 @@
 	quest.09FF39E8779DCF92.title: "Hands-Free Grinding"
 	quest.0A4C81319EA728EC.quest_desc: [
 		"The portable engine is the heart of any vehicle: one fluid tank, one encased fan, wrapped in six wrought iron sheets — craft and go."
-		"It runs on Immersive Engineering biodiesel: normal engines drink biodiesel, the red super engines only drink high-power biodiesel (double burn time). Right-click with a fuel bucket to refill; pipes also work."
-		"Feed it a blaze cake for superheating and extra output."
+		"Right-click with a full TFC wooden or steel bucket to add 1,000 mB of fuel, or use a pipe. The next bucket waits in the tank until the current fuel runs out."
+		"Engine color does not affect power. Diesel, gasoline and regular biodiesel provide normal power. High-power biodiesel superheats the portable engine."
 	]
 	quest.0A4C81319EA728EC.quest_subtitle: "The heart of the vehicle"
 	quest.0A4C81319EA728EC.title: "Portable Engine"
@@ -1983,9 +1983,9 @@
 		"The clutch controls transmission: while a redstone signal is applied, its output stops transmitting."
 	]
 	quest.3DD999F93EBE72F0.quest_desc: [
-		"Biodiesel is the pack's strongest liquid fuel, blended from plant oil and ethanol. A biodiesel generator can power an arc furnace; a biodiesel blaze burner super-burns; a biodiesel lamp never even goes out!"
+		"Use saltpeter dust as a catalyst in the Immersive Engineering refinery to turn plant oil and ethanol into biodiesel. Use it in a diesel generator or a portable engine. Regular biodiesel does not superheat a blaze burner."
 	]
-	quest.3DD999F93EBE72F0.quest_subtitle: "The strongest fuel"
+	quest.3DD999F93EBE72F0.quest_subtitle: "From field to fuel tank"
 	quest.3DD999F93EBE72F0.title: "Biodiesel"
 	quest.3DFC64CF4AB70D66.quest_desc: [
 		"Electric pumps move water, resistance heaters supply heat — the grid ends at these appliances that do real work."

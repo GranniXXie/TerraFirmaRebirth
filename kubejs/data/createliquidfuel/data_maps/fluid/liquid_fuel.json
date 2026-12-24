@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": {
+    "immersiveengineering:biodiesel": {
+      "burnTime": 24,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "immersiveengineering:creosote": {
+      "burnTime": 12,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "immersiveengineering:high_power_biodiesel": {
+      "burnTime": 36,
+      "superHeat": true,
+      "amountConsumedPerTick": 1
+    }
+  }
+}

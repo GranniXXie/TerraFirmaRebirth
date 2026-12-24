@@ -6,6 +6,15 @@
     },
     "immersiveengineering:high_power_biodiesel": {
       "burn_time": 80000
+    },
+    "createdieselgenerators:diesel": {
+      "burn_time": 20000
+    },
+    "createdieselgenerators:gasoline": {
+      "burn_time": 16000
+    },
+    "createdieselgenerators:biodiesel": {
+      "burn_time": 18000
     }
   }
 }

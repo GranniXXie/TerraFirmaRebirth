@@ -361,8 +361,8 @@
 	quest.09FF39E8779DCF92.title: "Molienda sin manos"
 	quest.0A4C81319EA728EC.quest_desc: [
 		"El motor portátil es el corazón de cualquier vehículo: un depósito de fluido, un ventilador encapsulado, envueltos en seis láminas de hierro forjado: fabrícalo y listo."
-		"Funciona con el biodiésel de Immersive Engineering: los motores normales beben biodiésel, y los motores rojos supercargados solo beben biodiésel de alta potencia (el doble de duración). Haz clic derecho con un cubo de combustible para repostar; las tuberías también valen."
-		"Dale un pastel de blaze para sobrecalentarlo y obtener potencia extra."
+		"Haz clic derecho con un cubo de madera o de acero de TFC lleno de combustible para añadir 1000 mB. También puedes usar una tubería. El siguiente cubo queda en reserva hasta que se agote el combustible en uso."
+		"El color del motor no afecta a su potencia. El diésel, la gasolina y el biodiésel normal dan la potencia habitual. El biodiésel de alta potencia sobrecalienta el motor portátil."
 	]
 	quest.0A4C81319EA728EC.quest_subtitle: "El corazón del vehículo"
 	quest.0A4C81319EA728EC.title: "Motor portátil"
@@ -1983,10 +1983,10 @@
 		"El embrague controla la transmisión: mientras se aplica una señal de redstone, su salida deja de transmitir."
 	]
 	quest.3DD999F93EBE72F0.quest_desc: [
-		"El biodiésel es el combustible líquido más potente del pack, mezclado a partir de aceite vegetal y etanol. ¡Un generador de biodiésel puede alimentar un horno de arco; un quemador de blaze de biodiésel superquema; una lámpara de biodiésel ni siquiera se apaga nunca!"
+		"En la refinería de Immersive Engineering, usa polvo de salitre como catalizador para convertir aceite vegetal y etanol en biodiésel. Puedes alimentar un generador diésel o un motor portátil. El biodiésel normal no sobrecalienta el quemador de blaze."
 	]
-	quest.3DD999F93EBE72F0.quest_subtitle: "El combustible más fuerte"
-	quest.3DD999F93EBE72F0.title: "Biocombustible"
+	quest.3DD999F93EBE72F0.quest_subtitle: "Del campo al depósito"
+	quest.3DD999F93EBE72F0.title: "Biodiésel"
 	quest.3DFC64CF4AB70D66.quest_desc: [
 		"Las bombas eléctricas mueven agua, los calentadores de resistencia suministran calor — la red termina en estos aparatos que hacen trabajo real."
 		""
