@@ -46,5 +46,5 @@ ServerEvents.recipes(event => {
     event.replaceInput({ mod: 'simulatedhoses', type: 'minecraft:crafting_shapeless' }, '#c:plates/iron', iron)
 
     // KubeJS Create 把 sequence 标为 other，外层 replaceInput 不会进入部署步骤；
-    // event.custom 在标签绑定前解析会因空标签失败，改为数据包同路径 JSON 覆盖（保留原 3 轮工序，第二步收窄到 F032）。
+    // event.custom 在标签绑定前解析会因空标签失败，改为两个数据包 JSON 配方（对应工业铁板标签仅有的 create:iron_sheet 与 IE plate_iron 两种材料，避免标签 JSON 预解析失败）。
 })

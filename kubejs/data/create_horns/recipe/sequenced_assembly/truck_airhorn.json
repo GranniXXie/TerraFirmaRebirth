@@ -33,7 +33,7 @@
           "item": "create_horns:incomplete_truck_airhorn"
         },
         {
-          "tag": "kubejs:tfcr/industrial_plates/iron"
+          "item": "create:iron_sheet"
         }
       ],
       "results": [

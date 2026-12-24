@@ -1,0 +1,62 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:fluid_tank"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "create_horns:truck_airhorn"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_horns:incomplete_truck_airhorn"
+        },
+        {
+          "item": "create:fluid_pipe"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_horns:incomplete_truck_airhorn"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_horns:incomplete_truck_airhorn"
+        },
+        {
+          "item": "immersiveengineering:plate_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_horns:incomplete_truck_airhorn"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_horns:incomplete_truck_airhorn"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_horns:incomplete_truck_airhorn"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_horns:incomplete_truck_airhorn"
+  }
+}
