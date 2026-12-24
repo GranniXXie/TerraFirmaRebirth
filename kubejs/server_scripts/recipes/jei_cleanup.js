@@ -11,8 +11,6 @@ RecipeViewerEvents.removeEntries('item', event => {
         // 锻铁序列组装的中间产物：无正式译名，只在组装流程里出现（kubejs 命名空间，不受 OEI 影响，可安全隐藏）
         'kubejs:unfinished_wrought_iron',
 
-        // 航空学把手全系（铁/铜/16 染色）：配方已禁，藏掉避免误导（下方枚举实现，不用正则）
-
         // 压块模具：配套的两条压块配方（9锭压1块血亏）已删，模具本身也藏掉
         'tfc_ie_addon:mold_block',
 
@@ -74,8 +72,8 @@ RecipeViewerEvents.removeEntries('item', event => {
             boatCount++
             return
         }
-        // 航空学把手全系（配方已禁）
-        if (ns == 'simulated' && path.indexOf('handle') != -1) {
+        // 与 aerospace.js 一致：只显示铁把手，铜和染色把手仍隐藏。
+        if (ns == 'simulated' && path != 'iron_handle' && path.indexOf('handle') != -1) {
             event.remove(key)
             handleCount++
         }

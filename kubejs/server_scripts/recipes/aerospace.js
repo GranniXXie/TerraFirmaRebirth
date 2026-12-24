@@ -186,16 +186,15 @@ ServerEvents.recipes(event => {
         G: 'minecraft:glass'
     }).id('kubejs:crafting/rocketnautics/space_helmet')
 
-    // ---------- 8. 把手全禁：杜绝人力推拉物理结构 ----------
-    // 铁把手/铜把手/16 染色把手是唯一的"徒手挪船"工具，禁掉后移动结构必须走动力正路
-    event.remove({ output: /simulated:.*handle.*/ })
+    // ---------- 8. 只保留铁把手原配方（铁粒 + 安山合金） ----------
+    event.remove({ output: /^simulated:(?!iron_handle$).*handle.*$/ })
+    // 去色配方的产物也是铁把手，不能随原配方一起解禁。
+    event.remove({ id: 'simulated:handle_undye' })
 
     // 冲压机：功能在包内完全用不上（玩家实测"一点用没有"），删配方 + JEI 隐藏（见 jei_cleanup.js）
     event.remove({ output: 'tfc_aeronautics:stamping_press' })
 
-    // 弹簧：原配方用 #c:nuggets/iron，但包内没有任何模组往这个标签注册物品（空标签），
-    // 导致弹簧、以及依赖它的履带底座/扭转弹簧/悬挂调节钥匙全部无法合成。
-    // TFC 1.21 没有金属粒，换成 TFC 锻铁杆（弹簧本来就是卷杆，物理上也说得通）
+    // 弹簧沿用锻铁杆；铁把手使用的 #c:nuggets/iron 含原版铁粒（create.js 中锻铁锭拆粒）。
     event.replaceInput({ id: 'simulated:spring' }, '#c:nuggets/iron', 'tfc:metal/rod/wrought_iron')
 
     // 光学传感器：原版紫水晶碎片 → TFC 紫水晶
