@@ -2413,6 +2413,8 @@
 		"Cuando un lingote de cobre está lo bastante caliente, su temperatura dice \\\"Soldable\\\" — lo que significa que puede soldarse a ese calor. La soldadura fusiona dos lingotes en un lingote doble para trabajo más avanzado."
 		""
 		"Toma los lingotes dobles de cobre: coloca dos lingotes de cobre soldables en un yunque de piedra con un martillo y un flujo, luego pulsa el botón de soldar de la derecha. El flujo se fabrica con un martillo más objetos de carbonato cálcico — rocas de caliza, dolomita o creta."
+		""
+		"Retira los dos lingotes de cobre en cuanto se puedan soldar, antes de que se fundan. Si luego necesitas más calor para otros metales, consulta el enlace «Vientos fuertes soplando» que tienes al lado para aprender a usar el fuelle."
 	]
 	quest.4BFBFADA2F05761D.quest_subtitle: "Existe una misión del mismo nombre en el capítulo secundario \\\"Guía de forja\\\""
 	quest.4BFBFADA2F05761D.title: "Soldadura"
@@ -2731,6 +2733,8 @@
 		"Cava un foso de un bloque, reviste sus cuatro lados (no el techo) con adoquín, coloca siete carbones dentro y enciéndelo. Se requiere un bloque de cielo abierto dentro del área de 5x5 sobre ella."
 		""
 		"Una vez construida la forja, enciéndela una vez más para completar la misión."
+		""
+		"¿La forja deja de calentarse antes de que se funda el metal? Consulta la misión del fuelle «Vientos fuertes soplando» en la Guía del artesano."
 	]
 	quest.566687685C6612A2.title: "Forja de carbón"
 	quest.56688B070F76C2CF.quest_desc: [
@@ -2802,7 +2806,7 @@
 	quest.5825DCEF4C80B843.quest_desc: [
 		"La fuente de calor más longeva. Comparada con el horno de fosa, su ventaja es fundir metales de alto punto de fusión. La ranura de contenedor de la derecha permite al metal fundido fluir directamente a los moldes, y permite ajustar finamente las proporciones de aleación dentro de recipientes pequeños."
 		""
-		"Combínala con fuelles para mantener la forja de carbón en su punto máximo: el blanco."
+		"¿Falta calor? Prueba con un fuelle. Abre el enlace «Vientos fuertes soplando» junto a esta misión o búscala tras la del cuero en la Guía del artesano."
 	]
 	quest.5825DCEF4C80B843.title: "Forja de carbón"
 	quest.5897ED90F5479263.quest_desc: [
@@ -3990,9 +3994,11 @@
 	quest.7AC9CE65945FF732.quest_subtitle: "Un suero para los árboles"
 	quest.7AC9CE65945FF732.title: "Grifo de árbol"
 	quest.7AD5BC6414AFE439.quest_desc: [
-		"Los fuelles empujan una forja de carbón o hoguera más allá del tope de temperatura de su combustible. La cara agujereada debe apuntar al bloque de aire sobre la forja, o a la hoguera misma."
+		"Completa «Cuero genuino» y consigue un fuelle. En la mesa de trabajo, coloca 3 cueros en la fila central y 3 piezas de madera aserrada en cada una de las otras dos filas."
 		""
-		"Clic derecho en los fuelles para bombear una vez — la ganancia de calor y el consumo de combustible de la forja se duplican por unos segundos, alcanzando la temperatura pico. Cuando el impulso cesa, la forja se enfría desde el blanco."
+		"Pon el fuelle junto a la forja de carbón, un bloque más alto, con la boquilla apuntando al espacio justo encima de la forja. Para una hoguera, apunta directamente al fuego."
+		""
+		"Haz clic derecho para soplar. El límite de temperatura subirá por un tiempo, pero el combustible se consumirá antes. Para mantener el calor, vuelve a pulsar cuando el fuelle se abra."
 	]
 	quest.7AD5BC6414AFE439.quest_subtitle: "Intercambio de aire efectivo"
 	quest.7AD5BC6414AFE439.title: "Vientos fuertes soplando"

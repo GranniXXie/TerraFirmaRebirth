@@ -148,6 +148,7 @@
 		}
 		{
 			dependencies: ["0EBEBC430F74E991"]
+			hide_details_until_startable: false
 			id: "7AD5BC6414AFE439"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

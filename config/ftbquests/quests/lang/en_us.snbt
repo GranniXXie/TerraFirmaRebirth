@@ -2413,6 +2413,8 @@
 		"Once a copper ingot is heated enough, its temperature reads \\\"Weldable\\\" — meaning it can be welded at this heat. Welding fuses two ingots into a double ingot for more advanced work."
 		""
 		"Take copper double ingots: place two weldable copper ingots in a stone anvil with a hammer and one flux, then click the weld button on the right. Flux is crafted from a hammer plus calcium-carbonate items — limestone, dolomite, or chalk rocks."
+		""
+		"Take both copper ingots out as soon as they are weldable, before they melt. If you need a hotter forge for other metals later, see the nearby “Strong Winds Blowing” link for bellows."
 	]
 	quest.4BFBFADA2F05761D.quest_subtitle: "A quest of the same name exists in the \\\"Smithing Guide\\\" side chapter"
 	quest.4BFBFADA2F05761D.title: "Welding"
@@ -2731,6 +2733,8 @@
 		"Dig a one-block pit, line its four sides (not the top) with cobblestone, place seven charcoal inside and light it. One block of open sky is required within the 5x5 area above it."
 		""
 		"Once the forge is built, light it once more to complete the quest."
+		""
+		"If the forge stops heating up before the metal melts, see the bellows quest “Strong Winds Blowing” in the Artisan’s Guide."
 	]
 	quest.566687685C6612A2.title: "Charcoal Forge"
 	quest.56688B070F76C2CF.quest_desc: [
@@ -2802,7 +2806,7 @@
 	quest.5825DCEF4C80B843.quest_desc: [
 		"The longest-lived heat source. Compared to the pit kiln, its edge is melting high-melting-point metals. The container slot on the right lets molten metal flow straight into molds, and allows fine-tuning alloy ratios inside small vessels."
 		""
-		"Pair it with bellows to hold the charcoal forge at its peak: white-hot."
+		"Not hot enough? Try bellows. Open the nearby “Strong Winds Blowing” link or find it after the leather quest in the Artisan’s Guide."
 	]
 	quest.5825DCEF4C80B843.title: "Charcoal Forge"
 	quest.5897ED90F5479263.quest_desc: [
@@ -3990,9 +3994,11 @@
 	quest.7AC9CE65945FF732.quest_subtitle: "An IV drip for trees"
 	quest.7AC9CE65945FF732.title: "Tree Tap"
 	quest.7AD5BC6414AFE439.quest_desc: [
-		"Bellows push a charcoal forge or campfire beyond its fuel's temperature cap. The holed face must aim at the air block above the forge, or at the campfire itself."
+		"Complete “Genuine leather”, then collect one Bellows. In a crafting table, put 3 leather in the middle row and 3 lumber in each of the other two rows."
 		""
-		"Right-click the bellows to pump once — the forge's heat gain and fuel consumption double for a few seconds, reaching peak temperature. Once the boost lapses, the forge cools back down from white-hot."
+		"Place the bellows beside the charcoal forge, one block higher, with the nozzle aimed just above the forge. For a firepit, aim directly at the firepit."
+		""
+		"Right-click to pump. The temperature limit rises briefly, but fuel burns faster. To keep the heat up, pump again when the bellows expand."
 	]
 	quest.7AD5BC6414AFE439.quest_subtitle: "Effective air exchange"
 	quest.7AD5BC6414AFE439.title: "Strong Winds Blowing"

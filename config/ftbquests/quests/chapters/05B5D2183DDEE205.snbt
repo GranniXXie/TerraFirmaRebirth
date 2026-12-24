@@ -16,7 +16,13 @@
 	quest_enhance_chapter_background: "dynamic_fps:textures/battery/toast/background.png"
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
-	quest_links: [ ]
+	quest_links: [{
+		hide_dependency_lines: true
+		id: "59F2A555A0BAD713"
+		linked_quest: "7AD5BC6414AFE439"
+		x: 2.5d
+		y: 3.0d
+	}]
 	quests: [
 		{
 			id: "7FE1A1E9B7570F36"
