@@ -1,0 +1,65 @@
+Source: logs/latest.log. Continuation lines and source labels are preserved.
+
+[2312月2026 18:04:16.703] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag carryon:block_blacklist as it is missing following references: 
+
+[2312月2026 18:04:16.717] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag create:non_movable as it is missing following references: 
+
+[2312月2026 18:04:16.733] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag create:safe_nbt as it is missing following references: 
+
+[2312月2026 18:04:16.738] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag kubejs:heavy_vehicles as it is missing following references: 
+
+[2312月2026 18:04:16.740] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag tfcsbu:forge_tools as it is missing following references: 
+
+[2312月2026 18:04:16.740] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag woodencog:unburnable as it is missing following references: 
+
+[2312月2026 18:04:16.740] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag tfc:unfired_pottery as it is missing following references: 
+
+[2312月2026 18:04:16.745] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag kaleidoscope_cookery:cookery_mod_items as it is missing following references: 
+
+[2312月2026 18:04:17.308] [Render thread/ERROR] [KubeJS/]: Couldn't load tag carryon:block_blacklist as it is missing following references: 
+
+[2312月2026 18:04:17.318] [Render thread/ERROR] [KubeJS/]: Couldn't load tag create:non_movable as it is missing following references: 
+
+[2312月2026 18:04:17.330] [Render thread/ERROR] [KubeJS/]: Couldn't load tag create:safe_nbt as it is missing following references: 
+
+[2312月2026 18:04:17.380] [Render thread/ERROR] [KubeJS/]: Couldn't load tag kubejs:heavy_vehicles as it is missing following references: 
+
+[2312月2026 18:04:17.381] [Render thread/ERROR] [KubeJS/]: Couldn't load tag tfcsbu:forge_tools as it is missing following references: 
+
+[2312月2026 18:04:17.382] [Render thread/ERROR] [KubeJS/]: Couldn't load tag woodencog:unburnable as it is missing following references: 
+
+[2312月2026 18:04:17.382] [Render thread/ERROR] [KubeJS/]: Couldn't load tag tfc:unfired_pottery as it is missing following references: 
+
+[2312月2026 18:04:17.385] [Render thread/ERROR] [KubeJS/]: Couldn't load tag kaleidoscope_cookery:cookery_mod_items as it is missing following references: 
+
+[2312月2026 18:14:37.779] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag kubejs:heavy_vehicles as it is missing following references: 
+
+[2312月2026 18:14:37.781] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag tfcsbu:forge_tools as it is missing following references: 
+
+[2312月2026 18:14:37.782] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag woodencog:unburnable as it is missing following references: 
+
+[2312月2026 18:14:37.782] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag tfc:unfired_pottery as it is missing following references: 
+
+[2312月2026 18:14:37.787] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag kaleidoscope_cookery:cookery_mod_items as it is missing following references: 
+
+[2312月2026 18:14:37.876] [Worker-Main-1/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag carryon:block_blacklist as it is missing following references: 
+
+[2312月2026 18:14:37.888] [Worker-Main-1/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag create:non_movable as it is missing following references: 
+
+[2312月2026 18:14:37.904] [Worker-Main-1/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag create:safe_nbt as it is missing following references: 
+
+[2312月2026 18:14:38.306] [Render thread/ERROR] [KubeJS/]: Couldn't load tag carryon:block_blacklist as it is missing following references: 
+
+[2312月2026 18:14:38.316] [Render thread/ERROR] [KubeJS/]: Couldn't load tag create:non_movable as it is missing following references: 
+
+[2312月2026 18:14:38.330] [Render thread/ERROR] [KubeJS/]: Couldn't load tag create:safe_nbt as it is missing following references: 
+
+[2312月2026 18:14:38.370] [Render thread/ERROR] [KubeJS/]: Couldn't load tag kubejs:heavy_vehicles as it is missing following references: 
+
+[2312月2026 18:14:38.371] [Render thread/ERROR] [KubeJS/]: Couldn't load tag tfcsbu:forge_tools as it is missing following references: 
+
+[2312月2026 18:14:38.372] [Render thread/ERROR] [KubeJS/]: Couldn't load tag woodencog:unburnable as it is missing following references: 
+
+[2312月2026 18:14:38.372] [Render thread/ERROR] [KubeJS/]: Couldn't load tag tfc:unfired_pottery as it is missing following references: 
+
+[2312月2026 18:14:38.375] [Render thread/ERROR] [KubeJS/]: Couldn't load tag kaleidoscope_cookery:cookery_mod_items as it is missing following references: 

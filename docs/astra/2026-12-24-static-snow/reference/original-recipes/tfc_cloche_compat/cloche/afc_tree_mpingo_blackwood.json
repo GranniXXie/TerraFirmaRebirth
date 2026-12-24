@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "afc"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "afc:wood/sapling/mpingo_blackwood"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "afc:wood/sapling/mpingo_blackwood"
+  },
+  "results": [
+    {
+      "output": {
+        "count": 16,
+        "id": "afc:wood/wood/mpingo_blackwood"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "count": 8,
+        "id": "afc:wood/wood/mpingo_blackwood"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "count": 1,
+        "id": "afc:wood/sapling/mpingo_blackwood"
+      }
+    }
+  ],
+  "soil": [
+    {
+      "item": "tfc:dirt/entisol"
+    },
+    {
+      "item": "tfc:dirt/aridisol"
+    },
+    {
+      "item": "tfc:dirt/oxisol"
+    },
+    {
+      "item": "tfc:dirt/fluvisol"
+    },
+    {
+      "item": "tfc:dirt/andisol"
+    },
+    {
+      "item": "tfc:dirt/podzol"
+    },
+    {
+      "item": "tfc:dirt/alfisol"
+    },
+    {
+      "item": "tfc:dirt/mollisol"
+    },
+    {
+      "item": "farmersdelight:rich_soil"
+    }
+  ],
+  "time": 224000
+}

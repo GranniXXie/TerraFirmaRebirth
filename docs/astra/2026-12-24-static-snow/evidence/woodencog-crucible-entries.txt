@@ -1,0 +1,5 @@
+Jar: woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar
+Crucible-related .json/.class entries (paths only):
+
+net/chauvedev/woodencog/interaction/CustomArmInteractionPointTypes$CrucibleType.class
+net/chauvedev/woodencog/mixin/MixinCrucibleBlock.class

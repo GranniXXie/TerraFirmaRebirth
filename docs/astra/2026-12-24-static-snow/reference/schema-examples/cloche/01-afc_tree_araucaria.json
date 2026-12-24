@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "afc"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "afc:wood/sapling/araucaria"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "afc:wood/sapling/araucaria"
+  },
+  "results": [
+    {
+      "output": {
+        "count": 8,
+        "id": "afc:wood/log/araucaria"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "count": 2,
+        "id": "afc:wood/log/araucaria"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "count": 1,
+        "id": "afc:wood/sapling/araucaria"
+      }
+    }
+  ],
+  "soil": [
+    {
+      "item": "tfc:dirt/entisol"
+    },
+    {
+      "item": "tfc:dirt/aridisol"
+    },
+    {
+      "item": "tfc:dirt/oxisol"
+    },
+    {
+      "item": "tfc:dirt/fluvisol"
+    },
+    {
+      "item": "tfc:dirt/andisol"
+    },
+    {
+      "item": "tfc:dirt/podzol"
+    },
+    {
+      "item": "tfc:dirt/alfisol"
+    },
+    {
+      "item": "tfc:dirt/mollisol"
+    },
+    {
+      "item": "farmersdelight:rich_soil"
+    }
+  ],
+  "time": 160000
+}

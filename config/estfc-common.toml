@@ -1,0 +1,177 @@
+["Snow Temperature"]
+	#控制 TFC 温度如何映射为覆雪深度 (0-100)。
+	#Controls how TFC temperature maps to snow depth (0-100).
+	#开始出现雪的温度 (°C)：高于此温度不会按气候生成雪。
+	#用于未初始化群系的气候种子；初始化后覆雪率 = 累积雪深 × 降水系数。
+	#Snow appearance temperature (°C): above this the temperature ramp is 0.
+	#The ramp seeds uninitialized biomes; after seeding,
+	#coverage = accumulated snow depth * rainfall factor.
+	#默认/Default: 0.0
+	# Default: 0.0
+	# Range: -273.0 ~ 500.0
+	snowAppearanceTemp = 0.0
+	#开始融雪的温度 (°C)：高于此温度积雪消融；低于此温度按累积雪深显示覆雪。
+	#建议与开始出现雪的温度保持一致（默认均为 0°C）。
+	#Snow melt temperature (°C): above this snow melts; below this coverage
+	#follows accumulated snow depth. Should match snowAppearanceTemp.
+	#默认/Default: 0.0
+	# Default: 0.0
+	# Range: -273.0 ~ 500.0
+	snowMeltTemp = 0.0
+	#满雪覆盖的温度 (°C)：低于此温度，气候种子达到 100%。
+	#实际覆雪率 = 累积雪深 × 降水系数；温度斜坡只用于未初始化群系。
+	#与开始出现雪的温度的差值决定过渡带宽度（默认 0~-4°C）。
+	#Full temperature ramp (°C): below this the ramp / climate seed is 100%.
+	#Actual coverage = accumulated snow depth * rainfall factor.
+	#The ramp is only used for uninitialized biomes.
+	#默认/Default: -4.0
+	# Default: -4.0
+	# Range: -273.0 ~ 500.0
+	snowFullCoverageTemp = -4.0
+	#无雪降水量阈值（mm/年，TFC 年均降水量）：低于此值 → 完全没有雪。
+	#Rainfall below this → no snow at all (mm/year).
+	#默认/Default: 80
+	# Default: 80
+	# Range: 0 ~ 500
+	snowRainfallNoSnow = 80
+	#满雪降水量阈值（mm/年）：高于此值 → 覆雪率不受降水影响。
+	#两阈值之间覆雪率线性过渡（如 115mm → 50%）。
+	#Rainfall above this → snow not reduced by rainfall; between the two
+	#thresholds coverage ramps linearly (e.g. 115mm → 50%).
+	#默认/Default: 150
+	# Default: 150
+	# Range: 0 ~ 500
+	snowRainfallFullSnow = 150
+	#[DH/voxy] 区域气候点（128 格网格）预取半径（格）。服务端按 128 格网格点
+	#确定性生成 avgSeaLevelTemp 与表面高度（纯种子函数、时不变）并同步客户端；
+	#此半径决定玩家周围预取的网格范围。远景覆雪温度 = avgSeaLevelTemp + 月温
+	#± 区域海拔。
+	#[DH/voxy] Prefetch radius of region climate points (128-block grid, blocks).
+	#Region points are generated server-side deterministically from the world seed
+	#and synced to the client; this radius bounds the prefetch area around the player.
+	#默认/Default: 8192
+	# Default: 8192
+	# Range: 128 ~ 16384
+	dhTempPrefetchRadius = 8192
+	#[DH/voxy] 客户端每 tick 发送的区域点请求上限。
+	#[DH/voxy] Max region-point requests sent per tick (client).
+	#默认/Default: 512
+	# Default: 512
+	# Range: 1 ~ 2048
+	dhTempRequestsPerTick = 512
+	#[DH/voxy] 服务端区域气候点计算线程数（异步）。
+	#[DH/voxy] Server worker threads for region climate point computation (async).
+	#默认/Default: 24
+	# Default: 24
+	# Range: 1 ~ 64
+	dhTempServerThreads = 24
+	#[DH/voxy] 每 tick 提交给服务端计算线程池的区域点上限。
+	#[DH/voxy] Per-tick submit budget to the server computation pool.
+	#默认/Default: 1024
+	# Default: 1024
+	# Range: 1 ~ 4096
+	dhTempServerSubmitPerTick = 1024
+
+["Physical Snow"]
+	#是否允许 TFC 放置原版物理雪层（雪堆 / 雪块 / 冰 / 冰柱）。
+	#关闭时覆雪完全由 ES 视觉系统表现；开启后恢复 TFC 的原版积雪行为，
+	#物理雪会与 ES 视觉雪同时存在。
+	#1.20.1 此开关同时控制世界生成阶段的物理雪（Climate.onChunkLoad、
+	#minecraft:freeze_top_layer）以及 TFE 的物理雪。
+	#Allow TFC's original physical snow (snow piles, snow layers, ice, icicles).
+	#Disabled: snow is visual-only via ES. Enabled: TFC behavior returns and
+	#physical snow coexists with ES visual snow.
+	#On 1.20.1 this also gates worldgen physical snow (Climate.onChunkLoad,
+	#minecraft:freeze_top_layer) and TFE's physical snow.
+	#默认/Default: false
+	tfcPhysicalSnow = false
+	#输出 Voxy/区域气候等诊断日志。正常游玩建议关闭。
+	#Enable diagnostic logs (Voxy snow, region climate). Keep off for normal play.
+	#默认/Default: false
+	debugLogs = false
+
+["Climate Calculation"]
+	#积雪/融雪速率由 tickChunkIntervalTicks 统一控制。
+	#tickChunk + biomeDepth 处理间隔（tick）。同时控制积雪/融雪速度和性能。
+	#每 N tick：tickChunk处理 + biomeDepth ±1（100步=100×N tick）。
+	#Interval for both tickChunk and depth step. Controls speed and performance.
+	#默认/Default: 2
+	# Default: 2
+	# Range: 1 ~ 200
+	tickChunkIntervalTicks = 2
+	#Biome 雪深同步到客户端的间隔（tick）。
+	#Interval in ticks for syncing biome snow depth to clients.
+	#默认/Default: 100 (5 秒)
+	# Default: 100
+	# Range: 20 ~ 1200
+	biomeSyncIntervalTicks = 100
+
+["Snow Texture"]
+	#控制 TFC 方块覆雪贴图的渲染方式。
+	#Controls how snow textures are applied to TFC blocks.
+	#简单雪模式：对所有 TFC 方块统一使用 estfc:block/snow 贴图。
+	#Simple snow mode: use estfc:block/snow for all TFC blocks.
+	#默认/Default: false
+	snowTextureSimpleMode = false
+	#替换渲染模式：ES 用本模型替换原方块模型（而非叠加渲染）。
+	#关闭后会使用 ES 的叠加模式（可能导致双层贴图）。
+	#Replacement mode: ES replaces the original block model with our snow model.
+	#Disabling uses ES's overlay mode (may cause double textures).
+	#默认/Default: true
+	snowTextureReplaceMode = true
+
+["TFC Connected Texture"]
+	#启用 TFC 连接纹理。
+	#当启用时，ConnectedGrassBlock 的连接纹理正常显示，但这些方块不会覆雪。
+	#当禁用时，ConnectedGrassBlock 的连接被强制断开以正确显示覆雪模型。
+	#Enable TFC connected textures.
+	#When enabled, ConnectedGrassBlock connected textures display normally,
+	#but these blocks will not have snow.
+	#When disabled, ConnectedGrassBlock connections are forced off
+	#to correctly display the snow model.
+	#默认/Default: false（禁用连接纹理以保证覆雪正常）
+	tfcConnectedTexture = false
+
+["TFC Block Snow Prefixes"]
+	#控制哪些 TFC 方块路径前缀会被覆雪模型替换。
+	#Controls which TFC block path prefixes get snow model replacement.
+	#TFC 方块匹配列表 — 这些方块的模型会被 SnowTextureSwapModel 替换。
+	#支持三种格式：
+	#  - 路径前缀：plant/（匹配所有以此开头的路径）
+	#  - 完整方块 ID：tfc:plant/plum_leaves
+	#  - 正则表达式：regex:plant/.*_leaves
+	#List of TFC block patterns for snow model replacement.
+	#Supports three formats:
+	#  - Path prefix (ends with /): plant/ (matches all paths starting with this)
+	#  - Full block ID: tfc:plant/plum_leaves
+	#  - Regex: regex:plant/.*_leaves
+	tfcSnowBlockPrefixes = ["plant/", "crop/", "groundcover/", "wild_crop/", "regex:wood\\/(?:fallen_leaves|twig)\\/\\w+", "regex:rock\\/(?:mossy_)?loose\\/\\w+"]
+	#TFC 方块列表 — 这些方块使用 simple snow 模式（所有面统一用 snow.png）。
+	#支持三种格式：路径前缀、完整 ID、正则表达式（同 tfcSnowBlockPrefixes）。
+	#List of TFC blocks that use simple snow mode (all quads → snow.png).
+	#Supports three formats: path prefix, full ID, regex (same as tfcSnowBlockPrefixes).
+	tfcSimpleSnowBlocks = ["regex:groundcover\\/(?!seaweed|driftwood|stick)\\w+", "regex:rock\\/(?:mossy_)?loose\\/\\w+"]
+	#参与覆雪的方块命名空间。上面的匹配规则只在这些命名空间内生效。
+	#tfc = 群峦本体；tfe = TerraFirmaCraft 内容向下移植模组（TerraFirmaEarth）。
+	#Block namespaces that participate in snow coverage.
+	#命名空间不存在时无副作用。
+	#默认/Default: [tfc, tfe]
+	blockNamespaces = ["tfc", "tfe"]
+
+["TFC Leaves Snow"]
+	#TFC 树叶方块覆雪列表。这些方块会通过 SnowTextureSwapModel 替换贴图。
+	#注意：TFC wood/leaves/* 树树叶已由 Ecliptic Seasons 原生系统处理（flag 1101 双层雪），
+	#不需要在此重复添加。此列表适用于未被 ES 覆盖的树叶类方块。
+	#TFC leaf blocks that get snow via SnowTextureSwapModel.
+	#Note: TFC wood/leaves/* tree leaves are already handled by ES natively
+	#(flag 1101 dual-layer snow) — do not duplicate here.
+	#This list is for leaf-like blocks not covered by ES snow definitions.
+	#树叶覆雪方块列表，使用 ES 原生 flag 1101 双层雪（顶雪 + 内部斑点），
+	#而非 SnowTextureSwapModel。方块在列表中 → Mixin 跳过 → ES 原生处理。
+	#默认匹配 TFC 果树树叶（plum_leaves, cherry_leaves 等）。
+	#支持三种格式：路径前缀、完整 ID、正则表达式。
+	#Leaf blocks using ES native flag 1101 dual-layer snow
+	#(top snow + internal spots) instead of SnowTextureSwapModel.
+	#Blocks in this list → Mixin skips → ES handles natively.
+	#Default: TFC fruit tree leaves. Supports path prefix, full ID, regex.
+	tfcLeavesSnowBlocks = ["regex:plant/.*_leaves"]

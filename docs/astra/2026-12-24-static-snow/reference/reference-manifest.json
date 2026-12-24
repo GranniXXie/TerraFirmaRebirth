@@ -1,0 +1,310 @@
+{
+  "target_recipes": [
+    {
+      "id": "woodencog:welding/red_steel_diving_boots",
+      "expected_entry": "data/woodencog/recipe/welding/red_steel_diving_boots.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/welding/red_steel_diving_boots.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/welding/red_steel_diving_boots.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:milling/quartz",
+      "expected_entry": "data/woodencog/recipe/milling/quartz.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/milling/quartz.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/milling/quartz.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:welding/redsteel_backtank",
+      "expected_entry": "data/woodencog/recipe/welding/redsteel_backtank.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/welding/redsteel_backtank.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/welding/redsteel_backtank.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/stair/sandy_loam_brick_stairs",
+      "expected_entry": "data/woodencog/recipe/cutting/stair/sandy_loam_brick_stairs.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/stair/sandy_loam_brick_stairs.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/stair/sandy_loam_brick_stairs.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/slab/silt_brick_slab",
+      "expected_entry": "data/woodencog/recipe/cutting/slab/silt_brick_slab.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/slab/silt_brick_slab.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/slab/silt_brick_slab.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:welding/red_steel_diving_helmet",
+      "expected_entry": "data/woodencog/recipe/welding/red_steel_diving_helmet.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/welding/red_steel_diving_helmet.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/welding/red_steel_diving_helmet.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/stair/loam_brick_stairs",
+      "expected_entry": "data/woodencog/recipe/cutting/stair/loam_brick_stairs.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/stair/loam_brick_stairs.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/stair/loam_brick_stairs.json"
+        }
+      ]
+    },
+    {
+      "id": "tfc_cloche_compat:cloche/afc_tree_mpingo_blackwood",
+      "expected_entry": "data/tfc_cloche_compat/recipe/cloche/afc_tree_mpingo_blackwood.json",
+      "found": [
+        {
+          "source_jar": "tfc_cloche-1.1.31.jar",
+          "entry": "data/tfc_cloche_compat/recipe/cloche/afc_tree_mpingo_blackwood.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/tfc_cloche_compat/cloche/afc_tree_mpingo_blackwood.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/slab/silty_loam_brick_slab",
+      "expected_entry": "data/woodencog/recipe/cutting/slab/silty_loam_brick_slab.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/slab/silty_loam_brick_slab.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/slab/silty_loam_brick_slab.json"
+        }
+      ]
+    },
+    {
+      "id": "kaleidoscopetfctavern:crafting/shapless/kaleidoscope_tavern_sandwich_board_rose",
+      "expected_entry": "data/kaleidoscopetfctavern/recipe/crafting/shapless/kaleidoscope_tavern_sandwich_board_rose.json",
+      "found": [
+        {
+          "source_jar": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar",
+          "entry": "data/kaleidoscopetfctavern/recipe/crafting/shapless/kaleidoscope_tavern_sandwich_board_rose.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/kaleidoscopetfctavern/crafting/shapless/kaleidoscope_tavern_sandwich_board_rose.json"
+        }
+      ]
+    },
+    {
+      "id": "firmalife:crafting/unjarring_food/raw_honey",
+      "expected_entry": "data/firmalife/recipe/crafting/unjarring_food/raw_honey.json",
+      "found": [
+        {
+          "source_jar": "Firmalife-NeoForge-1.21.1-3.0.16.jar",
+          "entry": "data/firmalife/recipe/crafting/unjarring_food/raw_honey.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/firmalife/crafting/unjarring_food/raw_honey.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/stair/silt_brick_stairs",
+      "expected_entry": "data/woodencog/recipe/cutting/stair/silt_brick_stairs.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/stair/silt_brick_stairs.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/stair/silt_brick_stairs.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/slab/loam_brick_slab",
+      "expected_entry": "data/woodencog/recipe/cutting/slab/loam_brick_slab.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/slab/loam_brick_slab.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/slab/loam_brick_slab.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/stair/silty_loam_brick_stairs",
+      "expected_entry": "data/woodencog/recipe/cutting/stair/silty_loam_brick_stairs.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/stair/silty_loam_brick_stairs.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/stair/silty_loam_brick_stairs.json"
+        }
+      ]
+    },
+    {
+      "id": "woodencog:cutting/slab/sandy_loam_brick_slab",
+      "expected_entry": "data/woodencog/recipe/cutting/slab/sandy_loam_brick_slab.json",
+      "found": [
+        {
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+          "entry": "data/woodencog/recipe/cutting/slab/sandy_loam_brick_slab.json",
+          "saved_as": "docs/astra/2026-12-24-static-snow/reference/original-recipes/woodencog/cutting/slab/sandy_loam_brick_slab.json"
+        }
+      ]
+    }
+  ],
+  "schema_examples": [
+    {
+      "group": "milling",
+      "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "entry": "data/woodencog/recipe/milling/quartz.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/milling/00-quartz.json"
+    },
+    {
+      "group": "welding",
+      "source_jar": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "entry": "data/tfc/recipe/welding/jacks.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/welding/00-jacks.json"
+    },
+    {
+      "group": "welding",
+      "source_jar": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "entry": "data/tfc/recipe/welding/metal/boots/bismuth_bronze.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/welding/01-bismuth_bronze.json"
+    },
+    {
+      "group": "welding",
+      "source_jar": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "entry": "data/tfc/recipe/welding/metal/boots/black_bronze.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/welding/02-black_bronze.json"
+    },
+    {
+      "group": "welding",
+      "source_jar": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "entry": "data/tfc/recipe/welding/metal/boots/black_steel.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/welding/03-black_steel.json"
+    },
+    {
+      "group": "cutting",
+      "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "entry": "data/woodencog/recipe/cutting/axe_head_igneous_extrusive.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cutting/00-axe_head_igneous_extrusive.json"
+    },
+    {
+      "group": "cutting",
+      "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "entry": "data/woodencog/recipe/cutting/axe_head_igneous_intrusive.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cutting/01-axe_head_igneous_intrusive.json"
+    },
+    {
+      "group": "cutting",
+      "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "entry": "data/woodencog/recipe/cutting/axe_head_metamorphic.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cutting/02-axe_head_metamorphic.json"
+    },
+    {
+      "group": "cutting",
+      "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "entry": "data/woodencog/recipe/cutting/axe_head_sedimentary.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cutting/03-axe_head_sedimentary.json"
+    },
+    {
+      "group": "cloche",
+      "source_jar": "tfc_cloche-1.1.31.jar",
+      "entry": "data/tfc_cloche_compat/recipe/cloche/afc_tree_acacia_koa.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cloche/00-afc_tree_acacia_koa.json"
+    },
+    {
+      "group": "cloche",
+      "source_jar": "tfc_cloche-1.1.31.jar",
+      "entry": "data/tfc_cloche_compat/recipe/cloche/afc_tree_araucaria.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cloche/01-afc_tree_araucaria.json"
+    },
+    {
+      "group": "cloche",
+      "source_jar": "tfc_cloche-1.1.31.jar",
+      "entry": "data/tfc_cloche_compat/recipe/cloche/afc_tree_atlas_cedar.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cloche/02-afc_tree_atlas_cedar.json"
+    },
+    {
+      "group": "cloche",
+      "source_jar": "tfc_cloche-1.1.31.jar",
+      "entry": "data/tfc_cloche_compat/recipe/cloche/afc_tree_bald_cypress.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/cloche/03-afc_tree_bald_cypress.json"
+    },
+    {
+      "group": "crafting",
+      "source_jar": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar",
+      "entry": "data/kaleidoscopetfctavern/recipe/crafting/shapless/kaleidoscope_tavern_chalkboard.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/crafting/00-kaleidoscope_tavern_chalkboard.json"
+    },
+    {
+      "group": "crafting",
+      "source_jar": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar",
+      "entry": "data/kaleidoscopetfctavern/recipe/crafting/shapless/kaleidoscope_tavern_grass_sandwich_board.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/crafting/01-kaleidoscope_tavern_grass_sandwich_board.json"
+    },
+    {
+      "group": "crafting",
+      "source_jar": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar",
+      "entry": "data/kaleidoscopetfctavern/recipe/crafting/shapless/kaleidoscope_tavern_sandwich_board_allium.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/crafting/02-kaleidoscope_tavern_sandwich_board_allium.json"
+    },
+    {
+      "group": "crafting",
+      "source_jar": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar",
+      "entry": "data/kaleidoscopetfctavern/recipe/crafting/shapless/kaleidoscope_tavern_sandwich_board_allium_black_orchid.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/schema-examples/crafting/03-kaleidoscope_tavern_sandwich_board_allium_black_orchid.json"
+    }
+  ],
+  "tag_sources": [
+    {
+      "source_jar": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar",
+      "entry": "data/carryon/tags/block/block_blacklist.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/mod-tag-sources/kaleidoscopecookery-1.7.0-neoforge-mc1.21.1/data/carryon/tags/block/block_blacklist.json"
+    },
+    {
+      "source_jar": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar",
+      "entry": "data/kaleidoscope_cookery/tags/item/cookery_mod_items.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/mod-tag-sources/kaleidoscopecookery-1.7.0-neoforge-mc1.21.1/data/kaleidoscope_cookery/tags/item/cookery_mod_items.json"
+    },
+    {
+      "source_jar": "tfcsbu-0.4.1-1.21.1.jar",
+      "entry": "data/carryon/tags/block/block_blacklist.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/mod-tag-sources/tfcsbu-0.4.1-1.21.1/data/carryon/tags/block/block_blacklist.json"
+    },
+    {
+      "source_jar": "tfcsbu-0.4.1-1.21.1.jar",
+      "entry": "data/tfcsbu/tags/item/forge_tools.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/mod-tag-sources/tfcsbu-0.4.1-1.21.1/data/tfcsbu/tags/item/forge_tools.json"
+    },
+    {
+      "source_jar": "tracks_plus-1.0.6b2.jar",
+      "entry": "data/create/tags/block/safe_nbt.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/mod-tag-sources/tracks_plus-1.0.6b2/data/create/tags/block/safe_nbt.json"
+    },
+    {
+      "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "entry": "data/tfc/tags/item/unfired_pottery.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/mod-tag-sources/woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix/data/tfc/tags/item/unfired_pottery.json"
+    },
+    {
+      "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "entry": "data/woodencog/tags/item/unburnable.json",
+      "saved_as": "docs/astra/2026-12-24-static-snow/reference/mod-tag-sources/woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix/data/woodencog/tags/item/unburnable.json"
+    }
+  ]
+}

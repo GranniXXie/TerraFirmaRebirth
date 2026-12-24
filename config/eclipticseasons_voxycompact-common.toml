@@ -1,0 +1,9 @@
+[Compat]
+	#Enables compatibility with Voxy.
+	VoxyCompatibility = true
+	#Automatically updates distant LODs when snow coverage changes.
+	VoxyAutoRefresh = true
+	#Updates seasonal LODs when the solar term changes.
+	VoxyRefreshOnSolarTermChange = true
+	#Rebuilds visible Voxy LOD geometry when seasonal block models may change.
+	VoxyRefreshSeasonalModels = true

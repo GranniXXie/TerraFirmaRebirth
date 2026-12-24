@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "afc"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "afc:wood/sapling/atlas_cedar"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "afc:wood/sapling/atlas_cedar"
+  },
+  "results": [
+    {
+      "output": {
+        "count": 12,
+        "id": "tfc:wood/log/white_cedar"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "count": 4,
+        "id": "tfc:wood/log/white_cedar"
+      }
+    },
+    {
+      "chance": 0.25,
+      "output": {
+        "count": 1,
+        "id": "afc:wood/sapling/atlas_cedar"
+      }
+    }
+  ],
+  "soil": [
+    {
+      "item": "tfc:dirt/entisol"
+    },
+    {
+      "item": "tfc:dirt/aridisol"
+    },
+    {
+      "item": "tfc:dirt/oxisol"
+    },
+    {
+      "item": "tfc:dirt/fluvisol"
+    },
+    {
+      "item": "tfc:dirt/andisol"
+    },
+    {
+      "item": "tfc:dirt/podzol"
+    },
+    {
+      "item": "tfc:dirt/alfisol"
+    },
+    {
+      "item": "tfc:dirt/mollisol"
+    },
+    {
+      "item": "farmersdelight:rich_soil"
+    }
+  ],
+  "time": 192000
+}

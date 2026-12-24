@@ -4,205 +4,11 @@
 # Leave maxY unset to make a band open-ended upward.
 # These defaults are intended for a mostly vanilla-style overworld height range.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Enable extra diagnostic log entries for altitude and shelter transitions.
 debugLogging = false
+
+# When true, Altitude disables only Cold Sweat's built-in elevation modifier while a band matches.
+suppressColdSweatElevation = true
 
 # Controls how temperature changes between altitude bands.
 # NONE=abrupt; LINEAR=across the whole band; BOUNDARY=only near each band edge.
@@ -225,15 +31,15 @@ minY = -64
 maxY = 0
 temperatureModifier = 0.08
 modifierMode = "ADD"
+# Whether wind increases this band's temperature severity when the player is exposed.
+enableWindExposure = false
+# Wind severity at full exposure, from 0.0 (none) to 1.0 (strong).
+windStrength = 0.0
 priority = 10
 # Use plain text:
 # Use a translation key instead:
 actionbarMessage = ""
 actionbarDisplayTicks = 100
-protectionTag = ""
-requiredPieces = 0
-protectionReductionPerPiece = 0.0
-fullProtectionPieces = 4
 enableShelterCheck = false
 shelterCheckRadius = 4
 shelterReduction = 0.0
@@ -247,15 +53,15 @@ minY = 1
 maxY = 63
 temperatureModifier = 0.03
 modifierMode = "ADD"
+# Whether wind increases this band's temperature severity when the player is exposed.
+enableWindExposure = false
+# Wind severity at full exposure, from 0.0 (none) to 1.0 (strong).
+windStrength = 0.0
 priority = 5
 # Use plain text:
 # Use a translation key instead:
 actionbarMessage = ""
 actionbarDisplayTicks = 100
-protectionTag = ""
-requiredPieces = 0
-protectionReductionPerPiece = 0.0
-fullProtectionPieces = 4
 enableShelterCheck = false
 shelterCheckRadius = 4
 shelterReduction = 0.0
@@ -269,15 +75,15 @@ minY = 64
 maxY = 191
 temperatureModifier = 0.0
 modifierMode = "ADD"
+# Whether wind increases this band's temperature severity when the player is exposed.
+enableWindExposure = false
+# Wind severity at full exposure, from 0.0 (none) to 1.0 (strong).
+windStrength = 0.0
 priority = 0
 # Use plain text:
 # Use a translation key instead:
 actionbarMessage = ""
 actionbarDisplayTicks = 100
-protectionTag = ""
-requiredPieces = 0
-protectionReductionPerPiece = 0.0
-fullProtectionPieces = 4
 enableShelterCheck = false
 shelterCheckRadius = 4
 shelterReduction = 0.0
@@ -291,15 +97,15 @@ minY = 192
 maxY = 255
 temperatureModifier = -0.08
 modifierMode = "ADD"
+# Whether wind increases this band's temperature severity when the player is exposed.
+enableWindExposure = false
+# Wind severity at full exposure, from 0.0 (none) to 1.0 (strong).
+windStrength = 0.0
 priority = 15
 # Use plain text:
 # Use a translation key instead:
 actionbarMessage = ""
 actionbarDisplayTicks = 100
-protectionTag = ""
-requiredPieces = 0
-protectionReductionPerPiece = 0.0
-fullProtectionPieces = 4
 enableShelterCheck = true
 shelterCheckRadius = 4
 shelterReduction = 0.35
@@ -313,6 +119,10 @@ minY = 256
 maxY = 320
 temperatureModifier = -0.20
 modifierMode = "ADD"
+# Whether wind increases this band's temperature severity when the player is exposed.
+enableWindExposure = false
+# Wind severity at full exposure, from 0.0 (none) to 1.0 (strong).
+windStrength = 0.0
 priority = 20
 # Use plain text:
 # actionbarMessage = "Altitude chill"
@@ -320,10 +130,6 @@ priority = 20
 # actionbarMessage = "coldsweat_altitude.band.low_sky.actionbar"
 actionbarMessage = "Altitude chill"
 actionbarDisplayTicks = 100
-protectionTag = ""
-requiredPieces = 0
-protectionReductionPerPiece = 0.0
-fullProtectionPieces = 4
 enableShelterCheck = true
 shelterCheckRadius = 4
 shelterReduction = 0.50
@@ -337,6 +143,10 @@ minY = 321
 maxY = 4096
 temperatureModifier = -0.45
 modifierMode = "ADD"
+# Whether wind increases this band's temperature severity when the player is exposed.
+enableWindExposure = false
+# Wind severity at full exposure, from 0.0 (none) to 1.0 (strong).
+windStrength = 0.0
 priority = 30
 # Use plain text:
 # actionbarMessage = "Extreme altitude exposure"
@@ -344,10 +154,6 @@ priority = 30
 # actionbarMessage = "coldsweat_altitude.band.extreme_sky.actionbar"
 actionbarMessage = "Extreme altitude exposure"
 actionbarDisplayTicks = 100
-protectionTag = ""
-requiredPieces = 0
-protectionReductionPerPiece = 0.0
-fullProtectionPieces = 4
 enableShelterCheck = true
 shelterCheckRadius = 4
 shelterReduction = 0.75
