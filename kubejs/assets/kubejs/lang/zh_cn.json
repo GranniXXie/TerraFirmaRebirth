@@ -16,6 +16,7 @@
   "slurry.kubejs.clean_chromium": "纯净铬浆液",
   "slurry.kubejs.dirty_chromium": "污浊铬浆液",
   "infuse_type.kubejs.black_steel": "黑钢",
+  "tooltip.kubejs.goat_fur": "在工作台用 8 张毛皮合成毛皮大衣",
   "tooltip.kubejs.unknown_ingot.0": "来历：把带「劣等」标记的锭投入合金窑（工业合金产线）的惩罚产物",
   "tooltip.kubejs.unknown_ingot.1": "这批金属已经报废，只能回炉当 20mB 杂金属处理",
   "item.kubejs.unfinished_collector_upgrade": "未完成的收集器升级",

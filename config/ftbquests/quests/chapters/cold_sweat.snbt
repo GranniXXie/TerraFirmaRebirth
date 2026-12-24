@@ -264,7 +264,7 @@
 			}]
 			tasks: [{
 				id: "4DD1A00DBDF57F87"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:furs/goat) item(cold_sweat:goat_fur))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:furs/goat) item(cold_sweat:goat_fur) item(tfc:wool_cloth))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -343,7 +343,7 @@
 			}]
 			tasks: [{
 				id: "6AA62F26098A9C60"
-				item: { count: 1, id: "cold_sweat:goat_fur_chestplate" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(cold_sweat:goat_fur_chestplate) item(tfc_coldsweat:wool_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 3.0d

@@ -408,7 +408,7 @@
 				}
 				{
 					id: "4C40F7FE7CDD6B06"
-					item: { count: 1, id: "minecraft:glass" }
+					item: { components: { "ftbfiltersystem:filter": "item_tag(c:glass_blocks/cheap)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{

@@ -308,9 +308,8 @@
 		"{image:kubejs:textures/quests/kaolin.png width:119 height:57 align:center}"
 	]
 	quest.0881C669347BC338.title: "Kaolin!"
-	quest.08C79C6017BF4193.quest_desc: [
-		"The Cold Sweat–TFC compat mod gives most medium and large animals furs with different insulation properties, all craftable into clothing."
-	]
+	quest.08C79C6017BF4193.quest_desc: ["After making your top, collect one more Goat Fur or Wool Cloth. Raw hides don’t count. Spin wool into yarn with a spindle, then weave 16 Wool Yarn into one Wool Cloth on a loom."]
+	quest.08C79C6017BF4193.title: "Insulation Materials"
 	quest.08E78907ED01EFB3.quest_desc: [
 		"Grapes must be grown on a special trellis: place two two-block-high grape posts one block apart (the protruding parts facing each other)."
 		""
@@ -1208,11 +1207,14 @@
 	]
 	quest.27AD50F2899C636A.title: "Fluid Transport"
 	quest.27E7D972AE5F15B2.quest_desc: [
+		"Collect one clear or stained glass block of any color. Pour Hematitic Glass Batch made from yellow sand into the basin for orange glass. That counts; panes don’t."
+		""
 		"Heat a blowpipe holding glass to at least faint red, then hold right-click on the bottom of a casting basin before it cools — glass fills the whole basin. Once cooled, harvest it with a gem saw. Craft the blowpipe with certain powders beforehand for stained glass. Glass panes are poured in the center of a casting table."
 		""
 		"Blowing glass items is more complex than blocks and panes; there are too many kinds to list here — check the book and JEI as needed."
 	]
 	quest.27E7D972AE5F15B2.quest_subtitle: "Crystal clear"
+	quest.27E7D972AE5F15B2.title: "Casting Glass Blocks"
 	quest.2828BD31C3610C8A.quest_desc: [
 		"Powered mechanical crafters perform automatic shaped crafting."
 		""
@@ -1712,6 +1714,8 @@
 	quest.35EB4D21853E71CD.quest_subtitle: "The stone from the stars"
 	quest.35EB4D21853E71CD.title: "Levitating Stone"
 	quest.35EDA0570B25B5B7.quest_desc: [
+		"For the glass task, collect one clear or stained glass block (orange counts), not a pane. Collect a greenhouse block and a planter separately."
+		""
 		"Greenhouse blocks come in four materials — treated wood, copper, iron, stainless steel — all valid for greenhouse walls. They no longer have tiers or crop restrictions; a greenhouse is judged on three things only: whether the space is enclosed, the ratio of glass in the roof, and the walls' insulation."
 		""
 		"Building is simple: enclose a space (floor is your choice), and let more than half the roof be sky-visible glass. The system scans automatically every 5 seconds — no extra devices needed."
@@ -1913,11 +1917,7 @@
 		"Animals age each time they're milked, sheared, bred or lay eggs. A fully aged animal produces nothing."
 	]
 	quest.3C11714A5B52041C.title: "Animal Production"
-	quest.3C199CD2E93E3A39.quest_desc: [
-		"The sewing table adds cloth to armor for insulation. By default: helmets +4 warmth, chestplates +6, leggings +5, boots +4."
-		""
-		"Usable cloths are the five mentioned before; you can also sew a full leather set onto armor."
-	]
+	quest.3C199CD2E93E3A39.quest_desc: ["Now craft the Cold Sweat Sewing Table to insulate armor. Place two pieces of high-quality cloth (such as Wool Cloth) above two planks in the crafting grid. This is not the TFC wooden sewing table."]
 	quest.3C2EB8929EB21826.quest_desc: [
 		"The greatest geologist of the TerraFirma world."
 	]
@@ -2376,7 +2376,7 @@
 		""
 		"First, prepare a blowpipe. Ceramic or brass, your choice."
 		""
-		"Second, mix four blocks of the same sand with either saltpeter powder (ground saltpeter) or soda ash (heated dried kelp), plus lime (heated flux), to make glass batch."
+		"Combine one block of sand with lime and either saltpeter or soda ash to make 4 glass batches. The sand sets the base color. Yellow sand makes Hematitic Glass Batch."
 		""
 		"Crafting glass batch with a blowpipe gives a glass-filled blowpipe. Heat it until pale red to start blowing — but never heat it to white-hot, or the glass inside will vanish."
 	]
@@ -3843,11 +3843,12 @@
 	]
 	quest.7781AB49727EB18C.title: "Natural Rock"
 	quest.77D3DFE790706C4E.quest_desc: [
-		"Goat hide can be sewn into goat-hide gear at the sewing table — your first insulation set."
-		""
-		"Once you have leather, switch to leather gear."
+		"Craft either of these warm tops at a crafting table. You don’t need a sewing table."
+		"Goat Fur Parka: arrange 8 Goat Fur in the chestplate pattern."
+		"Wool Shirt: put string in all four corners, leave the top center empty and fill the other four slots with Wool Cloth."
 	]
 	quest.77D3DFE790706C4E.quest_subtitle: "Clip-clop, caw-caw"
+	quest.77D3DFE790706C4E.title: "Warm Clothing"
 	quest.7824ECE738C254DA.quest_desc: [
 		"Roof frames are made from lumber and sticks, and come in slab and stair shapes too."
 	]
@@ -4527,13 +4528,14 @@
 	task.4BAAAC8FF459A3B6.title: "Stone Javelin"
 	task.4BCC611A0A18E650.title: "Please read the following, then click Confirm"
 	task.4BD23ADC1D39B4B5.title: "Please read the following, then click Confirm"
+	task.4C40F7FE7CDD6B06.title: "Clear or stained glass block"
 	task.4C8402313AE0DC04.title: "Any Barrel"
 	task.4C84B19B236A0C05.title: "Any Drawer"
 	task.4D34B4D79C698207.title: "Please read the following, then click Confirm"
 	task.4D43A0432C16E173.title: "Any Unfired Mold"
 	task.4D84B4FACA74BD05.title: "Please read the following, then click Confirm"
 	task.4DCB7051DDE414DE.title: "Please read the following, then click Confirm"
-	task.4DD1A00DBDF57F87.title: "Animal Hide"
+	task.4DD1A00DBDF57F87.title: "Goat Fur or Wool Cloth"
 	task.4DD2778AD5D36CBC.title: "Please read the following, then click Confirm"
 	task.4E4DDE3E32896783.title: "Any Blowpipe"
 	task.5002A5B72A05D921.title: "Please read the following, then click Confirm"
@@ -4601,6 +4603,7 @@
 	task.69D8B9DBE3724505.title: "Any Scythe"
 	task.6A2E4C1F0B9D3E71.title: "Any Planter"
 	task.6A8B851E088706C9.title: "Loose TFC Rock (Mossy OK)"
+	task.6AA62F26098A9C60.title: "Goat Fur Parka or Wool Shirt"
 	task.6AE1200E2E3764EE.title: "Any Log"
 	task.6C1783FD7340862E.title: "Edit Mode"
 	task.6C9DD46DFC2AB990.title: "Please read the following, then click Confirm"
@@ -4624,6 +4627,7 @@
 	task.71D2789398E4573E.title: "Please read the following, then click Confirm"
 	task.71EDB0AF65F8206F.title: "Please read the following, then click Confirm"
 	task.71F6F78F9A8074AB.title: "Please read the following, then click Confirm"
+	task.720418CA908F5AE9.title: "Clear or stained glass block"
 	task.72C7DB585FD4E5C9.title: "Please read the following, then click Confirm"
 	task.731CD690BCF11DBB.title: "Any Grain"
 	task.734570B3185BA11A.title: "Any Planks"

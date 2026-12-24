@@ -16,6 +16,7 @@
   "slurry.kubejs.clean_chromium": "Clean Chromium Slurry",
   "slurry.kubejs.dirty_chromium": "Dirty Chromium Slurry",
   "infuse_type.kubejs.black_steel": "Black Steel",
+  "tooltip.kubejs.goat_fur": "Craft a Goat Fur Parka with 8 Goat Fur at a crafting table",
   "tooltip.kubejs.unknown_ingot.0": "Origin: the penalty product of feeding inferior-grade ingots into an industrial alloy smelter",
   "tooltip.kubejs.unknown_ingot.1": "This batch is ruined — only good for 20 mB of scrap melt",
   "item.kubejs.unfinished_collector_upgrade": "Unfinished Collector Upgrade",

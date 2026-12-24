@@ -12,7 +12,7 @@ ItemEvents.modifyTooltips(event =>{
         Text.of("5%：黄麻种子，卷心菜种子，洋葱种子，大蒜种子，水稻种子，橄榄树，红苹果树，工业大麻种子，蔓越莓灌木，棉花种子 / 5%: jute, cabbage, onion, garlic, rice seeds; olive & red apple trees; hemp seeds; cranberry bush; cotton seeds")
     ])
 
-    event.add("cold_sweat:goat_fur", Text.gray("通过击杀山羊获得 / Obtained by hunting goats"))
+    event.add("cold_sweat:goat_fur", Text.gray(Text.translate("tooltip.kubejs.goat_fur")))
 
     // 劣等合金惩罚机制的产物说明：合金窑里那些"XX→未知锭"的配方只在投入劣等锭时触发，JEI 看不出组件条件
     event.add("tfc:metal/ingot/unknown", [

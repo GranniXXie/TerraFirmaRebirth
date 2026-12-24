@@ -409,7 +409,7 @@
 			}]
 			tasks: [{
 				id: "720418CA908F5AE9"
-				item: { count: 1, id: "minecraft:glass" }
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:glass_blocks/cheap)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 7.0d
