@@ -176,11 +176,19 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'create:fill_minecraft_bucket_with_minecraft_water' })
     event.remove({ id: 'create:empty_minecraft_bucket_of_minecraft_water' })
 
+    // 注液配方优先于容器能力。只匹配默认空桶，不能把已装的果汁、水或油覆盖掉。
+    const emptyWoodenBucket = {
+        type: 'neoforge:components',
+        items: 'tfc:wooden_bucket',
+        strict: true,
+        components: {}
+    }
+
     // 注液：空木桶 + 1000mB 水 → 装满水的木桶
     event.custom({
         type: 'create:filling',
         ingredients: [
-            { item: 'tfc:wooden_bucket' },
+            emptyWoodenBucket,
             { type: 'neoforge:tag', amount: 1000, tag: 'minecraft:water' }
         ],
         results: [{
@@ -196,7 +204,7 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'create:filling',
         ingredients: [
-            { item: 'tfc:wooden_bucket' },
+            emptyWoodenBucket,
             { type: 'neoforge:tag', amount: 1000, tag: 'minecraft:lava' }
         ],
         results: [{ id: 'tfc:wooden_bucket' }]
@@ -208,7 +216,7 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'create:filling',
         ingredients: [
-            { item: 'tfc:wooden_bucket' },
+            emptyWoodenBucket,
             { type: 'neoforge:single', amount: 1000, fluid: 'electroenergetics:transformer_oil' }
         ],
         results: [{
@@ -233,7 +241,7 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'create:filling',
         ingredients: [
-            { item: 'tfc:wooden_bucket' },
+            emptyWoodenBucket,
             { type: 'neoforge:single', amount: 1000, fluid: 'electroenergetics:plant_oil' }
         ],
         results: [{
