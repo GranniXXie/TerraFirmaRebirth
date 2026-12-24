@@ -1,0 +1,7 @@
+{
+  "values": {
+    "tfc:ore/bituminous_coal": {
+      "burn_time": 1600
+    }
+  }
+}
