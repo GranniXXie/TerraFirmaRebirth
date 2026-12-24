@@ -2470,15 +2470,24 @@
       "priority_section": "优先核对",
       "title": "**跨世界边界后传进石头并窒息。** 玩家已经航行约一万格，称死亡点在石头里。维护者说明预期应携船传到对侧，提到 X≈39,900–40,000，随后称下次更新已修。服务器名称、坐标和修复构建号未在这段对话中确认。[报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545709155363459134) · [修复回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545721388252397660)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "593c567d529ef88420707e2e002537670e67bd95"
       ],
-      "resolution_or_next_step": "独立问题：同维越界与跨维回程分查，维护回复不是当前服修复证明。"
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d01",
+        "../../../config/worldborder.json5",
+        "../../../config/tfc_eratosthenes-common.toml",
+        "../../../config/tfc_real_world/common.toml",
+        "../../../kubejs/server_scripts/event/worldborder.js",
+        "../../../kubejs/server_scripts/event/eratosthenes_portal_clamp.js"
+      ],
+      "resolution_or_next_step": "独立问题：修的是跨维回程 API、重入与高地落点，不是同维绕行。Eratosthenes 4.0.1 携船跨经线保留 Y，未见净空检查；旧回复不可作结案。按实际投影/边界测四边、陆水和乘客，另测超限跨维。"
     },
     {
       "id": "D02",
@@ -2486,15 +2495,22 @@
       "priority_section": "优先核对",
       "title": "**马离开一段时间后丢拴绳和骑乘装备。** 同一玩家称发生三次，“horse chairs”的实际物品 ID 待确认。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1545919414107644076)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "evidence_insufficient",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_repo_change_possible",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d02",
+        "../../../config/tfc-server.toml",
+        "../../../config/astikorcartsredux-common.toml",
+        "../../../config/tfcastikorcarts-common.toml",
+        "../../../config/towed-server.toml",
+        "../../../kubejs/server_scripts/cleaner_360.js"
       ],
-      "resolution_or_next_step": "独立问题：先补马、拴绳和装备 ID，区分区块卸载与掉落实体清理。"
+      "resolution_or_next_step": "独立问题：缺马、绳及 horse chairs 的物品 ID；原版鞍恢复、绳结恢复和牵引绳分查。固定实体，比较等候、卸载、重登和重启前后的存档字段、GUI、掉落实体与清理时刻，不猜责任模组。"
     },
     {
       "id": "D03",
