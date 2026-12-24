@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 160,
+  "count": 161,
   "items": [
     {
       "id": "F121",
@@ -3122,6 +3122,33 @@
         "tools/check-not-rotten.py"
       ],
       "resolution_or_next_step": "已修复 helper、10 份同 ID 数据及两附属配方的全表展开路径；隔离 JVM 验证非腐败判定与展示缓存。未实测整包内存；按报告做对照、重连／换维和 reload，比较 GC 后堆与旧世界、配方的强引用链。"
+    },
+    {
+      "id": "F132",
+      "source": "玩家最新反馈（1.0.0 客户端 sparkc：https://spark.lucko.me/Z5kGP8SMpI，末尾大写 I）",
+      "priority_section": "P1 客户端性能（新增专项）",
+      "title": "1.0.0 跑进机械动力机器密集区严重掉帧卡顿（sparkc Z5kGP8SMpI；抽屉渲染距离优化）",
+      "codex_evidence_status": "",
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F026",
+        "F027",
+        "F122",
+        "D08"
+      ],
+      "code_status": "committed_partial_fix",
+      "runtime_status": "not_tested",
+      "commit_shas": [
+        "f528cf97ad2c9ce8df35f03a342b5c0121162152",
+        "db21e47c6fd113bb81ed42aa9d47125fe29af2a2"
+      ],
+      "evidence_links": [
+        "context/spark-1_0-create-fps/README.md",
+        "context/spark-1_0-create-fps/spark-evidence.json",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-CREATE-FPS-SPARK.md"
+      ],
+      "resolution_or_next_step": "1.0 Render 线程抽屉渲染覆盖 11.47%；两版核键，1.1 仓库客户端 DRAWER_RENDER_RANGE 16→10，静态通过，未同步或实测。存量玩家本机单改该键。按报告在各版本同档同视角做 A/B，回传 sparkc 链接、帧时间及近景/移动结构显隐；与背包、长期分配及联机 TPS 问题分测。"
     }
   ]
 }
