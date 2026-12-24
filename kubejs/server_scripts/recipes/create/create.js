@@ -518,7 +518,7 @@ ServerEvents.recipes(event => {
     ], {
         a:"create:brass_casing",
         b:"afc:rubber_bar",
-        c:"create:iron_sheet"
+        c:"#kubejs:tfcr/industrial_plates/iron"
     }).id('create:crafting/kinetics/elevator_pulley')
 
     event.shaped("create:hose_pulley", [
@@ -528,7 +528,7 @@ ServerEvents.recipes(event => {
     ], {
         a:"create:copper_casing",
         b:"afc:rubber_bar",
-        c:"create:copper_sheet"
+        c:"#kubejs:tfcr/industrial_plates/copper"
     }).id('create:crafting/kinetics/hose_pulley')
 
     pressing("create:belt_connector", "afc:rubber_bar")

@@ -27,7 +27,7 @@ ServerEvents.recipes(event => {
         'QLQ'
     ],
     {
-        L: 'create:iron_sheet',
+        L: '#kubejs:tfcr/industrial_plates/iron',
         Q: "#c:chests/wooden",
     }).id('kubejs:chest')
     
@@ -37,7 +37,7 @@ ServerEvents.recipes(event => {
         'QLQ'
     ],
     {
-        L: 'create:iron_sheet',
+        L: '#kubejs:tfcr/industrial_plates/iron',
         Q: "#c:chests/wooden",
     }).id('kubejs:barrel')
 
