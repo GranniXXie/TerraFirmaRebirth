@@ -52,25 +52,25 @@
 	#默认/Default: 8192
 	# Default: 8192
 	# Range: 128 ~ 16384
-	dhTempPrefetchRadius = 8192
+	dhTempPrefetchRadius = 2048
 	#[DH/voxy] 客户端每 tick 发送的区域点请求上限。
 	#[DH/voxy] Max region-point requests sent per tick (client).
 	#默认/Default: 512
 	# Default: 512
 	# Range: 1 ~ 2048
-	dhTempRequestsPerTick = 512
+	dhTempRequestsPerTick = 128
 	#[DH/voxy] 服务端区域气候点计算线程数（异步）。
 	#[DH/voxy] Server worker threads for region climate point computation (async).
 	#默认/Default: 24
 	# Default: 24
 	# Range: 1 ~ 64
-	dhTempServerThreads = 24
+	dhTempServerThreads = 4
 	#[DH/voxy] 每 tick 提交给服务端计算线程池的区域点上限。
 	#[DH/voxy] Per-tick submit budget to the server computation pool.
 	#默认/Default: 1024
 	# Default: 1024
 	# Range: 1 ~ 4096
-	dhTempServerSubmitPerTick = 1024
+	dhTempServerSubmitPerTick = 256
 
 ["Physical Snow"]
 	#是否允许 TFC 放置原版物理雪层（雪堆 / 雪块 / 冰 / 冰柱）。

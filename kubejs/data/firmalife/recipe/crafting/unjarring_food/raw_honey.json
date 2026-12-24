@@ -20,9 +20,7 @@
     }
   },
   "result": {
-    "stack": {
-      "count": 8,
-      "id": "firmalife:food/raw_honey"
-    }
+    "count": 8,
+    "id": "firmalife:food/raw_honey"
   }
 }

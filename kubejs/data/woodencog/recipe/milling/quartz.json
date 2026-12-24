@@ -1,0 +1,16 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "tfc:rock/raw/quartzite"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "chance": 0.05,
+      "id": "minecraft:quartz"
+    }
+  ],
+  "processing_time": 50
+}

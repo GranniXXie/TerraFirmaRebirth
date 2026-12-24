@@ -18,9 +18,9 @@
 
 [GUI]
 	#Show tooltips for ideal seasons and humidity levels on crop items.
-	AgriculturalInformation = true
+	AgriculturalInformation = false
 	#Show additional information regarding item usage or origins.
-	ItemInformation = true
+	ItemInformation = false
 	#Whether to enable a simplified HUD overlay that displays the current season and solar term on the screen.
 	SimpleSeasonHud = false
 	#Display the standard Gregorian year instead of the solar calendar year.
@@ -62,13 +62,13 @@
 	#[Sodium/Embeddium] Culling extra fake snow layer for necessary.
 	ExtraSnowLayerCulling = true
 	#Apply seasonal color shifts to grass and leaf textures.
-	SeasonalGrassColorChange = true
+	SeasonalGrassColorChange = false
 	#Extend seasonal color shifts to birch, spruce, and mangrove leaves.
-	SeasonalColorChangeExtend = true
+	SeasonalColorChangeExtend = false
 	#Visual detail: Adds a brownish, withered foliage effect under trees during Autumn.
 	FoliageUnderTree = false
 	#Calculate seasonal color shifts based on exact solar term progress for smoother transitions.
-	SmootherSeasonalGrassColorChange = true
+	SmootherSeasonalGrassColorChange = false
 	#Custom seasonal colors for single-tint blocks only.
 	#Format: "block_id@color1,color2,...,colorN,placeholder_color,base_color"
 	#The number of colors (N) must be a factor of 24 (e.g., 4, 12, or 24).
@@ -77,23 +77,23 @@
 	#The 'placeholder_color' maps to index 24; 'base_color' is the final reference hex.
 	SeasonalColorOverrides = ["minecraft:spruce_leaves@#96C24E|0.024,#96C24E|0.096,#96C24E|0.18,#96C24E|0.21600002,#96C24E|0.14400001,#96C24E|0.120000005,#5BAE23|0.120000005,#5BAE23|0.072000004,#000000|0.0,#5BAE23|0.120000005,#5BAE23|0.060000002,#000000|0.0,#BEC936|0.060000002,#BEC936|0.120000005,#BEC936|0.14400001,#BEC936|0.18,#BEC936|0.21600002,#BEC936|0.14400001,#253D24|0.21600002,#253D24|0.24000001,#253D24|0.3,#253D24|0.18,#253D24|0.096,#253D24|0.060000002,#000000|0.0,#619961"]
 	#Visual detail: Occasionally adds small, decorative flowers to grass blocks in Spring.
-	FlowerOnGrass = true
+	FlowerOnGrass = false
 
 [Sound]
 	#Enable ambient environmental sounds (birds, wind, etc.) based on the season.
-	NaturalSound = true
+	NaturalSound = false
 
 [Particle]
 	#Enable seasonal particles like butterflies, fireflies, and falling leaves.
-	SeasonalParticles = true
+	SeasonalParticles = false
 	#Spawns butterflies over flowers during Spring.
-	Butterfly = true
+	Butterfly = false
 	#Density between butterfly spawns. Higher values result in fewer butterflies.
 	# Default: 10
 	# Range: 1 ~ 10000
 	ButterflySpawnDelay = 10
 	#Leaf blocks will drop falling leaf particles, peaking in frequency during Autumn.
-	FallenLeaves = true
+	FallenLeaves = false
 	#Density between leaf particles. Higher values result in fewer leaves falling.
 	# Default: 10
 	# Range: 1 ~ 10000
@@ -101,19 +101,19 @@
 	#Fallen leaves on the ground will gradually shrink instead of disappearing instantly.
 	FallenLeavesGroundFade = true
 	#Spawns fireflies near flowers during Summer evenings.
-	Firefly = true
+	Firefly = false
 	#Density between firefly spawns. Higher values result in fewer fireflies.
 	# Default: 10
 	# Range: 1 ~ 10000
 	FireflySpawnDelay = 10
 	#Visual effect: Displays wild geese flying south during autumnal transitions.
-	WildGoose = true
+	WildGoose = false
 	#Density between wild goose sightings. Higher values result in fewer sightings.
 	# Default: 10
 	# Range: 1 ~ 10000
 	WildGooseSpawnDelay = 10
 	#Emits soft ambient particles when the Season Core or Greenhouse is active.
-	GreenHouseParticles = true
+	GreenHouseParticles = false
 	#Density of particles emitted by the Greenhouse effect.
 	# Default: 30
 	# Range: 0 ~ 160
