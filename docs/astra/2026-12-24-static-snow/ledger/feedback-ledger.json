@@ -3169,16 +3169,19 @@
       ],
       "code_status": "committed_partial_fix",
       "runtime_status": "not_tested",
-      "commit_shas": [],
+      "commit_shas": [
+        "cea3884da7b9ae6512ee7bb932c106802db790bc"
+      ],
       "evidence_links": [
         "context/environment/CURRENT-ENVIRONMENT.json",
         "context/pack-harness-and-new-mods/PRE-RESEARCH-KIMI.md",
         "context/pack-harness-and-new-mods/CODEX-1.1.0-new-mods.md",
         "context/pack-harness-and-new-mods/CODEX-1.1.0-optional-installed.md",
         "tools/check-pack-harness.py",
-        "RESULT-PACK-MODS-HARNESS.md"
+        "RESULT-PACK-MODS-HARNESS.md",
+        "https://github.com/GranniXXie/tfcr-fixes/commit/ff9075b3878a848c2fbedfe868aab520ebb38ff3"
       ],
-      "resolution_or_next_step": "A 层已迁移任务、清理旧车辆、限制畜队并完成四语引导。发布须等 B 的熟悉度/马主校验和 EMI 清理；C 复核柴油与可选模组。尚未改实例或实机验收，按报告备份后双端同步并回填。"
+      "resolution_or_next_step": "A 已迁移旧车任务、配置、标签、配方和四语。B 另仓 tfcr-fixes 1.7.13（ff9075b3878a848c2fbedfe868aab520ebb38ff3）已编译，含熟悉度/马主校验、EMI 清理和客户端空闲深度拷贝条件；口渴 HUD 仅评估。未同步实例、未验启动与实机。检查点停止，C 未开修：优先复核柴油 P0 植物油、炼厂倍率和三路供油，再按报告逐项核 1.1 可选模组、前置与四语；自动标点、油藏、邮包和定位权限待拍板。"
     }
   ]
 }
