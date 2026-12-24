@@ -101,7 +101,7 @@
 			tasks: [
 				{
 					id: "5D2E03F3790B1001"
-					item: { components: { "ftbfiltersystem:filter": "or(item(rnr:brick_road) item(rnr:brick_road_slab) item(rnr:brick_road_stairs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(rnr:sett_road_items) item(rnr:brick_road) item(rnr:brick_road_slab) item(rnr:brick_road_stairs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{

@@ -1789,7 +1789,12 @@
 	quest.425D15D6FDA4B24F.quest_desc: ["当产奶动物的好感度足够时即可挤奶，你可以用陶罐或水罐饮用奶，饮用奶可以增加乳制品营养值。"]
 	quest.425D15D6FDA4B24F.quest_subtitle: "牛也没说它有意见"
 	quest.425D15D6FDA4B24F.title: "牛口夺奶"
-	quest.426E11D4D6257FD2.quest_desc: ["石头路分为三种，每种都可以使步行速度加快35%，这三种路的填充料分别为石子、石砖和石板，三种不同的道路除了材质不同外完全相同。"]
+	quest.426E11D4D6257FD2.quest_desc: [
+		"三种铺路材料各收集一件：群峦石砖（单件，不是砖块）、RnR 铺路石板（非砂岩，不是台阶）和群峦石子（覆苔也行）。"
+		"红砖路的整块、台阶或楼梯也能代替石砖，不必专门铺红砖路。"
+		"EMI 里找不到成路？查材料的配方就好。比如在工作台上用凿子配一颗安山岩石子制砖，或配两块天然安山岩制成 16 块铺路石板。"
+		"手持任一种材料右键路基，即可铺出对应的石头路。三种石头路都能让步行速度提高 35%。"
+	]
 	quest.426E11D4D6257FD2.quest_subtitle: "脚感不错"
 	quest.426E11D4D6257FD2.title: "石头路"
 	quest.4302389524B381E8.quest_desc: [
@@ -4100,7 +4105,7 @@
 	task.22EF4996E4045BCD.title: "请在阅读以下内容后点击确认"
 	task.22F3F903C7DD57B6.title: "请在阅读以下内容后点击确认"
 	task.22F5B31C88E3E0E1.title: "请在阅读以下内容后点击确认"
-	task.231920BF7ED9DCE8.title: "任意石板"
+	task.231920BF7ED9DCE8.title: "RnR 铺路石板（非砂岩）"
 	task.23569FADD223F795.title: "请在阅读以下内容后点击确认"
 	task.2451ED66D66FF0B9.title: "请在阅读以下内容后点击确认"
 	task.24AA2FBD8284EEDE.title: "请在阅读以下内容后点击确认"
@@ -4240,7 +4245,7 @@
 	task.5B84E3ACBC5E51C7.title: "原生金"
 	task.5BE584CCF82EABF5.title: "任意织机"
 	task.5D292CBA277F49C6.title: "锻造指南：基础"
-	task.5D2E03F3790B1001.title: "任意石砖"
+	task.5D2E03F3790B1001.title: "群峦石砖（单件）或红砖路"
 	task.5D3E45472F031B99.title: "任意洗矿槽"
 	task.5DB6B6297663947C.title: "任意踩踏盆"
 	task.5E7C50E161269BF7.title: "请在阅读以下内容后点击确认"
@@ -4276,7 +4281,7 @@
 	task.6988C582398EFD59.title: "请在阅读以下内容后点击确认"
 	task.69D8B9DBE3724505.title: "任意镰刀"
 	task.6A2E4C1F0B9D3E71.title: "任意种植盆"
-	task.6A8B851E088706C9.title: "任意石子"
+	task.6A8B851E088706C9.title: "群峦石子（含覆苔）"
 	task.6AE1200E2E3764EE.title: "任意原木"
 	task.6C1783FD7340862E.title: "编辑模式"
 	task.6C9DD46DFC2AB990.title: "请在阅读以下内容后点击确认"
