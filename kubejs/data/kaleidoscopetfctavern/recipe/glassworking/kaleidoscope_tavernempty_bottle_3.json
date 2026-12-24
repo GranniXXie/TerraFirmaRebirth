@@ -1,0 +1,16 @@
+{
+  "type": "tfc:glassworking",
+  "operations": [
+    "tfc:blow",
+    "tfc:pinch",
+    "tfc:blow",
+    "tfc:saw"
+  ],
+  "batch": {
+    "item": "tfc:silica_glass_batch"
+  },
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_tavern:empty_bottle"
+  }
+}
