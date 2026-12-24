@@ -3211,7 +3211,7 @@
       "source": "用户点名 PACK-HARNESS-MODS",
       "priority_section": "P0 1.1 载具迁移与新增模组整合",
       "title": "Animal Harness 正式入包、旧马车退役与 1.1 新模组适配",
-      "codex_evidence_status": "A/B、C1、C2 已核对脚本、精确 JAR 和相关字节码；C3 已留存 17 模组源数据与条件审计，配方收口和小模组翻译未完成；非实机验收",
+      "codex_evidence_status": "A/B、C1、C2 和 C3 配方已核对脚本和精确 JAR；C3 8 模组 58 条静态适配已提交，六模组双语补译未写入。仅 Ballast 加载有 Kimi 沙盒旁证，整包未验收。",
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F132",
@@ -3237,7 +3237,8 @@
         "d5d032ea36b2004cd521e5136f8f8d336ef7bd78",
         "9806c9ce51b223fa6ad8bada2c805ec8ca5df76b",
         "2fe763fadf2a730c56b3ae705201d8822af3055f",
-        "2c0329afe0f57f0370b97f492395acc40876632c"
+        "2c0329afe0f57f0370b97f492395acc40876632c",
+        "4168f4b8f1cb4cdfd7e5d1c59cc2a9a7af8620ca"
       ],
       "evidence_links": [
         "context/environment/CURRENT-ENVIRONMENT.json",
@@ -3252,9 +3253,11 @@
         "https://github.com/GranniXXie/tfcr-fixes/commit/c34158404f9236952f8e67b8a0b1f1e66672ed30",
         "context/pack-harness-and-new-mods/c3-static-audit.json",
         "RESULT-PACK-MODS-C2-C3.md",
-        "https://github.com/GranniXXie/tfcr-fixes/commit/47ab51868e2190bb73046a4d6fa8cdbfbdfd2e33"
+        "https://github.com/GranniXXie/tfcr-fixes/commit/47ab51868e2190bb73046a4d6fa8cdbfbdfd2e33",
+        "../../../kubejs/server_scripts/recipes/pack_c3_adapt.js",
+        "RESULT-PACK-MODS-C3-FINISH.md"
       ],
-      "resolution_or_next_step": "A 已迁移旧车任务、配置、标签、配方和四语。B 另仓 tfcr-fixes 1.7.13（ff9075b3878a848c2fbedfe868aab520ebb38ff3）已编译，含熟悉度/马主校验、EMI 清理和客户端空闲深度拷贝条件；口渴 HUD 仅评估。PACK-MODS-C：C1 已统一种子油、保留 IE 炼厂倍率，消除重复发电/剪线入口，适配首机、燃料映射、容器及四语；另仓 1.7.14（c341584）继承 B，修正燃烧器红石尺度与便携引擎续烧，已构建。未同步实例、未实测；先成套验注入顺序、断油、回桶守恒、双出口与移动结构。PACK-MODS-C2-C3：C2 已适配加油机、天平四语、海岸油洞、定位与冻结权限、野生动物/尸体分切和腐败、橡果、刮皮、钓鱼、蓝图门槛和限文档延时邮政；拾样自动标点仅客户端行为，去留待拍板。另仓 1.7.15（47ab518）已构建并推专用分支，替换旧版并成套验证。C3 留存 17 模组 239 条源配方（185 静态候选）、条件/依赖/语言及删除规则核查，预算检查点停止新增修复；仍须处理干海带、灯笼、工业板、羊毛与背罐等入口、3–6 个小模组补译，验证 Ballast 加载与最终标签。按 RESULT-PACK-MODS-C2-C3 同步至隔离环境，重点测旧井、越权、产量、物流守恒与移动对接。未同步实例或官服，关联非关闭。"
+      "resolution_or_next_step": "A 已迁移旧车任务、配置、标签、配方和四语。B 另仓 tfcr-fixes 1.7.13（ff9075b3878a848c2fbedfe868aab520ebb38ff3）已编译，含熟悉度/马主校验、EMI 清理和客户端空闲深度拷贝条件；口渴 HUD 仅评估。PACK-MODS-C：C1 已统一种子油、保留 IE 炼厂倍率，消除重复发电/剪线入口，适配首机、燃料映射、容器及四语；另仓 1.7.14（c341584）继承 B，修正燃烧器红石尺度与便携引擎续烧，已构建。未同步实例、未实测；先成套验注入顺序、断油、回桶守恒、双出口与移动结构。PACK-MODS-C2-C3：C2 已适配加油机、天平四语、海岸油洞、定位与冻结权限、野生动物/尸体分切和腐败、橡果、刮皮、钓鱼、蓝图门槛和限文档延时邮政；决定保留客户端拾样标记 tfc_sample_tracker，便于回找，不揭示未知矿脉。另仓 1.7.15（47ab518）已构建并推专用分支，替换旧版并成套验证。C3 17 模组 239 条源配方（185 静态候选）。PACK-MODS-C3-FINISH 已提交 6 条橡胶替换、地图标记灯、两种索道、锭/纱线互认和 F032 工业板适配，保留可得的羊毛、染色与背罐升级。Ballast 在 NeoForge 21.1.268 加载为 sandbox_verified_by_kimi。按预算检查点停止：6 模组中西各 127 键待补。按两批报告在隔离环境验权限、物流、移动对接、标签、JEI/EMI、堡垒模板和背罐组件守恒。未同步实例或官服，关联非关闭。"
     }
   ]
 }
