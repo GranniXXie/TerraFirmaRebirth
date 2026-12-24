@@ -374,9 +374,10 @@
         "context/feedback/1.1.0-feedback.md",
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-03.md#f108",
-        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/metalworking/steel.json"
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/metalworking/steel.json",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "TFC 4.2.16 中文 metalworking/steel 第 8 页改为纹银 10–15%，英俄原页正确，西语缺页回退英文。待四语核书、JEI 和黑钢/钢/铋铜/纹银 50/25/15/10 实配。"
+      "resolution_or_next_step": "TFC 4.2.16 中文 metalworking/steel 第 8 页改为纹银 10–15%，英俄原页正确，西语缺页回退英文。待四语核书、JEI 和黑钢/钢/铋铜/纹银 50/25/15/10 实配。 QUEST-MANUAL-1_1：4.2.16 合金 JSON 与中英俄第八页一致；50/25/15/10 合法。西语独立页仍待补。"
     },
     {
       "id": "F015",
@@ -409,9 +410,10 @@
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/firmalife/cellar.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/firmalife/greenhouse.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/firmalifehardcore/cellar.json",
-        "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/firmalifehardcore/cellar.json"
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/firmalifehardcore/cellar.json",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "5D2476EFA33AE63A 四语与中文地窖、温室、硬核版中英地窖说明已将泥砖整块及带支撑土改为中档，未改数值。复核本地重编包标签与资源，固定尺寸换墙实测 0.55 / 0.75。"
+      "resolution_or_next_step": "5D2476EFA33AE63A 四语与中文地窖、温室、硬核版中英地窖说明已将泥砖整块及带支撑土改为中档，未改数值。复核本地重编包标签与资源，固定尺寸换墙实测 0.55 / 0.75。 QUEST-MANUAL-1_1：核实高档为密封砖系列，泥砖与支撑土属中档。手册空间上限文本与服务器模板 24/8 不同，待按加载值统一。"
     },
     {
       "id": "F016",
@@ -620,9 +622,10 @@
         "../../../config/ftbquests/quests/lang/en_us.snbt",
         "../../../config/ftbquests/quests/lang/es_es.snbt",
         "../../../config/ftbquests/quests/lang/ru_ru.snbt",
-        "RESULT-FB-02R.md#f023"
+        "RESULT-FB-02R.md#f023",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "石砖项补 #rnr:sett_road_items 并兼容原三种红砖路，四语注明材料和右键铺路。隔离过滤器 3→24，另两项仍 21/42。待查新旧进度与 EMI 跳过 tfc:block_mod 的桥接问题，未改查看器。"
+      "resolution_or_next_step": "石砖项补 #rnr:sett_road_items 并兼容原三种红砖路，四语注明材料和右键铺路。隔离过滤器 3→24，另两项仍 21/42。待查新旧进度与 EMI 跳过 tfc:block_mod 的桥接问题，未改查看器。 QUEST-MANUAL-1_1：保留 426E11D4D6257FD2 现有石路过滤；EMI 搜索仍待独立实测。"
     },
     {
       "id": "F024",
@@ -1392,9 +1395,10 @@
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/metalworking/blast_furnace.json",
         "../../../config/ftbquests/quests/chapters/1310690AC5EB6412.snbt",
         "../../../config/ftbquests/quests/chapters/5ECD77B1CFE80E47.snbt",
-        "../../../config/tfc-server.toml"
+        "../../../config/tfc-server.toml",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "保留 20 张单板收集目标及可选保温板。按炉体 8 双板、鼓风口另 1 双板、普通烟囱每层 8 单板与保温方案每层 12 单板分账；四语任务与手册已更正。待实搭一层、五层，核对用量、容量及任务计数。"
+      "resolution_or_next_step": "保留 20 张单板收集目标及可选保温板。按炉体 8 双板、鼓风口另 1 双板、普通烟囱每层 8 单板与保温方案每层 12 单板分账；四语任务与手册已更正。待实搭一层、五层，核对用量、容量及任务计数。 QUEST-MANUAL-1_1：沿用 FB-03R 结构/收集分账，未实搭或重定数量。"
     },
     {
       "id": "F065",
@@ -1586,7 +1590,9 @@
       "title": "风箱任务存在，但冶金线可能错过提示（B19）",
       "codex_evidence_status": "信息有分歧",
       "current_audit_status": "runtime_reproduction_required",
-      "related_ids": [],
+      "related_ids": [
+        "F106"
+      ],
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
@@ -1602,9 +1608,10 @@
         "../../../config/ftbquests/quests/lang/en_us.snbt",
         "../../../config/ftbquests/quests/lang/es_es.snbt",
         "../../../config/ftbquests/quests/lang/ru_ru.snbt",
-        "../../../config/ftbquests/quests/lang/zh_cn.snbt"
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "新增加热、铜器两章风箱链接，7AD5BC6414AFE439 可预读，皮革前置和物品要求不变。待新队在未取得皮革时查看、解锁后鼓风与旧队领奖回归。"
+      "resolution_or_next_step": "新增加热、铜器两章风箱链接，7AD5BC6414AFE439 可预读，皮革前置和物品要求不变。待新队在未取得皮革时查看、解锁后鼓风与旧队领奖回归。 QUEST-MANUAL-1_1：检查两处跨章链接指向同一风箱任务，未拆皮革前置。"
     },
     {
       "id": "F123",
@@ -1892,11 +1899,14 @@
       "title": "过山车锁链材料标注（P245）",
       "codex_evidence_status": "信息有分歧",
       "current_audit_status": "runtime_reproduction_required",
-      "related_ids": [],
+      "related_ids": [
+        "F087"
+      ],
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
-        "5ada88bdaf57ddcee728a8d2662d4f4cade2cb12"
+        "5ada88bdaf57ddcee728a8d2662d4f4cade2cb12",
+        "da9cda256f19601e149737fd42da78c58d527538"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
@@ -1908,9 +1918,10 @@
         "../../../config/ftbquests/quests/lang/es_es.snbt",
         "../../../config/ftbquests/quests/lang/ru_ru.snbt",
         "../../../config/ftbquests/quests/lang/zh_cn.snbt",
-        "../../../kubejs/server_scripts/recipes/misc.js"
+        "../../../kubejs/server_scripts/recipes/misc.js",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "当前环境已移除模拟过山车。删除含锻铁锁链检测的三任务链、对应四语键、专属翻译和脚本规则；未改锁链配方，Simurail 另用全新 ID。待备份旧档并核对未领奖、航空章完成率及旧队重登，不自动迁移。"
+      "resolution_or_next_step": "当前环境已移除模拟过山车。删除含锻铁锁链检测的三任务链、对应四语键、专属翻译和脚本规则；未改锁链配方，Simurail 另用全新 ID。待备份旧档并核对未领奖、航空章完成率及旧队重登，不自动迁移。 QUEST-MANUAL-1_1：确认旧三任务与四语引用已清，补删旧配置、排序、音效与 Carry On 旧命名空间；保留新铁路链。"
     },
     {
       "id": "F085",
@@ -1950,15 +1961,20 @@
       "priority_section": "P2 一般问题（36）",
       "title": "已删除路线仍有入门指引（P147）",
       "codex_evidence_status": "待补证",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "evidence_insufficient",
+      "related_ids": [
+        "F084"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_partial_fix",
+      "runtime_status": "not_tested",
+      "commit_shas": [
+        "da9cda256f19601e149737fd42da78c58d527538"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-QUEST-MANUAL-1_1.md"
+      ],
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：入口改指实际航空、机械动力蓝图与电力路径，清无对象翻译与占位节点。P147 没有唯一原目标，仍需要截图复查。"
     },
     {
       "id": "F088",
@@ -2096,9 +2112,10 @@
         "../../../config/ftbquests/quests/lang/zh_cn.snbt",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/firmalife/fruit_trees.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/firmalife/fruit_trees.json",
-        "../../../kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/firmalife/fruit_trees.json"
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/firmalife/fruit_trees.json",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "补齐四语找树、结果期采豆、取苗、烤炉和刀切指引，手册区分生成所需地下水与生长水分。待在适生新区块抽样，核实采收物、未腐豆加工和三步任务计数。"
+      "resolution_or_next_step": "补齐四语找树、结果期采豆、取苗、烤炉和刀切指引，手册区分生成所需地下水与生长水分。待在适生新区块抽样，核实采收物、未腐豆加工和三步任务计数。 QUEST-MANUAL-1_1：保留此前找树及加工指引，未承诺每个合适地区必生成。"
     },
     {
       "id": "F109",
@@ -2186,15 +2203,24 @@
       "priority_section": "P2 一般问题（36）",
       "title": "航空蓝图从拍摄到投放的教程素材（Q09）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F127",
+        "F008"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "not_tested",
+      "commit_shas": [
+        "da9cda256f19601e149737fd42da78c58d527538",
+        "e0bee9733d8cef6380b432e8cc3e3d1110403a81"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-QUEST-MANUAL-1_1.md",
+        "../../../config/ftbquests/quests/chapters/770B76471F7F0E60.snbt",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfcr/flight_plans.json"
+      ],
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：航空学新增 6A11B10000000001–05 可选链、四语手册及状态提示。实测大/小空载结构、报价、手稿复用、胶卷消耗及摆位。"
     },
     {
       "id": "F127",
@@ -2202,15 +2228,23 @@
       "priority_section": "P2 一般问题（36）",
       "title": "放映机提示物理体与地形相交（Q10）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F126",
+        "F008"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "not_tested",
+      "commit_shas": [
+        "da9cda256f19601e149737fd42da78c58d527538",
+        "e0bee9733d8cef6380b432e8cc3e3d1110403a81"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-QUEST-MANUAL-1_1.md",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfcr/flight_plans.json"
+      ],
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：四语补投放前 terrain_collision 和已加载物理体冲突自查，不改碰撞。对照空地/有轨障碍、上下净空、消耗和姿态。"
     },
     {
       "id": "F129",
@@ -2218,15 +2252,21 @@
       "priority_section": "P2 一般问题（36）",
       "title": "斯普特尼克 1 号的说明仍显示英文（Q13）",
       "codex_evidence_status": "静态核实",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F128"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "not_tested",
+      "commit_shas": [
+        "da9cda256f19601e149737fd42da78c58d527538"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-QUEST-MANUAL-1_1.md",
+        "../../../kubejs/client_scripts/sputnik_tooltip.js"
+      ],
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：26.12.310 仍有四条 literal。按物品派发动态提示，匹配原句原位翻译。模拟列表通过；需四语进游戏查普通/高级提示。"
     },
     {
       "id": "F093",
@@ -2331,7 +2371,9 @@
       "title": "把坩埚引导提前到铜器阶段（B09）",
       "codex_evidence_status": "玩法建议",
       "current_audit_status": "runtime_reproduction_required",
-      "related_ids": [],
+      "related_ids": [
+        "F115"
+      ],
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
@@ -2348,9 +2390,10 @@
         "../../../config/ftbquests/quests/chapters/05B5D2183DDEE205.snbt",
         "../../../config/ftbquests/quests/chapters/1310690AC5EB6412.snbt",
         "../../../kubejs/server_scripts/recipes/create/milling.js",
-        "../../../kubejs/server_scripts/recipes/kubejs.js"
+        "../../../kubejs/server_scripts/recipes/kubejs.js",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "铜器合金任务 69A8552ABEA84FCD 预告坩埚；484748376883382B 明示先持有石墨再制粉，说明耐火黏土与 5 份塑形烧制。保留第五章前置，待小缸起步和完整制作流程复测。"
+      "resolution_or_next_step": "铜器合金任务 69A8552ABEA84FCD 预告坩埚；484748376883382B 明示先持有石墨再制粉，说明耐火黏土与 5 份塑形烧制。保留第五章前置，待小缸起步和完整制作流程复测。 QUEST-MANUAL-1_1：保留铜器预告和耐火黏土前置，未重排科技锁。"
     },
     {
       "id": "F113",
@@ -2358,15 +2401,16 @@
       "priority_section": "P3 设计建议（14）",
       "title": "前期耗时与任务奖励（B16）",
       "codex_evidence_status": "玩法建议",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：本检查点不发新物资。建议后续只试石器、铜器、首铁各一个小额耗材节点，先核开局礼包及旧队领奖。"
     },
     {
       "id": "F114",
@@ -2438,15 +2482,18 @@
       "priority_section": "P3 设计建议（14）",
       "title": "提升泥砖保温效果（Q08）",
       "codex_evidence_status": "玩法建议",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
+      "current_audit_status": "design_decision_required",
+      "related_ids": [
+        "F015"
+      ],
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：中档 0.55 非高档 0.75；仅核对，不提高保温数值。"
     },
     {
       "id": "F128",
@@ -2454,15 +2501,18 @@
       "priority_section": "P3 设计建议（14）",
       "title": "斯普特尼克 1 号的合成成本偏低（Q12）",
       "codex_evidence_status": "玩法建议",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
+      "current_audit_status": "design_decision_required",
+      "related_ids": [
+        "F129"
+      ],
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：仅核原配方与 OEI 铁映射；不因提示本地化加价。先验控制器首次需求、材料来源与循环。"
     },
     {
       "id": "D01",
@@ -2704,7 +2754,8 @@
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
-        "bd74e1f6b1b0d6a3d4d67be2e8a1063b3e0a0a7e"
+        "bd74e1f6b1b0d6a3d4d67be2e8a1063b3e0a0a7e",
+        "da9cda256f19601e149737fd42da78c58d527538"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -2724,9 +2775,10 @@
         "../../../kubejs/assets/kubejs/lang/ru_ru.json",
         "../../../kubejs/assets/kubejs/lang/es_es.json",
         "context/feedback/1.1.0-feedback.md",
-        "RESULT-FB-04.md#d11"
+        "RESULT-FB-04.md#d11",
+        "RESULT-QUEST-MANUAL-1_1.md"
       ],
-      "resolution_or_next_step": "独立任务条件已在 FB-03 处理；F016 关联玻璃生产线，吹瓶撞配方不是任务判定根因。27E7D972AE5F15B2、35EDA0570B25B5B7 改收普通及染色玻璃块；77D3DFE790706C4E、08C79C6017BF4193 保留山羊毛皮路线并兼容羊毛衬衫、羊毛布。四语提示已同步，待黄沙橙玻璃与玻璃板反测、两套衣物路线和新旧队伍领奖验证。"
+      "resolution_or_next_step": "独立任务条件已在 FB-03 处理；F016 关联玻璃生产线，吹瓶撞配方不是任务判定根因。27E7D972AE5F15B2、35EDA0570B25B5B7 改收普通及染色玻璃块；77D3DFE790706C4E、08C79C6017BF4193 保留山羊毛皮路线并兼容羊毛衬衫、羊毛布。四语提示已同步，待黄沙橙玻璃与玻璃板反测、两套衣物路线和新旧队伍领奖验证。 QUEST-MANUAL-1_1：复核现有检测；当前两件对应成衣，没有另一组毛皮派克注册名。四语去掉误导副标题。保留原玻璃谓词，启动后验公共标签与橙玻璃。"
     },
     {
       "id": "D12",
@@ -2734,19 +2786,23 @@
       "priority_section": "任务、汉化与使用指引",
       "title": "9 月 24 日，Feytey 称两项任务做出对应工具也无法完成，另一名玩家说长期如此。粘贴件里四张图只有占位，无法确认工具和任务名。",
       "codex_evidence_status": "",
-      "current_audit_status": "evidence_insufficient",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "no_repo_change_possible",
-      "runtime_status": "test_blocked",
-      "commit_shas": [],
+      "code_status": "committed_partial_fix",
+      "runtime_status": "not_tested",
+      "commit_shas": [
+        "da9cda256f19601e149737fd42da78c58d527538"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-03.md",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt#L92",
-        "RESULT-FB-04.md#d12"
+        "RESULT-FB-04.md#d12",
+        "RESULT-QUEST-MANUAL-1_1.md",
+        "../../../config/ftbquests/quests/chapters/5F52D8A9F8E1917A.snbt"
       ],
-      "resolution_or_next_step": "独立问题：沿用 FB-03 缺证结论。9 月 24 日 16:07 Feytey 抄录仅有四个图片占位。需找回四张原图及两项任务 ID、工具 ID、获取方式、队伍前置状态；不猜任务或改条件。"
+      "resolution_or_next_step": "QUEST-MANUAL-1_1：修复两项可独立证实的错误 mod(...)：5262E6B3F0A4C72F 超级铲、3BD5B18C86A48A8F 大锤。改读两个成品标签，各 9 种；待测铜、锻铁、有磨损成品与单头反例。原附件仍缺，不能认定就是原图这一对。"
     },
     {
       "id": "D13",
