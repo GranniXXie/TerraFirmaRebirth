@@ -1,0 +1,79 @@
+{
+  "name": "Especies y salud",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:beehive_frame",
+  "read_by_default": true,
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La resistencia al frío fija el umbral térmico. La producción influye en la miel, la fertilidad en la división y la calma en las picaduras. También importan los cultivos, la restauración y la resistencia a enfermedades."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al dividirse, la colonia transmite rasgos. Muchas mutaciones pueden causar enfermedades genéticas. Conserva varias líneas sanas.$(br2)$(l:firmalife/beekeeping#check)Revisar la colmena$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La temperatura debe superar el umbral. Empieza en 7 °C y resta 2 °C por nivel de resistencia al frío y otros 2 °C por un cuadro aislante. No se acumulan.",
+      "title": "Frío"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con resistencia 2 y un cuadro aislante, el umbral es 1 °C. Justo a 1 °C hace demasiado frío. Retira el aislante al volver el calor para llenar los cuatro cuadros antes de la división."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La colmena revisa tierras de cultivo a cinco bloques por eje. Cada acierto repone un nutriente al azar. El límite aumenta con el rasgo hasta el 50%. Sigue rotando y abonando los cultivos.",
+      "title": "Cultivos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si la azada indica parásitos, abre la colmena de madera y aplica moho azul. No cura la varroa. Separa las colonias afectadas. Las enfermedades genéticas impiden la división.$(br2)$(l:firmalife/cheese)Queso y moho$()",
+      "title": "Enfermedades"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las páginas siguientes indican la temperatura media anual y el agua subterránea media. Ambos valores deben quedar dentro de los intervalos, sin los extremos. La selección es ponderada.",
+      "title": "Hábitats"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las especies de montaña requieren Y superior a 96. Si ninguna encaja, se elige la occidental. Revisa los rasgos de cada reina. Los nidos silvestres tienen requisitos propios."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Occidental$()$(br)5–20 °C$(br)100–400 mm$(br2)$(thing)Asiática$()$(br)10–30 °C$(br)250–400 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Gigante$()$(br)15–30 °C$(br)300–450 mm$(br2)$(thing)Enana$()$(br)20–30 °C$(br)300–400 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Enana negra$()$(br)12–22 °C$(br)150–350 mm$(br2)$(thing)De Koschevnikov$()$(br)12–16 °C$(br)200–375 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Gigante del Himalaya$()$(br)10–19 °C$(br)150–250 mm · Y > 96$(br2)$(thing)Montañesa de Borneo$()$(br)13–22 °C$(br)150–400 mm · Y > 96"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Filipina$()$(br)15–20 °C$(br)350–450 mm$(br2)$(thing)Gigante de Indonesia$()$(br)16–20 °C$(br)350–420 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Africanizada$()$(br)10–25 °C$(br)100–320 mm"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beekeeper_boots",
+      "recipe2": "firmalife:crafting/beekeeper_leggings"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beekeeper_chestplate",
+      "recipe2": "firmalife:crafting/beekeeper_helmet"
+    }
+  ]
+}

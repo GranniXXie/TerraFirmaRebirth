@@ -20,7 +20,7 @@
     {
       "type": "patchouli:text",
       "title": "温室养蜂与查询",
-      "text": "有效温室内，$(l:tfcr/pack_changes#hives)木制蜂箱和野生蜂箱$()使用室内温度抵御低温。仍需花源、蜂群和巢脾，不会自动产蜜。$(br2)锄头或 Jade 温度未更新时，在蜂箱旁用 $(thing)/flbg refresh$() 刷新附近 12 格蜂箱。$(br2)权限等级 2 可在室内用 $(thing)/flhc cellar info$() 查看判定。"
+      "text": "$(l:tfcr/pack_changes#hives)蜂篮和蜂箱$()可使用室内温度。锄头或 Jade 显示滞后时，在旁边输入 $(thing)/flbg refresh$()，刷新 12 格内的读数。$(br2)管理员可在室内用 $(thing)/flhc cellar info$() 检查房间，需权限等级 2。"
     }
   ],
   "read_by_default": true,

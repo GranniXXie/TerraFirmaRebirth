@@ -1,0 +1,185 @@
+{
+  "name": "Alfarería",
+  "category": "tfc:getting_started",
+  "icon": "tfc:ceramic/vessel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Busca arcilla bajo la hierba. Es más abundante en lugares con una precipitación anual superior a 175 mm. Algunas plantas delatan las vetas ocultas. También puedes encontrar depósitos pequeños junto a ríos, lagos y estanques."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " C ",
+            "   "
+          ],
+          [
+            "XXX",
+            "X0X",
+            "XXX"
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:clay_grass/aridisol",
+          "X": "tfc:clay_grass/aridisol",
+          "C": "#tfc:clay_indicators"
+        }
+      },
+      "enable_visualize": false,
+      "name": "Indicadores de arcilla",
+      "text": "Una de las plantas que crecen sobre la arcilla."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "knapping",
+      "text": "Busca helechos de Athyrium, cañas de indias, vara de oro o hierba de la Pampa. Lleva al menos cinco bolas de arcilla en la mano y pulsa $(k:key.use). Quita partes de la cuadrícula para dar forma a la pieza.$(br2)Si te equivocas, cierra la pantalla y vuelve a intentarlo. No perderás la arcilla sin acabar."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/clay_knapping.png"
+      ],
+      "border": false,
+      "text": "La cuadrícula de modelado."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "vessel",
+      "title": "Vasija pequeña",
+      "text": "Un recipiente recién modelado aún es frágil. Cuécelo en un $(l:getting_started/pit_kiln)horno de pozo$() para endurecerlo. Una fogata no alcanza la temperatura necesaria. La temperatura del horno de pozo es de $(cfg:pitKilnTemperature)."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_vessel",
+      "text": "Cómo modelar una vasija pequeña."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Vasija grande",
+      "text": "La $(l:food/decay#large_vessels)vasija grande$() se coloca en el suelo y tiene nueve espacios. Una vez cocida te sirve para almacenar provisiones."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_large_vessel",
+      "text": "Cómo modelar una vasija grande."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "jug",
+      "title": "Jarra",
+      "text": "Para recoger agua dulce, apunta a una fuente y pulsa $(k:key.use) con la jarra. Mantén la misma tecla para beber. Capacidad de esta jarra: $(cfg:jugCapacity). No la confundas con un cubo."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_jug",
+      "text": "Cómo modelar una jarra."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mold",
+      "title": "Moldes",
+      "text": "Los moldes sirven para colar lingotes o cabezas de herramientas. Cuécelos primero, vierte el metal y deja que se solidifique. Con el molde frío en la mano, pulsa $(k:key.use) para sacar la pieza."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_ingot_mold",
+      "text": "Molde para lingotes sin cocer."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/ceramic/ingot_mold",
+      "text": "Cuece el molde antes de llenarlo de metal."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:ceramic/ingot_mold[tfc:fluid={id:\"tfc:metal/copper\",amount:100}]",
+      "link_recipes": false,
+      "title": "Fundición en molde",
+      "text": "En las páginas siguientes puedes comparar los huecos necesarios para cada herramienta antes de gastar metal."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_propick_head_mold",
+      "text": "El $(l:metalworking/prospecting#propick)pico de prospección$() sirve para detectar vetas cercanas. Para extraer la mena necesitas un pico normal."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_pickaxe_head_mold",
+      "text": "La cabeza del pico te permite trabajar la piedra y extraer mena."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_saw_blade_mold",
+      "text": "Prepara pronto una sierra para cortar tablas."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_scythe_blade_mold",
+      "text": "La guadaña permite segar una zona de vegetación de una sola pasada."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_chisel_head_mold",
+      "text": "El $(l:metalworking/chisel)cincel$() sirve para dar forma a los bloques."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_axe_head_mold",
+      "text": "El hacha facilita la tala de árboles."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_hammer_head_mold",
+      "text": "El martillo es fundamental para trabajar en el yunque."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_knife_blade_mold",
+      "text": "El cuchillo sirve para cortar hierba, recoger paja y preparar alimentos."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_hoe_head_mold",
+      "text": "La azada te permite preparar la tierra y consultar el estado de los $(l:food/crops)cultivos$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_shovel_head_mold",
+      "text": "Usa la pala para excavar tierra, arena y grava."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "minecraft:clay": 0,
+    "tag:tfc:clay_indicators": 2,
+    "tfc:ceramic/unfired_vessel": 4,
+    "tfc:ceramic/vessel": 4,
+    "tfc:ceramic/unfired_jug": 8,
+    "tfc:ceramic/jug": 8,
+    "tfc:ceramic/unfired_ingot_mold": 11,
+    "tfc:ceramic/ingot_mold": 11,
+    "tfc:ceramic/unfired_propick_head_mold": 14,
+    "tfc:ceramic/unfired_pickaxe_head_mold": 15,
+    "tfc:ceramic/pickaxe_head_mold": 15,
+    "tfc:ceramic/unfired_saw_blade_mold": 16,
+    "tfc:ceramic/saw_blade_mold": 16,
+    "tfc:ceramic/unfired_scythe_blade_mold": 17,
+    "tfc:ceramic/scythe_blade_mold": 17,
+    "tfc:ceramic/unfired_chisel_head_mold": 18,
+    "tfc:ceramic/chisel_head_mold": 18,
+    "tfc:ceramic/unfired_axe_head_mold": 19,
+    "tfc:ceramic/axe_head_mold": 19,
+    "tfc:ceramic/unfired_hammer_head_mold": 20,
+    "tfc:ceramic/hammer_head_mold": 20,
+    "tfc:ceramic/unfired_knife_blade_mold": 21,
+    "tfc:ceramic/knife_blade_mold": 21,
+    "tfc:ceramic/unfired_hoe_head_mold": 22,
+    "tfc:ceramic/hoe_head_mold": 22,
+    "tfc:ceramic/unfired_shovel_head_mold": 23,
+    "tfc:ceramic/shovel_head_mold": 23
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "name": "Materiales de construcción",
+  "category": "tfc:getting_started",
+  "icon": "tfc:wattle/unstained",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Antes de tener herramientas de metal, prepara una cubierta de paja y unas paredes de barro. Con metal podrás añadir $(l:core_mechanics/support_beams)vigas de soporte$() donde excaves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Índice",
+      "text": "$(li)$(l:getting_started/building_materials#thatch)Paja$()$(li)$(l:getting_started/building_materials#mud_bricks)Adobe$()$(li)$(l:getting_started/building_materials#wattle_and_daub)Entramado y revestimiento$()$(li)$(l:getting_started/building_materials#clay_and_peat)Arcilla y turba$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "thatch",
+      "title": "Paja",
+      "text": "Corta hierba con un $(l:getting_started/introduction#knife)cuchillo de piedra$(). La paja se compacta en bloques ligeros que permanecen suspendidos. Las criaturas y los jugadores pueden atravesarlos. No los uses como suelo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/thatch",
+      "recipe2": "tfc:crafting/straw"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "mud_bricks",
+      "recipe": "tfc:crafting/drying_bricks/entisol",
+      "title": "Adobe",
+      "text": "Busca barro bajo el agua o en humedales bajos. También puedes verter agua dulce sobre tierra con una jarra o un barril sellado. Combina barro y paja para hacer ladrillos húmedos."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:drying_bricks/entisol[count=4,dried=false]",
+            "Y": "tfc:grass/entisol"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:drying_bricks/entisol[count=4,dried=true]",
+            "Y": "tfc:grass/entisol"
+          }
+        }
+      ],
+      "text": "Extiéndelos en una zona seca y resguardada. Se endurecen al cabo de un día de juego."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/mud_bricks/entisol",
+      "text": "Con los ladrillos secos puedes fabricar bloques de adobe y darles forma de muro, losa o escalera."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "#tfc:mud_bricks"
+        }
+      },
+      "enable_visualize": false,
+      "text": "El color depende del tipo de tierra que hayas utilizado."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "wattle_and_daub",
+      "title": "Entramado y revestimiento",
+      "text": "El entramado se puede atravesar mientras esté sin revestir. Para cerrar una pared, entrelaza palos y aplica la mezcla sobre el entramado."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wattle",
+      "text": "Coloca primero el entramado. Ten cuatro palos a mano para tejerlo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/daub",
+      "recipe2": "tfc:crafting/daub_from_mud"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_weave.png"
+      ],
+      "border": true,
+      "text": "Usa cuatro palos para preparar el entramado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Apunta a los bordes o a las diagonales y pulsa $(k:key.use) con un palo para decorar el panel. Prueba distintas caras antes de cubrirlo."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_add_stick.png"
+      ],
+      "border": true,
+      "text": "Los palos forman dibujos distintos según dónde apuntes."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_add_daub.png"
+      ],
+      "border": true,
+      "text": "Aplica la mezcla al panel tejido para convertirlo en una pared sólida."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_stained.png"
+      ],
+      "border": true,
+      "text": "Usa un tinte sobre la pared para darle color."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "clay_and_peat",
+      "title": "Arcilla y turba",
+      "text": "Compacta bolas de arcilla para levantar paredes sencillas. Al excavar el bloque recuperarás las bolas.$(br2)La turba se encuentra en parches cerca del agua. Se extrae con herramientas de piedra. Mantenla lejos del fuego."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:clay",
+      "title": "Bloques de arcilla"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

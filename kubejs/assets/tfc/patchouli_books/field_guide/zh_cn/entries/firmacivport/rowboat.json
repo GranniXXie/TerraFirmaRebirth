@@ -41,7 +41,7 @@
           "6": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "划艇船架",
       "enable_visualize": true,
       "text": "斜船架朝内。注意四角的朝向。"
     },
@@ -69,7 +69,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "铺设木板",
       "enable_visualize": true,
       "text": "每格加四块同种硬木木板，例如山核桃木。"
     },
@@ -97,7 +97,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "安装铜螺栓",
       "enable_visualize": true,
       "text": "副手持锤，主手给每个船架装四枚铜螺栓。"
     },
@@ -127,7 +127,7 @@
           "R": "alekiships:oarlock[facing=south]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "安装桨架",
       "enable_visualize": true,
       "text": "在中间装锻铁桨架。"
     },

@@ -5197,6 +5197,7 @@
 	quest.72AAB20000000004.quest_desc: [
 		"Sella 10 000 mB de cerveza de TFC en un barril de TFC durante 691 200 ticks. La cerveza envejecida sigue siendo un fluido."
 		"Busca sidra, sake y whisky añejos. Este proceso es independiente de los niveles de maduración de la taberna. No añadas vino embotellado."
+		"Para embotellar cerveza, pon 4000 mB de cerveza de TFC sin envejecer en un tonel de la taberna. Cierra la tapa y usa el grifo. Esta ruta no cumple el objetivo de cerveza añeja."
 	]
 	quest.72AAB30000000001.title: "Viaje por agua"
 	quest.72AAB30000000001.quest_subtitle: "Busca un lugar para construir"
@@ -5208,7 +5209,7 @@
 	quest.72AAB30000000002.quest_subtitle: "Empieza con pino"
 	quest.72AAB30000000002.quest_desc: [
 		"Coloca un palo y una madera en diagonal. Lleva sierra, hacha y encendedor a la orilla. Alinea tres troncos de pino pelados horizontalmente de extremo a extremo."
-		"Sierra la parte superior, talla con el hacha y prende el interior. Espera un ciclo de horno de pozo. Revisa especie, orientación y corteza si algo falla."
+		"Usa la sierra 5 veces en cada tronco y luego el hacha 6 veces en cada uno. Prende el interior del tronco central con el encendedor. Espera un ciclo de horno de pozo. Si falla, revisa la especie, la orientación y la corteza."
 	]
 	quest.72AAB30000000003.title: "Prueba de navegación"
 	quest.72AAB30000000003.quest_subtitle: "Rema desde popa"

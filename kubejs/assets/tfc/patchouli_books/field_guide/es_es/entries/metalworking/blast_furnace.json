@@ -1,0 +1,67 @@
+{
+  "name": "Alto horno",
+  "category": "tfc:metalworking",
+  "icon": "tfc:blast_furnace",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El alto horno convierte mineral de hierro en arrabio con carbón vegetal, fundente y aire. El arrabio se trabaja en el yunque para conseguir $(l:metalworking/steel)acero$().$(br2)Reserva un $(l:metalworking/crucible)crisol$() para fabricar el horno y otro para recoger la colada."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/blast_furnace",
+      "text": "Rodea el crisol con 8 chapas dobles de hierro forjado. Reserva otra chapa doble para la tobera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para la chimenea normal, refuerza cada bloque de ladrillos refractarios con una chapa de hierro forjado o de acero. Cada nivel forma un cuadrado de 3 × 3 con el centro vacío.$(br2)También puedes usar $(l:mechanics/blast_furnace_insulation)paneles aislantes$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:blast_furnace",
+      "enable_visualize": true,
+      "name": "Alto horno",
+      "text": "Chimenea de un nivel sobre el alto horno."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada nivel normal usa 8 bloques reforzados y admite 4 minerales más. El límite es de cinco niveles.$(br2)El horno y la tobera suman 18 chapas simples. Si usas hierro forjado para todo, cuenta con 26 chapas para un nivel o 58 para cinco."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Deja caer por la chimenea el mismo número de piezas de mineral y de fundente. Sirve cualquier pieza que dé hierro fundido. Añade carbón vegetal como combustible y repónlo durante la colada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Abre el horno para comprobar los indicadores de carga y combustible. Coloca la tobera en la casilla superior derecha. Lleva una de repuesto, ya que se desgasta al soplar."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/blast_furnace.png"
+      ],
+      "border": false,
+      "text": "Panel del alto horno."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Apunta un $(l:metalworking/bellows)fuelle$() al bloque del horno desde uno de sus cuatro lados. La tobera y el fuelle se necesitan juntos para alcanzar la temperatura de fusión."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:full_blast_furnace",
+      "enable_visualize": true,
+      "text": "Montaje completo con crisol y fuelle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Enciende el horno con un $(l:getting_started/firepit#firestarter)encendedor de fricción$() o un mechero. Espera a que el carbón alcance su temperatura máxima. Acciona el fuelle y vigila el combustible y el desgaste de la tobera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El arrabio líquido cae al crisol colocado justo debajo del horno. Rellena moldes de lingote desde la salida del crisol. Termina el $(l:metalworking/steel)acero$() en el yunque."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 11
+}

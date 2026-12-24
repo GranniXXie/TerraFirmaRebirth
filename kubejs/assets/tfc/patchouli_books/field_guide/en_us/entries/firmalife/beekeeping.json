@@ -1,0 +1,151 @@
+{
+  "name": "Keeping bees",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:beehive",
+  "read_by_default": true,
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Find a dripping hive and leave the tree standing. Inspect the hive with a hoe.$(br2)$(li)$(l:firmalife/beekeeping#bait)No wild hive nearby?$()$(li)$(l:firmalife/beekeeping#beeswax)Wax first$()$(li)$(l:firmalife/beekeeping#winter)Winter stores$()$(li)$(l:firmalife/beekeeping_reference)Species and health$()"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "A": "tfc:wood/log/oak[axis=z]",
+          "B": "firmalife:wild_beehive[facing=north,honey=true]"
+        }
+      },
+      "name": "Wild hive",
+      "text": "Look under logs. Felling the tree can provoke the colony."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/skep",
+      "text": "Carry one skep at a time. It stores just one portion of honey."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place the skep within 15 blocks of an active wild hive. A trail of particles marks the swarm. Wait for it to end, then use a hoe to confirm the skep has a queen before moving it.",
+      "title": "Catch a colony"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use aromatic or wild honeycomb on a queenless skep. Plant at least 31 valid flowers within five blocks along each axis. Double flowers count once.",
+      "title": "Using bait",
+      "anchor": "bait"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/aromatic_honeycomb",
+      "text": "With bait, warmth and flowers, each daily check gives a 1 in 8 chance of a queen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beehive_frame",
+      "recipe2": "firmalife:crafting/beehive"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Arrange five lumber in an X for one empty frame. Two go into the hive recipe. Reserve at least one more for storing honey.",
+      "title": "Make empty frames"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set the hive within five blocks of the occupied skep. Leave the top and all four sides clear of walls and other hives. Open the lid and use an empty frame on the hive.",
+      "title": "Moving in"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wait until it is warmer than the colony’s cold limit and the swarm finishes. Check the new hive for a queen, temperature and flowers with a hoe before removing the skep."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep at least ten valid flowers within five blocks on each axis. Check the count with a hoe. Leave an empty frame and inspect the colony for infection.",
+      "title": "Making honey"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wait for darkness before opening the lid and taking frames with an empty hand to reduce stings. Leave food and replace frames. To encourage a split, let the bees fill all four slots first."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beeswax",
+      "anchor": "beeswax",
+      "text": "The queen stays in the hive. Take the scraped frame to the centrifuge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pick up a knife in your inventory and right-click the full frame, or craft them together. Collect the beeswax and recover the scraped frame.",
+      "title": "Wax first"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/centrifuge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put a scraped frame in the centrifuge. Turn it by hand using the use button or power it from an axle above. Collect the raw honey beside the machine and reuse the empty frame.",
+      "title": "Spin out the honey"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In cold spells or without usable frames, bees eat a reserve every 12 daily checks. Starvation can kill the queen. Fill honeyed or sugared frames before winter, then swap them for empty ones.",
+      "title": "Winter stores",
+      "anchor": "winter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sugared_beehive_frame",
+      "recipe2": "firmalife:crafting/honeyed_beehive_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/insulating_beehive_frame",
+      "text": "Combine fresh raw honey with an empty frame to make a honeyed frame for winter feed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Combine a frame with TFC wool. One insulating frame lowers the cold limit by 2 °C. More do not stack. A valid greenhouse can help. Check the hoe reading and keep flowers nearby."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place a queenless hive with empty frames within five blocks of the old hive. Keep both clear and let the healthy parent build up four portions of honey in warm weather.",
+      "title": "Split a colony"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The queen must mature. Higher fertility shortens the wait. Leave both hives in place while particles move and resume harvesting after the new queen arrives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check the queen, an empty frame, temperature above the limit, ten flowers and clear space above and on all four sides. Honey production still takes time.",
+      "title": "No honey yet?",
+      "anchor": "check"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Parasites can all but stop honey production. Read the hive with a hoe and isolate sick colonies.$(br2)$(l:firmalife/beekeeping_reference)Species and protective gear$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/jarring_food/raw_honey"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/unjarring_food/raw_honey"
+    }
+  ]
+}

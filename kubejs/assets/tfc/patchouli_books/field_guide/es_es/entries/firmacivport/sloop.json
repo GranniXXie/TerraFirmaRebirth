@@ -54,7 +54,7 @@
           "a": "firmacivport:watercraft_frame_flat"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Armazón de balandra",
       "enable_visualize": true,
       "text": "Sigue el esquema y revisa proa y popa."
     },
@@ -95,7 +95,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=3]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Tablas del casco",
       "enable_visualize": true,
       "text": "Coloca cuatro tablones de madera dura por armazón, por ejemplo de roble."
     },
@@ -136,7 +136,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Pernos de cobre",
       "enable_visualize": true,
       "text": "Con el martillo en la otra mano, pon cuatro pernos de cobre en cada armazón."
     },
@@ -179,7 +179,7 @@
           "R": "alekiships:cleat[facing=south]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Cornamusas",
       "enable_visualize": true,
       "text": "Instala las cornamusas de acero. Sigue los avisos del martillo azul."
     },

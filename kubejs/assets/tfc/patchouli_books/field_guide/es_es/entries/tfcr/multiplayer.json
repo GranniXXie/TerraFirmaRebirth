@@ -13,7 +13,7 @@
     {
       "type": "patchouli:text",
       "title": "Equipos y reclamaciones",
-      "text": "$(li)Pulsa $(k:ftbteams.open_gui) para crear o unirte a un equipo de FTB Teams; los miembros comparten progreso de misiones y permisos de terreno$()$(br)$(li)Abre el mapa de chunks desde $(thing)el mapa completo de JourneyMap$() o el botón de reclamación $(thing)arriba a la izquierda$() del inventario: $(thing)clic izquierdo$() reclama, $(thing)Mayús+clic izquierdo$() fuerza la carga$()$(br)$(li)Los chunks forzados tienen límite: resérvalos para máquinas y granjas que deban funcionar siempre$()$(br2)Cualquiera puede tocar lo no reclamado. Reclama tus construcciones importantes."
+      "text": "Invita al grupo desde FTB Teams en el inventario. Comprueba qué progreso y permisos se comparten.$(br2)Reclama tu base en el mapa. Reserva el límite de carga permanente para máquinas que deban seguir activas. Consulta las normas del servidor."
     },
     {
       "type": "patchouli:text",

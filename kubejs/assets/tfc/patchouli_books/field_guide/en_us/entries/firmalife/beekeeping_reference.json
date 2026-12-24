@@ -1,0 +1,79 @@
+{
+  "name": "Bee species and health",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:beehive_frame",
+  "read_by_default": true,
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hardiness sets the cold limit. Production affects honey yield, fertility affects swarm timing and calmness affects harvest risk. Look for crop affinity, nature restoration and disease resistance too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Splits can pass traits on. High mutation can lead to genetic disease. Keep several healthy lines.$(br2)$(l:firmalife/beekeeping#check)Inspect the hive$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Temperature must exceed the cold limit. Start at 7 °C, subtract 2 °C per hardiness level and another 2 °C for an insulating frame. A second frame has no added effect.",
+      "title": "Cold limit"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With hardiness 2 and one insulating frame the limit is 1 °C. Exactly 1 °C is too cold. Replace that frame once it warms up so all four slots can store honey for a split."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hives check farmland within five blocks along each axis. A successful roll adds one random nutrient. The cap rises with affinity and reaches 50% at most. Keep rotating and feeding crops.",
+      "title": "Crops"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If the hoe reports parasites, open the wooden hive and use blue mold. This does not cure Varroa. Separate affected hives from healthy ones. Genetic disease prevents splitting.$(br2)$(l:firmalife/cheese)Cheese and mold$()",
+      "title": "Disease"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The next pages list annual mean temperature and average groundwater. Both must be strictly inside the ranges. Several species may qualify for the weighted draw.",
+      "title": "Habitats"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mountain species also require Y above 96. If no species fits, western bees are the fallback. Inspect each new queen for inherited traits. Wild nest placement has its own conditions."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Western$()$(br)5–20 °C$(br)100–400 mm$(br2)$(thing)Asian$()$(br)10–30 °C$(br)250–400 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Giant$()$(br)15–30 °C$(br)300–450 mm$(br2)$(thing)Dwarf$()$(br)20–30 °C$(br)300–400 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Black dwarf$()$(br)12–22 °C$(br)150–350 mm$(br2)$(thing)Koschevnikov$()$(br)12–16 °C$(br)200–375 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Himalayan giant$()$(br)10–19 °C$(br)150–250 mm · Y > 96$(br2)$(thing)Borneo mountain$()$(br)13–22 °C$(br)150–400 mm · Y > 96"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Philippine$()$(br)15–20 °C$(br)350–450 mm$(br2)$(thing)Indonesian giant$()$(br)16–20 °C$(br)350–420 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Africanized$()$(br)10–25 °C$(br)100–320 mm"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beekeeper_boots",
+      "recipe2": "firmalife:crafting/beekeeper_leggings"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beekeeper_chestplate",
+      "recipe2": "firmalife:crafting/beekeeper_helmet"
+    }
+  ]
+}

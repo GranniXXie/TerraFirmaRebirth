@@ -1,0 +1,79 @@
+{
+  "name": "蜂种与病害",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:beehive_frame",
+  "read_by_default": true,
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "耐寒决定最低工作温度，生产影响产蜜机会，繁殖影响分蜂时间，冷静度影响采收风险。作物亲和、自然修复和抗病性各有用途。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "分蜂会传递一些性状。突变性太强也可能导致遗传病。保留几支健康蜂群，别只挑单项数值最高的。$(br2)$(l:firmalife/beekeeping#check)排查蜂箱$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蜂群工作时，气温必须高于耐寒下限。初始下限 7 °C，每级耐寒再降 2 °C。一张保温巢框额外降低 2 °C。",
+      "title": "耐寒"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "例：耐寒 2 级的蜂群，配一张保温框，下限是 1 °C，正好 1 °C 仍不够暖。保温框占一个位置。需要四份蜜分蜂时，等天暖再把保温框换掉。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蜂箱会在各轴 5 格内检查耕地。触发亲和时随机补充一种养分，补充上限随性状提高，满级也只补到 50%。轮作和补肥仍有用。",
+      "title": "帮助庄稼"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "锄头提示寄生感染时，打开木箱，用蓝霉处理。瓦螨除外，病箱与健康蜂箱分开照料。遗传病会妨碍分蜂，补花无法治愈。$(br2)$(l:firmalife/cheese)奶酪与蓝霉$()",
+      "title": "病害"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "下面列的是蜂种筛选范围。前者是年均温，后者是平均地下水量。两个端点不计入。两项都符合才会参与加权抽选。",
+      "title": "地域"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "山地蜂种还要求 Y 高于 96。没有匹配项就回落为西方蜜蜂。种类决定起始特长，分蜂后要再查新蜂王。野蜂巢能否生成另受地形和植被限制。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)西方蜜蜂$()$(br)5–20 °C$(br)100–400 mm$(br2)$(thing)东方蜜蜂$()$(br)10–30 °C$(br)250–400 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)大蜜蜂$()$(br)15–30 °C$(br)300–450 mm$(br2)$(thing)小蜜蜂$()$(br)20–30 °C$(br)300–400 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)黑小蜜蜂$()$(br)12–22 °C$(br)150–350 mm$(br2)$(thing)沙巴蜂$()$(br)12–16 °C$(br)200–375 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)喜马拉雅大蜜蜂$()$(br)10–19 °C$(br)150–250 mm · Y > 96$(br2)$(thing)婆罗洲山蜂$()$(br)13–22 °C$(br)150–400 mm · Y > 96"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)菲律宾蜜蜂$()$(br)15–20 °C$(br)350–450 mm$(br2)$(thing)印尼大蜜蜂$()$(br)16–20 °C$(br)350–420 mm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)非洲化蜜蜂$()$(br)10–25 °C$(br)100–320 mm"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beekeeper_boots",
+      "recipe2": "firmalife:crafting/beekeeper_leggings"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beekeeper_chestplate",
+      "recipe2": "firmalife:crafting/beekeeper_helmet"
+    }
+  ]
+}

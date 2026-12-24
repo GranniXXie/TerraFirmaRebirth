@@ -20,7 +20,7 @@
     {
       "type": "patchouli:text",
       "title": "Colmenas y comprobación",
-      "text": "En el invernadero, las $(l:tfcr/pack_changes#hives)colmenas de madera y silvestres$() usan la temperatura interior. Aún necesitan flores, colonia y panales.$(br2)Si la azada o Jade no se actualizan, usa $(thing)/flbg refresh$() cerca (radio: 12 bloques).$(br2)Comprueba el recinto desde dentro con $(thing)/flhc cellar info$() (permiso de nivel 2)."
+      "text": "Las $(l:tfcr/pack_changes#hives)colmenas$() usan la temperatura interior. Usa $(thing)/flbg refresh$() para actualizar las lecturas en un radio de 12 bloques.$(br2)Un administrador con permiso de nivel 2 puede usar $(thing)/flhc cellar info$() dentro de la sala."
     }
   ],
   "read_by_default": true,

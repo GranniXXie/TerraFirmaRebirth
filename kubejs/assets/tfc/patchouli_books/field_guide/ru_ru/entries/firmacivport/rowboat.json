@@ -41,7 +41,7 @@
           "6": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Каркас шлюпки",
       "enable_visualize": true,
       "text": "Наклонные рамы направьте внутрь. Проверьте углы."
     },
@@ -69,7 +69,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Обшивка",
       "enable_visualize": true,
       "text": "В каждую раму вставьте четыре доски одной твёрдой породы, например гикори."
     },
@@ -97,7 +97,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Медные болты",
       "enable_visualize": true,
       "text": "Возьмите молот во вторую руку и установите четыре медных болта на раму."
     },
@@ -127,7 +127,7 @@
           "R": "alekiships:oarlock[facing=south]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Уключины",
       "enable_visualize": true,
       "text": "В центре установите уключины из кованого железа."
     },

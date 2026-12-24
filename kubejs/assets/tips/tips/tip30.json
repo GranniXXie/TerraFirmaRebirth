@@ -1,5 +1,6 @@
 {
-    "tip": {
-      "translate": "tips.tip30"
-    }
+  "type": "tipsmod:simple",
+  "text": {
+    "translate": "tips.tip30"
+  }
 }

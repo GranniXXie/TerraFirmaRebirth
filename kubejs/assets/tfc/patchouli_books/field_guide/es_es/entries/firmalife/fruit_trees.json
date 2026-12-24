@@ -1,0 +1,177 @@
+{
+  "name": "Frutas de Firmalife",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:plant/fig_sapling",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Firmalife añade el cacao y la higuera. El clima para encontrar ejemplares silvestres y las condiciones para cultivarlos son dos datos distintos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Busca primero las zonas adecuadas en el mapa. Luego comprueba la humedad en el lugar donde plantarás el árbol."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cocoa",
+      "title": "Cacao",
+      "text": "Es poco común incluso en el clima adecuado.$(br)Temperatura media de $(cfg:temperature:20) a $(cfg:temperature:35) y agua subterránea de 220 a 400.$(br2)Cultivo: $(flcfg:climate.cocoa.temperature) y $(flcfg:climate.cocoa.hydration)% de humedad.$(br2)Pulsa $(k:key.use) sobre hojas con fruto con la mano vacía. Usa los granos para preparar $(l:firmalife/chocolate)chocolate$()."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=dormant]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=healthy]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=flowering]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=fruiting]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        }
+      ],
+      "text": "El cacao a lo largo del año."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "fig",
+      "title": "Higuera",
+      "text": "Busca higueras con una temperatura media de $(cfg:temperature:20) a $(cfg:temperature:35) y una precipitación de 125 a 215 mm.$(br2)Cultivo: $(flcfg:climate.fig.temperature) y $(flcfg:climate.fig.hydration)% de humedad. Producen higos en mayo."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=dormant]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=healthy]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=flowering]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=fruiting]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        }
+      ],
+      "text": "La higuera a lo largo del año."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 22
+}

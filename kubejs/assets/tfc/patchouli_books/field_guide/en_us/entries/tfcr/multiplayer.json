@@ -13,7 +13,7 @@
     {
       "type": "patchouli:text",
       "title": "Teams & Claims",
-      "text": "$(li)Press $(k:ftbteams.open_gui) to create or join an FTB Teams party; members share quest progress and claim permissions$()$(br)$(li)Open the chunk map from $(thing)JourneyMap's fullscreen map$() or the claim button in the $(thing)top-left$() of your inventory: $(thing)left-click$() claims, $(thing)Shift+left-click$() force-loads$()$(br)$(li)Force-loaded chunks are capped — save them for machines and farms that truly need to run$()$(br2)Anyone can alter unclaimed land. Claim your important builds."
+      "text": "Invite friends through FTB Teams in your inventory. Check which quests and claim permissions you share.$(br2)Claim your home on the chunk map. Save limited force-loaded chunks for machines that must keep running. Check the server rules."
     },
     {
       "type": "patchouli:text",

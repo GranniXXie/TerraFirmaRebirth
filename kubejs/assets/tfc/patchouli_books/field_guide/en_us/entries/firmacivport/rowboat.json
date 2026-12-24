@@ -41,7 +41,7 @@
           "6": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Rowboat frames",
       "enable_visualize": true,
       "text": "Face angled scaffolding inward. Check the corners."
     },
@@ -69,7 +69,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Fit the planks",
       "enable_visualize": true,
       "text": "Fit four matching hardwood planks per frame, such as hickory."
     },
@@ -97,7 +97,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Copper bolts",
       "enable_visualize": true,
       "text": "Hammer in off hand, fit four copper bolts per frame."
     },
@@ -127,7 +127,7 @@
           "R": "alekiships:oarlock[facing=south]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Oarlocks",
       "enable_visualize": true,
       "text": "Fit wrought iron oarlocks at the middle."
     },

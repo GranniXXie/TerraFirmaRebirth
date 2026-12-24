@@ -8,11 +8,15 @@ dropped into `mods/` manually.
 
 Install both dependencies on the client and server. Do not stack multiple builds of the same mod.
 
-- Build [TFCR Fixes 1.8.8](https://github.com/GranniXXie/tfcr-fixes/commit/a5cc482ac5b9007de86851a02da6472ee76299fe) and replace any previous build. The tested binary is 114,409 bytes with SHA-256 `c21071036cd86e62057346810daae0c3b50b564f7ce7400afb5e4ac8e06bb4f7`. Its city selector uses TFC Real World 4.2.3. The 1.1 runtime uses NeoForge 21.1.268, Minecraft 1.21.1 and Java 21.
+- Build [TFCR Fixes 1.8.12](https://github.com/GranniXXie/tfcr-fixes/commit/70dde65eb21bf8595c2dd0c2b625cec98f98f3a7) and replace any previous build. The tested binary is 125,996 bytes with SHA-256 `9bed481c09ff1e40f92b55e3759b0f858da946ec9549dc6d99b2cb245f03e6ed`. Its city selector uses TFC Real World 4.2.3. The 1.1 runtime uses NeoForge 21.1.268, Minecraft 1.21.1 and Java 21.
 - Install [Firma Civilization Unofficial Port 1.0.4](https://www.curseforge.com/minecraft/mc-mods/firma-civilization-unofficial-port/files/10458119) from project 1860146, file 10458119. SHA-256 `e0ee57c3e2c1b40647d27ccef1fb971806850d2cd320b0c24de541f469556ab1`. AlekiShips is embedded. The CurseForge entry is in the manifest.
 - Apply the matching KubeJS assets, data and scripts, FirmaCiv server config and FTB quest files. Keep an independent save backup before adding registry content. See the [test notes](../docs/codex/2026-12-25/arrival-and-progression.md).
 
-## 1.1 branch: required on both sides (not an overrides jar)
+The [tested client inventory](../docs/codex/2026-12-25/client.sha256) lists the active jars and three adapted shaders. To check your copy, run `python tools/check_candidate.py "/path/to/client"` from the repository root. The client list includes client-only mods.
+
+## Earlier 1.1 compatibility notes
+
+Use the build in the candidate section above. Earlier build numbers below identify the original tests and do not need to be installed alongside it.
 
 The file list inherited from the 1.0 manifest is **not** a 1.1 lockfile. Use the 1.1 snapshot plus
 [Create Animal Harness 0.2.0](https://www.curseforge.com/minecraft/mc-mods/create-animal-harness/files/10049641)
@@ -48,14 +52,14 @@ All Rights Reserved: do not put the JAR in overrides or mirror the binary. See t
   `getItems()`/`getStackingIds()` result for every `NotRottenIngredient` wrapper and clears selected static caches on level/world teardown).
 - Isolated sandbox A/B evidence: `docs/astra/2026-12-24-static-snow/evidence/memory-jar-ab-20261224.json`
   (live ItemStack instances 5.06M -> 0.65M, GC-after heap ~388 MB lower, clean exit, zero mixin/script errors).
-- **Requires `tfcr-fixes` 1.7.18 on both sides.** 1.7.17+ fixed an independent pre-existing crash: AllTheLeaks 1.1.12
+- **This test used `tfcr-fixes` 1.7.18 on both sides.** 1.7.17+ fixed an independent pre-existing crash: AllTheLeaks 1.1.12
   `UntrackedIssue001` vs JEI 19.76.1.484 `AbstractMethodError` on `LevelEvent.Unload` (dimension switch / respawn).
   **1.7.18 also fixes F028 cellar preservation tier inversion** (`tier 1/2/3` were mapped to `SHELVED_2`/`SHELVED_3`/`SHELVED` so ≤0°C regressed;
   now maps to `SHELVED`/`SHELVED_2`/`SHELVED_3` and `HUNG`/`HUNG_2`/`HUNG_3`, with stale-trait cleanup on transitions, item transfer and sealed vessels).
   `tfcr-fixes` 1.7.18 source is on `tfcr-fixes` `main` (merge `6d02db8`, report `RESULT-F028-1.7.18.md`); verified jar is 60,407 bytes, SHA-256
-  `07497a40e2f18314a3995b7ccf8f8a20ae8e5c022d3fa34ed339a2c8da31647c` — upload/publish it via the normal release flow.
+  `07497a40e2f18314a3995b7ccf8f8a20ae8e5c022d3fa34ed339a2c8da31647c`.
 - Server note: `tfcr-fixes` 1.7.18 targets the pack's fixed HardCore build `firmalifehardcore-neoforge-0.3.4-beta-tfc4.2.16-fix.jar`
-  (HardCore bytecode unchanged by the F028 fix; server and client must use the same HardCore fix jar and `tfcr-fixes` 1.7.18).
+  (HardCore bytecode unchanged by the F028 fix; server and client must use the same HardCore fix jar and matching TFCR Fixes versions).
 
 ## Our own builds (GitHub Releases)
 

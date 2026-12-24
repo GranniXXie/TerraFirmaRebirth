@@ -5197,6 +5197,7 @@
 	quest.72AAB20000000004.quest_desc: [
 		"Seal 10,000 mB of TFC beer in a TFC barrel. The recipe takes 691,200 ticks and produces aged beer as a fluid."
 		"Search for aged cider, sake or whiskey in the recipe viewer. This process is independent of Tavern maturity levels. Keep bottled Tavern wine out."
+		"To bottle beer instead, put 4000 mB of unaged TFC beer in a Tavern barrel. Close the lid and use the tap. This does not complete the aged beer objective."
 	]
 	quest.72AAB30000000001.title: "Take to the water"
 	quest.72AAB30000000001.quest_subtitle: "Find a place to build"
@@ -5208,7 +5209,7 @@
 	quest.72AAB30000000002.quest_subtitle: "Start with pine"
 	quest.72AAB30000000002.quest_desc: [
 		"Arrange a stick and lumber diagonally for a paddle. Bring a saw, axe and fire starter to the shore. Lay three stripped pine logs end to end along one horizontal axis."
-		"Saw off the tops, shape the three pieces with an axe and light the inside. Wait one pit-kiln cycle. Check the wood, orientation and bark if a step fails."
+		"Use the saw 5 times on each log, then the axe 6 times on each. Light the inside of the middle log with flint and steel. Wait one pit-kiln cycle. If a step fails, check the wood, orientation and bark."
 	]
 	quest.72AAB30000000003.title: "Sea trial"
 	quest.72AAB30000000003.quest_subtitle: "Paddle from the stern"

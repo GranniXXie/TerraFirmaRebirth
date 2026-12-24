@@ -24,12 +24,12 @@
           ]
         ],
         "mapping": {
-          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+          "F": "tfc:wood/stripped_log/pine[axis=x]",
+          "0": "tfc:wood/stripped_log/pine[axis=x]",
+          "B": "tfc:wood/stripped_log/pine[axis=x]"
         }
       },
-      "name": "Just a Log",
+      "name": "Three logs",
       "enable_visualize": false,
       "text": "Align three stripped logs."
     },
@@ -44,14 +44,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]"
         }
       },
-      "name": "Weird Slabs",
+      "name": "Saw off the tops",
       "enable_visualize": false,
-      "text": "Saw off the three tops."
+      "text": "Use the saw 5 times on each log."
     },
     {
       "type": "patchouli:multiblock",
@@ -64,14 +64,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=true]"
         }
       },
-      "name": "A Strange Sculpture",
+      "name": "Hollow the hull",
       "enable_visualize": false,
-      "text": "Shape with an axe, then ignite inside."
+      "text": "Use the axe 6 times on each, then light the middle."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,151 @@
+{
+  "name": "Apicultura",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:beehive",
+  "read_by_default": true,
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Busca un panal que gotee miel. Deja el árbol en pie y mira el panal con una azada.$(br2)$(li)$(l:firmalife/beekeeping#bait)¿Sin colmenas silvestres?$()$(li)$(l:firmalife/beekeeping#beeswax)Primero la cera$()$(li)$(l:firmalife/beekeeping#winter)Reservas de invierno$()$(li)$(l:firmalife/beekeeping_reference)Especies y salud$()"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "A": "tfc:wood/log/oak[axis=z]",
+          "B": "firmalife:wild_beehive[facing=north,honey=true]"
+        }
+      },
+      "name": "Colmena silvestre",
+      "text": "Busca bajo los troncos. Talar el árbol puede provocar al enjambre."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/skep",
+      "text": "Lleva una colmena de paja por viaje. Solo cabe una ración de miel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca la colmena de paja a 15 bloques o menos de una colmena silvestre activa. Un rastro de partículas indica el traslado. Espera a que termine y confirma con la azada que haya reina antes de moverla.",
+      "title": "Captura una colonia"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa un panal aromático o silvestre en una colmena de paja sin reina. Planta al menos 31 flores válidas a cinco bloques o menos en cada eje. Una flor alta cuenta una vez.",
+      "title": "Usar cebo",
+      "anchor": "bait"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/aromatic_honeycomb",
+      "text": "Con cebo, calor y flores, cada revisión diaria tiene una probabilidad de 1/8 de atraer a una reina."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beehive_frame",
+      "recipe2": "firmalife:crafting/beehive"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca cinco maderas en X para hacer un marco. La receta de la colmena usa dos. Reserva al menos otro para la miel.",
+      "title": "Marcos vacíos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Colócala a cinco bloques o menos de la colmena de paja habitada. Deja libres la parte superior y los cuatro lados. Abre la tapa e inserta un marco vacío con el botón derecho.",
+      "title": "La mudanza"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Espera a que la temperatura supere el umbral de la colonia y termine el traslado. Antes de retirar la colmena de paja, revisa reina, temperatura y flores con la azada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mantén al menos diez flores válidas a un máximo de cinco bloques por eje. Comprueba el recuento con la azada. Deja un marco vacío y revisa si hay parásitos.",
+      "title": "Primera miel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al anochecer abre la tapa y retira marcos con la mano vacía para reducir las picaduras. Deja alimento y repón los marcos. Para fomentar la división, deja que llenen los cuatro huecos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beeswax",
+      "anchor": "beeswax",
+      "text": "La reina se queda en la colmena. Lleva el marco raspado a la centrifugadora."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Toma el cuchillo con el cursor y haz clic derecho en el marco lleno o combina ambos en la cuadrícula. Recoge la cera y el marco raspado.",
+      "title": "Primero la cera"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/centrifuge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Introduce el marco raspado en la centrifugadora. Gírala a mano con el botón de usar o conecta un eje arriba. Recoge la miel cruda al lado y reutiliza el marco vacío.",
+      "title": "Extrae la miel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con frío o sin cuadros útiles, la colonia gasta una reserva cada 12 días. La reina puede morir de hambre. Añade cuadros de miel o azúcar antes del invierno. En primavera usa cuadros vacíos.",
+      "title": "Reservas de invierno",
+      "anchor": "winter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sugared_beehive_frame",
+      "recipe2": "firmalife:crafting/honeyed_beehive_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/insulating_beehive_frame",
+      "text": "Combina miel cruda fresca con un marco vacío para preparar una reserva de invierno."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Combina un marco con lana de TFC. Un marco aislante baja el umbral de frío 2 °C. Varios no se acumulan. Un invernadero válido puede ayudar. Comprueba la lectura con la azada y conserva las flores."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca una colmena sin reina con marcos vacíos a cinco bloques o menos de la original. Deja espacio libre en torno a ambas y permite que la sana acumule cuatro porciones de miel con tiempo cálido.",
+      "title": "División"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La reina debe madurar. Una fertilidad mayor acorta la espera. No muevas las colmenas mientras veas partículas. Vuelve a cosechar cuando llegue la nueva reina."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Comprueba reina, marco vacío, temperatura por encima del límite, diez flores y espacio libre arriba y a los lados. La producción tarda un tiempo.",
+      "title": "¿Aún no hay miel?",
+      "anchor": "check"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los parásitos pueden frenar la producción de miel. Usa la azada y separa las colonias enfermas.$(br2)$(l:firmalife/beekeeping_reference)Especies y protección$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/jarring_food/raw_honey"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/unjarring_food/raw_honey"
+    }
+  ]
+}

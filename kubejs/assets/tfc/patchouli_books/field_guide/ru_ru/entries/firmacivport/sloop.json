@@ -54,7 +54,7 @@
           "a": "firmacivport:watercraft_frame_flat"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Каркас шлюпа",
       "enable_visualize": true,
       "text": "Сверьте нос и корму со схемой."
     },
@@ -95,7 +95,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=3]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Обшивка",
       "enable_visualize": true,
       "text": "Вставьте по четыре доски твёрдой породы, например дуба."
     },
@@ -136,7 +136,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Медные болты",
       "enable_visualize": true,
       "text": "С молотом во второй руке установите по четыре медных болта."
     },
@@ -179,7 +179,7 @@
           "R": "alekiships:cleat[facing=south]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Утки для канатов",
       "enable_visualize": true,
       "text": "Поставьте стальные кнехты. Дальше следуйте подсказкам синего молотка."
     },

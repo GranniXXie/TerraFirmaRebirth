@@ -24,12 +24,12 @@
           ]
         ],
         "mapping": {
-          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+          "F": "tfc:wood/stripped_log/pine[axis=x]",
+          "0": "tfc:wood/stripped_log/pine[axis=x]",
+          "B": "tfc:wood/stripped_log/pine[axis=x]"
         }
       },
-      "name": "Just a Log",
+      "name": "三根原木",
       "enable_visualize": false,
       "text": "先排三节去皮原木。"
     },
@@ -44,14 +44,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]"
         }
       },
-      "name": "Weird Slabs",
+      "name": "锯去顶部",
       "enable_visualize": false,
-      "text": "锯去三节顶部。"
+      "text": "用锯加工每节 5 次。"
     },
     {
       "type": "patchouli:multiblock",
@@ -64,14 +64,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=true]"
         }
       },
-      "name": "A Strange Sculpture",
+      "name": "挖空船身",
       "enable_visualize": false,
-      "text": "用斧继续削到图示形状，再从内部点火。"
+      "text": "每节再斧削 6 次，在中段内侧点火。"
     },
     {
       "type": "patchouli:text",

@@ -106,6 +106,23 @@ def main() -> int:
         for name in set(images):
             if not (ASSETS / "kubejs" / name).is_file():
                 errors.append(f"Missing illustration {name}")
+    # Tips 21.1 uses a typed codec. A legacy tip object silently loses every hint.
+    tips = ASSETS / "tips"
+    ids = set()
+    for path in (tips / "tips").glob("*.json"):
+        tip = json.loads(read(path))
+        key = tip.get("text", {}).get("translate")
+        if tip.get("type") != "tipsmod:simple" or not key or key in ids:
+            errors.append(f"Invalid tip or duplicate translation key in {path.name}")
+        elif key:
+            ids.add(key)
+    if not ids:
+        errors.append("No pack tips found")
+    for lang in LANGS:
+        values = json.loads(read(tips / "lang" / f"{lang}.json"))
+        if not ids.issubset(values) or any(not str(values.get(k, "")).strip() for k in ids):
+            errors.append(f"Missing tip translation in {lang}")
+    print(f"{len(ids)} translated loading tips")
     print(f"{len(chapter_files)} chapters, {len(graph)} quest nodes, {len(counts)} unique IDs, "
           f"{len(refkeys)} keys per locale, {len(refimages)} illustrations")
     if errors:

@@ -1,0 +1,151 @@
+{
+  "name": "养蜂实务",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:beehive",
+  "read_by_default": true,
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "先找滴蜜的野蜂巢，留着树。带一把锄头，瞄准蜂巢读数。$(br2)$(li)$(l:firmalife/beekeeping#bait)没有野蜂怎么办$()$(li)$(l:firmalife/beekeeping#beeswax)先刮蜡$()$(li)$(l:firmalife/beekeeping#winter)蜂箱过冬$()$(li)$(l:firmalife/beekeeping_reference)蜂种与病害$()"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "A": "tfc:wood/log/oak[axis=z]",
+          "B": "firmalife:wild_beehive[facing=north,honey=true]"
+        }
+      },
+      "name": "野蜂巢",
+      "text": "巢挂在原木下。砍树也会惊动蜂群。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/skep",
+      "text": "一次只带一篮。蜂篮只能存一份蜜。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把蜂篮放在活跃野蜂巢的 15 格内。两者之间飞起一串粒子，说明分蜂已经开始。等粒子消失，用锄头看蜂篮，确认有蜂王再搬。",
+      "title": "用蜂篮接蜂"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "拿诱饵右键没有蜂王的蜂篮。在蜂篮周围各方向 5 格内准备至少 31 朵有效花，双格花只算一朵。",
+      "title": "没有野蜂时",
+      "anchor": "bait"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/aromatic_honeycomb",
+      "text": "有诱饵、够暖且花足够时，每个蜂群更新日有 1/8 概率引来蜂王。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beehive_frame",
+      "recipe2": "firmalife:crafting/beehive"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "五块木料摆成 X 形，做出一张空巢框。两张会用来造蜂箱，再留至少一张给蜜蜂存蜜。",
+      "title": "制作空巢框"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把蜂箱放在有蜂王的蜂篮 5 格内，顶部与四周留空，别让箱体紧贴墙或别的蜂箱。打开盖子，右键放入空巢框。",
+      "title": "迁入蜂箱"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "等气温超过蜂群的耐寒下限，分蜂完成后用锄头查看新箱。检查蜂王、温度和花数，再决定是否搬走蜂篮。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以蜂箱为中心，沿每个轴向外 5 格的范围内至少要有 10 朵有效花。用锄头看实际计数。先留一张空巢框，检查蜂群有没有感染。",
+      "title": "开始产蜜"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "天黑再开盖，空手取出巢框，能减少被蜇的风险。留够口粮并补上空巢框。若只想扩群，先把四个位置都留给蜜蜂储蜜。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/beeswax",
+      "anchor": "beeswax",
+      "text": "蜂王留在蜂箱里。下一步把刮过的巢框拿去离心。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在物品栏拿起小刀，右键满巢框，或把两者放进合成栏。收下蜂蜡，取回刮过的巢框。",
+      "title": "先刮蜡"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/centrifuge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "往离心机里放刮过的巢框，右键手动转动，也可以在上方接传动轴。完成后在机器旁拾取生蜂蜜，回收空巢框再用。",
+      "title": "离心取蜜"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "持续低温或缺巢框时，蜂群每 12 个更新日消耗一份存蜜。断粮会危及蜂王。寒潮前填入带蜜或加糖巢框，回暖后换回空框。",
+      "title": "蜂箱过冬",
+      "anchor": "winter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sugared_beehive_frame",
+      "recipe2": "firmalife:crafting/honeyed_beehive_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/insulating_beehive_frame",
+      "text": "留一份新鲜生蜂蜜和空巢框合成带蜜巢框，可在天冷时回填蜂箱。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "空巢框加群峦羊毛，装入一张就能让耐寒下限降低 2 °C，多放不会叠加。合规温室能帮助保温，但要看锄头读数，别忘了花。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在老箱 5 格以内放一只无王新箱，放好空框，两箱都留出通风空间。暖天让健康蜂群攒足四份蜜。",
+      "title": "分蜂"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蜂王需要一定年龄，繁殖能力高会缩短等待。看到粒子后先别搬箱，等新箱显示有王再恢复收蜜。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "有蜂王吗？有空巢框吗？温度高于下限吗？有 10 朵花吗？顶部和四边是否被完整方块堵住？满足这些仍要等生产判定。",
+      "title": "蜂箱不产蜜",
+      "anchor": "check"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "寄生感染会让产蜜几乎停摆。留意锄头读数，病箱单独照料。$(br2)$(l:firmalife/beekeeping_reference)查看蜂种及防护$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/jarring_food/raw_honey"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/unjarring_food/raw_honey"
+    }
+  ]
+}

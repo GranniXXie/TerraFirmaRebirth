@@ -1,0 +1,40 @@
+{
+  "name": "Tu primera cosecha",
+  "category": "tfc:tfcr",
+  "icon": "kaleidoscope_tavern:tap",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Empieza con bayas",
+      "text": "Reúne 48 arándanos frescos, un cubo de madera, una tina, un tonel, un grifo y botellas vacías de taberna. Aparta 16 arándanos.$(br2)Pisa 8 arándanos en la tina para obtener 1000 mB de zumo. Usa $(k:key.use) con el cubo vacío para recogerlo. Vacía la tina entre tandas hasta llenar cuatro cubos."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Primero el zumo",
+      "text": "Reserva un espacio de 3×3×3. Coloca el tonel desde el lado del futuro grifo. Abre la tapa y vierte cuatro cubos del mismo zumo, 4000 mB en total.$(br2)Añade los 16 arándanos frescos. Pulsa en el borde de la abertura con la mano vacía para cerrar la tapa. Comprueba que haya empezado la fermentación. Una mezcla incorrecta da vinagre."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "¿Qué uvas elijo?",
+      "text": "Ocho uvas frescas de un color dan un cubo. Los zumos morado, tinto y blanco fermentan por separado sin añadidos. El zumo verde necesita azúcar.$(br2)Usa un solo zumo por tonel. En las recetas con aditivo, una unidad da solo una ración. Usa 16 para una tanda completa. Reserva las botellas para el final."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Embotellado",
+      "text": "Instala el grifo en el centro de la cara frontal. Coloca justo debajo una botella vacía de taberna con un bloque de apoyo bajo la botella. Pulsa $(k:key.use) en el grifo y recoge la botella llena.$(br2)De las 16 raciones quedarán 15. Si no sale nada, revisa la cara del tonel, la botella y el estado de la fermentación."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Maduración",
+      "text": "El vino madura en el tonel de taberna del nivel 1 al 6. Al embotellarlo retiras esa ración. Las recetas de maduración del barril sellado de TFC son distintas.$(br2)El tonel ocupa 27 bloques. Carry On no puede levantarlo. Vacíalo antes de desmontarlo. Evita girar una sola pieza con el martillo."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dos opciones",
+      "anchor": "base_drinks",
+      "text": "Puedes embotellar cerveza, sidra, ron, sake, vodka y los tres tipos de whisky de TFC.$(br2)Vierte cuatro cubos de una sola bebida (4000 mB) en un tonel de la taberna vacío. Cierra sin añadir nada. Usa el grifo y botellas de vino vacías.$(br2)Para la misión de cerveza añeja, sella aparte 10 000 mB en un barril de TFC."
+    }
+  ]
+}

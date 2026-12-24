@@ -1,0 +1,17 @@
+{
+  "name": "Aislamiento del alto horno",
+  "category": "tfc:mechanics",
+  "icon": "tfcbetterbf:insulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Puedes montar una chimenea compacta. En cada nivel, deja el centro vacío y coloca un bloque de $(l:metalworking/fire_clay#fire_bricks)ladrillos refractarios$() en cada punto cardinal. Con el aislante en la mano, pulsa $(k:key.use) sobre cada uno de los cuatro bloques. Consulta el montaje del $(l:metalworking/blast_furnace)alto horno$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcbetterbf:crafting/insulation",
+      "text": "Cada pieza consume 3 chapas de hierro forjado y 1 fundente. Para un nivel de cuatro caras necesitas 12 chapas y 4 fundentes. Esta chimenea sustituye al anillo normal."
+    }
+  ],
+  "read_by_default": true
+}

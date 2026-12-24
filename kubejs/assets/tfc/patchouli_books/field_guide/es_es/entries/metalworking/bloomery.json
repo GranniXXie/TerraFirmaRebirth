@@ -1,0 +1,79 @@
+{
+  "name": "Bajo horno",
+  "category": "tfc:metalworking",
+  "icon": "tfc:bloomery",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para dar el salto al hierro forjado reúne hematita, limonita o magnetita. Al fundirlas obtienes hierro fundido. El $(thing)bajo horno$() lo transforma en una masa de hierro que se puede trabajar en el yunque. También sirven otros objetos que den hierro fundido al calentarlos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/bloomery",
+      "text": "La puerta del horno se fabrica con ocho chapas dobles de bronce."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:bloomery",
+      "enable_visualize": true,
+      "name": "Bajo horno",
+      "text": "La estructura mínima. Pulsa $(k:key.use) para abrir o cerrar la puerta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Echa por arriba mineral y carbón vegetal juntos. Calcula 2 de carbón por cada 100 mB de hierro fundido y haz montones de al menos 2 carbones. Hasta que el horno acepte ambos materiales no verás la pila gris.$(br2)Cada nivel admite $(cfg:bloomeryCapacity) objetos, contando el carbón. Con tres niveles caben $(cfg:bloomeryTotalCapacity)."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/bloomery_hole.png"
+      ],
+      "border": true,
+      "text": "Introduce ambos ingredientes por la boca de la chimenea."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cierra la puerta y enciende el horno. Con el día normal tarda unas 12 horas del juego. Cada 100 mB completos y 2 carbones dan una masa en bruto. También se gasta el exceso.$(br2)Al apagarse, pica varias veces el bloque de hierro para sacar las masas."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:bloom[layers=8]"
+        }
+      },
+      "enable_visualize": false,
+      "name": "Bloque de hierro esponjoso",
+      "text": "Un bloque con varias masas de hierro."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/refined_iron_bloom",
+      "text": "Forja la masa en bruto en un $(l:metalworking/anvils)yunque$() para refinarla."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/ingot/wrought_iron",
+      "text": "Vuelve a forjar la masa refinada hasta obtener un lingote de hierro forjado."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Consejos de herrería",
+      "text": "Si reduces la altura, el exceso sale por delante. Para recuperar una carga sin encender, desmonta la puerta y deja la pila intacta.$(br2)Si vuelves a fundir la masa, volverás a tener hierro fundido. Trabájala en el yunque."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "tfc:raw_iron_bloom": 7,
+    "tfc:refined_iron_bloom": 8
+  }
+}

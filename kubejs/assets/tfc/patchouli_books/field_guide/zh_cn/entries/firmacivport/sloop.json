@@ -54,7 +54,7 @@
           "a": "firmacivport:watercraft_frame_flat"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "帆船船架",
       "enable_visualize": true,
       "text": "按投影摆好船架，检查首尾。"
     },
@@ -95,7 +95,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=3]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "铺设木板",
       "enable_visualize": true,
       "text": "每格加四块硬木木板，如橡木。"
     },
@@ -136,7 +136,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "安装铜螺栓",
       "enable_visualize": true,
       "text": "副手持锤，每格装四枚铜螺栓。"
     },
@@ -179,7 +179,7 @@
           "R": "alekiships:cleat[facing=south]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "安装系缆桩",
       "enable_visualize": true,
       "text": "安装钢制系缆桩。蓝锤提示会指引后续装配。"
     },

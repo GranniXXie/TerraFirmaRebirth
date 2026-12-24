@@ -41,7 +41,7 @@
           "6": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Armazón del bote",
       "enable_visualize": true,
       "text": "Orienta los armazones inclinados hacia dentro. Revisa las esquinas."
     },
@@ -69,7 +69,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Tablas del casco",
       "enable_visualize": true,
       "text": "Pon cuatro tablones iguales de madera dura por armazón, por ejemplo de nogal americano."
     },
@@ -97,7 +97,7 @@
           "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Pernos de cobre",
       "enable_visualize": true,
       "text": "Martillo en la otra mano y cuatro pernos de cobre por armazón."
     },
@@ -127,7 +127,7 @@
           "R": "alekiships:oarlock[facing=south]"
         }
       },
-      "name": "Rowboat Scaffolding",
+      "name": "Chumaceras",
       "enable_visualize": true,
       "text": "Monta las chumaceras de hierro forjado en el centro."
     },

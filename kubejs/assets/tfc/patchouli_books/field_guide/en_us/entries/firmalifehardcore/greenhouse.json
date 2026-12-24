@@ -20,7 +20,7 @@
     {
       "type": "patchouli:text",
       "title": "Beehives & Inspection",
-      "text": "In a valid greenhouse, $(l:tfcr/pack_changes#hives)wooden and wild hives$() use indoor temperature. Bees still need flowers, a colony and combs.$(br2)Stale hoe or Jade reading? Run $(thing)/flbg refresh$() nearby (radius 12 blocks).$(br2)Check from inside with $(thing)/flhc cellar info$() (permission level 2)."
+      "text": "$(l:tfcr/pack_changes#hives)Skeps and hives$() use indoor temperature. For stale hoe or Jade readings, run $(thing)/flbg refresh$() nearby. It checks a 12-block radius.$(br2)Admins can run $(thing)/flhc cellar info$() inside the room with permission level 2."
     }
   ],
   "read_by_default": true,

@@ -1,0 +1,17 @@
+{
+  "name": "Armario para tarros",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:wood/jarbnet/pine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Guarda $(l:mechanics/jarring)tarros$(), velas y jarras. Con la mano vacía, mantén pulsado $(k:key.sneak) y usa $(k:key.use) para abrir o cerrar las puertas. Una vela encendida dentro da un poco de luz."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/jarbnet/acacia"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

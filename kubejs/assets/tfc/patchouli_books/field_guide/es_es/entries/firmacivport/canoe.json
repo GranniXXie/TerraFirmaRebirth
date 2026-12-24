@@ -24,12 +24,12 @@
           ]
         ],
         "mapping": {
-          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+          "F": "tfc:wood/stripped_log/pine[axis=x]",
+          "0": "tfc:wood/stripped_log/pine[axis=x]",
+          "B": "tfc:wood/stripped_log/pine[axis=x]"
         }
       },
-      "name": "Just a Log",
+      "name": "Tres troncos",
       "enable_visualize": false,
       "text": "Alinea tres troncos pelados."
     },
@@ -44,14 +44,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]"
         }
       },
-      "name": "Weird Slabs",
+      "name": "Corte superior",
       "enable_visualize": false,
-      "text": "Sierra las tres partes superiores."
+      "text": "Usa la sierra 5 veces en cada tronco."
     },
     {
       "type": "patchouli:multiblock",
@@ -64,14 +64,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=true]"
         }
       },
-      "name": "A Strange Sculpture",
+      "name": "Vaciado del casco",
       "enable_visualize": false,
-      "text": "Dale forma con el hacha y prende el interior."
+      "text": "Usa el hacha 6 veces en cada uno. Enciende el central."
     },
     {
       "type": "patchouli:text",

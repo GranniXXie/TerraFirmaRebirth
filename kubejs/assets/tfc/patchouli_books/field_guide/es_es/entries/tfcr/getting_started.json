@@ -8,27 +8,27 @@
     {
       "type": "patchouli:text",
       "title": "El comienzo",
-      "text": "Al aparecer recibes un kit inicial: el $(thing)Libro de misiones$(), la $(thing)Guía de campo$() (este libro), el $(thing)Manual del ingeniero$(), un $(thing)Termómetro$(), una $(thing)Mochila sofisticada$() que se viste como armadura y unas $(thing)Perneras de lana$() abrigadas.$(br2)Tus primeros 20 minutos tienes un $(thing)periodo de gracia$() que te protege de la temperatura: úsalo para orientarte. Primer paso: abre el Libro de misiones y empieza el capítulo de la Edad de Piedra."
+      "text": "Empieza por las misiones de la Edad de Piedra. Tu equipo incluye esta guía, el manual del ingeniero y un termómetro. Ponte las calzas de lana y la mochila.$(br2)Aprovecha la protección inicial contra el frío y el calor para buscar agua dulce, piedras, ramas y un lugar donde acampar."
     },
     {
       "type": "patchouli:text",
       "title": "Un mundo real",
-      "text": "Este pack usa $(thing)TFC: Real World$(): el mundo no es aleatorio, es nuestro planeta — continentes, océanos, altitud y zonas climáticas de Köppen provienen de datos geográficos reales (proyección Equal Earth).$(br2)Por defecto apareces cerca de las coordenadas reales de $(thing)Pekín, China$() (39,9°N, 116,4°E). La temperatura y las precipitaciones varían de forma realista con la latitud: más frío hacia los polos, más calor hacia el ecuador, y la duración de las estaciones también depende de la latitud.$(br2)La Tierra es redonda — sigue hacia el norte y de verdad llegarás al Polo Norte. Marca puntos de ruta en JourneyMap antes de cada expedición."
+      "text": "El mapa sigue la geografía real. Al entrar por primera vez en un mundo o servidor, elige una ciudad o quédate donde estás. El nombre marca un lugar sin edificios prefabricados.$(br2)Ponte de acuerdo con el grupo antes de confirmar. La elección es definitiva. El juego buscará suelo seguro para tu reaparición."
     },
     {
       "type": "patchouli:text",
       "title": "Controles habituales",
-      "text": "Se muestran con tus teclas reales; reasígnalas en Controles si lo necesitas:$(br2)$(li)$(k:jei.showRecipe) / $(k:jei.showUses): ver recetas / usos del objeto señalado (JEI)$()$(br)$(li)$(k:jei.bookmark): guardar un objeto en marcadores de JEI$()$(br)$(li)$(k:journeymap.map_toggle_alt): mapa a pantalla completa (JourneyMap)$()$(br)$(li)$(k:journeymap.create_waypoint): crear un punto de interés$()$(br)$(li)$(k:corpse.death_history): historial de muertes (Corpse)$()$(br)$(li)$(k:curios.open.desc): accesorios$()$(br)$(li)$(k:sophisticatedbackpacks.open_backpack): abrir la mochila equipada$()$(br)$(li)$(k:togglePerspective): cambiar de cámara$()"
+      "text": "Apunta al objeto.$(br2)$(li)$(k:jei.showRecipe) receta, $(k:jei.showUses) usos$(li)$(k:jei.bookmark) favorito$(li)$(k:curios.open.desc) accesorios$(li)$(k:sophisticatedbackpacks.open_backpack) mochila$(li)$(k:togglePerspective) cambiar vista$(br2)Revisa los controles si la mochila y los marcadores comparten tecla."
     },
     {
       "type": "patchouli:text",
       "title": "JourneyMap",
-      "text": "El minimapa de la esquina es de JourneyMap.$(br2)$(li)$(k:journeymap.map_toggle_alt) abre el mapa completo; $(k:journeymap.zoom_in)/$(k:journeymap.zoom_out) para el zoom$()$(br)$(li)$(k:journeymap.create_waypoint) marca tu posición: pepitas de mineral en superficie y pozos de arcilla merecen un marcador$()$(br)$(li)Al morir se crea un $(thing)marcador de muerte$(); combínalo con $(k:corpse.death_history) para recuperar tu cuerpo$()$(br2)Los atajos y la apariencia se ajustan en las opciones de JourneyMap (arriba a la derecha del mapa completo)."
+      "text": "Abre el mapa con $(k:journeymap.map_toggle_alt). Acerca o aleja la vista con $(k:journeymap.zoom_in) y $(k:journeymap.zoom_out).$(br2)Marca el campamento con $(k:journeymap.create_waypoint). Señala también arcilla, minerales y frutales.$(br2)Si mueres, compara el marcador con el historial de $(k:corpse.death_history)."
     },
     {
       "type": "patchouli:text",
       "title": "Protección con FTB Chunks",
-      "text": "La protección de terreno la gestiona FTB Chunks.$(br2)$(li)Pulsa $(k:ftbteams.open_gui) para crear o unirte a un equipo de FTB Teams$()$(br)$(li)Hay dos formas de abrir el mapa de chunks: el $(thing)botón de reclamación del mapa completo de JourneyMap$(), o pulsa $(k:inventory) y haz clic en el botón de reclamación de la $(thing)esquina superior izquierda$() del inventario$()$(br)$(li)En el mapa de chunks: $(thing)clic izquierdo$() reclama, $(thing)Mayús+clic izquierdo$() fuerza la carga$()$(br2)Cofres, máquinas y cultivos dentro de tus chunks están a salvo de otros jugadores. En servidores, lo no reclamado no está protegido: reclama tu base cuanto antes."
+      "text": "En el inventario abre FTB Teams, crea un equipo e invita a tus amigos. Puedes asignar una tecla en Controles.$(br2)Abre el mapa de parcelas arriba a la izquierda. Haz clic para reclamar una zona. Mayús y clic solicita su carga permanente, sujeta al límite del servidor.$(br2)$(l:tfcr/multiplayer)Multijugador$()"
     },
     {
       "type": "patchouli:image",
@@ -42,7 +42,7 @@
     {
       "type": "patchouli:text",
       "title": "Consejos para novatos",
-      "text": "$(li)Si una receta vanilla no aparece en JEI, el pack la eliminó o la reescribió: fíate del Libro de misiones y de esta guía$()$(br)$(li)La comida se pudre. Séllala en vasijas de cerámica al principio; construye una bodega más adelante$()$(br)$(li)$(thing)0–40 °C$() es la franja segura de temperatura; fuera de ella recibes daño: vigila el termómetro en verano e invierno$()$(br)$(li)Las herramientas de piedra no se reparan; talla primero un cuchillo de piedra$()$(br)$(li)¿Atascado? Primero el Libro de misiones, luego esta guía: la respuesta casi siempre está dentro$()"
+      "text": "La comida se estropea. Recoge poca y guárdala en vasijas selladas. Mira el termómetro antes de salir.$(br2)Aquí no puedes fabricar botes sencillos. Para cruzar un río, talla una $(l:firmacivport/canoe)canoa$().$(br2)Consulta la $(l:tfcr/pack_changes#distance)distancia de visión$()."
     }
   ]
 }

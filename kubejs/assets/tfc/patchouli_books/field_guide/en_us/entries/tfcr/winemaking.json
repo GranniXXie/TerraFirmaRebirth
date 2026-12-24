@@ -1,0 +1,40 @@
+{
+  "name": "A First Batch of Wine",
+  "category": "tfc:tfcr",
+  "icon": "kaleidoscope_tavern:tap",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Start with berries",
+      "text": "Gather 48 fresh blueberries, a wooden bucket, a pressing tub, a tavern barrel, a tap and empty tavern bottles. Set 16 berries aside.$(br2)Stomp 8 berries in the tub for 1000 mB of juice. Use $(k:key.use) on the tub with an empty wooden bucket. Drain each batch before pressing the next. Repeat for four buckets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Juice first",
+      "text": "Leave a 3×3×3 space. Stand on the side you want the tap to face when you place the barrel. Open the lid and pour in four buckets of the same juice, 4000 mB in total.$(br2)Add the 16 reserved fresh blueberries. Use the top rim beside the opening with an empty hand to close the lid. Check for brewing on the barrel. An invalid batch turns to vinegar."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Which grapes?",
+      "text": "Eight fresh grapes of one colour give one bucket. Purple, red and white juice each ferment on their own. Green grape juice needs sugar.$(br2)Use one juice per barrel. For recipes with an extra ingredient, one portion makes just one serving. Use 16 for a full batch. Keep the bottles out of the barrel."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bottling",
+      "text": "Mount the tap on the centre block of the front face. Place an empty tavern bottle directly below the tap with support under the bottle. Use $(k:key.use) on the tap. Collect the filled bottle.$(br2)A full batch now has 15 servings left. If nothing flows, check the front face, the bottle type and the brewing status."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Aging and moving",
+      "text": "Tavern wine ages in the brewing barrel from level 1 to 6. Bottling takes that serving out. Aging in a sealed TFC barrel uses separate recipes.$(br2)The brewing barrel spans 27 blocks. Carry On cannot lift it. Empty it before dismantling it. Avoid turning a single part with a hammer."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bottling TFC drinks",
+      "anchor": "base_drinks",
+      "text": "TFC beer, cider, rum, sake, vodka and all three whiskeys can go into Tavern bottles.$(br2)Fill an empty Tavern barrel with four buckets of one base drink (4000 mB). Close the lid without adding anything. Use the tap and empty wine bottles.$(br2)For the aged beer quest, seal a separate 10000 mB of beer in a TFC barrel."
+    }
+  ]
+}

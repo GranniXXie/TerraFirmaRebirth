@@ -1,0 +1,17 @@
+{
+  "name": "Теплоизоляция доменной печи",
+  "category": "tfc:mechanics",
+  "icon": "tfcbetterbf:insulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для компактной трубы $(l:metalworking/blast_furnace)доменной печи$() оставьте центр пустым. На каждом ярусе поставьте с четырёх сторон по блоку $(l:metalworking/fire_clay#fire_bricks)огнеупорного кирпича$(). Держа теплоизоляцию, нажмите $(k:key.use) на каждом из четырёх блоков."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcbetterbf:crafting/insulation",
+      "text": "На одну панель нужны 3 листа кованого железа и 1 флюс. На ярус из четырёх панелей уйдёт 12 листов и 4 флюса. Такой ярус заменяет обычное кольцо."
+    }
+  ],
+  "read_by_default": true
+}

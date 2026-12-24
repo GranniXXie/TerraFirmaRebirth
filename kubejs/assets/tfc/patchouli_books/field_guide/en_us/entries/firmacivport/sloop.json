@@ -54,7 +54,7 @@
           "a": "firmacivport:watercraft_frame_flat"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Sloop frames",
       "enable_visualize": true,
       "text": "Match the preview and check bow and stern."
     },
@@ -95,7 +95,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=3]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Fit the planks",
       "enable_visualize": true,
       "text": "Add four hardwood planks per frame, such as oak."
     },
@@ -136,7 +136,7 @@
           "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Copper bolts",
       "enable_visualize": true,
       "text": "Hold a hammer off hand. Fit four copper bolts per frame."
     },
@@ -179,7 +179,7 @@
           "R": "alekiships:cleat[facing=south]"
         }
       },
-      "name": "Sloop Scaffolding",
+      "name": "Fit the cleats",
       "enable_visualize": true,
       "text": "Install steel cleats. Follow the blue hammer prompts to finish fitting out."
     },

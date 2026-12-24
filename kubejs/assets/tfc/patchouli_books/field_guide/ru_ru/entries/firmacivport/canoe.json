@@ -24,12 +24,12 @@
           ]
         ],
         "mapping": {
-          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
-          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+          "F": "tfc:wood/stripped_log/pine[axis=x]",
+          "0": "tfc:wood/stripped_log/pine[axis=x]",
+          "B": "tfc:wood/stripped_log/pine[axis=x]"
         }
       },
-      "name": "Just a Log",
+      "name": "Три бревна",
       "enable_visualize": false,
       "text": "Выложите три обтёсанных бревна."
     },
@@ -44,14 +44,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=5,facing=east,end=true]"
         }
       },
-      "name": "Weird Slabs",
+      "name": "Распил",
       "enable_visualize": false,
-      "text": "Спилите верх у трёх брёвен."
+      "text": "По 5 раз пройдитесь пилой по каждому бревну."
     },
     {
       "type": "patchouli:multiblock",
@@ -64,14 +64,14 @@
           ]
         ],
         "mapping": {
-          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
-          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
-          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+          "F": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/pine[canoe_carved=11,facing=east,end=true]"
         }
       },
-      "name": "A Strange Sculpture",
+      "name": "Обтёска",
       "enable_visualize": false,
-      "text": "Придайте форму топором и подожгите изнутри."
+      "text": "По 6 раз обработайте каждое топором. Подожгите среднее."
     },
     {
       "type": "patchouli:text",
