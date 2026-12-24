@@ -1,0 +1,1737 @@
+{
+  "focus_recipes": {
+    "aeronautics_harness:cart_axle": {
+      "makes": [
+        "aeronautics_harness:cart_axle"
+      ],
+      "missing": [],
+      "requires": [
+        "#minecraft:planks",
+        "#aeronautics_harness:timbers",
+        "#c:rods/wooden"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "aeronautics_harness:hitch": {
+      "makes": [
+        "aeronautics_harness:hitch"
+      ],
+      "missing": [],
+      "requires": [
+        "#minecraft:planks",
+        "#aeronautics_harness:timbers"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "aeronautics_harness:large_wide_wheel": {
+      "makes": [
+        "aeronautics_harness:large_wide_wheel"
+      ],
+      "missing": [],
+      "requires": [
+        "aeronautics_harness:large_iron_rim_wheel"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "aeronautics_harness:large_wooden_wheel": {
+      "makes": [
+        "aeronautics_harness:large_wooden_wheel"
+      ],
+      "missing": [],
+      "requires": [
+        "#minecraft:planks",
+        "aeronautics_harness:wooden_wheel"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "aeronautics_harness:tfc/iron_rim_wheel": {
+      "makes": [
+        "aeronautics_harness:iron_rim_wheel"
+      ],
+      "missing": [],
+      "requires": [
+        "aeronautics_harness:wooden_wheel",
+        "#c:rods/wrought_iron"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "aeronautics_harness:tfc/large_iron_rim_wheel": {
+      "makes": [
+        "aeronautics_harness:large_iron_rim_wheel"
+      ],
+      "missing": [],
+      "requires": [
+        "aeronautics_harness:large_wooden_wheel",
+        "#c:rods/wrought_iron"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "aeronautics_harness:wide_wheel": {
+      "makes": [
+        "aeronautics_harness:wide_wheel"
+      ],
+      "missing": [],
+      "requires": [
+        "aeronautics_harness:iron_rim_wheel"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "aeronautics_harness:wooden_wheel": {
+      "makes": [
+        "aeronautics_harness:wooden_wheel"
+      ],
+      "missing": [],
+      "requires": [
+        "#minecraft:planks",
+        "#c:rods/wooden"
+      ],
+      "source": "harness-doc-model",
+      "type": "minecraft:crafting_shaped"
+    },
+    "create:crafting/kinetics/goggles": {
+      "makes": [
+        "create:goggles"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:lens",
+        "#c:plates/gold",
+        "#c:strings"
+      ],
+      "source": "create-1.21.1-6.0.10.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "create:crafting/materials/andesite_alloy": {
+      "makes": [
+        "create:andesite_alloy"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:iron_nugget",
+        "tfc:rock/loose/andesite",
+        "minecraft:quartz"
+      ],
+      "source": "recipes/create/create.js",
+      "type": "kubejs:shaped"
+    },
+    "create:crafting/materials/copper_nugget": {
+      "makes": [
+        "create:copper_nugget"
+      ],
+      "missing": [],
+      "requires": [
+        "#c:ingots/copper"
+      ],
+      "source": "create-1.21.1-6.0.10.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "create:framed_glass_pane_from_glass_panes_colorless_stonecutting": {
+      "makes": [
+        "create:framed_glass_pane"
+      ],
+      "missing": [],
+      "requires": [
+        "#c:glass_panes/colorless"
+      ],
+      "source": "create-1.21.1-6.0.10.jar",
+      "type": "minecraft:stonecutting"
+    },
+    "create:pressing/brass_ingot": {
+      "makes": [
+        "create:brass_sheet"
+      ],
+      "missing": [],
+      "requires": [
+        "#c:ingots/brass"
+      ],
+      "source": "kubejs/data",
+      "type": "create:pressing"
+    },
+    "create:sequenced_assembly/precision_mechanism": {
+      "makes": [
+        "create:precision_mechanism",
+        "create:golden_sheet",
+        "create:andesite_alloy",
+        "create:cogwheel",
+        "tfc:metal/rod/gold",
+        "create:shaft",
+        "create:crushed_raw_gold",
+        "tfc:metal/ingot/wrought_iron",
+        "tfc:metal/rod/brass"
+      ],
+      "missing": [],
+      "requires": [
+        "#c:plates/gold",
+        "create:cogwheel",
+        "create:large_cogwheel",
+        "#c:nuggets/iron"
+      ],
+      "source": "recipes/create/sequenced_scrap_tfc.js",
+      "type": "create:sequenced_assembly"
+    },
+    "firmalife:crafting/jarring_food/raw_honey": {
+      "makes": [
+        "firmalife:jar/honey"
+      ],
+      "missing": [],
+      "requires": [
+        "firmalife:food/raw_honey",
+        "tfc:empty_jar_with_lid"
+      ],
+      "source": "jammies-1.21.1-1.1.0.jar",
+      "type": "tfc:advanced_shaped_crafting"
+    },
+    "firmalife:crafting/unjarring_food/raw_honey": {
+      "makes": [
+        "firmalife:food/raw_honey"
+      ],
+      "missing": [],
+      "requires": [
+        "firmalife:jar/honey"
+      ],
+      "source": "kubejs/data",
+      "type": "tfc:advanced_shapeless_crafting"
+    },
+    "kaleidoscopetfctavern:crafting/shapless/kaleidoscope_tavern_sandwich_board_rose": {
+      "makes": [
+        "kaleidoscope_tavern:poppy_sandwich_board"
+      ],
+      "missing": [],
+      "requires": [
+        "kaleidoscope_tavern:base_sandwich_board",
+        "tfc:plant/rose"
+      ],
+      "source": "kubejs/data",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "kubejs:crafting/iron_nugget_from_wrought_iron": {
+      "makes": [
+        "minecraft:iron_nugget"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/ingot/wrought_iron"
+      ],
+      "source": "recipes/create/create.js",
+      "type": "kubejs:shapeless"
+    },
+    "kubejs:sequenced_assembly/precision_mechanism": {
+      "makes": [
+        "create:precision_mechanism",
+        "create:golden_sheet",
+        "create:andesite_alloy",
+        "create:cogwheel",
+        "minecraft:gold_nugget",
+        "create:shaft",
+        "create:crushed_raw_gold",
+        "create:iron_sheet",
+        "minecraft:clock"
+      ],
+      "missing": [],
+      "requires": [
+        "#c:plates/gold",
+        "create:cogwheel",
+        "create:large_cogwheel",
+        "#c:nuggets/iron"
+      ],
+      "source": "recipes/create/create.js",
+      "type": "create:sequenced_assembly"
+    },
+    "maptablesable:mapblock": {
+      "makes": [
+        "maptablesable:mapblock"
+      ],
+      "missing": [],
+      "requires": [
+        "#minecraft:planks",
+        "minecraft:cartography_table",
+        "#c:rods/wooden",
+        "minecraft:map"
+      ],
+      "source": "maptablesable-1.21.1.7.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "maptablesable:markerblock": {
+      "makes": [
+        "maptablesable:markerblock"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:chiseled_stone_bricks",
+        "#tfc:lamps",
+        "#c:stones"
+      ],
+      "source": "maptablesable-1.21.1.7.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "minecraft:lead": {
+      "makes": [
+        "minecraft:lead"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:jute_fiber"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:blueprint_manuscript": {
+      "makes": [
+        "sable_schematic_api:blueprint_manuscript"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:paper",
+        "create:empty_schematic"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:blueprint_table": {
+      "makes": [
+        "sable_schematic_api:blueprint_table"
+      ],
+      "missing": [
+        "minecraft:crafting_table"
+      ],
+      "requires": [
+        "minecraft:paper",
+        "minecraft:blue_dye",
+        "minecraft:smooth_stone",
+        "minecraft:crafting_table"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:camera": {
+      "makes": [
+        "sable_schematic_api:camera"
+      ],
+      "missing": [],
+      "requires": [
+        "create:brass_sheet",
+        "minecraft:ghast_tear",
+        "create:framed_glass_pane",
+        "create:precision_mechanism"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:film": {
+      "makes": [
+        "sable_schematic_api:film"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:paper",
+        "create:golden_sheet",
+        "create:polished_rose_quartz"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:film_printer": {
+      "makes": [
+        "sable_schematic_api:film_printer"
+      ],
+      "missing": [],
+      "requires": [
+        "create:crafter_slot_cover",
+        "create:electron_tube",
+        "create:brass_casing",
+        "create:precision_mechanism",
+        "create:brass_sheet",
+        "create:clipboard"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:honey_welder": {
+      "makes": [
+        "sable_schematic_api:honey_welder"
+      ],
+      "missing": [],
+      "requires": [
+        "create:brass_sheet",
+        "create:electron_tube",
+        "minecraft:glass_bottle",
+        "minecraft:chain"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:projector": {
+      "makes": [
+        "sable_schematic_api:projector"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:ghast_tear",
+        "create:framed_glass_pane",
+        "create:precision_mechanism",
+        "create:brass_sheet",
+        "sable_schematic_api:projector_base"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:projector_base": {
+      "makes": [
+        "sable_schematic_api:projector_base"
+      ],
+      "missing": [],
+      "requires": [
+        "create:andesite_scaffolding",
+        "create:andesite_casing"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:projector_screen": {
+      "makes": [
+        "sable_schematic_api:projector_screen"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:cyan_terracotta",
+        "create:brass_sheet",
+        "create:framed_glass_pane"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "sable_schematic_api:projector_screen_locator": {
+      "makes": [
+        "sable_schematic_api:projector_screen_locator"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:ghast_tear",
+        "create:transmitter",
+        "sable_schematic_api:projector_screen"
+      ],
+      "source": "sable-photomancy-1.0.1.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "simulated:black_handle": {
+      "makes": [
+        "simulated:black_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:black_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:blue_handle": {
+      "makes": [
+        "simulated:blue_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:blue_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:brown_handle": {
+      "makes": [
+        "simulated:brown_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:brown_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:copper_handle": {
+      "makes": [
+        "simulated:copper_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "#c:nuggets/copper"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:cyan_handle": {
+      "makes": [
+        "simulated:cyan_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:cyan_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:gray_handle": {
+      "makes": [
+        "simulated:gray_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:gray_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:green_handle": {
+      "makes": [
+        "simulated:green_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:green_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:handle_undye": {
+      "makes": [
+        "simulated:iron_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "#simulated:handle_variants"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:iron_handle": {
+      "makes": [
+        "simulated:iron_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "create:andesite_alloy",
+        "#c:nuggets/iron"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "simulated:light_blue_handle": {
+      "makes": [
+        "simulated:light_blue_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:light_blue_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:light_gray_handle": {
+      "makes": [
+        "simulated:light_gray_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:light_gray_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:lime_handle": {
+      "makes": [
+        "simulated:lime_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:lime_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:magenta_handle": {
+      "makes": [
+        "simulated:magenta_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:magenta_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:orange_handle": {
+      "makes": [
+        "simulated:orange_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:orange_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:physics_assembler": {
+      "makes": [
+        "simulated:physics_assembler"
+      ],
+      "missing": [],
+      "requires": [
+        "create:andesite_alloy",
+        "minecraft:lever",
+        "create:andesite_casing"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "simulated:pink_handle": {
+      "makes": [
+        "simulated:pink_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:pink_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:purple_handle": {
+      "makes": [
+        "simulated:purple_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:purple_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:red_handle": {
+      "makes": [
+        "simulated:red_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:red_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:white_handle": {
+      "makes": [
+        "simulated:white_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:white_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "simulated:yellow_handle": {
+      "makes": [
+        "simulated:yellow_handle"
+      ],
+      "missing": [],
+      "requires": [
+        "simulated:iron_handle",
+        "minecraft:yellow_dye"
+      ],
+      "source": "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:barrel/cyan_terracotta": {
+      "makes": [
+        "minecraft:cyan_terracotta"
+      ],
+      "missing": [],
+      "requires": [
+        "minecraft:terracotta",
+        "@tfc:cyan_dye"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "tfc:barrel_sealed"
+    },
+    "tfc:crafting/metal/lamp/bismuth_bronze": {
+      "makes": [
+        "tfc:metal/lamp/bismuth_bronze"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/bismuth_bronze",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/black_bronze": {
+      "makes": [
+        "tfc:metal/lamp/black_bronze"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/black_bronze",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/black_steel": {
+      "makes": [
+        "tfc:metal/lamp/black_steel"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/black_steel",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/blue_steel": {
+      "makes": [
+        "tfc:metal/lamp/blue_steel"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/blue_steel",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/bronze": {
+      "makes": [
+        "tfc:metal/lamp/bronze"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/bronze",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/copper": {
+      "makes": [
+        "tfc:metal/lamp/copper"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/copper",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/red_steel": {
+      "makes": [
+        "tfc:metal/lamp/red_steel"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/red_steel",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/steel": {
+      "makes": [
+        "tfc:metal/lamp/steel"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/steel",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:crafting/metal/lamp/wrought_iron": {
+      "makes": [
+        "tfc:metal/lamp/wrought_iron"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/unfinished_lamp/wrought_iron",
+        "tfc:lamp_glass"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "minecraft:crafting_shapeless"
+    },
+    "tfc:glassworking/lamp_glass": {
+      "makes": [
+        "tfc:lamp_glass"
+      ],
+      "missing": [],
+      "requires": [
+        "#tfc:glass_batches",
+        "tfc:ceramic_blowpipe | tfc:blowpipe",
+        "tfc:jacks",
+        "tfc:paddle",
+        "tfc:gem_saw"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "tfc:glassworking"
+    },
+    "tfc:glassworking/lens": {
+      "makes": [
+        "tfc:lens"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:silica_glass_batch",
+        "tfc:ceramic_blowpipe | tfc:blowpipe",
+        "tfc:gem_saw"
+      ],
+      "source": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "type": "tfc:glassworking"
+    },
+    "tfc_cloche_compat:cloche/afc_tree_mpingo_blackwood": {
+      "makes": [
+        "tfc:wood/wood/blackwood",
+        "afc:wood/sapling/mpingo_blackwood"
+      ],
+      "missing": [],
+      "requires": [
+        "afc:wood/sapling/mpingo_blackwood",
+        "tfc:dirt/entisol | tfc:dirt/aridisol | tfc:dirt/oxisol | tfc:dirt/fluvisol | tfc:dirt/andisol | tfc:dirt/podzol | tfc:dirt/alfisol | tfc:dirt/mollisol | farmersdelight:rich_soil"
+      ],
+      "source": "kubejs/data",
+      "type": "immersiveengineering:cloche"
+    },
+    "westernpump:fuel_pump": {
+      "makes": [
+        "westernpump:fuel_pump"
+      ],
+      "missing": [],
+      "requires": [
+        "#c:ingots/brass",
+        "create:display_board",
+        "create:brass_sheet",
+        "afc:rubber_bar",
+        "#kubejs:tfcr/industrial_plates/copper",
+        "create:mechanical_pump"
+      ],
+      "source": "westernpump-0.0.14.jar",
+      "type": "minecraft:crafting_shaped"
+    },
+    "woodencog:milling/quartz": {
+      "makes": [
+        "minecraft:quartz"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:rock/raw/quartzite"
+      ],
+      "source": "kubejs/data",
+      "type": "create:milling"
+    },
+    "woodencog:welding/red_steel_diving_boots": {
+      "makes": [
+        "create:netherite_diving_boots"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/boots/red_steel",
+        "create:copper_diving_boots"
+      ],
+      "source": "kubejs/data",
+      "type": "tfc:welding"
+    },
+    "woodencog:welding/red_steel_diving_helmet": {
+      "makes": [
+        "create:netherite_diving_helmet"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/helmet/red_steel",
+        "create:copper_diving_helmet"
+      ],
+      "source": "kubejs/data",
+      "type": "tfc:welding"
+    },
+    "woodencog:welding/redsteel_backtank": {
+      "makes": [
+        "create:netherite_backtank"
+      ],
+      "missing": [],
+      "requires": [
+        "tfc:metal/chestplate/red_steel",
+        "create:copper_backtank"
+      ],
+      "source": "kubejs/data",
+      "type": "tfc:welding"
+    }
+  },
+  "focus_tags": {
+    "aeronautics_harness:timbers": {
+      "reached": 158,
+      "sample": [
+        "afc:wood/log/araucaria",
+        "afc:wood/log/baobab",
+        "afc:wood/log/beech",
+        "afc:wood/log/black_oak",
+        "afc:wood/log/cypress",
+        "afc:wood/log/eucalyptus",
+        "afc:wood/log/fig",
+        "afc:wood/log/ginkgo",
+        "afc:wood/log/gum_arabic",
+        "afc:wood/log/hevea",
+        "afc:wood/log/ipe",
+        "afc:wood/log/ironwood"
+      ],
+      "supplement": null,
+      "total": 240
+    },
+    "c:barrels/wooden": {
+      "reached": 1,
+      "sample": [
+        "minecraft:barrel"
+      ],
+      "supplement": "barrel",
+      "total": 1
+    },
+    "c:glass_panes/colorless": {
+      "reached": 5,
+      "sample": [
+        "create:framed_glass_pane",
+        "create:horizontal_framed_glass_pane",
+        "create:tiled_glass_pane",
+        "create:vertical_framed_glass_pane",
+        "minecraft:glass_pane"
+      ],
+      "supplement": "glass_pane",
+      "total": 5
+    },
+    "c:ingots/brass": {
+      "reached": 2,
+      "sample": [
+        "create:brass_ingot",
+        "tfc:metal/ingot/brass"
+      ],
+      "supplement": null,
+      "total": 2
+    },
+    "c:ingots/zinc": {
+      "reached": 1,
+      "sample": [
+        "tfc:metal/ingot/zinc"
+      ],
+      "supplement": null,
+      "total": 2
+    },
+    "c:nuggets/copper": {
+      "reached": 2,
+      "sample": [
+        "create:copper_nugget",
+        "immersiveengineering:nugget_copper"
+      ],
+      "supplement": null,
+      "total": 2
+    },
+    "c:nuggets/iron": {
+      "reached": 1,
+      "sample": [
+        "minecraft:iron_nugget"
+      ],
+      "supplement": "iron_nugget",
+      "total": 1
+    },
+    "c:plates/gold": {
+      "reached": 2,
+      "sample": [
+        "create:golden_sheet",
+        "immersiveengineering:plate_gold"
+      ],
+      "supplement": null,
+      "total": 2
+    },
+    "c:rods/wrought_iron": {
+      "reached": 1,
+      "sample": [
+        "tfc:metal/rod/wrought_iron"
+      ],
+      "supplement": null,
+      "total": 1
+    },
+    "c:stones/smooth": {
+      "reached": 21,
+      "sample": [
+        "tfc:rock/smooth/andesite",
+        "tfc:rock/smooth/basalt",
+        "tfc:rock/smooth/chalk",
+        "tfc:rock/smooth/chert",
+        "tfc:rock/smooth/claystone",
+        "tfc:rock/smooth/conglomerate",
+        "tfc:rock/smooth/dacite",
+        "tfc:rock/smooth/diorite",
+        "tfc:rock/smooth/dolomite",
+        "tfc:rock/smooth/gabbro",
+        "tfc:rock/smooth/gneiss",
+        "tfc:rock/smooth/granite"
+      ],
+      "supplement": null,
+      "total": 21
+    },
+    "c:strings": {
+      "reached": 3,
+      "sample": [
+        "firmalife:pineapple_yarn",
+        "minecraft:string",
+        "tfc:wool_yarn"
+      ],
+      "supplement": "string",
+      "total": 3
+    },
+    "jammies:lids": {
+      "reached": 2,
+      "sample": [
+        "firmalife:stainless_steel_jar_lid",
+        "tfc:jar_lid"
+      ],
+      "supplement": null,
+      "total": 2
+    },
+    "kubejs:tfcr/industrial_plates/copper": {
+      "reached": 2,
+      "sample": [
+        "create:copper_sheet",
+        "immersiveengineering:plate_copper"
+      ],
+      "supplement": null,
+      "total": 2
+    },
+    "kubejs:tfcr/industrial_plates/iron": {
+      "reached": 2,
+      "sample": [
+        "create:iron_sheet",
+        "immersiveengineering:plate_iron"
+      ],
+      "supplement": null,
+      "total": 2
+    },
+    "simulated:handle_variants": {
+      "reached": 17,
+      "sample": [
+        "simulated:black_handle",
+        "simulated:blue_handle",
+        "simulated:brown_handle",
+        "simulated:copper_handle",
+        "simulated:cyan_handle",
+        "simulated:gray_handle",
+        "simulated:green_handle",
+        "simulated:light_blue_handle",
+        "simulated:light_gray_handle",
+        "simulated:lime_handle",
+        "simulated:magenta_handle",
+        "simulated:orange_handle"
+      ],
+      "supplement": null,
+      "total": 17
+    },
+    "tfc:lamps": {
+      "reached": 9,
+      "sample": [
+        "tfc:metal/lamp/bismuth_bronze",
+        "tfc:metal/lamp/black_bronze",
+        "tfc:metal/lamp/black_steel",
+        "tfc:metal/lamp/blue_steel",
+        "tfc:metal/lamp/bronze",
+        "tfc:metal/lamp/copper",
+        "tfc:metal/lamp/red_steel",
+        "tfc:metal/lamp/steel",
+        "tfc:metal/lamp/wrought_iron"
+      ],
+      "supplement": null,
+      "total": 9
+    },
+    "tfc:workbenches": {
+      "reached": 36,
+      "sample": [
+        "afc:wood/workbench/araucaria",
+        "afc:wood/workbench/baobab",
+        "afc:wood/workbench/beech",
+        "afc:wood/workbench/cypress",
+        "afc:wood/workbench/eucalyptus",
+        "afc:wood/workbench/fig",
+        "afc:wood/workbench/ginkgo",
+        "afc:wood/workbench/hevea",
+        "afc:wood/workbench/ipe",
+        "afc:wood/workbench/ironwood",
+        "afc:wood/workbench/mahoe",
+        "afc:wood/workbench/mahogany"
+      ],
+      "supplement": null,
+      "total": 36
+    }
+  },
+  "graph": {
+    "additions_per_round": [
+      985,
+      1453,
+      1582,
+      1556,
+      850,
+      391,
+      195,
+      51,
+      11,
+      7
+    ],
+    "blocked_by_serializer": {
+      "aeroworks:transform_module": 1,
+      "create:compacting": 2,
+      "create:crushing": 62,
+      "create:cutting": 2,
+      "create:deploying": 162,
+      "create:emptying": 1,
+      "create:filling": 8,
+      "create:haunting": 6,
+      "create:mechanical_crafting": 1,
+      "create:milling": 46,
+      "create:mixing": 3,
+      "create:pressing": 2,
+      "create:splashing": 9,
+      "createdieselgenerators:basin_fermenting": 3,
+      "createdieselgenerators:casting": 1,
+      "farmersdelight:cooking": 3,
+      "farmersdelight:cutting": 65,
+      "firmalife:centrifuge": 1,
+      "firmalife:mixing_bowl": 3,
+      "immersiveengineering:arc_furnace": 27,
+      "immersiveengineering:blueprint": 1,
+      "immersiveengineering:bottling_machine": 2,
+      "immersiveengineering:cloche": 55,
+      "immersiveengineering:crusher": 55,
+      "immersiveengineering:metal_press": 1,
+      "immersiveengineering:sawmill": 58,
+      "immersiveengineering:turn_and_copy": 1,
+      "kaleidoscope_cookery:bamboo_tray": 7,
+      "kaleidoscope_cookery:chopping_board": 2,
+      "kaleidoscope_cookery:flex_pot": 1,
+      "kaleidoscope_cookery:flex_stockpot": 1,
+      "kaleidoscope_cookery:millstone": 51,
+      "kaleidoscope_cookery:pot": 66,
+      "kaleidoscope_cookery:steamer": 3,
+      "kaleidoscope_cookery:stockpot": 41,
+      "kaleidoscope_cookery:teapot": 7,
+      "kaleidoscope_tavern:barrel": 21,
+      "kaleidoscope_tavern:shaker": 11,
+      "kubejs:shaped": 2,
+      "kubejs:shapeless": 1,
+      "minecraft:crafting_shaped": 382,
+      "minecraft:crafting_shapeless": 173,
+      "minecraft:smithing_transform": 1,
+      "minecraft:stonecutting": 256,
+      "rnr:mattock": 418,
+      "simulatedhoses:fluid_keeping_smithing": 1,
+      "tfc:advanced_shaped_crafting": 7,
+      "tfc:advanced_shapeless_crafting": 11,
+      "tfc:barrel_instant": 4,
+      "tfc:barrel_sealed": 26,
+      "tfc:casting": 8,
+      "tfc:chisel": 156,
+      "tfc:heating": 15,
+      "tfc:quern": 1,
+      "waterflasks:heal_flask": 4
+    },
+    "blocked_item_recipes": 2258,
+    "blocked_ungraded": 2249,
+    "empty_tag_references": {
+      "#c:bricks/normal": 1,
+      "#c:chests/ender": 1,
+      "#c:crops/wheat": 1,
+      "#c:foods/cooked_meats": 1,
+      "#c:netherracks": 1,
+      "#c:ores/coal": 1,
+      "#c:ores/copper": 2,
+      "#c:ores/gold": 2,
+      "#c:ores/iron": 2,
+      "#c:ores/lapis": 1,
+      "#c:ores/quartz": 1,
+      "#c:ores/redstone": 1,
+      "#c:raw_materials/copper": 3,
+      "#c:raw_materials/gold": 3,
+      "#c:raw_materials/iron": 3,
+      "#c:rods/blaze": 1,
+      "#c:sandstone/red_blocks": 1,
+      "#c:sandstone/uncolored_blocks": 1,
+      "#c:storage_blocks/raw_copper": 3,
+      "#c:storage_blocks/raw_gold": 3,
+      "#c:storage_blocks/raw_iron": 3,
+      "#c:storage_blocks/slime": 1,
+      "#minecraft:chest_boats": 1,
+      "#minecraft:convertable_to_mud": 1,
+      "#minecraft:skulls": 2,
+      "#rnr:tampable_alfisol": 3,
+      "#rnr:tampable_alfisol_mud": 3,
+      "#rnr:tampable_andisol": 3,
+      "#rnr:tampable_andisol_mud": 3,
+      "#rnr:tampable_aridisol": 3,
+      "#rnr:tampable_aridisol_mud": 3,
+      "#rnr:tampable_entisol": 3,
+      "#rnr:tampable_entisol_mud": 3,
+      "#rnr:tampable_fluvisol": 3,
+      "#rnr:tampable_fluvisol_mud": 3,
+      "#rnr:tampable_mollisol": 3,
+      "#rnr:tampable_mollisol_mud": 3,
+      "#rnr:tampable_oxisol": 3,
+      "#rnr:tampable_oxisol_mud": 3,
+      "#rnr:tampable_podzol": 3,
+      "#rnr:tampable_podzol_mud": 3
+    },
+    "fluid_auxiliary": 1376,
+    "input_without_asset_evidence": {},
+    "item_recipes": 14241,
+    "missing_group_counts": {
+      "empty_or_unknown_tag_or_intersection": 91,
+      "fluid": 43,
+      "no_scanned_producer": 1019,
+      "upstream_or_cycle": 1237
+    },
+    "observed_recipe_item_ids": 10377,
+    "post_1211_direct_inputs": [],
+    "seed_ids_including_fluids": 1355,
+    "top_blocking_groups": [
+      [
+        "minecraft:honeycomb_block",
+        60
+      ],
+      [
+        "minecraft:honeycomb",
+        27
+      ],
+      [
+        "farmersdelight:rich_soil",
+        22
+      ],
+      [
+        "minecraft:dirt",
+        22
+      ],
+      [
+        "#create:stone_types/asurine",
+        20
+      ],
+      [
+        "#create:stone_types/crimsite",
+        20
+      ],
+      [
+        "#create:stone_types/diorite",
+        20
+      ],
+      [
+        "#create:stone_types/ochrum",
+        20
+      ],
+      [
+        "#create:stone_types/tuff",
+        20
+      ],
+      [
+        "#create:stone_types/veridium",
+        20
+      ],
+      [
+        "#create:stone_types/calcite",
+        19
+      ],
+      [
+        "#create:stone_types/deepslate",
+        19
+      ],
+      [
+        "#create:stone_types/dripstone",
+        19
+      ],
+      [
+        "#create:stone_types/limestone",
+        19
+      ],
+      [
+        "#create:stone_types/scorchia",
+        19
+      ],
+      [
+        "#create:stone_types/scoria",
+        19
+      ],
+      [
+        "minecraft:shulker_box",
+        16
+      ],
+      [
+        "minecraft:chorus_fruit",
+        13
+      ],
+      [
+        "kaleidoscope_cookery:fresh_tea_leaves",
+        10
+      ],
+      [
+        "#kaleidoscope_cookery:tea_bags",
+        9
+      ],
+      [
+        "kaleidoscope_cookery:chorus_fruit_skewer",
+        9
+      ],
+      [
+        "kaleidoscope_cookery:glow_berry_skewer",
+        9
+      ],
+      [
+        "kaleidoscope_cookery:sweet_berry_skewer",
+        9
+      ],
+      [
+        "minecraft:beef",
+        9
+      ],
+      [
+        "minecraft:chicken",
+        9
+      ],
+      [
+        "minecraft:mutton",
+        9
+      ],
+      [
+        "minecraft:porkchop",
+        9
+      ],
+      [
+        "minecraft:rabbit",
+        9
+      ],
+      [
+        "tfc:hardened_clay",
+        9
+      ],
+      [
+        "tfc:tree_roots",
+        8
+      ]
+    ],
+    "unreached_distinct_outputs": 1150,
+    "unreached_inputs_without_producer": 1041,
+    "unreached_recipe_item_ids": 2191
+  },
+  "inventory": {
+    "active_pack_extras": {
+      "afc-2.1.4-1.21.1.jar!firmalife_compat_data": 102
+    },
+    "all_loot_ids": 7217,
+    "before_js": 16974,
+    "effective_loot_tables": 9814,
+    "embedded_jars_visited": 102,
+    "empty_item_tags": 56,
+    "filtered_loot_ids": 1320,
+    "harness_doc_model": 8,
+    "ignored_legacy_recipes": {
+      "titanium:test_serializer/dirt_to_diamod": "titanium-1.21-4.0.57.jar",
+      "titanium:test_serializer/dirt_to_used": "titanium-1.21-4.0.57.jar",
+      "titanium:test_serializer/saplings_to_sticks": "titanium-1.21-4.0.57.jar"
+    },
+    "item_tags": 1431,
+    "jar_recipes": 19650,
+    "js_added": 1209,
+    "js_removed": 1144,
+    "js_replaced": 216,
+    "js_shadowed": 48,
+    "lang_candidates": 16356,
+    "local_recipes": 423,
+    "loot_files": 9868,
+    "mod_ids": 361,
+    "model_ids": 13496,
+    "overlaid_paths": 1425,
+    "post_js_all_types": 16991,
+    "retired_jars": 2,
+    "retired_recipe_files": 372,
+    "skip_reason": {
+      "conditions": 1035,
+      "no_type": 705
+    },
+    "startup_ids": 25,
+    "top_jars": 262,
+    "unknown_conditions": {},
+    "unverified_optional_tag_entries": 74,
+    "without_decoded_input": 0,
+    "without_fixed_output": 1374
+  },
+  "jar_names_and_entry_crcs_sha256": "946ad6ba29163ec54510d3b00540faf4bac7d06b812d9bef27f5af62c29cec1f",
+  "js_replacements": {
+    "recipes/animal_harness.js": {
+      "blocked": [],
+      "matched": 2,
+      "not_modeled": []
+    },
+    "recipes/diesel.js": {
+      "blocked": [],
+      "matched": 19,
+      "not_modeled": []
+    },
+    "recipes/ender_purge.js": {
+      "blocked": [],
+      "matched": 8,
+      "not_modeled": []
+    },
+    "recipes/handson_fishing.js": {
+      "blocked": [],
+      "matched": 1,
+      "not_modeled": []
+    },
+    "recipes/pack_c3_adapt.js": {
+      "blocked": [],
+      "matched": 57,
+      "not_modeled": []
+    },
+    "recipes/westernpump.js": {
+      "blocked": [],
+      "matched": 1,
+      "not_modeled": []
+    }
+  },
+  "log_reference_only": {
+    "added": 1209,
+    "discovered": 18107,
+    "failed": 0,
+    "harness": true,
+    "hidden_handles": 18,
+    "item_adds": 711,
+    "item_removes": 14,
+    "item_tags": 1633,
+    "kube_fallbacks": 24,
+    "manager": 17973,
+    "mod_ids": 359,
+    "modified": 248,
+    "parse_errors": 0,
+    "removed": 1295,
+    "repair_logged": false,
+    "skipped": 1036,
+    "sorted_mod_packs": 361,
+    "tag_errors": 0
+  },
+  "manual_review": [
+    {
+      "direct": [
+        "immersiveengineering:cloche/chorus_fruit"
+      ],
+      "grade": "B",
+      "input": "minecraft:chorus_flower",
+      "reason": "no End; IE cloche needs both flower and end stone",
+      "unlocked_if_supplied": 0
+    },
+    {
+      "direct": [
+        "computercraft:computer_command"
+      ],
+      "grade": "A",
+      "input": "minecraft:command_block",
+      "reason": "admin only or post-1.21.1",
+      "unlocked_if_supplied": 1
+    },
+    {
+      "direct": [
+        "sable_schematic_api:blueprint_table"
+      ],
+      "grade": "B",
+      "input": "minecraft:crafting_table",
+      "reason": "TFC disables vanilla crafting table; blueprint_table uses the exact item",
+      "unlocked_if_supplied": 1
+    },
+    {
+      "direct": [
+        "aeroworks:wheel_module_from_styles"
+      ],
+      "grade": "B",
+      "input": "minecraft:dried_kelp",
+      "reason": "vanilla kelp line retired; wheel style conversion",
+      "unlocked_if_supplied": 1
+    },
+    {
+      "direct": [
+        "immersiveengineering:cloche/chorus_fruit"
+      ],
+      "grade": "B",
+      "input": "minecraft:end_stone",
+      "reason": "no End; lunar dust is not this block",
+      "unlocked_if_supplied": 0
+    },
+    {
+      "direct": [
+        "kaleidoscope_cookery:flex_pot/sweet_and_sour_ender_pearls",
+        "kaleidoscope_cookery:pot/sweet_and_sour_ender_pearls"
+      ],
+      "grade": "B",
+      "input": "minecraft:ender_eye",
+      "reason": "ender_purge explicitly removes it; two cooking recipes still consume it",
+      "unlocked_if_supplied": 2
+    },
+    {
+      "direct": [
+        "create:haunting/soul_lantern",
+        "kaleidoscope_tavern:yellow_pendant_lamp"
+      ],
+      "grade": "B",
+      "input": "minecraft:lantern",
+      "reason": "vanilla recipe disabled; check generated structures",
+      "unlocked_if_supplied": 3
+    },
+    {
+      "direct": [
+        "minecraft:shulker_box"
+      ],
+      "grade": "B",
+      "input": "minecraft:shulker_shell",
+      "reason": "no End; first box, not a recolouring loop",
+      "unlocked_if_supplied": 18
+    }
+  ],
+  "quest_tasks": {
+    "distinct": 532,
+    "focus": {
+      "0E74A7D143728B96": [
+        "simulated:physics_assembler",
+        "minecraft:lead"
+      ],
+      "0E9454F2656BBB89": [
+        "simulated:physics_assembler"
+      ],
+      "1F67CB96F0EF37A2": [],
+      "2412FAF6C2780535": [
+        "aeronautics_harness:iron_rim_wheel"
+      ],
+      "2D68D0EECF694474": [
+        "simulated:honey_glue"
+      ],
+      "44379162B8287336": [
+        "aeronautics_harness:hitch"
+      ],
+      "6A11B10000000001": [
+        "sable_schematic_api:camera"
+      ],
+      "6A11B10000000002": [
+        "sable_schematic_api:blueprint_manuscript",
+        "sable_schematic_api:film"
+      ],
+      "6A11B10000000003": [
+        "sable_schematic_api:film_printer"
+      ],
+      "6A11B10000000004": [
+        "sable_schematic_api:projector_screen",
+        "sable_schematic_api:projector_screen_locator",
+        "sable_schematic_api:projector"
+      ],
+      "6A11B10000000005": [],
+      "7176EDDBC906BB72": [
+        "aeronautics_harness:cart_axle"
+      ],
+      "7DA4ADB609684513": [
+        "aeronautics_harness:wooden_wheel"
+      ]
+    },
+    "other": {
+      "other_filters": 46
+    },
+    "parsed_item_checks": 599,
+    "quests": 759,
+    "unresolved": {
+      "0BDCE830FD82089F": [
+        "beneath:burpflower"
+      ],
+      "0E650687F02D8523": [
+        "cold_sweat:soulspring_lamp"
+      ],
+      "102E427D31CED155": [
+        "waterflasks:iron_flask"
+      ],
+      "26E91EAA9E4DB9EF": [
+        "farmersdelight:rich_soil"
+      ],
+      "35EB4D21853E71CD": [
+        "aeronautics:levitite"
+      ],
+      "43DF7C319557F1D5": [
+        "beneath:lost_page"
+      ],
+      "497C472062AAA77F": [
+        "#firmalife:foods/filled_wine_bottles"
+      ],
+      "4B56E71B921DDA48": [
+        "waterflasks:leather_flask"
+      ],
+      "6DFA1AB53E305B80": [
+        "#firmalife:foods/cheese_wheels"
+      ],
+      "6F3B051A9D730DA5": [
+        "firmalife:brick_oven_bottom"
+      ],
+      "7B2E000000000004": [
+        "#kaleidoscopetfctavern:grape"
+      ],
+      "7B2E000000000041": [
+        "computercraft:disk"
+      ]
+    }
+  },
+  "scope": "1.21.1 static potential, no live registry; @fluid, #tag, alternatives separated by |",
+  "selected_local_overlays": {
+    "create_horns": {
+      "blocked": {},
+      "effective": [
+        "create_horns:sequenced_assembly/truck_airhorn",
+        "create_horns:sequenced_assembly/truck_airhorn_ie"
+      ],
+      "excluded": []
+    },
+    "tfcblacksmithsblueprint": {
+      "blocked": {},
+      "effective": [
+        "tfcblacksmithsblueprint:blacksmith_design_desk"
+      ],
+      "excluded": []
+    },
+    "tfcbutchery": {
+      "blocked": {
+        "tfcbutchery:crafting/portion_bison_loin": [
+          "tfcbutchery:bison_loin"
+        ],
+        "tfcbutchery:crafting/portion_bison_ribs": [
+          "tfcbutchery:bison_ribs"
+        ],
+        "tfcbutchery:crafting/portion_bison_shank": [
+          "tfcbutchery:bison_shank"
+        ],
+        "tfcbutchery:crafting/portion_venison_loin": [
+          "tfcbutchery:venison_loin"
+        ],
+        "tfcbutchery:crafting/portion_venison_ribs": [
+          "tfcbutchery:venison_ribs"
+        ],
+        "tfcbutchery:crafting/portion_venison_shank": [
+          "tfcbutchery:venison_shank"
+        ],
+        "tfcbutchery:heating/cooked_bison_loin": [
+          "tfcbutchery:bison_loin"
+        ],
+        "tfcbutchery:heating/cooked_bison_ribs": [
+          "tfcbutchery:bison_ribs"
+        ],
+        "tfcbutchery:heating/cooked_bison_shank": [
+          "tfcbutchery:bison_shank"
+        ],
+        "tfcbutchery:heating/cooked_venison_loin": [
+          "tfcbutchery:venison_loin"
+        ],
+        "tfcbutchery:heating/cooked_venison_ribs": [
+          "tfcbutchery:venison_ribs"
+        ],
+        "tfcbutchery:heating/cooked_venison_shank": [
+          "tfcbutchery:venison_shank"
+        ]
+      },
+      "effective": [
+        "tfcbutchery:crafting/portion_bison_loin",
+        "tfcbutchery:crafting/portion_bison_ribs",
+        "tfcbutchery:crafting/portion_bison_shank",
+        "tfcbutchery:crafting/portion_venison_loin",
+        "tfcbutchery:crafting/portion_venison_ribs",
+        "tfcbutchery:crafting/portion_venison_shank",
+        "tfcbutchery:heating/cooked_bison_loin",
+        "tfcbutchery:heating/cooked_bison_ribs",
+        "tfcbutchery:heating/cooked_bison_shank",
+        "tfcbutchery:heating/cooked_venison_loin",
+        "tfcbutchery:heating/cooked_venison_ribs",
+        "tfcbutchery:heating/cooked_venison_shank"
+      ],
+      "excluded": []
+    },
+    "tfcscraping": {
+      "blocked": {},
+      "effective": [
+        "tfcscraping:anvil/metal/scraping_knife_blade/bismuth_bronze",
+        "tfcscraping:anvil/metal/scraping_knife_blade/black_bronze",
+        "tfcscraping:anvil/metal/scraping_knife_blade/black_steel",
+        "tfcscraping:anvil/metal/scraping_knife_blade/blue_steel",
+        "tfcscraping:anvil/metal/scraping_knife_blade/bronze",
+        "tfcscraping:anvil/metal/scraping_knife_blade/copper",
+        "tfcscraping:anvil/metal/scraping_knife_blade/red_steel",
+        "tfcscraping:anvil/metal/scraping_knife_blade/steel",
+        "tfcscraping:anvil/metal/scraping_knife_blade/wrought_iron"
+      ],
+      "excluded": []
+    },
+    "untamedwilds": {
+      "blocked": {},
+      "effective": [
+        "untamedwilds:heating/food_bear_cooked",
+        "untamedwilds:heating/food_pachyderm_cooked",
+        "untamedwilds:heating/food_turtle_cooked",
+        "untamedwilds:items/food_pemmican",
+        "untamedwilds:items/food_soup_turtle"
+      ],
+      "excluded": []
+    },
+    "woodencog": {
+      "blocked": {},
+      "effective": [
+        "woodencog:milling/quartz",
+        "woodencog:welding/red_steel_diving_boots",
+        "woodencog:welding/red_steel_diving_helmet",
+        "woodencog:welding/redsteel_backtank"
+      ],
+      "excluded": [
+        "woodencog:cutting/slab/loam_brick_slab",
+        "woodencog:cutting/slab/sandy_loam_brick_slab",
+        "woodencog:cutting/slab/silt_brick_slab",
+        "woodencog:cutting/slab/silty_loam_brick_slab",
+        "woodencog:cutting/stair/loam_brick_stairs",
+        "woodencog:cutting/stair/sandy_loam_brick_stairs",
+        "woodencog:cutting/stair/silt_brick_stairs",
+        "woodencog:cutting/stair/silty_loam_brick_stairs"
+      ]
+    }
+  },
+  "sensitivity": {
+    "also_blocked_if_no_ghast_drop": [
+      "computercraft:wireless_modem_advanced",
+      "drivebywire:linked_controller_hub",
+      "drivebywire:tweaked_controller_hub",
+      "drivebywiretypewriter:typewriter_hub",
+      "immersiveengineering:blueprint/bullet_homing",
+      "minecraft:ender_chest",
+      "sable_schematic_api:camera",
+      "sable_schematic_api:projector",
+      "sable_schematic_api:projector_screen_locator"
+    ],
+    "blocked_if_all_block_loot_seeded": 774,
+    "focus_blocked_without_chest_seeds": [
+      "sable_schematic_api:blueprint_table"
+    ],
+    "unlocked_with_both_end_inputs": 23
+  }
+}
