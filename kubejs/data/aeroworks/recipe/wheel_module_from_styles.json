@@ -1,0 +1,12 @@
+{
+  "type": "aeroworks:transform_module",
+  "category": "misc",
+  "ingredients": [
+    { "tag": "aeroworks:wheel_modules" },
+    { "item": "afc:rubber_bar" }
+  ],
+  "result": {
+    "id": "aeroworks:wheel_module",
+    "count": 1
+  }
+}

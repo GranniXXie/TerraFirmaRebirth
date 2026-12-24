@@ -1,16 +1,16 @@
 // KubeJS build.381 blocks java.lang.Runtime. AllTheLeaks exposes the same
 // Runtime.getRuntime().maxMemory() / 1024 / 1024 through its public read-only API.
 function tfcrVoxyMemoryHint(player) {
-    let mib = 0
+    var mib = 0
     try {
-        const stats = Java.loadClass('dev.uncandango.alltheleaks.feature.common.mods.minecraft.MemoryMonitor$Statistics')
+        var stats = Java.loadClass('dev.uncandango.alltheleaks.feature.common.mods.minecraft.MemoryMonitor$Statistics')
         mib = Number(stats.getMaxMemoryInMb())
     } catch (err) {
         console.warn('[tfcr_voxy] Heap size unavailable: ' + err)
     }
 
     if (mib > 0) {
-        const gb = String(Math.floor(mib * 10 / 1024) / 10)
+        var gb = String(Math.floor(mib * 10 / 1024) / 10)
         if (mib < 6 * 1024) {
             player.tell(Text.red(Text.translate('message.kubejs.voxy.heap_low', gb)))
         } else {
@@ -39,33 +39,34 @@ function tfcrVoxyStart(common, config) {
 // SendDataFromServerPayload already uses enqueueWork on the client thread.
 NetworkEvents.dataReceived('tfcr_voxy', event => {
     try {
-        const player = event.getPlayer()
-        if (!player) return
-        const action = String(event.getData().getString('action'))
+        // Rhino callback scope already exposes 'player'; naming a local const 'player' throws redeclaration.
+        var vp = event.getPlayer()
+        if (!vp) return
+        var action = String(event.getData().getString('action'))
         if (action !== 'on' && action !== 'off' && action !== 'toggle') return
 
-        const common = Java.loadClass('me.cortex.voxy.commonImpl.VoxyCommon')
+        var common = Java.loadClass('me.cortex.voxy.commonImpl.VoxyCommon')
         if (!common.isAvailable()) {
-            player.tell(Text.red(Text.translate('message.kubejs.voxy.unavailable')))
+            vp.tell(Text.red(Text.translate('message.kubejs.voxy.unavailable')))
             return
         }
-        const config = Java.loadClass('me.cortex.voxy.client.config.VoxyConfig').CONFIG
-        const wasEnabled = config.enabled
-        const enable = action === 'on' || (action === 'toggle' && !wasEnabled)
+        var config = Java.loadClass('me.cortex.voxy.client.config.VoxyConfig').CONFIG
+        var wasEnabled = config.enabled
+        var enable = action === 'on' || (action === 'toggle' && !wasEnabled)
         if (enable && wasEnabled) {
-            player.tell(Text.translate('message.kubejs.voxy.already_on'))
+            vp.tell(Text.translate('message.kubejs.voxy.already_on'))
             return
         }
 
         if (enable) {
-            tfcrVoxyMemoryHint(player)
+            tfcrVoxyMemoryHint(vp)
             config.enabled = true
             config.enableRendering = true
             config.save()
             if (tfcrVoxyStart(common, config)) {
-                player.tell(Text.green(Text.translate('message.kubejs.voxy.on')))
+                vp.tell(Text.green(Text.translate('message.kubejs.voxy.on')))
             } else {
-                player.tell(Text.yellow(Text.translate('message.kubejs.voxy.pending')))
+                vp.tell(Text.yellow(Text.translate('message.kubejs.voxy.pending')))
             }
         } else {
             config.enabled = false
@@ -74,7 +75,7 @@ NetworkEvents.dataReceived('tfcr_voxy', event => {
             if (Client.levelRenderer) Client.levelRenderer.voxy$shutdownRenderer()
             common.shutdownInstance()
             if (wasEnabled) Java.loadClass('me.cortex.voxy.client.core.util.IrisUtil').reload()
-            player.tell(Text.translate('message.kubejs.voxy.off'))
+            vp.tell(Text.translate('message.kubejs.voxy.off'))
         }
     } catch (err) {
         console.warn('[tfcr_voxy] Toggle failed: ' + err)

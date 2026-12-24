@@ -13,9 +13,9 @@ ServerEvents.recipes(event => {
     event.replaceInput({ id: 'kaleidoscope_cookery:pot/sweet_and_sour_ender_pearls' }, 'minecraft:ender_eye', 'minecraft:ghast_tear')
     event.replaceInput({ id: 'kaleidoscope_cookery:flex_pot/sweet_and_sour_ender_pearls' }, 'minecraft:ender_eye', 'minecraft:ghast_tear')
 
-    // 3. AeroWorks 轮毂样式转换（wheel_module_from_styles）：仍要原版 dried_kelp
-    //    原版干海带已被本包隐藏且统一走群峦体系，沿用 aerospace.js 等处的 afc:rubber_bar 橡胶条方案
-    event.replaceInput({ id: 'aeroworks:wheel_module_from_styles' }, 'minecraft:dried_kelp', 'afc:rubber_bar')
+    // 3. AeroWorks 轮毂样式转换（aeroworks:transform_module 自定义配方）：
+    //    KubeJS replaceInput 对该自定义序列化器不生效（沙盒实测），已改用数据包 JSON 覆盖：
+    //    kubejs/data/aeroworks/recipe/wheel_module_from_styles.json 将 dried_kelp 换成 afc:rubber_bar（沿用包内橡胶条惯例）
 
     // 4. 酒馆黄色吊灯（yellow_pendant_lamp）：仍要原版 lantern（TFC 恒假且无任何战利品来源）
     //    沿用 pack_c3_adapt.js 地图标记块的 #tfc:lamps 灯标签方案
