@@ -1100,7 +1100,7 @@
 		""
 		"&e&lOtros consejos"
 		"Asigna unos 6 GB de RAM; asignar más empeora el rendimiento (las iGPU comparten la memoria del sistema)."
-		"No uses shaders. Voxy viene integrado y activado por defecto: asegúrate de desactivarlo en los ajustes de vídeo."
+		"No uses shaders. Voxy viene integrado y desactivado por defecto: si lo activaste tú mismo, desactívalo en los ajustes de vídeo antes de usar shaders."
 	]
 	quest.1DFA57F00DCEED01.quest_subtitle: "El secreto para ganar FPS"
 	quest.1DFA57F00DCEED01.title: "Guía de optimización para PC de gama baja"
@@ -2135,8 +2135,8 @@
 		"La tubería de fluido inteligente filtra qué fluido puede pasar: su ranura de filtro acepta cubos llenos de fluido o filtros para controlar la admisión."
 	]
 	quest.4097F05E5EEADD26.quest_desc: [
-		"El renderizado de terreno lejano Voxy ahora viene integrado (funciona en NeoForge mediante la capa de traducción Roxy) y activado por defecto: listo para usar."
-		"En equipos modestos, desactiva Voxy en Ajustes > Vídeo para ganar FPS. Con Voxy activado, asigna 8 GB o más de RAM; desactivado, 6 GB bastan."
+		"El renderizado de terreno lejano Voxy viene integrado (funciona en NeoForge mediante la capa de traducción Roxy), pero en 1.1.0release está desactivado por defecto. Si tu PC y tu RAM lo permiten (se recomiendan 8 GB o más de memoria asignada), actívalo con un clic desde la tarea de Voxy en el capítulo 0."
+		"También puedes cambiarlo manualmente en Ajustes > Vídeo > Voxy. Sin Voxy bastan unos 6 GB de RAM; en PCs con 16 GB de RAM o menos se recomienda mantenerlo desactivado."
 		""
 		"Abajo: una demo en vivo de Voxy activado en esta versión:"
 		"{image:kubejs:textures/quest/voxypic.png width:199 height:105 align:center fit:true}"
@@ -5108,4 +5108,14 @@
 		"El vehículo puede aparecer en vertical. Deja altura libre y apártate a un lado antes de reintentar. Revisa las uniones y la orientación antes de marcar la casilla."
 	]
 	task.6A11B11000000051.title: "He comprobado el despliegue y la orientación"
+	quest.6A11B10000000C01.title: "Voxy: rendimiento y terreno lejano"
+	task.6A11B11000000C01.title: "Leído (la casilla no cambia el estado de Voxy)"
+	quest.6A11B10000000C01.quest_desc: [
+		"Voxy está desactivado por defecto y solo afecta a tu cliente. Comprueba el controlador gráfico. Recomendamos asignar al pack al menos 8 GB de memoria de Java en el lanzador."
+		"El terreno lejano consume más memoria de Java y de vídeo, exige más a la CPU y la GPU y puede reducir los FPS. Si tu equipo tiene 16 GB de RAM, déjalo desactivado al principio. Tras ajustar la memoria, reinicia el juego y comprueba el rendimiento."
+		"{\"text\":\"[Activar Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
+		"{\"text\":\"[Desactivar Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
+		"Si hay tirones, vuelve aquí para desactivar Voxy, desactiva los shaders o reduce Render distance en Ajustes de vídeo → Voxy → Rendering."
+		"¿Comando desconocido o sin respuesta? Puede que el servidor aún no tenga el script. También puedes usar Esc → Opciones → Ajustes de vídeo → Voxy → General → Enable Voxy y aplicar los cambios."
+	]
 }

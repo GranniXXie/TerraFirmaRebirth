@@ -947,7 +947,7 @@
 		""
 		"&e&l其他要点"
 		"内存分配 6G 左右即可，分太多反而更卡（集显与内存是共享的）。"
-		"不要开光影；Voxy 已内置且默认开启，请务必在视频设置中将其关闭。"
+		"不要开光影；本包 Voxy 远景默认关闭，若你手动开过 Voxy，开光影前请务必先在视频设置中将其关闭。"
 	]
 	quest.1DFA57F00DCEED01.quest_subtitle: "帧数暴涨的秘诀"
 	quest.1DFA57F00DCEED01.title: "低配/集显电脑优化指南"
@@ -1861,8 +1861,8 @@
 	quest.4073B1CE55962375.title: "桨和羊毛布"
 	quest.408992F05F89C9EC.quest_desc: ["智能流体管道能筛选能通过它的流体，其带有一个过滤槽，可以向其中放入装有流体的桶或过滤器以控制流体的流入。"]
 	quest.4097F05E5EEADD26.quest_desc: [
-		"当前版本已内置 Voxy 远景渲染（通过 Roxy 转译层在 NeoForge 上运行），默认开启，开箱即用。群山万壑，一览无余。"
-		"如果配置较低，可在 设置→视频设置 中关闭 Voxy 提升帧数。开启 Voxy 建议内存分配 8G 以上；关闭则 6G 足够。"
+		"当前版本已内置 Voxy 远景渲染（通过 Roxy 转译层在 NeoForge 上运行），1.1.0release 起默认关闭。配置与内存足够时（建议分配堆内存 8G 以上），可到第 0 章「玩前须知」的「Voxy 性能与远景 · 一键开关」任务点击按钮一键开启。"
+		"也可在 设置→视频设置 → Voxy 中手动开关。关闭 Voxy 或开启低配方案时分配 6G 内存左右即可；整机 16G 及以下内存建议保持默认关闭。"
 		"下图为当前版本Voxy启用后的实机演示："
 		"{image:kubejs:textures/quest/voxypic.png width:199 height:105 align:center fit:true}"
 	]
@@ -4565,4 +4565,14 @@
 		"载具可能竖着出现。上方留足高度，人退到侧面，再试投放。成功后检查连接和姿态再勾选。"
 	]
 	task.6A11B11000000051.title: "已试投放并检查姿态"
+	quest.6A11B10000000C01.title: "Voxy 性能与远景 · 一键开关"
+	task.6A11B11000000C01.title: "我已阅读（勾选不切换 Voxy）"
+	quest.6A11B10000000C01.quest_desc: [
+		"Voxy 远景默认关闭，只影响本机。开启前请检查显卡驱动，建议在启动器为整合包分配至少 8 GB 堆内存。"
+		"远景会额外占用较多堆内存和显存，增加 CPU/GPU 负担，可能掉帧。整机只有 16 GB 内存？建议先不开，调整分配后重启观察。"
+		"{\"text\":\"[点击开启 Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
+		"{\"text\":\"[点击关闭 Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
+		"若卡顿，回来点关闭，或先关光影、在视频设置 → Voxy → Rendering 调低渲染距离（Render distance）。"
+		"提示“未知命令”或没有回应？服务器可能尚未同步脚本。也可手动切换：Esc → 选项 → 视频设置 → Voxy → General → Enable Voxy，然后应用。"
+	]
 }

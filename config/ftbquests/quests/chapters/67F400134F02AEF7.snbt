@@ -231,5 +231,20 @@
 			x: -4.0d
 			y: 3.0d
 		}
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "6A11B10000000C01"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				id: "6A11B11000000C01"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
 	]
 }
