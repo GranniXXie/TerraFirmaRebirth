@@ -1,0 +1,177 @@
+{
+  "name": "群峦生活模组中的水果",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:plant/fig_sapling",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "群峦生活模组在群峦传说原有的基础上新增了一些结果植物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "为了提高可读性，正文将从下一页开始。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cocoa",
+      "text": "野外少见，即使气候合适也不一定能找到。$(br)平均$(l:core_mechanics/climate#temperature)气温$()：$(cfg:temperature:20) – $(cfg:temperature:35)$(br)地下水：220–400$(br2)生长条件：$(br)气温：$(flcfg:climate.cocoa.temperature)$(br)$(l:food/hydration)水分$()：$(flcfg:climate.cocoa.hydration)%$(br2)等树叶挂果后，空手右击采摘可可豆，用来制作$(l:firmalife/chocolate)巧克力$()。",
+      "title": "可可树"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "可可树的月度生长阶段",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=dormant]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=healthy]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=flowering]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=fruiting]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "fig",
+      "text": "Can be found in regions with:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperature$(): $(cfg:temperature:20) - $(cfg:temperature:35)$(br)$(bold)$(l:core_mechanics/climate#rainfall)Rainfall$(): 125 - 215mm$(br2)Conditions required for growth:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperature$(): $(flcfg:climate.fig.temperature)$(br)$(bold)$(l:food/hydration)Hydration$(): $(flcfg:climate.fig.hydration)%$(br2)They fruit in May.",
+      "title": "无花果树"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "无花果树的月度生长阶段",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=dormant]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=healthy]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=flowering]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=fruiting]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        }
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 22
+}

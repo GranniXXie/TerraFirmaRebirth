@@ -281,11 +281,11 @@
 	quest.077A6316F3122567.quest_subtitle: "The biggest challenge is done; the rest is easier"
 	quest.077A6316F3122567.title: "Chapter VI: Chapter Goal"
 	quest.07A894FCB5BD3AFC.quest_desc: [
-		"To run a bloomery, drop materials in through the chimney. The bloomery holds up to 192 items (64 per chimney level, up to three levels). The rule: every 100 mB of iron in the input eventually yields one wrought iron ingot, and each batch needs two charcoal to match."
+		"Drop material that melts into cast iron and charcoal down the chimney. An empty bloomery has to detect both together before it takes them in. The grey pile forms after that, so don’t wait for one after dropping just the ore!"
 		""
-		"For example, using 100 mB cast iron ingots as input means 16 ingots plus 32 charcoal, producing 16 wrought iron ingots."
+		"Use 2 charcoal per 100 mB of cast iron. Try 1 Cast Iron Ingot and a single stack of 2 charcoal, not two separate pieces. Each chimney layer holds 64 items including charcoal, up to 3 layers (192 items)."
 		""
-		"Once fully loaded, seal the bloomery block and light it to start smelting. One cycle takes 15 in-game hours."
+		"Once the materials are inside, close the gate and light the bloomery. At the default day length, smelting takes about 12 in-game hours. This sample batch yields 1 Raw Iron Bloom, which still needs forging to become a Wrought Iron Ingot."
 	]
 	quest.07A894FCB5BD3AFC.quest_subtitle: "Fe2O3+3CO==2Fe+3CO2 (high temp)"
 	quest.07A894FCB5BD3AFC.title: "Bloomery Guide"
@@ -750,9 +750,7 @@
 		"The clipboard works as a memo, but its real value is copying machine configurations — copy one machine's settings and paste them onto another of the same type, saving you from reconfiguring every time."
 	]
 	quest.18F6E5DCEAF82F45.quest_subtitle: "Today's task: hop around on machines"
-	quest.19007A8B1BC8381F.quest_desc: [
-		"You've forged the raw iron bloom — one final round of smithing and you'll have pig iron."
-	]
+	quest.19007A8B1BC8381F.quest_desc: ["Work the Refined Iron Bloom on the anvil once more to make a Wrought Iron Ingot."]
 	quest.19007A8B1BC8381F.quest_subtitle: "Hammer with all your might!"
 	quest.190BB8C303D9BF0F.quest_desc: [
 		"The &m——&rrailgun is a ranged weapon. Hold left-click to charge; release at 99 charge to fire."
@@ -1190,9 +1188,7 @@
 	]
 	quest.27042E3F6BBBCAD8.quest_subtitle: "Top-tier metal"
 	quest.27042E3F6BBBCAD8.title: "Titanium Alloy"
-	quest.273C77FEE01501F3.quest_desc: [
-		"When the bloomery finishes, its melt becomes a raw iron bloom — one per 100 mB of iron in the input, fractions discarded. Mine it out with a pickaxe, then take it to your copper-alloy anvil for two more rounds of smithing: first into a refined iron bloom, then into a wrought iron ingot."
-	]
+	quest.273C77FEE01501F3.quest_desc: ["Each Raw Iron Bloom takes a full 100 mB of cast iron and 2 charcoal. Excess materials are consumed too. Once the fire goes out, mine the bloom block repeatedly with a pickaxe. Work each Raw Iron Bloom into a Refined Iron Bloom on a bronze or better anvil."]
 	quest.273C77FEE01501F3.quest_subtitle: "Hammer the carbon out"
 	quest.276F1852697AE589.quest_desc: [
 		"Brass is a copper alloy of 88%-92% copper and 8%-12% zinc. Unlike the three copper alloys before it, it is only used for machines."
@@ -1284,9 +1280,7 @@
 	]
 	quest.29CA2AC0C401C889.quest_subtitle: "Watch for ambushes"
 	quest.29CA2AC0C401C889.title: "Bushes"
-	quest.2A25AFA7C429656D.quest_desc: [
-		"First, roast the cocoa beans in an oven."
-	]
+	quest.2A25AFA7C429656D.quest_desc: ["Before the beans rot, roast them in a Firmalife Oven (recipe temperature: 400°C). Take out the Roasted Cocoa Beans."]
 	quest.2A6AA37EBBE50925.quest_desc: [
 		"The most basic heat source — only low-temperature fuels. It works with a bellows, but the cost-efficiency is poor. Luckily, nothing that needs a campfire asks for high temperatures."
 	]
@@ -1768,9 +1762,7 @@
 	]
 	quest.36635352EDEFED02.quest_subtitle: "Primitive power"
 	quest.36635352EDEFED02.title: "Shafts"
-	quest.36A613F0590DA6C6.quest_desc: [
-		"Craft roasted cocoa beans with a knife to get one cocoa butter and one cocoa powder."
-	]
+	quest.36A613F0590DA6C6.quest_desc: ["Craft 1 portion of Roasted Cocoa Beans with a knife before the beans rot. Take the Cocoa Butter and remember the extra Cocoa Powder. Collect 1 of each."]
 	quest.36A613F0590DA6C6.title: "Cocoa Powder \\& Cocoa Butter"
 	quest.36E9E8D7BFAA90D5.quest_desc: [
 		"Leather makes a powerful backpack with a chest's 27 slots, upgradeable even bigger later, plus functional addons. But you need wrought iron to craft it."
@@ -2039,17 +2031,6 @@
 		"Of IE's three new metals, lead and aluminum go into batteries and wires, while uranium serves as the thermoelectric generator's temperature indicator block."
 	]
 	quest.3F56FC7D615285CF.title: "IE-Exclusive Metals"
-	quest.3F9D2B44C6E87A15.quest_desc: [
-		"A carriage on flat ground just sits there — to make it run, first give it a 'mountain'."
-		""
-		"Hold a chain, right-click the track anchor at the lift hill's start, then the one at the end — that stretch becomes a chain lift. Feed Create rotation into the start end and the chain hauls the carriage up the hill — after that, gravity takes over."
-		""
-		"Put a carriage on the track, then right-click an existing carriage with another to link a train; chains extend couplings, shears disconnect them, a wrench adjusts their length."
-		""
-		"Sit tight. Hold the handrail."
-	]
-	quest.3F9D2B44C6E87A15.quest_subtitle: "Going up to come down"
-	quest.3F9D2B44C6E87A15.title: "Roller Coaster: Chain Lift"
 	quest.3FAFD4C71152501D.quest_desc: [
 		"Used for steelmaking; burns charcoal, and you can keep feeding charcoal to keep it lit."
 	]
@@ -2434,6 +2415,14 @@
 		"Completing this quest unlocks the \\\"Fluid Transport\\\" side chapter."
 	]
 	quest.4C395797A48CBFFF.title: "Fluid Transport"
+	quest.4C3A07A84F7C25FE.quest_desc: [
+		"Find a clear, straight stretch of Create train track. Sneak and right-click the top of the track with your Physics Bogie to create a simulated contraption. Stand up and right-click the bogie with an empty hand to review its controls."
+		""
+		"Drive the bogie with a slow source of rotation on board. Reverse the rotation to change direction. In the default braking mode, apply a redstone signal to the top of the bogie to brake."
+		""
+		"Tick the box after your test run. Movement and braking aren’t detected automatically."
+	]
+	quest.4C3A07A84F7C25FE.title: "Simurail: Test Run"
 	quest.4C42A21E7B59CC9F.quest_desc: [
 		"Since you've opened this quest, you're ready to experience this modpack. The quest line will help you as much as it can. Good luck."
 		""
@@ -3031,15 +3020,6 @@
 	]
 	quest.5DFBD6CE29081618.quest_subtitle: "Bronze is the mirror of form; wine, of the heart. — Aeschylus"
 	quest.5DFBD6CE29081618.title: "Copper Alloys"
-	quest.5E1C8A072D4F6B93.quest_desc: [
-		"Two toys, complimentary for ambitious orbital engineers."
-		""
-		"Rivets let you place blocks at any angle, even off-grid — shape your orbital trusses however you like. While placing, follow the item tooltip's keys: rotate in 15° steps, rotate freely, or disable placement snapping."
-		""
-		"Stick a red balloon to a physics structure and it lifts slightly off the ground, staying upright — handy for moving boats, carts, or houses. Projectiles pop a whole patch of balloons at once; to reclaim them safely, sneak with a wrench."
-	]
-	quest.5E1C8A072D4F6B93.quest_subtitle: "Acrobatics time"
-	quest.5E1C8A072D4F6B93.title: "Rivets \\& Red Balloons"
 	quest.5E2ABBBF1C21DBB3.quest_subtitle: "Intrusive, extrusive, or metamorphic rock below y=75"
 	quest.5E2ABBBF1C21DBB3.title: "Galena"
 	quest.5E2EF32B142A1F00.quest_desc: [
@@ -3576,7 +3556,11 @@
 	]
 	quest.70513B8852F6B525.title: "Chocolate"
 	quest.706A3B314141D990.quest_desc: [
-		"Cocoa beans can be made into chocolate."
+		"Want to make chocolate? Explore new chunks in hot, wet regions for cocoa trees. Look for an average temperature of 20–35°C and groundwater of 220–400. Forest density and chance also matter, so a suitable area may have none."
+		""
+		"Once the tree bears fruit, right-click the fruiting leaves with an empty hand to pick Firmalife Cocoa Beans. Vanilla cocoa beans and saplings don’t count."
+		""
+		"Want a sapling too? Pick the beans first, then use an axe on a mature cocoa branch with another branch connected above it. Leaves don’t drop saplings."
 	]
 	quest.7080738BD3CA6DEA.quest_desc: [
 		"The toolbox mentioned earlier is recognized as a storage block — but you can't open it while it's on a contraption."
@@ -4074,26 +4058,13 @@
 	]
 	quest.7C09A11E0000ED01.quest_subtitle: "Rare veins in diabase, basalt, diorite, and granite"
 	quest.7C09A11E0000ED01.title: "Titanium Ore"
-	quest.7C0A57E11B3D9A24.quest_desc: [
-		"Bored of physics structures? Time to build something scream-worthy."
-		""
-		"Find an open plot, drive in two coaster anchors, then right-click them in sequence with coaster track in hand — a smooth spline track auto-connects the two points. More anchors, wilder curves."
-		""
-		"Right-click track with a wrench to bring up curve handles, and drag to fine-tune slope and arc; hold Alt while placing to disable smoothing for sharp, angular bends."
-		""
-		"Tired of the color? Right-click track with dye to recolor it; scrape it back with an axe if you regret it."
-	]
-	quest.7C0A57E11B3D9A24.quest_subtitle: "Stake first, connect later"
-	quest.7C0A57E11B3D9A24.title: "Coasters: Laying Track"
 	quest.7C0FA3B0CBA1DA56.quest_desc: [
 		"Fruit spoils quickly, but it has a unique step: drying on the drying mat. Note that drying fails in rain, snow, or at night."
 		""
 		"Dried fruit follows the brine → pickle → preserve route, though its shelf life still trails other foods. If you can, seal it in vinegar."
 	]
 	quest.7C0FA3B0CBA1DA56.title: "Fruit"
-	quest.7D0409D7EA05406D.quest_desc: [
-		"Only for smelting wrought iron. Feed ratio: two charcoal per 100mB of iron."
-	]
+	quest.7D0409D7EA05406D.quest_desc: ["An empty bloomery must detect both charcoal and material that melts into cast iron. Use 2 charcoal per 100 mB of cast iron, dropping the charcoal in stacks of at least 2. Ore alone won’t form a grey pile."]
 	quest.7D4CB2C7344BFAAC.quest_desc: [
 		"The magnetic stabilizer damps against the ambient magnetic field, canceling angular momentum when active. Fly out of the atmosphere without one and you will learn what a washing machine feels like."
 		"The hologram console projects a scaled hologram of the surrounding cosmos; tap the adjustment points to zoom in and out."
@@ -4193,6 +4164,15 @@
 	]
 	quest.7F53EF08F17732CE.quest_subtitle: "The translator of voltage"
 	quest.7F53EF08F17732CE.title: "Transformer"
+	quest.7FB7DE2F975A4095.quest_desc: [
+		"Collect 1 Simurail Physics Bogie. You keep it for the test run. The unpowered and inverted versions don’t count."
+		""
+		"At a crafting table, lay out these rows from top to bottom:"
+		"Brass Sheet, Train Casing, Brass Sheet"
+		"Rose Quartz, Precision Mechanism, Rose Quartz"
+		"Steel Ingot, Shaft, Steel Ingot"
+	]
+	quest.7FB7DE2F975A4095.title: "Simurail: Physics Bogie"
 	quest.7FD6A364CBAA7533.quest_desc: [
 		"The power loom weaves cloth automatically — see JEI for its construction. Its operation is a bit involved, so let's go through it."
 		""
@@ -4224,12 +4204,6 @@
 	]
 	quest.862220D6E1F46D6D.quest_subtitle: "The first artificial satellite"
 	quest.862220D6E1F46D6D.title: "Sputnik"
-	quest.87D844347B78253A.quest_desc: [
-		"Drive a train and feel the changes Simurail brings."
-		""
-		"(This mod has little documentation for now — explore its features in game.)"
-	]
-	quest.87D844347B78253A.title: "Experience Simurail"
 	quest.939562E355C42578.quest_desc: [
 		"The redstone accumulator stores an analog signal that rises or falls over time: input at the back adds, input at the side subtracts, and the rate can be set as slow as one hour."
 		"The inductor makes its output smoothly follow the input. They are the logic blocks of vehicle automation — cruise control, auto-hover."
@@ -4267,13 +4241,6 @@
 	]
 	quest.BBB8CF5DA64DD8E5.quest_subtitle: "Welcome to space"
 	quest.BBB8CF5DA64DD8E5.title: "Breaching the Atmosphere"
-	quest.C3DC82F23C65DB41.quest_desc: [
-		"Simurail brings more realistic simulation to Create's railway system — trains behave closer to real railways."
-		""
-		"It's an enhancement of the base train system; best experienced after mastering train basics."
-	]
-	quest.C3DC82F23C65DB41.quest_subtitle: "Truer trains"
-	quest.C3DC82F23C65DB41.title: "Simurail"
 	quest.C508BE630F5C75D4.quest_desc: [
 		"The steam vent is the industrial upgrade of the burner: hooked to a steam boiler, it inflates balloons with steam instead of hot air. Like the steam engine, it needs enough heat, water, and boiler capacity."
 		"Multiple vents can feed one balloon in parallel, but the boiler's power tier must keep up. More lift, more class — standard issue for the airship age."

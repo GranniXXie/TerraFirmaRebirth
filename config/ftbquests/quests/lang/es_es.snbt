@@ -281,11 +281,11 @@
 	quest.077A6316F3122567.quest_subtitle: "El mayor desafío está superado; el resto es más fácil"
 	quest.077A6316F3122567.title: "Capítulo VI: Objetivo del capítulo"
 	quest.07A894FCB5BD3AFC.quest_desc: [
-		"Para hacer funcionar un bajo horno, echa los materiales por la chimenea. El bajo horno admite hasta 192 objetos (64 por nivel de chimenea, hasta tres niveles). La regla: cada 100 mB de hierro de la entrada acaba rindiendo un lingote de hierro forjado, y cada tanda necesita dos carbones vegetales a juego."
+		"Echa por la chimenea carbón vegetal y material que produzca hierro fundido. El bajo horno vacío solo acepta la carga cuando detecta ambos a la vez. El montón gris aparece después. ¡No esperes a verlo tras echar solo el mineral!"
 		""
-		"Por ejemplo, usando lingotes de hierro fundido de 100 mB como entrada significa 16 lingotes más 32 carbones vegetales, produciendo 16 lingotes de hierro forjado."
+		"Usa 2 unidades de carbón vegetal por cada 100 mB de hierro fundido. Prueba con 1 lingote de hierro fundido y 2 unidades de carbón vegetal en una sola pila, no de una en una. Cada nivel admite 64 objetos contando el carbón, hasta 3 niveles (192 objetos)."
 		""
-		"Una vez cargado del todo, sella el bloque del bajo horno y enciéndelo para iniciar la fundición. Un ciclo dura 15 horas de juego."
+		"Cuando el horno acepte la carga, cierra la puerta y enciéndelo. Con la duración del día predeterminada, la fundición tarda unas 12 horas de juego. En este ejemplo obtendrás 1 floración de hierro en bruto. Aún tendrás que forjarla para conseguir un lingote de hierro forjado."
 	]
 	quest.07A894FCB5BD3AFC.quest_subtitle: "Fe2O3+3CO==2Fe+3CO2 (alta temp.)"
 	quest.07A894FCB5BD3AFC.title: "Guía del bajo horno"
@@ -750,9 +750,7 @@
 		"El portapapeles sirve de bloc de notas, pero su verdadero valor es copiar configuraciones de máquinas: copia los ajustes de una máquina y péguelos en otra del mismo tipo, ahorrándote reconfigurar cada vez."
 	]
 	quest.18F6E5DCEAF82F45.quest_subtitle: "Tarea de hoy: saltar sobre las máquinas"
-	quest.19007A8B1BC8381F.quest_desc: [
-		"Has forjado la esponja de hierro cruda: una última ronda de forja y tendrás arrabio."
-	]
+	quest.19007A8B1BC8381F.quest_desc: ["Vuelve a forjar la floración de hierro refinado en el yunque para obtener un lingote de hierro forjado."]
 	quest.19007A8B1BC8381F.quest_subtitle: "¡Martillea con todas tus fuerzas!"
 	quest.190BB8C303D9BF0F.quest_desc: [
 		"El &m——&rcañón de riel es un arma a distancia. Mantén clic izquierdo para cargar; suelta a 99 de carga para disparar."
@@ -1190,9 +1188,7 @@
 	]
 	quest.27042E3F6BBBCAD8.quest_subtitle: "Metal de primera categoría"
 	quest.27042E3F6BBBCAD8.title: "Aleación de titanio"
-	quest.273C77FEE01501F3.quest_desc: [
-		"Cuando el bajo horno termina, su fundición se convierte en una esponja de hierro cruda: una por cada 100 mB de hierro de la entrada, descartando fracciones. Sácala con un pico y llévala a tu yunque de aleación de cobre para dos rondas más de forja: primero en esponja de hierro refinada, luego en un lingote de hierro forjado."
-	]
+	quest.273C77FEE01501F3.quest_desc: ["Cada floración de hierro en bruto requiere 100 mB completos de hierro fundido y 2 unidades de carbón vegetal. El material sobrante también se consume. Cuando se apague el horno, extrae las floraciones golpeando el bloque varias veces con un pico. Forja cada una en un yunque de bronce o superior para obtener una floración de hierro refinado."]
 	quest.273C77FEE01501F3.quest_subtitle: "Martillea el carbono hasta sacarlo"
 	quest.276F1852697AE589.quest_desc: [
 		"El latón es una aleación de cobre con 88%-92% de cobre y 8%-12% de zinc. A diferencia de las tres aleaciones de cobre anteriores, solo se usa para máquinas."
@@ -1284,9 +1280,7 @@
 	]
 	quest.29CA2AC0C401C889.quest_subtitle: "Cuidado con las emboscadas"
 	quest.29CA2AC0C401C889.title: "Arbustos"
-	quest.2A25AFA7C429656D.quest_desc: [
-		"Primero, tuesta los granos de cacao en un horno."
-	]
+	quest.2A25AFA7C429656D.quest_desc: ["Antes de que se pudran los granos, tuéstalos en el horno de Firmalife (temperatura de la receta: 400 °C). Retira los granos de cacao tostados."]
 	quest.2A6AA37EBBE50925.quest_desc: [
 		"La fuente de calor más básica: solo combustibles de baja temperatura. Funciona con un fuelle, pero la rentabilidad es pobre. Por suerte, nada de lo que necesita una hoguera pide altas temperaturas."
 	]
@@ -1768,9 +1762,7 @@
 	]
 	quest.36635352EDEFED02.quest_subtitle: "Poder primitivo"
 	quest.36635352EDEFED02.title: "Ejes"
-	quest.36A613F0590DA6C6.quest_desc: [
-		"Combina granos de cacao tostados con un cuchillo para obtener una manteca de cacao y un polvo de cacao."
-	]
+	quest.36A613F0590DA6C6.quest_desc: ["Combina 1 porción de granos de cacao tostados con un cuchillo en la cuadrícula de fabricación antes de que se pudran. Recoge la manteca de cacao y también el cacao en polvo. Necesitas 1 de cada uno."]
 	quest.36A613F0590DA6C6.title: "Cacao en polvo \\& manteca de cacao"
 	quest.36E9E8D7BFAA90D5.quest_desc: [
 		"El cuero hace una potente mochila con las 27 ranuras de un cofre, ampliable aún más después, además de complementos funcionales. Pero necesitas hierro forjado para fabricarla."
@@ -2039,17 +2031,6 @@
 		"De los tres metales nuevos de IE, el plomo y el aluminio van a baterías y cables, mientras que el uranio sirve como bloque indicador de temperatura del generador termoeléctrico."
 	]
 	quest.3F56FC7D615285CF.title: "Metales exclusivos de IE"
-	quest.3F9D2B44C6E87A15.quest_desc: [
-		"Un vagón en suelo plano simplemente se queda ahí — para hacerlo correr, primero dale una 'montaña'."
-		""
-		"Sujeta una cadena, haz clic derecho en el ancla de vía al inicio de la subida, luego en la del final — ese tramo se convierte en elevador de cadena. Alimenta rotación de Create en el extremo inicial y la cadena arrastra el vagón colina arriba — después, la gravedad se encarga."
-		""
-		"Pon un vagón en la vía, luego haz clic derecho en un vagón existente con otro para enlazar un tren; las cadenas extienden los enganches, las tijeras los desconectan, una llave inglesa ajusta su longitud."
-		""
-		"Siéntate firme. Agárrate de la barandilla."
-	]
-	quest.3F9D2B44C6E87A15.quest_subtitle: "Subir para bajar"
-	quest.3F9D2B44C6E87A15.title: "Montaña rusa: elevador de cadena"
 	quest.3FAFD4C71152501D.quest_desc: [
 		"Usado para la siderurgia; quema carbón vegetal, y puedes seguir alimentándolo para mantenerlo encendido."
 	]
@@ -2434,6 +2415,14 @@
 		"Completar esta misión desbloquea el capítulo secundario \\\"Transporte de fluidos\\\"."
 	]
 	quest.4C395797A48CBFFF.title: "Transporte de fluidos"
+	quest.4C3A07A84F7C25FE.quest_desc: [
+		"Busca un tramo recto y despejado de vía de tren de Create. Con el bogie físico en la mano, agáchate y haz clic derecho sobre la vía para crear una estructura física. Ponte de pie y haz clic derecho en el bogie con la mano vacía para revisar los controles."
+		""
+		"Transmite al bogie una rotación lenta desde una fuente de energía a bordo. Invierte el giro para cambiar de sentido. En el modo de frenado predeterminado, aplica una señal de redstone a la parte superior del bogie para frenar."
+		""
+		"Marca la casilla tras la prueba. La misión no detecta el movimiento ni el frenado automáticamente."
+	]
+	quest.4C3A07A84F7C25FE.title: "Simurail: prueba en vía recta"
 	quest.4C42A21E7B59CC9F.quest_desc: [
 		"Ya que has abierto esta misión, estás listo para vivir este modpack. La línea de misiones te ayudará en todo lo que pueda. Buena suerte."
 		""
@@ -3031,15 +3020,6 @@
 	]
 	quest.5DFBD6CE29081618.quest_subtitle: "El bronce es el espejo de la forma; el vino, del corazón. — Esquilo"
 	quest.5DFBD6CE29081618.title: "Aleaciones de cobre"
-	quest.5E1C8A072D4F6B93.quest_desc: [
-		"Dos juguetes, de cortesía para ambiciosos ingenieros orbitales."
-		""
-		"Los remaches te permiten colocar bloques en cualquier ángulo, incluso fuera de la rejilla — da forma a tus cerchas orbitales como quieras. Al colocar, sigue las teclas de la descripción del objeto: rotar en pasos de 15°, rotar libremente o desactivar el ajuste de colocación."
-		""
-		"Pega un globo rojo a una estructura física y se eleva ligeramente del suelo, manteniéndose erguida — útil para mover barcos, carros o casas. Los proyectiles revientan un parche entero de globos a la vez; para recuperarlos a salvo, agáchate con una llave inglesa."
-	]
-	quest.5E1C8A072D4F6B93.quest_subtitle: "Hora de acrobacias"
-	quest.5E1C8A072D4F6B93.title: "Remaches \\& globos rojos"
 	quest.5E2ABBBF1C21DBB3.quest_subtitle: "Roca intrusiva, extrusiva o metamórfica bajo y=75"
 	quest.5E2ABBBF1C21DBB3.title: "Galena"
 	quest.5E2EF32B142A1F00.quest_desc: [
@@ -3576,7 +3556,11 @@
 	]
 	quest.70513B8852F6B525.title: "Chocolate"
 	quest.706A3B314141D990.quest_desc: [
-		"Los granos de cacao pueden hacerse chocolate."
+		"¿Quieres hacer chocolate? Busca árboles de cacao en zonas nuevas de regiones cálidas y húmedas. Busca una temperatura media de 20–35 °C y un nivel de agua subterránea de 220–400. También influyen la densidad del bosque y el azar, así que no siempre encontrarás árboles."
+		""
+		"Cuando el árbol dé fruto, haz clic derecho con la mano vacía en las hojas con frutos. Necesitas granos de cacao de Firmalife. No cuentan las semillas de cacao de Minecraft ni los plantones."
+		""
+		"¿Quieres un plantón? Recoge primero los granos y corta con un hacha una rama madura de cacao que tenga otra rama conectada por encima. Las hojas no sueltan plantones."
 	]
 	quest.7080738BD3CA6DEA.quest_desc: [
 		"La caja de herramientas mencionada antes cuenta como bloque de almacenamiento, pero no puedes abrirla mientras está en un artilugio."
@@ -4074,26 +4058,13 @@
 	]
 	quest.7C09A11E0000ED01.quest_subtitle: "Vetas raras en diabasa, basalto, diorita y granito"
 	quest.7C09A11E0000ED01.title: "Mena de titanio"
-	quest.7C0A57E11B3D9A24.quest_desc: [
-		"¿Aburrido de las estructuras físicas? Hora de construir algo digno de gritos."
-		""
-		"Encuentra un terreno abierto, clava dos anclas de montaña rusa, luego haz clic derecho en ellas en secuencia con vía de montaña rusa en mano — una vía spline suave autoconecta los dos puntos. Más anclas, curvas más salvajes."
-		""
-		"Clic derecho en la vía con una llave para sacar los mangos de curva, y arrastra para afinar pendiente y arco; mantén Alt al colocar para desactivar el suavizado y hacer curvas angulosas."
-		""
-		"¿Cansado del color? Clic derecho en la vía con tinte para recolorearla; raspa con un hacha si te arrepientes."
-	]
-	quest.7C0A57E11B3D9A24.quest_subtitle: "Estaca primero, conecta después"
-	quest.7C0A57E11B3D9A24.title: "Coasters: Tender vías"
 	quest.7C0FA3B0CBA1DA56.quest_desc: [
 		"La fruta se echa a perder rápido, pero tiene un paso único: secado en la estera de secado. Ten en cuenta que el secado falla con lluvia, nieve o de noche."
 		""
 		"La fruta seca sigue la ruta salmuera → encurtido → conserva, aunque su vida útil aún queda detrás de otras comidas. Si puedes, séllala en vinagre."
 	]
 	quest.7C0FA3B0CBA1DA56.title: "Fruta"
-	quest.7D0409D7EA05406D.quest_desc: [
-		"Solo para fundir hierro forjado. Proporción de alimentación: dos carbones vegetales por 100 mB de hierro."
-	]
+	quest.7D0409D7EA05406D.quest_desc: ["El bajo horno vacío debe detectar a la vez el carbón vegetal y el material que produce hierro fundido. Usa 2 unidades de carbón vegetal por cada 100 mB de hierro fundido y échalas en pilas de al menos 2. El mineral por sí solo no forma el montón gris."]
 	quest.7D4CB2C7344BFAAC.quest_desc: [
 		"El estabilizador magnético frena contra el campo magnético ambiental, cancelando el momento angular al activarse. Sal de la atmósfera sin uno y sabrás cómo se siente una lavadora."
 		"La consola holográfica proyecta el cosmos cercano a escala; toca los puntos de ajuste para acercar y alejar."
@@ -4193,6 +4164,15 @@
 	]
 	quest.7F53EF08F17732CE.quest_subtitle: "El traductor del voltaje"
 	quest.7F53EF08F17732CE.title: "Transformador"
+	quest.7FB7DE2F975A4095.quest_desc: [
+		"Consigue 1 bogie físico de Simurail. Lo conservarás para la prueba. No cuentan las variantes sin motor ni las invertidas."
+		""
+		"En la mesa de trabajo, coloca estas filas de arriba abajo:"
+		"Lámina de latón, revestimiento de tren, lámina de latón"
+		"Cuarzo rosado, mecanismo de precisión, cuarzo rosado"
+		"Lingote de acero, eje, lingote de acero"
+	]
+	quest.7FB7DE2F975A4095.title: "Simurail: bogie físico"
 	quest.7FD6A364CBAA7533.quest_desc: [
 		"El telar mecánico teje tela automáticamente — véase JEI para su construcción. Su operación es algo enrevesada, así que repasémosla."
 		""
@@ -4224,12 +4204,6 @@
 	]
 	quest.862220D6E1F46D6D.quest_subtitle: "El primer satélite artificial"
 	quest.862220D6E1F46D6D.title: "Sputnik"
-	quest.87D844347B78253A.quest_desc: [
-		"Conduce un tren y siente los cambios que Simurail trae."
-		""
-		"(Este mod tiene poca documentación por ahora — explora sus funciones en el juego.)"
-	]
-	quest.87D844347B78253A.title: "Experimenta Simurail"
 	quest.939562E355C42578.quest_desc: [
 		"El acumulador de redstone almacena una señal analógica que sube o baja con el tiempo: la entrada por atrás suma, la entrada por el lado resta, y la tasa puede fijarse tan lenta como una hora."
 		"El inductor hace que su salida siga suavemente a la entrada. Son los bloques lógicos de la automatización de vehículos — control de crucero, auto-flotación."
@@ -4267,13 +4241,6 @@
 	]
 	quest.BBB8CF5DA64DD8E5.quest_subtitle: "Bienvenido al espacio"
 	quest.BBB8CF5DA64DD8E5.title: "Perforar la atmósfera"
-	quest.C3DC82F23C65DB41.quest_desc: [
-		"Simurail trae una simulación más realista al sistema ferroviario de Create — los trenes se comportan más cerca de los ferrocarriles reales."
-		""
-		"Es una mejora del sistema de trenes base; mejor experimentarla tras dominar los básicos de trenes."
-	]
-	quest.C3DC82F23C65DB41.quest_subtitle: "Trenes más verdaderos"
-	quest.C3DC82F23C65DB41.title: "Simurail"
 	quest.C508BE630F5C75D4.quest_desc: [
 		"La ventilación de vapor es la mejora industrial del quemador: conectada a una caldera de vapor, infla globos con vapor en vez de aire caliente. Como el motor de vapor, necesita suficiente calor, agua y capacidad de caldera."
 		"Múltiples ventilaciones pueden alimentar un globo en paralelo, pero el nivel de potencia de la caldera debe seguir el ritmo. Más sustentación, más clase — equipo estándar de la era de las aeronaves."

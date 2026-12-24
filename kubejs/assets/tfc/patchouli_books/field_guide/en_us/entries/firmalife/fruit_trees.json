@@ -1,0 +1,177 @@
+{
+  "name": "Firmalife Fruits",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:plant/fig_sapling",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Firmalife adds some fruiting plants on top of those added by TFC."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "To improve readability, entries start on the next page."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cocoa",
+      "text": "Rare in the wild, even in suitable regions.$(br)Average $(l:core_mechanics/climate#temperature)temperature$(): $(cfg:temperature:20) – $(cfg:temperature:35)$(br)Groundwater: 220–400$(br2)Growth requirements:$(br)Temperature: $(flcfg:climate.cocoa.temperature)$(br)$(l:food/hydration)Hydration$(): $(flcfg:climate.cocoa.hydration)%$(br2)Right-click fruiting leaves with an empty hand to pick cocoa beans for $(l:firmalife/chocolate)Chocolate$().",
+      "title": "Cocoa Tree"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "The monthly stages of a Cocoa tree",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=dormant]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=healthy]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=flowering]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/cocoa_leaves[lifecycle=fruiting]",
+            "Y": "firmalife:plant/cocoa_branch[up=true,down=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "fig",
+      "text": "Can be found in regions with:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperature$(): $(cfg:temperature:20) - $(cfg:temperature:35)$(br)$(bold)$(l:core_mechanics/climate#rainfall)Rainfall$(): 125 - 215mm$(br2)Conditions required for growth:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperature$(): $(flcfg:climate.fig.temperature)$(br)$(bold)$(l:food/hydration)Hydration$(): $(flcfg:climate.fig.hydration)%$(br2)They fruit in May.",
+      "title": "Fig Tree"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "The monthly stages of a Fig tree",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=dormant]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=healthy]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=flowering]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:plant/fig_leaves[lifecycle=fruiting]",
+            "Y": "firmalife:plant/fig_branch[up=true,down=true]"
+          }
+        }
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 22
+}

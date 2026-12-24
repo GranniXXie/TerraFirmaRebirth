@@ -58,6 +58,35 @@
 		}
 		{
 			dependencies: ["086DCB92F2D515AC"]
+			id: "7FB7DE2F975A4095"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				consume_items: false
+				id: "2557019E8D90DDA6"
+				item: { count: 1, id: "simurail:physics_bogey" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7FB7DE2F975A4095"]
+			icon: {
+				id: "create:track"
+			}
+			id: "4C3A07A84F7C25FE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "49F578CAD4D5BD06"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["086DCB92F2D515AC"]
 			id: "2A840AC056888886"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

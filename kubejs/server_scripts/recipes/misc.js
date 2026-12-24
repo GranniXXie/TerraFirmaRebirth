@@ -34,7 +34,6 @@ ServerEvents.recipes(event => {
     event.replaceInput({id: 'farmersdelight:cooking/noodle_soup'}, 'minecraft:dried_kelp', 'tfc:food/dried_kelp')
     // 残留工业配方里的原版干海带/干海带块 → 橡胶条（对齐 create/drivebywire/rocketnautics 的既有替换）
     event.replaceInput({mod: 'dashpanels'}, 'minecraft:dried_kelp', 'afc:rubber_bar')
-    event.replaceInput({mod: 'simulatedcoasters'}, 'minecraft:dried_kelp', 'afc:rubber_bar')
     event.replaceInput({mod: 'aeronautics_utility_objects'}, 'minecraft:dried_kelp', 'afc:rubber_bar')
     event.replaceInput({mod: 'create'}, 'minecraft:dried_kelp_block', 'afc:rubber_bar')
 
