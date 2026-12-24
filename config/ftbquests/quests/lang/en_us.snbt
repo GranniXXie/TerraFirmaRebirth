@@ -38,9 +38,12 @@
 	chapter_group.7230BCDFA3557B8C.title: "Main Questline: You and TerraFirma"
 	chapter_group.787619235D44E5B6.title: "Create & Immersive Engineering"
 	quest.00572026F4A12262.quest_desc: [
-		"Note: this chapter is still a work in progress!"
+		"Start with Titanium Ore in the Miner’s Guide. Process the ore in an arc furnace for titanium ingots. The alloy quest asks for both Titanium Alloy and a Titanium Sheet, so don’t use every ingot for alloy."
 		""
-		"&4None of this mod's content is available in survival mode yet! Back up your save before trying it in creative!!"
+		"Next, check JEI for the Rocket Thruster and Titanium Nozzle, then work through the control and separation parts in this chapter."
+		""
+		"Before a test flight, check the Space Suit quest for the Space Helmet and Cosmonautics Jetpack, and back up your world."
+		"{\"text\":\"Open quest: Titanium\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"34FFDE76B445328D/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.00572026F4A12262.quest_subtitle: "Our goal is the sea of stars..."
 	quest.00572026F4A12262.title: "Create: Cosmonautics"
@@ -50,6 +53,13 @@
 		"If a deployer's filter is set to items stored in a container on the contraption, it will automatically use those items while the contraption moves."
 		""
 		"If the contraption has a container, drops from blocks broken by the deployer are transferred into it."
+	]
+	quest.0079DF1195F93142.quest_desc: [
+		"Short on flux for welding? Check claystone, limestone, or shale at Y 40–100 for thin discs of borax (horizontal size 23). Claystone is rock, not a patch of clay."
+		""
+		"No nuggets mark the surface. Sample exposed rock with a prospector’s pick and mark even traces. Test to either side at the same height rather than sinking a shaft through the thin layer."
+		""
+		"One piece of borax gives 6 flux in a quern. Take it to the anvil to weld double ingots."
 	]
 	quest.0079DF1195F93142.quest_subtitle: "Slate, limestone, shale and the like, found near the surface"
 	quest.0079DF1195F93142.title: "Borax"
@@ -93,6 +103,14 @@
 		"The other material is the brass casing, obtained the same way as the andesite casing."
 	]
 	quest.01439887E8F1802C.title: "Smart Machinery"
+	quest.014E3312B13E7457.quest_desc: [
+		"You can find iron in sedimentary rocks too. Look for magnetite in shale, claystone, limestone, conglomerate, dolomite, chert, chalk, or tuff. Clusters are size 20 both near the surface (Y 10–90) and in the mountains (Y 90–250)."
+		""
+		"Mark patches of Small Magnetite on the ground. Ore is usually within 35 blocks vertically. Start between the markers and work outwards with a prospector’s pick, changing blocks after a miss."
+		""
+		"Use magnetite and charcoal in a bloomery, then forge the raw iron bloom."
+		"{\"text\":\"Open quest: Bloomery Guide\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A894FCB5BD3AFC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.014E3312B13E7457.quest_subtitle: "Sedimentary rock, near the surface"
 	quest.014E3312B13E7457.title: "Magnetite"
 	quest.01528A1A4E1B74CC.quest_desc: [
@@ -313,6 +331,14 @@
 		""
 		"You can also grow grapes in a greenhouse using lattice planters."
 	]
+	quest.08F44649495B615A.quest_desc: [
+		"For nickel, favour gabbro. Garnierite forms clusters of size 18 in granite, diorite, or gabbro at Y -80 to 0, but only gabbro also hosts rich clusters of size 30."
+		""
+		"Look for Small Garnierite. Ordinary veins close enough to the surface can leave nuggets there, but rich veins leave them only underground. Check cave walls with a prospector’s pick and follow the layer sideways above bedrock."
+		""
+		"Keep the nickel to make weak steel with steel and black bronze."
+		"{\"text\":\"Open quest: Nickel Ingot\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"19D7E7F1F554DB6E/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.08F44649495B615A.quest_subtitle: "Below y=0 in intrusive igneous rock, mostly gabbro"
 	quest.08F44649495B615A.title: "Garnierite"
 	quest.093E2CBCB7707870.quest_desc: [
@@ -360,6 +386,14 @@
 	]
 	quest.0A4C81319EA728EC.quest_subtitle: "The heart of the vehicle"
 	quest.0A4C81319EA728EC.title: "Portable Engine"
+	quest.0A5B42FDCB46B18B.quest_desc: [
+		"Planning a crucible? Look for graphite in gneiss, marble, quartzite, or schist at Y -30 to 60. Clusters are size 20 and may have gaps between ore blocks."
+		""
+		"Graphite leaves no surface nuggets, so sample cave walls with a prospector’s pick. If you keep finding metal, right-click a rock with a Mineral Prospector instead: it checks a 45×45×45 cube for non-metal ores only."
+		""
+		"Grind graphite in a quern and combine the powder with kaolinite powder and a clay ball for fire clay."
+		"{\"text\":\"Open quest: Tempered a Thousand Times\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"008E955FDCA4F0CB/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.0A5B42FDCB46B18B.quest_subtitle: "Below y=60 (effectively ~0): schist, marble, quartzite, phyllite"
 	quest.0A5B42FDCB46B18B.title: "Graphite"
 	quest.0ABF6F581A681D48.quest_desc: [
@@ -400,6 +434,14 @@
 	quest.0B92663BAE48B51B.quest_subtitle: "Power conversion"
 	quest.0B92663BAE48B51B.title: "Stress --> TFC Rotation"
 	quest.0B94A6058F1333A5.title: "Milk"
+	quest.0BC70390C3F82272.quest_desc: [
+		"Follow a riverbank or lakeshore. Opal forms small discs (horizontal size 8) at Y 40–60 beneath the bed in sedimentary (shale, claystone, limestone, conglomerate, dolomite, chert, chalk, and tuff) or extrusive rocks (rhyolite, basalt, andesite, and dacite)."
+		""
+		"There are no surface nuggets. Use a prospector’s pick at closely spaced points on exposed rock along the bank. Approach a promising spot from dry land instead of breaking through the riverbed."
+		""
+		"Cut the opal as a gem or grind it in a quern and combine the powder with a brass rod for a gem saw."
+		"{\"text\":\"Open quest: Gemworking\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5F0253B6892FD526/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.0BC70390C3F82272.quest_subtitle: "Above y=40, sedimentary and extrusive rock under riverbeds"
 	quest.0BC70390C3F82272.title: "Opal"
 	quest.0BD0439BCE9C2B81.quest_desc: [
@@ -607,6 +649,13 @@
 		"For normal processing, just follow brine → pickle → seal. Vegetables have no unique steps."
 	]
 	quest.149844B06EC2B2F0.title: "Vegetables"
+	quest.1499D994BE32EB6D.quest_desc: [
+		"Need salt to preserve meat? Look for halite in shale, claystone, limestone, conglomerate, dolomite, chert, chalk, or tuff. Its flat beds (horizontal size 35) lie about 12–45 blocks below nearby ground (Y -45 to -12 relative to the terrain, not world coordinates)."
+		""
+		"There are no surface nuggets. Sample cave walls at different heights with a prospector’s pick, then follow the salt bed sideways, adjusting for changes in terrain."
+		""
+		"Grind halite in a quern to get salt for curing fresh meat."
+	]
 	quest.1499D994BE32EB6D.quest_subtitle: "Sedimentary rock near the surface"
 	quest.1499D994BE32EB6D.title: "Rock Salt"
 	quest.14A11CD892C4F1F3.quest_desc: [
@@ -674,6 +723,14 @@
 		"Builders, there's good news and bad news. Good news: TerraFirmaCraft has plenty of building block varieties. Bad news: their aesthetics aren't for everyone."
 	]
 	quest.1658AD7F89A9C484.title: "Builder's Guide"
+	quest.16AC8D3CB8FA3933.quest_desc: [
+		"Two routes lead to bismuthinite. Check shale, claystone, limestone, conglomerate, dolomite, chert, chalk, or tuff for clusters of size 20 near the surface (Y 40–100) or in the mountains (Y 100–220). For larger clusters (size 40), switch to granite, diorite, or gabbro at Y -80 to 20."
+		""
+		"Look for Small Bismuthinite on the ground on the first route and underground on the second. Sample along two crossing lines with a prospector’s pick to narrow down the strongest bismuthinite readings."
+		""
+		"To make bismuth bronze, you’ll need copper and zinc as well as the bismuth you smelt here."
+		"{\"text\":\"Open quest: Metals for Alloying\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.16AC8D3CB8FA3933.quest_subtitle: "Surface sedimentary rock, underground intrusive rock — more the deeper you go"
 	quest.16AC8D3CB8FA3933.title: "Bismuthinite"
 	quest.16C867DD567F1FBB.quest_desc: [
@@ -787,6 +844,13 @@
 		"The plough can also till farmland."
 	]
 	quest.1A3E6BE202975FF2.title: "Tilling the Land"
+	quest.1A4ACE662911DA36.quest_desc: [
+		"Look for saltpeter at Y 40–100 in shale, claystone, limestone, conglomerate, dolomite, chert, chalk, or tuff. It forms flat discs of horizontal size 35, so follow the layer rather than digging deeper."
+		""
+		"There are no surface nuggets. Sample cliffs or cave walls every few blocks with a prospector’s pick. If you only find traces, test both sides: you may have clipped the edge of a deposit."
+		""
+		"Grind the ore in a quern. The powder can replace soda ash in a glass batch."
+	]
 	quest.1A4ACE662911DA36.quest_subtitle: "Sedimentary rock near the surface"
 	quest.1A4ACE662911DA36.title: "Saltpeter"
 	quest.1A55D63A9A97B3C0.quest_desc: [
@@ -794,6 +858,14 @@
 	]
 	quest.1A55D63A9A97B3C0.quest_subtitle: "Ca(OH)2"
 	quest.1A55D63A9A97B3C0.title: "Limewater"
+	quest.1A8A48BED6032904.quest_desc: [
+		"Look for malachite in marble, limestone, chalk, or dolomite. Surface (Y 40–100) and mountain (Y 40–300) clusters are size 20. A larger, denser variety (size 30) forms at Y -30 to 70."
+		""
+		"When you see Small Malachite on the ground, use a prospector’s pick on both sides of the find along the same rock layer. If you get no reading, try a lower outcrop of that rock on a nearby cliff."
+		""
+		"Smelt the malachite for copper and set some aside to alloy with tin for bronze."
+		"{\"text\":\"Open quest: Metal Smelting\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3A42F619D5B43142/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.1A8A48BED6032904.quest_subtitle: "Marble, limestone, phyllite, chalk, dolomite — any height, more the deeper you go"
 	quest.1A8A48BED6032904.title: "Malachite"
 	quest.1AA27925AD62B190.quest_desc: [
@@ -916,6 +988,13 @@
 	]
 	quest.1DD8C59B7FC94A8A.quest_subtitle: "Time to water every day"
 	quest.1DD8C59B7FC94A8A.title: "Planters"
+	quest.1DFE9CB59336AF65.quest_desc: [
+		"In this pack, look for small chromite clusters (size 9) in rhyolite, basalt, andesite, or dacite at Y 40–130, or larger ones (size 18) in granite, diorite, or gabbro at Y -80 to 20. Both types also form in quartzite, slate, phyllite, schist, gneiss, or marble."
+		""
+		"Look for Small Chromite on the surface for shallow veins and underground for deep ones. The ore is scattered, so check several points with a prospector’s pick even if it only reports traces."
+		""
+		"Alloy the chromium with nickel and steel to make stainless steel."
+	]
 	quest.1DFE9CB59336AF65.quest_subtitle: "Deeper metamorphic and intrusive rock"
 	quest.1DFE9CB59336AF65.title: "Chromite"
 	quest.1DFF940337685C7D.quest_desc: [
@@ -931,6 +1010,13 @@
 		"Engineer's goggles show the working state of this mod's blocks, while the wrench easily dismantles Create blocks, rotates them, or edits machine configs."
 	]
 	quest.1E988359FD5A5E6A.title: "Engineer's Gear"
+	quest.1E9D624342B76DEE.quest_desc: [
+		"For zinc, check rhyolite, basalt, andesite, or dacite. Sphalerite clusters are size 20 near the surface (Y 40–100) and in the mountains (Y 100–220). Deeper down (Y -80 to 20), look for larger clusters (size 40) in granite, diorite, or gabbro instead."
+		""
+		"Surface pieces of Small Sphalerite point to the first two types. Deep veins leave nuggets underground, so sample cave walls with a prospector’s pick and check the rock again when the layer changes."
+		""
+		"Smelt sphalerite for zinc. Combine it with copper for brass or with copper and bismuth for bismuth bronze."
+	]
 	quest.1E9D624342B76DEE.quest_subtitle: "Surface extrusive rock, deep intrusive rock — more at depth"
 	quest.1E9D624342B76DEE.title: "Sphalerite"
 	quest.1F390509695E4AA4.quest_desc: [
@@ -1470,6 +1556,13 @@
 		""
 		"Filters can be placed on the stock telegraph to categorize the stockkeeper's listing for easier browsing."
 	]
+	quest.3148DC2DBA3849AE.quest_desc: [
+		"For diamonds, look for kimberlite pipes in gabbro at Y -64 to 100. These narrow pipes can tilt. They have a base radius of 5 and can extend up to 60 blocks above and below the centre, with gaps in the ore."
+		""
+		"There are no surface nuggets. After a hit with a prospector’s pick, sample higher and lower on the wall and a little to either side to follow the tilt."
+		""
+		"Use sandpaper to cut a diamond from kimberlite as shown in JEI, or grind it in a quern for diamond powder."
+	]
 	quest.3148DC2DBA3849AE.quest_subtitle: "Only in 'veins', only in gabbro"
 	quest.3148DC2DBA3849AE.title: "Kimberlite"
 	quest.314A4FFC942A2557.quest_desc: [
@@ -1537,6 +1630,13 @@
 		""
 		"See the 'Stress & Transmission' chapter for application."
 	]
+	quest.32CCA4DFDD85BD46.quest_desc: [
+		"Try tuff at Y 40–200 first: these sulfur deposits don’t need lava. The other type forms near lava at Y -64 to -45 in granite, diorite, gabbro, quartzite, slate, phyllite, schist, gneiss, or marble. Both form flat discs of horizontal size 18."
+		""
+		"There are no surface nuggets. Check tuff outcrops with a prospector’s pick first. Near lava, sample sideways from solid ground and don’t dig under your feet."
+		""
+		"Grind sulfur in a quern and check the gunpowder recipe in JEI."
+	]
 	quest.32CCA4DFDD85BD46.quest_subtitle: "Metamorphic or intrusive rock near lava"
 	quest.32CCA4DFDD85BD46.title: "Sulfur"
 	quest.32DDD057F12B1AC5.quest_desc: [
@@ -1567,6 +1667,14 @@
 		"You are responsible for any dependency or compatibility issues caused by mods you add yourself."
 	]
 	quest.3334A1823AF502AF.title: "Mods You May Add at Your Discretion"
+	quest.334C1658B421E704.quest_desc: [
+		"No native copper nearby? Look for tetrahedrite in metamorphic rocks: quartzite, slate, phyllite, schist, gneiss, or marble. Larger clusters (size 30) form at Y -30 to 70, smaller ones (size 20) at Y 90–270 in the mountains."
+		""
+		"Look for Small Tetrahedrite on the ground. Right-click a rock with a prospector’s pick: the reading tells you how much ore is in a 25×25×25 cube, not which way to dig. Compare readings from several spots."
+		""
+		"Tetrahedrite yields copper too, so you can start smelting without native copper."
+		"{\"text\":\"Open quest: Metal Smelting\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3A42F619D5B43142/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.334C1658B421E704.quest_subtitle: "Metamorphic rock at any height — more the deeper you go"
 	quest.334C1658B421E704.title: "Tetrahedrite"
 	quest.3384B5B44F4B831F.quest_desc: [
@@ -2195,6 +2303,14 @@
 	]
 	quest.4621165AE02945E7.quest_subtitle: "Know yourself to survive better"
 	quest.4621165AE02945E7.title: "Know the World: Know Yourself"
+	quest.4644474B31278A94.quest_desc: [
+		"Limonite shares its sedimentary hosts with magnetite: shale, claystone, limestone, conglomerate, dolomite, chert, chalk, and tuff. Check Y 10–90 near the surface or Y 90–250 in the mountains for clusters of size 20."
+		""
+		"When you see Small Limonite on the ground, take samples along the outcrop with a prospector’s pick. It reports only one ore at a time, so a magnetite reading doesn’t rule out limonite."
+		""
+		"Both ores feed the bloomery. Bring charcoal too, since an empty bloomery won’t accept ore alone."
+		"{\"text\":\"Open quest: Bloomery Guide\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A894FCB5BD3AFC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.4644474B31278A94.quest_subtitle: "Sedimentary rock, near the surface"
 	quest.4644474B31278A94.title: "Limonite"
 	quest.469CA7D075645A48.quest_desc: [
@@ -2220,6 +2336,14 @@
 		"Surround a wrought iron backpack with steel ingots to upgrade it into a steel backpack."
 	]
 	quest.47893AFAA75E6084.title: "Backpack Upgrade"
+	quest.478AAC782ABD463B.quest_desc: [
+		"Pitchblende appears as uraninite in the item list. Look for deep clusters of size 25 at Y -80 to 20 in metamorphic rocks (quartzite, slate, phyllite, schist, gneiss, and marble) or extrusive rocks (rhyolite, basalt, andesite, and dacite)."
+		""
+		"Don’t wait for surface signs: Small Uraninite occurs only underground. Sample cave walls at intervals with a prospector’s pick and work sideways above bedrock rather than chasing the lower limit."
+		""
+		"This is a source of uranium for Immersive Engineering. Check the ore’s uses in JEI."
+		"{\"text\":\"Open quest: IE-Exclusive Metals\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3F56FC7D615285CF/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.478AAC782ABD463B.quest_subtitle: "Extrusive & metamorphic rock below y=75"
 	quest.478AAC782ABD463B.title: "Pitchblende"
 	quest.47AF6FB29788705A.quest_desc: [
@@ -2235,6 +2359,14 @@
 	]
 	quest.47D557DEACB82596.quest_subtitle: "If you won't change yourself, change the environment"
 	quest.47D557DEACB82596.title: "Change the Environment"
+	quest.4826595E2F983E4D.quest_desc: [
+		"Look for emeralds in granite, diorite, or gabbro at Y -64 to 100. The narrow pipes have a base radius of 5 and can extend up to 60 blocks above and below the centre. They can lean to one side."
+		""
+		"No nuggets mark the surface. Cross the rock layer with a prospector’s pick, mark a positive reading and test above and below it. If you lose the signal, try a few blocks to either side."
+		""
+		"Cut the emeralds or grind them into powder and combine it with a brass rod for a gem saw."
+		"{\"text\":\"Open quest: Gemworking\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5F0253B6892FD526/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.4826595E2F983E4D.quest_subtitle: "Intrusive rock, long thin veins"
 	quest.4826595E2F983E4D.title: "Emerald"
 	quest.483C8248CC9656DB.quest_desc: [
@@ -2415,6 +2547,14 @@
 	]
 	quest.4C42A21E7B59CC9F.quest_subtitle: "Where am I? Why can't I punch trees? Why is my health bar so long?? What are those blue and green bars on the right?? Why is the ground covered in rocks and sticks??"
 	quest.4C42A21E7B59CC9F.title: "Arrival on TerraFirma"
+	quest.4C79708B45817652.quest_desc: [
+		"Look for lapis lazuli in limestone or marble at Y -20 to 80, including below Y 0. Clusters are large (size 30) but sparse, so a couple of blue flecks may be all you see at first."
+		""
+		"There are no surface nuggets. Use a prospector’s pick on either side of a find, then try a different height. Plain rock can separate patches of ore."
+		""
+		"Grind lapis in a quern and use the powder for blue dye or a gem saw."
+		"{\"text\":\"Open quest: Gemworking\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5F0253B6892FD526/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.4C79708B45817652.quest_subtitle: "Limestone & marble at y=20~80"
 	quest.4C79708B45817652.title: "Lapis Lazuli"
 	quest.4C915E1A95A2EB1A.quest_desc: [
@@ -2430,6 +2570,13 @@
 	]
 	quest.4D00107C01892548.quest_subtitle: "What lies beneath your feet?"
 	quest.4D00107C01892548.title: "Below TerraFirma"
+	quest.4D4464605DAA18DC.quest_desc: [
+		"Bituminous coal tends to lie deeper than lignite, about 12–35 blocks below nearby ground (Y -35 to -12 relative to the terrain). Look for wide, thin seams of horizontal size 50 in shale, claystone, limestone, conglomerate, dolomite, chert, chalk, or tuff."
+		""
+		"There are no surface nuggets and a prospector’s pick may not reach the seam from above. Try again from a cave wall in the same rock and mine along the seam once you find it."
+		""
+		"Bituminous coal burns hotter than lignite in a forge, but it won’t replace charcoal in the bloomery."
+	]
 	quest.4D4464605DAA18DC.quest_subtitle: "Sedimentary rock near the surface"
 	quest.4D4464605DAA18DC.title: "Bituminous Coal"
 	quest.4D519734EF3819FC.quest_desc: [
@@ -2461,6 +2608,14 @@
 	]
 	quest.4E1DA53A0BC4CEF5.quest_subtitle: "See those mushrooms? Beat them up."
 	quest.4E1DA53A0BC4CEF5.title: "Preparation: Water"
+	quest.4E73C5BC16FA0E74.quest_desc: [
+		"Need tin for bronze? Head uphill and look for granite, diorite, or gabbro. Cassiterite forms clusters of size 15 at Y 80–300, so check high outcrops first."
+		""
+		"Watch for Small Cassiterite on the slope. The vein is usually within 35 blocks vertically. Work across the slope with a prospector’s pick, then test above and below the strongest reading."
+		""
+		"Smelt the cassiterite for tin. Base your bronze mix on the amounts of metal, not the number of ore pieces."
+		"{\"text\":\"Open quest: Metals for Alloying\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.4E73C5BC16FA0E74.quest_subtitle: "High altitude, above y=80, intrusive rock"
 	quest.4E73C5BC16FA0E74.title: "Cassiterite"
 	quest.4EC0DE11FE000001.quest_desc: [
@@ -2469,6 +2624,13 @@
 	]
 	quest.4EC0DE11FE000001.quest_subtitle: "The bridge between two grids"
 	quest.4EC0DE11FE000001.title: "Power Converter"
+	quest.4EF8B05F318CA79E.quest_desc: [
+		"Estimate 8–20 blocks below the nearby ground for lignite (Y -20 to -8 relative to the terrain, not world coordinates). It forms broad, thin seams of horizontal size 40 in shale, claystone, limestone, conglomerate, dolomite, chert, chalk, or tuff."
+		""
+		"There are no surface nuggets. Sample cliff faces or cave walls with a prospector’s pick, then follow the seam sideways. If it cuts out on a slope, check a little higher and lower."
+		""
+		"Burn lignite in the forge and save charcoal for the bloomery."
+	]
 	quest.4EF8B05F318CA79E.quest_subtitle: "Sedimentary rock near the surface"
 	quest.4EF8B05F318CA79E.title: "Lignite"
 	quest.4F69388DB45DEB39.quest_desc: [
@@ -2589,6 +2751,14 @@
 		"Metal barrels exist too — they hold two fluids wooden barrels can't: sulfuric acid and lemon juice. The blue steel barrel can even hold lava, serving as a trash can."
 	]
 	quest.536B325277444A5F.title: "Barrel"
+	quest.5375F4D5C6207816.quest_desc: [
+		"Native gold forms clusters of size 15 in rhyolite, basalt, andesite, dacite, granite, diorite, or gabbro at Y 0–70. For larger, richer clusters (size 40), follow granite, diorite, or gabbro above bedrock in the Y -80 to 20 range."
+		""
+		"You may spot Small Native Gold on the surface, but the rich veins leave nuggets only underground. Yellow flecks could be pyrite, so check the name with a prospector’s pick before digging."
+		""
+		"Smelt the gold and save some to make black bronze with copper and silver."
+		"{\"text\":\"Open quest: Metals for Alloying\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.5375F4D5C6207816.quest_subtitle: "Extrusive & intrusive rock, -64~60, more at depth"
 	quest.5375F4D5C6207816.title: "Native Gold"
 	quest.53EBC57A2404CC13.quest_desc: [
@@ -2698,6 +2868,13 @@
 		""
 		"If the contraption has storage, drops are transferred into it."
 	]
+	quest.5635F6BCFB5B4838.quest_desc: [
+		"Under rivers and lakes, look for small discs of amethyst (horizontal size 8) at Y 40–60. The hosts are sedimentary (shale, claystone, limestone, conglomerate, dolomite, chert, chalk, and tuff) and metamorphic rocks (quartzite, slate, phyllite, schist, gneiss, and marble)."
+		""
+		"There are no surface nuggets, so sample exposed rock along the bank with a prospector’s pick. Already deep underground? Geodes can also form at Y -48 to 30. Check the quartzite inside."
+		""
+		"Cut the amethyst or grind it into powder and look up the arc furnace recipe for tinted glass in JEI."
+	]
 	quest.5635F6BCFB5B4838.quest_subtitle: "Above y=40, sedimentary & metamorphic rock beneath riverbeds"
 	quest.5635F6BCFB5B4838.title: "Amethyst"
 	quest.566687685C6612A2.quest_desc: [
@@ -2804,6 +2981,13 @@
 		"You've got 14 steel ingots waiting already, haven't you?"
 	]
 	quest.58CA9F3CFFBF9F48.quest_subtitle: "Time you learned to plan ahead"
+	quest.58FC62BF4D2DF3B1.quest_desc: [
+		"You needn’t sink a deep shaft for cinnabar. In quartzite, phyllite, gneiss, or schist, it forms clusters of size 18 deep down (Y -70 to 10) and size 14 high in the mountains (Y 120–280)."
+		""
+		"There are no surface nuggets. Test high outcrops with a prospector’s pick first. If the hills are too low, sample the same rocks down in caves and work sideways above bedrock."
+		""
+		"Grind cinnabar in a quern for redstone dust. If all you see is granite or diorite, try cryolite instead."
+	]
 	quest.58FC62BF4D2DF3B1.quest_subtitle: "Quartzite, granite, schist, gneiss deep underground"
 	quest.58FC62BF4D2DF3B1.title: "Cinnabar"
 	quest.5979F68E21EE3E30.quest_desc: [
@@ -3005,6 +3189,14 @@
 	]
 	quest.5DFBD6CE29081618.quest_subtitle: "Bronze is the mirror of form; wine, of the heart. — Aeschylus"
 	quest.5DFBD6CE29081618.title: "Copper Alloys"
+	quest.5E2ABBBF1C21DBB3.quest_desc: [
+		"Skip sedimentary rocks when looking for galena. Check metamorphic (quartzite, slate, phyllite, schist, gneiss, and marble) and igneous rocks (rhyolite, basalt, andesite, dacite, granite, diorite, and gabbro) for small clusters at Y 32–75 (size 15) and larger ones at Y -80 to 20 (size 25)."
+		""
+		"Shallow veins can leave Small Galena on the surface; look for the deeper veins’ nuggets in caves. Take several readings along the same layer with a prospector’s pick, since a nugget need not mark the centre."
+		""
+		"Galena yields lead. Once you have an arc furnace, check its recipes in JEI."
+		"{\"text\":\"Open quest: IE-Exclusive Metals\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3F56FC7D615285CF/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.5E2ABBBF1C21DBB3.quest_subtitle: "Intrusive, extrusive, or metamorphic rock below y=75"
 	quest.5E2ABBBF1C21DBB3.title: "Galena"
 	quest.5E2EF32B142A1F00.quest_desc: [
@@ -3076,6 +3268,13 @@
 		"The bloomery block is the core of the bloomery multiblock. It's essentially a trapdoor, and must be closed while the bloomery runs."
 		""
 		"For construction, consult the field guide."
+	]
+	quest.5F30596BED8AEA3E.quest_desc: [
+		"When your crops need potassium, look for sylvite in shale, claystone, or chert at Y 40–100. The deposits are flat, with a horizontal size of 35. Check the rock name: shale works, slate doesn’t."
+		""
+		"There are no surface nuggets. Take readings along the outcrop with a prospector’s pick. Once you detect sylvite, not halite, test both sides at the same height."
+		""
+		"Grind sylvite in a quern and use the powder as a potassium fertilizer."
 	]
 	quest.5F30596BED8AEA3E.quest_subtitle: "Shale, slate, and chert near the surface"
 	quest.5F30596BED8AEA3E.title: "Sylvite"
@@ -3213,6 +3412,14 @@
 	]
 	quest.63B0A375259D2711.quest_subtitle: "Terminals"
 	quest.63B0A375259D2711.title: "Connectors"
+	quest.63D803AB50F9247D.quest_desc: [
+		"Try the mountains before digging deep. Small silver clusters (size 10) form in granite or diorite at Y 90–280. Larger, richer clusters (size 25) form in granite, diorite, gneiss, or schist at Y -80 to 20."
+		""
+		"Look for Small Native Silver on mountain slopes. The deeper veins leave nuggets underground instead. Sample cave walls with a prospector’s pick and follow the rock layer sideways if you hit bedrock."
+		""
+		"Alloy silver with copper for sterling silver, or use silver, copper and gold for black bronze."
+		"{\"text\":\"Open quest: Metals for Alloying\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.63D803AB50F9247D.quest_subtitle: "Granite, gneiss, schist, below y=20"
 	quest.63D803AB50F9247D.title: "Native Silver"
 	quest.644DD2F6BCFBDA31.quest_desc: [
@@ -3421,16 +3628,27 @@
 		"With it, you can automatically fill items on a belt — fluid-filling recipes on an assembly line."
 	]
 	quest.6ACB2CD1D0982CA2.quest_subtitle: "Filled to the brim"
+	quest.6B327EF0395DA47B.quest_desc: [
+		"Need redstone and sitting on granite or diorite? Both can host cryolite, which forms fairly dense clusters of size 18 at Y -70 to -10."
+		""
+		"Cryolite leaves no surface nuggets. Take a prospector’s pick into caves that expose those rocks and sample the walls every few blocks. If the readings weaken, return to the strongest one rather than digging on towards bedrock."
+		""
+		"A quern turns cryolite straight into redstone dust. You don’t need cinnabar first."
+	]
 	quest.6B327EF0395DA47B.quest_subtitle: "Granite and diorite deep underground"
 	quest.6B327EF0395DA47B.title: "Cryolite"
 	quest.6B370BF364CDDA3E.quest_desc: [
 		"The programmable gearbox sequences rotation over time — precisely controlling how far a contraption moves or how far it turns."
 	]
 	quest.6B4A1551D821D424.quest_desc: [
-		"In the current version, base TerraFirmaCraft reworked beekeeping heavily — harder, yet poorly rewarded."
+		"Place a skep near an active wild hive in a forest and wait for a swarm. Use a hoe to check for a queen, then move the skep beside a wooden hive with empty frames so the bees can move in when it’s warm."
+		""
+		"Keep plenty of flowers nearby during bloom and leave empty frames for honey. Scrape wax off a full frame with a knife, then put the scraped frame in a centrifuge to extract the honey."
+		""
+		"Leave some honey for winter. In this pack a wooden hive in a valid greenhouse uses the indoor temperature but still needs flowers. See What the Pack Changes in the Field Guide."
 	]
-	quest.6B4A1551D821D424.quest_subtitle: "Stay tuned"
-	quest.6B4A1551D821D424.title: "Work in Progress"
+	quest.6B4A1551D821D424.quest_subtitle: "From skep to wooden hive"
+	quest.6B4A1551D821D424.title: "Your First Bee Colony"
 	quest.6B58C0FBF30A5BFD.quest_desc: [
 		"Copper smelting needs usable copper feedstock. You can use a gold pan — knapped from clay like other pottery and hardened by heat. Hold it and right-click any gravel, then stand in water and hold right-click for a chance at native copper powder."
 		""
@@ -3461,6 +3679,14 @@
 		"Glue works almost exactly like slimeballs, and also joins some TFC-exclusive recipes."
 		"Classic recipe: 600 mB limewater + 1 bone meal, sealed in a barrel for about 6 minutes. Once you have Create, a Mechanical Mixer does it instantly."
 		"Tip: sealed-barrel recipes do not show up when you inspect a single item in JEI - browse the full recipe list, or use EMI to look them up directly."
+	]
+	quest.6C30EA272020B7E0.quest_desc: [
+		"This quest checks for one block of Lunar Regolith, not Shattered Lunar Regolith. If mining leaves you with shattered blocks, craft four in a 2×2 square to get one intact block."
+		""
+		"Keep it in your inventory until the quest registers it. Spare blocks can be cut into Lunar Regolith Bricks in a stonecutter."
+		""
+		"For Levitating Stone, check JEI for the crushing recipe that lists Moon Dust as its output, not the one that gives Shattered Lunar Regolith."
+		"{\"text\":\"Open quest: Levitating Stone\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"35EB4D21853E71CD/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.6D0D57C8EED694B0.quest_desc: [
 		"Heat flux to get lime. Besides mixing with fresh water for limewater, it's used in glassmaking, papermaking, and some building materials."
@@ -3569,6 +3795,14 @@
 		"A vertical version exists, made by rotating with a wrench or by crafting."
 	]
 	quest.70B1AC12C3B73185.quest_subtitle: "Interesting internals"
+	quest.70DFA9BB33B8B524.quest_desc: [
+		"Start at an outcrop of rhyolite, basalt, andesite, or dacite. Native copper forms clusters of the same size (20) near the surface at Y 40–100 and in the mountains at Y 100–300."
+		""
+		"Mark each spot where you pick up Small Native Copper. The vein is usually within 35 blocks vertically, not necessarily straight down. Right-click different rocks with a prospector’s pick to see which side has more copper."
+		""
+		"No pickaxe yet? Take the nuggets home and smelt your first copper in a small vessel in a pit kiln."
+		"{\"text\":\"Open quest: Metal Smelting\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3A42F619D5B43142/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.70DFA9BB33B8B524.quest_subtitle: "Extrusive rock above y=40"
 	quest.70DFA9BB33B8B524.title: "Native Copper"
 	quest.711B685C4DC7E982.quest_desc: [
@@ -3747,6 +3981,14 @@
 		"The basket is both a storage block and a logistics block. It holds a chest's worth of capacity and ignores item size and weight."
 		""
 		"A basket has an open face, up by default, oriented by how you place it. It automatically sucks up drops within one block of that face."
+	]
+	quest.75A03C25A18922C3.quest_desc: [
+		"Kaolin clay needs no particular rock. Try warm, wet plateaus or highlands with an average temperature of at least 18°C and groundwater of at least 300. Its flat deposits have a horizontal size of 18; Y -7 to 1 is relative to the ground, not the world origin."
+		""
+		"Look for a Blood Lily and use a shovel to check under nearby turf for red, pink or white kaolin clay."
+		""
+		"Take plenty: heating only turns some of the clay into kaolinite powder. Keep graphite powder for the fire clay recipe too."
+		"{\"text\":\"Open quest: Tempered a Thousand Times\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"008E955FDCA4F0CB/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.75A03C25A18922C3.quest_subtitle: "Tropical highlands, surface, above 18°C, over 300mm rainfall"
 	quest.75A03C25A18922C3.title: "Kaolinite"
@@ -4073,6 +4315,14 @@
 	]
 	quest.7DBE6817E1F6E30F.quest_subtitle: "Softness overcomes hardness"
 	quest.7DBE6817E1F6E30F.title: "Spring"
+	quest.7E07F5E0C5A3983A.quest_desc: [
+		"Looking for iron? In extrusive rocks such as rhyolite, basalt, andesite, or dacite, check Y 10–90 near the surface and Y 90–250 in the mountains. Both types of hematite cluster are size 20."
+		""
+		"If you spot Small Hematite on the ground, walk across the slope and use a prospector’s pick every few blocks. Return to the strongest reading and sample uphill and downhill from it."
+		""
+		"Take hematite and charcoal to the bloomery. Wrought iron has to be forged, not cast."
+		"{\"text\":\"Open quest: Bloomery Guide\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A894FCB5BD3AFC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
 	quest.7E07F5E0C5A3983A.quest_subtitle: "Extrusive rock, near the surface"
 	quest.7E07F5E0C5A3983A.title: "Hematite"
 	quest.7E16777BC2F51A44.quest_desc: [
