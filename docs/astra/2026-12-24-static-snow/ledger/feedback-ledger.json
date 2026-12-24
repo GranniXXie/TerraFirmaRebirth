@@ -99,15 +99,24 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "搬运织布机疑似复制纱线和布（P175、P176）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F004",
+        "F130"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "4660d9b1180db7d3acb2aa96ea95d5f505143de6"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/1.1.0-integration.md",
+        "context/feedback/patches/carryon.patch",
+        "../../../config/carryon-common.toml",
+        "RESULT-FB-01.md#f003"
+      ],
+      "resolution_or_next_step": "快照已将 TFC／AFC／Beneath 织布机与动力织布机列入禁搬配置；单人和隔离服固定纱线投入，核对禁搬、原地织造进度、成品及重登总数。"
     },
     {
       "id": "F004",
@@ -115,15 +124,24 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "多方块从非主部件搬运后失去交互（P319、P094）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F003",
+        "F130"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "4660d9b1180db7d3acb2aa96ea95d5f505143de6"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/1.1.0-integration.md",
+        "context/feedback/patches/carryon.patch",
+        "../../../config/carryon-common.toml",
+        "RESULT-FB-01.md#f004"
+      ],
+      "resolution_or_next_step": "313 条与补丁一致，含正确的森罗命名空间、AFC 主副件和蓝图设备；需取实际方块 ID，逐面测禁搬、交互与重登，普通箱桶作对照。"
     },
     {
       "id": "F130",
@@ -131,15 +149,26 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "单人搬起大酒桶后无法放下（Q14）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F003",
+        "F004",
+        "F006",
+        "F012"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "4660d9b1180db7d3acb2aa96ea95d5f505143de6"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/1.1.0-integration.md",
+        "context/feedback/patches/carryon.patch",
+        "../../../config/carryon-common.toml",
+        "RESULT-FB-01.md#f130"
+      ],
+      "resolution_or_next_step": "快照已覆盖森罗酒馆和 AFC 酒桶主副件但报障桶 ID 未明；先单人分空／满／酿造中测禁搬和重登液量，再测隔离服，与扳手和合成分测。"
     },
     {
       "id": "F005",
@@ -147,15 +176,23 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "红石酸合成和蓄电池返桶可能改变容器数量（P108、P194）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F006",
+        "F062"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "de8d177f58ea8d41515f0474bdaf4f6ea5d9013d"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
+        "../../../kubejs/data/oei/replacements/tfc_unification.json",
+        "RESULT-FB-01.md#f005"
+      ],
+      "resolution_or_next_step": "制酸仅收标准 1000 mB 水木桶并沿用 IE 无余物包装；逐步清点制酸与低／中／高压蓄电池的桶数、实际返桶 ID、再次取水和重登结果。"
     },
     {
       "id": "F006",
@@ -163,15 +200,22 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "合成森罗酒桶后大桶被返还（P097）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F005",
+        "F130"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "2a42f3e5c67aa17dc45c66506e87588eeb3cae22"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/data/kaleidoscopetfctavern/recipe/crafting/kaleidoscope_tavernbarrel.json",
+        "RESULT-FB-01.md#f006"
+      ],
+      "resolution_or_next_step": "仅森罗酒桶配方消耗四只默认组件的 #tfc:barrels，不改全局余物；测试同材／混材空桶普通及快捷合成、含物／装液桶拒收和重登清点。"
     },
     {
       "id": "F007",
@@ -259,15 +303,19 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "扳手旋转酒桶后消失（P188）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F130"
+      ],
+      "code_status": "no_repo_change_possible",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/1.1.0-integration.md",
+        "RESULT-FB-01.md#f012"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "扳手旋转与 Carry On 分开复现；先记录桶和扳手 ID、朝向及主副位置，空桶／定量满桶分面旋转，清点方块、掉落、液量并重登。"
     },
     {
       "id": "F013",
@@ -595,15 +643,24 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "Create 与群峦黄铜互认不足（P035、P140、P239、P284、Q06）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "open_actionable",
+      "related_ids": [
+        "D05"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "d21c973e4df5cca2846a1f9332f695893bd3a3a5"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/1.1.0-integration.md",
+        "context/feedback/patches/materials.patch",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "../../../kubejs/server_scripts/recipes/kubejs.js",
+        "RESULT-FB-01.md#f032"
+      ],
+      "resolution_or_next_step": "仅试行四处 Create／IE 铁铜工业板入口，测两种来源、薄板和错材拒收、产量、填充与自动化；原反馈的黄铜锭、粒及触媒互认仍待独立核对。"
     },
     {
       "id": "F033",
@@ -1299,15 +1356,21 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "热气球升至约 4000 米后疑似失重（Q03）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "4313a1226d207813e4286a32325db2bf8d1be6cb"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/1.1.0-integration.md",
+        "context/feedback/patches/atmosphere.patch",
+        "../../../kubejs/data/sable/dimension_physics/overworld.json",
+        "RESULT-FB-01.md#f123"
+      ],
+      "resolution_or_next_step": "仅提交 Y=1800 气压归零试值；同载重对照气球、多旋翼、货运飞艇、自动航线的爬升／惯性与回落，确认正常火箭仍能跨 Y=20000 换维。"
     },
     {
       "id": "F068",
