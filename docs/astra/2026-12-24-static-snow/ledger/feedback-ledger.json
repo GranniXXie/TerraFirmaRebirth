@@ -1370,15 +1370,31 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "炼铁高炉所需板材数量疑似标高（P061）",
       "codex_evidence_status": "待补证",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "eb719326de5fecaf24e6a56547ab70ef9f01d5cd"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-03R.md#f064",
+        "../../../config/ftbquests/quests/lang/en_us.snbt",
+        "../../../config/ftbquests/quests/lang/es_es.snbt",
+        "../../../config/ftbquests/quests/lang/ru_ru.snbt",
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/mechanics/blast_furnace_insulation.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/metalworking/blast_furnace.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/metalworking/blast_furnace.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/mechanics/blast_furnace_insulation.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/metalworking/blast_furnace.json",
+        "../../../config/ftbquests/quests/chapters/1310690AC5EB6412.snbt",
+        "../../../config/ftbquests/quests/chapters/5ECD77B1CFE80E47.snbt",
+        "../../../config/tfc-server.toml"
+      ],
+      "resolution_or_next_step": "保留 20 张单板收集目标及可选保温板。按炉体 8 双板、鼓风口另 1 双板、普通烟囱每层 8 单板与保温方案每层 12 单板分账；四语任务与手册已更正。待实搭一层、五层，核对用量、容量及任务计数。"
     },
     {
       "id": "F065",
@@ -1556,15 +1572,26 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "风箱任务存在，但冶金线可能错过提示（B19）",
       "codex_evidence_status": "信息有分歧",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "942a417cd5a1e94b07cc7881bd027d24551d3df2"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-03R.md#f115",
+        "../../../config/ftbquests/quests/chapters/05B5D2183DDEE205.snbt",
+        "../../../config/ftbquests/quests/chapters/14D88E05BCC5293E.snbt",
+        "../../../config/ftbquests/quests/chapters/6297E5687F69BB17.snbt",
+        "../../../config/ftbquests/quests/lang/en_us.snbt",
+        "../../../config/ftbquests/quests/lang/es_es.snbt",
+        "../../../config/ftbquests/quests/lang/ru_ru.snbt",
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt"
+      ],
+      "resolution_or_next_step": "新增加热、铜器两章风箱链接，7AD5BC6414AFE439 可预读，皮革前置和物品要求不变。待新队在未取得皮革时查看、解锁后鼓风与旧队领奖回归。"
     },
     {
       "id": "F123",
@@ -2267,15 +2294,27 @@
       "priority_section": "P3 设计建议（14）",
       "title": "把坩埚引导提前到铜器阶段（B09）",
       "codex_evidence_status": "玩法建议",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "d45ba34a9c3a306b2cefec7f2859911f26d762e2"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-03R.md#f106",
+        "../../../config/ftbquests/quests/lang/en_us.snbt",
+        "../../../config/ftbquests/quests/lang/es_es.snbt",
+        "../../../config/ftbquests/quests/lang/ru_ru.snbt",
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt",
+        "../../../config/ftbquests/quests/chapters/05B5D2183DDEE205.snbt",
+        "../../../config/ftbquests/quests/chapters/1310690AC5EB6412.snbt",
+        "../../../kubejs/server_scripts/recipes/create/milling.js",
+        "../../../kubejs/server_scripts/recipes/kubejs.js"
+      ],
+      "resolution_or_next_step": "铜器合金任务 69A8552ABEA84FCD 预告坩埚；484748376883382B 明示先持有石墨再制粉，说明耐火黏土与 5 份塑形烧制。保留第五章前置，待小缸起步和完整制作流程复测。"
     },
     {
       "id": "F113",
