@@ -186,15 +186,11 @@ ServerEvents.recipes(event => {
         G: 'minecraft:glass'
     }).id('kubejs:crafting/rocketnautics/space_helmet')
 
-    // ---------- 8. 只保留铁把手原配方（铁粒 + 安山合金） ----------
-    event.remove({ output: /^simulated:(?!iron_handle$).*handle.*$/ })
-    // 去色配方的产物也是铁把手，不能随原配方一起解禁。
-    event.remove({ id: 'simulated:handle_undye' })
-
+    // ---------- 8. 其他航空部件 ----------
     // 冲压机：功能在包内完全用不上（玩家实测"一点用没有"），删配方 + JEI 隐藏（见 jei_cleanup.js）
     event.remove({ output: 'tfc_aeronautics:stamping_press' })
 
-    // 弹簧沿用锻铁杆；铁把手使用的 #c:nuggets/iron 含原版铁粒（create.js 中锻铁锭拆粒）。
+    // 弹簧：铁粒 → 锻铁杆
     event.replaceInput({ id: 'simulated:spring' }, '#c:nuggets/iron', 'tfc:metal/rod/wrought_iron')
 
     // 光学传感器：原版紫水晶碎片 → TFC 紫水晶

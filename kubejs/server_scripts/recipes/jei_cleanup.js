@@ -54,7 +54,6 @@ RecipeViewerEvents.removeEntries('item', event => {
     var itemReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
     var lecternCount = 0
     var boatCount = 0
-    var handleCount = 0
     itemReg.forEach(item => {
         var key = String(itemReg.getKey(item))
         var colon = key.indexOf(':')
@@ -70,13 +69,7 @@ RecipeViewerEvents.removeEntries('item', event => {
         if (ns == 'minecraft' && (/_(chest_)?boat$/.test(path) || /_raft$/.test(path))) {
             event.remove(key)
             boatCount++
-            return
-        }
-        // 与 aerospace.js 一致：只显示铁把手，铜和染色把手仍隐藏。
-        if (ns == 'simulated' && path != 'iron_handle' && path.indexOf('handle') != -1) {
-            event.remove(key)
-            handleCount++
         }
     })
-    console.log('[TFCR] hidden: lecterns=' + lecternCount + ', vanilla boats=' + boatCount + ', simulated handles=' + handleCount)
+    console.log('[TFCR] hidden: lecterns=' + lecternCount + ', vanilla boats=' + boatCount)
 })
