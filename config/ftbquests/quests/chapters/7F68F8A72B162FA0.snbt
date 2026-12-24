@@ -38,10 +38,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"00572026F4A12262"
-				"3BE8BA6DBF8C0672"
-			]
+			dependencies: ["00572026F4A12262"]
 			id: "34FFDE76B445328D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

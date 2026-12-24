@@ -65,10 +65,7 @@
 		{
 			dependencies: ["7B2E000000000002"]
 			icon: {
-				components: {
-					"ftbquests:missing_item": "kaleidoscopetfctavern:grape_purple"
-				}
-				id: "ftbquests:missing_item"
+				id: "kaleidoscopetfctavern:grape_purple"
 			}
 			id: "7B2E000000000003"
 			quest_enhance_disable_scroll_paging: false
@@ -87,10 +84,7 @@
 		{
 			dependencies: ["7B2E000000000003"]
 			icon: {
-				components: {
-					"ftbquests:missing_item": "kaleidoscopetfctavern:grape_red"
-				}
-				id: "ftbquests:missing_item"
+				id: "kaleidoscopetfctavern:grape_red"
 			}
 			id: "7B2E000000000004"
 			quest_enhance_disable_scroll_paging: false
@@ -199,10 +193,7 @@
 		{
 			dependencies: ["7B2E000000000009"]
 			icon: {
-				components: {
-					"ftbquests:missing_item": "kaleidoscopetfctavern:flower_purple_wine"
-				}
-				id: "ftbquests:missing_item"
+				id: "kaleidoscopetfctavern:flower_purple_wine"
 			}
 			id: "7B2E00000000000A"
 			quest_enhance_disable_scroll_paging: false
