@@ -1,0 +1,14 @@
+{
+  "block.tfc_scales.bronze_scales": "青铜天平",
+  "gui.tfc_scales.batch": "矿石批次",
+  "gui.tfc_scales.metal": "金属",
+  "gui.tfc_scales.yield": "单位 / 锭",
+  "gui.tfc_scales.empty": "请将矿石放入秤盘",
+  "gui.tfc_scales.no_data": "无已知金属产量",
+  "gui.tfc_scales.total": "总计：%s 单位 / %s 锭",
+  "gui.tfc_scales.result": "熔化后：%s",
+  "gui.tfc_scales.incomplete": "未知产量：%s 件（悬停查看）",
+  "gui.tfc_scales.waiting": "熔化后：—",
+  "gui.tfc_scales.details": "%s%% · %s 单位金属 · %s 锭",
+  "gui.tfc_scales.unknown_help": "无法确定这些物品的金属产量。占比和总量仅计入已知金属，无法预测最终合金。可在数据包中添加群峦传说加热配方或天平的化验数据。"
+}

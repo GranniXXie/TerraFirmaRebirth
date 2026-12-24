@@ -1,0 +1,14 @@
+{
+  "block.tfc_scales.bronze_scales": "Balanza de bronce",
+  "gui.tfc_scales.batch": "Lote de minerales",
+  "gui.tfc_scales.metal": "Metal",
+  "gui.tfc_scales.yield": "Uds. / lingotes",
+  "gui.tfc_scales.empty": "Pon minerales en los platos",
+  "gui.tfc_scales.no_data": "Sin rendimiento conocido",
+  "gui.tfc_scales.total": "Total: %s uds. / %s lingotes",
+  "gui.tfc_scales.result": "Al fundir: %s",
+  "gui.tfc_scales.incomplete": "Rendimiento desconocido: %s (ver detalles)",
+  "gui.tfc_scales.waiting": "Al fundir: —",
+  "gui.tfc_scales.details": "%s%% · %s unidades de metal · %s lingotes",
+  "gui.tfc_scales.unknown_help": "Se desconoce el rendimiento de estos objetos. Los porcentajes y el total solo incluyen los metales conocidos. No se puede predecir la aleación final. Añade una receta de calentamiento de TFC o una entrada de análisis de la balanza al paquete de datos."
+}

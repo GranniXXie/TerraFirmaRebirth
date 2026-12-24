@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:shore",
+    "tfc:rocky_shores",
+    "tfc:ocean",
+    "tfc:deep_ocean"
+  ]
+}

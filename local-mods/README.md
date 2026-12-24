@@ -10,8 +10,8 @@ The checked-in 1.0 manifest is **not** a 1.1 lockfile. Use the 1.1 snapshot plus
 [Create Animal Harness 0.2.0](https://www.curseforge.com/minecraft/mc-mods/create-animal-harness/files/10049641)
 (`aeronautics_harness`, `create-animal-harness-0.2.0.jar`, SHA-256
 `f121f77ed0ad98703043100e3d76fbb724c824d068f195a4288dc48846325aec`).
-Resolve this required file through CurseForge when exporting 1.1; do not bundle
-or mirror the binary. See the [migration and verification checklist](../docs/astra/2026-12-24-static-snow/RESULT-PACK-MODS-HARNESS.md).
+Use this required entry in the 1.1 CurseForge manifest: `{"projectID": 1837400, "fileID": 10049641, "required": true}`.
+All Rights Reserved: do not put the JAR in overrides or mirror the binary. See the [migration and verification checklist](../docs/astra/2026-12-24-static-snow/RESULT-PACK-MODS-HARNESS.md).
 
 ## Our own builds (GitHub Releases)
 
