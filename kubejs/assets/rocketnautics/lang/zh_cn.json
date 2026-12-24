@@ -15,5 +15,9 @@
   "gui.rocketnautics.planet_shape": "行星形状",
   "gui.rocketnautics.planet_shape.cube": "立方体",
   "gui.rocketnautics.planet_shape.sphere": "球体",
-  "key.rocketnautics.toggle_alignment": "开关宇航头盔轨道对准辅助"
+  "key.rocketnautics.toggle_alignment": "开关宇航头盔轨道对准辅助",
+  "tooltip.tfcr.sputnik.brain": "飞船的控制中枢。",
+  "tooltip.tfcr.sputnik.graph": "每刻执行一次 Lua 节点图，可读取传感器、",
+  "tooltip.tfcr.sputnik.controls": "控制推进器、收发无线电数据等。",
+  "tooltip.tfcr.sputnik.editor": "右键打开节点编辑器。"
 }

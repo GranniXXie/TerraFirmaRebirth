@@ -1,0 +1,6 @@
+{
+  "tooltip.tfcr.sputnik.brain": "Центр управления кораблём.",
+  "tooltip.tfcr.sputnik.graph": "Каждый такт граф узлов Lua читает датчики,",
+  "tooltip.tfcr.sputnik.controls": "управляет тягой, передаёт данные по радио и не только.",
+  "tooltip.tfcr.sputnik.editor": "ПКМ открывает редактор узлов."
+}

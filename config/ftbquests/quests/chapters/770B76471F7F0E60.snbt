@@ -579,5 +579,120 @@
 			x: 1.5d
 			y: 10.0d
 		}
+		{
+			dependencies: ["0E9454F2656BBB89"]
+			hide_details_until_startable: false
+			id: "6A11B10000000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				consume_items: false
+				id: "6A11B11000000011"
+				item: { count: 1, id: "sable_schematic_api:camera" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6A11B10000000001"]
+			hide_details_until_startable: false
+			id: "6A11B10000000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					consume_items: false
+					id: "6A11B11000000021"
+					item: { count: 1, id: "sable_schematic_api:blueprint_manuscript" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6A11B11000000022"
+					item: { count: 1, id: "sable_schematic_api:film" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6A11B10000000002"]
+			hide_details_until_startable: false
+			icon: {
+				id: "sable_schematic_api:film_printer"
+			}
+			id: "6A11B10000000003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					consume_items: false
+					id: "6A11B11000000031"
+					item: { count: 1, id: "sable_schematic_api:film_printer" }
+					type: "item"
+				}
+				{
+					id: "6A11B11000000032"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A11B10000000003"]
+			hide_details_until_startable: false
+			icon: {
+				id: "sable_schematic_api:projector_screen"
+			}
+			id: "6A11B10000000004"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					consume_items: false
+					id: "6A11B11000000041"
+					item: { count: 1, id: "sable_schematic_api:projector_screen" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6A11B11000000042"
+					item: { count: 1, id: "sable_schematic_api:projector_screen_locator" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6A11B11000000043"
+					item: { count: 1, id: "sable_schematic_api:projector" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6A11B10000000004"]
+			hide_details_until_startable: false
+			icon: {
+				id: "sable_schematic_api:film"
+			}
+			id: "6A11B10000000005"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6A11B12000000005"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6A11B11000000051"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
 	]
 }

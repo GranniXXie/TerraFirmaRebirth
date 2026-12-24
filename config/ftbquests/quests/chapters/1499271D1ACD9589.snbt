@@ -261,18 +261,5 @@
 			x: 0.0d
 			y: -2.5d
 		}
-		{
-			id: "258B0BB6F1CA1F1B"
-			invisible: true
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "15F7ADE3F2699922"
-				type: "xp"
-				xp: 1000
-			}]
-			shape: "gear"
-			x: -0.5d
-			y: 1.5d
-		}
 	]
 }

@@ -616,7 +616,7 @@
 					id: "tfcsuperhammer:metal/supershovel/wrought_iron"
 				}
 				id: "14C79DDE3155505E"
-				item: { components: { "ftbfiltersystem:filter": "mod(tfcsuperhammer.metal.supershovel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcsuperhammer:supershovels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -639,7 +639,7 @@
 					id: "tfcsuperhammer:metal/superhammer/wrought_iron"
 				}
 				id: "485DA4F1CA0F35A1"
-				item: { components: { "ftbfiltersystem:filter": "mod(tfcsuperhammer.metal.superhammer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcsuperhammer:superhammers)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 1.0d

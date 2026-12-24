@@ -1,0 +1,6 @@
+{
+  "tooltip.tfcr.sputnik.brain": "The brain of your spacecraft.",
+  "tooltip.tfcr.sputnik.graph": "Runs a Lua node graph every tick — read sensors,",
+  "tooltip.tfcr.sputnik.controls": "control thrusters, send radio packets and more.",
+  "tooltip.tfcr.sputnik.editor": "Right-click to open the node editor."
+}

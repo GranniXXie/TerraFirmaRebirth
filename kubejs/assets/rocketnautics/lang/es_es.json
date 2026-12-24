@@ -1,0 +1,6 @@
+{
+  "tooltip.tfcr.sputnik.brain": "El cerebro de tu nave.",
+  "tooltip.tfcr.sputnik.graph": "Cada tick ejecuta un grafo de Lua: lee sensores,",
+  "tooltip.tfcr.sputnik.controls": "controla propulsores, envía datos por radio y más.",
+  "tooltip.tfcr.sputnik.editor": "Haz clic derecho para abrir el editor de nodos."
+}

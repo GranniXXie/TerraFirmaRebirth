@@ -1,0 +1,49 @@
+{
+  "name": "Planos aéreos",
+  "category": "tfc:tfcr",
+  "icon": "sable_schematic_api:camera",
+  "sortnum": 5,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:camera",
+      "text": "Prueba con un vehículo ensamblado y vacío. Mantén el botón derecho para encuadrar, selecciona con el izquierdo y guarda. Si no cabe, aléjate.$(br2)Misiones: a la derecha del ensamblador en Aeronáutica."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:blueprint_manuscript",
+      "text": "Haz clic derecho con el manuscrito, elige el plano y confirma con la flecha superior izquierda. Comprueba el nombre. Es reutilizable. No uses el portapapeles ni confundas la mesa con la impresora."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:film_printer",
+      "text": "Inserta el manuscrito y película virgen. Adosa un cofre detrás o debajo, no en diagonal. Pulsa Iniciar arriba a la derecha. Añade los materiales del presupuesto. El portapapeles copia la lista."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:film",
+      "text": "Si se para, revisa el plano, el acceso al cofre, la pausa y la redstone. Si la salida está bloqueada, vacíala. Retira el rollo grabado. Cada despliegue correcto consume uno."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:projector_screen",
+      "text": "P = pantalla, L = localizador$(br)P P P$(br)P L P$(br)P P P$(br2)3×3 es un ejemplo. Rectángulo relleno, de un bloque de grosor, con un único localizador."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:projector_screen_locator",
+      "text": "¿Sin pantalla o fuera del cono? Orienta el localizador perpendicular a la pantalla. Apunta al centro a la misma altura. Máximo: 4096 bloques de pantalla y 256 de alcance."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:projector",
+      "text": "La base se usa para fabricar el proyector. Carga el rollo grabado, revisa el nombre y los cuerpos y pulsa Proyectar. No muevas el equipo ni cambies el rollo. ¿Datos no válidos? Comprueba que esté grabado."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "FAILED",
+      "text": "¿FAILED antes de desplegar? Si choca con el terreno, retira los raíles y escalones entre proyector y pantalla. Deja espacio para todo el vehículo, incluso en vertical. Apártate. Si choca con otro cuerpo, aleja los vehículos.$(br2)Si faltan bloques tras desplegar, informa del problema por separado comparando original, película y resultado."
+    }
+  ]
+}

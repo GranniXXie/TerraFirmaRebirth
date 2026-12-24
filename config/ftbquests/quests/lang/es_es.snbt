@@ -4,11 +4,11 @@
 	chapter.02A13B679E524809.title: "Cold Sweat "
 	chapter.05B5D2183DDEE205.title: "Capítulo III: La Edad del Cobre"
 	chapter.0655694423AEC222.title: "Guía de exploración"
-	chapter.081A4C6416F8C6F4.title: "Logística \\& trenes"
+	chapter.081A4C6416F8C6F4.title: "Logística & trenes"
 	chapter.0F2A70CF8F3C0BC9.title: "Create en TerraFirma"
 	chapter.1310690AC5EB6412.title: "Capítulo V: La Edad del Hierro"
 	chapter.1499271D1ACD9589.title: "Logros"
-	chapter.14D88E05BCC5293E.title: "Calor \\& combustible"
+	chapter.14D88E05BCC5293E.title: "Calor & combustible"
 	chapter.1DB0103735EB5676.title: "Conservación de alimentos"
 	chapter.1EA3634FEF38F514.title: "Capítulo II: La Edad de Piedra"
 	chapter.2E41E9AC61B614BD.title: "Guía de forja"
@@ -24,10 +24,10 @@
 	chapter.5ECD77B1CFE80E47.title: "Capítulo VI: La Edad del Acero"
 	chapter.5F52D8A9F8E1917A.title: "Guía del minero"
 	chapter.6297E5687F69BB17.title: "Guía del artesano"
-	chapter.63A52A33C8BCC3E0.title: "Almacenamiento \\& logística"
+	chapter.63A52A33C8BCC3E0.title: "Almacenamiento & logística"
 	chapter.67F400134F02AEF7.title: "Antes de jugar"
 	chapter.6B17A41CA8B64EFB.title: "Guía del cocinero"
-	chapter.6E436A1DF98C1A1A.title: "Estrés \\& transmisión"
+	chapter.6E436A1DF98C1A1A.title: "Estrés & transmisión"
 	chapter.6E63D2E12D7AADD8.title: "Create"
 	chapter.714F689E91085F1A.title: "Guía de apicultura"
 	chapter.763725A3E967AF9C.title: "Guía de ganadería"
@@ -36,7 +36,7 @@
 	chapter.7F68F8A72B162FA0.title: "Cosmonáutica"
 	chapter_group.47652EC60BA7B927.title: "Capítulos secundarios: cosas que conviene aprender"
 	chapter_group.7230BCDFA3557B8C.title: "Historia principal: TerraFirma y tú"
-	chapter_group.787619235D44E5B6.title: "Create \\& Immersive Engineering"
+	chapter_group.787619235D44E5B6.title: "Create & Immersive Engineering"
 	quest.00572026F4A12262.quest_desc: [
 		"Nota: ¡este capítulo aún está en construcción!"
 		""
@@ -62,7 +62,7 @@
 	quest.00DDF32FC3452477.quest_desc: [
 		"Create añade toda una serie de bloques de almacenamiento y logística. Es tanto que un capítulo dedicado de la sección Create los cubre."
 	]
-	quest.00DDF32FC3452477.title: "Almacenamiento \\& logística de Create"
+	quest.00DDF32FC3452477.title: "Almacenamiento & logística de Create"
 	quest.00E9E6C8653D0E65.quest_desc: [
 		"Al abrir un yunque verás esta interfaz:"
 		"{image:kubejs:textures/quests/smith.png width:170 height:90 align:1}"
@@ -178,10 +178,10 @@
 		"Dos guías recomendadas por este pack:"
 		""
 		"1. «The Evolution of a TFC Player — a complete 1.20.1 TerraFirmaCraft: Next Generation tutorial», del usuario de mcmod '推窗子' (basada en 1.20.1, pero la mayoría de las mecánicas siguen vigentes en 1.21.1)."
-		"{\\\"text\\\":\\\"Abrir página\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://www.mcmod.cn/post/3123.html\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Abrir página\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmod.cn/post/3123.html\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"2. «[Zero-to-hero TerraFirmaCraft guide] 2024 full babysitter tutorial», del creador de Bilibili '猪人喜欢朋友'."
-		"{\\\"text\\\":\\\"Abrir página\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://space.bilibili.com/13243373/channel/collectiondetail?sid=3399778\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Abrir página\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://space.bilibili.com/13243373/channel/collectiondetail?sid=3399778\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.0405DAAE5B61A651.quest_subtitle: "Apoya las guías que otros veteranos crearon con esfuerzo: la comunidad de TFC prospera gracias a ellos"
 	quest.0405DAAE5B61A651.title: "Otras guías"
@@ -254,16 +254,10 @@
 		"Mezcla acero, níquel y bronce negro en las proporciones adecuadas para obtener acero débil."
 	]
 	quest.075AE6BBAE11F698.quest_desc: [
-		"Bienvenido a la ingeniería eléctrica. Este mod trae a Create un sistema eléctrico fiel a la realidad: los generadores convierten la rotación en electricidad, los cables la llevan lejos y los aparatos la convierten de nuevo en luz, calor y movimiento."
-		""
-		"Coexiste con los generadores de Immersive Engineering, y hay formas de convertir su energía en los FE que necesitan las máquinas de IE. Su eficiencia supera con creces a la generación de IE, pero la curva de aprendizaje es real."
-		""
-		"Este sistema simula circuitos reales: voltaje, corriente, resistencia. Los cables sobrecargados se queman, los aparatos sobrecargados se rompen, y tocar un conector con corriente a mano descubierta te dará un calambrazo. No te preocupes: este capítulo te lleva desde tu primer cable hasta un ferrocarril electrificado."
-		""
-		"Consejo: la mayoría de los aparatos de este capítulo incluyen tutoriales animados de Ponder. Mantén W sobre ellos en tu inventario o en JEI: mucho más claro que cualquier texto."
-		""
-		"Nota: este capítulo aún está en construcción. ¡Puedes ver el vídeo tutorial de TrueAnnYpsT!"
-		"{\\\"text\\\":\\\"Tutorial video (Bilibili)\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://www.bilibili.com/video/BV1ck3p6AEDY/\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"Empieza por alimentar un solo aparato. Lleva rotación al generador, páralo para cablear, revisa la tensión y la carga y arranca despacio."
+		"No toques conectores con corriente. Si hay sobrecarga, para el accionamiento y revisa cada cable y aparato. Estos cables no sustituyen a los de FE de Immersive Engineering."
+		"Mantén W para ver el tutorial. Vídeo de TrueAnnYpsT (en chino)"
+		"{\"text\":\"Tutorial video (Bilibili)\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1ck3p6AEDY/\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.075AE6BBAE11F698.quest_subtitle: "De la chispa a la red"
 	quest.075AE6BBAE11F698.title: "Ingeniería eléctrica"
@@ -590,7 +584,7 @@
 		"Un comparador de redstone detrás del volante lee el ángulo de dirección. Configura bien el modo del rodamiento, o tu estructura puede volver a ser bloques en plena conducción."
 	]
 	quest.142140E2E271B7D2.quest_subtitle: "¿Ya tienes el carnet de conducir?"
-	quest.142140E2E271B7D2.title: "Volante \\& acelerador"
+	quest.142140E2E271B7D2.title: "Volante & acelerador"
 	quest.144A45B3C280CA58.quest_desc: [
 		"La salmuera es agua salada mezclada con vinagre en proporción 9:1."
 		""
@@ -618,7 +612,7 @@
 	quest.14A11CD892C4F1F3.quest_desc: [
 		"La azuela es una herramienta para pavimentar caminos y techar con más eficiencia: los tejados hechos con ella cuestan menos material, y sus caminos dan un impulso de velocidad."
 	]
-	quest.14A11CD892C4F1F3.title: "Tejados \\& caminos"
+	quest.14A11CD892C4F1F3.title: "Tejados & caminos"
 	quest.14AB9880993734CD.quest_desc: [
 		"La máquina de escribir enlazada es el núcleo de la redstone inalámbrica: dos máquinas enlazadas transmiten señales de redstone a cualquier distancia, y cuando está activa una asume los controles de movimiento y todas las teclas asignadas."
 		"Agáchate y haz clic derecho para abrir su configuración; en modo vinculación, pulsa cualquier tecla para vincularla a una frecuencia inalámbrica. Pilota una aeronave a distancia desde el suelo — o al revés."
@@ -703,7 +697,7 @@
 		"Llevar dos objetos así te da el efecto de sobrecarga y apenas puedes andar. No los transportes durante mucho tiempo."
 	]
 	quest.1768230458B173BE.quest_subtitle: "Dile adiós al Steve que cruza un río con nueve cerdos"
-	quest.1768230458B173BE.title: "Tamaño \\& peso"
+	quest.1768230458B173BE.title: "Tamaño & peso"
 	quest.17A717AD41AEB01E.quest_desc: [
 		"Suelda un lingote de acero débil con un lingote de arrabio para obtener un lingote de acero negro de alto carbono; fórjalo para obtener acero negro."
 		""
@@ -823,7 +817,7 @@
 		""
 		"Los capítulos principales marcan las etapas de progresión — tras la Edad de Piedra, cada etapa está ligada a un metal: cobre, aleaciones de cobre, hierro forjado, acero. Obtén el metal de la etapa y su capítulo se desbloquea automáticamente; no hace falta terminar el final del capítulo anterior."
 	]
-	quest.1AE74184E202E553.title: "Tipos de misiones \\& etapas"
+	quest.1AE74184E202E553.title: "Tipos de misiones & etapas"
 	quest.1AF92C46694147BF.quest_desc: [
 		"Muele maíz nixtamalizado en un molino de mano para harina de masa: como otras harinas, debe hacerse masa."
 	]
@@ -954,14 +948,11 @@
 	]
 	quest.1F58485DED80F718.title: "Conociendo el mundo: calendario"
 	quest.1F67CB96F0EF37A2.quest_desc: [
-		"Aeronautics trae un motor de física real a TerraFirma: peso, sustentación, empuje, presión del aire, cuerdas, muelles... Lo que construyes ya no es un montón de bloques, sino un vehículo con masa que puede rodar — y estrellarse."
-		""
-		"La ruta de este capítulo: primero aprende a ensamblar bloques en estructuras físicas, luego monta motores y controles, y finalmente deja que los globos aerostáticos y las aeronaves te lleven al cielo. Los cohetes del capítulo Cosmonautics también parten de esta tecnología."
-		""
-		"Como siempre: casi todas las piezas de este capítulo tienen un tutorial animado de Ponder — mantén W para verlo."
-		""
-		"Nota: este capítulo aún está en construcción. ¡Puedes ver el videotutorial de XeKr!"
-		"{\\\"text\\\":\\\"Tutorial en Bilibili\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://www.bilibili.com/video/BV1y8dZBVEEX/\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"Empieza con un carro vacío en terreno llano. Selecciona, ensambla y comprueba su centro de masa. Aprende a frenar antes de añadir empuje o sustentación. Mantén W en piezas con tutorial."
+		"Ruedas y orugas a la izquierda, motores y sustentación en el centro, uniones y controles a la derecha. Hay asas de hierro, cobre y colores; se pueden reteñir. La copia de vehículos está a la derecha del ensamblador."
+		"{\"text\":\"¿Vehículo ensamblado? Abrir Planos aéreos\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6A11B10000000001/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"Vídeo de XeKr (en chino)"
+		"{\"text\":\"Tutorial en Bilibili\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1y8dZBVEEX/\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.1F67CB96F0EF37A2.quest_subtitle: "A continuación: el momento en que la gravedad falla"
 	quest.1F67CB96F0EF37A2.title: "Aeronautics"
@@ -1031,12 +1022,12 @@
 	quest.1DFA57F00DCEED01.title: "Guía de optimización para PC de gama baja"
 	quest.219E58F012A1322A.quest_desc: [
 		"¡Bienvenido a TerraFirma: Rebirth (TFCR)!"
-		"Estás jugando: TerraFirma Rebirth 2 · 1.0.0-release"
+		"Estás jugando: TerraFirma Rebirth 2 · 1.1.0release"
 		""
 		"&l&aEsta es la build Release — estable y recomendada para partidas largas de supervivencia. Si encuentras errores, ¡infórmalos al equipo del pack!"
 		""
 		"Reporta bugs en nuestro Discord:"
-		"{\\\"text\\\":\\\"Únete a nuestro Discord\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://discord.gg/Fc7v5EXmkK\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Únete a nuestro Discord\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/Fc7v5EXmkK\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"&c&l¡No instales ScalableLux por tu cuenta!"
 		""
@@ -1045,12 +1036,12 @@
 		"&8Dificultad de TFCR: media-baja"
 		""
 		"Si eres nuevo en los modpacks, consulta la línea de misiones integrada siempre que te sientas perdido — también contiene información útil para mejorar tu experiencia. La Guía de campo, el Manual del ingeniero y otros libros te guían paso a paso por cada mod; la wiki MCMOD tiene tutoriales aún más detallados — busca 'TFCR' allí para encontrar la página de este pack."
-		"{\\\"text\\\":\\\"Wiki MCMOD\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://www.mcmod.cn\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Wiki MCMOD\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmod.cn\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"&6&l☆ Patrocinado por Wabbanode ☆"
 		"&7Nuestro servidor oficial de Norteamérica está orgullosamente alojado por Wabbanode."
 		"¿Quieres tu propio servidor para jugar TFCR con amigos? Usa el código &b&lTFCR&r y obtén un &a20% de DESCUENTO&r en cualquier plan:"
-		"{\\\"text\\\":\\\"wabbanode.com/affiliate/terrafirmarebirth\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://wabbanode.com/affiliate/terrafirmarebirth\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"wabbanode.com/affiliate/terrafirmarebirth\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://wabbanode.com/affiliate/terrafirmarebirth\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.219E58F012A1322A.quest_subtitle: "Autor: Club de Minecraft de ZJWEU"
 	quest.219E58F012A1322A.title: "¡Lectura obligatoria!"
@@ -1122,7 +1113,6 @@
 		"Para encajar en el sistema de peso de TerraFirmaCraft, sus bloques de almacenamiento nativos son muy limitados: poca capacidad, y los objetos demasiado grandes no caben. Sirven solo para el inicio del juego."
 	]
 	quest.2544550FCC093678.title: "Bloques de almacenamiento nativos de TFC"
-	quest.258B0BB6F1CA1F1B.title: "Misión de relleno (aún no escrita)"
 	quest.25E42DD7011EAE24.quest_desc: [
 		"El solicitante de redstone debe vincularse primero a la red de almacenamiento. Al activarse por redstone, pide a la red enviar los objetos configurados a una dirección concreta."
 	]
@@ -1304,7 +1294,7 @@
 		"Alimenta rotación al cabrestante para enrollar o soltar la cuerda; haz clic derecho en la cuerda con una llave inglesa para deslizarte por ella, y las tijeras la cortan."
 	]
 	quest.2AAA5BC1B8F2C8C9.quest_subtitle: "Volar cometas se aprende desde niño"
-	quest.2AAA5BC1B8F2C8C9.title: "Cuerdas \\& cabrestantes"
+	quest.2AAA5BC1B8F2C8C9.title: "Cuerdas & cabrestantes"
 	quest.2ADA31FF3CDC6B85.quest_desc: [
 		"Las caras opuestas de una caja de engranajes cruzada giran en direcciones opuestas: naturalmente útil para invertir la rotación."
 	]
@@ -1382,7 +1372,7 @@
 		"Con cuerda puedes hacer un arco: recuerda abastecerte también de flechas."
 	]
 	quest.2D12A78196D788A3.quest_subtitle: "Daño perforante, así que no lo uses contra esqueletos"
-	quest.2D12A78196D788A3.title: "Arco \\& flechas"
+	quest.2D12A78196D788A3.title: "Arco & flechas"
 	quest.2D159EE393AECF97.quest_desc: [
 		"Para abrir un portal al Nether, prepara siete ofrendas: cráneos de esqueleto; yunques; pilas de lingotes que contengan oro, arrabio o acero negro (basta un lingote en la pila); o bloques chapados en acero negro o en oro. No necesitas todos los tipos — valen siete ofrendas cualesquiera."
 		""
@@ -1441,7 +1431,7 @@
 		""
 		"No pongas comida en bloques de almacenamiento normales como cofres."
 	]
-	quest.2F4813E06F69E1A2.title: "Recipientes grandes \\& pequeños"
+	quest.2F4813E06F69E1A2.title: "Recipientes grandes & pequeños"
 	quest.2F5F3B7D868CD534.quest_desc: [
 		"La generación de minerales del Nether está rehecha para igualar la del mundo normal: vetas concentradas. Seis minerales se generan en el Nether: oro, pirita, silvinita, limo, cuarzo del Nether y carbón maldito."
 		""
@@ -1466,7 +1456,7 @@
 		"El frecuencímetro vigila la estabilidad de la frecuencia de la red. Cuando la velocidad del generador oscila, es el primero en decírtelo."
 	]
 	quest.3010455F84F0E7AA.quest_subtitle: "El salpicadero de la red"
-	quest.3010455F84F0E7AA.title: "Contadores de energía \\& frecuencia"
+	quest.3010455F84F0E7AA.title: "Contadores de energía & frecuencia"
 	quest.308C74C2017D7D52.quest_desc: [
 		"Por desgracia, TerraFirmaCraft no ofrece forma de llegar al End, pero el portal al Nether aún puede abrirse mediante un ritual especial, detallado en misiones posteriores."
 		""
@@ -1507,12 +1497,12 @@
 		""
 		"Suelta un tronco y tres palos con Q en el mismo punto, luego mantén clic derecho con un encendedor en la parte superior del bloque bajo los objetos. A veces debes seguir manteniendo clic derecho hasta que la hoguera por fin se enciende."
 		""
-		"Completar esta misión desbloquea el capítulo secundario 'Calor \\& combustible'."
+		"Completar esta misión desbloquea el capítulo secundario 'Calor & combustible'."
 		""
 		"Advertencia: nunca coloques una hoguera cerca de heno o bloques de madera — ¡su calor puede prenderles fuego!"
 	]
 	quest.31DC9CC3F6C92B9A.quest_subtitle: "Fuego... fuego cálido"
-	quest.31DC9CC3F6C92B9A.title: "&eHOGUERA ENCENDIDA"
+	quest.31DC9CC3F6C92B9A.title: "&eHoguera encendida"
 	quest.3216401F1B6C669A.quest_desc: [
 		"El acero es la base material de la industria avanzada de Immersive Engineering: sin acero, no hay máquinas multibloque de IE."
 	]
@@ -1530,7 +1520,7 @@
 		"Cada cable tiene una corriente máxima — sobrecárgalo y se quema. Para redes de alta potencia, usa cable más grueso, o haz como en la vida real: sube el voltaje, baja la corriente."
 	]
 	quest.3234CA6489B308BF.quest_subtitle: "Autopistas de la electricidad"
-	quest.3234CA6489B308BF.title: "Cables \\& carretes"
+	quest.3234CA6489B308BF.title: "Cables & carretes"
 	quest.3270EADED45FCD0F.quest_desc: [
 		"Paso tres: mete trozos de mineral en el molino de mano y muélelos en polvo sucio. El molino acepta entrada por los lados y saca por abajo. Prueba tolvas de madera para automatizar."
 		""
@@ -1547,7 +1537,7 @@
 	quest.32972ACE7076CD4F.quest_desc: [
 		"El rodamiento de molino trata la zona pegada frente a él como un molino de viento y la hace girar, siempre que la zona cumpla los requisitos del molino. Una vez girando, el rodamiento se convierte en fuente de estrés."
 		""
-		"Ver el capítulo 'Estrés \\& transmisión' para la aplicación."
+		"Ver el capítulo 'Estrés & transmisión' para la aplicación."
 	]
 	quest.32CCA4DFDD85BD46.quest_subtitle: "Roca metamórfica o intrusiva cerca de lava"
 	quest.32CCA4DFDD85BD46.title: "Azufre"
@@ -1691,7 +1681,7 @@
 	quest.353810193654E546.quest_desc: [
 		"La velocidad escala con la velocidad de la máquina: más rápido es más eficiente, y algunas máquinas ni siquiera funcionan por debajo de una velocidad mínima. Pero más rápido también significa más estrés consumido: en cuanto el consumo supera la producción, todo el sistema se sobrecarga y se detiene."
 	]
-	quest.353810193654E546.title: "Velocidad \\& eficiencia de máquinas"
+	quest.353810193654E546.title: "Velocidad & eficiencia de máquinas"
 	quest.354C40286C33986F.quest_desc: [
 		"Combina mortero con ladrillos para obtener bloques de ladrillo. «Ladrillos» pueden ser ladrillos de barro, ladrillos de piedra de piedra suelta más cincel, o ladrillos de alabastro de yeso más cincel."
 	]
@@ -1706,7 +1696,7 @@
 		"El inductor hace que la salida siga suavemente a la entrada. Son los bloques lógicos de la automatización de vehículos — control de crucero, autoestacionario."
 	]
 	quest.35B744A70CF5346E.quest_subtitle: "El arte de las señales analógicas"
-	quest.35B744A70CF5346E.title: "Acumulador \\& inductor"
+	quest.35B744A70CF5346E.title: "Acumulador & inductor"
 	quest.35EB4D21853E71CD.quest_desc: [
 		"La piedra levitante (cristal flotante) permite a las estructuras físicas ignorar la gravedad: con suficientes, una estructura flota; a baja velocidad amortigua el movimiento, a alta velocidad la resistencia se desvanece. Solo mantiene altitud — no puede ganarla — así que combínala con hélices o globos."
 		"Punto clave: en este pack viene de la Luna. Tras alunizar, tritura suelo lunar en polvo de luna, mézclalo en caliente con pepitas de zinc y agua hasta obtener una mezcla levitante, y luego cristalízala en caliente. Es un material de fin de juego posterior al capítulo Cosmonautics — por ahora solo conócelo."
@@ -1763,7 +1753,7 @@
 	quest.36635352EDEFED02.quest_subtitle: "Poder primitivo"
 	quest.36635352EDEFED02.title: "Ejes"
 	quest.36A613F0590DA6C6.quest_desc: ["Combina 1 porción de granos de cacao tostados con un cuchillo en la cuadrícula de fabricación antes de que se pudran. Recoge la manteca de cacao y también el cacao en polvo. Necesitas 1 de cada uno."]
-	quest.36A613F0590DA6C6.title: "Cacao en polvo \\& manteca de cacao"
+	quest.36A613F0590DA6C6.title: "Cacao en polvo & manteca de cacao"
 	quest.36E9E8D7BFAA90D5.quest_desc: [
 		"El cuero hace una potente mochila con las 27 ranuras de un cofre, ampliable aún más después, además de complementos funcionales. Pero necesitas hierro forjado para fabricarla."
 	]
@@ -1772,7 +1762,7 @@
 		""
 		"Todo lo demás está igual — comercia con piglins, cultiva varas de blaze para soportes de pociones, incluso colecciona cráneos de esqueleto wither para desafiar al Wither."
 	]
-	quest.37121B8A35C25813.title: "Fortaleza \\& bastión del Nether"
+	quest.37121B8A35C25813.title: "Fortaleza & bastión del Nether"
 	quest.3719F7703554F320.quest_desc: [
 		"El injerto te permite plantar varios retoños en un mismo sitio — solo sujeta retoños en la mano secundaria al plantar. Cuantos más retoños injertados juntos, más alto el árbol frutal."
 		""
@@ -1780,7 +1770,7 @@
 		""
 		"Nota: ambas técnicas solo funcionan dentro de la misma especie."
 	]
-	quest.3719F7703554F320.title: "Injerto \\& injerto de ramas"
+	quest.3719F7703554F320.title: "Injerto & injerto de ramas"
 	quest.380699080752117C.quest_desc: [
 		"La geografía y geología de TerraFirma — en esta versión incluso los contornos de los continentes, el clima y la elevación — se parecen a la Tierra real, y el mundo se envuelve de este a oeste: camina al oeste lo bastante y regresas por el este."
 		""
@@ -1794,7 +1784,7 @@
 	quest.380699080752117C.title: "Geografía"
 	quest.3868F993DA506EFB.quest_desc: [
 		"&8*Tutorial completo en"
-		" {\\\"text\\\":\\\"Sistema de planos\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"change_page\\\",\\\"value\\\":\\\"5A304CBBF873084F/1\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Sistema de planos\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"Para que tu casa no se convierta en un cráter, este cañón ha sido estrictamente educado. Por favor, ten en cuenta:"
 		""
@@ -1877,6 +1867,7 @@
 	]
 	quest.3BD5B18C86A48A8F.quest_desc: [
 		"El mazo mina bloques de tipo piedra en un área de 3x3, perdiendo durabilidad proporcionalmente."
+		"Forja la cabeza y pon una vara de madera debajo. Cuenta la herramienta acabada en el inventario, desde cobre hasta acero de color, no la cabeza suelta."
 	]
 	quest.3BD5B18C86A48A8F.title: "Almádana"
 	quest.3BE6B2F8C725A33B.quest_desc: [
@@ -1900,12 +1891,12 @@
 		""
 		"¡El pack ya incluye el mod EuphoriaPatches; descarga los shaderpacks en los enlaces de abajo!"
 		""
-		"{\\\"text\\\":\\\"Complementary Shaders - Reimagined\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://modrinth.com/shader/complementary-reimagined/version/r5.8.1\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Complementary Shaders - Reimagined\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://modrinth.com/shader/complementary-reimagined/version/r5.8.1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
-		"{\\\"text\\\":\\\"Complementary Shaders - Unbound\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://modrinth.com/shader/complementary-unbound/version/r5.8.1\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Complementary Shaders - Unbound\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://modrinth.com/shader/complementary-unbound/version/r5.8.1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"¿FPS bajos con shaders? Ve a Opciones de vídeo → Paquetes de shaders → Configuración del paquete y baja el perfil de calidad (arriba a la izquierda) a Medium o Low: las sombras, los reflejos del agua y las nubes volumétricas son lo que más cuesta."
-		"Si el contador marca FPS altos pero el juego da tirones, asegúrate de estar en la última versión: 1.0.0-release corrigió dos picos del hilo de renderizado que causaban tirones periódicos."
+		"Versión actual: 1.1.0release. Si hay tirones con FPS altos, indica el intervalo, el lugar y los ajustes. En 1.0 se corrigieron dos costes periódicos de renderizado."
 	]
 	quest.3BE8BA6DBF8C0672.quest_subtitle: "El aroma de una tarjeta gráfica"
 	quest.3BE8BA6DBF8C0672.title: "Compatibilidad de shaders"
@@ -1954,7 +1945,7 @@
 		"El ensamblaje secuenciado funciona como una línea de producción: un objeto pasa por cada paso de procesamiento mostrado en la receta para completar una secuencia, y completar el número requerido de secuencias termina la receta."
 	]
 	quest.3CE7C06DCC97A989.quest_subtitle: "Fundamentos de la cadena de montaje"
-	quest.3CE7C06DCC97A989.title: "Mecanismos de precisión \\& ensamblaje secuenciado"
+	quest.3CE7C06DCC97A989.title: "Mecanismos de precisión & ensamblaje secuenciado"
 	quest.3D212DF3C92D3A48.quest_desc: [
 		"El puerto rana trabaja con cadenas de transmisión para transportar paquetes, pero primero debe vincularse a un punto de la cadena."
 		""
@@ -2037,7 +2028,7 @@
 	quest.4073B1CE55962375.quest_desc: [
 		"Tubo de soplado de vidrio en la mano principal y paleta en la secundaria aplana; la tela de lana voltea."
 	]
-	quest.4073B1CE55962375.title: "Paleta \\& tela de lana"
+	quest.4073B1CE55962375.title: "Paleta & tela de lana"
 	quest.408992F05F89C9EC.quest_desc: [
 		"La tubería de fluido inteligente filtra qué fluido puede pasar: su ranura de filtro acepta cubos llenos de fluido o filtros para controlar la admisión."
 	]
@@ -2151,11 +2142,11 @@
 		""
 		"Una cosa más:"
 		"La mayor parte de la música de TFCR está compuesta por el autor del pack; a petición de los jugadores, los temas clásicos de la 3.1.2 se mezclan en la rotación."
-		"¡Pulsa \\\"Re Pág\\\" (por defecto) para saltar la pista actual!"
+		"¡Pulsa \"Re Pág\" (por defecto) para saltar la pista actual!"
 		""
 		"Álbumes:"
-		"{\\\"text\\\":\\\"Banda sonora original de TerraFirma: Rebirth\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://music.163.com/album?id=357966421&uct2=U2FsdGVkX1/rFe7nS3Z6XJkbTLczZTH5d7xl3yu519U=\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
-		"{\\\"text\\\":\\\"Música clásica de TFCR 3.1.2\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://music.163.com/playlist?id=13680143559&uct2=U2FsdGVkX1+0Dhqwse6DBuO2cpnMGK6m6l73HlZL/l4=\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Banda sonora original de TerraFirma: Rebirth\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://music.163.com/album?id=357966421&uct2=U2FsdGVkX1/rFe7nS3Z6XJkbTLczZTH5d7xl3yu519U=\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"{\"text\":\"Música clásica de TFCR 3.1.2\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://music.163.com/playlist?id=13680143559&uct2=U2FsdGVkX1+0Dhqwse6DBuO2cpnMGK6m6l73HlZL/l4=\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.4525DB7844975EC1.quest_subtitle: "¡Gracias a cada jugador por apoyar este modpack!"
 	quest.4525DB7844975EC1.title: "¡Diviértete!"
@@ -2235,7 +2226,7 @@
 		"Rodea una mochila de hierro forjado con lingotes de acero para mejorarla a una mochila de acero."
 	]
 	quest.47893AFAA75E6084.title: "Mejora de mochila"
-	quest.478AAC782ABD463B.quest_subtitle: "Roca extrusiva \\& metamórfica bajo y=75"
+	quest.478AAC782ABD463B.quest_subtitle: "Roca extrusiva & metamórfica bajo y=75"
 	quest.478AAC782ABD463B.title: "Pechblenda"
 	quest.47AF6FB29788705A.quest_desc: [
 		"Solo usable en hogueras. Baja temperatura de combustión, duración decente, pero la comida cocinada con él se estropea más rápido. Útil cuando necesitas procesar objetos en masa sobre una hoguera."
@@ -2282,14 +2273,14 @@
 	quest.48E61577434BAE55.quest_desc: [
 		"El pico funciona como en vanilla — excava bloques de tipo piedra. Vale notar: en TerraFirmaCraft, un pico de hierro forjado ya puede excavar obsidiana."
 		""
-		"Completar esta misión desbloquea el capítulo secundario \\\"Guía del minero\\\"."
+		"Completar esta misión desbloquea el capítulo secundario \"Guía del minero\"."
 	]
 	quest.48E61577434BAE55.quest_subtitle: "¿Y quién es más digna de confianza que la mujer de un minero? — Merle Travis"
 	quest.48E61577434BAE55.title: "Pico de cobre"
 	quest.48F4F67F7CE0B7A9.quest_desc: [
 		"Por ahora, montar a caballo es la forma más rápida de viajar por tierra. Ignora la nieve y la hierba — el compañero más fiable para los viajes largos."
 		""
-		"Si aún no sabes montar, consulta el capítulo secundario \\\"Guía de ganadería\\\"."
+		"Si aún no sabes montar, consulta el capítulo secundario \"Guía de ganadería\"."
 	]
 	quest.48F4F67F7CE0B7A9.title: "Equitación"
 	quest.49192023FED0246F.quest_desc: [
@@ -2300,9 +2291,9 @@
 	quest.49545DEE6C45E26B.quest_desc: [
 		"Logística — el único sistema sin el que ningún mod tecnológico puede vivir, y Create lo hace con variedad y belleza."
 		""
-		"Completar esta misión desbloquea el capítulo secundario \\\"Logística \\& trenes\\\"."
+		"Completar esta misión desbloquea el capítulo secundario \"Logística & trenes\"."
 	]
-	quest.49545DEE6C45E26B.title: "Logística \\& trenes"
+	quest.49545DEE6C45E26B.title: "Logística & trenes"
 	quest.497C472062AAA77F.quest_desc: [
 		"Cuando todo esté listo, agáchate y haz clic derecho en la cubeta de prensado para embotellar el vino. El vino empieza a envejecer en cuanto se embotella — aunque eso sirve de poco más que para presumir."
 		""
@@ -2317,7 +2308,7 @@
 		"Ambos son reconocidos por los artilugios como bloques de almacenamiento — las cámaras guardan objetos, los tanques guardan fluidos."
 	]
 	quest.49E9A981425AB2FC.quest_desc: [
-		"Cuando talas un árbol con un hacha de TerraFirma, todo el árbol se cosecha en cadena — pero las hojas \\\"desaparecen\\\" en lugar de \\\"romperse\\\". Solo las hojas rotas pueden soltar retoños, así que rompe las hojas antes de talar."
+		"Cuando talas un árbol con un hacha de TerraFirma, todo el árbol se cosecha en cadena — pero las hojas \"desaparecen\" en lugar de \"romperse\". Solo las hojas rotas pueden soltar retoños, así que rompe las hojas antes de talar."
 		""
 		"La herramienta recomendada es la guadaña, que rompe todas las hojas en un área de 3x3x3. Además, las tasas de caída de retoños son mayores en otoño e invierno que en primavera y verano."
 	]
@@ -2395,13 +2386,13 @@
 	quest.4BADFA04EF810F23.quest_subtitle: "Ingeniería de cohetes, curso avanzado"
 	quest.4BADFA04EF810F23.title: "Ciclos de motor"
 	quest.4BFBFADA2F05761D.quest_desc: [
-		"Cuando un lingote de cobre está lo bastante caliente, su temperatura dice \\\"Soldable\\\" — lo que significa que puede soldarse a ese calor. La soldadura fusiona dos lingotes en un lingote doble para trabajo más avanzado."
+		"Cuando un lingote de cobre está lo bastante caliente, su temperatura dice \"Soldable\" — lo que significa que puede soldarse a ese calor. La soldadura fusiona dos lingotes en un lingote doble para trabajo más avanzado."
 		""
 		"Toma los lingotes dobles de cobre: coloca dos lingotes de cobre soldables en un yunque de piedra con un martillo y un flujo, luego pulsa el botón de soldar de la derecha. El flujo se fabrica con un martillo más objetos de carbonato cálcico — rocas de caliza, dolomita o creta."
 		""
 		"Retira los dos lingotes de cobre en cuanto se puedan soldar, antes de que se fundan. Si luego necesitas más calor para otros metales, consulta el enlace «Vientos fuertes soplando» que tienes al lado para aprender a usar el fuelle."
 	]
-	quest.4BFBFADA2F05761D.quest_subtitle: "Existe una misión del mismo nombre en el capítulo secundario \\\"Guía de forja\\\""
+	quest.4BFBFADA2F05761D.quest_subtitle: "Existe una misión del mismo nombre en el capítulo secundario \"Guía de forja\""
 	quest.4BFBFADA2F05761D.title: "Soldadura"
 	quest.4C0F061FE6239576.quest_desc: [
 		"La esterilla de secado seca objetos al sol. La fruta seca se conserva el doble; los bloques de paja secos pueden compostarse."
@@ -2412,7 +2403,7 @@
 	quest.4C395797A48CBFFF.quest_desc: [
 		"Como mod tecnológico, Create tiene naturalmente un sistema de transporte de fluidos para mover fluidos automáticamente."
 		""
-		"Completar esta misión desbloquea el capítulo secundario \\\"Transporte de fluidos\\\"."
+		"Completar esta misión desbloquea el capítulo secundario \"Transporte de fluidos\"."
 	]
 	quest.4C395797A48CBFFF.title: "Transporte de fluidos"
 	quest.4C3A07A84F7C25FE.quest_desc: [
@@ -2430,7 +2421,7 @@
 	]
 	quest.4C42A21E7B59CC9F.quest_subtitle: "¿Dónde estoy? ¿Por qué no puedo golpear árboles? ¿Por qué mi barra de salud es tan larga?? ¿Qué son esas barras azul y verde de la derecha?? ¿Por qué el suelo está cubierto de piedras y palos??"
 	quest.4C42A21E7B59CC9F.title: "Llegada a TerraFirma"
-	quest.4C79708B45817652.quest_subtitle: "Caliza \\& mármol a y=20~80"
+	quest.4C79708B45817652.quest_subtitle: "Caliza & mármol a y=20~80"
 	quest.4C79708B45817652.title: "Lapislázuli"
 	quest.4C915E1A95A2EB1A.quest_desc: [
 		"Las tuberías de acero y la bomba de acero pueden mover bloques de fuente de fluido. Conecta un cigüeñal al extremo estrecho de la bomba con varillas de acero — si ves bloques de madera dentro de la bomba moviéndose con las varillas, está funcionando. Tiende tuberías de acero desde el fondo de la bomba hasta una fuente de agua; el extremo de la tubería debe estar en el agua, a no más de 16 bloques de la bomba."
@@ -2456,7 +2447,7 @@
 	quest.4D54513E21ADC4B6.quest_desc: [
 		"Puedes fundir el mineral directamente, pero eso pierde 5mB de metal. O puedes procesar el mineral un poco primero — más pasos, pero también algunos subproductos. Más adelante, el procesado avanzado de minerales aumentará aún más los rendimientos."
 		""
-		"Completar esta misión desbloquea el capítulo secundario \\\"Procesado de minerales\\\"."
+		"Completar esta misión desbloquea el capítulo secundario \"Procesado de minerales\"."
 	]
 	quest.4D54513E21ADC4B6.title: "Procesado de minerales"
 	quest.4DC9620F74CF73F0.quest_desc: [
@@ -2524,7 +2515,7 @@
 	quest.5105F3A8FA8B8991.quest_desc: [
 		"El addon Create: Electrical Engineering convierte el estrés rotacional de Create en electricidad usable por otros mods tecnológicos — eficientemente — permitiéndole interconectarse con Immersive Engineering."
 		""
-		"Completar esta misión desbloquea el capítulo secundario \\\"Create: Electrical Engineering\\\"."
+		"Completar esta misión desbloquea el capítulo secundario \"Create: Electrical Engineering\"."
 	]
 	quest.5105F3A8FA8B8991.title: "Create: Electrical Engineering"
 	quest.51119806AB5BC1FB.quest_desc: [
@@ -2544,6 +2535,7 @@
 	quest.51D48CEFF7CABA0D.quest_subtitle: "Todo tiene su límite — el mineral de hierro no puede convertirse en oro a golpes. — Mark Twain"
 	quest.5262E6B3F0A4C72F.quest_desc: [
 		"La superpala excava bloques de tierra y arena en un área de 3x3, pero su durabilidad se agota proporcionalmente."
+		"Forja la cabeza y pon una vara de madera debajo. Cuenta la herramienta acabada en el inventario, desde cobre hasta acero de color, no la cabeza suelta."
 	]
 	quest.5262E6B3F0A4C72F.title: "Superpala"
 	quest.528D8FB5A7903F41.quest_desc: [
@@ -2603,7 +2595,7 @@
 		"También existen barriles metálicos — contienen dos fluidos que los barriles de madera no pueden: ácido sulfúrico y zumo de limón. El barril de acero azul puede incluso contener lava, sirviendo de cubo de basura."
 	]
 	quest.536B325277444A5F.title: "Barril"
-	quest.5375F4D5C6207816.quest_subtitle: "Roca extrusiva \\& intrusiva, -64~60, más en profundidad"
+	quest.5375F4D5C6207816.quest_subtitle: "Roca extrusiva & intrusiva, -64~60, más en profundidad"
 	quest.5375F4D5C6207816.title: "Oro nativo"
 	quest.53EBC57A2404CC13.quest_desc: [
 		"Sella árido con tinte para obtener polvo de hormigón de ese color, y luego deja que toque agua para convertirse en hormigón."
@@ -2615,7 +2607,7 @@
 	quest.540385BF2750046C.title: "Afinidad de cultivos"
 	quest.54149DFBE04F9DCE.quest_desc: [
 		"El modpack tiene una comunidad internacional en Discord: comparte tu experiencia, pide ayuda, reporta bugs, da tu opinión y consigue recursos y noticias. ¡Lee los anuncios al unirte!"
-		"{\\\"text\\\":\\\"Únete a nuestro Discord\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://discord.gg/Fc7v5EXmkK\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Únete a nuestro Discord\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/Fc7v5EXmkK\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.54149DFBE04F9DCE.quest_subtitle: "La discusión es bienvenida"
 	quest.54149DFBE04F9DCE.title: "Comunidad"
@@ -2632,7 +2624,7 @@
 	quest.543F2A726CFEC300.quest_desc: [
 		"Para soplar, mira al frente con el tubo de soplado en la mano y haz clic derecho; para estirar, mira directamente hacia abajo. Cuidado de no soplar sobre una cubeta o mesa de fundición."
 	]
-	quest.543F2A726CFEC300.title: "Soplado \\& estirado"
+	quest.543F2A726CFEC300.title: "Soplado & estirado"
 	quest.54427CE3F2BA4109.quest_desc: [
 		"Algunos bloques montados en artilugios son reconocidos como almacenamiento."
 		""
@@ -2661,11 +2653,11 @@
 	quest.54A6F21FD436B7A2.quest_desc: [
 		"El recipiente grande es un contenedor de nueve ranuras que almacena objetos de tamaño normal o menor."
 		""
-		"Agáchate y haz clic derecho para sellarlo, de modo que conserve su contenido al romperse. \\\"Extremadamente grande, muy pesado\\\" — llevar uno te inflige efectos negativos."
+		"Agáchate y haz clic derecho para sellarlo, de modo que conserve su contenido al romperse. \"Extremadamente grande, muy pesado\" — llevar uno te inflige efectos negativos."
 		""
-		"La comida en un recipiente sellado gana el efecto \\\"Conservado\\\", duplicando su vida útil. En un recipiente sin sellar, las ratas vendrán a comer tu comida."
+		"La comida en un recipiente sellado gana el efecto \"Conservado\", duplicando su vida útil. En un recipiente sin sellar, las ratas vendrán a comer tu comida."
 		""
-		"Completar esta misión desbloquea el capítulo secundario \\\"Conservación de alimentos\\\"."
+		"Completar esta misión desbloquea el capítulo secundario \"Conservación de alimentos\"."
 	]
 	quest.54DE12BD51525A1F.quest_desc: [
 		"El pan de verdad necesita levadura para fermentar. Para conseguirla, sella fruta seca con agua dulce en un barril: cada fruta rinde 100 mB de levadura. Después, sellar harina con levadura la multiplica."
@@ -2702,7 +2694,7 @@
 	quest.55AC70FCD93F2F64.quest_desc: [
 		"Tubo de soplado de vidrio en la mano principal con una sierra en la secundaria realiza el serrado; el gato realiza el prensado."
 	]
-	quest.55AC70FCD93F2F64.title: "Sierra \\& gato"
+	quest.55AC70FCD93F2F64.title: "Sierra & gato"
 	quest.55B61AF8ADD0794C.quest_desc: [
 		"Cuando tengas hierro forjado podrás usar cofres vanilla: libres de los límites de tamaño y peso de TFC, pura experiencia vanilla."
 	]
@@ -2714,7 +2706,7 @@
 		""
 		"Si el artilugio tiene almacenamiento, los objetos se transfieren a él."
 	]
-	quest.5635F6BCFB5B4838.quest_subtitle: "Sobre y=40, roca sedimentaria \\& metamórfica bajo cauces de ríos"
+	quest.5635F6BCFB5B4838.quest_subtitle: "Sobre y=40, roca sedimentaria & metamórfica bajo cauces de ríos"
 	quest.5635F6BCFB5B4838.title: "Amatista"
 	quest.566687685C6612A2.quest_desc: [
 		"La forja de carbón es una instalación de mediados-finales del juego para calentar objetos de alta demanda como alfarería y metales — no comida. Las diez ranuras centrales aceptan combustible y materiales; el lado derecho acepta contenedores."
@@ -2815,7 +2807,7 @@
 		"¿Quieres un control más fino? Una computadora puede tomar el mando de la tobera: mira la misión Computadora de vuelo."
 	]
 	quest.58B6D43ABBD7C9FD.quest_subtitle: "El volante del cohete"
-	quest.58B6D43ABBD7C9FD.title: "Vectorización \\& control de actitud"
+	quest.58B6D43ABBD7C9FD.title: "Vectorización & control de actitud"
 	quest.58CA9F3CFFBF9F48.quest_desc: [
 		"Ya tienes 14 lingotes de acero esperando, ¿verdad?"
 	]
@@ -2848,11 +2840,12 @@
 	quest.5A304CBBF873084F.quest_desc: [
 		"El sistema de esquemas de Create te permite copiar y pegar un área de bloques."
 		""
-		"Primero, haz un esquema con el Esquema y la Pluma: haz clic derecho en dos bloques para marcar una selección cúbica. Al guardar se crea un archivo nbt en el directorio \\\"carpeta de versión/schematics\\\". Para compartir un esquema, simplemente envía el archivo."
+		"Primero, haz un esquema con el Esquema y la Pluma: haz clic derecho en dos bloques para marcar una selección cúbica. Al guardar se crea un archivo nbt en el directorio \"carpeta de versión/schematics\". Para compartir un esquema, simplemente envía el archivo."
 		""
 		"Desplegar uno necesita la mesa de esquemas y el cañón de esquemas. Selecciona tu esquema en la mesa, insértalo y espera la importación. Luego elige un sitio donde desplegar, y finalmente carga el esquema en el cañón de esquemas."
 		""
 		"Pon un libro o un portapapeles en el cañón para obtener la lista de materiales; tira automáticamente de objetos de contenedores en un radio de cuatro bloques. Cuando los materiales estén listos, añade pólvora para alimentar el cañón — una pólvora imprime 399 bloques. Pulsa iniciar y el cañón empieza a imprimir, a razón de uno o dos bloques por segundo."
+		"{\"text\":\"¿Vehículo ensamblado? Abrir Planos aéreos\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6A11B10000000001/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.5A304CBBF873084F.quest_subtitle: "La bendición de un constructor"
 	quest.5A304CBBF873084F.title: "Sistema de esquemas"
@@ -2876,7 +2869,7 @@
 		"Haz clic derecho en el plano para configurar recetas; la receta se muestra entonces en él, y hacer clic derecho consume objetos de tu inventario para fabricar automáticamente."
 	]
 	quest.5AA66C0488CCD153.quest_desc: [
-		"La fuente de estrés más potente. Mira el capítulo secundario «Dispositivos de Estrés \\& Transmisión» para su uso."
+		"La fuente de estrés más potente. Mira el capítulo secundario «Dispositivos de Estrés & Transmisión» para su uso."
 	]
 	quest.5AACBBDDE7A39F4C.quest_desc: [
 		"El horno tiene varios accesorios. El bloque colector de ceniza recoge automáticamente la ceniza que produce, mientras que la tolva de horno automatiza la entrada de troncos."
@@ -2927,7 +2920,7 @@
 	quest.5B2FCE4917369975.quest_desc: [
 		"Tienes un sistema de temperatura corporal, mostrado por la barra de temperatura a la derecha de tu inventario. El calor corporal se ve afectado por la hora del día, el bioma, los bloques cercanos y la estación. La temperatura anormal — demasiado frío o demasiado calor — te daña, así que mantenerse térmicamente estable es una preocupación mayor de supervivencia."
 		""
-		"El sistema de temperatura completo se cubre en el capítulo secundario \\\"Cold Sweat\\\"."
+		"El sistema de temperatura completo se cubre en el capítulo secundario \"Cold Sweat\"."
 	]
 	quest.5B2FCE4917369975.quest_subtitle: "Eres el legendario rey de la resistencia al frío y al calor"
 	quest.5B2FCE4917369975.title: "Temperatura corporal"
@@ -2963,7 +2956,7 @@
 	quest.5CA2336EA00F02B0.quest_desc: [
 		"Los perros y los gatos pueden acompañarte en la caza; los gatos también cazan peces, pero no pueden con grandes depredadores. Los gatos en reposo incluso cazarán ratas para ti automáticamente."
 		""
-		"Agáchate y haz clic derecho para abrir el panel de órdenes de la mascota — la mayoría de las órdenes se explican solas. \\\"Estamos en casa\\\" hace que la mascota trate los alrededores como hogar; las mascotas ociosas vagarán entonces dentro de él."
+		"Agáchate y haz clic derecho para abrir el panel de órdenes de la mascota — la mayoría de las órdenes se explican solas. \"Estamos en casa\" hace que la mascota trate los alrededores como hogar; las mascotas ociosas vagarán entonces dentro de él."
 	]
 	quest.5CA2336EA00F02B0.quest_subtitle: "¡Compañero, vamos!"
 	quest.5CA2336EA00F02B0.title: "Buenos compañeros"
@@ -3046,7 +3039,7 @@
 	quest.5E673992EF7CBA4C.quest_desc: [
 		"La sala de encalado y la máquina desgranadora automatizan el procesado de cuero, con entrada y salida automatizadas. Los pasos reflejan los manuales de TFC — mete pieles de cada estado más el fluido correspondiente en la sala de encalado, mientras la máquina desgranadora se ocupa del paso de raspado sobre tronco."
 		""
-		"Las pieles procesadas a máquina reciben la etiqueta \\\"Hecho a máquina\\\"; cuando una piel etiquetada finalmente se convierte en cuero, el rendimiento se duplica. Pero cualquier paso hecho a mano quita la etiqueta."
+		"Las pieles procesadas a máquina reciben la etiqueta \"Hecho a máquina\"; cuando una piel etiquetada finalmente se convierte en cuero, el rendimiento se duplica. Pero cualquier paso hecho a mano quita la etiqueta."
 	]
 	quest.5E673992EF7CBA4C.quest_subtitle: "Generalmente querrás tres salas de encalado"
 	quest.5E673992EF7CBA4C.title: "Sala de encalado"
@@ -3061,7 +3054,7 @@
 	quest.5ED9F15870E8BD9F.quest_desc: [
 		"Create parte de una pequeña aleación. Con tu imaginación, este mod te permite construir ricas y variadas líneas de producción automatizadas."
 		""
-		"Completa esta misión para desbloquear el capítulo secundario \\\"Create\\\"."
+		"Completa esta misión para desbloquear el capítulo secundario \"Create\"."
 	]
 	quest.5ED9F15870E8BD9F.title: "Create"
 	quest.5EDC59121C7C0BE5.quest_desc: [
@@ -3070,7 +3063,7 @@
 	quest.5EDC9490C9358F90.quest_desc: [
 		"Una plancha doble de hierro forjado puede forjarse en una parrilla de hierro forjado, que se asienta sobre una hoguera."
 		""
-		"La parrilla ejecuta todas las recetas de cocina de hoguera, calienta dos objetos a la vez, y da a la carne cocida el efecto \\\"Asada al leño\\\" — ¡vida útil un 66% mayor que cruda!"
+		"La parrilla ejecuta todas las recetas de cocina de hoguera, calienta dos objetos a la vez, y da a la carne cocida el efecto \"Asada al leño\" — ¡vida útil un 66% mayor que cruda!"
 	]
 	quest.5EDC9490C9358F90.quest_subtitle: "Una fabricación, cien usos"
 	quest.5EE8F779D4D53AC8.quest_desc: [
@@ -3079,7 +3072,7 @@
 		"La piedra lisa resultante sirve para construir y fabricar. Es un bloque antigravedad — nunca cae naturalmente — pero los derrumbes aún la afectan."
 	]
 	quest.5EE8F779D4D53AC8.quest_subtitle: "No sirve contra los derrumbes"
-	quest.5EE8F779D4D53AC8.title: "Liso \\& llano"
+	quest.5EE8F779D4D53AC8.title: "Liso & llano"
 	quest.5F0253B6892FD526.quest_desc: [
 		"El polvo de gema se muele de gemas en un molino de mano — material para la sierra de gemas y uno de los ingredientes de la fabricación de vidrio. La mayoría de las gemas necesitan un pico de acero o mejor para minarse, con una excepción: la pirita. Si tienes pirita, ponla a trabajar."
 		""
@@ -3152,7 +3145,7 @@
 		"El fertilizante añade nutrientes directamente — los comunes incluyen compost, harina de hueso, escoria, más algunos hallados en entornos específicos. Consulta la guía de campo y JEI para detalles."
 		"La tierra misma también viene en grados: la buena tierra aumenta el efecto del fertilizante un 20%, la pobre lo descuenta. Encuentra buena tierra antes de empezar."
 	]
-	quest.617276B60F099919.title: "Nutrientes \\& fertilizante"
+	quest.617276B60F099919.title: "Nutrientes & fertilizante"
 	quest.61730A756764E281.quest_desc: [
 		"Fabrica un termómetro para leer la temperatura ambiente, mostrada a la derecha de tu inventario. Puedes llevarlo en la ranura de amuleto."
 	]
@@ -3262,9 +3255,9 @@
 	]
 	quest.658F3DB91D05D43A.quest_subtitle: "Agricultura eléctrica"
 	quest.65A7A76B0E1D979E.quest_desc: [
-		"Esto cubre la logística propia de Create; para otros métodos logísticos, mira el capítulo secundario «Almacenamiento \\& Logística»."
+		"Esto cubre la logística propia de Create; para otros métodos logísticos, mira el capítulo secundario «Almacenamiento & Logística»."
 	]
-	quest.65A7A76B0E1D979E.title: "Logística \\& trenes"
+	quest.65A7A76B0E1D979E.title: "Logística & trenes"
 	quest.65EA9C50849C6157.quest_desc: [
 		"Suelda acero azul débil con acero negro para obtener acero azul de alto carbono, y trabájalo luego en lingotes de acero azul."
 		""
@@ -3290,7 +3283,7 @@
 		""
 		"Así que este pack añade bloques de almacenamiento para servir a sus mods tecnológicos. Al presentarlos, este capítulo también cubre logística, para ayudarte a jugar mejor esos mods."
 	]
-	quest.665E4D6991D4423F.title: "Almacenamiento \\& logística"
+	quest.665E4D6991D4423F.title: "Almacenamiento & logística"
 	quest.6683F85B13BEC586.quest_desc: [
 		"La colmena cría abejas y produce miel y cera de abeja. Se hace de un bloque de paja, madera aserrada y panales — puede alojar hasta un número fijo de panales dentro."
 		""
@@ -3305,7 +3298,7 @@
 		""
 		"1. Cómo se genera  2. Cómo se transmite  3. Velocidad de giro  4. Dirección de giro"
 	]
-	quest.66A9DD15750C952E.title: "Energía \\& transmisión"
+	quest.66A9DD15750C952E.title: "Energía & transmisión"
 	quest.66E91517B379FE16.quest_desc: [
 		"La tolva mejora el embudo de madera: ahora cinco ranuras de almacenamiento, y dos objetos por segundo."
 	]
@@ -3368,7 +3361,7 @@
 	quest.68FAF5722D9330E6.quest_desc: [
 		"El cofre es un contenedor de 18 ranuras que guarda objetos de tamaño grande o menor — una fila menos que en vanilla. Como los cofres vanilla, dos se combinan en un cofre doble."
 		""
-		"Completar esta misión desbloquea el capítulo secundario «Almacenamiento \\& logística»."
+		"Completar esta misión desbloquea el capítulo secundario «Almacenamiento & logística»."
 	]
 	quest.68FAF5722D9330E6.quest_subtitle: "Ningún mod hardcore deja escapar a los cofres del nerf"
 	quest.68FAF5722D9330E6.title: "Cofre"
@@ -3417,7 +3410,7 @@
 		"El disyuntor de SF6 corta de forma segura la corriente pesada durante fallos: entrada arriba, salida abajo, cerrado por defecto — aplica una señal de redstone para dispararlo abierto."
 	]
 	quest.6A4F03F6CAE9D73E.quest_subtitle: "Tirando del interruptor"
-	quest.6A4F03F6CAE9D73E.title: "Interruptor AT \\& disyuntor"
+	quest.6A4F03F6CAE9D73E.title: "Interruptor AT & disyuntor"
 	quest.6A64F6EBAE7BFD8B.quest_desc: [
 		"Bombear fluidos a larga distancia con la bomba de fluidos necesita tuberías de fluido: las tuberías en sí no tienen límite de distancia."
 	]
@@ -3778,7 +3771,7 @@
 		""
 		"Engranajes y ejes pueden encerrarse en carcasa de andesita."
 	]
-	quest.75ADB32D28D01951.title: "Conexiones laterales \\& rectas"
+	quest.75ADB32D28D01951.title: "Conexiones laterales & rectas"
 	quest.761A2980CF36CC0E.quest_desc: [
 		"La polea de cuerda convierte el área pegada directamente debajo en un artilugio y lo mueve verticalmente. Un artilugio que mueve se detiene en cuanto un bloque lo obstruye."
 		""
@@ -3802,10 +3795,10 @@
 		"- Bugs que bloquean el progreso por completo"
 		""
 		"Reporta bugs en nuestro Discord:"
-		"{\\\"text\\\":\\\"Únete a nuestro Discord\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://discord.gg/Fc7v5EXmkK\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"Únete a nuestro Discord\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/Fc7v5EXmkK\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.764432C063391A2C.quest_subtitle: "Arreglamos los bugs reportados por jugadores tan rápido como podemos"
-	quest.764432C063391A2C.title: "Feedback \\& sugerencias"
+	quest.764432C063391A2C.title: "Feedback & sugerencias"
 	quest.76A888D663A57A86.quest_desc: [
 		"La mesa de crafteo — tu mejor amiga, no distinta de vanilla."
 		""
@@ -3843,7 +3836,7 @@
 		"Abrigo de pelaje de cabra: coloca 8 unidades de pelaje de cabra siguiendo el patrón de una pechera."
 		"Camisa de lana: coloca hilo en las cuatro esquinas, deja vacía la casilla superior central y llena las otras cuatro con paño de lana."
 	]
-	quest.77D3DFE790706C4E.quest_subtitle: "Clip-clop, cuac-cuac"
+	quest.77D3DFE790706C4E.quest_subtitle: "La lana también abriga"
 	quest.77D3DFE790706C4E.title: "Ropa de abrigo"
 	quest.7824ECE738C254DA.quest_desc: [
 		"Los marcos de tejado se hacen de madero y palos, y también vienen en formas de losa y escalera."
@@ -3885,7 +3878,7 @@
 		"Construye tu base de combustible así: coloca dos anclas de manguera, luego haz clic derecho en ellas en secuencia con una manguera de fluido en mano para trazar una línea flexible cuyos extremos se autonivelan. Esa es tu línea de combustible de la plataforma al tanque."
 	]
 	quest.791B4E8780BEA31C.quest_subtitle: "Lo que beben los cohetes"
-	quest.791B4E8780BEA31C.title: "Combustible \\& oxidante"
+	quest.791B4E8780BEA31C.title: "Combustible & oxidante"
 	quest.7932CF2B21C63A6A.quest_desc: [
 		"El alternador convierte la rotación de Create en electricidad. Estructura simple: un rotor, imanes de estator a su alrededor, y escobillas para sacar la corriente. Aliméntalo con rotación y genera."
 		"El voltaje sube con la velocidad — una unidad pelada emite fácilmente más de cien voltios, lo que quemaría una bombilla al instante. A continuación probaremos con la carga más simple; los transformadores llegan en breve."
@@ -3975,7 +3968,7 @@
 		""
 		"Las fuentes de calor necesitan ciertos objetos para funcionar — objetos etiquetados «arde hasta una temperatura dada por una duración». Colectivamente: combustible."
 	]
-	quest.7AB3B0971A26532F.title: "Calentamiento \\& combustible"
+	quest.7AB3B0971A26532F.title: "Calentamiento & combustible"
 	quest.7AC9CE65945FF732.quest_desc: [
 		"El grifo de árbol se forja con una lámina de hierro forjado en un yunque de nivel 3 (golpe al final y repujado en los dos pasos anteriores). Móntalo en medio de un tronco natural de al menos tres bloques de alto y coloca un barril mirando hacia arriba justo debajo; si las condiciones son las adecuadas, la savia empezará a gotear en el barril."
 		""
@@ -4012,7 +4005,7 @@
 		"Si no te resignas a cortar cables, craftea una pinza amperimétrica: engánchala a un cable para leer el tamaño y dirección de la corriente."
 	]
 	quest.7B2F1F1B385A6B97.quest_subtitle: "Formación básica de electricista"
-	quest.7B2F1F1B385A6B97.title: "Amperímetro \\& voltímetro"
+	quest.7B2F1F1B385A6B97.title: "Amperímetro & voltímetro"
 	quest.7B339888D26E793E.quest_desc: [
 		"Forja hierro forjado en el martillo de ingeniero y los alicates de ingeniero — las herramientas básicas de Immersive Engineering."
 		""
@@ -4028,7 +4021,7 @@
 		"Un hogar puede afectar un volumen total de hasta 12,000 bloques, con un radio máximo de 96 bloques. Pero solo funciona en una habitación cerrada."
 	]
 	quest.7B91F6170388E9D8.quest_desc: ["Echa la bauxita directamente en el crisol para fundir aluminio. Ojo con su alto punto de fusión de 1550 °C: una forja de carbón sin fuelles solo alcanza 1415 °C, así que acciona los fuelles sin parar hasta superar los 1550 °C (la barra marca blanco brillante). Después vierte el metal en moldes de lingote con una canaleta. Los lingotes de aluminio sirven sobre todo para baterías y cables."]
-	quest.7B91F6170388E9D8.quest_subtitle: "Roca sedimentaria \\& metamórfica a cualquier altura, más en profundidad"
+	quest.7B91F6170388E9D8.quest_subtitle: "Roca sedimentaria & metamórfica a cualquier altura, más en profundidad"
 	quest.7B91F6170388E9D8.title: "Bauxita"
 	quest.7BC7AB9444785C70.quest_desc: [
 		"La guadaña hace daño cortante y, sobre todo, sustituye al cuchillo para romper plantas: limpia un área de 3x3x3 de plantas de un golpe, perdiendo durabilidad al mismo ritmo."
@@ -4038,7 +4031,7 @@
 		"Uuu — ¡el tren electrificado parte! El pantógrafo puede teñirse, los trenes motorizados cambian su sonido, y colocar ciertos bloques cerca cambia el estilo del sonido."
 	]
 	quest.7BE07429076DD5A5.quest_subtitle: "Electrificación ferroviaria"
-	quest.7BE07429076DD5A5.title: "Catenaria \\& pantógrafo"
+	quest.7BE07429076DD5A5.title: "Catenaria & pantógrafo"
 	quest.7BE7CAB908F1EB40.quest_desc: [
 		"La cubeta asiste principalmente a otras máquinas. Almacena nueve objetos y dos fluidos de hasta 1000 mB, y las seis caras aceptan entrada y salida. También auto-emite a ciertos bloques colocados en diagonal debajo."
 		""
@@ -4071,7 +4064,7 @@
 		"Tras el lanzamiento vigila el holograma: tu trayectoria es una parábola y su vértice es tu punto de inserción orbital. Enciende de nuevo en el vértice para circularizar — el periapsis debe quedar sobre la atmósfera, o solo habrás lanzado un fuego artificial carísimo."
 	]
 	quest.7D4CB2C7344BFAAC.quest_subtitle: "No gires — lee el mapa"
-	quest.7D4CB2C7344BFAAC.title: "Estabilizador magnético \\& holo-mesa"
+	quest.7D4CB2C7344BFAAC.title: "Estabilizador magnético & holo-mesa"
 	quest.7D5E480E38E98AD5.quest_desc: [
 		"Los imanes de redstone alimentados se atraen o repelen entre sí: polos opuestos se atraen, polos iguales se repelen, y los imanes que se atraen intentan alinearse."
 		"Úsalos para acoplamiento suave de vehículos, exhibiciones de levitación magnética — o simplemente para birlar la nave de un amigo."
@@ -4104,9 +4097,9 @@
 	quest.7E4A47E018C581AD.quest_desc: [
 		"El estrés es la energía con la que funcionan las máquinas de Create. Es único de Create, así que necesita dispositivos únicos para transmitirse."
 		""
-		"Completar esta misión desbloquea el capítulo secundario «Estrés \\& dispositivos de transmisión»."
+		"Completar esta misión desbloquea el capítulo secundario «Estrés & dispositivos de transmisión»."
 	]
-	quest.7E4A47E018C581AD.title: "Estrés \\& transmisión"
+	quest.7E4A47E018C581AD.title: "Estrés & transmisión"
 	quest.7E668B651B6954CB.quest_desc: [
 		"El horno de arco es la cúspide de la fundición de metales en este pack. Un enorme consumo eléctrico te compra casi todas las recetas de fundición. Algunas recetas también hacen escoria."
 		""
@@ -4141,7 +4134,7 @@
 		""
 		"Cargar objetos extremadamente grandes y muy pesados hace que tanto el hambre como la sed se drenen más rápido."
 	]
-	quest.7F29BD740D749BDB.title: "Comida \\& agua"
+	quest.7F29BD740D749BDB.title: "Comida & agua"
 	quest.7F3BD13A6D3468CF.quest_desc: [
 		"El Sputnik es un satélite sencillo: en órbita mantiene su chunk cargado para siempre, transmite los colores del bioma y puede acoplarse a una computadora para cartografiar las estrellas."
 		"Conecta una computadora por cable y se vuelve un periférico: getPosition() para coordenadas, getOrbitalPeriod() para el periodo orbital, getDistanceToPlanet() para la altitud, getBiomeName() para el bioma bajo tus pies — una estación de telemetría completa."
@@ -4192,125 +4185,6 @@
 		""
 		"Solo coloca la mesa de enlatado junto a la tina, con su puerto mirando a la tina."
 	]
-	quest.861DE4C8F2AE1637.quest_desc: [
-		"Empareja el rodamiento de cabeza perforadora con ruedas de fresado de roca y obtienes una tuneladora móvil que camina: las ruedas se auto-adhieren entre sí, rompiendo todos los bloques al alcance a la vez, con los objetos fluyendo a los contenedores de la estructura; cuando se llenan, se detiene."
-		"Su velocidad de salida es un cuarto de la de entrada, en reversa; cuantos más bloques haya que excavar, más lento va — añade más conjuntos de rodamientos para repartir la carga."
-	]
-	quest.861DE4C8F2AE1637.quest_subtitle: "El simulador del Viejo Tonto"
-	quest.861DE4C8F2AE1637.title: "Taladro tunelador"
-	quest.862220D6E1F46D6D.quest_desc: [
-		"Sputnik es un satélite artificial simple: una vez en órbita, carga permanentemente su chunk, sincroniza datos de color de bioma, y puede acoplarse con mods de computadoras para mapear las estrellas."
-		"Hazlo la primera carga útil de tu cohete — ligero, genuinamente útil, el inicio perfecto de un programa espacial."
-	]
-	quest.862220D6E1F46D6D.quest_subtitle: "El primer satélite artificial"
-	quest.862220D6E1F46D6D.title: "Sputnik"
-	quest.939562E355C42578.quest_desc: [
-		"El acumulador de redstone almacena una señal analógica que sube o baja con el tiempo: la entrada por atrás suma, la entrada por el lado resta, y la tasa puede fijarse tan lenta como una hora."
-		"El inductor hace que su salida siga suavemente a la entrada. Son los bloques lógicos de la automatización de vehículos — control de crucero, auto-flotación."
-	]
-	quest.939562E355C42578.quest_subtitle: "El arte de las señales analógicas"
-	quest.939562E355C42578.title: "Acumulador \\& inductor"
-	quest.9D483B5771954B7D.quest_desc: [
-		"La piedra levitante (cristal flotante) deja a una estructura física ignorar la gravedad: con suficientes la estructura flota en su sitio; a baja velocidad arrastra contra el movimiento, a alta velocidad el arrastre se desvanece. Solo mantiene altitud, nunca la gana — así que emparéjala con hélices o globos."
-		"Punto clave: en este pack viene de la Luna. Tras el alunizaje, tritura suelo lunar en polvo de luna, mézclalo en caliente con pepitas de zinc y agua en una mezcla levitante, luego cristaliza con calor. Es el material definitivo tras el capítulo de Cosmonáutica — conócelo aquí primero."
-	]
-	quest.9D483B5771954B7D.quest_subtitle: "Una piedra de las estrellas"
-	quest.9D483B5771954B7D.title: "Piedra levitante"
-	quest.9F1E878C9C32B164.quest_desc: [
-		"El estabilizador magnético amortigua vía campos magnéticos ambientales — una vez activo, cancela el momento angular de un vehículo y suprime el giro. Vuela fuera de la atmósfera sin uno y aprenderás lo que se siente en una secadora."
-		"La holo-mesa proyecta un holograma a escala del cosmos circundante; toca puntos para hacer zoom. Mírala antes del lanzamiento — al menos sabrás a dónde vuelas."
-	]
-	quest.9F1E878C9C32B164.quest_subtitle: "No gires — lee el mapa"
-	quest.9F1E878C9C32B164.title: "Estabilizador magnético \\& holo-mesa"
-	quest.B51D1AA532DD20C3.quest_desc: [
-		"El sensor de altitud emite redstone según la elevación (presión del aire), el sensor de velocidad según la velocidad, y el sensor de actitud según la orientación — los rangos y direcciones se configuran en sus paneles de valores."
-		"Son los sentidos del piloto automático: p. ej. empareja un sensor de altitud con un receptor para que la aeronave apague su quemador al alcanzar la altura fijada."
-	]
-	quest.B51D1AA532DD20C3.quest_subtitle: "Vuelo instrumental"
-	quest.B51D1AA532DD20C3.title: "Sensores de vuelo"
-	quest.B9170ED5EB200EC6.quest_desc: [
-		"Los imanes de redstone alimentados se atraen o repelen entre sí: polos opuestos se atraen, polos iguales se repelen, y los imanes que se atraen intentan alinearse."
-		"Úsalos para acoplamiento suave de vehículos, exhibiciones de levitación magnética — o simplemente para birlar la nave de un amigo."
-	]
-	quest.B9170ED5EB200EC6.quest_subtitle: "Los opuestos se atraen"
-	quest.B9170ED5EB200EC6.title: "Electroimán"
-	quest.BBB8CF5DA64DD8E5.quest_desc: [
-		"Lista de verificación pre-lanzamiento: casco de aleación de titanio, motor líquido, abundante biodiésel y agua, vectorización más RCS, estabilizador magnético, casco espacial y jetpack. ¿Todo en su lugar?"
-		"Ignición — mantén tu empuje. En el momento en que el cielo exterior pase de azul a negro, habrás llegado."
-		"Recordatorio: el módulo de aterrizaje es una estructura física separada — planifica tus vehículos de aterrizaje y retorno antes del lanzamiento."
-	]
-	quest.BBB8CF5DA64DD8E5.quest_subtitle: "Bienvenido al espacio"
-	quest.BBB8CF5DA64DD8E5.title: "Perforar la atmósfera"
-	quest.C508BE630F5C75D4.quest_desc: [
-		"La ventilación de vapor es la mejora industrial del quemador: conectada a una caldera de vapor, infla globos con vapor en vez de aire caliente. Como el motor de vapor, necesita suficiente calor, agua y capacidad de caldera."
-		"Múltiples ventilaciones pueden alimentar un globo en paralelo, pero el nivel de potencia de la caldera debe seguir el ritmo. Más sustentación, más clase — equipo estándar de la era de las aeronaves."
-	]
-	quest.C508BE630F5C75D4.quest_subtitle: "Vuelo a caldera"
-	quest.C508BE630F5C75D4.title: "Ventilación de vapor"
-	quest.C7D9C85D78E2D691.quest_desc: [
-		"Las bombas eléctricas sacan agua; los calentadores de resistencia suministran calor — la red termina en estos electrodomésticos honestos y trabajadores."
-		"Bombas y fuentes de calor eléctricas significan que tus líneas de fluido y trabajos de calentamiento acabaron de arrastrar combustible para siempre. Ese es el verdadero significado de la electrificación."
-	]
-	quest.CDFE9A0EE4467945.quest_desc: [
-		"En este pack, las envolturas de globo se hacen de tela: arpillera, tela de lana o seda sirven por igual y se tiñen como siempre; una pieza de tela más dos palos rinde cuatro envolturas. Llena el espacio que un globo encierra con aire caliente y genera sustentación: coloca un quemador ajustable justo debajo del globo, aplica una señal de redstone, y el aire caliente lo llena de arriba abajo — y despegas."
-		"Un campo de yute es la base de tu industria aeronáutica: remoja el yute en fibras y teje arpillera — un campo, una estación, un globo. La tela de lana sirve igual (2 lanas tejen 1 tela), así que los pastores no pierden nada. Cuando tengas maquinaria de Create, equipa un desplegador con tijeras frente a una oveja para esquilar automáticamente."
-		"El aire caliente debe estar encerrado por bloques herméticos; los bloques dentro del globo comen su volumen efectivo. Mayor altitud significa menor presión y sustentación más débil — el globo flota naturalmente donde la sustentación encuentra la gravedad. Ajusta la salida del quemador para controlar tu altura."
-		"Lanza objetos embrujados para cambiar el color de la llama — pura atmósfera ritual."
-	]
-	quest.CDFE9A0EE4467945.quest_subtitle: "La aeronave más antigua de la humanidad"
-	quest.CDFE9A0EE4467945.title: "Globo de aire caliente"
-	quest.CEF0C8F877152B8F.quest_desc: [
-		"La máquina de escribir es el núcleo del sistema de redstone inalámbrico: dos máquinas enlazadas pasan señales de redstone a cualquier distancia, y una vez activas toman el control de movimiento y cada tecla asignada."
-		"Shift-clic derecho para abrir la pantalla de configuración; en modo de vinculación, pulsa cualquier tecla para vincularla a una frecuencia inalámbrica. Pilota a distancia una aeronave en el cielo desde el suelo — o al revés."
-	]
-	quest.CEF0C8F877152B8F.quest_subtitle: "La era del control remoto inalámbrico"
-	quest.CEF0C8F877152B8F.title: "Máquina de escribir enlazada"
-	quest.D4717D6FCB1EFBE0.quest_desc: [
-		"Los propulsores de pierna de cobre queman aire comprimido para un vuelo estilo creativo; pulsa Z para alternar el amortiguador de inercia. Doble eficiencia en agua, cuádruple en el espacio — es esencialmente un propulsor submarino reconvertido."
-		"Las botas de anclaje de cobre te dan una leve gravedad al estar de pie sobre bloques — camina escaleras normalmente en una estación ingrávida, y sirven también de botas de buceo."
-	]
-	quest.D4717D6FCB1EFBE0.quest_subtitle: "Barato por una razón"
-	quest.D4717D6FCB1EFBE0.title: "Equipo de movilidad de cobre"
-	quest.D808071082A3E14F.quest_desc: [
-		"El asiento de rueda es la suspensión que monta neumáticos en una estructura física. Una señal de redstone desde arriba frena con más fricción; una desde el lado gira."
-		"Cuatro asientos de rueda, un motor portátil, un volante — tu primer todoterreno está completo."
-	]
-	quest.D808071082A3E14F.quest_subtitle: "Donde empieza la tracción a las cuatro ruedas"
-	quest.D808071082A3E14F.title: "Asiento de rueda"
-	quest.F2502E73F2C8C024.quest_desc: [
-		"La hélice inteligente auto-ajusta su paso en un solo eje, esforzándose por mantener la hélice mirando hacia arriba; el rodamiento de hélice giroscópico mantiene la hélice vertical en todo momento — la clave para construir helicópteros. Un helicóptero en un rodamiento de hélice normal se volteará solo para ti."
-		"Colocado mirando hacia abajo, el rodamiento giroscópico también estabiliza estructuras con mucho peso arriba; una señal de redstone reinicia la inclinación a cero."
-	]
-	quest.F2502E73F2C8C024.quest_subtitle: "Auto-enderezamiento"
-	quest.F2502E73F2C8C024.title: "Hélice inteligente"
-	quest.F330DDFC884A370D.quest_desc: [
-		"Este es el capítulo final del modpack: construye un cohete de verdad, perfora la atmósfera y aluniza."
-		"Un cohete no es un objeto sino un programa de ingeniería: casco de aleación de titanio, motores líquidos, suministro de combustible y oxidante, control de actitud y etapas — y finalmente el traje espacial y los satélites. Este capítulo te guía por cada paso en el orden en que se construyen los cohetes reales."
-		"Prerequisitos: las estructuras físicas del capítulo de Aeronáutica y la automatización de Create — un cohete es en sí mismo una enorme estructura física."
-	]
-	quest.F330DDFC884A370D.quest_subtitle: "Destino: el mar de estrellas"
-	quest.F330DDFC884A370D.title: "Cosmonáutica"
-	quest.F427343F00ADE53B.quest_desc: [
-		"Ajusta la órbita, apunta a la Luna, desacelera y desciende. Recuerda las patas de aterrizaje y recuerda matar la velocidad — la Luna no tiene atmósfera; frenar es solo retropropulsión."
-		"En el instante en que tus botas tocan el suelo lunar, el viaje de este modpack llega a su fin."
-		"No tires el regolito: llévalo a casa y tritúralo en polvo lunar para fabricar piedra flotante, y tus aeronaves entrarán en la verdadera era antigravedad."
-		"El regreso es tranquilo: el cohete te devuelve al mundo normal y el punto de aterrizaje queda limitado a un rango razonable alrededor del spawn — nada de búsquedas por todo el mapa. El verdadero desafío nunca fue volver, sino atreverse a partir."
-		"Este es el logro final de TerraFirma: Rebirth 4.1. Enhorabuena, astronauta."
-	]
-	quest.F427343F00ADE53B.quest_subtitle: "Un pequeño paso para un hombre"
-	quest.F427343F00ADE53B.title: "Alunizaje"
-	quest.F7A35070CA5E5CA6.quest_desc: [
-		"Las hélices de madera y andesita se montan en rodamientos de hélice: gira para hacer empuje, invierte el giro (o usa una llave) para invertir el empuje."
-		"Ojo con la presión del aire: cuanto más alto vueles, más fino el aire y más débil el empuje. Con las gafas de ingeniero puestas, puedes ver el empuje y el flujo de aire de una hélice directamente."
-	]
-	quest.F7A35070CA5E5CA6.quest_subtitle: "La forma del viento"
-	quest.F7A35070CA5E5CA6.title: "Hélices"
-	quest.F7BDE8E6DF156D2D.quest_desc: [
-		"Monta el timón y la palanca de aceleración en un vehículo y podrás conducirlo tú mismo: mantén clic derecho para agarrar el timón y mueve el ratón para dirigir — agáchate para girar en pasos de 45°. Arrastra el acelerador con clic derecho para un control analógico preciso de la salida del motor."
-		"Un comparador detrás del timón lee el ángulo de dirección. Recuerda fijar bien el modo del rodamiento — no dejes que la estructura vuelva a ser bloques a mitad de la conducción."
-	]
-	quest.F7BDE8E6DF156D2D.quest_subtitle: "¿Tienes licencia de conducir?"
-	quest.F7BDE8E6DF156D2D.title: "Timón \\& acelerador"
 	task.002284142525AC27.title: "Cualquier eje"
 	task.006A00010FF5FB7A.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.009CB287F083F41A.title: "Lee lo siguiente y luego haz clic en Confirmar"
@@ -4323,7 +4197,6 @@
 	task.03781D7AF7509A9F.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.0455277A546EDAAB.title: "Cualquier tronco"
 	task.04ADED9DF1688EAF.title: "Compatibilidad de shaders"
-	task.0505438215493C31.title: "Las otras tres telas"
 	task.055A81A22A513D74.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.05BABC861D96A9B6.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.06690E6398821D18.title: "Lee lo siguiente y luego haz clic en Confirmar"
@@ -4347,10 +4220,8 @@
 	task.0F3001E4F874D271.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.0F847F7DC02C8761.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.0FF2DF478389DD54.title: "Lee lo siguiente y luego haz clic en Confirmar"
-	task.1160C45EE4DFAC91.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.11D57E478B305644.title: "Bismutinita"
 	task.11E618C89692FAE1.title: "Polvo de mena de cobre o pepita"
-	task.1216789F5089C083.title: "Las dos telas de cáñamo"
 	task.12F41795D24CD322.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.13797519A0AF370F.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.13C88AE89493A85B.title: "Lee lo siguiente y luego haz clic en Confirmar"
@@ -4643,10 +4514,6 @@
 	task.7EE7E98E5C21AD5D.title: "1"
 	task.7EFD543240539B2E.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.7FC5162E3BED094B.title: "Lee lo siguiente y luego haz clic en Confirmar"
-	task.8128561105B28208.title: "Lee lo siguiente y luego haz clic en Confirmar"
-	task.8BD7EDD02119AFD2.title: "Lee lo siguiente y luego haz clic en Confirmar"
-	task.C19A713EE1B0B3A6.title: "Lee lo siguiente y luego haz clic en Confirmar"
-	task.D3510180393C8CB8.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	chapter.7B2E000000000100.title: "Guía de elaboración de bebidas"
 	quest.7B2E000000000001.quest_desc: [
 		"Las parras silvestres cuelgan de los troncos en bosques donde la temperatura media se mantiene por encima de 5 °C."
@@ -4788,7 +4655,7 @@
 		""
 		"Al terminar, pulsa «Firmar y cerrar»: una partitura firmada ya no se puede editar, pero lleva tu nombre. Combina una partitura firmada con una en blanco para clonar copias para tus compañeros de banda."
 		""
-		"{\\\"text\\\":\\\"▶ Página del mod y vídeo de demostración (CurseForge)\\\",\\\"clickEvent\\\":{\\\"action\\\":\\\"open_url\\\",\\\"value\\\":\\\"https://www.curseforge.com/minecraft/mc-mods/music-maker-mod\\\"},\\\"underlined\\\":true,\\\"color\\\":\\\"aqua\\\"}"
+		"{\"text\":\"▶ Página del mod y vídeo de demostración (CurseForge)\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.curseforge.com/minecraft/mc-mods/music-maker-mod\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.7B2E000000000026.quest_subtitle: "Tinta sobre papel, y se vuelve canción"
 	quest.7B2E000000000026.title: "Partituras y composición"
@@ -4970,4 +4837,35 @@
 	]
 	quest.7B2E000000000050.quest_subtitle: "Hierro forjado y polvo de gema"
 	quest.7B2E000000000050.title: "Mesa de encantamientos"
+	quest.6A11B10000000001.title: "Planos aéreos ① Encuadra el vehículo"
+	quest.6A11B10000000001.quest_desc: [
+		"¿Quieres copiar una nave ensamblada? Practica con una estructura física pequeña y sin carga. Usa la cámara de Sable, no el cañón de esquemas de Create."
+		"Prepara un mecanismo de precisión, láminas de latón y una lágrima de ghast. Mantén el botón derecho para encuadrar, selecciona con el izquierdo y guarda. Aléjate o cambia de ángulo si no cabe."
+		"Las misiones no consumen objetos. Lleva las máquinas en el inventario antes de colocarlas. Para errores, consulta la guía → TFCR → Planos aéreos."
+		"{\"text\":\"¿Copias un edificio? Esquemas de Create\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
+	quest.6A11B10000000002.title: "Planos aéreos ② Elige un plano"
+	quest.6A11B10000000002.quest_desc: [
+		"Crea el manuscrito con papel y un esquema vacío de Create. Haz clic derecho, elige el plano local que guardaste y confirma con la flecha superior izquierda. Comprueba el nombre."
+		"Haz película virgen con papel, láminas de oro y cuarzo rosa pulido. El manuscrito es reutilizable; cada despliegue usa un rollo grabado."
+	]
+	quest.6A11B10000000003.title: "Planos aéreos ③ Presupuesto e impresión"
+	quest.6A11B10000000003.quest_desc: [
+		"Coloca un cofre pegado a una cara de la impresora, por ejemplo detrás o debajo. No en diagonal ni con huecos. Inserta el manuscrito elegido y la película virgen en sus ranuras."
+		"Pulsa Iniciar arriba a la derecha. Espera el presupuesto y llena el cofre según la lista. El portapapeles copia la lista, no sustituye al manuscrito. Si se para, revisa la pausa, la redstone y la salida."
+		"La película virgen y la grabada comparten ID. Marca la casilla cuando retires el rollo con los datos del plano."
+	]
+	task.6A11B11000000032.title: "He retirado un rollo grabado"
+	quest.6A11B10000000004.title: "Planos aéreos ④ Alinea el proyector"
+	quest.6A11B10000000004.quest_desc: [
+		"Prueba con 3×3: ocho bloques de pantalla alrededor de un único localizador central. Rellena el rectángulo sin huecos, con un bloque de grosor. Orienta la marca hacia el proyector."
+		"Cada receta da ocho bloques, pero el localizador consume uno. Prepara otra tanda. La base es un ingrediente del proyector. Apunta la lente al localizador, a la misma altura."
+	]
+	quest.6A11B10000000005.title: "Planos aéreos ⑤ Despeja la zona"
+	quest.6A11B10000000005.quest_desc: [
+		"Carga el rollo grabado en el proyector. Comprueba el nombre y el número de cuerpos y pulsa Proyectar. Durante la comprobación no muevas nada ni cambies el rollo."
+		"¿FAILED por intersección con el terreno? Quita raíles, escalones y otros obstáculos entre pantalla y proyector. Despeja el volumen del vehículo entero, no solo el rayo."
+		"El vehículo puede aparecer en vertical. Deja altura libre y apártate a un lado antes de reintentar. Revisa las uniones y la orientación antes de marcar la casilla."
+	]
+	task.6A11B11000000051.title: "He comprobado el despliegue y la orientación"
 }

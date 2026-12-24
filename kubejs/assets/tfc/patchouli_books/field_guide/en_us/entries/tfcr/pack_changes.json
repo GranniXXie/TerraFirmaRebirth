@@ -1,10 +1,29 @@
 {
-  "name": "What the Pack Changes",
+  "name": "What the Pack Changes · 1.1.0release",
   "category": "tfc:tfcr",
   "icon": "create:cogwheel",
   "sortnum": 2,
   "read_by_default": true,
   "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Animal Harness replaces the old carts; no automatic conversion. Up to four adults per hitch, familiarity ≥30%. Bond with equines first. Driving tips follow later in this entry. Iron, copper and dyed handles and recoloring are available.",
+      "title": "1.1.0release"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Simurail: branch off at the station in Logistics & Trains. Test a physics bogie and brakes on straight track at low speed. Copy assembled vehicles:$(br2)$(l:tfcr/flight_plans)Flight Plans$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In a valid greenhouse, wooden and wild beehives use indoor temperature, which can help in cold weather. Nearby flowers, a colony and other beekeeping requirements still apply. No free honey.",
+      "anchor": "hives",
+      "title": "Firmalife × TFCR"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stale hive temperature? Try the command below within 12 blocks. It refreshes readings, not walls. Replies are in Chinese. Older clients: close the game and set drawer range to 10 manually, or keep a lower value.$(br2)/flbg refresh$(br2)DRAWER_RENDER_RANGE = 10"
+    },
     {
       "type": "patchouli:text",
       "text": "TerraFirma: Rebirth keeps each mod's native gameplay while wiring its systems together. This entry is a global tour of how the pack differs from \"vanilla TFC plus default mods\" — not a changelog, but a system map that mirrors the Quest Book's chapters.$(br2)Exact recipes live in JEI and the Quest Book."
