@@ -1,0 +1,5 @@
+{
+  "gui.firmapost.send_parcel": "Send documents (uses one burlap cloth)",
+  "gui.firmapost.delivery.banned_item": "One paper, book and quill, written book or filled map per slot",
+  "gui.firmapost.delivery.undeliverable_dimension": "Mailboxes must be in the Overworld to receive mail"
+}

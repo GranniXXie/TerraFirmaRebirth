@@ -1,0 +1,5 @@
+{
+  "gui.firmapost.send_parcel": "寄文件包（耗一块粗麻布）",
+  "gui.firmapost.delivery.banned_item": "包裹每格限一张纸、一本书与笔、一本成书或一张已绘地图",
+  "gui.firmapost.delivery.undeliverable_dimension": "投递失败：目标信箱须在主世界"
+}

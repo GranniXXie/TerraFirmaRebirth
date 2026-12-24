@@ -1,0 +1,5 @@
+{
+  "gui.firmapost.send_parcel": "Enviar documentos (consume una tela de arpillera)",
+  "gui.firmapost.delivery.banned_item": "Solo un papel, un libro con pluma, un libro escrito o un mapa trazado por casilla",
+  "gui.firmapost.delivery.undeliverable_dimension": "Solo se entrega en buzones de la Superficie"
+}

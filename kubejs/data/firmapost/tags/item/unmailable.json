@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "firmapost:parcel",
+    "#kubejs:heavy_vehicles",
+    "#c:ingots",
+    "#c:ores"
+  ]
+}

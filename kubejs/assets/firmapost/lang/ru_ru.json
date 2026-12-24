@@ -1,0 +1,5 @@
+{
+  "gui.firmapost.send_parcel": "Отправить документы (нужна мешковина)",
+  "gui.firmapost.delivery.banned_item": "В ячейке — один лист бумаги, книга с пером, подписанная книга или заполненная карта",
+  "gui.firmapost.delivery.undeliverable_dimension": "Почта доставляется только в ящики в обычном мире"
+}

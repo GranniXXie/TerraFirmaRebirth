@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BHS",
+    "RMR"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:blue_dye"
+    },
+    "H": {
+      "tag": "c:tools/hammer"
+    },
+    "R": {
+      "item": "tfc:barrel_rack"
+    },
+    "S": {
+      "tag": "c:sheets/bronze"
+    },
+    "M": {
+      "item": "tfc:brass_mechanisms"
+    }
+  },
+  "result": {
+    "id": "tfcblacksmithsblueprint:blacksmith_design_desk",
+    "count": 1
+  }
+}

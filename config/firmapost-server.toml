@@ -1,0 +1,16 @@
+[mailbox]
+    maxMailboxesPerPlayer = 4
+    mailboxInventoryRows = 1
+    mailQueueSize = 6
+    allowedDimensions = ["minecraft:overworld"]
+
+[sending]
+    banSendingItemsWithInventories = true
+    requireStationery = true
+
+[delivery]
+    # One minute minimum, plus travel time. Other dimensions cannot receive.
+    deliveryDelayTicks = 1200
+    delayTicksPerBlock = 2.0
+    crossDimensionDelayTicks = 24000
+    maxDelayTicks = 240000
