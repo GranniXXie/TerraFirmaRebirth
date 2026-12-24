@@ -61,7 +61,7 @@ TFC 原生锭、镐/斧及头为铸铁；[Alloy Extension](https://modrinth.com/
 | `chestplate` | Alloy Extension 同 ID 覆盖 | `tfc:metal/wrought_iron` × 800（按耐久折算） |
 
 - `tfc_aeronautics:alloy/andesite_alloy` 要 95–98% `tfc_aeronautics:molten_magmatite` + 2–5% `tfc:metal/cast_iron`，不是通用铁标签。100 mB 普通/耐火模出 1 合金。锻铁余液另有 100 mB 两种锭模回铸锻铁路线（TFC 与扩展发布数据均有）；余量不足先分存/同液补足，另见 D06。[扩展配置](../../../config/tfc_alloy_ext-server.toml) `enableIronInferiorSystem=false`，不能指望混液自动转铸铁。先在干净坩埚分别回熔上表新件及半耐久工具，记录配方来源、流体及 mB；再对比两种铁 95:5，验回铸及搅拌，成本见 D20。若决定兼容，只评审局部合金路线，不把所有锻铁回熔改为铸铁。
-- [OEI 1.0.10 配置](../../../config/oei/common.json) 开 Lite、关 Deeper_Replace；[统一表](../../../kubejs/data/oei/replacements/tfc_unification.json) 有锻铁锭/块等替换目标，未见黄铜或安山合金条目。物品替换不能说明两种铁液通用。
+- [OEI 1.0.10 配置](../../../config/oei/common.json) 开 Lite、关 Deeper_Replace；[统一表](../../../kubejs/data/oei/replacements/tfc_unification.json) 有锻铁锭/块等替换目标，未见黄铜或安山合金条目。例如 `minecraft:iron_ingot` → `tfc:metal/ingot/wrought_iron`，物品替换不能说明两种铁液通用。
 - [9 月 18 日原文](context/feedback/discord-feedback-assets/discord-sep12-27.txt) 两处都写 Create brass，需截图与机器 ID。两种锭原生都入 `#c:ingots/brass`；若指 `create:crafting/kinetics/smart_chute`，原方要 `#c:plates/brass`（Create 加 `create:brass_sheet`）、溜槽、电子管，**不是锭**。本包锭粒互换指定 TFC 锭 ↔ 9 Create 黄铜粒，存在有意删除。用两种锭分别测标签输入/拆粒，板和薄板分别测智能溜槽，记录 OEI 替换前后 ID、最终配方与实耗；不泛化触媒，不回退 F032。
 
 ## D06
@@ -112,3 +112,71 @@ TFC 原生锭、镐/斧及头为铸铁；[Alloy Extension](https://modrinth.com/
 **两项独立待测，不调热容或扩容。** TFC `item_heat/native_copper` 单份热容 1.1428572，TFC Ore Washing `item_heat/pellet_briquet/copper` 矿团与压块同为 2.857；`HeatCapability.addTemp` 升温项与热容成反比。单件差约 2.5 倍有数据依据，不代表同量金属耗时。包内普通铜矿、铜矿团各 20 mB，压块 80 mB。固定初温、炉温和风箱，分别测单件及 4 普通矿/4 矿团/1 压块到同温与出液的 tick，记录容器和装载方式。
 
 [VesselItem](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/v4.2.16/src/main/java/net/dries007/tfc/common/items/VesselItem.java) 小陶罐 4 格，每格上限 16，另受实际堆叠和体积限制；[配置](../../../config/tfc-server.toml) ≤ SMALL、液体 3000 mB。`tfc_aeronautics:powder/magmatite` 每份 5 mB、1250°C，95 mB 要 19 份，至少两格，另需 5 mB 铸铁来源。先核物品大小与是否有可达温的适量铁料，再分 16+3、单独铁料检验；不要把液体容量等同于能塞入的固体或保证陶罐能熔铁。与 F041 压制冲突分开。
+
+## D17
+
+**延期换光影。** 与 F099 都涉及 Bliss 夜景，9 月转发只有图片占位，不能认定为同一星点故障或 F052 编译报错。保留现状；补 GPU、驱动、光影版本及预设，同坐标/时刻/天气拍无光影、Bliss 和玩家已有的 Complementary，干湿地表、夜间曝光与远景开关分列。
+
+## D18
+
+**延期改色及调音。** 裸枝与秋叶发绿未锁定资源包；当前有 Roxy 和 Ecliptic Seasons Voxy Compact 0.2.14-alpha-v3-2。固定树种、季节、光照，原/现资源包交叉测近景、旧 LOD 和新建副本重建后的 LOD。Cacophony 0.1.0 独立收地点、声源、频次及静区录音；没有具体样本不改季节或音效设置。
+
+## D19
+
+**维持现状并补文档。** 环境清单有 `voxy-0.2.16-beta+1.21.11.jar`、Roxy 0.4.2.1、LOD Server Support 0.14.0+1.21.1；[Voxy](../../../config/voxy-config.json) `enabled=true`、[Roxy](../../../config/roxy-compat.json) `tfc=true`，与[交接记录](context/HANDOFF-KIMI-20261223.md)一致。客户端默认开启，不是仅服务端，也不是旧反馈中的关闭。先确认本地文件版本、开关与加载日志，再对同一路线开关 LOD 查巨块；F052 冷启动、F105 导入命令分测。暂不叠加 Distant Horizons；分发先核作者渠道、许可和哈希，不推荐旧聊天转发包。
+
+## D20
+
+**延期调成本。** 按 [create.js](../../../kubejs/server_scripts/recipes/create/create.js) 与 Create 6.0.10 `mixing/andesite_alloy{,_from_zinc}`，对齐 **1 个成品**：
+
+| 路线 | 金属成本 | 其它输入/步骤 |
+|---|---|---|
+| 搅拌 | 铁粒或锌粒 1，即 1/9 锭 ≈ 11.11 mB 等价 | 安山岩石子 1，需要搅拌机；不是每次吃一整锭 |
+| 手工 | 铁粒 2，约 22.22 mB 等价 | 每 2 个用 4 石子、4 铁粒、1 石英，锌手工禁用 |
+| 坩埚 | 铸铁液理论 2–5 mB（95+5 是一组可核算的量） | 岩浆岩料液 95–98 mB，制粉、熔化、配比、浇模、处理余液，见 D05 |
+
+一锭拆 9 粒，搅拌每份铁耗是 5 mB 参照的约 2.22 倍；同一粒若出 2 个降为约 5.56 mB/个。粉替粒需先确定粉种、单份回熔量、加工损耗及是否绕过锻铁，不能按名称直接等价。不改产量或铁液兼容。
+
+## D21
+
+**延期放宽锤级。** `create:sequenced_assembly/wrought_iron` 3 轮、`steel` 5 轮，均锤—压—锤，分别指定锻铁锤和钢锤，脚本均 `.keepHeldItem()`。若采纳只向低阶增加钢锤，不能反向放低钢线。先测两锤 × 两条线、循环传送带重进和每轮耐久，避免无意改磨损。
+
+## D22
+
+**延期燃料分级，采纳记录数值温度的建议。** D04 给出供热公式；钢/红蓝钢脚本熔温 1540°C，木炭有风箱理论可达。F030 已补焦炭块入炉，不是改成必需。暂不要求彩钢前用焦炭，也不把钛改成焦炭门槛。先记录钛实际配方、IE 电弧炉与木炭炉产能、煤耗和多人可再生供应，另核客户端数值显示方式；未改热源/UI。
+
+## D23
+
+**延期风扇降温，采纳农田对照测试。** 当前已有 Cold Sweat 2.4.5、Create Cold Sweat 1.1.2，不能把风扇加工等同于降低体感。固定锻炉、距离、风向记录体感；飞艇作物以 F057 地面同土为对照，与组装停驻、飞行三组比较，同气候/时段对照自然降雨和定量灌溉，记根部湿度、方块坐标、长势与重载。温室/园艺玻璃罩是另一套路径，不证明载具补水正常。
+
+## D24
+
+**延期 Boat Sprint PURE 与 Simple Voice Chat。** 当前顶层包未列这两项。先过 D01 高速跨界、多乘员同步和区块加载测试；语音另需服务端端口、峰值带宽及管理政策。私服选择不转成全包依赖。
+
+## D25
+
+**延期仓储和扩林。** 已有 Functional Storage 1.5.8、Create 物流及精妙背包；Tom’s 与 TFC 兼容附属需先测阶段、腐败组件、跨区块库存和多人负载。旧维护回复指出 Regrowing Forests 默认扩散过快；先测树种、树苗掉率、限速试验林的扩散和 MSPT。遗留配置不能当安装证据。
+
+## D26
+
+**截图频道已采纳；MapFrontiers 延期。** [历史记录](context/feedback/1.1.0-discord-astra.md)确认频道已建，不需要仓库操作。当前有 JourneyMap 6.0.11、JM Shared Maps 1.8、FTB Chunks；先界定私人/队伍/公开标区、权限、配额和撤销，不默认全服共享。
+
+## D27
+
+**维持现状并补文档。** 清单是 [TFCR 定制高炉 2.0.0](https://github.com/GranniXXie/tfcbetterbf-TFCR/releases/tag/1.21.1-2.0.0-TFCR)，并非仅比较原版 TFC 版本。[F045](RESULT-FB-02.md#f045) 已处理保温板热容，`tfc:heating/insulation` 回收 600 mB 铸铁；F064 已区分 20 板任务和实际结构成本，保温板另列可选。删除前须盘点配方/任务、旧档结构、方块与库存并设计迁移，不在正式存档试删。
+
+## D28
+
+**维持奶酪布消耗并补文档；进食动画延期。** [FirmaLife 3.0.16](https://github.com/eerussianguy/firmalife/blob/v3.0.16/src/generated/resources/data/firmalife/recipe/barrel_sealed/food/mozzarella.json) 密封 1000 mB `tfc:milk_vinegar` + 1 `firmalife:cheesecloth`，duration 1000，产 1 马苏里拉，未见返布字段。实测封桶/开桶和自动取出总量，回收与洗布成本要另决，不套用 F005/F006 的工作台返桶。动画附属需与现有森罗料理、第一人称渲染及食物组件单独验兼容。
+
+## D29
+
+**采纳启动器取证，延期归因。** 原文说重建的是独立旧 3.1.2 profile，存档仍在 4.1。备份后记录 CurseForge 版本、实例根路径、旧 profile 标识、同步/自启动、重建前后时间戳及脱敏日志，比较仅重开启动器与重启系统。不删存档、不改旧 manifest。
+
+## 验证与交接
+
+- **台账**：`count=len(items)=160`，F001–F131、D01–D29 唯一。对照起点，131 条 F 完全未改，D11/D12 复核保留原状态与实现记录。29 节与证据路径逐一核对，无新增 `test_passed`。
+- **检查点范围**：游戏文件仅 D01 跨维保护与两条四语消息、D03 四标签四配方；D04–D29 为取证、复核或建议。D13 矿脉翻译未提交，D06 未改倒液速度，D01 同维落点没有修复声明。保留全部把手解禁、F131 和前序修复，未开其它批次。
+- 静态检查：严格 JSON、10 份相关 TOML、旧 World Border JSON5 去行注释解析、10 个相关 JS `node --check`。四语新增键一致；D01 用 Node 模拟 15 例（包括判界、山顶、无净空、重入和异常释放）。D03 对照 77 个同 SHA-256 顶层包样本及仓库数据，另参照 Wooden Cog 1.2.18 TFCR 公开包（不是本机重编件）；检查输入、标签、路径、ID、产物与删除规则。不是全 262 包冲突证明。
+- **隔离类/数据验证，不是游戏验收**：NeoForge 21.1.268 `forgejunitdev`，9 个同哈希顶层样本（TFC、Patchouli、KubeJS、Rhino、KubeJS TFC/Create、Create、TFC Ore Washing、Create Ore Excavation）。D01 选择性加载脚本并检查 Rhino 映射、事件目标键和 BlockPos；未触发真实玩家传送。D03 用 `TagLoader`、`Recipe.CODEC`、`SplashingRecipe.matches` 对 7489 项注册表逐项比对（跳过空气），84 项各中一次，普通砂砾排除，检查 4 个唯一主产物、数量、概率与下游。探针完成，选载 KJS 脚本 0 错误；隔离环境另有 `RuntimeDistCleaner` 尝试在 DEDICATED_SERVER 加载客户端 `Button` 的 ERROR，未归因，不称启动日志干净。
+- 同步前备份。冷启动复核脚本、配方与标签错误、实际数据包优先级和四语显示，再跑对应小节的单人/联机矩阵；只有实测证据才能更改通过状态。

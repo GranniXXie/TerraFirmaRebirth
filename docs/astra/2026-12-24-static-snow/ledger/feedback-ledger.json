@@ -2837,18 +2837,21 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "Bliss 特定场景呈现异常，且夜间很暗。9 月 12 日引用 9 月 11 日旧图，几位玩家在讨论换用 Complementary。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "evidence_insufficient",
       "related_ids": [
         "F099"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d17",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "独立渲染问题与换光影设计建议：关联 F099 同一光影的夜间可见性，未证明是同一特效。"
+      "resolution_or_next_step": "设计建议延期：与 F099 同为 Bliss 夜景但缺原图；同机、同预设、同场景比较曝光和地表特效，不直接换光影。"
     },
     {
       "id": "D18",
@@ -2856,15 +2859,18 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "裸枝模型仍着色，秋色混入浅绿。玩家猜测是 Voxy 兼容资源包或模组冲突。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1546040803988869130)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "evidence_insufficient",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d18",
+        "../../../config/roxy-compat.json"
       ],
-      "resolution_or_next_step": "独立问题：近景和 LOD 树色、音效反馈分别取证。"
+      "resolution_or_next_step": "独立渲染线索，延期改色。分测树种、季节、资源包、近景和 LOD。Cacophony 另收声源频次及静区样本。"
     },
     {
       "id": "D19",
@@ -2872,19 +2878,24 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "玩家建议 Distant Horizons，另有旧讨论认为 Voxy 只有服务端支持，非官方转发版本会偶发远处巨块。维护者提到 Voxy/Roxy 配合与分发限制。[远景建议](https://discord.com/channels/1331817771008397434/1544267771322564629/1545072945288970281) · [维护者回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545251084996444171)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F052",
         "F105"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d19",
+        "../../../config/voxy-config.json",
+        "../../../config/roxy-compat.json",
+        "context/HANDOFF-KIMI-20261223.md"
       ],
-      "resolution_or_next_step": "设计建议：与 F052、F105 共用 Voxy 环境，加载与导入问题不因远景选型结案。"
+      "resolution_or_next_step": "设计建议维持现状并补文档：客户端 Voxy 已开启、Roxy tfc=true。暂不叠加 DH；同环境 F052 加载和 F105 导入需各自复测。"
     },
     {
       "id": "D20",
@@ -2892,15 +2903,19 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "安山合金搅拌建议从每份 1 锭提高到 2 锭，或用铁粉替铁粒。玩家用 5 mB 与 1/9 锭比较成本。维护者认为曾调过，请玩家复测。[建议](https://discord.com/channels/1331817771008397434/1544267771322564629/1545971259815370762) · [回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1546029543129616424)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d20",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "../../../kubejs/data/tfc_aeronautics/recipe/casting/andesite_alloy_ingot.json"
       ],
-      "resolution_or_next_step": "设计建议：与锻铁形态分别核算，按等产量比较。"
+      "resolution_or_next_step": "设计建议延期：每份搅拌 1 粒约 11.11 mB、手工 2 粒、坩埚铸铁 2–5 mB。若搅拌出双份则约 5.56，工序及粉料来源待拍板。"
     },
     {
       "id": "D21",
@@ -2908,15 +2923,19 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "动力臂加工铁坯建议允许钢锤处理低阶铁坯，保留铁锤可用。玩家现用两个动力臂、一个压机和循环传送带生产粗铁与钢，只需交换锤子及通过次数。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d21",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "设计建议：仅讨论钢锤向下兼容。"
+      "resolution_or_next_step": "设计建议延期：现有锻铁与钢序列 3/5 轮，锤子均标记 keepHeldItem。仅考虑钢锤向下兼容，须测耐久与阶段。"
     },
     {
       "id": "D22",
@@ -2924,18 +2943,22 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "坩埚后期温度与燃料分级。提案最后澄清为保留木炭到彩钢，仅钛等高阶材料考虑焦炭，另建议显示数值温度。其他玩家担心额外资源搜集与多人服务器煤炭枯竭。[提案](https://discord.com/channels/1331817771008397434/1544267771322564629/1546036539379818577) · [反对意见](https://discord.com/channels/1331817771008397434/1544267771322564629/1546121182590271549) · [澄清](https://discord.com/channels/1331817771008397434/1544267771322564629/1546125155758121041)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [
         "F030"
       ],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d22",
+        "../../../kubejs/server_scripts/const/tfc.js",
+        "RESULT-FB-02R.md"
       ],
-      "resolution_or_next_step": "设计建议：F030 已补焦炭块入炉，不代表采纳燃料分级。"
+      "resolution_or_next_step": "设计建议延期燃料分级，采纳数值记录。F030 焦炭块入炉已处理，不等同钛/彩钢强制焦炭；先比 IE 路线和多人耗煤。"
     },
     {
       "id": "D23",
@@ -2943,18 +2966,21 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "机械动力风扇给锻造间降温，飞艇停驻或移动时的 TFC 作物降雨、补水，玩家提到温室与园艺玻璃罩作为思路。[风扇提案所在频道](https://discord.com/channels/1331817771008397434/1544267771322564629)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [
         "F057"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d23",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "设计建议：降温与飞艇农田分开；F057 仅作地面湿度对照。"
+      "resolution_or_next_step": "设计建议延期风扇降温；采纳飞艇补水对照。用 F057 地面湿度基线对比组装停驻、飞行及同量灌溉，不把温室建议当验证。"
     },
     {
       "id": "D24",
@@ -2962,15 +2988,18 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "Boat Sprint 改善海上长途移动，建议 PURE 配置。Simple Voice Chat 有人提议，维护者当时考虑服务端带宽。[Boat Sprint 原帖](https://discord.com/channels/1331817771008397434/1544267771322564629/1545776915238092930)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d24",
+        "context/feedback/discord-feedback-assets/discord-sep01-05.txt"
       ],
-      "resolution_or_next_step": "设计建议：船速与语音分开评估。"
+      "resolution_or_next_step": "设计建议延期：Boat Sprint PURE 先评估高速跨界与乘员同步，语音另评估带宽和管理开销。"
     },
     {
       "id": "D25",
@@ -2978,15 +3007,18 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "Tom’s Simple Storage 加 TFC 兼容附属。玩家称自行装过可用，维护者暂缓增加新内容。TFC Regrowing Forests 的建议来自树苗难获得，维护者说此前因默认扩散过快移除。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d25",
+        "context/feedback/discord-feedback-assets/discord-sep01-05.txt"
       ],
-      "resolution_or_next_step": "设计建议：仓储与自然扩林分开评估。"
+      "resolution_or_next_step": "设计建议延期：核算仓储重叠、腐败组件及多人负载；按树种采样掉率和受控扩散，不恢复激进默认值。"
     },
     {
       "id": "D26",
@@ -2994,15 +3026,18 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "MapFrontiers 建议客户端使用，有人担心多人共享标区滥用。另有独立截图频道请求，维护者已建频道。[地图附属建议](https://discord.com/channels/1331817771008397434/1544267771322564629/1544994220434137119) · [截图频道确认](https://discord.com/channels/1331817771008397434/1544267771322564629/1546029345850789909)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d26",
+        "context/feedback/discord-feedback-assets/discord-sep01-05.txt"
       ],
-      "resolution_or_next_step": "设计建议：地图标区权限与截图频道分列。"
+      "resolution_or_next_step": "设计建议：截图频道已采纳，无需仓库操作。地图标区延期，须先界定共享权限、配额和撤销。"
     },
     {
       "id": "D27",
@@ -3010,19 +3045,23 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "质疑 TFC Better Blast Furnace 在 1.21 的必要性。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1546040803988869130)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [
         "F045",
         "F064"
       ],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d27",
+        "../../../kubejs/data/tfcbetterbf/tfc/item_heat/insulation.json",
+        "RESULT-FB-03R.md"
       ],
-      "resolution_or_next_step": "设计建议：F045 保温板、F064 结构成本分别处理过；是否移除高炉附属是另一决定。"
+      "resolution_or_next_step": "设计建议维持现状并补文档：F045 热容与 F064 任务已分别处理。保留 TFCR 定制高炉、回收配方及旧档依赖，不试删。"
     },
     {
       "id": "D28",
@@ -3030,15 +3069,18 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "FirmaLife 做马苏里拉消耗奶酪布。玩家建议可回收，另一人认为上游默认如此。另有人推荐 Kaleidoscope: Immersive Eating。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "design_decision_required",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "no_change_by_design",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d28",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "设计建议：奶酪布回收与进食动画分开。"
+      "resolution_or_next_step": "设计建议维持消耗并补文档：FirmaLife 3.0.16 密封配方没有返布字段，回收需另评审。进食动画延期。"
     },
     {
       "id": "D29",
@@ -3046,15 +3088,18 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "CurseForge 中旧版 3.1.2 profile 删除后重启电脑又出现，玩家的存档仍在 4.1。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "evidence_insufficient",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_repo_change_possible",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d29",
+        "context/feedback/discord-feedback-assets/discord-sep01-05.txt"
       ],
-      "resolution_or_next_step": "独立问题：启动器重建旧 profile，不等同于存档回退。"
+      "resolution_or_next_step": "独立启动器问题：采纳取证建议、延期归因。补版本、路径、重建时间和同步日志，区分旧 profile 与现用存档。"
     },
     {
       "id": "F131",
