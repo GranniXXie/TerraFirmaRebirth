@@ -583,21 +583,28 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "铺路任务只认红砖，EMI 找不到路（P100、P137、P138）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "open_actionable",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F021"
       ],
-      "code_status": "patch_planned",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "eef62aa0929dc971c9618f7ffa0df21970ecc89d"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../config/ftbquests/quests/chapters/4F8BDDA81B610A6E.snbt",
         "../../../config/ftbquests/quests/lang/zh_cn.snbt",
         "context/feedback/current-mod-jar-filenames.txt",
-        "RESULT-FB-02.md#f023"
+        "RESULT-FB-02.md#f023",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "../../../config/ftbquests/quests/lang/en_us.snbt",
+        "../../../config/ftbquests/quests/lang/es_es.snbt",
+        "../../../config/ftbquests/quests/lang/ru_ru.snbt",
+        "RESULT-FB-02R.md#f023"
       ],
-      "resolution_or_next_step": "426E11D4D6257FD2 的石砖子项只收红砖成路三形态，另两项收材料。未改；核准 #rnr:sett_road_items 和旧进度兼容，分测石砖、成路、石板、石子与 EMI。"
+      "resolution_or_next_step": "石砖项补 #rnr:sett_road_items 并兼容原三种红砖路，四语注明材料和右键铺路。隔离过滤器 3→24，另两项仍 21/42。待查新旧进度与 EMI 跳过 tfc:block_mod 的桥接问题，未改查看器。"
     },
     {
       "id": "F024",
@@ -714,20 +721,26 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "焦煤块与烟煤的燃料兼容性（P019、P071）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "open_actionable",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F022"
       ],
-      "code_status": "patch_planned",
+      "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "f7ae672f0b803234e1142665a61e5e5490eccdf0"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "context/feedback/current-mod-jar-filenames.txt",
         "../../../kubejs/server_scripts/recipes/create/create.js",
-        "RESULT-FB-02.md#f030"
+        "RESULT-FB-02.md#f030",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "../../../kubejs/data/create/data_maps/item/regular_blaze_burner_fuels.json",
+        "../../../kubejs/data/tfc/tags/item/forge_fuel.json",
+        "RESULT-FB-02R.md#f030"
       ],
-      "resolution_or_next_step": "TFC+IE 为焦炭块提供 1550°C 燃料数据，但所查入炉标签只见焦炭单件，烟煤走 coals。未改；先取最终 forge_fuel，再逐项分测木炭炉与燃烧室。"
+      "resolution_or_next_step": "只补 IE 焦炭块的木炭炉入槽标签，烟煤仅加 Create 普通燃烧室 1600 ticks。隔离对照两处均从拒绝变接受；待实测压实、手动/自动投料、温度、耗时和加热档。"
     },
     {
       "id": "F031",
@@ -777,21 +790,27 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "轨道或砂轮要求原版石质半砖（P044、P116）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "open_actionable",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F029",
         "F111"
       ],
-      "code_status": "patch_planned",
+      "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "88fea3e97787fa8e42d4c8a76fb36dd6a2df2f95"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "context/feedback/current-mod-jar-filenames.txt",
         "../../../kubejs/server_scripts/recipes/create/remove.js",
-        "RESULT-FB-02.md#f033"
+        "RESULT-FB-02.md#f033",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "../../../kubejs/data/create/tags/item/sleepers.json",
+        "../../../kubejs/data/minecraft/recipe/grindstone.json",
+        "RESULT-FB-02R.md#f033"
       ],
-      "resolution_or_next_step": "砂轮原版数据直接写石台阶，轨道序列另查 create:sleepers。未改；先核最终有效配方和标签，分别测原版、安山岩与另一种 TFC 平滑半砖。"
+      "resolution_or_next_step": "砂轮同 ID 保留原版石台阶并兼容 21 种群峦平滑台阶；轨道独立追加 #create:sleepers。隔离匹配 1→22 和 3→24；待实测工作台、两次部署和冲压，核对材料边界。"
     },
     {
       "id": "F034",
@@ -847,22 +866,28 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "群峦岩浆块无法水洗成黑曜石（P069、P304）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "open_actionable",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F034",
         "F111"
       ],
-      "code_status": "patch_planned",
+      "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "eaa7b00ca53a4bb73df010d0ba569b46c0d0773d"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "context/feedback/current-mod-jar-filenames.txt",
         "../../../kubejs/server_scripts/tags/block.js",
         "../../../kubejs/server_scripts/recipes/create/remove.js",
-        "RESULT-FB-02.md#f037"
+        "RESULT-FB-02.md#f037",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "../../../kubejs/data/kubejs/recipe/splashing/tfc_magma.json",
+        "../../../kubejs/data/kubejs/tags/item/tfc_magma.json",
+        "RESULT-FB-02R.md#f037"
       ],
-      "resolution_or_next_step": "Create 原水洗只收原版岩浆块，烹饪用方块标签不是水洗输入。未改；核最终配方冲突，同风扇对照原版和七种 TFC 物品，含流纹岩。"
+      "resolution_or_next_step": "独立 create:splashing 配方按 #kubejs:tfc_magma 物品标签收七种群峦岩浆块，1:1 黑曜石；隔离与原版无交集。待同风扇实测七岩性、普通水和催化块对照。"
     },
     {
       "id": "F038",
