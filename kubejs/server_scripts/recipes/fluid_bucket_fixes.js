@@ -54,14 +54,27 @@ ServerEvents.recipes(event => {
         result: { count: 4, id: 'farmersdelight:milk_bottle' }
     }).id('kubejs:crafting/milk_bottle')
 
-    // ===== 7. IE 红石酸：4 红石 + 一桶水(1000mB) =====
-    // 原配方用 c:dusts/redstone 标签（本包为空），改用原版红石粉
+    // ===== 7. IE 红石酸：4 红石 + 1000 mB 木桶水 → 1 个专用酸桶 =====
+    // 沿用 IE 原配方的无余物包装：容器已在成品中，不能在此步再返空桶。
+    // 不用通用 water1000，以免连钢桶、大桶或有额外组件的容器一起消耗。
     event.remove({ id: 'immersiveengineering:crafting/redstone_acid' })
     event.custom({
-        type: 'tfc:advanced_shapeless_crafting',
-        ingredients: [{ item: 'minecraft:redstone' }, { item: 'minecraft:redstone' }, { item: 'minecraft:redstone' }, { item: 'minecraft:redstone' }, water1000],
-        primary_ingredient: water1000,
-        result: { count: 1, id: 'immersiveengineering:redstone_acid_bucket' }
+        type: 'immersiveengineering:no_container_item',
+        baseRecipe: {
+            type: 'minecraft:crafting_shapeless',
+            category: 'misc',
+            ingredients: [
+                { item: 'minecraft:redstone' }, { item: 'minecraft:redstone' },
+                { item: 'minecraft:redstone' }, { item: 'minecraft:redstone' },
+                {
+                    type: 'neoforge:components',
+                    items: 'tfc:wooden_bucket',
+                    strict: true,
+                    components: { 'tfc:fluid': { amount: 1000, id: 'minecraft:water' } }
+                }
+            ],
+            result: { count: 1, id: 'immersiveengineering:redstone_acid_bucket' }
+        }
     }).id('kubejs:crafting/redstone_acid')
 
     // ===== 8. create 蛋糕：一桶奶(1000mB) + 糖 + 蛋 + 面团 =====
