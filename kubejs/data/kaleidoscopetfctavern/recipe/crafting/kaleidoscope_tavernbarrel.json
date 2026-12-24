@@ -1,0 +1,26 @@
+{
+  "type": "kubejs:shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "b b",
+    "cbc"
+  ],
+  "key": {
+    "a": { "tag": "tfc:lumber" },
+    "b": {
+      "type": "neoforge:components",
+      "items": "#tfc:barrels",
+      "components": {},
+      "strict": true
+    },
+    "c": { "tag": "minecraft:logs" }
+  },
+  "kubejs:ingredient_actions": [
+    {
+      "filter": { "item": { "tag": "tfc:barrels" } },
+      "action": { "type": "kubejs:consume" }
+    }
+  ],
+  "result": { "count": 1, "id": "kaleidoscope_tavern:barrel" }
+}
