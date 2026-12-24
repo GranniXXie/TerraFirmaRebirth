@@ -609,14 +609,8 @@
 				xp: 15
 			}]
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfcsuperhammer:metal/supershovel/wrought_iron"
-				}
 				id: "14C79DDE3155505E"
-				icon: { id: "tfcsuperhammer:metal/supershovel/bismuth_bronze" }
+				icon: { id: "tfcsuperhammer:metal/supershovel/wrought_iron" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcsuperhammer:supershovels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -633,14 +627,8 @@
 				xp: 15
 			}]
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfcsuperhammer:metal/superhammer/wrought_iron"
-				}
 				id: "485DA4F1CA0F35A1"
-				icon: { id: "tfcsuperhammer:metal/superhammer/bismuth_bronze" }
+				icon: { id: "tfcsuperhammer:metal/superhammer/wrought_iron" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcsuperhammer:superhammers)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

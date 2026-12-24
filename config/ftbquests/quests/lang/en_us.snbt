@@ -5059,6 +5059,7 @@
 	quest.6A11B10000000001.title: "Flight plans ① Frame a vehicle"
 	quest.6A11B10000000001.quest_desc: [
 		"Copying an assembled aircraft? Practice on a small, empty physics body first. Use the Sable camera, not a Create Schematicannon."
+		"{image:kubejs:textures/quests/flight/camera.png width:174 height:104 align:center fit:true}"
 		"Prepare a precision mechanism, brass sheets and a ghast tear. Hold right-click to frame the shot; left-click to select and save. Back up or change angle for large builds."
 		"These tasks never take your items. Hold machines before placing them. Troubleshooting: Field Guide → TFCR → Flight Plans."
 		"{\"text\":\"Copying a building? Open Create schematics\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -5066,25 +5067,35 @@
 	quest.6A11B10000000002.title: "Flight plans ② Select a plan"
 	quest.6A11B10000000002.quest_desc: [
 		"Craft the manuscript with paper and a Create Empty Schematic. Right-click it, select the local plan you just saved, then confirm with the top-left arrow. Check the name on the manuscript."
+		"{image:kubejs:textures/quests/flight/manuscript.png width:174 height:134 align:center fit:true}"
 		"Make blank film from paper, golden sheets and polished rose quartz. Reuse the manuscript for more prints. Each deployment uses one recorded film."
 	]
 	quest.6A11B10000000003.title: "Flight plans ③ Quote and print"
 	quest.6A11B10000000003.quest_desc: [
 		"Place a chest flush against one face of the Film Printer, e.g. the back or bottom. No gap or diagonal. Insert the selected manuscript and blank film in their slots."
+		"{image:kubejs:textures/quests/flight/supply.png width:129 height:97 align:center fit:true}"
+		"{image:kubejs:textures/quests/flight/slots.png width:174 height:107 align:center fit:true}"
 		"Press Start at top right. Wait for the quote, then stock the chest from the materials list. A clipboard copies the list; it is not a manuscript. Stalled? Check pause, redstone and the output slot."
+		"{image:kubejs:textures/quests/flight/start.png width:174 height:108 align:center fit:true}"
 		"Both films share an item ID. Tick the box yourself after taking out a film with blueprint data."
+		"{image:kubejs:textures/quests/flight/film.png width:112 height:68 align:center fit:true}"
 	]
 	task.6A11B11000000032.title: "I took out a recorded film"
 	quest.6A11B10000000004.title: "Flight plans ④ Align the projector"
 	quest.6A11B10000000004.quest_desc: [
 		"Start with 3×3: eight screen blocks around exactly one locator in the center. Fill a rectangle one block thick, no holes. Face the marked side toward the projector."
+		"{image:kubejs:textures/quests/flight/screen.png width:114 height:114 align:center fit:true}"
 		"One craft yields eight screen blocks, but the locator costs one of them. Make an extra batch. Craft the projector using its base. Aim the lens straight at the locator, at the same height."
+		"{image:kubejs:textures/quests/flight/align.png width:185 height:37 align:center fit:true}"
 	]
 	quest.6A11B10000000005.title: "Flight plans ⑤ Clear the landing zone"
 	quest.6A11B10000000005.quest_desc: [
 		"Load the recorded film in the projector. Check the plan name and body count, then press Project. Keep both ends still and leave the film in place during the scan."
+		"{image:kubejs:textures/quests/flight/failed.png width:174 height:77 align:center fit:true}"
 		"FAILED: a planned body intersects world terrain? Remove rails, steps and other obstacles between screen and projector. Clear the whole vehicle volume, not just the beam."
+		"{image:kubejs:textures/quests/flight/cleared.png width:185 height:46 align:center fit:true}"
 		"The vehicle may appear upright. Allow extra headroom and stand to one side before retrying. Check joints and orientation before ticking the box."
+		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
 	]
 	task.6A11B11000000051.title: "I deployed and checked orientation"
 	quest.6A11B10000000C01.title: "Voxy: performance and distant terrain"

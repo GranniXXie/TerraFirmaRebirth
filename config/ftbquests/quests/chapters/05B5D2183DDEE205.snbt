@@ -33,14 +33,8 @@
 				xp: 15
 			}]
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:metal/ingot/copper"
-				}
 				id: "1B48E861C345E1D5"
-				icon: { id: "minecraft:copper_ingot" }
+				icon: { id: "tfc:metal/ingot/copper" }
 				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:ingots/copper) item_tag(c:sheets/copper) item_tag(c:double_ingots/copper) item_tag(tfc:tools/copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -228,14 +222,8 @@
 			]
 			shape: "octagon"
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:metal/ingot/bronze"
-				}
 				id: "3F6B7D443F20C468"
-				icon: { id: "tfc:metal/ingot/bismuth_bronze" }
+				icon: { id: "tfc:metal/ingot/bronze" }
 				item: { components: { "ftbfiltersystem:filter": "or(or(item_tag(c:ingots/bismuth_bronze) item_tag(c:sheets/bismuth_bronze) item_tag(c:double_ingots/bismuth_bronze) item_tag(tfc:tools/bismuth_bronze)) or(item_tag(c:ingots/bronze) item_tag(c:sheets/bronze) item_tag(c:double_ingots/bronze) item_tag(tfc:tools/bronze)) or(item_tag(c:ingots/black_bronze) item_tag(c:sheets/black_bronze) item_tag(c:double_ingots/black_bronze) item_tag(tfc:tools/black_bronze)))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -452,66 +440,36 @@
 			}]
 			tasks: [
 				{
-					icon: {
-						components: {
-							"tfc:heat": { }
-						}
-						id: "tfc:ore/rich_sphalerite"
-					}
 					id: "2A20B0D39AAA8952"
-					icon: { id: "tfc:ore/small_sphalerite" }
+					icon: { id: "tfc:ore/rich_sphalerite" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_sphalerite) item(tfc:ore/poor_sphalerite) item(tfc:ore/normal_sphalerite) item(tfc:ore/rich_sphalerite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
 				}
 				{
-					icon: {
-						components: {
-							"tfc:heat": { }
-						}
-						id: "tfc:ore/rich_bismuthinite"
-					}
 					id: "11D57E478B305644"
-					icon: { id: "tfc:ore/small_bismuthinite" }
+					icon: { id: "tfc:ore/rich_bismuthinite" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_bismuthinite) item(tfc:ore/poor_bismuthinite) item(tfc:ore/normal_bismuthinite) item(tfc:ore/rich_bismuthinite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
 				}
 				{
-					icon: {
-						components: {
-							"tfc:heat": { }
-						}
-						id: "tfc:ore/rich_native_silver"
-					}
 					id: "74DC32B510E37B59"
-					icon: { id: "tfc:ore/poor_native_silver" }
+					icon: { id: "tfc:ore/rich_native_silver" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/poor_native_silver) item(tfc:ore/normal_native_silver) item(tfc:ore/rich_native_silver) item(tfc:ore/small_native_silver))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
 				}
 				{
-					icon: {
-						components: {
-							"tfc:heat": { }
-						}
-						id: "tfc:ore/rich_native_gold"
-					}
 					id: "5B84E3ACBC5E51C7"
-					icon: { id: "tfc:ore/poor_native_gold" }
+					icon: { id: "tfc:ore/rich_native_gold" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/poor_native_gold) item(tfc:ore/normal_native_gold) item(tfc:ore/rich_native_gold) item(tfc:ore/small_native_gold))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
 				}
 				{
-					icon: {
-						components: {
-							"tfc:heat": { }
-						}
-						id: "tfc:ore/rich_cassiterite"
-					}
 					id: "79DF713E612E4D6C"
-					icon: { id: "tfc:ore/small_cassiterite" }
+					icon: { id: "tfc:ore/rich_cassiterite" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_cassiterite) item(tfc:ore/poor_cassiterite) item(tfc:ore/normal_cassiterite) item(tfc:ore/rich_cassiterite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"

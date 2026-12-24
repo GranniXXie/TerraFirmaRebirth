@@ -28,14 +28,8 @@
 				xp: 15
 			}]
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "rnr:metal/mattock/copper"
-				}
 				id: "2021310B7FB7BA06"
-				icon: { id: "rnr:metal/mattock/bismuth_bronze" }
+				icon: { id: "rnr:metal/mattock/copper" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:tools_mattocks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

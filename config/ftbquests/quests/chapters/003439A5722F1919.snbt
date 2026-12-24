@@ -67,14 +67,8 @@
 			}]
 			shape: "circle"
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:powder/limonite"
-				}
 				id: "26C8EAF54132A7F4"
-				icon: { id: "tfcorewashing:chromium_powder" }
+				icon: { id: "tfc:powder/limonite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ores/clean_dusts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -92,14 +86,8 @@
 			}]
 			shape: "circle"
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfcorewashing:briquet_limonite"
-				}
 				id: "3F8C79609858F241"
-				icon: { id: "tfcorewashing:briquet_bauxite" }
+				icon: { id: "tfcorewashing:briquet_limonite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:metal/briquet)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -174,14 +162,8 @@
 				xp: 15
 			}]
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfcorewashing:pellet_limonite"
-				}
 				id: "2929DC3F621AD0B3"
-				icon: { id: "tfcorewashing:pellet_bauxite" }
+				icon: { id: "tfcorewashing:pellet_limonite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:metal/pellet)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

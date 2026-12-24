@@ -5059,6 +5059,7 @@
 	quest.6A11B10000000001.title: "Planos aéreos ① Encuadra el vehículo"
 	quest.6A11B10000000001.quest_desc: [
 		"¿Quieres copiar una nave ensamblada? Practica con una estructura física pequeña y sin carga. Usa la cámara de Sable, no el cañón de esquemas de Create."
+		"{image:kubejs:textures/quests/flight/camera.png width:174 height:104 align:center fit:true}"
 		"Prepara un mecanismo de precisión, láminas de latón y una lágrima de ghast. Mantén el botón derecho para encuadrar, selecciona con el izquierdo y guarda. Aléjate o cambia de ángulo si no cabe."
 		"Las misiones no consumen objetos. Lleva las máquinas en el inventario antes de colocarlas. Para errores, consulta la guía → TFCR → Planos aéreos."
 		"{\"text\":\"¿Copias un edificio? Esquemas de Create\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -5066,25 +5067,35 @@
 	quest.6A11B10000000002.title: "Planos aéreos ② Elige un plano"
 	quest.6A11B10000000002.quest_desc: [
 		"Crea el manuscrito con papel y un esquema vacío de Create. Haz clic derecho, elige el plano local que guardaste y confirma con la flecha superior izquierda. Comprueba el nombre."
+		"{image:kubejs:textures/quests/flight/manuscript.png width:174 height:134 align:center fit:true}"
 		"Haz película virgen con papel, láminas de oro y cuarzo rosa pulido. El manuscrito es reutilizable; cada despliegue usa un rollo grabado."
 	]
 	quest.6A11B10000000003.title: "Planos aéreos ③ Presupuesto e impresión"
 	quest.6A11B10000000003.quest_desc: [
 		"Coloca un cofre pegado a una cara de la impresora, por ejemplo detrás o debajo. No en diagonal ni con huecos. Inserta el manuscrito elegido y la película virgen en sus ranuras."
+		"{image:kubejs:textures/quests/flight/supply.png width:129 height:97 align:center fit:true}"
+		"{image:kubejs:textures/quests/flight/slots.png width:174 height:107 align:center fit:true}"
 		"Pulsa Iniciar arriba a la derecha. Espera el presupuesto y llena el cofre según la lista. El portapapeles copia la lista, no sustituye al manuscrito. Si se para, revisa la pausa, la redstone y la salida."
+		"{image:kubejs:textures/quests/flight/start.png width:174 height:108 align:center fit:true}"
 		"La película virgen y la grabada comparten ID. Marca la casilla cuando retires el rollo con los datos del plano."
+		"{image:kubejs:textures/quests/flight/film.png width:112 height:68 align:center fit:true}"
 	]
 	task.6A11B11000000032.title: "He retirado un rollo grabado"
 	quest.6A11B10000000004.title: "Planos aéreos ④ Alinea el proyector"
 	quest.6A11B10000000004.quest_desc: [
 		"Prueba con 3×3: ocho bloques de pantalla alrededor de un único localizador central. Rellena el rectángulo sin huecos, con un bloque de grosor. Orienta la marca hacia el proyector."
+		"{image:kubejs:textures/quests/flight/screen.png width:114 height:114 align:center fit:true}"
 		"Cada receta da ocho bloques, pero el localizador consume uno. Prepara otra tanda. La base es un ingrediente del proyector. Apunta la lente al localizador, a la misma altura."
+		"{image:kubejs:textures/quests/flight/align.png width:185 height:37 align:center fit:true}"
 	]
 	quest.6A11B10000000005.title: "Planos aéreos ⑤ Despeja la zona"
 	quest.6A11B10000000005.quest_desc: [
 		"Carga el rollo grabado en el proyector. Comprueba el nombre y el número de cuerpos y pulsa Proyectar. Durante la comprobación no muevas nada ni cambies el rollo."
+		"{image:kubejs:textures/quests/flight/failed.png width:174 height:77 align:center fit:true}"
 		"¿FAILED por intersección con el terreno? Quita raíles, escalones y otros obstáculos entre pantalla y proyector. Despeja el volumen del vehículo entero, no solo el rayo."
+		"{image:kubejs:textures/quests/flight/cleared.png width:185 height:46 align:center fit:true}"
 		"El vehículo puede aparecer en vertical. Deja altura libre y apártate a un lado antes de reintentar. Revisa las uniones y la orientación antes de marcar la casilla."
+		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
 	]
 	task.6A11B11000000051.title: "He comprobado el despliegue y la orientación"
 	quest.6A11B10000000C01.title: "Voxy: rendimiento y terreno lejano"

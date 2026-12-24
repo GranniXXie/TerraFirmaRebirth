@@ -43,14 +43,8 @@
 			}]
 			size: 1.5d
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:metal/scythe/wrought_iron"
-				}
 				id: "69D8B9DBE3724505"
-				icon: { id: "tfc:metal/scythe/bismuth_bronze" }
+				icon: { id: "tfc:metal/scythe/wrought_iron" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/scythe)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

@@ -290,14 +290,8 @@
 					type: "item"
 				}
 				{
-					icon: {
-						components: {
-							"tfc:heat": { }
-						}
-						id: "tfc:wood/twig/oak"
-					}
 					id: "2BD52BB6D11D27AE"
-					icon: { id: "tfc:wood/twig/acacia" }
+					icon: { id: "tfc:wood/twig/oak" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:twigs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}

@@ -22,14 +22,8 @@
 				xp: 15
 			}]
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:metal/shears/wrought_iron"
-				}
 				id: "19E2E653781E8BEA"
-				icon: { id: "minecraft:shears" }
+				icon: { id: "tfc:metal/shears/wrought_iron" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/shear)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

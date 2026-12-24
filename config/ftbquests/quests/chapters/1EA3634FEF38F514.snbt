@@ -275,12 +275,6 @@
 			}]
 			shape: "rsquare"
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:ceramic/unfired_ingot_mold"
-				}
 				id: "4D43A0432C16E173"
 				icon: { id: "tfc:ceramic/unfired_ingot_mold" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:unfired_molds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -325,12 +319,6 @@
 			shape: "rsquare"
 			tasks: [{
 				count: 20L
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:powder/native_copper"
-				}
 				id: "11E618C89692FAE1"
 				icon: { id: "tfc:powder/native_copper" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:powder/native_copper) item(tfc:ore/small_tetrahedrite) item(tfc:ore/small_native_copper) item(tfc:ore/small_malachite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -476,14 +464,8 @@
 				}
 			]
 			tasks: [{
-				icon: {
-					components: {
-						"tfc:heat": { }
-					}
-					id: "tfc:metal/ingot/copper"
-				}
 				id: "75F90780E2F05ED6"
-				icon: { id: "minecraft:copper_ingot" }
+				icon: { id: "tfc:metal/ingot/copper" }
 				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:ingots/copper) item_tag(c:sheets/copper) item_tag(c:double_ingots/copper) item_tag(tfc:tools/copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

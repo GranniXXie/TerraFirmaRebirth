@@ -4536,6 +4536,7 @@
 	quest.6A11B10000000001.title: "航空蓝图 ① 拍下物理结构"
 	quest.6A11B10000000001.quest_desc: [
 		"要复制一艘已装配的飞船？先拿小型空载结构练手。这里用 Sable 照相机，不是机械动力的蓝图大炮。"
+		"{image:kubejs:textures/quests/flight/camera.png width:174 height:104 align:center fit:true}"
 		"准备精密构件、黄铜板和恶魂之泪。手持照相机长按右键取景，左键选中目标并保存；拍不全就退后换角度。"
 		"本支线不消耗任务物品。放下机器前先拿进背包。报错见群峦手册 → 群峦：重生 → 航空蓝图。"
 		"{\"text\":\"要复制静态建筑？打开机械动力蓝图系统\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -4543,25 +4544,35 @@
 	quest.6A11B10000000002.title: "航空蓝图 ② 选定手稿"
 	quest.6A11B10000000002.quest_desc: [
 		"用纸和机械动力的空白蓝图做蓝图手稿。手持手稿右键打开本地列表，选中刚保存的蓝图，点左上角箭头确认。检查手稿上的名称。"
+		"{image:kubejs:textures/quests/flight/manuscript.png width:174 height:134 align:center fit:true}"
 		"另做一批空胶卷（纸、金板、磨制玫瑰石英）。手稿可反复打印，每次投放用一卷录好的胶卷。"
 	]
 	quest.6A11B10000000003.title: "航空蓝图 ③ 报价与打印"
 	quest.6A11B10000000003.quest_desc: [
 		"放下胶卷打印机，让普通箱子紧贴机器的一面（如背面或底面），不要隔一格或斜放。把选好蓝图的手稿和空胶卷放入对应槽。"
+		"{image:kubejs:textures/quests/flight/supply.png width:129 height:97 align:center fit:true}"
+		"{image:kubejs:textures/quests/flight/slots.png width:174 height:107 align:center fit:true}"
 		"点右上角启动，等报价，按清单把缺料补到箱子里。剪贴板可抄清单，不代替手稿。停住时查暂停、红石信号和输出槽。"
+		"{image:kubejs:textures/quests/flight/start.png width:174 height:108 align:center fit:true}"
 		"空卷和成片是同一种物品。取出带蓝图数据的胶卷后，再手动打勾。"
+		"{image:kubejs:textures/quests/flight/film.png width:112 height:68 align:center fit:true}"
 	]
 	task.6A11B11000000032.title: "已取出带数据的胶卷"
 	quest.6A11B10000000004.title: "航空蓝图 ④ 对准幕布"
 	quest.6A11B10000000004.quest_desc: [
 		"建议先摆 3×3：外圈 8 块幕布，正中恰好 1 个定位块。整个面厚 1 格，填满矩形，不留孔。定位块的标记面朝向放映机。"
+		"{image:kubejs:textures/quests/flight/screen.png width:114 height:114 align:center fit:true}"
 		"每次合成出 8 块幕布，制作定位块又要用掉 1 块。先多备一批。放映机底座是制作放映机的材料。放映机镜头与定位块等高，正对它直射。"
+		"{image:kubejs:textures/quests/flight/align.png width:185 height:37 align:center fit:true}"
 	]
 	quest.6A11B10000000005.title: "航空蓝图 ⑤ 留出净空再投放"
 	quest.6A11B10000000005.quest_desc: [
 		"把成片放入胶卷放映机，核对蓝图名和物理体数，点投放。检查期间保持机器、幕布和胶卷不动。"
+		"{image:kubejs:textures/quests/flight/failed.png width:174 height:77 align:center fit:true}"
 		"FAILED：计划投放的物理体与世界地形相交？移走幕布与放映机之间的铁轨、台阶等障碍，按整架载具的体积清场，不只清一条射线。"
+		"{image:kubejs:textures/quests/flight/cleared.png width:185 height:46 align:center fit:true}"
 		"载具可能竖着出现。上方留足高度，人退到侧面，再试投放。成功后检查连接和姿态再勾选。"
+		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
 	]
 	task.6A11B11000000051.title: "已试投放并检查姿态"
 	quest.6A11B10000000C01.title: "Voxy 性能与远景 · 一键开关"
