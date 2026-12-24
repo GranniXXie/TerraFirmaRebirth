@@ -2478,7 +2478,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：同维越界与跨维回程分查，维护回复不是当前服修复证明。"
     },
     {
       "id": "D02",
@@ -2494,7 +2494,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：先补马、拴绳和装备 ID，区分区块卸载与掉落实体清理。"
     },
     {
       "id": "D03",
@@ -2503,14 +2503,17 @@
       "title": "**四类 Gravel Deposit 缺失风扇洗矿到 Rocky Chunks 的配方。** 涉及铜、锡、银、金。维护者当时预计新版修复，并贴了一张附件。[报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545530844104499240) · [维护者截图](https://discord.com/channels/1331817771008397434/1544267771322564629/1545594709437718610)",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F111"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：与 F111 同查群峦沙砾输入，须区分含矿砂砾、普通砂砾和脏矿溜槽。"
     },
     {
       "id": "D04",
@@ -2526,7 +2529,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：按铝液 ID 分查热数据和接收器。"
     },
     {
       "id": "D05",
@@ -2535,14 +2538,18 @@
       "title": "**锻铁回熔与安山合金配方。** 玩家说锻铁锭熔成液态锻铁，坩埚安山合金路线期望铸铁，搅拌机路线可用锻铁粒。其提出两种方案，改回熔产物或让液态合金配方接受液态锻铁。同帖还提到黄铜溜槽对黄铜物品识别不一，英文原文指向不明确。",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F032",
+        "F049"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "黄铜识别与 F032 同题，但此前只处理部分板材；回熔与 F049 关联。安山合金选材另查，不把成本提案当修复。"
     },
     {
       "id": "D06",
@@ -2558,7 +2565,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：查锭模部分装填和重熔，不是 F031 热风烧模具。"
     },
     {
       "id": "D07",
@@ -2567,14 +2574,18 @@
       "title": "**洗矿溜槽处理脏矿时掉落物偶尔消失。** 其他玩家解释可能是掉落物超时，并说用漏斗收集后改善。这个解释仍需对照。",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F048",
+        "F097"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：同为溜槽的 F048 是白沙出料；F097 记录的地面清理仅作掉落对照。"
     },
     {
       "id": "D08",
@@ -2590,7 +2601,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：没有 F122 的设备条件或同时段数据，不合并归因。"
     },
     {
       "id": "D09",
@@ -2606,7 +2617,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：Connector 通用提示不足以定责。"
     },
     {
       "id": "D10",
@@ -2622,7 +2633,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：护目镜原料可得性与吹瓶冲突不同。"
     },
     {
       "id": "D11",
@@ -2655,9 +2666,10 @@
         "../../../kubejs/assets/kubejs/lang/zh_cn.json",
         "../../../kubejs/assets/kubejs/lang/en_us.json",
         "../../../kubejs/assets/kubejs/lang/ru_ru.json",
-        "../../../kubejs/assets/kubejs/lang/es_es.json"
+        "../../../kubejs/assets/kubejs/lang/es_es.json",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": "27E7D972AE5F15B2、35EDA0570B25B5B7 改收普通及染色玻璃块；77D3DFE790706C4E、08C79C6017BF4193 保留山羊毛皮路线并兼容羊毛衬衫、羊毛布。四语提示已同步，待黄沙橙玻璃与玻璃板反测、两套衣物路线和新旧队伍领奖验证。"
+      "resolution_or_next_step": "独立任务条件已在 FB-03 处理；F016 关联玻璃生产线，吹瓶撞配方不是任务判定根因。27E7D972AE5F15B2、35EDA0570B25B5B7 改收普通及染色玻璃块；77D3DFE790706C4E、08C79C6017BF4193 保留山羊毛皮路线并兼容羊毛衬衫、羊毛布。四语提示已同步，待黄沙橙玻璃与玻璃板反测、两套衣物路线和新旧队伍领奖验证。"
     },
     {
       "id": "D12",
@@ -2676,7 +2688,7 @@
         "RESULT-FB-03.md",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt#L92"
       ],
-      "resolution_or_next_step": "9 月 24 日 16:07 Feytey 抄录仅有四个图片占位。需找回四张原图及两项任务 ID、工具 ID、获取方式、队伍前置状态；不猜任务或改条件。"
+      "resolution_or_next_step": "独立问题：沿用 FB-03 缺证结论。9 月 24 日 16:07 Feytey 抄录仅有四个图片占位。需找回四张原图及两项任务 ID、工具 ID、获取方式、队伍前置状态；不猜任务或改条件。"
     },
     {
       "id": "D13",
@@ -2692,7 +2704,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：矿脉与探测器文案，不是 F093 的找矿平衡。"
     },
     {
       "id": "D14",
@@ -2708,7 +2720,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：查动力锯产物过滤机制。"
     },
     {
       "id": "D15",
@@ -2724,7 +2736,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：鲜果营养与 F043 的菜谱分别核对。"
     },
     {
       "id": "D16",
@@ -2733,14 +2745,17 @@
       "title": "压缩矿石比原矿慢约两倍升温。独立反馈称陶罐配安山合金时有时放不进足够原料。",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F041"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：与 F041 对照压块产品，不把压制优先级当热容问题；另查陶罐容量。"
     },
     {
       "id": "D17",
@@ -2749,14 +2764,17 @@
       "title": "Bliss 特定场景呈现异常，且夜间很暗。9 月 12 日引用 9 月 11 日旧图，几位玩家在讨论换用 Complementary。",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F099"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立渲染问题与换光影设计建议：关联 F099 同一光影的夜间可见性，未证明是同一特效。"
     },
     {
       "id": "D18",
@@ -2772,7 +2790,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：近景和 LOD 树色、音效反馈分别取证。"
     },
     {
       "id": "D19",
@@ -2781,14 +2799,18 @@
       "title": "玩家建议 Distant Horizons，另有旧讨论认为 Voxy 只有服务端支持，非官方转发版本会偶发远处巨块。维护者提到 Voxy/Roxy 配合与分发限制。[远景建议](https://discord.com/channels/1331817771008397434/1544267771322564629/1545072945288970281) · [维护者回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545251084996444171)",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F052",
+        "F105"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：与 F052、F105 共用 Voxy 环境，加载与导入问题不因远景选型结案。"
     },
     {
       "id": "D20",
@@ -2804,7 +2826,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：与锻铁形态分别核算，按等产量比较。"
     },
     {
       "id": "D21",
@@ -2820,7 +2842,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：仅讨论钢锤向下兼容。"
     },
     {
       "id": "D22",
@@ -2829,14 +2851,17 @@
       "title": "坩埚后期温度与燃料分级。提案最后澄清为保留木炭到彩钢，仅钛等高阶材料考虑焦炭，另建议显示数值温度。其他玩家担心额外资源搜集与多人服务器煤炭枯竭。[提案](https://discord.com/channels/1331817771008397434/1544267771322564629/1546036539379818577) · [反对意见](https://discord.com/channels/1331817771008397434/1544267771322564629/1546121182590271549) · [澄清](https://discord.com/channels/1331817771008397434/1544267771322564629/1546125155758121041)",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F030"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：F030 已补焦炭块入炉，不代表采纳燃料分级。"
     },
     {
       "id": "D23",
@@ -2845,14 +2870,17 @@
       "title": "机械动力风扇给锻造间降温，飞艇停驻或移动时的 TFC 作物降雨、补水，玩家提到温室与园艺玻璃罩作为思路。[风扇提案所在频道](https://discord.com/channels/1331817771008397434/1544267771322564629)",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F057"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：降温与飞艇农田分开；F057 仅作地面湿度对照。"
     },
     {
       "id": "D24",
@@ -2868,7 +2896,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：船速与语音分开评估。"
     },
     {
       "id": "D25",
@@ -2884,7 +2912,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：仓储与自然扩林分开评估。"
     },
     {
       "id": "D26",
@@ -2900,7 +2928,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：地图标区权限与截图频道分列。"
     },
     {
       "id": "D27",
@@ -2909,14 +2937,18 @@
       "title": "质疑 TFC Better Blast Furnace 在 1.21 的必要性。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1546040803988869130)",
       "codex_evidence_status": "",
       "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "related_ids": [
+        "F045",
+        "F064"
+      ],
       "code_status": "not_assessed",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/feedback/1.1.0-feedback.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：F045 保温板、F064 结构成本分别处理过；是否移除高炉附属是另一决定。"
     },
     {
       "id": "D28",
@@ -2932,7 +2964,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "设计建议：奶酪布回收与进食动画分开。"
     },
     {
       "id": "D29",
@@ -2948,7 +2980,7 @@
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "独立问题：启动器重建旧 profile，不等同于存档回退。"
     },
     {
       "id": "F131",
