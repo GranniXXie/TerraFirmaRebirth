@@ -1,0 +1,17 @@
+{
+  "item.heavyanchor.heavy_anchor": "Ancla pesada",
+  "entity.heavyanchor.heavy_anchor": "Ancla pesada",
+  "block.heavyanchor.heavy_anchor": "Ancla pesada",
+  "heavyanchor.goggle.title": "Ancla pesada",
+  "heavyanchor.goggle.heavy": "PESADA - 10 000 kpg",
+  "heavyanchor.goggle.light": "LIGERA - 0,25 kpg",
+  "heavyanchor.goggle.manual": "Control: por frecuencia",
+  "heavyanchor.goggle.auto": "Control: automático",
+  "heavyanchor.goggle.connected": "Cuerda conectada",
+  "heavyanchor.goggle.disconnected": "Sin cuerda conectada",
+  "heavyanchor.menu.title": "Frecuencias del ancla",
+  "heavyanchor.menu.on": "ACTIVAR",
+  "heavyanchor.menu.off": "DESACTIVAR",
+  "heavyanchor.goggle.actual": "Masa en Sable: %s kpg",
+  "heavyanchor.goggle.releasing": "REDUCIENDO PESO - %s s restantes"
+}

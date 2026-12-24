@@ -1,0 +1,7 @@
+{
+  "block.maptablesable.mapblock": "地图桌",
+  "block.maptablesable.markerblock": "标记方块",
+  "item.maptablesable.linkedmapitem": "已绑定的地图",
+  "item.maptablesable.mob_upgrade": "生物显示升级",
+  "item.maptablesable.coord_upgrade": "坐标显示升级"
+}

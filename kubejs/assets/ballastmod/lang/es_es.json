@@ -1,0 +1,14 @@
+{
+  "block.ballastmod.ballast_stones": "Piedras de lastre",
+  "item.ballastmod.ballast_stones": "Piedras de lastre",
+  "tooltip.ballastmod.ballast_stones": "¡Cada capa que añades aumenta la masa!",
+  "tooltip.ballastmod.ballast_stones_info_prompt": "§8Mantén pulsada [§r§7Mayús§r§8] para ver los detalles§r",
+  "tooltip.ballastmod.ballast_stones_layer1": " §81 capa: §r§ePesado§r§8 (2 kpg)§r",
+  "tooltip.ballastmod.ballast_stones_layer2": " §82 capas: §r§ePesado§r§8 (3 kpg)§r",
+  "tooltip.ballastmod.ballast_stones_layer3": " §83 capas: §r§cSuperpesado§r§8 (4 kpg)§r",
+  "tooltip.ballastmod.ballast_stones_layer4": " §84 capas: §r§cSuperpesado§r§8 (5 kpg)§r",
+  "tooltip.ballastmod.ballast_stones_layer5": " §85 capas: §r§4Extremadamente pesado§r§8 (6 kpg)§r",
+  "tooltip.ballastmod.ballast_stones_layer6": " §86 capas: §r§4Extremadamente pesado§r§8 (7 kpg)§r",
+  "tooltip.ballastmod.ballast_stones_layer7": " §87 capas: §r§7Absurdamente pesado§r§8 (8 kpg)§r",
+  "tooltip.ballastmod.ballast_stones_layer8": " §88 capas: §r§7Absurdamente pesado§r§8 (9 kpg)§r"
+}

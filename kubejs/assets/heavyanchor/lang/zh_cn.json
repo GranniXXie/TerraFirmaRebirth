@@ -1,0 +1,17 @@
+{
+  "item.heavyanchor.heavy_anchor": "重型锚",
+  "entity.heavyanchor.heavy_anchor": "重型锚",
+  "block.heavyanchor.heavy_anchor": "重型锚",
+  "heavyanchor.goggle.title": "重型锚",
+  "heavyanchor.goggle.heavy": "重载 - 10,000 kpg",
+  "heavyanchor.goggle.light": "轻载 - 0.25 kpg",
+  "heavyanchor.goggle.manual": "控制方式：频率",
+  "heavyanchor.goggle.auto": "控制方式：自动",
+  "heavyanchor.goggle.connected": "已连接绳索",
+  "heavyanchor.goggle.disconnected": "未连接绳索",
+  "heavyanchor.menu.title": "锚频率设置",
+  "heavyanchor.menu.on": "开启",
+  "heavyanchor.menu.off": "关闭",
+  "heavyanchor.goggle.actual": "Sable 质量：%s kpg",
+  "heavyanchor.goggle.releasing": "正在减重 - 剩余 %s 秒"
+}
