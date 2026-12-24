@@ -1,0 +1,12 @@
+{
+  "airshiptimetable.display_source.airship_departures": "飞艇离站时刻",
+  "airshiptimetable.eta.now": "现在",
+  "airshiptimetable.eta.in": "%s 后",
+  "airshiptimetable.eta.earliest": "最早 %s 后",
+  "airshiptimetable.eta.unknown": "时间未知",
+  "airshiptimetable.command.no_ships": "当前没有自动飞艇按时刻表运行。",
+  "airshiptimetable.command.ships_header": "自动飞艇（%s 艘）：",
+  "airshiptimetable.command.station_header": "即将抵达 %s 的飞艇：",
+  "airshiptimetable.command.no_arrivals": "没有飞艇正飞往名称与“%s”匹配的站点。",
+  "airshiptimetable.command.unsupported": "飞艇时刻表已停用：不支持当前版本的 Automated Logistics。请查看服务器日志。"
+}

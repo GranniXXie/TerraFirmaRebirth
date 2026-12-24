@@ -1,0 +1,12 @@
+{
+  "airshiptimetable.display_source.airship_departures": "Salidas de dirigibles",
+  "airshiptimetable.eta.now": "ahora",
+  "airshiptimetable.eta.in": "en %s",
+  "airshiptimetable.eta.earliest": "en %s como muy pronto",
+  "airshiptimetable.eta.unknown": "hora desconocida",
+  "airshiptimetable.command.no_ships": "Ahora mismo ningún dirigible automático sigue un horario.",
+  "airshiptimetable.command.ships_header": "Dirigibles automáticos (%s):",
+  "airshiptimetable.command.station_header": "Próximos dirigibles en %s:",
+  "airshiptimetable.command.no_arrivals": "Ningún dirigible se dirige a una estación cuyo nombre coincida con «%s».",
+  "airshiptimetable.command.unsupported": "Los horarios de dirigibles se han desactivado porque esta versión de Automated Logistics no es compatible. Consulta el registro del servidor."
+}

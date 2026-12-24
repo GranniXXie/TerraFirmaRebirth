@@ -1,0 +1,7 @@
+{
+  "block.maptablesable.mapblock": "Mesa de mapas",
+  "block.maptablesable.markerblock": "Bloque marcador",
+  "item.maptablesable.linkedmapitem": "Mapa vinculado",
+  "item.maptablesable.mob_upgrade": "Mejora para mostrar criaturas",
+  "item.maptablesable.coord_upgrade": "Mejora para mostrar coordenadas"
+}
