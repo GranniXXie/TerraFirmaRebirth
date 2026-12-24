@@ -114,9 +114,10 @@
         "context/feedback/1.1.0-integration.md",
         "context/feedback/patches/carryon.patch",
         "../../../config/carryon-common.toml",
-        "RESULT-FB-01.md#f003"
+        "RESULT-FB-01.md#f003",
+        "RESULT-ENV-AUDIT.md#f003"
       ],
-      "resolution_or_next_step": "快照已将 TFC／AFC／Beneath 织布机与动力织布机列入禁搬配置；单人和隔离服固定纱线投入，核对禁搬、原地织造进度、成品及重登总数。"
+      "resolution_or_next_step": "Carry On 2.2.8：313 条拒绝表含 TFC／AFC／Beneath 织布机及动力织布机；仍按对照组核对禁搬、原位进度和重登总数。"
     },
     {
       "id": "F004",
@@ -139,9 +140,10 @@
         "context/feedback/1.1.0-integration.md",
         "context/feedback/patches/carryon.patch",
         "../../../config/carryon-common.toml",
-        "RESULT-FB-01.md#f004"
+        "RESULT-FB-01.md#f004",
+        "RESULT-ENV-AUDIT.md#f004"
       ],
-      "resolution_or_next_step": "313 条与补丁一致，含正确的森罗命名空间、AFC 主副件和蓝图设备；需取实际方块 ID，逐面测禁搬、交互与重登，普通箱桶作对照。"
+      "resolution_or_next_step": "2.2.8 拒绝表保留 Create、森罗正确命名空间及 AFC 主副部件；另查方块标签加载，逐面试搬并回归普通箱桶。"
     },
     {
       "id": "F130",
@@ -166,9 +168,10 @@
         "context/feedback/1.1.0-integration.md",
         "context/feedback/patches/carryon.patch",
         "../../../config/carryon-common.toml",
-        "RESULT-FB-01.md#f130"
+        "RESULT-FB-01.md#f130",
+        "RESULT-ENV-AUDIT.md#f130"
       ],
-      "resolution_or_next_step": "快照已覆盖森罗酒馆和 AFC 酒桶主副件但报障桶 ID 未明；先单人分空／满／酿造中测禁搬和重登液量，再测隔离服，与扳手和合成分测。"
+      "resolution_or_next_step": "森罗酒馆及 AFC、TFC、Beneath 桶体在禁搬范围，报障桶实际 ID 仍待采集；空、满、酿造中逐面测试并重登，与合成和扳手分开。"
     },
     {
       "id": "F005",
@@ -184,15 +187,17 @@
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
-        "de8d177f58ea8d41515f0474bdaf4f6ea5d9013d"
+        "de8d177f58ea8d41515f0474bdaf4f6ea5d9013d",
+        "e0d12b8ebac28be4835b0d9161fed2f4d542c11b"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
         "../../../kubejs/data/oei/replacements/tfc_unification.json",
-        "RESULT-FB-01.md#f005"
+        "RESULT-FB-01.md#f005",
+        "RESULT-ENV-AUDIT.md#f005"
       ],
-      "resolution_or_next_step": "制酸仅收标准 1000 mB 水木桶并沿用 IE 无余物包装；逐步清点制酸与低／中／高压蓄电池的桶数、实际返桶 ID、再次取水和重登结果。"
+      "resolution_or_next_step": "IE 12.4.2-194 隔离解码制酸无余桶、三档蓄电池酸桶位可匹配；以 _manual_only 排除 Create 物品级额外返桶。整包核 OEI 后的空木桶 ID、复用、快捷合成和自动路径。"
     },
     {
       "id": "F006",
@@ -208,14 +213,17 @@
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
-        "2a42f3e5c67aa17dc45c66506e87588eeb3cae22"
+        "2a42f3e5c67aa17dc45c66506e87588eeb3cae22",
+        "e0d12b8ebac28be4835b0d9161fed2f4d542c11b"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../kubejs/data/kaleidoscopetfctavern/recipe/crafting/kaleidoscope_tavernbarrel.json",
-        "RESULT-FB-01.md#f006"
+        "RESULT-FB-01.md#f006",
+        "RESULT-ENV-AUDIT.md#f006",
+        "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js"
       ],
-      "resolution_or_next_step": "仅森罗酒桶配方消耗四只默认组件的 #tfc:barrels，不改全局余物；测试同材／混材空桶普通及快捷合成、含物／装液桶拒收和重登清点。"
+      "resolution_or_next_step": "build.381 隔离解码：20 木种新桶及混材匹配，移植版返 4、新配方返 0。保留同 ID 数据覆盖，事件只将最终 ID 加 _manual_only。查整包唯一 ID、工作台净耗四桶、机械合成器拒绝及重登。"
     },
     {
       "id": "F007",
@@ -409,9 +417,10 @@
         "../../../kubejs/data/kaleidoscopetfctavern/recipe/glassworking/kaleidoscope_tavernempty_bottle_2.json",
         "../../../kubejs/data/kaleidoscopetfctavern/recipe/glassworking/kaleidoscope_tavernempty_bottle_3.json",
         "../../../kubejs/data/kaleidoscopetfctavern/recipe/glassworking/kaleidoscope_tavernempty_bottle_4.json",
-        "RESULT-FB-02.md#f016"
+        "RESULT-FB-02.md#f016",
+        "RESULT-ENV-AUDIT.md#f016"
       ],
-      "resolution_or_next_step": "四条空瓶同 ID 覆盖为吹、夹、吹、锯，样本静态冲突消除；四种玻璃原料分测新旧工序、酒瓶和 6 只酒杯，D11 任务条件另案。"
+      "resolution_or_next_step": "TFC 4.2.16／FirmaLife 3.0.16 等样本 73 条吹制展开 159 组输入，重复由 4 变 0，无前缀冲突。整包复核四组新旧步骤与酒杯数量。"
     },
     {
       "id": "F017",
@@ -433,9 +442,10 @@
         "../../../kubejs/server_scripts/recipes/create/create.js",
         "../../../kubejs/server_scripts/recipes/create/remove.js",
         "../../../kubejs/server_scripts/tags/item.js",
-        "RESULT-FB-02.md#f017"
+        "RESULT-FB-02.md#f017",
+        "RESULT-ENV-AUDIT.md#f017"
       ],
-      "resolution_or_next_step": "纸浆分步注液限 #tfc:any_fresh_water，仍 200 mB。记录静水、河水与泵内实际 ID，测连续两轮及盐水、温泉、欠量拒收。"
+      "resolution_or_next_step": "核实 Create 6.0.10、KubeJS Create build.18 识别带 type 的 200 mB #tfc:any_fresh_water；实测泵内 ID、199／200 mB、连续组装及盐水／温泉拒收。"
     },
     {
       "id": "F018",
@@ -484,9 +494,10 @@
         "../../../kubejs/server_scripts/tags/fluid.js",
         "../../../kubejs/server_scripts/recipes/tavern_berry.js",
         "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
-        "RESULT-FB-02.md#f019"
+        "RESULT-FB-02.md#f019",
+        "RESULT-ENV-AUDIT.md#f019"
       ],
-      "resolution_or_next_step": "甜浆果汁加入 TFC 木桶与大桶白名单，显式注液仅收默认空桶。与葡萄汁对照满 1000 mB 取液、管道、注液器及 4000 mB 森罗酒桶，逐段记首个失败点。"
+      "resolution_or_next_step": "核实 11 种浆果、两条独立配方和两项 TFC 容器白名单；满 1000 mB 取液，对照管道、注液器与 TFC 大桶；森罗桶先加满 4000 mB 再加浆果，空瓶用于取酒。"
     },
     {
       "id": "F020",
@@ -509,9 +520,10 @@
         "../../../kubejs/server_scripts/recipes/tfc/tfc.js",
         "../../../kubejs/data/immersiveengineering/tfc/item_heat/dust_hop_graphite.json",
         "../../../config/ftbquests/quests/chapters/4EBBE730662AEE77.snbt",
-        "RESULT-FB-02.md#f020"
+        "RESULT-FB-02.md#f020",
+        "RESULT-ENV-AUDIT.md#f020"
       ],
-      "resolution_or_next_step": "仅 HOP 粉补 0.7 热容，保留 1540°C。比较新旧物品热组件、风箱木炭炉入槽和出锭；另验 697A86EBB3FDC50C 的粉制电极。"
+      "resolution_or_next_step": "4.2.16 的 tfc/item_heat 数据与 HOP 粉 ID、0.7 热容匹配。核新旧堆叠、风箱木炭炉及 1540°C 出锭，另验原粉制电极。"
     },
     {
       "id": "F021",
@@ -534,9 +546,10 @@
         "../../../kubejs/data/create/tags/recipe_serializer/automation_ignore.json",
         "../../../kubejs/server_scripts/recipes/tfc/stone_processing.js",
         "../../../config/create-server.toml",
-        "RESULT-FB-02.md#f021"
+        "RESULT-FB-02.md#f021",
+        "RESULT-ENV-AUDIT.md#f021"
       ],
-      "resolution_or_next_step": "用 Create 序列化器排除标签阻止高级无序合成在空余物上下文吞工具；影响机械合成器及动态结果。保留机械手正常磨损。分测新铜／铁凿与刀、末耐久及旧自动线。"
+      "resolution_or_next_step": "6.0.10 盆余物上下文及机械合成物品级余物均不等价于手工。保留序列化器保护，非工具高级无序配方也受影响；按 ID 对照旧自动线、手工、机械手耐久与序列组装。"
     },
     {
       "id": "F022",
@@ -753,9 +766,10 @@
         "context/feedback/patches/materials.patch",
         "../../../kubejs/server_scripts/recipes/create/create.js",
         "../../../kubejs/server_scripts/recipes/kubejs.js",
-        "RESULT-FB-01.md#f032"
+        "RESULT-FB-01.md#f032",
+        "RESULT-ENV-AUDIT.md#f032"
       ],
-      "resolution_or_next_step": "仅试行四处 Create／IE 铁铜工业板入口，测两种来源、薄板和错材拒收、产量、填充与自动化；原反馈的黄铜锭、粒及触媒互认仍待独立核对。"
+      "resolution_or_next_step": "核实 Create 6.0.10／IE 12.4.2-194 板材 ID，只有两个滑轮及箱、桶四处引用。实测混用、拒收群峦薄板、产量和填充；黄铜互认仍另案。"
     },
     {
       "id": "F033",
@@ -985,9 +999,10 @@
         "../../../kubejs/server_scripts/recipes/tfc/tfc.js",
         "../../../kubejs/server_scripts/recipes/tfc/remove.js",
         "../../../kubejs/data/tfcbetterbf/tfc/item_heat/insulation.json",
-        "RESULT-FB-02.md#f045"
+        "RESULT-FB-02.md#f045",
+        "RESULT-ENV-AUDIT.md#f045"
       ],
-      "resolution_or_next_step": "保温板按 600 单位锻铁件补热容 17.142857，不降 1535°C。分设备验入槽、实温、600 mB 铸铁回收及冷板用于耐火砖。"
+      "resolution_or_next_step": "TFCR 2.0.0 保温板 ID 和 TFC 4.2.16 热容 17.142857 核实；核加载去重、设备实温、1535°C 回收 600 mB 铸铁和冷板用途。"
     },
     {
       "id": "F046",
@@ -1225,9 +1240,10 @@
         "context/feedback/1.1.0-feedback.md",
         "../../../kubejs/server_scripts/tags/fluid.js",
         "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
-        "RESULT-FB-02.md#f059"
+        "RESULT-FB-02.md#f059",
+        "RESULT-ENV-AUDIT.md#f059"
       ],
-      "resolution_or_next_step": "保护显式油类注液不覆盖满桶。核变压器等三配方实际 ID、1000 mB 变压器油木桶组件、余桶与钢桶，显示矛盾未验。"
+      "resolution_or_next_step": "核实四条显式注液严格默认空桶，油类结果带 tfc:fluid；分测空、半满、满桶、钢桶和三条油料合成余桶，未验查看器显示。"
     },
     {
       "id": "F060",
@@ -1284,9 +1300,10 @@
         "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
         "../../../kubejs/server_scripts/tags/fluid.js",
         "../../../config/tfc-server.toml",
-        "RESULT-FB-02.md#f062"
+        "RESULT-FB-02.md#f062",
+        "RESULT-ENV-AUDIT.md#f062"
       ],
-      "resolution_or_next_step": "仅保护显式空木桶注液，未开放铁桶。分手持和注液器测三种桶、静水、流动河水与海水，回归原内容保留及制酸。"
+      "resolution_or_next_step": "核实手取与显式注液谓词不同，木桶水配方不是纸浆淡水标签。实测静水／河水／海水组件、原液保留及制酸，未开放铁桶。"
     },
     {
       "id": "F063",
@@ -1524,9 +1541,10 @@
         "context/feedback/1.1.0-integration.md",
         "context/feedback/patches/atmosphere.patch",
         "../../../kubejs/data/sable/dimension_physics/overworld.json",
-        "RESULT-FB-01.md#f123"
+        "RESULT-FB-01.md#f123",
+        "RESULT-ENV-AUDIT.md#f123"
       ],
-      "resolution_or_next_step": "仅提交 Y=1800 气压归零试值；同载重对照气球、多旋翼、货运飞艇、自动航线的爬升／惯性与回落，确认正常火箭仍能跨 Y=20000 换维。"
+      "resolution_or_next_step": "Sable 2.0.7 整条按优先级选用，2000 高于宇航学 1100；Y=1800 起气压为零。需同载荷对照爬升、惯性、回落与正常火箭跨维。"
     },
     {
       "id": "F068",
