@@ -1,0 +1,598 @@
+{
+  "source": {
+    "correct_public_url": "https://spark.lucko.me/Z5kGP8SMpI",
+    "user_typed_url_note": "Player/user message typed trailing lowercase 'l' (Z5kGP8SMpl), which returns 404 Invalid path. Correct ID ends with uppercase I: Z5kGP8SMpI.",
+    "profile_type": "client sampler (sparkc)",
+    "thread_sampled": "Render thread",
+    "duration_ms": 196604,
+    "window_times_ms": [
+      59976,
+      60000,
+      60000,
+      16628
+    ],
+    "interval_micros": 4000,
+    "number_of_ticks": 3932,
+    "minecraft_version": "1.21.1",
+    "platform": "NeoForge",
+    "mod_versions_in_sample": {
+      "aeronautics": "1.3.1",
+      "asyncparticles": "21.1.4.2",
+      "cold_sweat": "2.4.2",
+      "create": "6.0.10",
+      "createbetterfps": "1.1.4",
+      "flywheel": "1.0.6",
+      "functionalstorage": "1.21.1-1.5.4",
+      "gnetum": "3.3.6",
+      "immediatelyfast": "1.6.13+1.21.1",
+      "iris": "1.8.14-beta.1+mc1.21.1",
+      "kubejs": "2101.7.2-build.368",
+      "lambdynlights": "4.8.11+1.21.1",
+      "lambdynlights_runtime": "4.8.11+1.21.1",
+      "liubai": "1.0.1-1.21.1",
+      "modernui": "3.13.0.1",
+      "neoforge": "21.1.248",
+      "rocketnautics": "26.08.307",
+      "sable": "2.0.5",
+      "simulated": "1.3.1",
+      "simulatedcoasters": "0.1.5",
+      "sodium": "0.8.13-beta.1+mc1.21.1",
+      "sodium_extra": "0.9.3+mc1.21.1",
+      "tfc": "4.2.9",
+      "tfc_coldsweat": "2.1.2",
+      "tfc_eratosthenes": "4.0.0",
+      "tfc_real_world": "4.0.6",
+      "veil": "4.3.2",
+      "voxy": "0.2.15-beta"
+    }
+  },
+  "interpretation_method": {
+    "tree_verified": "Strict tree of 30131 nodes, single root index 30130, indegree 1 for all others; sum of node own times equals 196604 ms.",
+    "inclusive_rule": "Node times field is INCLUSIVE ms per window. Overloaded/same-name recursive calls (e.g. SodiumWorldRenderer.renderBlockEntities and BaseDrawerRenderer.render) cause naive node-sum double counting. All inclusive_ms here use FIRST-MATCH along each call path (skip if same method already active in ancestors).",
+    "self_rule": "self_ms[i] = sum(node.times) - sum(inclusive of direct children). self values are exact sums over all occurrences.",
+    "warning": "Inclusive percentages across DIFFERENT rows overlap (e.g. renderBlockEntities contains BaseDrawerRenderer.render which contains ItemRenderer). Do NOT sum inclusive rows together. Use self_ms or mutually exclusive top branches."
+  },
+  "non_overlapping_inclusive_metrics": {
+    "GameRenderer.render": {
+      "method": "net.minecraft.client.renderer.GameRenderer.render",
+      "inclusive_ms": 156388,
+      "pct_of_render_thread": 79.54,
+      "call_contexts": 1
+    },
+    "GameRenderer.renderLevel": {
+      "method": "net.minecraft.client.renderer.GameRenderer.renderLevel",
+      "inclusive_ms": 135260,
+      "pct_of_render_thread": 68.8,
+      "call_contexts": 1
+    },
+    "LevelRenderer.renderLevel": {
+      "method": "net.minecraft.client.renderer.LevelRenderer.renderLevel",
+      "inclusive_ms": 125116,
+      "pct_of_render_thread": 63.64,
+      "call_contexts": 1
+    },
+    "SodiumWorldRenderer.renderBlockEntities": {
+      "method": "net.caffeinemc.mods.sodium.client.render.SodiumWorldRenderer.renderBlockEntities",
+      "inclusive_ms": 53760,
+      "pct_of_render_thread": 27.34,
+      "call_contexts": 1
+    },
+    "SodiumWorldRenderer.renderGlobalBlockEntities": {
+      "method": "net.caffeinemc.mods.sodium.client.render.SodiumWorldRenderer.renderGlobalBlockEntities",
+      "inclusive_ms": 11916,
+      "pct_of_render_thread": 6.06,
+      "call_contexts": 1
+    },
+    "BlockEntityRenderDispatcher.render": {
+      "method": "net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher.render",
+      "inclusive_ms": 52628,
+      "pct_of_render_thread": 26.77,
+      "call_contexts": 3
+    },
+    "BaseDrawerRenderer.render": {
+      "method": "com.buuz135.functionalstorage.client.BaseDrawerRenderer.render",
+      "inclusive_ms": 22548,
+      "pct_of_render_thread": 11.47,
+      "call_contexts": 1
+    },
+    "DrawerRenderer.renderItems": {
+      "method": "com.buuz135.functionalstorage.client.DrawerRenderer.renderItems",
+      "inclusive_ms": 18864,
+      "pct_of_render_thread": 9.59,
+      "call_contexts": 1
+    },
+    "DrawerRenderer.renderUpgrades": {
+      "method": "com.buuz135.functionalstorage.client.DrawerRenderer.renderUpgrades",
+      "inclusive_ms": 2736,
+      "pct_of_render_thread": 1.39,
+      "call_contexts": 2
+    },
+    "ItemRenderer.renderStatic": {
+      "method": "net.minecraft.client.renderer.entity.ItemRenderer.renderStatic",
+      "inclusive_ms": 20148,
+      "pct_of_render_thread": 10.25,
+      "call_contexts": 12
+    },
+    "ItemRenderer.render": {
+      "method": "net.minecraft.client.renderer.entity.ItemRenderer.render",
+      "inclusive_ms": 23872,
+      "pct_of_render_thread": 12.14,
+      "call_contexts": 26
+    },
+    "ItemRenderer.renderBakedItemQuads": {
+      "method": "net.minecraft.client.renderer.entity.ItemRenderer.renderBakedItemQuads",
+      "inclusive_ms": 17636,
+      "pct_of_render_thread": 8.97,
+      "call_contexts": 28
+    },
+    "BakedModelEncoder.writeQuadVertices": {
+      "method": "net.caffeinemc.mods.sodium.client.render.immediate.model.BakedModelEncoder.writeQuadVertices",
+      "inclusive_ms": 12924,
+      "pct_of_render_thread": 6.57,
+      "call_contexts": 43
+    },
+    "ItemColors.getColor": {
+      "method": "net.minecraft.client.color.item.ItemColors.getColor",
+      "inclusive_ms": 4980,
+      "pct_of_render_thread": 2.53,
+      "call_contexts": 24
+    },
+    "SafeBlockEntityRenderer.render (Create family wrapper)": {
+      "method": "com.simibubi.create.foundation.blockEntity.renderer.SafeBlockEntityRenderer.render",
+      "inclusive_ms": 11544,
+      "pct_of_render_thread": 5.87,
+      "call_contexts": 3
+    },
+    "BeltRenderer.renderSafe": {
+      "method": "com.simibubi.create.content.kinetics.belt.BeltRenderer.renderSafe",
+      "inclusive_ms": 4420,
+      "pct_of_render_thread": 2.25,
+      "call_contexts": 1
+    },
+    "HologramTableRenderer.renderSafe": {
+      "method": "dev.devce.rocketnautics.client.render.HologramTableRenderer.renderSafe",
+      "inclusive_ms": 3020,
+      "pct_of_render_thread": 1.54,
+      "call_contexts": 1
+    },
+    "LevelRenderer.getLightColor (BE lighting)": {
+      "method": "net.minecraft.client.renderer.LevelRenderer.getLightColor",
+      "inclusive_ms": 6124,
+      "pct_of_render_thread": 3.11,
+      "call_contexts": 17
+    },
+    "Sable getLightColor redirect in BED": {
+      "method": "net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher.redirect$hpd000$sable$getLightColor",
+      "inclusive_ms": 4520,
+      "pct_of_render_thread": 2.3,
+      "call_contexts": 3
+    },
+    "liubai ClientHooks.shouldSkipBlockEntity": {
+      "method": "com.yelle233.liubai.client.ClientHooks.shouldSkipBlockEntity",
+      "inclusive_ms": 2552,
+      "pct_of_render_thread": 1.3,
+      "call_contexts": 2
+    },
+    "liubai ClientHooks.shouldSkipEntity": {
+      "method": "com.yelle233.liubai.client.ClientHooks.shouldSkipEntity",
+      "inclusive_ms": 2792,
+      "pct_of_render_thread": 1.42,
+      "call_contexts": 1
+    },
+    "liubai subtree in renderBlockEntities (cullAfterVanillaChecks)": {
+      "method": "net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher.handler$hed000$liubai$cullAfterVanillaChecks",
+      "inclusive_ms": 3852,
+      "pct_of_render_thread": 1.96,
+      "call_contexts": 3
+    },
+    "Flywheel hook beforeBlockEntities in LevelRenderer": {
+      "method": "net.minecraft.client.renderer.LevelRenderer.handler$hbo000$flywheel$beforeBlockEntities",
+      "inclusive_ms": 11616,
+      "pct_of_render_thread": 5.91,
+      "call_contexts": 1
+    },
+    "Terrain renderSectionLayer": {
+      "method": "net.minecraft.client.renderer.LevelRenderer.renderSectionLayer",
+      "inclusive_ms": 23148,
+      "pct_of_render_thread": 11.77,
+      "call_contexts": 2
+    },
+    "LevelRenderer.dispatchRenderStage": {
+      "method": "net.neoforged.neoforge.client.ClientHooks.dispatchRenderStage",
+      "inclusive_ms": 22764,
+      "pct_of_render_thread": 11.58,
+      "call_contexts": 3
+    },
+    "Gui.render (HUD)": {
+      "method": "net.minecraft.client.gui.Gui.render",
+      "inclusive_ms": 13044,
+      "pct_of_render_thread": 6.63,
+      "call_contexts": 1
+    },
+    "TFC IngameOverlays.renderThirst": {
+      "method": "net.dries007.tfc.client.IngameOverlays.renderThirst",
+      "inclusive_ms": 4452,
+      "pct_of_render_thread": 2.26,
+      "call_contexts": 2
+    },
+    "ColdSweat WorldHelper.getTemperatureAt": {
+      "method": "com.momosoftworks.coldsweat.util.world.WorldHelper.getTemperatureAt",
+      "inclusive_ms": 4396,
+      "pct_of_render_thread": 2.24,
+      "call_contexts": 2
+    },
+    "ColdSweat WorldHelper.getInsulationAt": {
+      "method": "com.momosoftworks.coldsweat.util.world.WorldHelper.getInsulationAt",
+      "inclusive_ms": 3060,
+      "pct_of_render_thread": 1.56,
+      "call_contexts": 2
+    },
+    "Minecraft.tick (client logic tick)": {
+      "method": "net.minecraft.client.Minecraft.tick",
+      "inclusive_ms": 15664,
+      "pct_of_render_thread": 7.97,
+      "call_contexts": 1
+    },
+    "Level.tickBlockEntities (client BE tick)": {
+      "method": "net.minecraft.world.level.Level.tickBlockEntities",
+      "inclusive_ms": 8924,
+      "pct_of_render_thread": 4.54,
+      "call_contexts": 1
+    },
+    "Window.updateDisplay (swap + pollEvents)": {
+      "method": "com.mojang.blaze3d.platform.Window.updateDisplay",
+      "inclusive_ms": 15448,
+      "pct_of_render_thread": 7.86,
+      "call_contexts": 1
+    },
+    "RenderSystem.flipFrame (glfwSwapBuffers)": {
+      "method": "com.mojang.blaze3d.systems.RenderSystem.flipFrame",
+      "inclusive_ms": 15432,
+      "pct_of_render_thread": 7.85,
+      "call_contexts": 1
+    },
+    "RenderTarget.blitToScreen": {
+      "method": "com.mojang.blaze3d.pipeline.RenderTarget.blitToScreen",
+      "inclusive_ms": 1948,
+      "pct_of_render_thread": 0.99,
+      "call_contexts": 4
+    }
+  },
+  "top_self_methods": [
+    {
+      "method": "org.lwjgl.system.JNI.invokePV",
+      "self_ms": 10460,
+      "pct_of_render_thread": 5.32
+    },
+    {
+      "method": "net.minecraft.world.level.chunk.PalettedContainer.get",
+      "self_ms": 7308,
+      "pct_of_render_thread": 3.72
+    },
+    {
+      "method": "org.lwjgl.opengl.GL30C.glBindFramebuffer",
+      "self_ms": 7100,
+      "pct_of_render_thread": 3.61
+    },
+    {
+      "method": "net.caffeinemc.mods.sodium.api.math.MatrixHelper.transformNormal",
+      "self_ms": 6592,
+      "pct_of_render_thread": 3.35
+    },
+    {
+      "method": "net.caffeinemc.mods.sodium.client.render.immediate.model.BakedModelEncoder.writeQuadVertices",
+      "self_ms": 6272,
+      "pct_of_render_thread": 3.19
+    },
+    {
+      "method": "org.lwjgl.opengl.GL11C.nglDrawElements",
+      "self_ms": 5776,
+      "pct_of_render_thread": 2.94
+    },
+    {
+      "method": "org.lwjgl.opengl.GL20C.glUseProgram",
+      "self_ms": 4288,
+      "pct_of_render_thread": 2.18
+    },
+    {
+      "method": "org.lwjgl.opengl.GL32C.glFenceSync",
+      "self_ms": 4248,
+      "pct_of_render_thread": 2.16
+    },
+    {
+      "method": "org.lwjgl.opengl.GL15C.nglBufferSubData",
+      "self_ms": 3704,
+      "pct_of_render_thread": 1.88
+    },
+    {
+      "method": "org.lwjgl.opengl.GL11C.glClear",
+      "self_ms": 3020,
+      "pct_of_render_thread": 1.54
+    },
+    {
+      "method": "org.lwjgl.system.JNI.invokeV",
+      "self_ms": 3012,
+      "pct_of_render_thread": 1.53
+    },
+    {
+      "method": "java.util.IdentityHashMap.containsKey",
+      "self_ms": 2360,
+      "pct_of_render_thread": 1.2
+    },
+    {
+      "method": "it.unimi.dsi.fastutil.objects.Reference2ObjectArrayMap.get",
+      "self_ms": 2304,
+      "pct_of_render_thread": 1.17
+    },
+    {
+      "method": "net.minecraft.world.level.chunk.LevelChunk$BoundTickingBlockEntity.getPos",
+      "self_ms": 2260,
+      "pct_of_render_thread": 1.15
+    },
+    {
+      "method": "org.lwjgl.opengl.GL11C.glDrawArrays",
+      "self_ms": 1968,
+      "pct_of_render_thread": 1.0
+    },
+    {
+      "method": "org.lwjgl.opengl.GL43C.glDispatchCompute",
+      "self_ms": 1944,
+      "pct_of_render_thread": 0.99
+    },
+    {
+      "method": "org.lwjgl.opengl.GL30C.glBlitFramebuffer",
+      "self_ms": 1884,
+      "pct_of_render_thread": 0.96
+    },
+    {
+      "method": "org.lwjgl.opengl.GL43C.nglMultiDrawElementsIndirect",
+      "self_ms": 1816,
+      "pct_of_render_thread": 0.92
+    },
+    {
+      "method": "java.util.HashMap.getNode",
+      "self_ms": 1676,
+      "pct_of_render_thread": 0.85
+    },
+    {
+      "method": "org.joml.Matrix4f.rotate",
+      "self_ms": 1620,
+      "pct_of_render_thread": 0.82
+    },
+    {
+      "method": "com.sun.jna.Native.invokeLong",
+      "self_ms": 1604,
+      "pct_of_render_thread": 0.82
+    },
+    {
+      "method": "dev.devce.rocketnautics.client.SkyHandler.renderSpaceStars",
+      "self_ms": 1532,
+      "pct_of_render_thread": 0.78
+    },
+    {
+      "method": "net.minecraft.world.level.chunk.LevelChunk.getBlockEntity",
+      "self_ms": 1444,
+      "pct_of_render_thread": 0.73
+    },
+    {
+      "method": "org.lwjgl.opengl.GL45C.glTextureParameteri",
+      "self_ms": 1360,
+      "pct_of_render_thread": 0.69
+    },
+    {
+      "method": "net.caffeinemc.mods.sodium.client.render.SodiumWorldRenderer.renderBlockEntity",
+      "self_ms": 1312,
+      "pct_of_render_thread": 0.67
+    },
+    {
+      "method": "com.simibubi.create.foundation.blockEntity.SmartBlockEntity$$Lambda/0x0000000805988cc0.accept",
+      "self_ms": 1264,
+      "pct_of_render_thread": 0.64
+    },
+    {
+      "method": "com.yelle233.liubai.client.RenderPolicyManager.decide",
+      "self_ms": 1264,
+      "pct_of_render_thread": 0.64
+    },
+    {
+      "method": "net.neoforged.bus.EventBus.post",
+      "self_ms": 1188,
+      "pct_of_render_thread": 0.6
+    },
+    {
+      "method": "org.lwjgl.opengl.GL45C.nglClearNamedFramebufferfv",
+      "self_ms": 1180,
+      "pct_of_render_thread": 0.6
+    },
+    {
+      "method": "net.minecraft.client.renderer.LevelRenderer.getLightColor",
+      "self_ms": 1168,
+      "pct_of_render_thread": 0.59
+    },
+    {
+      "method": "java.util.HashMap.hash",
+      "self_ms": 1148,
+      "pct_of_render_thread": 0.58
+    },
+    {
+      "method": "net.dries007.tfc.world.chunkdata.ChunkData.get",
+      "self_ms": 1108,
+      "pct_of_render_thread": 0.56
+    },
+    {
+      "method": "java.util.HashMap.putVal",
+      "self_ms": 1096,
+      "pct_of_render_thread": 0.56
+    },
+    {
+      "method": "net.minecraft.world.level.lighting.SkyLightSectionStorage.getLightValue",
+      "self_ms": 1088,
+      "pct_of_render_thread": 0.55
+    },
+    {
+      "method": "org.lwjgl.opengl.GL30C.glBindVertexArray",
+      "self_ms": 1068,
+      "pct_of_render_thread": 0.54
+    },
+    {
+      "method": "org.lwjgl.system.JNI.callPV",
+      "self_ms": 1056,
+      "pct_of_render_thread": 0.54
+    },
+    {
+      "method": "java.util.IdentityHashMap.get",
+      "self_ms": 1044,
+      "pct_of_render_thread": 0.53
+    },
+    {
+      "method": "net.minecraft.client.renderer.entity.ItemRenderer.getModel",
+      "self_ms": 1024,
+      "pct_of_render_thread": 0.52
+    },
+    {
+      "method": "java.util.Objects.equals",
+      "self_ms": 984,
+      "pct_of_render_thread": 0.5
+    },
+    {
+      "method": "it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap.get",
+      "self_ms": 948,
+      "pct_of_render_thread": 0.48
+    }
+  ],
+  "extra_self_methods": {
+    "net.minecraft.world.level.chunk.PalettedContainer.get": {
+      "self_ms": 7308,
+      "pct": 3.72
+    },
+    "java.util.IdentityHashMap.containsKey": {
+      "self_ms": 2360,
+      "pct": 1.2
+    },
+    "net.minecraft.world.level.chunk.LevelChunk$BoundTickingBlockEntity.getPos": {
+      "self_ms": 2260,
+      "pct": 1.15
+    },
+    "net.minecraft.world.level.chunk.LevelChunk.getBlockEntity": {
+      "self_ms": 1444,
+      "pct": 0.73
+    },
+    "org.lwjgl.system.JNI.invokePV": {
+      "self_ms": 10460,
+      "pct": 5.32
+    },
+    "org.lwjgl.opengl.GL30C.glBindFramebuffer": {
+      "self_ms": 7100,
+      "pct": 3.61
+    },
+    "org.lwjgl.opengl.GL20C.glUseProgram": {
+      "self_ms": 4288,
+      "pct": 2.18
+    },
+    "org.lwjgl.opengl.GL32C.glFenceSync": {
+      "self_ms": 4248,
+      "pct": 2.16
+    },
+    "org.lwjgl.opengl.GL11C.nglDrawElements": {
+      "self_ms": 5776,
+      "pct": 2.94
+    },
+    "org.lwjgl.opengl.GL15C.nglBufferSubData": {
+      "self_ms": 3704,
+      "pct": 1.88
+    }
+  },
+  "extra_subtree_and_hook_metrics": {
+    "kubejs_HighlightRenderer_all_classes_total_self_ms": [
+      4,
+      0.0
+    ],
+    "liubai_all_classes_total_self_ms": [
+      3324,
+      1.69
+    ],
+    "coldsweat_getInsulationAt_inclusive_subtree_ms": [
+      3060,
+      1.56
+    ],
+    "tfc_ItemColors_capability_inject_self_ms": [
+      84,
+      0.04
+    ]
+  },
+  "window_tick_statistics": [
+    {
+      "time_window_key": 29968049,
+      "mspt_median": 3.351,
+      "mspt_max": 15.1968,
+      "entities": 81,
+      "tile_entities": -1,
+      "cpu_process": 0.1118153146572468
+    },
+    {
+      "time_window_key": 29968050,
+      "mspt_median": 3.3016,
+      "mspt_max": 16.4106,
+      "entities": 80,
+      "tile_entities": -1,
+      "cpu_process": 0.10463896142046356
+    },
+    {
+      "time_window_key": 29968051,
+      "mspt_median": 3.2128,
+      "mspt_max": 10.6168,
+      "entities": 92,
+      "tile_entities": -1,
+      "cpu_process": 0.10784646213904919
+    },
+    {
+      "time_window_key": 29968052,
+      "mspt_median": 3.2253,
+      "mspt_max": 9.685,
+      "entities": 91,
+      "tile_entities": -1,
+      "cpu_process": 0.10452239677481395
+    }
+  ],
+  "current_1_1_config_values_of_interest": {
+    "functionalstorage-client.toml": {
+      "DRAWER_RENDER_RANGE": 16,
+      "DRAWER_RENDER_THICKNESS": 0.125
+    },
+    "liubai-client.toml": {
+      "enabled": true,
+      "targetFps": 60,
+      "adaptiveMode": true,
+      "blockEntities": true,
+      "occlusion": true,
+      "occlusionMode": "AUTO",
+      "checksPerFrame": 32,
+      "budgetMicros": 900,
+      "minimumProjectedRadius": 1.25,
+      "adaptiveLimiter": true,
+      "disabledNamespaces": [
+        "create",
+        "flywheel"
+      ]
+    },
+    "flywheel-client.toml": {
+      "backend": "DEFAULT",
+      "limitUpdates": true,
+      "lightSmoothness": "SMOOTH"
+    },
+    "create-client.toml": {
+      "filterItemRenderDistance": 10.0,
+      "fanParticleDensity": 0.5
+    },
+    "voxy-config.json": {
+      "enabled": true,
+      "section_render_distance": 32.125,
+      "service_threads": 1
+    }
+  },
+  "local_1_1_differences": {
+    "createbetterfps": "Local 1.1 has createbetterfps-1.21.1-1.1.6.jar (sample had 1.1.4), but its mixins ONLY patch ShadedBlockSbbBuilder/SuperBufferFactory/SuperByteBufferBuilder (Flywheel SuperByteBuffer path). It does NOT cull or accelerate vanilla/Sodium BER drawers or ItemRenderer.renderStatic.",
+    "removed_or_changed": "simulatedcoasters was REMOVED in current 1.1 (was present in 1.0 sample). Local 1.1 upgrades: NeoForge 21.1.268, TFC 4.2.16, Sable 2.0.7, Aeronautics/Simulated 1.3.3, Voxy 0.2.16, liubai 1.0.3, functionalstorage 1.5.8, createbetterfps 1.1.6, KubeJS 2101.7.2-build.381. Query CURRENT-ENVIRONMENT.json for exact current versions of ALL mods (including cold_sweat, iris, liubai, functionalstorage).",
+    "config_snapshot_origin": "config-snapshot/ files were read-only copies from local current 1.1 instance E:\\TFCR2 1.1\\.minecraft\\versions\\tfcr211\\config; they are client-side defaults/configs, NOT proven to be what the 1.0 player used."
+  }
+}
