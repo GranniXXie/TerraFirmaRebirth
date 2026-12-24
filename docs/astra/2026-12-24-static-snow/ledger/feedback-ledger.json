@@ -714,17 +714,20 @@
       "related_ids": [
         "F015"
       ],
-      "code_status": "no_change_by_design",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "6d02db840ad80a2eacdcfbde4ac3a841b9b77170"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../config/firmalifehardcore-server.toml",
         "context/feedback/current-mod-jar-filenames.txt",
         "RESULT-FB-02.md#f028",
-        "RESULT-QUEST-MANUAL-P0P1.md"
+        "RESULT-QUEST-MANUAL-P0P1.md",
+        "RESULT-F028-TFCR-FIXES-1.7.18.md"
       ],
-      "resolution_or_next_step": "硬核版按有效温度从 ≤0、≤8、≤16°C 判档。对照同批食品在 1、0、−1°C 的特质、实际寿命、刷新与重登，不改数值。 QUEST-MANUAL-P0P1：补充静态证据：以本地重编 HardCore 为准，tierFromTemperature 在 ≤0°C 返回 3，但 traitForTier 和食品架、悬挂架的分支只显式处理 1、2，3 走默认基础特质。可能解释倒退，非实机结论；本轮仅按配置写温度档位。需用同批食物在 1/0/−1°C 对照特质与剩余寿命，另行核修。"
+      "resolution_or_next_step": "已由 tfcr-fixes 1.7.18 修复（main merge 6d02db8，代码提交 22c242f；JAR 60,407B SHA-256 07497a40e2f18314a3995b7ccf8f8a20ae8e5c022d3fa34ed339a2c8da31647c）。确认原因为 1 基温度档(1/2/3)喂给只写 1/2 case 的 switch 导致 ≤0°C 档(3)落默认 SHELVED(0.40)。修复 traitForTier、食品架/挂架 getFoodTrait（MixinExtras @WrapMethod 包在 HardCore HEAD 之外）以及大缸 traitForTier 调用，并处理换档/读档/取放物品时旧 SHELVED*/HUNG* 特质残留互斥清理。隔离沙盒集成服务端 668 项运行时断言全部通过（三档映射、-1/0/0.01/8/8.01/16/16.01°C 边界、切换互斥、NBT 读写、取放、封口换档/开缸清理），去除探针的交付 JAR 整包启动 4 个新 Mixin 全注入、正常进服、rc=0。未改 HardCore JAR、未改阈值配置；本地 tfcr211 已装 1.7.18。仍需自然地窖搭建筑温跨阈值广播全链路、长时腐败计时、区块卸载与独立服务端实测。"
     },
     {
       "id": "F029",
