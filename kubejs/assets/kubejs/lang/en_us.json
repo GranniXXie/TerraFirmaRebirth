@@ -1,4 +1,6 @@
 {
+  "message.kubejs.portal_clamp.blocked": "No landing spot at the map edge. Teleport cancelled. Move closer to the centre and try again.",
+  "message.kubejs.portal_clamp.redirected": "Your return point was outside the map projection. You were moved to the surface within its limits.",
   "item.kubejs.hot_iron_bloom": "Hot Iron Bloom",
   "item.kubejs.hot_high_carbon_steel": "Hot High-Carbon Steel",
   "tfc.recipe.barrel.tfc.barrel_sealed.certus_quartz_crystal": "Certus Quartz",

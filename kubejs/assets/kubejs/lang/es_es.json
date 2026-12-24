@@ -1,4 +1,6 @@
 {
+  "message.kubejs.portal_clamp.blocked": "No hay sitio para aterrizar en el borde del mapa. Teletransporte cancelado. Acércate al centro e inténtalo de nuevo.",
+  "message.kubejs.portal_clamp.redirected": "El punto de regreso quedaba fuera de la proyección del mapa. Te hemos trasladado a la superficie dentro de sus límites.",
   "tooltip.kubejs.goat_fur": "Usa 8 unidades de pelaje de cabra en la mesa de trabajo para hacer un abrigo",
   "tooltip.kubejs.unknown_ingot.0": "Origen: el producto de castigo por meter lingotes de calidad inferior en una fundición de aleaciones industrial",
   "tooltip.kubejs.unknown_ingot.1": "Este lote está arruinado — solo sirve como 20 mB de metal de desecho",

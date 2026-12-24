@@ -1,4 +1,6 @@
 {
+  "message.kubejs.portal_clamp.blocked": "地图边缘没有可用的落点，已取消传送。请移向地图中心后重试。",
+  "message.kubejs.portal_clamp.redirected": "返回点超出投影范围，已将你传送到范围内的地表。",
   "item.kubejs.hot_iron_bloom": "热铁方坯",
   "item.kubejs.hot_high_carbon_steel": "热高碳钢",
   "tfc.recipe.barrel.tfc.barrel_sealed.certus_quartz_crystal": "赛特斯石英",
