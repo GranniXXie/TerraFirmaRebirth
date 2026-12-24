@@ -1,0 +1,65 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "tag": "c:tallow"
+    },
+    {
+      "type": "tfc:and",
+      "children": [
+        [
+          {
+            "tag": "c:foods/cooked_meat"
+          },
+          {
+            "tag": "c:foods/cooked_fish"
+          }
+        ],
+        {
+          "type": "tfc:not_rotten"
+        }
+      ]
+    },
+    {
+      "type": "tfc:and",
+      "children": [
+        [
+          {
+            "tag": "c:foods/cooked_meat"
+          },
+          {
+            "tag": "c:foods/cooked_fish"
+          }
+        ],
+        {
+          "type": "tfc:not_rotten"
+        }
+      ]
+    },
+    {
+      "type": "tfc:and",
+      "children": [
+        {
+          "tag": "kubejs:tavern_berries"
+        },
+        {
+          "type": "tfc:not_rotten"
+        }
+      ]
+    }
+  ],
+  "primary_ingredient": {
+    "tag": "c:tallow"
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_oldest_food"
+      }
+    ],
+    "stack": {
+      "count": 3,
+      "id": "untamedwilds:food_pemmican"
+    }
+  }
+}

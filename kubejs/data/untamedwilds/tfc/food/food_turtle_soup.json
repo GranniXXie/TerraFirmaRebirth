@@ -1,0 +1,11 @@
+{
+  "ingredient": {
+    "item": "untamedwilds:food_turtle_soup"
+  },
+  "hunger": 4,
+  "protein": 2.0,
+  "vegetables": 1.0,
+  "saturation": 2.0,
+  "water": 10,
+  "decay_modifier": 3.5
+}

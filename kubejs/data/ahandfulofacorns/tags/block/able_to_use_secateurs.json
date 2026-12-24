@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "remove": [
+    "tfc:wood/leaves/white_cedar",
+    "tfc:wood/leaves/pine"
+  ],
+  "values": [
+    "afc:wood/leaves/black_oak",
+    "afc:wood/leaves/live_oak",
+    "afc:wood/leaves/hardy_chestnut",
+    "afc:wood/leaves/scrub_hickory"
+  ]
+}

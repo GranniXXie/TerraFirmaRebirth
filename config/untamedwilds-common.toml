@@ -1,0 +1,4 @@
+[gencontrol]
+    # Placement attempts (1 in N chunks), not a new biome whitelist or a mob cap.
+    freqapex = 128
+    freqherbivore = 96

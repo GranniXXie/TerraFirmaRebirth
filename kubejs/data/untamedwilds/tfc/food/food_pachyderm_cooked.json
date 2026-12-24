@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 1.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "untamedwilds:food_pachyderm_cooked"
+  },
+  "protein": 2.0,
+  "saturation": 1.0
+}

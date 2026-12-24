@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "untamedwilds:food_pemmican"
+  },
+  "hunger": 4,
+  "protein": 1.5,
+  "fruit": 0.3,
+  "saturation": 1.0,
+  "decay_modifier": 0.8
+}
