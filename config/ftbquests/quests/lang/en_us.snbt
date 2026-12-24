@@ -4769,7 +4769,7 @@
 	]
 	quest.7B2E000000000006.title: "A bucket of grape juice"
 	quest.7B2E000000000007.quest_desc: [
-		"Use olivine or silica glass batch. Blow twice, pinch and saw. Check that the result is a Tavern empty bottle."
+		"Use olivine or silica glass batch. Blow, pinch, blow again and saw. Check that the result is a Tavern empty bottle."
 		"Leave space directly below the tap. Place the bottle there for filling. A batch of plain grape wine can yield sixteen bottles."
 	]
 	quest.7B2E000000000007.title: "Tavern bottles"

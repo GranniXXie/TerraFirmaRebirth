@@ -4769,7 +4769,7 @@
 	]
 	quest.7B2E000000000006.title: "Un cubo de mosto"
 	quest.7B2E000000000007.quest_desc: [
-		"Usa mezcla de vidrio de olivino o de sílice. Sopla dos veces, pellizca y corta con la sierra. Comprueba que obtengas la botella vacía de la taberna."
+		"Usa mezcla de vidrio de olivino o de sílice. Sopla, pellizca, vuelve a soplar y corta con la sierra. Comprueba que obtengas la botella vacía de la taberna."
 		"Deja sitio justo debajo del grifo y coloca allí la botella. Una tanda de vino de uva puro puede dar dieciséis botellas."
 	]
 	quest.7B2E000000000007.title: "Botellas de taberna"
