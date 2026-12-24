@@ -1,0 +1,33 @@
+{
+  "name": "Погреба",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для $(thing)погреба$() не нужна $(l:firmalife/climate_station)климатическая станция$(). Замкните помещение: до 24 блоков по горизонтали и 8 по вертикали. С непрозрачной крышей оно не станет теплицей.$(br2)4°C — базовая температура, а не показание термометра. Чем лучше изоляция, тем ближе к ней температура внутри. См. $(l:firmalifehardcore/cellar)новые правила$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "firmalife:cellar",
+      "name": "Пример погреба",
+      "text": "Старая схема. Станция не нужна; закройте проёмы изолирующими блоками.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sealed_bricks",
+      "recipe2": "firmalife:crafting/sealed_brick_door"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Получите $(thing)воск$() с помощью $(l:firmalife/beekeeping)пчеловодства$(). Начните с досок, камня или цельных блоков саманного кирпича (0,55), затем замените их вощёными кирпичами (0,75). У стекла и металла всего 0,25.$(br2)Множитель 4× действует на двойную дверь, а не на весь погреб. Здесь можно $(l:firmalife/cheese#aging)выдерживать сыр$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поставьте внутри $(l:firmalife/food_shelves)полки для еды$(), $(l:firmalife/hangers)вешалки$() или большие сосуды. Бонус зависит от $(thing)температуры внутри$(): при ≤ 16°C — первая ступень, при ≤ 8°C — вторая, при ≤ 0°C — третья. Выше 16°C бонуса нет.$(br2)Проверка изнутри: $(thing)/flhc cellar info$() (с правами уровня 2)."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

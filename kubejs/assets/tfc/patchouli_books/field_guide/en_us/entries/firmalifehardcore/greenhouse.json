@@ -15,12 +15,12 @@
     {
       "type": "patchouli:text",
       "title": "Building Tips",
-      "text": "$(li)Horizontal span ≤ 24 blocks, vertical ≤ 8 blocks (set by server maxHorizontalSpan / maxVerticalSpan).$()$(br)$(li)Greenhouse-specific blocks or regular blocks in the thermal resistance tiers work.$()$(br)$(li)Floors may be non-air blocks.$()$(br)$(li)Place $(l:firmalife/planters)Planters$() inside for year-round crop growth.$()"
+      "text": "$(li)Horizontal span ≤ 24 blocks, vertical ≤ 8 blocks (server settings).$()$(br)$(li)Enclose the room with greenhouse parts or insulating blocks. See $(l:firmalife/greenhouse)roof tips and recipes$().$(br)$(li)$(l:firmalife/planters)Planters$() hold crops, not the room together. Check daylight, water and temperature.$()"
     },
     {
       "type": "patchouli:text",
       "title": "Beehives & Inspection",
-      "text": "Beehives and Wild Beehives inside a valid greenhouse use its indoor temperature to help protect bees from outdoor cold (shown in hoe/Jade tooltips).$(br2)Bees still need nearby flowers and normal Firmalife hive conditions — greenhouses do not produce honey automatically.$(br2)If temperature readouts lag, stand nearby and run $(thing)/flbg refresh$() (radius 12 blocks). Inside a greenhouse, run $(thing)/flhc cellar info$() to inspect space detection."
+      "text": "In a valid greenhouse, $(l:tfcr/pack_changes#hives)wooden and wild hives$() use indoor temperature. Bees still need flowers, a colony and combs.$(br2)Stale hoe or Jade reading? Run $(thing)/flbg refresh$() nearby (radius 12 blocks).$(br2)Check from inside with $(thing)/flhc cellar info$() (permission level 2)."
     }
   ],
   "read_by_default": true,

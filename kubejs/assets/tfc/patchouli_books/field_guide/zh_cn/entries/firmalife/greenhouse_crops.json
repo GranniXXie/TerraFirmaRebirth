@@ -1,0 +1,575 @@
+{
+  "name": "温室作物",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/cranberry.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "先选$(l:firmalife/planters)种植盆$()，再按表找作物。$(l:firmalife/greenhouse)温室$()不分等级，换墙材不会解锁作物。$(br2)例如，小麦种在大型盆，水稻种在水培盆。种对了盆仍不长？检查温室状态、天光、温度和供水。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)N / P / K$() 表示作物生长时消耗的$(l:food/fertilizers)氮、磷、钾$()。$(br2)$(l:firmalife/herbs_and_spices)香草$()的养分需求相同，合并为一行。"
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "quad",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "苜蓿"
+        },
+        {
+          "text": "$(flcfg:plantable.alfalfa.n) / $(flcfg:plantable.alfalfa.p) / $(flcfg:plantable.alfalfa.k)"
+        },
+        {
+          "text": "甜菜"
+        },
+        {
+          "text": "$(flcfg:plantable.beet.n) / $(flcfg:plantable.beet.p) / $(flcfg:plantable.beet.k)"
+        },
+        {
+          "text": "卷心菜"
+        },
+        {
+          "text": "$(flcfg:plantable.cabbage.n) / $(flcfg:plantable.cabbage.p) / $(flcfg:plantable.cabbage.k)"
+        },
+        {
+          "text": "油菜"
+        },
+        {
+          "text": "$(flcfg:plantable.canola.n) / $(flcfg:plantable.canola.p) / $(flcfg:plantable.canola.k)"
+        },
+        {
+          "text": "胡萝卜"
+        },
+        {
+          "text": "$(flcfg:plantable.carrot.n) / $(flcfg:plantable.carrot.p) / $(flcfg:plantable.carrot.k)"
+        },
+        {
+          "text": "木薯"
+        },
+        {
+          "text": "$(flcfg:plantable.cassava.n) / $(flcfg:plantable.cassava.p) / $(flcfg:plantable.cassava.k)"
+        },
+        {
+          "text": "大蒜"
+        },
+        {
+          "text": "$(flcfg:plantable.garlic.n) / $(flcfg:plantable.garlic.p) / $(flcfg:plantable.garlic.k)"
+        },
+        {
+          "text": "香草"
+        },
+        {
+          "text": "$(flcfg:plantable.basil.n) / $(flcfg:plantable.basil.p) / $(flcfg:plantable.basil.k)"
+        },
+        {
+          "text": "小扁豆"
+        },
+        {
+          "text": "$(flcfg:plantable.lentil.n) / $(flcfg:plantable.lentil.p) / $(flcfg:plantable.lentil.k)"
+        },
+        {
+          "text": "洋葱"
+        },
+        {
+          "text": "$(flcfg:plantable.onion.n) / $(flcfg:plantable.onion.p) / $(flcfg:plantable.onion.k)"
+        },
+        {
+          "text": "花生"
+        },
+        {
+          "text": "$(flcfg:plantable.peanut.n) / $(flcfg:plantable.peanut.p) / $(flcfg:plantable.peanut.k)"
+        },
+        {
+          "text": "马铃薯"
+        },
+        {
+          "text": "$(flcfg:plantable.potato.n) / $(flcfg:plantable.potato.p) / $(flcfg:plantable.potato.k)"
+        }
+      ],
+      "text": "",
+      "title": "四槽种植盆 (1/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "小萝卜"
+        },
+        {
+          "text": "$(flcfg:plantable.radish.n) / $(flcfg:plantable.radish.p) / $(flcfg:plantable.radish.k)"
+        },
+        {
+          "text": "大豆"
+        },
+        {
+          "text": "$(flcfg:plantable.soybean.n) / $(flcfg:plantable.soybean.p) / $(flcfg:plantable.soybean.k)"
+        }
+      ],
+      "text": "",
+      "title": "四槽种植盆 (2/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "large",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "大麦"
+        },
+        {
+          "text": "$(flcfg:plantable.barley.n) / $(flcfg:plantable.barley.p) / $(flcfg:plantable.barley.k)"
+        },
+        {
+          "text": "绿豆"
+        },
+        {
+          "text": "$(flcfg:plantable.green_bean.n) / $(flcfg:plantable.green_bean.p) / $(flcfg:plantable.green_bean.k)"
+        },
+        {
+          "text": "黄麻"
+        },
+        {
+          "text": "$(flcfg:plantable.jute.n) / $(flcfg:plantable.jute.p) / $(flcfg:plantable.jute.k)"
+        },
+        {
+          "text": "玉米"
+        },
+        {
+          "text": "$(flcfg:plantable.maize.n) / $(flcfg:plantable.maize.p) / $(flcfg:plantable.maize.k)"
+        },
+        {
+          "text": "燕麦"
+        },
+        {
+          "text": "$(flcfg:plantable.oat.n) / $(flcfg:plantable.oat.p) / $(flcfg:plantable.oat.k)"
+        },
+        {
+          "text": "纸莎草"
+        },
+        {
+          "text": "$(flcfg:plantable.papyrus.n) / $(flcfg:plantable.papyrus.p) / $(flcfg:plantable.papyrus.k)"
+        },
+        {
+          "text": "红甜椒"
+        },
+        {
+          "text": "$(flcfg:plantable.red_bell_pepper.n) / $(flcfg:plantable.red_bell_pepper.p) / $(flcfg:plantable.red_bell_pepper.k)"
+        },
+        {
+          "text": "黑麦"
+        },
+        {
+          "text": "$(flcfg:plantable.rye.n) / $(flcfg:plantable.rye.p) / $(flcfg:plantable.rye.k)"
+        },
+        {
+          "text": "甘蔗"
+        },
+        {
+          "text": "$(flcfg:plantable.sugarcane.n) / $(flcfg:plantable.sugarcane.p) / $(flcfg:plantable.sugarcane.k)"
+        },
+        {
+          "text": "番茄"
+        },
+        {
+          "text": "$(flcfg:plantable.tomato.n) / $(flcfg:plantable.tomato.p) / $(flcfg:plantable.tomato.k)"
+        },
+        {
+          "text": "小麦"
+        },
+        {
+          "text": "$(flcfg:plantable.wheat.n) / $(flcfg:plantable.wheat.p) / $(flcfg:plantable.wheat.k)"
+        },
+        {
+          "text": "黄甜椒"
+        },
+        {
+          "text": "$(flcfg:plantable.yellow_bell_pepper.n) / $(flcfg:plantable.yellow_bell_pepper.p) / $(flcfg:plantable.yellow_bell_pepper.k)"
+        }
+      ],
+      "text": "",
+      "title": "大型种植盆",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "hydroponic",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "蔓越莓"
+        },
+        {
+          "text": "$(flcfg:plantable.cranberry.n) / $(flcfg:plantable.cranberry.p) / $(flcfg:plantable.cranberry.k)"
+        },
+        {
+          "text": "水稻"
+        },
+        {
+          "text": "$(flcfg:plantable.rice.n) / $(flcfg:plantable.rice.p) / $(flcfg:plantable.rice.k)"
+        }
+      ],
+      "text": "",
+      "title": "水培种植盆",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "trellis",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "黑莓"
+        },
+        {
+          "text": "$(flcfg:plantable.blackberry.n) / $(flcfg:plantable.blackberry.p) / $(flcfg:plantable.blackberry.k)"
+        },
+        {
+          "text": "蓝莓"
+        },
+        {
+          "text": "$(flcfg:plantable.blueberry.n) / $(flcfg:plantable.blueberry.p) / $(flcfg:plantable.blueberry.k)"
+        },
+        {
+          "text": "御膳橘"
+        },
+        {
+          "text": "$(flcfg:plantable.bunchberry.n) / $(flcfg:plantable.bunchberry.p) / $(flcfg:plantable.bunchberry.k)"
+        },
+        {
+          "text": "云莓"
+        },
+        {
+          "text": "$(flcfg:plantable.cloudberry.n) / $(flcfg:plantable.cloudberry.p) / $(flcfg:plantable.cloudberry.k)"
+        },
+        {
+          "text": "接骨木莓"
+        },
+        {
+          "text": "$(flcfg:plantable.elderberry.n) / $(flcfg:plantable.elderberry.p) / $(flcfg:plantable.elderberry.k)"
+        },
+        {
+          "text": "鹅莓"
+        },
+        {
+          "text": "$(flcfg:plantable.gooseberry.n) / $(flcfg:plantable.gooseberry.p) / $(flcfg:plantable.gooseberry.k)"
+        },
+        {
+          "text": "龙葵"
+        },
+        {
+          "text": "$(flcfg:plantable.nightshade.n) / $(flcfg:plantable.nightshade.p) / $(flcfg:plantable.nightshade.k)"
+        },
+        {
+          "text": "菠萝"
+        },
+        {
+          "text": "$(flcfg:plantable.pineapple.n) / $(flcfg:plantable.pineapple.p) / $(flcfg:plantable.pineapple.k)"
+        },
+        {
+          "text": "树莓"
+        },
+        {
+          "text": "$(flcfg:plantable.raspberry.n) / $(flcfg:plantable.raspberry.p) / $(flcfg:plantable.raspberry.k)"
+        },
+        {
+          "text": "红葡萄"
+        },
+        {
+          "text": "$(flcfg:plantable.red_grapes.n) / $(flcfg:plantable.red_grapes.p) / $(flcfg:plantable.red_grapes.k)"
+        },
+        {
+          "text": "雪莓"
+        },
+        {
+          "text": "$(flcfg:plantable.snowberry.n) / $(flcfg:plantable.snowberry.p) / $(flcfg:plantable.snowberry.k)"
+        },
+        {
+          "text": "草莓"
+        },
+        {
+          "text": "$(flcfg:plantable.strawberry.n) / $(flcfg:plantable.strawberry.p) / $(flcfg:plantable.strawberry.k)"
+        }
+      ],
+      "text": "",
+      "title": "格子种植架 (1/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "白葡萄"
+        },
+        {
+          "text": "$(flcfg:plantable.white_grapes.n) / $(flcfg:plantable.white_grapes.p) / $(flcfg:plantable.white_grapes.k)"
+        },
+        {
+          "text": "冬青莓"
+        },
+        {
+          "text": "$(flcfg:plantable.wintergreen_berry.n) / $(flcfg:plantable.wintergreen_berry.p) / $(flcfg:plantable.wintergreen_berry.k)"
+        }
+      ],
+      "text": "",
+      "title": "格子种植架 (2/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "bonsai",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "樱桃"
+        },
+        {
+          "text": "$(flcfg:plantable.cherry.n) / $(flcfg:plantable.cherry.p) / $(flcfg:plantable.cherry.k)"
+        },
+        {
+          "text": "可可"
+        },
+        {
+          "text": "$(flcfg:plantable.cocoa.n) / $(flcfg:plantable.cocoa.p) / $(flcfg:plantable.cocoa.k)"
+        },
+        {
+          "text": "无花果"
+        },
+        {
+          "text": "$(flcfg:plantable.fig.n) / $(flcfg:plantable.fig.p) / $(flcfg:plantable.fig.k)"
+        },
+        {
+          "text": "青苹果"
+        },
+        {
+          "text": "$(flcfg:plantable.green_apple.n) / $(flcfg:plantable.green_apple.p) / $(flcfg:plantable.green_apple.k)"
+        },
+        {
+          "text": "柠檬"
+        },
+        {
+          "text": "$(flcfg:plantable.lemon.n) / $(flcfg:plantable.lemon.p) / $(flcfg:plantable.lemon.k)"
+        },
+        {
+          "text": "橄榄"
+        },
+        {
+          "text": "$(flcfg:plantable.olive.n) / $(flcfg:plantable.olive.p) / $(flcfg:plantable.olive.k)"
+        },
+        {
+          "text": "橙子"
+        },
+        {
+          "text": "$(flcfg:plantable.orange.n) / $(flcfg:plantable.orange.p) / $(flcfg:plantable.orange.k)"
+        },
+        {
+          "text": "桃子"
+        },
+        {
+          "text": "$(flcfg:plantable.peach.n) / $(flcfg:plantable.peach.p) / $(flcfg:plantable.peach.k)"
+        },
+        {
+          "text": "李子"
+        },
+        {
+          "text": "$(flcfg:plantable.plum.n) / $(flcfg:plantable.plum.p) / $(flcfg:plantable.plum.k)"
+        },
+        {
+          "text": "红苹果"
+        },
+        {
+          "text": "$(flcfg:plantable.red_apple.n) / $(flcfg:plantable.red_apple.p) / $(flcfg:plantable.red_apple.k)"
+        }
+      ],
+      "text": "",
+      "title": "盆栽种植盆",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "hanging",
+      "strings": [
+        {
+          "text": "作物",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "香蕉"
+        },
+        {
+          "text": "$(flcfg:plantable.banana.n) / $(flcfg:plantable.banana.p) / $(flcfg:plantable.banana.k)"
+        },
+        {
+          "text": "西瓜"
+        },
+        {
+          "text": "$(flcfg:plantable.melon.n) / $(flcfg:plantable.melon.p) / $(flcfg:plantable.melon.k)"
+        },
+        {
+          "text": "南瓜"
+        },
+        {
+          "text": "$(flcfg:plantable.pumpkin.n) / $(flcfg:plantable.pumpkin.p) / $(flcfg:plantable.pumpkin.k)"
+        },
+        {
+          "text": "西葫芦"
+        },
+        {
+          "text": "$(flcfg:plantable.squash.n) / $(flcfg:plantable.squash.p) / $(flcfg:plantable.squash.k)"
+        }
+      ],
+      "text": "",
+      "title": "悬挂种植盆",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 10
+}

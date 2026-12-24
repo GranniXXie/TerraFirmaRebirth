@@ -1,0 +1,60 @@
+{
+  "name": "Estación climática",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:climate_station",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)estación climática$() es el antiguo controlador. FirmaLife HardCore detecta automáticamente los $(l:firmalife/greenhouse)invernaderos$() y las $(l:firmalife/cellar)bodegas$(). $(l)No hace falta la estación$() y su receta está desactivada.$(br2)Cierra el recinto y coloca una jardinera o un estante. No hay que pulsar $(item)$(k:key.use)$() en ningún controlador."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Aspecto antiguo. El hielo y el agua ya no indican si el recinto es válido.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:climate_station[stasis=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:climate_station[stasis=false]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)En ambos casos el límite es de 24 bloques en horizontal y 8 en vertical.$()$(br)$(li)Para cultivar, consulta $(l:firmalifehardcore/greenhouse)el techo y la temperatura$().$()$(br)$(li)Para conservar comida o madurar $(l:firmalife/cheese#cheesecloth)queso$(), mira el $(l:firmalifehardcore/cellar)aislamiento de la bodega$().$()",
+      "title": "Construcción"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/climate_station",
+      "text": "Receta original de la estación, desactivada con FirmaLife HardCore.",
+      "flag": "!mod:firmalifehardcore"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dentro, ejecuta $(thing)/flhc cellar info$() (permiso de nivel 2). Si no aparece el recinto, busca huecos, comprueba las dimensiones y pon dentro un bloque que reciba el efecto. Consulta la $(l:firmalifehardcore/climate_station)detección automática$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

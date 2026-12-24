@@ -1,0 +1,60 @@
+{
+  "name": "Климатическая станция",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:climate_station",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Климатическая станция$() — старый контроллер. В этой сборке FirmaLife HardCore сам распознаёт $(l:firmalife/greenhouse)теплицу$() и $(l:firmalife/cellar)погреб$(). $(l)Станция не нужна$(), её рецепт отключён.$(br2)Замкните помещение и поставьте лоток или полку. Нажимать $(item)$(k:key.use)$() на контроллер не надо."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Так выглядела старая станция. Лёд и вода больше не показывают состояние помещения.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:climate_station[stasis=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:climate_station[stasis=false]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Пределы для обоих помещений: 24 блока по горизонтали и 8 по вертикали.$()$(br)$(li)Для посадок важны $(l:firmalifehardcore/greenhouse)остекление крыши и температура$().$()$(br)$(li)Для хранения еды и созревания $(l:firmalife/cheese#cheesecloth)сыра$() см. $(l:firmalifehardcore/cellar)изоляцию погреба$().$()",
+      "title": "Строительство"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/climate_station",
+      "text": "Старый рецепт станции. В FirmaLife HardCore он отключён.",
+      "flag": "!mod:firmalifehardcore"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Внутри введите $(thing)/flhc cellar info$() (с правами уровня 2). Если помещения нет в списке, проверьте, нет ли щелей, измерьте пролёты и поставьте внутрь блок, принимающий эффект. См. $(l:firmalifehardcore/climate_station)автоматическое распознавание$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

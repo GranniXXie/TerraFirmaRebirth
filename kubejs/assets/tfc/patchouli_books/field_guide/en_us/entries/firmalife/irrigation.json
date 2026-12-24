@@ -1,0 +1,69 @@
+{
+  "name": "Irrigation",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sprinkler",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In a valid $(l:firmalife/greenhouse)greenhouse$(), a $(thing)sprinkler$() waters a 5×5 area on each of the 6 layers immediately below it. A floor sprinkler covers 6 layers above it. Watch for water particles.$(br2)Each spray uses 5 mB. If dry, check the room, then $(l:firmalifehardcore/irrigation)water and pressure$()."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "firmalife:anvil/sprinkler",
+      "text": "Forge a sprinkler from one $(thing)copper sheet$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Run $(thing)copper pipes$() to the pump or a connected irrigation tank. Feed a hanging sprinkler from above and a floor sprinkler from below.$(br2)The pipe search is limited to 64 steps. This does not guarantee pressure at any height. Start with a short run and one sprinkler."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "firmalife:anvil/copper_pipe",
+      "text": "Copper pipes are also forged from sheet copper."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:irrigation_tank",
+          "Y": "firmalife:pumping_station"
+        }
+      },
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put the pumping station directly over a water source and connect mechanical power. It holds 500 mB plus 500 mB per irrigation tank stacked immediately above it (up to 3 tanks). When rotation stops, stored water can still flow if pressure allows."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pumping_station",
+      "recipe2": "firmalife:crafting/irrigation_tank"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/oxidized_copper_pipe",
+      "text": "Oxidized pipes work like regular copper pipes, but the two kinds do not connect directly."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_port",
+      "text": "Use the built-in pipe in a greenhouse port to cross a wall. A tank in the wall also works."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

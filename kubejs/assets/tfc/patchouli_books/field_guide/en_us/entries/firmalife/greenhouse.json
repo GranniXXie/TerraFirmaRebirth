@@ -1,0 +1,74 @@
+{
+  "name": "Greenhouse",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "FirmaLife HardCore detects a $(thing)greenhouse$() automatically. It needs no $(l:firmalife/climate_station)Climate Station$() and has no material tiers.$(br2)As with a $(l:firmalife/cellar)cellar$(), enclose a room up to 24 blocks across and 8 high. At least $(thing)50%$() of its roof must be qualifying glass with a clear view of the sky."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Try stone or plank walls and a roof of clear or stained glass blocks. TFC poured glass and Firmalife greenhouse roofs, roof tops and panel roofs also count.$(br2)Panes and wall panels do not count as glass roofing. On a 10-block roof, 5 qualifying blocks open to the sky suffice. Shade one of those five and only 40% counts."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Treated wood, copper, iron and stainless steel are building choices, not upgrades. Wood weathers, copper oxidizes and iron rusts; stainless steel does not age.$(br2)For insulation compare resistance: 0.75 for sealed bricks, 0.55 for full mud brick blocks, reinforced soil, stone or planks, and 0.25 for glass and metal blocks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "treated_lumber",
+      "recipe": "firmalife:crafting/treated_lumber",
+      "text": "Treat lumber with $(l:firmalife/beekeeping#beeswax)beeswax$() to make $(thing)Treated Lumber$() for greenhouse parts or corks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Let p be the fraction of roof made of qualifying glass open to the sky. The greenhouse base is 4 + 40p (°C): 24°C at half coverage, 44°C at full coverage.$(br2)The actual temperature also depends on outdoor air and average resistance. See $(l:firmalifehardcore/greenhouse)temperature and checks$().",
+      "title": "Roof & Temperature"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Greenhouse parts include walls, doors, sloped roofs, roof tops, panel walls, trapdoors and panel roofs. Mix materials, but leave no gaps. Check the roof even if you use a greenhouse port in the wall.$(br2)Run $(thing)/flhc cellar info$() (permission level 2) from inside to inspect the room."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Old layouts, not tiers or requirements. Ignore the station.",
+      "multiblocks": [
+        "firmalife:treated_wood_greenhouse",
+        "firmalife:copper_greenhouse",
+        "firmalife:iron_greenhouse",
+        "firmalife:stainless_steel_greenhouse"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/planters)Planters$() hold crops. They are not structural requirements. $(l:firmalife/irrigation)Sprinklers$() also receive greenhouse status; an empty room may drop out of tracking on recheck.$(br2)This pack also supports $(l:tfcr/pack_changes#hives)greenhouse beehives$(). Warmth alone does not replace flowers or a colony."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The next four pages show iron parts. For other finishes, look up the matching recipes with treated lumber, copper rods or $(l:firmalife/stainless_steel)stainless steel$() rods. Ports use a matching wall and a copper pipe."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_door",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof_top"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_trapdoor",
+      "recipe2": "firmalife:crafting/iron_greenhouse_panel_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_panel_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_port"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7
+}

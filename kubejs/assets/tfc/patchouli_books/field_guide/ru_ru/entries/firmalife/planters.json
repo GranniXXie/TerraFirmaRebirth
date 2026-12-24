@@ -1,0 +1,83 @@
+{
+  "name": "Лотки для рассады",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:large_planter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "planters",
+      "text": "$(thing)Лотки$() нужны для посадок в $(l:firmalife/greenhouse)теплице$(), а не для её распознавания. Не нужны ни $(l:firmalife/climate_station)климатическая станция$(), ни смена материала стен.$(br2)Обеспечьте дневной свет. Проверьте состояние с $(thing)мотыгой$() в руке. Как и $(l:food/crops)на грядке$(), растения расходуют $(l:food/fertilizers)питательные вещества$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/watering_can",
+      "text": "Полейте лотки $(thing)лейкой$(): нажмите $(item)$(k:key.use)$(). Чтобы наполнить её, нажмите $(item)$(k:key.use)$() на источнике воды. Для гидропоники нужна труба."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/large_planter",
+      "text": "В $(thing)лоток для больших растений$() сажают одно семя. Соберите урожай кнопкой $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Подходит для $(l:firmalife/greenhouse_crops#large)крупных культур$(): злаков, помидоров и джута. Медная теплица для злаков не нужна."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/quad_planter",
+      "text": "В $(thing)лотке для небольших растений$() четыре места с общим запасом питания. Собирайте урожай по одному нажатием $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Сажайте $(l:firmalife/greenhouse_crops#quad)небольшие культуры$() — свёклу, морковь, картофель — и $(l:firmalife/herbs_and_spices)пряные травы$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/bonsai_planter",
+      "text": "Посадите саженец в $(thing)лоток для бонсая$(). Нажмите $(item)$(k:key.use)$(), чтобы собрать плоды."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Из $(l:firmalife/greenhouse_crops#bonsai)плодовых деревьев$() подойдут яблоня, какао и инжир. Бананам нужен подвесной лоток."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/hanging_planter",
+      "text": "Закрепите $(thing)подвесной лоток$() снизу на твёрдом блоке. Растения свисают вниз. Для сбора нажмите $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для $(l:firmalife/greenhouse_crops#hanging)свисающих культур$() вроде кабачка, тыквы или арбуза берите семена, для банана — саженец."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/trellis_planter",
+      "text": "Высадите ягодный куст на $(thing)подпорки для кустов$(). Собирайте ягоды кнопкой $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поставьте пустые подпорки над взрослым кустом: он может $(thing)разрастись$() вверх. Здесь растут $(l:firmalife/greenhouse_crops#trellis)виноград и ягодные кусты$(). Клюкве нужна гидропоника."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/hydroponic_planter",
+      "text": "В $(thing)гидропонном лотке$() растут $(l:firmalife/greenhouse_crops#hydroponic)рис и клюква$(). Собирайте урожай по одному. Лейка не нужна."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для гидропоники нужна вода. Прямо под лотком проложите $(l:firmalife/irrigation)оросительную трубу$() с водой. Если рост остановился, проверьте трубу и запас воды в насосе."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sweeper",
+      "text": "Подведите вращающийся $(thing)вал$() снизу к $(thing)уборщику$(). Он не подходит для четырёхместных и гидропонных лотков."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/picker",
+      "text": "Подайте сигнал красного камня сверху на $(thing)сборщик$(). Он опустится за урожаем из четырёхместных и гидропонных лотков."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

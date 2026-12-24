@@ -1,0 +1,107 @@
+{
+  "name": "Vinificación",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/white_grapes.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)vinificación$() transforma uvas en vino. Antes de empezar, reserva espacio para la espaldera y prepara un barril y las botellas. Elige las uvas y los ingredientes según el vino que quieras $(thing)disfrutar$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:plant/wild_red_grapes",
+      "link_recipes": false,
+      "text": "Uvas tintas silvestres: busca zonas con temperaturas de $(cfg:temperature:0) a $(cfg:temperature:30) y un nivel de agua subterránea de 125–500."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:plant/wild_white_grapes",
+      "link_recipes": false,
+      "text": "Uvas blancas silvestres: busca zonas con temperaturas de $(cfg:temperature:0) a $(cfg:temperature:30) y un nivel de agua subterránea de 125–500."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/grape_trellis_post",
+      "text": "Para cultivar vides al aire libre, construye espalderas con estos postes y fibra de yute."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Apila dos postes. Desplázate dos bloques hacia un lado y repite. Con $(thing)fibra de yute$() en la mano, pulsa $(item)$(k:key.use)$() en el lateral de los postes superiores e inferiores para tender cuerdas entre las dos columnas. Repite en horizontal para formar una hilera."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Una espaldera para vides.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "XYX"
+            ],
+            [
+              "X0X"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:grape_trellis_post[axis=x,string_plus=true,string_minus=true]",
+            "0": "firmalife:grape_string_plant_red[axis=z,lifecycle=healthy,stage=0]",
+            "Y": "firmalife:grape_string[axis=z]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "ZYZ"
+            ],
+            [
+              "X0X"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:grape_trellis_post[axis=x,string_plus=true,string_minus=true]",
+            "0": "firmalife:grape_string_plant_red[axis=z,lifecycle=healthy,stage=2]",
+            "Y": "firmalife:grape_string_red[axis=z,lifecycle=healthy]",
+            "Z": "firmalife:grape_trellis_post_red[axis=x,lifecycle=healthy,string_plus=true,string_minus=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al aire libre, la vid necesita una $(bold)$(l:core_mechanics/climate#temperature)temperatura$() de $(flcfg:climate.grapes.temperature) y una $(bold)$(l:food/hydration)hidratación$() del $(flcfg:climate.grapes.hydration)%. Espera a que cubra la espaldera, florezca y dé fruto. En el invernadero usa una $(l:firmalife/greenhouse_crops#trellis)jardinera de celosía$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/stomping_barrel/acacia",
+      "text": "Pisa las uvas en este barril para aplastarlas. También puedes usar el molino de mano."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa $(item)$(k:key.use)$() con uvas frescas en el barril de pisado. Salta sobre él 16 veces y pulsa $(item)$(k:key.use)$() con la mano vacía para sacar las uvas aplastadas.$(br2)Séllalas con agua en un barril durante cinco días para que $(thing)fermenten$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/barrel_press/acacia",
+      "text": "El prensado es el último paso del procesado de la uva."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A la izquierda caben 16 uvas. Necesitas 4 por botella. Las cuatro ranuras centrales son para ingredientes opcionales. Usa solo uvas tintas o blancas para hacer tinto o blanco. Para un rosado, mezcla alguna tinta con las blancas. Para vino dulce añade azúcar al blanco. La mezcla de tiraje (levadura y edulcorante en un barril) da vino espumoso."
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "recipe": "firmalife:glassworking/empty_olivine_wine_bottle",
+      "text": "Usa una botella de vino hecha con un vidrio distinto al de sílice."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/bottle_label",
+      "text": "Puedes renombrar las $(thing)etiquetas$() en la mesa de escritura. El nombre aparecerá en la descripción del vino."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para obtener 8 $(thing)corchos$(), sella una pieza de $(l:firmalife/greenhouse#treated_lumber)madera tratada$() con 1000 mB de $(thing)agua de cal$() en un barril durante un día.$(br2)Para embotellar, usa la ranura de la botella o pulsa $(item)$(k:key.use)$() con una botella de vino vacía en la mano."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 25
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Jardineras",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:large_planter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "planters",
+      "text": "Las $(thing)jardineras$() sirven para cultivar dentro del $(l:firmalife/greenhouse)invernadero$(), no para activarlo. No necesitas $(l:firmalife/climate_station)estación climática$() ni mejorar el material.$(br2)Deja entrar luz natural y comprueba el estado con la $(thing)azada$(). Al igual que los $(l:food/crops)cultivos del campo$(), consumen $(l:food/fertilizers)nutrientes$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/watering_can",
+      "text": "Usa $(item)$(k:key.use)$() con la $(thing)regadera$() para regar alrededor. Pulsa $(item)$(k:key.use)$() en una fuente de agua para rellenarla. La hidroponía usa un tubo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/large_planter",
+      "text": "Siembra una semilla en la $(thing)jardinera grande$(). Cuando madure, cosecha con $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sirve para $(l:firmalife/greenhouse_crops#large)cultivos grandes$() como cereales, tomates y yute. Los cereales no requieren un invernadero de cobre."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/quad_planter",
+      "text": "Las cuatro plantas de la $(thing)jardinera cuádruple$() comparten nutrientes. Cosecha cada una con $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cultiva $(l:firmalife/greenhouse_crops#quad)plantas pequeñas$() como remolachas, zanahorias y patatas, y también $(l:firmalife/herbs_and_spices)hierbas aromáticas$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/bonsai_planter",
+      "text": "Pon un brote en la $(thing)jardinera de bonsáis$(). Recoge la fruta con $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Entre los $(l:firmalife/greenhouse_crops#bonsai)frutales$() aptos están el manzano, el cacao y la higuera. El plátano va en la jardinera colgante."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/hanging_planter",
+      "text": "Fija la $(thing)jardinera colgante$() debajo de un bloque sólido. Las plantas crecen hacia abajo. Cosecha con $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa semillas para los $(l:firmalife/greenhouse_crops#hanging)cultivos colgantes$() como el calabacín, la calabaza y la sandía. Para el plátano usa un brote."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/trellis_planter",
+      "text": "Pon arbustos en una $(thing)jardinera de celosía$(). Recoge las bayas con $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca otra celosía vacía sobre un arbusto maduro: puede $(thing)propagarse$() hacia arriba. Aquí crecen $(l:firmalife/greenhouse_crops#trellis)uvas y bayas$(). El arándano rojo necesita hidroponía."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/hydroponic_planter",
+      "text": "Usa la $(thing)jardinera hidropónica$() para $(l:firmalife/greenhouse_crops#hydroponic)arroz y arándanos rojos$(). Se cosecha como la cuádruple. No necesita regadera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La hidroponía sí necesita agua. Coloca un $(l:firmalife/irrigation)tubo de riego$() con suministro justo debajo. Si no crece nada, revisa el tubo y la reserva de la bomba."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sweeper",
+      "text": "Conecta un $(thing)eje$() giratorio bajo la $(thing)barredora$(). Cosecha todas las jardineras salvo las cuádruples y las hidropónicas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/picker",
+      "text": "Da una señal de redstone por arriba al $(thing)recolector$(). Baja para cosechar las jardineras cuádruples e hidropónicas."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

@@ -908,11 +908,11 @@
 	]
 	quest.1DAD44FCD6E74DC0.title: "Tipos de daño"
 	quest.1DD8C59B7FC94A8A.quest_desc: [
-		"Los cultivos de invernadero necesitan jardineras, y jardineras distintas cultivan cultivos distintos — la descripción de la semilla te dice cuál necesita."
+		"Elige la jardinera: grande para tomates, cuádruple para zanahorias, hidropónica para arroz y colgante para brotes de plátano. Consulta «Cultivos de invernadero» en la guía de campo."
 		""
-		"Las jardineras pueden fertilizarse como la tierra de cultivo, pero hay que regarlas de vez en cuando. Los cultivos sin regar no crecen. Construye un sistema de riego automático o riega a mano con una regadera."
+		"Riega las jardineras normales con regadera o aspersor. La hidropónica necesita un tubo con agua justo debajo. La regadera no lo sustituye."
 		""
-		"Los cultivos tienen rangos de temperatura preferidos — incluso en un invernadero pueden pasar frío o calor. Apunta a un cultivo para ver si la temperatura le conviene."
+		"Si no crecen, toma la azada y comprueba el invernadero, la luz natural, la temperatura, el agua y los nutrientes."
 	]
 	quest.1DD8C59B7FC94A8A.quest_subtitle: "Hora de regar cada día"
 	quest.1DD8C59B7FC94A8A.title: "Jardineras"
@@ -985,10 +985,8 @@
 		""
 		"Si el artilugio tiene un contenedor, los objetos caídos van a parar a él."
 	]
-	quest.2121C8FA109E1C34.quest_desc: [
-		"El acero azul requiere primero acero azul débil: una aleación de acero negro, acero, bronce de bismuto y plata de ley."
-	]
-	quest.2121C8FA109E1C34.title: "Lingote de plata de ley"
+	quest.2121C8FA109E1C34.quest_desc: ["El acero azul requiere primero acero azul débil: una aleación de acero negro, acero, bronce de bismuto y plata esterlina."]
+	quest.2121C8FA109E1C34.title: "Lingote de plata esterlina"
 	quest.2199434138EE8F2D.quest_desc: [
 		"El casco espacial, alimentado por aire presurizado, te permite respirar en el espacio y bajo el agua; el jetpack se activa con G, quema combustible para empujar, desafía la gravedad al mantener espacio y además alimenta de aire al casco."
 		"Recarga el jetpack con un cubo de biocombustible (sostén el cubo y Alt+clic) o mediante una boca de fluidos. Nuestros ingenieros aseguran: usarlo como casco no ha recibido ni una queja."
@@ -1228,13 +1226,13 @@
 		"Las grúas pueden encadenarse — mira la escena Ponder para el uso."
 	]
 	quest.2949C7D752F14BA5.quest_desc: [
-		"El riego del invernadero lo impulsa la estación de bombeo. Encuentra agua cerca del invernadero, monta la estación de bombeo encima y conéctala a la energía — ahora es un verdadero contenedor de fluidos con 500 mB de almacenamiento; cada tanque de riego apilado encima añade 500 mB (hasta 3), la velocidad de llenado escala con la velocidad, y las tuberías de fluidos también funcionan."
+		"Coloca la estación de bombeo justo sobre una fuente de agua y conecta el eje. A mayor velocidad se llena antes. Almacena 500 mB más 500 mB por depósito de riego apilado justo encima (máximo 3)."
 		""
-		"Los aspersores ya no rocían eternamente — cada rocío consume 5 mB de agua almacenada. Que llegue agua depende de la presión de la bomba: presión = altura de la bomba + número de tanques + velocidad − altura del aspersor; cero o más significa que funciona. Incluso sin energía, el desnivel más el agua de los tanques puede abastecerlo a duras penas."
+		"Pon el aspersor en un invernadero válido. Cada riego requiere 5 mB y presión ≥ 0. Presión = Y de la bomba + depósitos que suman capacidad + RPM sin decimales − Y del aspersor. Al parar, la reserva aún puede fluir por gravedad."
 		""
-		"Las tuberías de cobre recorren como máximo 32 bloques. Sustituir una pared del invernadero por el conector mantiene el sellado incluso con tuberías pasando por un tanque de riego empotrado en la pared — es un puerto natural que atraviesa paredes y sirve también de pared de invernadero."
+		"El límite de búsqueda es de 64 pasos, no de altura. Empieza con un tramo corto. No unas tubos normales y oxidados directamente. Para cruzar una pared usa un puerto o un depósito empotrado."
 		""
-		"Por último, coloca aspersores encima o debajo de cualquier tubería. Un aspersor hacia abajo cubre un área de 5x5x6 centrada un bloque debajo de él; uno hacia arriba es al revés."
+		"Conecta el aspersor colgante por arriba. Riega 5×5 bloques en cada una de las 6 capas inferiores. El de suelo funciona al revés. Busca las gotas."
 	]
 	quest.2949C7D752F14BA5.quest_subtitle: "Se acabó el regar a diario"
 	quest.2949C7D752F14BA5.title: "Riego automático"
@@ -1704,17 +1702,13 @@
 	quest.35EB4D21853E71CD.quest_subtitle: "La piedra de las estrellas"
 	quest.35EB4D21853E71CD.title: "Piedra levitante"
 	quest.35EDA0570B25B5B7.quest_desc: [
-		"Para el objetivo del vidrio, consigue un bloque de vidrio normal o de color (también vale el naranja), no un panel. Consigue aparte un bloque de invernadero y una maceta."
+		"&6Para la misión:&r consigue un bloque de invernadero, uno de cristal normal o teñido (vale el naranja) y una jardinera. Los paneles no cuentan. Se comprueban objetos, no la construcción."
 		""
-		"Los bloques de invernadero vienen en cuatro materiales — madera tratada, cobre, hierro, acero inoxidable — todos válidos para paredes de invernadero. Ya no tienen niveles ni restricciones de cultivos; un invernadero se juzga solo por tres cosas: si el espacio está cerrado, la proporción de vidrio en el techo y el aislamiento de las paredes."
+		"&4Recinto:&r cierra el espacio (hasta 24 bloques en horizontal y 8 en vertical). Al menos el 50% del techo debe ser de cristal válido con cielo despejado. Sin estación ni niveles: combina madera tratada, cobre, hierro y acero inoxidable."
 		""
-		"Construir es simple: cierra un espacio (el suelo a tu elección), y deja que más de la mitad del techo sea vidrio visible al cielo. El sistema escanea automáticamente cada 5 segundos — sin dispositivos extra."
+		"&4La jardinera sirve para cultivar; no es un requisito para detectar el invernadero.&r Los aspersores también reciben el efecto. Al revisar una sala sin receptores, el sistema puede dejar de registrarla."
 		""
-		"&4Punto clave: un espacio cerrado por sí solo NO es un invernadero — debes colocar jardineras dentro antes de que empiece a funcionar. Solo las jardineras juzgadas 'en un invernadero válido' permiten cultivos todo el año; apunta a una jardinera para ver su estado actual."
-		""
-		"Una vez construido: coloca jardineras → siembra semillas (cada semilla dice qué jardinera necesita) → asegura el suministro de agua (estación de bombeo + tanques de riego, ver misiones posteriores) → apunta a los cultivos para comprobar la temperatura. Con todo eso, los cultivos crecen todo el año sin importar estación ni latitud."
-		""
-		"Salvo el acero inoxidable, los bloques de invernadero se desgastan lentamente y envejecen — puramente cosmético. Para un interior más cálido, elige materiales de pared con mayor resistencia térmica; ver la sección 'Bodega'."
+		"Elige la jardinera según la semilla y deja pasar la luz natural. Con la azada en la mano comprueba el estado, la temperatura, el agua y los nutrientes. Para el aislamiento consulta «Bodega»."
 	]
 	quest.35EDA0570B25B5B7.title: "Construyendo un invernadero"
 	quest.35F4AC7FB65C9134.quest_desc: [
@@ -2664,9 +2658,7 @@
 	]
 	quest.54DE12BD51525A1F.quest_subtitle: "Fermentación"
 	quest.54DE12BD51525A1F.title: "Levadura"
-	quest.551595D5332986B2.quest_desc: [
-		"Mezcla acero negro, acero, bronce de bismuto y plata de ley en las proporciones adecuadas para obtener acero azul débil."
-	]
+	quest.551595D5332986B2.quest_desc: ["Acero azul débil por volumen: 50–55% de acero negro, 20–25% de acero, 10–15% de bronce de bismuto y 10–15% de plata esterlina. Ejemplo en ese orden: 50/25/15/10 = 100%."]
 	quest.551595D5332986B2.quest_subtitle: "Acero azul, edición ligera"
 	quest.553B6BDFE376C572.quest_desc: [
 		"La masa de galletas debe hacerse en un cuenco de mezclado: tres tipos de galletas en total. La masa de galletas solo puede hornearse en un horno."
@@ -2973,11 +2965,11 @@
 	]
 	quest.5D23F7FDFBBEEA0F.title: "Control de artilugios"
 	quest.5D2476EFA33AE63A.quest_desc: [
-		"La bodega conserva comida en masa — cuanto más fría, más dura. La nueva bodega ya no necesita estación meteorológica: cierra un espacio con bloques bien aislados y el sistema lo reconoce automáticamente, otorgando conservación a los contenedores del interior. Los bloques sellados y las puertas selladas que componen una bodega necesitan cera de abeja para fabricarse."
+		"No necesitas estación climática. Cierra un recinto de hasta 24 bloques en horizontal y 8 en vertical. Usa un techo opaco para no crear un invernadero. La base es 4°C; la temperatura real depende también del exterior y de la resistencia media."
 		""
-		"Las paredes vienen en tres niveles de resistencia térmica: alta (ladrillos sellados y sus variantes), media (bloques enteros de ladrillos de adobe, tierra apuntalada, piedra, adoquín, tierra, tablones, troncos, vigas de soporte, etc.), baja (vidrio, bloques de metal). Construye con bloques de alta resistencia donde puedas. Las puertas cuentan como media, y las puertas dobles dan un bonus 4x — recuerda instalar puertas dobles. Tamaño máximo: 15 bloques en horizontal, 5 en vertical."
+		"Resistencia alta (0,75): ladrillos sellados y variantes (requieren cera). Media (0,55): bloques enteros de adobe, tierra reforzada, piedra, tierra, tablones y troncos. Baja (0,25): cristal y bloques de metal. Las puertas cuentan como media. Pon dos seguidas, una detrás de otra. El factor 4× solo se aplica a las puertas."
 		""
-		"La conservación empieza a 16°C o menos, mejora a 8°C o menos, y es óptima bajo 0°C. Cavar una bodega en un bioma frío da el doble de resultado con la mitad de esfuerzo. Sujeta una viga de soporte en la mano principal y un martillo en la secundaria y haz clic derecho en tierra o césped para reforzarla en tierra apuntalada — resiste los derrumbes y ofrece un aislamiento térmico medio para las paredes de la bodega."
+		"Umbrales de temperatura interior: ≤ 16°C para el nivel 1, ≤ 8°C para el 2 y ≤ 0°C para el 3. Por encima de 16°C no hay bonificación. Compara alimentos de la misma tanda. Para reforzar tierra o césped, usa una viga en la mano principal con un martillo en la otra."
 		""
 		"Tras construir, debes colocar contenedores adecuados dentro para terminar: las estanterías de comida conservan la mayoría de los alimentos, los colgadores conservan la carne, y los recipientes grandes y las ruedas de queso también se benefician. &4Nota: solo los contenedores dentro de un espacio válido obtienen conservación — fuera, son muebles normales.&r La fuerza de la señal de redstone de un termómetro te ayuda a medir la temperatura interior."
 	]
@@ -3685,15 +3677,13 @@
 	]
 	quest.7462F6172057CEDB.title: "Helado"
 	quest.746A9E679F0E48FA.quest_desc: [
-		"El invernadero deja a tus cultivos crecer todo el año, ignorando estación y latitud. Cría árboles frutales, cultivos y arbustos."
+		"Empieza con un invernadero pequeño para alargar la temporada. FirmaLife HardCore detecta el recinto automáticamente. No necesitas estación climática ni mejorar los materiales."
 		""
-		"El nuevo invernadero ya no necesita estación meteorológica — el sistema autodetecta espacios cerrados que califiquen: hasta 24 bloques en horizontal y 8 en vertical, con al menos la mitad del techo de vidrio visible al cielo."
+		"Cierra un recinto de hasta 24 bloques en horizontal y 8 en vertical. &4Al menos el 50% del techo debe ser de cristal válido con el cielo despejado encima&r. La mitad exacta basta."
 		""
-		"Tres esenciales, todas requeridas: un &4espacio cerrado&r, un &4techo de más de la mitad de vidrio visible al cielo&r, y &4maceteros colocados dentro&r. Una casa vacía no criará nada — los cultivos van en maceteros."
+		"Sirven bloques de cristal normal o teñido, vidrio colado de TFC y piezas de techo de invernadero. No cuentan los paneles de cristal ni los de pared. Comprueba si hay árboles o un piso superior que tapen el cielo."
 		""
-		"«Vidrio» aquí es amplio: el vidrio teñido vanilla, el vidrio colado de TFC y los paneles de techo y pared del bloque de invernadero cuentan. Pero nota — los bloques del techo deben ver el cielo directamente; cualquier cosa apilada encima los anula."
-		""
-		"Más techo de vidrio significa un interior más cálido: la temperatura base empieza en 4°C y un techo de vidrio completo alcanza 44°C. El aislamiento de las paredes (resistencia térmica) decide qué tan estable se mantiene la temperatura. El rendimiento queda detrás de la tierra de cultivo, pero la maduración es más rápida — un invernadero a escala puede incluso superar a los campos abiertos."
+		"Si p es la fracción de techo válida, la base es 4 + 40p (°C): 24°C con la mitad y 44°C con todo el techo. La temperatura exterior y la resistencia térmica media influyen en la lectura real. Comprueba si hace demasiado frío o calor."
 	]
 	quest.746A9E679F0E48FA.title: "Invernadero"
 	quest.7499A6AE4621A389.quest_desc: [

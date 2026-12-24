@@ -1,0 +1,69 @@
+{
+  "name": "Орошение",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sprinkler",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В действующей $(l:firmalife/greenhouse)теплице$() $(thing)ороситель$() поливает участок 5×5 на каждом из шести слоёв под ним. Напольный поливает шесть слоёв над собой. При работе видны капли.$(br2)Расход — 5 мВ за цикл. Если сухо, проверьте теплицу, затем $(l:firmalifehardcore/irrigation)запас воды и напор$()."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "firmalife:anvil/sprinkler",
+      "text": "Выкуйте ороситель из одного $(thing)медного листа$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Проведите $(thing)медные трубы$() к насосу или подключённому резервуару. Подвесной ороситель подключайте сверху, напольный — снизу.$(br2)Предел поиска по трубам — 64 шага. Это не высота подъёма воды. Сначала испытайте один ороситель рядом с насосом."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "firmalife:anvil/copper_pipe",
+      "text": "Медные трубы тоже куют из медного листа."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:irrigation_tank",
+          "Y": "firmalife:pumping_station"
+        }
+      },
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Установите насосную станцию прямо над источником воды и подключите привод. Вместимость — 500 мВ плюс 500 мВ за каждый ирригационный резервуар в стопке прямо над насосом (до 3). После остановки привода запасом можно пользоваться, пока хватает напора."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pumping_station",
+      "recipe2": "firmalife:crafting/irrigation_tank"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/oxidized_copper_pipe",
+      "text": "Окисленные трубы работают как обычные медные, но напрямую с ними не соединяются."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_port",
+      "text": "Труба в порте теплицы проводит воду через стену. Можно встроить в стену и резервуар."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

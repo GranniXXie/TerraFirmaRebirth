@@ -1,0 +1,575 @@
+{
+  "name": "Cultivos de invernadero",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/cranberry.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Elige una $(l:firmalife/planters)jardinera$() y consulta su tabla. En este pack los $(l:firmalife/greenhouse)invernaderos$() no tienen niveles. Cambiar las paredes no desbloquea cultivos.$(br2)El trigo va en la grande y el arroz en la hidropónica. Si no crecen, revisa el recinto, la luz, la temperatura y el agua."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)N / P / K$() indica el consumo de $(l:food/fertilizers)nitrógeno, fósforo y potasio$() durante el crecimiento.$(br2)Las $(l:firmalife/herbs_and_spices)hierbas aromáticas$() comparten necesidades y figuran en una sola fila."
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "quad",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Alfalfa"
+        },
+        {
+          "text": "$(flcfg:plantable.alfalfa.n) / $(flcfg:plantable.alfalfa.p) / $(flcfg:plantable.alfalfa.k)"
+        },
+        {
+          "text": "Remolacha"
+        },
+        {
+          "text": "$(flcfg:plantable.beet.n) / $(flcfg:plantable.beet.p) / $(flcfg:plantable.beet.k)"
+        },
+        {
+          "text": "Repollo"
+        },
+        {
+          "text": "$(flcfg:plantable.cabbage.n) / $(flcfg:plantable.cabbage.p) / $(flcfg:plantable.cabbage.k)"
+        },
+        {
+          "text": "Colza"
+        },
+        {
+          "text": "$(flcfg:plantable.canola.n) / $(flcfg:plantable.canola.p) / $(flcfg:plantable.canola.k)"
+        },
+        {
+          "text": "Zanahoria"
+        },
+        {
+          "text": "$(flcfg:plantable.carrot.n) / $(flcfg:plantable.carrot.p) / $(flcfg:plantable.carrot.k)"
+        },
+        {
+          "text": "Yuca"
+        },
+        {
+          "text": "$(flcfg:plantable.cassava.n) / $(flcfg:plantable.cassava.p) / $(flcfg:plantable.cassava.k)"
+        },
+        {
+          "text": "Ajo"
+        },
+        {
+          "text": "$(flcfg:plantable.garlic.n) / $(flcfg:plantable.garlic.p) / $(flcfg:plantable.garlic.k)"
+        },
+        {
+          "text": "Hierbas"
+        },
+        {
+          "text": "$(flcfg:plantable.basil.n) / $(flcfg:plantable.basil.p) / $(flcfg:plantable.basil.k)"
+        },
+        {
+          "text": "Lenteja"
+        },
+        {
+          "text": "$(flcfg:plantable.lentil.n) / $(flcfg:plantable.lentil.p) / $(flcfg:plantable.lentil.k)"
+        },
+        {
+          "text": "Cebolla"
+        },
+        {
+          "text": "$(flcfg:plantable.onion.n) / $(flcfg:plantable.onion.p) / $(flcfg:plantable.onion.k)"
+        },
+        {
+          "text": "Cacahuete"
+        },
+        {
+          "text": "$(flcfg:plantable.peanut.n) / $(flcfg:plantable.peanut.p) / $(flcfg:plantable.peanut.k)"
+        },
+        {
+          "text": "Patata"
+        },
+        {
+          "text": "$(flcfg:plantable.potato.n) / $(flcfg:plantable.potato.p) / $(flcfg:plantable.potato.k)"
+        }
+      ],
+      "text": "",
+      "title": "Jardinera cuádruple (1/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Rábano"
+        },
+        {
+          "text": "$(flcfg:plantable.radish.n) / $(flcfg:plantable.radish.p) / $(flcfg:plantable.radish.k)"
+        },
+        {
+          "text": "Soja"
+        },
+        {
+          "text": "$(flcfg:plantable.soybean.n) / $(flcfg:plantable.soybean.p) / $(flcfg:plantable.soybean.k)"
+        }
+      ],
+      "text": "",
+      "title": "Jardinera cuádruple (2/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "large",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Cebada"
+        },
+        {
+          "text": "$(flcfg:plantable.barley.n) / $(flcfg:plantable.barley.p) / $(flcfg:plantable.barley.k)"
+        },
+        {
+          "text": "Judía verde"
+        },
+        {
+          "text": "$(flcfg:plantable.green_bean.n) / $(flcfg:plantable.green_bean.p) / $(flcfg:plantable.green_bean.k)"
+        },
+        {
+          "text": "Yute"
+        },
+        {
+          "text": "$(flcfg:plantable.jute.n) / $(flcfg:plantable.jute.p) / $(flcfg:plantable.jute.k)"
+        },
+        {
+          "text": "Maíz"
+        },
+        {
+          "text": "$(flcfg:plantable.maize.n) / $(flcfg:plantable.maize.p) / $(flcfg:plantable.maize.k)"
+        },
+        {
+          "text": "Avena"
+        },
+        {
+          "text": "$(flcfg:plantable.oat.n) / $(flcfg:plantable.oat.p) / $(flcfg:plantable.oat.k)"
+        },
+        {
+          "text": "Papiro"
+        },
+        {
+          "text": "$(flcfg:plantable.papyrus.n) / $(flcfg:plantable.papyrus.p) / $(flcfg:plantable.papyrus.k)"
+        },
+        {
+          "text": "Pimiento rojo"
+        },
+        {
+          "text": "$(flcfg:plantable.red_bell_pepper.n) / $(flcfg:plantable.red_bell_pepper.p) / $(flcfg:plantable.red_bell_pepper.k)"
+        },
+        {
+          "text": "Centeno"
+        },
+        {
+          "text": "$(flcfg:plantable.rye.n) / $(flcfg:plantable.rye.p) / $(flcfg:plantable.rye.k)"
+        },
+        {
+          "text": "Caña de azúcar"
+        },
+        {
+          "text": "$(flcfg:plantable.sugarcane.n) / $(flcfg:plantable.sugarcane.p) / $(flcfg:plantable.sugarcane.k)"
+        },
+        {
+          "text": "Tomate"
+        },
+        {
+          "text": "$(flcfg:plantable.tomato.n) / $(flcfg:plantable.tomato.p) / $(flcfg:plantable.tomato.k)"
+        },
+        {
+          "text": "Trigo"
+        },
+        {
+          "text": "$(flcfg:plantable.wheat.n) / $(flcfg:plantable.wheat.p) / $(flcfg:plantable.wheat.k)"
+        },
+        {
+          "text": "Pimiento amarillo"
+        },
+        {
+          "text": "$(flcfg:plantable.yellow_bell_pepper.n) / $(flcfg:plantable.yellow_bell_pepper.p) / $(flcfg:plantable.yellow_bell_pepper.k)"
+        }
+      ],
+      "text": "",
+      "title": "Jardinera grande",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "hydroponic",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Arándano rojo"
+        },
+        {
+          "text": "$(flcfg:plantable.cranberry.n) / $(flcfg:plantable.cranberry.p) / $(flcfg:plantable.cranberry.k)"
+        },
+        {
+          "text": "Arroz"
+        },
+        {
+          "text": "$(flcfg:plantable.rice.n) / $(flcfg:plantable.rice.p) / $(flcfg:plantable.rice.k)"
+        }
+      ],
+      "text": "",
+      "title": "Hidroponía",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "trellis",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Mora"
+        },
+        {
+          "text": "$(flcfg:plantable.blackberry.n) / $(flcfg:plantable.blackberry.p) / $(flcfg:plantable.blackberry.k)"
+        },
+        {
+          "text": "Arándano azul"
+        },
+        {
+          "text": "$(flcfg:plantable.blueberry.n) / $(flcfg:plantable.blueberry.p) / $(flcfg:plantable.blueberry.k)"
+        },
+        {
+          "text": "Cornejo enano"
+        },
+        {
+          "text": "$(flcfg:plantable.bunchberry.n) / $(flcfg:plantable.bunchberry.p) / $(flcfg:plantable.bunchberry.k)"
+        },
+        {
+          "text": "Mora ártica"
+        },
+        {
+          "text": "$(flcfg:plantable.cloudberry.n) / $(flcfg:plantable.cloudberry.p) / $(flcfg:plantable.cloudberry.k)"
+        },
+        {
+          "text": "Saúco"
+        },
+        {
+          "text": "$(flcfg:plantable.elderberry.n) / $(flcfg:plantable.elderberry.p) / $(flcfg:plantable.elderberry.k)"
+        },
+        {
+          "text": "Grosella espinosa"
+        },
+        {
+          "text": "$(flcfg:plantable.gooseberry.n) / $(flcfg:plantable.gooseberry.p) / $(flcfg:plantable.gooseberry.k)"
+        },
+        {
+          "text": "Hierba mora"
+        },
+        {
+          "text": "$(flcfg:plantable.nightshade.n) / $(flcfg:plantable.nightshade.p) / $(flcfg:plantable.nightshade.k)"
+        },
+        {
+          "text": "Piña"
+        },
+        {
+          "text": "$(flcfg:plantable.pineapple.n) / $(flcfg:plantable.pineapple.p) / $(flcfg:plantable.pineapple.k)"
+        },
+        {
+          "text": "Frambuesa"
+        },
+        {
+          "text": "$(flcfg:plantable.raspberry.n) / $(flcfg:plantable.raspberry.p) / $(flcfg:plantable.raspberry.k)"
+        },
+        {
+          "text": "Uvas tintas"
+        },
+        {
+          "text": "$(flcfg:plantable.red_grapes.n) / $(flcfg:plantable.red_grapes.p) / $(flcfg:plantable.red_grapes.k)"
+        },
+        {
+          "text": "Sinforicarpo"
+        },
+        {
+          "text": "$(flcfg:plantable.snowberry.n) / $(flcfg:plantable.snowberry.p) / $(flcfg:plantable.snowberry.k)"
+        },
+        {
+          "text": "Fresa"
+        },
+        {
+          "text": "$(flcfg:plantable.strawberry.n) / $(flcfg:plantable.strawberry.p) / $(flcfg:plantable.strawberry.k)"
+        }
+      ],
+      "text": "",
+      "title": "Celosía (1/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Uvas blancas"
+        },
+        {
+          "text": "$(flcfg:plantable.white_grapes.n) / $(flcfg:plantable.white_grapes.p) / $(flcfg:plantable.white_grapes.k)"
+        },
+        {
+          "text": "Baya de gaulteria"
+        },
+        {
+          "text": "$(flcfg:plantable.wintergreen_berry.n) / $(flcfg:plantable.wintergreen_berry.p) / $(flcfg:plantable.wintergreen_berry.k)"
+        }
+      ],
+      "text": "",
+      "title": "Celosía (2/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "bonsai",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Cereza"
+        },
+        {
+          "text": "$(flcfg:plantable.cherry.n) / $(flcfg:plantable.cherry.p) / $(flcfg:plantable.cherry.k)"
+        },
+        {
+          "text": "Cacao"
+        },
+        {
+          "text": "$(flcfg:plantable.cocoa.n) / $(flcfg:plantable.cocoa.p) / $(flcfg:plantable.cocoa.k)"
+        },
+        {
+          "text": "Higo"
+        },
+        {
+          "text": "$(flcfg:plantable.fig.n) / $(flcfg:plantable.fig.p) / $(flcfg:plantable.fig.k)"
+        },
+        {
+          "text": "Manzana verde"
+        },
+        {
+          "text": "$(flcfg:plantable.green_apple.n) / $(flcfg:plantable.green_apple.p) / $(flcfg:plantable.green_apple.k)"
+        },
+        {
+          "text": "Limón"
+        },
+        {
+          "text": "$(flcfg:plantable.lemon.n) / $(flcfg:plantable.lemon.p) / $(flcfg:plantable.lemon.k)"
+        },
+        {
+          "text": "Oliva"
+        },
+        {
+          "text": "$(flcfg:plantable.olive.n) / $(flcfg:plantable.olive.p) / $(flcfg:plantable.olive.k)"
+        },
+        {
+          "text": "Naranja"
+        },
+        {
+          "text": "$(flcfg:plantable.orange.n) / $(flcfg:plantable.orange.p) / $(flcfg:plantable.orange.k)"
+        },
+        {
+          "text": "Melocotón"
+        },
+        {
+          "text": "$(flcfg:plantable.peach.n) / $(flcfg:plantable.peach.p) / $(flcfg:plantable.peach.k)"
+        },
+        {
+          "text": "Ciruela"
+        },
+        {
+          "text": "$(flcfg:plantable.plum.n) / $(flcfg:plantable.plum.p) / $(flcfg:plantable.plum.k)"
+        },
+        {
+          "text": "Manzana roja"
+        },
+        {
+          "text": "$(flcfg:plantable.red_apple.n) / $(flcfg:plantable.red_apple.p) / $(flcfg:plantable.red_apple.k)"
+        }
+      ],
+      "text": "",
+      "title": "Bonsáis",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "hanging",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Plátano"
+        },
+        {
+          "text": "$(flcfg:plantable.banana.n) / $(flcfg:plantable.banana.p) / $(flcfg:plantable.banana.k)"
+        },
+        {
+          "text": "Sandía"
+        },
+        {
+          "text": "$(flcfg:plantable.melon.n) / $(flcfg:plantable.melon.p) / $(flcfg:plantable.melon.k)"
+        },
+        {
+          "text": "Calabaza"
+        },
+        {
+          "text": "$(flcfg:plantable.pumpkin.n) / $(flcfg:plantable.pumpkin.p) / $(flcfg:plantable.pumpkin.k)"
+        },
+        {
+          "text": "Calabacín"
+        },
+        {
+          "text": "$(flcfg:plantable.squash.n) / $(flcfg:plantable.squash.p) / $(flcfg:plantable.squash.k)"
+        }
+      ],
+      "text": "",
+      "title": "Jardinera colgante",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 10
+}

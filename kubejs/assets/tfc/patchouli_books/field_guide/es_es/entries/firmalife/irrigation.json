@@ -1,0 +1,69 @@
+{
+  "name": "Riego",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sprinkler",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En un $(l:firmalife/greenhouse)invernadero$() válido, el $(thing)aspersor$() riega un área de 5×5 en cada una de las 6 capas justo debajo. El de suelo riega las 6 capas superiores. Busca las gotas.$(br2)Cada riego gasta 5 mB. Si no hay gotas, revisa el recinto y luego la $(l:firmalifehardcore/irrigation)reserva y la presión$()."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "firmalife:anvil/sprinkler",
+      "text": "Forja el aspersor con una $(thing)lámina de cobre$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lleva $(thing)tubos de cobre$() hasta la bomba o un depósito conectado. Alimenta el aspersor colgante desde arriba y el de suelo desde abajo.$(br2)El límite de búsqueda por la red es de 64 pasos. No equivale a la altura que puede alcanzar el agua. Prueba primero un tramo corto."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "firmalife:anvil/copper_pipe",
+      "text": "Los tubos también se forjan con láminas de cobre."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:irrigation_tank",
+          "Y": "firmalife:pumping_station"
+        }
+      },
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca la estación de bombeo justo sobre una fuente de agua y conecta el eje. Almacena 500 mB más 500 mB por depósito de riego apilado directamente encima (máximo 3). Al parar el eje, la reserva aún puede alimentar la red si hay presión."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pumping_station",
+      "recipe2": "firmalife:crafting/irrigation_tank"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/oxidized_copper_pipe",
+      "text": "Los tubos oxidados funcionan como los normales, pero no se conectan directamente entre sí los de distinto tipo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_port",
+      "text": "El puerto lleva un tubo para cruzar la pared. También puedes empotrar un depósito en ella."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

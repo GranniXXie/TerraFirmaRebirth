@@ -1,0 +1,23 @@
+{
+  "name": "灌溉系统改造",
+  "category": "tfc:firmalifehardcore",
+  "icon": "firmalife:irrigation_tank",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)水泵站$()有实际储水量。放在水源上方，接入机械动力，转速越高，补水越快。$(br2)基础容量 500 mB；正上方连续叠放$(thing)灌溉水箱$()，每个另加 500 mB，最多计 3 个，总容量 2000 mB。$(br2)先看泵内是否有水，再查$(l:firmalife/irrigation)管网和洒水器$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "泵压",
+      "text": "洒水器每次喷洒消耗 $(thing)5 mB$()。还要满足：$(br2)泵压 = 泵的 Y + 计入容量的水箱数 + 转速（RPM 取整）− 洒水器的 Y $(br2)泵压须 ≥ 0。若低于 0，先降低洒水器或提高转速。停转时可借高度差用掉余水，不会无限补水。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "水箱与穿墙",
+      "text": "把灌溉水箱嵌进墙体当穿墙接口，内外两侧接管即可。水箱属低热阻（0.25）。只有叠在泵正上方的水箱才计入泵容量。$(br2)本包管网搜索上限是 64 步。接不上时，检查管道是否混用了普通铜和氧化铜，试着缩短路线。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

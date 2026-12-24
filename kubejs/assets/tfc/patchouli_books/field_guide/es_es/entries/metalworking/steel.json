@@ -1,0 +1,98 @@
+{
+  "name": "Acero",
+  "category": "tfc:metalworking",
+  "icon": "tfc:metal/ingot/steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)acero$() sirve para fabricar herramientas y $(l:mechanics/armor)armaduras$(). Además del normal, hay $(thing)acero negro$(), $(thing)rojo$() y $(thing)azul$().$(br2)Primero produce $(thing)arrabio$() en el $(l:metalworking/blast_furnace)alto horno$() y viértelo en moldes de $(thing)lingote$()."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/ingot/high_carbon_steel",
+      "text": "Trabaja el $(thing)arrabio$() en el yunque para obtener un lingote de $(thing)acero con alto contenido de carbono$(). Fórjalo de nuevo para obtener $(thing)acero$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "black_steel",
+      "text": "Para fabricar $(thing)acero negro$(), prepara primero una aleación de $(thing)acero débil$() en un $(l:metalworking/crucible)crisol$().",
+      "title": "Acero negro"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/weak_steel",
+      "title": "Acero débil",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Por volumen:$()$(br)$(li)50–70% $(thing)acero$()$(li)15–25% $(thing)níquel$()$(li)15–25% $(thing)bronce negro$()$(br2)Vierte el $(thing)acero débil$() fundido en moldes de lingote."
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/ingot/high_carbon_black_steel",
+      "text": "Suelda un lingote de $(thing)acero débil$() con uno de $(thing)arrabio$(). Forja el $(thing)acero negro con alto contenido de carbono$() en el $(l:metalworking/anvils)yunque$() para obtener $(thing)acero negro$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)acero negro$() sirve para hacer herramientas y $(l:mechanics/armor)armaduras$(). También es indispensable para fabricar $(l:metalworking/steel#blue_steel)acero azul$() y $(l:metalworking/steel#red_steel)acero rojo$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "blue_steel",
+      "text": "El $(thing)acero azul$() y el $(l:metalworking/steel#red_steel)acero rojo$() son las dos aleaciones de mayor nivel. Como con el $(l:metalworking/steel#black_steel)acero negro$(), empieza preparando la aleación débil, en este caso $(thing)acero azul débil$(), en el $(l:metalworking/crucible)crisol$().",
+      "title": "Acero azul"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/weak_blue_steel",
+      "title": "Acero azul débil",
+      "link_recipes": false,
+      "text": "$(bold)Por volumen:$()$(li)50–55% $(thing)acero negro$()$(li)20–25% $(thing)acero$()$(li)10–15% $(thing)bronce de bismuto$()$(li)10–15% $(thing)plata esterlina$()$(br2)Ejemplo en orden:$(br)50/25/15/10 = 100%"
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/ingot/high_carbon_blue_steel",
+      "text": "Suelda un lingote de $(thing)acero azul débil$() con uno de $(l:metalworking/steel#black_steel)acero negro$(). Forja el $(thing)acero azul con alto contenido de carbono$() en el $(l:metalworking/anvils)yunque$() para obtener $(thing)acero azul$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con $(thing)acero azul$() puedes fabricar herramientas, $(l:mechanics/armor)armaduras$() y un $(thing)cubo de acero azul$(). El cubo transporta $(cfg:metalBucketCapacity) de líquido, incluso $(6)lava$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "red_steel",
+      "text": "El $(thing)acero rojo$() comparte el nivel más alto con el $(l:metalworking/steel#blue_steel)acero azul$(). Al igual que con el $(l:metalworking/steel#black_steel)acero negro$(), prepara primero la aleación débil en el $(l:metalworking/crucible)crisol$(): $(thing)acero rojo débil$().",
+      "title": "Acero rojo"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/weak_red_steel",
+      "title": "Acero rojo débil",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Por volumen:$()$(br)$(li)50–55% $(thing)acero negro$()$(li)20–25% $(thing)acero$()$(li)10–15% $(thing)latón$()$(li)10–15% $(thing)oro rosa$()$(br2)"
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/ingot/high_carbon_red_steel",
+      "text": "Suelda un lingote de $(thing)acero rojo débil$() con uno de $(l:metalworking/steel#black_steel)acero negro$(). Forja el $(thing)acero rojo con alto contenido de carbono$() en el $(l:metalworking/anvils)yunque$() para obtener $(thing)acero rojo$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con $(thing)acero rojo$() puedes fabricar herramientas, $(l:mechanics/armor)armaduras$() y un $(thing)cubo de acero rojo$(). El cubo transporta $(cfg:metalBucketCapacity) de líquido, incluso $(6)lava$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8,
+  "extra_recipe_mappings": {
+    "tfc:metal/ingot/pig_iron": 1,
+    "tfc:metal/ingot/high_carbon_steel": 1,
+    "tfc:metal/ingot/steel": 1,
+    "tfc:metal/ingot/weak_steel": 3,
+    "tfc:metal/ingot/high_carbon_black_steel": 4,
+    "tfc:metal/ingot/black_steel": 4,
+    "tfc:metal/ingot/weak_blue_steel": 7,
+    "tfc:metal/ingot/high_carbon_blue_steel": 8,
+    "tfc:metal/ingot/blue_steel": 8,
+    "tfc:metal/ingot/weak_red_steel": 11,
+    "tfc:metal/ingot/high_carbon_red_steel": 12,
+    "tfc:metal/ingot/red_steel": 12
+  }
+}

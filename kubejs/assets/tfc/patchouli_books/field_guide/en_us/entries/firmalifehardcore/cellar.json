@@ -5,22 +5,22 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)FirmaLife HardCore$() has rewritten the cellar system. $(l)No Climate Station needed$() — the system automatically detects qualifying enclosed spaces.$(br2)Core principle: enclose an area with high $(l)thermal resistance$() blocks to reduce indoor temperature fluctuation. Indoor Temp = Base Temp + (Outdoor Temp − Base Temp) × (1 − Average Resistance)."
+      "text": "$(thing)FirmaLife HardCore$() detects enclosed rooms. $(l)No Climate Station needed.$() A cellar's base is 4°C. Avoid a large skylight or the $(l:firmalifehardcore/greenhouse)greenhouse$() base may apply.$(br2)Indoor = base + (outdoor − base) × (1 − average resistance).$(br2)Higher resistance brings the room closer to its base, not always colder."
     },
     {
       "type": "patchouli:text",
-      "title": "Thermal Resistance Tiers",
-      "text": "Blocks are categorized into three resistance tiers:$(br)$(li)$(thing)High (0.75)$(): Sealed Bricks, Sealed Brick Walls$()$(br)$(li)$(thing)Medium (0.55)$(): Full Mud Brick Blocks, Reinforced Soil, Stone, Cobblestone, Rock Blocks, Dirt, Grass, Stone Bricks, Planks, Logs, Wattle, Support Beams, Obsidian$()$(br)$(li)$(thing)Low (0.25)$(): Glass, Glass Panes, Metal Blocks$()$(br2)Doors count as medium resistance. Double doors get a $(thing)4×$() multiplier."
+      "title": "Thermal Resistance",
+      "text": "$(li)$(thing)High (0.75)$(): sealed bricks and variants.$()$(br)$(li)$(thing)Medium (0.55)$(): full mud brick blocks, reinforced soil, stone, cobble, dirt, grass, planks, logs.$()$(br)$(li)$(thing)Low (0.25)$(): glass, panes, metal blocks, irrigation tanks.$()$(br2)Doors count as medium. Place two in line, one directly behind the other. The $(thing)4×$() multiplier applies to the doors only."
     },
     {
       "type": "patchouli:text",
       "title": "Preservation Tiers",
-      "text": "Lower effective temperature = better preservation:$(br)$(li)$(thing)SHELVED$(): ≤ 16°C, basic preservation$()$(br)$(li)$(thing)SHELVED_2$(): ≤ 8°C, moderate preservation$()$(br)$(li)$(thing)SHELVED_3$(): ≤ 0°C, optimal preservation$()$(br2)Spaces above 16°C provide no preservation. Build cellars in cold biomes for the best results."
+      "text": "Thresholds use the $(thing)effective indoor temperature$(), including the boundary:$(br)$(li)≤ 16°C: tier 1.$()$(br)$(li)≤ 8°C: tier 2.$()$(br)$(li)≤ 0°C: tier 3.$()$(br2)Above 16°C there is no cellar bonus. Compare the remaining shelf life of food from the same batch, not just outdoor readings."
     },
     {
       "type": "patchouli:text",
       "title": "Building Tips",
-      "text": "$(li)Use high-resistance blocks (e.g. Sealed Bricks) for walls.$()$(br)$(li)Double doors are much more effective than single doors (4× bonus).$()$(br)$(li)Size limits: horizontal span ≤ 24 blocks, vertical ≤ 8 blocks.$()$(br)$(li)Place Food Shelves, Hangers, or Large Vessels inside after construction — they auto-receive preservation.$()$(br)$(li)Use a $(thing)Thermometer$()'s redstone signal to gauge indoor temperature.$()"
+      "text": "$(li)Size limits: horizontal span ≤ 24 blocks, vertical ≤ 8 blocks.$()$(br)$(li)Place food shelves, hangers or large vessels inside. Store food and seal vessels there.$()$(br)$(li)Watch a $(thing)thermometer$()'s redstone signal for temperature changes.$()$(br2)See $(l:firmalife/cellar)building recipes$() or $(l:firmalifehardcore/climate_station)room checks$()."
     }
   ],
   "read_by_default": true,

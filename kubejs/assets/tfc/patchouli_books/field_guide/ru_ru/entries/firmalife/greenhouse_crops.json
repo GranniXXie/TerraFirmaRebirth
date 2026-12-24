@@ -1,0 +1,575 @@
+{
+  "name": "Тепличные культуры",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/cranberry.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Выберите $(l:firmalife/planters)лоток$() и найдите культуру в его таблице. В этой сборке у $(l:firmalife/greenhouse)теплиц$() нет уровней. Материал стен не открывает новые культуры.$(br2)Пшеницу сажают в большой лоток, рис — в гидропонный. Если рост остановился, проверьте помещение, свет, температуру и воду."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)N / P / K$() — расход $(l:food/fertilizers)азота, фосфора и калия$() за время роста.$(br2)У всех $(l:firmalife/herbs_and_spices)пряных трав$() одинаковые потребности, поэтому они занимают одну строку."
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "quad",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Люцерна"
+        },
+        {
+          "text": "$(flcfg:plantable.alfalfa.n) / $(flcfg:plantable.alfalfa.p) / $(flcfg:plantable.alfalfa.k)"
+        },
+        {
+          "text": "Свёкла"
+        },
+        {
+          "text": "$(flcfg:plantable.beet.n) / $(flcfg:plantable.beet.p) / $(flcfg:plantable.beet.k)"
+        },
+        {
+          "text": "Капуста"
+        },
+        {
+          "text": "$(flcfg:plantable.cabbage.n) / $(flcfg:plantable.cabbage.p) / $(flcfg:plantable.cabbage.k)"
+        },
+        {
+          "text": "Рапс"
+        },
+        {
+          "text": "$(flcfg:plantable.canola.n) / $(flcfg:plantable.canola.p) / $(flcfg:plantable.canola.k)"
+        },
+        {
+          "text": "Морковь"
+        },
+        {
+          "text": "$(flcfg:plantable.carrot.n) / $(flcfg:plantable.carrot.p) / $(flcfg:plantable.carrot.k)"
+        },
+        {
+          "text": "Маниок"
+        },
+        {
+          "text": "$(flcfg:plantable.cassava.n) / $(flcfg:plantable.cassava.p) / $(flcfg:plantable.cassava.k)"
+        },
+        {
+          "text": "Чеснок"
+        },
+        {
+          "text": "$(flcfg:plantable.garlic.n) / $(flcfg:plantable.garlic.p) / $(flcfg:plantable.garlic.k)"
+        },
+        {
+          "text": "Пряные травы"
+        },
+        {
+          "text": "$(flcfg:plantable.basil.n) / $(flcfg:plantable.basil.p) / $(flcfg:plantable.basil.k)"
+        },
+        {
+          "text": "Чечевица"
+        },
+        {
+          "text": "$(flcfg:plantable.lentil.n) / $(flcfg:plantable.lentil.p) / $(flcfg:plantable.lentil.k)"
+        },
+        {
+          "text": "Лук"
+        },
+        {
+          "text": "$(flcfg:plantable.onion.n) / $(flcfg:plantable.onion.p) / $(flcfg:plantable.onion.k)"
+        },
+        {
+          "text": "Арахис"
+        },
+        {
+          "text": "$(flcfg:plantable.peanut.n) / $(flcfg:plantable.peanut.p) / $(flcfg:plantable.peanut.k)"
+        },
+        {
+          "text": "Картофель"
+        },
+        {
+          "text": "$(flcfg:plantable.potato.n) / $(flcfg:plantable.potato.p) / $(flcfg:plantable.potato.k)"
+        }
+      ],
+      "text": "",
+      "title": "Малые растения (1/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Редис"
+        },
+        {
+          "text": "$(flcfg:plantable.radish.n) / $(flcfg:plantable.radish.p) / $(flcfg:plantable.radish.k)"
+        },
+        {
+          "text": "Соевые бобы"
+        },
+        {
+          "text": "$(flcfg:plantable.soybean.n) / $(flcfg:plantable.soybean.p) / $(flcfg:plantable.soybean.k)"
+        }
+      ],
+      "text": "",
+      "title": "Малые растения (2/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "large",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Ячмень"
+        },
+        {
+          "text": "$(flcfg:plantable.barley.n) / $(flcfg:plantable.barley.p) / $(flcfg:plantable.barley.k)"
+        },
+        {
+          "text": "Горох"
+        },
+        {
+          "text": "$(flcfg:plantable.green_bean.n) / $(flcfg:plantable.green_bean.p) / $(flcfg:plantable.green_bean.k)"
+        },
+        {
+          "text": "Джут"
+        },
+        {
+          "text": "$(flcfg:plantable.jute.n) / $(flcfg:plantable.jute.p) / $(flcfg:plantable.jute.k)"
+        },
+        {
+          "text": "Кукуруза"
+        },
+        {
+          "text": "$(flcfg:plantable.maize.n) / $(flcfg:plantable.maize.p) / $(flcfg:plantable.maize.k)"
+        },
+        {
+          "text": "Овёс"
+        },
+        {
+          "text": "$(flcfg:plantable.oat.n) / $(flcfg:plantable.oat.p) / $(flcfg:plantable.oat.k)"
+        },
+        {
+          "text": "Папирус"
+        },
+        {
+          "text": "$(flcfg:plantable.papyrus.n) / $(flcfg:plantable.papyrus.p) / $(flcfg:plantable.papyrus.k)"
+        },
+        {
+          "text": "Красный перец"
+        },
+        {
+          "text": "$(flcfg:plantable.red_bell_pepper.n) / $(flcfg:plantable.red_bell_pepper.p) / $(flcfg:plantable.red_bell_pepper.k)"
+        },
+        {
+          "text": "Рожь"
+        },
+        {
+          "text": "$(flcfg:plantable.rye.n) / $(flcfg:plantable.rye.p) / $(flcfg:plantable.rye.k)"
+        },
+        {
+          "text": "Сахарный тростник"
+        },
+        {
+          "text": "$(flcfg:plantable.sugarcane.n) / $(flcfg:plantable.sugarcane.p) / $(flcfg:plantable.sugarcane.k)"
+        },
+        {
+          "text": "Помидор"
+        },
+        {
+          "text": "$(flcfg:plantable.tomato.n) / $(flcfg:plantable.tomato.p) / $(flcfg:plantable.tomato.k)"
+        },
+        {
+          "text": "Пшеница"
+        },
+        {
+          "text": "$(flcfg:plantable.wheat.n) / $(flcfg:plantable.wheat.p) / $(flcfg:plantable.wheat.k)"
+        },
+        {
+          "text": "Жёлтый перец"
+        },
+        {
+          "text": "$(flcfg:plantable.yellow_bell_pepper.n) / $(flcfg:plantable.yellow_bell_pepper.p) / $(flcfg:plantable.yellow_bell_pepper.k)"
+        }
+      ],
+      "text": "",
+      "title": "Большие растения",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "hydroponic",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Клюква"
+        },
+        {
+          "text": "$(flcfg:plantable.cranberry.n) / $(flcfg:plantable.cranberry.p) / $(flcfg:plantable.cranberry.k)"
+        },
+        {
+          "text": "Рис"
+        },
+        {
+          "text": "$(flcfg:plantable.rice.n) / $(flcfg:plantable.rice.p) / $(flcfg:plantable.rice.k)"
+        }
+      ],
+      "text": "",
+      "title": "Гидропонный лоток",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "trellis",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Ежевика"
+        },
+        {
+          "text": "$(flcfg:plantable.blackberry.n) / $(flcfg:plantable.blackberry.p) / $(flcfg:plantable.blackberry.k)"
+        },
+        {
+          "text": "Черника"
+        },
+        {
+          "text": "$(flcfg:plantable.blueberry.n) / $(flcfg:plantable.blueberry.p) / $(flcfg:plantable.blueberry.k)"
+        },
+        {
+          "text": "Кизил"
+        },
+        {
+          "text": "$(flcfg:plantable.bunchberry.n) / $(flcfg:plantable.bunchberry.p) / $(flcfg:plantable.bunchberry.k)"
+        },
+        {
+          "text": "Морошка"
+        },
+        {
+          "text": "$(flcfg:plantable.cloudberry.n) / $(flcfg:plantable.cloudberry.p) / $(flcfg:plantable.cloudberry.k)"
+        },
+        {
+          "text": "Бузина"
+        },
+        {
+          "text": "$(flcfg:plantable.elderberry.n) / $(flcfg:plantable.elderberry.p) / $(flcfg:plantable.elderberry.k)"
+        },
+        {
+          "text": "Крыжовник"
+        },
+        {
+          "text": "$(flcfg:plantable.gooseberry.n) / $(flcfg:plantable.gooseberry.p) / $(flcfg:plantable.gooseberry.k)"
+        },
+        {
+          "text": "Паслён"
+        },
+        {
+          "text": "$(flcfg:plantable.nightshade.n) / $(flcfg:plantable.nightshade.p) / $(flcfg:plantable.nightshade.k)"
+        },
+        {
+          "text": "Ананас"
+        },
+        {
+          "text": "$(flcfg:plantable.pineapple.n) / $(flcfg:plantable.pineapple.p) / $(flcfg:plantable.pineapple.k)"
+        },
+        {
+          "text": "Малина"
+        },
+        {
+          "text": "$(flcfg:plantable.raspberry.n) / $(flcfg:plantable.raspberry.p) / $(flcfg:plantable.raspberry.k)"
+        },
+        {
+          "text": "Красный виноград"
+        },
+        {
+          "text": "$(flcfg:plantable.red_grapes.n) / $(flcfg:plantable.red_grapes.p) / $(flcfg:plantable.red_grapes.k)"
+        },
+        {
+          "text": "Снежноягодник"
+        },
+        {
+          "text": "$(flcfg:plantable.snowberry.n) / $(flcfg:plantable.snowberry.p) / $(flcfg:plantable.snowberry.k)"
+        },
+        {
+          "text": "Клубника"
+        },
+        {
+          "text": "$(flcfg:plantable.strawberry.n) / $(flcfg:plantable.strawberry.p) / $(flcfg:plantable.strawberry.k)"
+        }
+      ],
+      "text": "",
+      "title": "Опоры для кустов (1/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Белый виноград"
+        },
+        {
+          "text": "$(flcfg:plantable.white_grapes.n) / $(flcfg:plantable.white_grapes.p) / $(flcfg:plantable.white_grapes.k)"
+        },
+        {
+          "text": "Брусника"
+        },
+        {
+          "text": "$(flcfg:plantable.wintergreen_berry.n) / $(flcfg:plantable.wintergreen_berry.p) / $(flcfg:plantable.wintergreen_berry.k)"
+        }
+      ],
+      "text": "",
+      "title": "Опоры для кустов (2/2)",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "bonsai",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Вишня"
+        },
+        {
+          "text": "$(flcfg:plantable.cherry.n) / $(flcfg:plantable.cherry.p) / $(flcfg:plantable.cherry.k)"
+        },
+        {
+          "text": "Какао"
+        },
+        {
+          "text": "$(flcfg:plantable.cocoa.n) / $(flcfg:plantable.cocoa.p) / $(flcfg:plantable.cocoa.k)"
+        },
+        {
+          "text": "Инжир"
+        },
+        {
+          "text": "$(flcfg:plantable.fig.n) / $(flcfg:plantable.fig.p) / $(flcfg:plantable.fig.k)"
+        },
+        {
+          "text": "Зелёное яблоко"
+        },
+        {
+          "text": "$(flcfg:plantable.green_apple.n) / $(flcfg:plantable.green_apple.p) / $(flcfg:plantable.green_apple.k)"
+        },
+        {
+          "text": "Лимон"
+        },
+        {
+          "text": "$(flcfg:plantable.lemon.n) / $(flcfg:plantable.lemon.p) / $(flcfg:plantable.lemon.k)"
+        },
+        {
+          "text": "Оливки"
+        },
+        {
+          "text": "$(flcfg:plantable.olive.n) / $(flcfg:plantable.olive.p) / $(flcfg:plantable.olive.k)"
+        },
+        {
+          "text": "Апельсин"
+        },
+        {
+          "text": "$(flcfg:plantable.orange.n) / $(flcfg:plantable.orange.p) / $(flcfg:plantable.orange.k)"
+        },
+        {
+          "text": "Персик"
+        },
+        {
+          "text": "$(flcfg:plantable.peach.n) / $(flcfg:plantable.peach.p) / $(flcfg:plantable.peach.k)"
+        },
+        {
+          "text": "Слива"
+        },
+        {
+          "text": "$(flcfg:plantable.plum.n) / $(flcfg:plantable.plum.p) / $(flcfg:plantable.plum.k)"
+        },
+        {
+          "text": "Красное яблоко"
+        },
+        {
+          "text": "$(flcfg:plantable.red_apple.n) / $(flcfg:plantable.red_apple.p) / $(flcfg:plantable.red_apple.k)"
+        }
+      ],
+      "text": "",
+      "title": "Лоток для бонсая",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "anchor": "hanging",
+      "strings": [
+        {
+          "text": "Культура",
+          "bold": true
+        },
+        {
+          "text": "N / P / K",
+          "bold": true
+        },
+        {
+          "text": "Банан"
+        },
+        {
+          "text": "$(flcfg:plantable.banana.n) / $(flcfg:plantable.banana.p) / $(flcfg:plantable.banana.k)"
+        },
+        {
+          "text": "Арбуз"
+        },
+        {
+          "text": "$(flcfg:plantable.melon.n) / $(flcfg:plantable.melon.p) / $(flcfg:plantable.melon.k)"
+        },
+        {
+          "text": "Тыква"
+        },
+        {
+          "text": "$(flcfg:plantable.pumpkin.n) / $(flcfg:plantable.pumpkin.p) / $(flcfg:plantable.pumpkin.k)"
+        },
+        {
+          "text": "Кабачок"
+        },
+        {
+          "text": "$(flcfg:plantable.squash.n) / $(flcfg:plantable.squash.p) / $(flcfg:plantable.squash.k)"
+        }
+      ],
+      "text": "",
+      "title": "Подвесной лоток",
+      "legend": [],
+      "columns": 1,
+      "first_column_width": 110,
+      "column_width": 110,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 10
+}

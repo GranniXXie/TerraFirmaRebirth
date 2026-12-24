@@ -1,0 +1,33 @@
+{
+  "name": "Bodegas",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)bodega$() no necesita $(l:firmalife/climate_station)estación climática$(). Cierra un espacio de hasta 24 bloques en horizontal y 8 en vertical. Usa un techo opaco para no crear un invernadero.$(br2)La base de 4°C no es una temperatura fija. Un buen aislamiento mantiene el interior más cerca de esa base. Consulta $(l:firmalifehardcore/cellar)las nuevas reglas$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "firmalife:cellar",
+      "name": "Ejemplo de bodega",
+      "text": "Esquema antiguo. Omite la estación y tapa los huecos con bloques aislantes.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sealed_bricks",
+      "recipe2": "firmalife:crafting/sealed_brick_door"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Consigue $(thing)cera$() mediante la $(l:firmalife/beekeeping)apicultura$(). Empieza con tablones, piedra o bloques enteros de adobe (0,55) y mejora con ladrillos sellados (0,75). El cristal y los bloques de metal solo dan 0,25.$(br2)El factor 4× de la puerta doble no se aplica a toda la sala. Aquí puedes $(l:firmalife/cheese#aging)madurar queso$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca dentro $(l:firmalife/food_shelves)estantes$(), $(l:firmalife/hangers)colgadores$() o vasijas grandes. Mira la $(thing)temperatura efectiva$(): la conservación empieza a ≤ 16°C, pasa al nivel 2 a ≤ 8°C y al 3 a ≤ 0°C. Por encima de 16°C no hay bonificación.$(br2)Compruébalo desde dentro con $(thing)/flhc cellar info$() (permiso de nivel 2)."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

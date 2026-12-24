@@ -1,0 +1,23 @@
+{
+  "name": "Nuevo sistema de riego",
+  "category": "tfc:firmalifehardcore",
+  "icon": "firmalife:irrigation_tank",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)estación de bombeo$() almacena agua. Colócala sobre una fuente de agua y conecta el eje. A más velocidad, antes se llena.$(br2)Parte de 500 mB. Cada $(thing)depósito de riego$() apilado justo encima añade 500 mB, hasta 3 depósitos y 2000 mB en total.$(br2)Comprueba la reserva antes de revisar $(l:firmalife/irrigation)tubos y aspersores$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Presión de la bomba",
+      "text": "Cada riego consume $(thing)5 mB$(). Comprueba la presión:$(br2)Presión = Y de la bomba + depósitos que suman capacidad + RPM sin decimales − Y del aspersor.$(br2)Debe ser ≥ 0. Si es negativa, baja el aspersor o acelera la bomba. Sin giro, la gravedad permite gastar la reserva, pero no reponerla."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cruzar la pared",
+      "text": "Encaja un depósito en la pared y conecta tubos a ambos lados. Sella el hueco, pero su resistencia es baja (0,25). Solo los depósitos sobre la bomba amplían su capacidad.$(br2)La búsqueda por la red tiene un límite de 64 pasos. Acorta el recorrido y evita unir tubos normales con oxidados."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

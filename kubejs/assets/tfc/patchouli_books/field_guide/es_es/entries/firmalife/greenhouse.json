@@ -1,0 +1,74 @@
+{
+  "name": "Invernadero",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "FirmaLife HardCore detecta el $(thing)invernadero$() automáticamente. No hay niveles por material ni hace falta una $(l:firmalife/climate_station)estación climática$().$(br2)Como en la $(l:firmalife/cellar)bodega$(), cierra un espacio de hasta 24 bloques en horizontal y 8 en vertical. Al menos el $(thing)50%$() del techo debe ser de cristal válido con el cielo despejado encima."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Prueba con paredes de piedra o tablones y un techo de bloques de cristal normal o teñido. También cuentan el vidrio colado de TFC y las piezas de techo de Firmalife.$(br2)Los paneles de cristal y de pared no cuentan. En un techo de 10 bloques bastan 5 válidos con cielo despejado. Si tapas uno, solo queda el 40%."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La madera tratada, el cobre, el hierro y el acero inoxidable son opciones de construcción. Solo el último no envejece.$(br2)Resistencia térmica: 0,75 para ladrillos sellados; 0,55 para bloques enteros de adobe, tierra reforzada, piedra o tablones; 0,25 para cristal y bloques de metal."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "treated_lumber",
+      "recipe": "firmalife:crafting/treated_lumber",
+      "text": "Aplica $(l:firmalife/beekeeping#beeswax)cera de abeja$() a la madera. La $(thing)madera tratada$() sirve para las piezas del invernadero y para hacer corchos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si p es la fracción del techo de cristal válido con cielo despejado, la base del invernadero es 4 + 40p (°C): 24°C con la mitad y 44°C con todo el techo.$(br2)La temperatura real también depende del exterior y de la resistencia media. Consulta el $(l:firmalifehardcore/greenhouse)cálculo y la comprobación$().",
+      "title": "Techo y temperatura"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puedes combinar paredes, puertas, tejados inclinados, remates, paneles de pared y de techo y trampillas. No dejes huecos. Un puerto de riego en la pared no sustituye al cristal del techo.$(br2)Ejecuta $(thing)/flhc cellar info$() (permiso de nivel 2) desde dentro."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Diseños antiguos, no niveles ni requisitos. Omite la estación.",
+      "multiblocks": [
+        "firmalife:treated_wood_greenhouse",
+        "firmalife:copper_greenhouse",
+        "firmalife:iron_greenhouse",
+        "firmalife:stainless_steel_greenhouse"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las $(l:firmalife/planters)jardineras$() sirven para cultivar, no son parte obligatoria de la estructura. Los $(l:firmalife/irrigation)aspersores$() también reciben el efecto. El sistema puede dejar de registrar una sala vacía al revisarla.$(br2)Las $(l:tfcr/pack_changes#hives)colmenas del invernadero$() siguen necesitando flores y una colonia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las cuatro páginas siguientes muestran las piezas de hierro. Para otros acabados, busca las variantes con madera tratada o varillas de cobre o de $(l:firmalife/stainless_steel)acero inoxidable$(). El puerto requiere la pared correspondiente y un tubo de cobre."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_door",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof_top"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_trapdoor",
+      "recipe2": "firmalife:crafting/iron_greenhouse_panel_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_panel_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_port"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7
+}
