@@ -28,6 +28,10 @@ ServerEvents.tags('fluid', event => {
         'electroenergetics:plant_oil'
     ])
 
+    // 森罗果盆与酒桶使用同一个源流体。仅开放转运和储存，不把果汁加入饮用/葡萄汁标签。
+    event.add('tfc:usable_in_wooden_bucket', 'kaleidoscope_tavern:sweet_berries_juice')
+    event.add('tfc:usable_in_barrel', 'kaleidoscope_tavern:sweet_berries_juice')
+
     // 酵种液容器扩充：大缸/锅/搅拌碗（firmalife 的 vat/mixing_bowl 标签都桥接 tfc:usable_in_pot），
     // 以及陶壶（只进 usable_in_jug 白名单，不进 drinkables，拿得起喝不了）
     event.add('tfc:usable_in_pot', 'firmalife:yeast_starter')

@@ -615,7 +615,8 @@ ServerEvents.recipes(event => {
                 type: 'create:filling',
                 ingredients: [
                     {item: 'kubejs:unfinished_pulp'},
-                    {type: 'neoforge:single', fluid: 'minecraft:water', amount: 200}
+                    // 仅淡水（含保留河水 ID 的管线），不接受海水、温泉水。
+                    {type: 'neoforge:tag', tag: 'tfc:any_fresh_water', amount: 200}
                 ],
                 results: [{id: 'kubejs:unfinished_pulp'}]
             }
