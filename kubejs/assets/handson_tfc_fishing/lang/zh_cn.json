@@ -1,0 +1,14 @@
+{
+  "item.handson_tfc_fishing.bone_hook": "骨钩",
+  "item.handson_tfc_fishing.rod": "手作钓竿",
+  "item.handson_tfc_fishing.cork_float": "软木浮漂",
+  "item.handson_tfc_fishing.angler_journal": "垂钓笔记",
+  "item.handson_tfc_fishing.rod.blank.wooden": "手作钓竿",
+  "item.handson_tfc_fishing.rod.rigged.wooden": "装好线组的手作钓竿",
+  "item.handson_tfc_fishing.rod.blank.bound": "绑扎钓竿",
+  "item.handson_tfc_fishing.rod.blank.seasoned": "干燥木钓竿",
+  "item.handson_tfc_fishing.rod.rigged.bound": "装好线组的绑扎钓竿",
+  "item.handson_tfc_fishing.rod.rigged.seasoned": "装好线组的干燥木钓竿",
+  "item.handson_tfc_fishing.tackle_basket": "渔具篮",
+  "block.handson_tfc_fishing.tackle_basket": "渔具篮"
+}

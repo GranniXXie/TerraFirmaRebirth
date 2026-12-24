@@ -766,5 +766,31 @@
 			x: 6.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["65A7A76B0E1D979E"]
+			icon: { id: "firmapost:mailbox/oak" }
+			id: "72AAB4000B000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000B010001"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["72AAB4000B000001"]
+			icon: { id: "firmapost:post_box/oak" }
+			id: "72AAB4000B000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000B010002"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
 	]
 }

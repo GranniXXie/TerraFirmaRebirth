@@ -1,0 +1,6 @@
+{
+  "item.alekiships.rowboat_icon_only": "Rowboat",
+  "item.alekiships.sloop_icon_only": "Sloop",
+  "alekiships.entityMultiblock.assembled": "The frames come together into a hull.",
+  "alekiships.entityMultiblock.matchFail": "The hull is not finished yet. Check the frames, planks, bolts and fittings against the field guide."
+}

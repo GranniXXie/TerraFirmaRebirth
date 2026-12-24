@@ -1,0 +1,8 @@
+{
+  "block.simulatedhoses.fluid_quick_connect": "流体快接头",
+  "block.simulatedhoses.hose_winch": "软管卷盘",
+  "block.simulatedhoses.hose_connector": "软管接头",
+  "block.simulatedhoses.magnetic_hose_connector": "磁吸软管接头",
+  "block.simulatedhoses.pressure_nozzle": "加压喷嘴",
+  "item.simulatedhoses.hose_coupler": "软管连接器"
+}

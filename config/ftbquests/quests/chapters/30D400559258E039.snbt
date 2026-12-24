@@ -344,5 +344,83 @@
 			x: -0.5d
 			y: -1.5d
 		}
+		{
+			dependencies: ["73BBB17D0DB1E4FC"]
+			id: "72AAB4000D000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000D010001"
+				item: { count: 1, id: "createdieselgenerators:oil_scanner" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["72AAB4000D000001"]
+			id: "72AAB4000D000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000D010002"
+				item: { count: 1, id: "createdieselgenerators:pumpjack_hole" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["72AAB4000D000002"]
+			id: "72AAB4000D000003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000D010003"
+				item: { count: 1, id: "createdieselgenerators:distillation_controller" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["684FD1CC8061A1BA"]
+			id: "72AAB4000D000004"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000D010004"
+				item: { count: 1, id: "createdieselgenerators:diesel_engine" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.8d
+		}
+		{
+			dependencies: ["72AAB4000D000004"]
+			id: "72AAB4000D000005"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000D010005"
+				item: { count: 1, id: "westernpump:fuel_pump" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.8d
+		}
+		{
+			dependencies: ["72AAB4000D000005"]
+			id: "72AAB4000D000006"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000D010006"
+				item: { count: 1, id: "simulatedhoses:fluid_quick_connect" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.8d
+		}
 	]
 }

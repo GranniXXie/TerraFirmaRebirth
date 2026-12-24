@@ -1,0 +1,8 @@
+{
+  "block.simulatedhoses.fluid_quick_connect": "Быстроразъёмная муфта для жидкостей",
+  "block.simulatedhoses.hose_winch": "Катушка для шланга",
+  "block.simulatedhoses.hose_connector": "Штуцер для шланга",
+  "block.simulatedhoses.magnetic_hose_connector": "Магнитный штуцер",
+  "block.simulatedhoses.pressure_nozzle": "Напорная насадка",
+  "item.simulatedhoses.hose_coupler": "Муфта для шланга"
+}

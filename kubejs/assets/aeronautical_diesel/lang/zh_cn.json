@@ -1,0 +1,8 @@
+{
+  "block.aeronautical_diesel.fuel_alarm": "低油量报警器",
+  "block.aeronautical_diesel.fuel_tank": "航空油箱",
+  "block.aeronautical_diesel.fuel_tank_fill_port": "油箱加注口",
+  "block.aeronautical_diesel.engine_cutoff_lever": "发动机停机拉杆",
+  "block.aeronautical_diesel.wireless_cutoff_transmitter": "无线停机发射器",
+  "block.aeronautical_diesel.wireless_cutoff_receiver": "无线停机接收器"
+}

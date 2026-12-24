@@ -242,7 +242,7 @@
 	quest.055FFAB83C1BE571.quest_desc: [
 		"The contraption controls block operates machines mounted on a contraption. Install it, right-click it, and toggle whether the contraption's machines run. Set a filter to control specific machines only."
 			"The Linked Controller works handheld on any bound contraption. If you want it lectern-mounted, bind it to the lectern on the ground BEFORE assembly — lecterns inside a physics structure cannot be converted. Note: repeated assembly and disassembly of physics structures makes the lectern lose the controller's binding data; on aircraft, prefer the ship helm and controls."
-]
+	]
 	quest.055FFAB83C1BE571.title: "Advanced Contraptions"
 	quest.057BFABF2D5AED4C.quest_desc: [
 		"The diesel generator is the highest-output generator in Immersive Engineering, burning biodiesel for 4096 FE/t."
@@ -1632,7 +1632,7 @@
 		""
 		"There are no surface nuggets. Check tuff outcrops with a prospector’s pick first. Near lava, sample sideways from solid ground and don’t dig under your feet."
 		""
-		"Grind sulfur in a quern and check the gunpowder recipe in JEI."
+		"Use a Create Millstone for sulfur ore. For the quern route, first hammer the ore into rocky chunks, grind those into dirty dust, then wash it. Check sulfur powder in JEI."
 	]
 	quest.32CCA4DFDD85BD46.quest_subtitle: "Metamorphic or intrusive rock near lava"
 	quest.32CCA4DFDD85BD46.title: "Sulfur"
@@ -3369,7 +3369,7 @@
 	]
 	quest.61EB56B64769566A.title: "Death Penalty"
 	quest.621EBB2650EAE6B1.quest_desc: [
-		"The refinery mainly makes biodiesel (mixing seed oil and ethanol), but it can blend other fluids for production too. Refining requires a catalyst — the catalyst isn't consumed, but nothing reacts without it."
+		"Use separate pipes for plant oil and ethanol. Add saltpeter dust as catalyst and connect power. If the refinery stalls, check both input tanks, the catalyst and the redstone control."
 		""
 		"Two fluids enter the refinery's ends; the mixture exits the middle. Extract with pipes, or scoop it out with a container in the UI. The refinery has a redstone control panel to switch it on and off."
 	]
@@ -3853,14 +3853,12 @@
 		"Their output is low — good for manually switching certain machines."
 	]
 	quest.73B13479C0974BB1.quest_desc: [
-		"The blaze burner is a multi-purpose block with two crafting routes: go to the Nether, craft an empty one from netherrack, and catch a blaze — or forge an empty one from wrought iron double ingots and heat it to white-hot."
-		""
-		"Its normal state is \"burning\", fed with anything that has a \"fuel\" recipe in JEI. Liquid fuels like creosote work too, delivered by fluid pipes."
-		""
-		"Certain special fuels put the burner into \"superheated\" mode, unlocking more functions — feed it a blaze cake or biodiesel."
+		"Forge a wrought iron double ingot into an empty burner on a tier 3 or better anvil, then heat it to 1540°C. Alternatively, craft an empty burner from netherrack and plates and catch a blaze in the Nether."
+		"Try bituminous coal for regular heat. Creosote and ordinary biodiesel supplied by pipe also give regular heat. Use a blaze cake or high-power biodiesel for superheating."
+		"Portable engines and blaze burners have separate fuel lists. Check the heat tier as well as the fuel."
 	]
-	quest.73B13479C0974BB1.quest_subtitle: "Create's one and only designated workhorse"
-	quest.73B13479C0974BB1.title: "Catching a Blaze"
+	quest.73B13479C0974BB1.quest_subtitle: "Two ways to start"
+	quest.73B13479C0974BB1.title: "Light your first burner"
 	quest.73BBB17D0DB1E4FC.quest_desc: [
 		"The mechanical pump moves fluids through pipes and needs power. The arrow on top shows its direction."
 		""
@@ -4335,7 +4333,7 @@
 		""
 		"Note: hides and leather can't go into the sewing table — sewing only accepts cloth. To process hides, follow the tanning line instead."
 		""
-		"Once in the Metal Age, you can cast metal fish hooks and make a fishing rod. Fishing steps are in the book — or skip the formalities and dive in to grab fish directly."
+		"A bone and flint make a hook for hands-on fishing in the Stone Age. Later, forge metal hooks on the anvil. The two types of pole have different controls."
 	]
 	quest.7E8A3623D862BC62.quest_subtitle: "A true primitive man"
 	quest.7E8A3623D862BC62.title: "Bone Work"
@@ -4749,7 +4747,7 @@
 		"Purple: 15–28°C, humidity 63+, fruits in fall. Red: 20–32°C, humidity 82+, fruits in summer."
 		"White: 12–26°C, humidity 60+, fruits in fall. Green is the hardiest: -20–30°C, humidity 56+, fruits in summer."
 		"Check the grape's \"Climate Requirement\" in JEI for this table; aim Jade at a trellis to see live suitability."
-		"Wrong climate only stalls the vine — it never withers. And inside a greenhouse or cellar, grapes ignore the season entirely. Build one and enjoy off-season harvests."
+		"Outdoors, wait for the right season. Only a detected greenhouse can bypass the season check. Temperature and moisture still matter. A cellar cannot produce an off-season crop. Check the room with a thermometer, then inspect the vine."
 	]
 	quest.7B2E000000000003.quest_subtitle: "Four grapes, four tempers"
 	quest.7B2E000000000003.title: "Read the Sky, Grow the Grape"
@@ -4799,8 +4797,8 @@
 	quest.7B2E00000000000C.quest_desc: [
 		"Bar counters, stools, sofas, cabinets, glassware holders, chalkboard menus, warm string lights... the Kaleidoscope set has every wooden fitting a tavern needs."
 		"Build a little tavern of your own, line the racks with your vintages, and welcome travelers in from the road."
-			"Kaleidoscope's pots, steamers, cutting boards, brew barrels, taps and bar stools all work on Create contraptions — a food truck or a flying tavern, your call."
-]
+		"Give the tavern a permanent brewing room. All 27 blocks belong to one barrel and Carry On cannot lift it. For a travelling bar, pack bottled wine and leave the full barrel in place."
+	]
 	quest.7B2E00000000000C.title: "Open Your Own Tavern"
 	quest.7DA4ADB609684513.quest_desc: [
 		"Arrange four plank blocks around a twig in a cross for one wooden wheel. Surround it with eight more planks to make a large wheel."
@@ -4859,14 +4857,11 @@
 	quest.5E1A2B3C4D5E6F70.quest_subtitle: "Insulation without a single ingot"
 	quest.5E1A2B3C4D5E6F70.title: "Mud Bricks & Cellar Walls"
 	quest.7D3E4A5B6C7D8E9F.quest_desc: [
-		"This pack runs TFC: Real World — the world is not random, it is our planet. Continents, oceans, elevation and Köppen climate zones all come from real geographic data (Equal Earth projection)."
-		""
-		"By default you spawn near the real coordinates of Beijing, China (39.9°N, 116.4°E). Temperature and rainfall vary realistically with latitude: colder toward the poles, hotter toward the equator, and season length follows latitude too."
-		""
-		"Tip: the Earth is round — keep heading north and you really will reach the North Pole. Mark waypoints in JourneyMap before any expedition, and plan your way home first."
+		"TFC Real World uses real geography to shape the continents and climate zones. City markers are good meeting points."
+		"After landing, look for drinking water, clay and shelter. Mark your camp in JourneyMap and plan the trip back before leaving."
 	]
-	quest.7D3E4A5B6C7D8E9F.quest_subtitle: "You spawn on the coordinates of Beijing"
-	quest.7D3E4A5B6C7D8E9F.title: "A Real World"
+	quest.7D3E4A5B6C7D8E9F.quest_subtitle: "Check the climate first"
+	quest.7D3E4A5B6C7D8E9F.title: "Real world"
 	quest.7B2E000000000026.quest_desc: [
 		"The music sheet is the heart of Music Maker: one paper, one ink sac and one feather. Hold the sheet and right-click to open the composer — beats run left to right, pitch runs bottom to top. Left-click a cell to place a note; click again to remove it."
 		""
@@ -5183,7 +5178,8 @@
 	quest.72AAB20000000001.quest_subtitle: "Make room for the bottle"
 	quest.72AAB20000000001.quest_desc: [
 		"Forge a cast iron sheet into a Tavern tap on a tier II or better anvil. Include a bend and a draw, ending on a hit."
-		"Mount it on the side of the barrel. Leave one block for a bottle below the outlet and support the bottle from below."
+		"The barrel fills a 3×3×3 space. Stand on the side where you want to draw wine when placing it. Mount the tap on the central block of the front face, with an empty bottle directly below and a supporting block under the bottle."
+		"If the tap will not fit, check for a side or rear wall. Avoid turning one part with the engineer’s hammer. Empty an older barrel before rebuilding it."
 	]
 	quest.72AAB20000000002.title: "Wine without a vineyard"
 	quest.72AAB20000000002.quest_subtitle: "Try blueberries, raspberries or strawberries"
@@ -5243,5 +5239,272 @@
 	quest.72AAB30000000007.quest_desc: [
 		"Check the Sloop preview for flat and angled frame positions. Plank, bolt and fit steel cleats. Follow the blue hammer prompts for rigging, rope and anchor."
 		"Mark your home port. Weigh anchor, deploy sails and follow the wind indicator. Tack upwind. Furl sails before dropping anchor in water shallow enough for it to reach bottom."
+	]
+	quest.72AAB40004000001.title: "First arrival"
+	quest.72AAB40004000001.quest_subtitle: "Pick a starting region"
+	quest.72AAB40004000001.quest_desc: [
+		"On your first visit to a world or server, pick a city on the map or search its local or English name. Confirm to find a nearby clearing and set your personal respawn point."
+		"A marker identifies a location. There may be no buildings. Agree on a city before each of you confirms."
+		"You get one choice. Staying, leaving or timing out closes it. If no safe spot is found, you stay at the original spawn. No commands or operator permissions are needed."
+		"The position marker in the terrain preview is a coordinate reference. It cannot move you or change a spawn point. The first-arrival map is separate."
+	]
+	quest.72AAB40005000001.title: "Follow the samples"
+	quest.72AAB40005000001.quest_subtitle: "Look down for loose ore"
+	quest.72AAB40005000001.quest_desc: [
+		"Pick up a small surface ore and check JourneyMap. When your supply of that sample increases, the client marks your position."
+		"Nearby marks for the same sample merge within about five blocks. Use a prospector’s pick for the vein. Taking a sample from storage may mark the chest too."
+	]
+	quest.72AAB40005000002.title: "Weigh the ore"
+	quest.72AAB40005000002.quest_subtitle: "Count metal units"
+	quest.72AAB40005000002.quest_desc: [
+		"Put a batch on the bronze scales. Read units and ingots for each metal, then top up before loading the crucible. Check alloy percentages separately."
+	]
+	quest.72AAB40006000001.title: "Remember the blows"
+	quest.72AAB40006000001.quest_subtitle: "Try a second piece"
+	quest.72AAB40006000001.quest_desc: [
+		"Forge a tool by hand. Start again with the same recipe and target to see the next remembered move highlighted on the anvil."
+		"A different sequence can hide the hint. Watch heat and the last three rules. You still perform each blow."
+	]
+	quest.72AAB40006000002.title: "Draw a forging plan"
+	quest.72AAB40006000002.quest_subtitle: "Leave instructions for a friend"
+	quest.72AAB40006000002.quest_desc: [
+		"Put a sample and paper in the blacksmith’s design desk. Pick the recipe and arrange the steps. Check work and finishing rules before making the blueprint."
+		"Right-click with the blueprint to read it. Save a draft while experimenting. At the forge you still need hot stock and a suitable anvil."
+	]
+	quest.72AAB40007000001.title: "Fish with bone"
+	quest.72AAB40007000001.quest_subtitle: "Rig the pole"
+	quest.72AAB40007000001.quest_desc: [
+		"Combine bone and flint for a hook. Make a hands-on pole from three sticks. Bring string or yarn and a cork float. Sneak and right-click with the pole, then fit line, float and hook."
+		"Cast once rigged. A suitable bait in your off hand shortens the wait. The pole also takes forged hooks."
+	]
+	quest.72AAB40007000002.title: "Watch the float"
+	quest.72AAB40007000002.quest_subtitle: "Manage line tension"
+	quest.72AAB40007000002.quest_desc: [
+		"Right-click as soon as the float goes under. Ease off when the line turns red, then lift again. Too much slack can also lose the fish."
+		"Bind the pole with jute fibre for stronger fish. Make the angler’s journal with a book and string to check catches and clues."
+	]
+	quest.72AAB40008000001.title: "Autumn harvest"
+	quest.72AAB40008000001.quest_subtitle: "Choose the right tree"
+	quest.72AAB40008000001.quest_desc: [
+		"In local autumn, right-click oak, chestnut, hickory or palm leaves with long secateurs. Try September through November in the north and six months later in the south. Wait for the cooldown before trying again."
+		"Roast acorns, chestnuts and hickory nuts. Sneak and use an opened coconut on an unsealed barrel for juice. Pine and white cedar are excluded."
+	]
+	quest.72AAB40009000001.title: "A scraping knife"
+	quest.72AAB40009000001.quest_subtitle: "Lay out soaked hide"
+	quest.72AAB40009000001.quest_desc: [
+		"Skinning knives take hides from game. A scraping knife works on a soaked hide spread on a log. Fit the handle and right-click the hide."
+		"Copper and bronze variants scrape a row, wrought iron a quarter, steel and black steel half, red or blue steel the whole hide. Then resume tanning."
+	]
+	quest.72AAB4000A000001.title: "Tracks by the river"
+	quest.72AAB4000A000001.quest_subtitle: "Identify the animal first"
+	quest.72AAB4000A000001.quest_desc: [
+		"Untamed Wilds and TFC animals share the wilderness. Similar names can hide different behaviour and drops. Look at the animal and read the mod name at the top."
+		"Try a TFC deer first. Bring a handled skinning knife, a butcher knife and spare inventory space. Each copper knife has its own blade. Look up both smithing plans in JEI."
+		"On new terrain, look for plains bison in open country and wisent or boar in woodland. Temperature, rainfall and canopy affect the local variants. This update leaves existing chunks alone."
+	]
+	quest.72AAB4000A000002.title: "Take the hide first"
+	quest.72AAB4000A000002.quest_subtitle: "Wait for the animal to fall"
+	quest.72AAB4000A000002.quest_desc: [
+		"If the animal leaves a carcass, wait about five seconds at normal speed for the animation to finish. Hold a skinning knife in your main hand and right-click the body three times. Watch the hide change and collect it."
+		"An unsuitable tool can leave scraps. Soak, scrape and tan the hide afterwards. Some animals drop items directly."
+	]
+	quest.72AAB4000A000003.title: "Four cuts"
+	quest.72AAB4000A000003.quest_subtitle: "Switch to the butcher knife"
+	quest.72AAB4000A000003.quest_desc: [
+		"Hold the butcher knife in your main hand. Right-click twice for each of four cuts, eight times in total. The body disappears after the last cut. Pick up meat, bones and other drops."
+		"An unsuitable tool yields about 30% of the meat on average and can lose small cuts entirely. Rhino and hippo meat spoils too. Cook or preserve it promptly."
+	]
+	quest.72AAB4000B000001.title: "Letters home"
+	quest.72AAB4000B000001.quest_subtitle: "Start with an address"
+	quest.72AAB4000B000001.quest_desc: [
+		"Firma Post uses two boxes. Place a mailbox in the Overworld and give it a memorable name. Its owner can sneak and right-click with an empty hand to rename it."
+		"A raised flag means mail. Each person can have four receiving boxes in all, stone or wood. Oak is just one option."
+	]
+	quest.72AAB4000B000002.title: "Send a map"
+	quest.72AAB4000B000002.quest_subtitle: "Choose a destination at the post box"
+	quest.72AAB4000B000002.quest_desc: [
+		"Use the post box and search by box name or @player. Select a mailbox. Put one paper in the side slot for text alone or one burlap cloth for documents."
+		"Six document slots accept one item each. Send paper, book and quill, a signed book or a filled map. Leave space to unpack. Use trains or boats for freight."
+	]
+	quest.0B60FB437AD62D0B.title: "Olive oil water"
+	quest.0B60FB437AD62D0B.quest_subtitle: "One wooden bucket before filtering"
+	quest.3A6ECF3BC2695612.title: "Strain the oil"
+	quest.3A6ECF3BC2695612.quest_subtitle: "One wooden bucket of olive oil"
+	quest.4A2459F2548324B8.title: "Soybean oil"
+	quest.4A2459F2548324B8.quest_subtitle: "Take 1,000 mB in a wooden bucket"
+	quest.72AAB4000E000001.title: "Steel in the projection"
+	quest.72AAB4000E000001.quest_subtitle: "Make eight before the blast furnace"
+	quest.72AAB4000E000001.quest_desc: [
+		"Use JEI to arrange four steel sheets, a plank and a hammer. You get eight TFC steel plated blocks. Press F3+H and check the ID tfc:metal/block/steel."
+		"Use these in the steel block slots in the Engineer’s Manual. The grist mill and power loom take one each, the arc furnace six and the bucket wheel nine. Make steel sheetmetal separately for its own slots."
+		"New assemblies of these machines remember which steel block went where. Older assemblies may still return IE steel when dismantled."
+	]
+	quest.72AAB4000C000001.title: "A return trip"
+	quest.72AAB4000C000001.quest_subtitle: "Fit an odometer"
+	quest.72AAB4000C000001.quest_desc: [
+		"Fit the gauge to the moving part. Note the reading, cross the river and return. Compare total mileage, trip and vertical travel. A round trip still adds distance."
+		"If the reading stays still, check that you assembled the gauge with the vehicle. Very slow motion can be filtered out."
+	]
+	quest.72AAB4000C000002.title: "A chart for the bridge"
+	quest.72AAB4000C000002.quest_subtitle: "Mark your home port"
+	quest.72AAB4000C000002.quest_desc: [
+		"Build a map table with a map, cartography table, planks and sticks. Try the table and a marker on the pier before moving the layout to the bridge. A TFC lamp works for the marker."
+		"Keep the departure coordinates and the odometer reading in your logbook."
+	]
+	quest.72AAB4000C000003.title: "An articulated boom"
+	quest.72AAB4000C000003.quest_subtitle: "Start with a short arm"
+	quest.72AAB4000C000003.quest_desc: [
+		"Build a small arm in a clearing. In the Contraption Controller, change yaw and pitch separately. Leave room along both axes. Try small angles before attaching a long boom."
+		"Use a Stress Coupling for rotation across a joint. A Fluid Coupling serves a separate fluid line."
+	]
+	quest.72AAB4000C000004.title: "Over the valley"
+	quest.72AAB4000C000004.quest_subtitle: "Run an empty gondola first"
+	quest.72AAB4000C000004.quest_desc: [
+		"Fit a cableway wheel to each of two supports at different heights. Right-click both wheels in turn with the cable. Place the gondola near the middle. Power one wheel with Create rotation."
+		"To reroute the cable, sneak and right-click a wheel with a Create wrench."
+	]
+	quest.72AAB4000C000005.title: "Cast off"
+	quest.72AAB4000C000005.quest_subtitle: "Agree on signals"
+	quest.72AAB4000C000005.quest_desc: [
+		"Prepare two steam whistles and two precision mechanisms. Check the mechanical crafting pattern in JEI for the Airship Tyfon. Test at the dock and agree on signals for leaving and docking."
+		"The bike bell, foghorn and train horn have separate recipes. This optional task tracks the Airship Tyfon."
+	]
+	quest.72AAB4000C000006.title: "Calibrate in the rain"
+	quest.72AAB4000C000006.quest_subtitle: "Log weather and pressure"
+	quest.72AAB4000C000006.quest_desc: [
+		"Put a barometer next to a computer. Take a ground reading, climb above the same spot and read it again in hPa. Rain also affects the pressure. A single reading can mislead you about altitude."
+		"Add a thermometer, hygrometer and rain gauge to make a weather station for the airfield."
+	]
+	quest.72AAB4000C000007.title: "Which way is forward?"
+	quest.72AAB4000C000007.quest_subtitle: "Give the computer a reference"
+	quest.72AAB4000C000007.quest_desc: [
+		"Point the Avionics Controller arrow towards the bow. Place it next to a computer or connect by wired modem. Run peripherals on the computer. Relative names depend on the bow."
+		"After changing the bow, recheck names before using old programs. Switch on the transponder to let other radars identify the ship."
+	]
+	quest.72AAB4000C000008.title: "On final approach"
+	quest.72AAB4000C000008.quest_subtitle: "Aim at a fixed target"
+	quest.72AAB4000C000008.quest_desc: [
+		"Radar sends a single beam forward. Connect it to a computer. Point it at terrain, then ask another pilot to move slowly along the beam. Compare targets and closing speed."
+		"Check the other ship’s transponder if no name appears. Targets outside the beam disappear. Keep a window for turns."
+	]
+	quest.72AAB4000C000009.title: "Trim the deck"
+	quest.72AAB4000C000009.quest_subtitle: "Add one layer at a time"
+	quest.72AAB4000C000009.quest_desc: [
+		"Secure the craft, unload loose cargo and find the raised end. Place ballast low at that end, one layer at a time. Release and watch how the craft settles."
+		"Hold Shift to see mass by layer, up to eight layers. Try lifting again before loading cargo. Ballast takes lift too."
+	]
+	quest.72AAB4000C00000A.title: "Throttle down before mooring"
+	quest.72AAB4000C00000A.quest_subtitle: "Read the anchor status"
+	quest.72AAB4000C00000A.quest_desc: [
+		"Try the anchor at a shallow dock. Secure it, then check the rope indicator and light or heavy state. Test deployment and recovery with automatic or frequency control before loading cargo."
+		"Confirm the anchor is light before takeoff. A heavy anchor can keep your airship grounded."
+	]
+	quest.72AAB4000C00000B.title: "Cast a line ashore"
+	quest.72AAB4000C00000B.quest_subtitle: "Try a short gap"
+	quest.72AAB4000C00000B.quest_desc: [
+		"Prepare a throwable rope connector and a winch. Move close to a dock and aim at an unobstructed solid face. If using the hand launcher, put the ammunition in your other hand."
+		"To dock again, aim an unlinked rope coupling at an existing connector. Use the prepared coupling on a free rope winch. Check range, obstacles and winch use if it fails."
+	]
+	quest.72AAB4000C00000C.title: "A view from the stern"
+	quest.72AAB4000C00000C.quest_subtitle: "Watch the berth"
+	quest.72AAB4000C00000C.quest_desc: [
+		"Aim a remote camera at the berth. Bring a Camera Linker and a Camera Terminal. Use this camera for live views. The blueprint camera in the adjacent guide saves structures."
+		"Right-click two opposite corners with the linker to enclose the camera, then right-click again to register. Sneak and right-click to cancel."
+	]
+	quest.72AAB4000C00000D.title: "Switch views"
+	quest.72AAB4000C00000D.quest_subtitle: "Start with one nearby camera"
+	quest.72AAB4000C00000D.quest_desc: [
+		"Right-click the terminal, choose the camera you registered and press Watch. Give it a useful name like Port dock. Look up Aeronautics Camera in Controls and note the exit key."
+		"If the list is empty, select and confirm the area again. Range, unloaded chunks and dimensions can interrupt the feed. Let a friend steer on the first try."
+	]
+	quest.72AAB4000C00000E.title: "Two little airfields"
+	quest.72AAB4000C00000E.quest_subtitle: "Use two different stations"
+	quest.72AAB4000C00000E.quest_desc: [
+		"Build two nearby airship stations and give them distinct names. Install the Automated Logistics ship transponder aboard. Use recording mode, select the origin and destination, and fly the short leg yourself."
+		"Record the return leg too. Stop before editing the stops. Select the nearby ship at its station to preview the route. Link a station dock for automated docking."
+	]
+	quest.72AAB4000C00000F.title: "Next departure"
+	quest.72AAB4000C00000F.quest_subtitle: "Check a running route"
+	quest.72AAB4000C00000F.quest_desc: [
+		"Start a recorded route. Enter /airships in chat to see departures. To filter by station, type /airships at followed by a space and the station name."
+		"An empty list? Check that the route is running, then the spelling of the station. The logistics terminal shows the network from above. Tick this task after reading."
+	]
+	quest.72AAB4000C000010.title: "When a vehicle goes missing"
+	quest.72AAB4000C000010.quest_subtitle: "No staff required"
+	quest.72AAB4000C000010.quest_desc: [
+		"Clear the projection area first. If the vehicle tips or vanishes, note its last coordinates, dimension, time and name for the server operator. Avoid repeatedly deploying the same reel."
+		"The freeze staff and sableFinder management tools are for operators. Survival players can tick this task after reading."
+	]
+	quest.72AAB4000D000001.title: "Prospect along the coast"
+	quest.72AAB4000D000001.quest_subtitle: "Scan before drilling"
+	quest.72AAB4000D000001.quest_desc: [
+		"Bring a clock, andesite alloy, wrought iron ingots and industrial iron plates. Right-click with an oil scanner low down in newly generated shores, rocky shores, ocean or deep ocean. Mark promising chunks."
+		"The scanner estimates deposits in loaded chunks. It cannot pinpoint a particular column. Updating an old region will not add oil to it."
+	]
+	quest.72AAB4000D000002.title: "Reach the oil itself"
+	quest.72AAB4000D000002.quest_subtitle: "Line up the well"
+	quest.72AAB4000D000002.quest_desc: [
+		"Hold W for the pumpjack Ponder. Prepare bearings, a head and a crank, then glue the moving parts. Place the hole below the head and run a straight vertical pipe. Support excavations as you go."
+		"This pack has physical deposits deep underground. The pipe must reach oil. Bedrock or a scanner reading alone will not suffice. Once running, pump crude to storage with a mechanical pump."
+	]
+	quest.72AAB4000D000003.title: "Two receiving tanks"
+	quest.72AAB4000D000003.quest_subtitle: "Start with regular heat"
+	quest.72AAB4000D000003.quest_desc: [
+		"Build a fluid tank at least three blocks tall and fit a distillation controller. Feed crude at the bottom and heat from below. Route diesel and gasoline into separate tanks."
+		"With regular heat, 100 mB of crude yields 50 mB each of diesel and gasoline. Provide room on both sides before feeding continuously. Check for mixed or full output lines if it stops."
+	]
+	quest.72AAB4000D000004.title: "Turn the first shaft"
+	quest.72AAB4000D000004.quest_subtitle: "Biodiesel is another way in"
+	quest.72AAB4000D000004.quest_desc: [
+		"Use JEI to combine two engine pistons, a brass plated block, smooth basalt slabs, a fluid tank and flint and steel. Connect a small load and one fuel line. A redstone signal stops the engine."
+		"IE biodiesel is another starting fuel. This engine produces shaft power. For electricity, look up the IE diesel generator. You can start without an oil field."
+	]
+	quest.72AAB4000D000005.title: "Dockside fuel pump"
+	quest.72AAB4000D000005.quest_subtitle: "Check the flow direction"
+	quest.72AAB4000D000005.quest_desc: [
+		"Feed fuel into the lower half of the pump and supply rotation. Set the switch under the counter to Dispense before attaching the nozzle. Drain sends fluid back into the pipes below."
+		"Start with one fuel. Watch both levels and return the nozzle before departure. The hose detaches if stretched out of range."
+	]
+	quest.72AAB4000D000006.title: "Leave slack in the hose"
+	quest.72AAB4000D000006.quest_subtitle: "Try water first"
+	quest.72AAB4000D000006.quest_desc: [
+		"Prepare hose connectors, a fluid quick connect and a hose winch for a moving connection. Test on the ground with two water tanks. Secure one end and slowly move the other."
+		"After connecting, check pump direction. Leave slack even at the furthest point. An overstretched hose can snap. Empty the test line before switching to fuel."
+	]
+	quest.72AAB4000F000001.title: "A tank for the portable engine"
+	quest.72AAB4000F000001.quest_subtitle: "Fit a fill port"
+	quest.72AAB4000F000001.quest_desc: [
+		"Put an Aeronautical Diesel fuel tank directly next to the portable engine. Mount a fill port on the tank and supply it with buckets or pipes. Try ordinary biodiesel and watch the level with engineer’s goggles."
+		"The default tank holds 16,000 mB. Each refill takes a full 1,000 mB. While the last charge is burning, the level can stay steady."
+	]
+	quest.72AAB4000F000002.title: "Reserve for the trip home"
+	quest.72AAB4000F000002.quest_subtitle: "Test alarm and cutoff"
+	quest.72AAB4000F000002.quest_desc: [
+		"Fit a low fuel alarm next to the tank. The default threshold is 20%. When triggered it lights up and outputs redstone strength 15. A comparator gives a graded reading."
+		"Place a cutoff lever beside the engine and test on the ground. A wireless receiver must also touch the engine and match the transmitter channel. Clear the stop signal before departure."
+	]
+	quest.72AAB40010000001.title: "On the waterline"
+	quest.72AAB40010000001.quest_subtitle: "Fit floats to a physics hull"
+	quest.72AAB40010000001.quest_desc: [
+		"Mount matching wooden floaters on both sides of a Sable hull. Launch it empty, note the waterline, then load a crate amidships. Floats need contact with liquid to lift the hull."
+		"Start with a barrel, slabs, sticks and string. If one side sinks, shift the load before adding floats. A FirmaCiv canoe needs no floats."
+	]
+	quest.72AAB40010000002.title: "Moving a boom"
+	quest.72AAB40010000002.quest_subtitle: "Join two pneumatic heads"
+	quest.72AAB40010000002.quest_desc: [
+		"Assemble the base and the movable boom separately. Fit one pneumatic head to each part. Hold the rod and use each head in turn. Allow room for both travel and rotation."
+		"Start with a short stroke and an empty hook. Force acts along the line joining the heads. Use Ponder to compare target length, return force and resistance."
+	]
+	quest.72AAB40010000003.title: "A dashboard of your own"
+	quest.72AAB40010000003.quest_subtitle: "Place a first switch"
+	quest.72AAB40010000003.quest_desc: [
+		"Craft a control panel from wrought iron ingots, planks and redstone. Mount it where the pilot can see and reach it. Aim at the panel with a switch module in your main hand. Check the placement preview before fitting it."
+		"Label the switch and leave space for an indicator. Craft the cable and stripper separately. Check each input and output on the ground before using the panel to control machinery."
+	]
+	quest.72AAB40011000001.title: "One ingot or two?"
+	quest.72AAB40011000001.quest_subtitle: "Check the sheet before forging"
+	quest.72AAB40011000001.quest_desc: [
+		"Select Copper Tight Sheet on the anvil with one copper ingot. Finish with three hits. This aviation sheet is distinct from a TFC sheet forged from a double ingot. Check the item and mod name in the recipe."
+		"Recover 100 mB of copper at 1080°C or crush the thin sheet for 20 copper powder. Check its uses before making a batch. Reading is enough for this task."
 	]
 }

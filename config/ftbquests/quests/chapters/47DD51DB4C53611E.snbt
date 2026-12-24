@@ -634,5 +634,18 @@
 			x: 7.5d
 			y: 0.5d
 		}
+		{
+			dependencies: ["49E9A981425AB2FC"]
+			id: "72AAB40008000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40008010001"
+				item: { count: 1, id: "ahandfulofacorns:long_secateurs" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
 	]
 }

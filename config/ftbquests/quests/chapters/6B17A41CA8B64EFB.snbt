@@ -114,6 +114,7 @@
 		}
 		{
 			dependencies: ["02ED753941A99D46"]
+			icon: { id: "tfc:food/barley_flour" }
 			id: "54DE12BD51525A1F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -286,15 +287,7 @@
 		{
 			dependencies: ["02ED753941A99D46"]
 			hide_dependency_lines: false
-			icon: {
-				components: {
-					"tfc:fluid": {
-						amount: 1000
-						id: "tfcagedalcohol:aged_beer"
-					}
-				}
-				id: "tfc:wooden_bucket"
-			}
+			icon: { id: "tfc:food/barley" }
 			id: "3C5338C73A49C6E7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -311,15 +304,7 @@
 		}
 		{
 			dependencies: ["3C5338C73A49C6E7"]
-			icon: {
-				components: {
-					"tfc:fluid": {
-						amount: 1000
-						id: "tfcagedalcohol:aged_beer"
-					}
-				}
-				id: "tfc:wooden_bucket"
-			}
+			icon: { id: "tfc:ceramic/jug" }
 			id: "0B3408BA5F50B009"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1120,6 +1105,7 @@
 		}
 		{
 			dependencies: ["363CEADA6EDB2674"]
+			icon: { id: "tfc:olive_paste" }
 			id: "0B60FB437AD62D0B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1138,6 +1124,7 @@
 		}
 		{
 			dependencies: ["0B60FB437AD62D0B"]
+			icon: { id: "tfc:jute_net" }
 			id: "3A6ECF3BC2695612"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1156,6 +1143,7 @@
 		}
 		{
 			dependencies: ["61AE320791B6E084"]
+			icon: { id: "firmalife:food/soybean_paste" }
 			id: "4A2459F2548324B8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

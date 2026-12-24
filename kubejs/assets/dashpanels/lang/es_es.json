@@ -1,0 +1,23 @@
+{
+  "block.dashpanels.cable": "Cable de control",
+  "block.dashpanels.ceiling_control_panel": "Panel de techo",
+  "block.dashpanels.control_panel": "Panel de control",
+  "block.dashpanels.panel_link": "Enlace de panel",
+  "block.dashpanels.stripped_cable": "Cable pelado",
+  "block.dashpanels.wall_control_panel": "Panel de pared",
+  "item.dashpanels.cable_stripper": "Pelacables",
+  "item.dashpanels.control_lever": "Palanca de control",
+  "item.dashpanels.indicator_bulb": "Piloto luminoso",
+  "item.dashpanels.joystick": "Palanca de mando",
+  "item.dashpanels.key": "Llave",
+  "item.dashpanels.key_switch": "Interruptor con llave",
+  "item.dashpanels.knob": "Mando giratorio",
+  "item.dashpanels.label": "Etiqueta",
+  "item.dashpanels.momentary_switch": "Interruptor momentáneo",
+  "item.dashpanels.navball": "Esfera de navegación",
+  "item.dashpanels.paint_brush": "Pincel",
+  "item.dashpanels.push_button": "Pulsador",
+  "item.dashpanels.seven_segment": "Indicador de siete segmentos",
+  "item.dashpanels.switch": "Interruptor",
+  "item.dashpanels.wrench": "Llave del panel"
+}

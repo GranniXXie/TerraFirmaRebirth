@@ -1,0 +1,6 @@
+{
+  "block.aeronautics_camera.camera": "远程摄像机",
+  "item.aeronautics_camera.camera_terminal": "摄像机终端",
+  "item.aeronautics_camera.camera_linker": "摄像机连接器",
+  "block.aeronautics_camera.monitor": "监视器"
+}

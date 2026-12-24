@@ -635,5 +635,31 @@
 			x: 1.0d
 			y: -0.5d
 		}
+		{
+			dependencies: ["72843FF131D446B7"]
+			icon: { id: "tfc:ore/small_native_copper" }
+			id: "72AAB40005000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40005010001"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["72843FF131D446B7"]
+			id: "72AAB40005000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40005010002"
+				item: { count: 1, id: "tfc_scales:bronze_scales" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
 	]
 }

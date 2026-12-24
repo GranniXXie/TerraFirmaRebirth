@@ -110,5 +110,44 @@
 			x: 1.5d
 			y: 1.5d
 		}
+		{
+			dependencies: ["00E9E6C8653D0E65"]
+			icon: { id: "tfc:metal/hammer/wrought_iron" }
+			id: "72AAB40006000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40006010001"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72AAB40006000001"]
+			id: "72AAB40006000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40006010002"
+				item: { count: 1, id: "tfcblacksmithsblueprint:blacksmith_design_desk" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["23024DC07BA44C91"]
+			icon: { id: "tfc_aeronautics:metal/tight_sheet/copper" }
+			id: "72AAB40011000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40011010001"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
 	]
 }

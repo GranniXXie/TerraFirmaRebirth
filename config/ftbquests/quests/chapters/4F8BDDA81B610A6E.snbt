@@ -119,15 +119,7 @@
 		}
 		{
 			dependencies: ["426E11D4D6257FD2"]
-			icon: {
-				components: {
-					"tfc:fluid": {
-						amount: 1000
-						id: "rnr:concrete"
-					}
-				}
-				id: "tfc:wooden_bucket"
-			}
+			icon: { id: "rnr:wet_concrete_road_panel" }
 			id: "33A7DF6877E1156F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

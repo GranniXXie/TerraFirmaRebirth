@@ -309,5 +309,44 @@
 			x: 7.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["7089417845BA2E11"]
+			icon: { id: "untamedwilds:hide_bigcat_lion" }
+			id: "72AAB4000A000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000A010001"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["72AAB4000A000001"]
+			icon: { id: "tfcbutchery:skinning_knife_copper" }
+			id: "72AAB4000A000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000A010002"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["72AAB4000A000002"]
+			icon: { id: "tfcbutchery:butcher_knife_copper" }
+			id: "72AAB4000A000003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000A010003"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
 	]
 }

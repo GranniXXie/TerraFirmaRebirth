@@ -1,0 +1,9 @@
+{
+  "block.create_avionics.avionics_controller": "Controlador de aviónica",
+  "block.create_avionics.barometer": "Barómetro",
+  "block.create_avionics.radar_mk1": "Radar Mk. 1",
+  "block.create_avionics.hygrometer": "Higrómetro",
+  "block.create_avionics.rain_gauge": "Pluviómetro",
+  "block.create_avionics.thermometer": "Termómetro",
+  "block.create_avionics.almanac": "Almanaque"
+}

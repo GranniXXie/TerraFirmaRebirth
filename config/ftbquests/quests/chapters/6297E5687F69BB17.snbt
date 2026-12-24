@@ -89,6 +89,7 @@
 		}
 		{
 			dependencies: ["1702D2412B7F5094"]
+			icon: { id: "tfc:powder/lime" }
 			id: "1A55D63A9A97B3C0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -107,6 +108,7 @@
 		}
 		{
 			dependencies: ["1A55D63A9A97B3C0"]
+			icon: { id: "tfc:large_scraped_hide" }
 			id: "57848BD26ABF0A51"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -932,6 +934,19 @@
 			}]
 			x: 3.0d
 			y: 0.5d
+		}
+		{
+			dependencies: ["57848BD26ABF0A51"]
+			icon: { id: "tfcscraping:metal/scraping_knife/copper" }
+			id: "72AAB40009000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40009010001"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: -2.5d
 		}
 	]
 }

@@ -1,0 +1,8 @@
+{
+  "block.simulatedhoses.fluid_quick_connect": "Acople rápido para fluidos",
+  "block.simulatedhoses.hose_winch": "Carrete de manguera",
+  "block.simulatedhoses.hose_connector": "Conector de manguera",
+  "block.simulatedhoses.magnetic_hose_connector": "Conector magnético de manguera",
+  "block.simulatedhoses.pressure_nozzle": "Boquilla a presión",
+  "item.simulatedhoses.hose_coupler": "Acoplador de manguera"
+}

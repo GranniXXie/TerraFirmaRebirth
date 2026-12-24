@@ -852,5 +852,18 @@
 			x: 1.5d
 			y: 1.0d
 		}
+		{
+			dependencies: ["3216401F1B6C669A"]
+			id: "72AAB4000E000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000E010001"
+				item: { count: 1, id: "tfc:metal/block/steel" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
 	]
 }

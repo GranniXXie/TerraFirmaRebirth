@@ -284,6 +284,7 @@
 		}
 		{
 			dependencies: ["4B9C11A6C3097BD9"]
+			icon: { id: "tfc:powder/salt" }
 			id: "144A45B3C280CA58"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -302,15 +303,7 @@
 		}
 		{
 			dependencies: ["4B9C11A6C3097BD9"]
-			icon: {
-				components: {
-					"tfc:fluid": {
-						amount: 1000
-						id: "tfc:vinegar"
-					}
-				}
-				id: "tfc:wooden_bucket"
-			}
+			icon: { id: "tfc:wood/barrel/oak" }
 			id: "02079461CB4F1A98"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -327,6 +320,7 @@
 		}
 		{
 			dependencies: ["4B9C11A6C3097BD9"]
+			icon: { id: "firmalife:food/pickled_egg" }
 			id: "0D2A81C985754D33"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

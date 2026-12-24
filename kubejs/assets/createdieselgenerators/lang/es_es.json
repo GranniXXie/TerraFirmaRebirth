@@ -1,0 +1,11 @@
+{
+  "block.createdieselgenerators.diesel_engine": "Motor diésel",
+  "item.createdieselgenerators.distillation_controller": "Controlador de destilación",
+  "block.createdieselgenerators.distillation_tank": "Tanque de destilación",
+  "item.createdieselgenerators.oil_scanner": "Detector de petróleo",
+  "block.createdieselgenerators.pumpjack_hole": "Pozo de extracción",
+  "block.createdieselgenerators.pumpjack_head": "Cabezal de bomba de balancín",
+  "block.createdieselgenerators.pumpjack_bearing": "Cojinete de bomba de balancín",
+  "block.createdieselgenerators.pumpjack_bearing_b": "Cojinete secundario de bomba de balancín",
+  "block.createdieselgenerators.pumpjack_crank": "Manivela de bomba de balancín"
+}

@@ -56,6 +56,7 @@ ServerEvents.recipes(event => {
 
     // ===== 7. IE 红石酸：4 红石 + 1000 mB 木桶水 → 1 个专用酸桶 =====
     // 沿用 IE 原配方的无余物包装：容器已在成品中，不能在此步再返空桶。
+    // 严格组件匹配依赖 tfcr-fixes 1.8.8 按群峦当前物品尺寸生成样本，酒桶和注液器也一样。
     // 不用通用 water1000，以免连钢桶、大桶或有额外组件的容器一起消耗。
     event.remove({ id: 'immersiveengineering:crafting/redstone_acid' })
     event.custom({

@@ -1,0 +1,9 @@
+{
+  "ingredient": {
+    "item": "untamedwilds:food_hemlock_stew"
+  },
+  "hunger": 6,
+  "saturation": 1.2,
+  "water": 5,
+  "decay_modifier": 3.5
+}

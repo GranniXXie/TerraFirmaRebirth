@@ -1,0 +1,118 @@
+"""Check the conventions of this pack's FTB Quests SNBT and embedded illustrations.
+
+Run with Python 3.10+ from the checkout. This is a structural test. Always open
+the actual book in game as well. Optional --registry points at a local JSON
+object with arrays named items and fluids. No files are written.
+"""
+from __future__ import annotations
+
+import argparse
+import collections
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+Q = ROOT / "config/ftbquests/quests"
+ASSETS = ROOT / "kubejs/assets"
+LANGS = ("zh_cn", "en_us", "ru_ru", "es_es")
+
+
+def read(path: Path) -> str:
+    return path.read_text(encoding="utf-8-sig")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--registry", type=Path)
+    args = parser.parse_args()
+    errors = []
+    registry = None
+    if args.registry:
+        data = json.loads(read(args.registry))
+        registry = set(data["items"]) | set(data["fluids"])
+    counts = collections.Counter()
+    required = set()
+    graph = {}
+    positions = {}
+    chapter_files = sorted((Q / "chapters").glob("*.snbt"))
+    for file in chapter_files:
+        s = read(file)
+        counts.update(re.findall(r'\bid: "([A-F0-9]{16})"', s))
+        if registry is not None:
+            for item in set(re.findall(r'\bid: "([a-z0-9_]+:[a-z0-9_./-]+)"', s)) - registry:
+                errors.append(f"{file.name} missing item {item}")
+        if not re.search(r'(?m)^\tquests: \[', s):
+            errors.append(f"{file.name} expected a labelled quest list")
+        for block in re.split(r'(?m)^\t\t\{$', s)[1:]:
+            match = re.search(r'(?m)^\t\t\tid: "([A-F0-9]{16})"', block)
+            if not match:
+                continue
+            qid = match[1]
+            deps = re.search(r'dependencies: \[([^]]*)\]', block)
+            graph[qid] = re.findall(r'"([A-F0-9]{16})"', deps[1]) if deps else []
+            if qid.startswith("72AAB"):
+                required.add(f"quest.{qid}.title")
+                required.add(f"quest.{qid}.quest_desc")
+            xy = re.findall(r'(?m)^\t\t\t([xy]): ([-\d.]+)d?$', block)
+            if len(xy) == 2:
+                pos = (file.name, *(float(v) for k, v in sorted(xy)))
+                if pos in positions and (qid.startswith("72AAB") or positions[pos].startswith("72AAB")):
+                    errors.append(f"{pos} overlap {positions[pos]} / {qid}")
+                positions[pos] = qid
+        for part in s.split('id: "ftbfiltersystem:smart_filter"')[:-1]:
+            task = re.split(r'\btasks: \[|\n\t{4,5}\}\n\t{4,5}\{', part)[-1]
+            if len(re.findall(r"(?m)^\t{4,5}icon: \{", task)) != 1:
+                errors.append(f"{file.name} a smart filter needs one representative icon")
+
+    for key, count in counts.items():
+        if count > 1:
+            errors.append(f"Duplicate ID {key} used {count} times")
+    seen = set()
+    path = set()
+
+    def visit(node):
+        if node in path:
+            errors.append(f"Dependency cycle at {node}")
+            return
+        if node in seen:
+            return
+        seen.add(node)
+        path.add(node)
+        for dep in graph.get(node, ()):
+            if dep not in counts:
+                errors.append(f"Unknown dependency {node} -> {dep}")
+            visit(dep)
+        path.remove(node)
+
+    for node in graph:
+        visit(node)
+    refkeys = None
+    refimages = None
+    for lang in LANGS:
+        s = read(Q / f"lang/{lang}.snbt")
+        keys = re.findall(r"(?m)^\t([a-zA-Z_]+\.\S+?): ", s)
+        if len(keys) != len(set(keys)):
+            errors.append(f"Duplicate keys in {lang}")
+        if refkeys is None:
+            refkeys = set(keys)
+        for missing in sorted((refkeys ^ set(keys)) | (required - set(keys))):
+            errors.append(f"{lang} key mismatch {missing}")
+        images = re.findall(r"{image:kubejs:([^ }\n]+)", s)
+        if refimages is None:
+            refimages = collections.Counter(images)
+        if collections.Counter(images) != refimages:
+            errors.append(f"Illustration mismatch in {lang}")
+        for name in set(images):
+            if not (ASSETS / "kubejs" / name).is_file():
+                errors.append(f"Missing illustration {name}")
+    print(f"{len(chapter_files)} chapters, {len(graph)} quest nodes, {len(counts)} unique IDs, "
+          f"{len(refkeys)} keys per locale, {len(refimages)} illustrations")
+    if errors:
+        print(f"{len(errors)} findings")
+        print("\n".join(sorted(set(errors))[:25]))
+    return int(bool(errors))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

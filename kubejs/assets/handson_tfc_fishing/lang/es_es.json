@@ -1,0 +1,14 @@
+{
+  "item.handson_tfc_fishing.bone_hook": "Anzuelo de hueso",
+  "item.handson_tfc_fishing.rod": "Caña de pesca artesanal",
+  "item.handson_tfc_fishing.cork_float": "Flotador de corcho",
+  "item.handson_tfc_fishing.angler_journal": "Diario de pesca",
+  "item.handson_tfc_fishing.rod.blank.wooden": "Caña de pesca artesanal",
+  "item.handson_tfc_fishing.rod.rigged.wooden": "Caña artesanal equipada",
+  "item.handson_tfc_fishing.rod.blank.bound": "Caña reforzada",
+  "item.handson_tfc_fishing.rod.blank.seasoned": "Caña de madera curada",
+  "item.handson_tfc_fishing.rod.rigged.bound": "Caña reforzada equipada",
+  "item.handson_tfc_fishing.rod.rigged.seasoned": "Caña de madera curada equipada",
+  "item.handson_tfc_fishing.tackle_basket": "Cesta de aparejos",
+  "block.handson_tfc_fishing.tackle_basket": "Cesta de aparejos"
+}

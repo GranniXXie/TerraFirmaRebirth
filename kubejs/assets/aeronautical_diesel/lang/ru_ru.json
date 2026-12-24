@@ -1,0 +1,8 @@
+{
+  "block.aeronautical_diesel.fuel_alarm": "Сигнализатор низкого уровня топлива",
+  "block.aeronautical_diesel.fuel_tank": "Авиационный топливный бак",
+  "block.aeronautical_diesel.fuel_tank_fill_port": "Заправочная горловина бака",
+  "block.aeronautical_diesel.engine_cutoff_lever": "Рычаг остановки двигателя",
+  "block.aeronautical_diesel.wireless_cutoff_transmitter": "Передатчик сигнала остановки",
+  "block.aeronautical_diesel.wireless_cutoff_receiver": "Приёмник сигнала остановки"
+}

@@ -1,0 +1,6 @@
+{
+  "block.aeronautics_camera.camera": "Камера наблюдения",
+  "item.aeronautics_camera.camera_terminal": "Терминал камер",
+  "item.aeronautics_camera.camera_linker": "Связующее устройство для камер",
+  "block.aeronautics_camera.monitor": "Монитор"
+}

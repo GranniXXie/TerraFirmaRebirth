@@ -694,5 +694,278 @@
 			x: 3.0d
 			y: 7.0d
 		}
+		{
+			dependencies: ["1F67CB96F0EF37A2"]
+			id: "72AAB4000C000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010001"
+				item: { count: 1, id: "createodometer:odometer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AAB4000C000001"]
+			id: "72AAB4000C000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010002"
+				item: { count: 1, id: "maptablesable:mapblock" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70295CA9D4E03DDA"]
+			id: "72AAB4000C000003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010003"
+				item: { count: 1, id: "createpowertrain:contraption_controller" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72AAB4000C000003"]
+			id: "72AAB4000C000004"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010004"
+				item: { count: 1, id: "cablecars:gondola" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72AAB4000C000002"]
+			id: "72AAB4000C000005"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010005"
+				item: { count: 1, id: "create_horns:airship_tyfon" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A199E4C85A3D13F"]
+			id: "72AAB4000C000006"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010006"
+				item: { count: 1, id: "create_avionics:barometer" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["72AAB4000C000006"]
+			id: "72AAB4000C000007"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010007"
+				item: { count: 1, id: "create_avionics:avionics_controller" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["72AAB4000C000007"]
+			id: "72AAB4000C000008"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010008"
+				item: { count: 1, id: "create_avionics:radar_mk1" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["68B1EFDD124CFF4F"]
+			id: "72AAB4000C000009"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010009"
+				item: { count: 1, id: "ballastmod:ballast_stones" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["72AAB4000C000009"]
+			id: "72AAB4000C00000A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C01000A"
+				item: { count: 1, id: "heavyanchor:heavy_anchor" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["72AAB4000C00000A"]
+			id: "72AAB4000C00000B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C01000B"
+				item: { count: 1, id: "create_aeronautics_throwable_rope_connector:throwable_rope_connector" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6A11B10000000001"]
+			id: "72AAB4000C00000C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C01000C"
+				item: { count: 1, id: "aeronautics_camera:camera" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["72AAB4000C00000C"]
+			id: "72AAB4000C00000D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C01000D"
+				item: { count: 1, id: "aeronautics_camera:camera_terminal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7B071B5BED46039A"]
+			id: "72AAB4000C00000E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C01000E"
+				item: { count: 1, id: "create_aeronautics_automated_logistics:airship_station" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["72AAB4000C00000E"]
+			icon: { id: "create_aeronautics_automated_logistics:logistics_terminal" }
+			id: "72AAB4000C00000F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C01000F"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6A11B10000000005"]
+			icon: { id: "freeze_staff:freeze_staff" }
+			id: "72AAB4000C000010"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000C010010"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0A4C81319EA728EC"]
+			id: "72AAB4000F000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000F010001"
+				item: { count: 1, id: "aeronautical_diesel:fuel_tank" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72AAB4000F000001"]
+			id: "72AAB4000F000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB4000F010002"
+				item: { count: 1, id: "aeronautical_diesel:fuel_alarm" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72AAB4000C000009"]
+			id: "72AAB40010000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40010010001"
+				item: { count: 1, id: "sablefloaters:wooden_floater" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["72AAB4000C000003"]
+			id: "72AAB40010000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40010010002"
+				item: { count: 1, id: "aeronautics_utility_objects:hydraulic_rod" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["72AAB4000F000002"]
+			id: "72AAB40010000003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40010010003"
+				item: { count: 1, id: "dashpanels:control_panel" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
 	]
 }

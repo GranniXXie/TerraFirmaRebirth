@@ -242,7 +242,7 @@
 	quest.055FFAB83C1BE571.quest_desc: [
 		"El bloque de controles de artilugio opera las máquinas montadas en un artilugio. Instálalo, haz clic derecho y alterna si las máquinas del artilugio funcionan. Pon un filtro para controlar solo máquinas concretas."
 			"El mando vinculado funciona en la mano con cualquier artefacto vinculado. Si quieres fijarlo a un atril, hazlo en el suelo ANTES de ensamblar: los atriles dentro de una estructura física no se pueden convertir. Ojo: ensamblar y desarmar repetidamente hace que el atril pierda los datos del mando; en aeronaves usa preferentemente el timón y los controles."
-]
+	]
 	quest.055FFAB83C1BE571.title: "Artilugios avanzados"
 	quest.057BFABF2D5AED4C.quest_desc: [
 		"El generador diésel es el generador de mayor potencia de Immersive Engineering: quema biodiésel a 4096 FE/t."
@@ -1632,7 +1632,7 @@
 		""
 		"No hay fragmentos en la superficie. Sondea la toba con el pico del buscador. Cerca de la lava, toma muestras de las paredes desde terreno firme y no caves bajo tus pies."
 		""
-		"Muele el azufre en el molino de mano y consulta la receta de la pólvora en JEI."
+		"El molino de Create acepta mena de azufre. Para usar el molino de mano, rompe primero la mena con un martillo, muele los trozos y lava el polvo sucio. Consulta el polvo de azufre en JEI."
 	]
 	quest.32CCA4DFDD85BD46.quest_subtitle: "Roca metamórfica o intrusiva cerca de lava"
 	quest.32CCA4DFDD85BD46.title: "Azufre"
@@ -3369,7 +3369,7 @@
 	]
 	quest.61EB56B64769566A.title: "Penalización por muerte"
 	quest.621EBB2650EAE6B1.quest_desc: [
-		"La refinería hace principalmente biodiésel (mezclando aceite de semillas y etanol), pero también puede mezclar otros fluidos para producción. Refinar requiere un catalizador — el catalizador no se consume, pero sin él nada reacciona."
+		"Introduce aceite vegetal y etanol por tuberías separadas. Añade polvo de salitre como catalizador y conecta la corriente. Si la refinería se detiene, revisa los dos depósitos, el catalizador y el control de redstone."
 		""
 		"Dos fluidos entran por los extremos de la refinería; la mezcla sale por el medio. Extrae con tuberías, o sácala con un recipiente en la interfaz. La refinería tiene un panel de control de redstone para encenderla y apagarla."
 	]
@@ -3853,14 +3853,12 @@
 		"Su salida es baja — buena para cambiar manualmente ciertas máquinas."
 	]
 	quest.73B13479C0974BB1.quest_desc: [
-		"El quemador de blaze es un bloque multiusos con dos rutas de crafteo: ve al Nether, craftea uno vacío de netherrack y atrapa un blaze — o forja uno vacío de lingotes dobles de hierro forjado y caliéntalo al blanco."
-		""
-		"Su estado normal es «ardiendo», alimentado con cualquier cosa que tenga una receta de «combustible» en JEI. Combustibles líquidos como la creosota también valen, entregados por tuberías de fluido."
-		""
-		"Ciertos combustibles especiales ponen el quemador en modo «sobrecalentado», desbloqueando más funciones — aliméntalo con un pastel de blaze o biodiésel."
+		"Forja un quemador vacío con un lingote doble de hierro forjado en un yunque de nivel 3 o superior y caliéntalo a 1540°C. También puedes fabricarlo con netherrack y placas y capturar un blaze en el Nether."
+		"El carbón bituminoso da calor normal. La creosota y el biodiésel común por tubería también. Para sobrecalentar usa un pastel de blaze o biodiésel de alta potencia."
+		"El motor portátil y el quemador aceptan distintos combustibles. Comprueba el nivel de calor de cada uno."
 	]
-	quest.73B13479C0974BB1.quest_subtitle: "El único caballo de batalla designado de Create"
-	quest.73B13479C0974BB1.title: "Atrapar un blaze"
+	quest.73B13479C0974BB1.quest_subtitle: "Dos formas de encenderlo"
+	quest.73B13479C0974BB1.title: "El primer quemador"
 	quest.73BBB17D0DB1E4FC.quest_desc: [
 		"La bomba mecánica mueve fluidos por tuberías y necesita energía. La flecha de arriba muestra su dirección."
 		""
@@ -4335,7 +4333,7 @@
 		""
 		"Nota: las pieles y el cuero no pueden entrar en la mesa de costura — la costura solo acepta tela. Para procesar pieles, sigue la ruta del curtido."
 		""
-		"Una vez en la Edad del Metal, puedes fundir anzuelos de metal y hacer una caña de pescar. Los pasos de pesca están en el libro — o sáltate las formalidades y sumérgete a agarrar peces directamente."
+		"Con hueso y sílex puedes hacer un anzuelo en la Edad de Piedra. Más tarde podrás forjar anzuelos en el yunque. Los dos tipos de caña tienen controles distintos."
 	]
 	quest.7E8A3623D862BC62.quest_subtitle: "Un verdadero hombre primitivo"
 	quest.7E8A3623D862BC62.title: "Trabajo de hueso"
@@ -4749,7 +4747,7 @@
 		"Púrpura: 15–28 °C, humedad 63+, fructifica en otoño. Roja: 20–32 °C, humedad 82+, fructifica en verano."
 		"Blanca: 12–26 °C, humedad 60+, fructifica en otoño. La verde es la más resistente: -20–30 °C, humedad 56+, fructifica en verano."
 		"Consulta el «Requisito climático» de la uva en JEI para ver esta tabla; apunta con Jade a un emparrado para ver la idoneidad en vivo."
-		"Un clima incorrecto solo detiene la parra: nunca se marchita. Y dentro de un invernadero o una bodega, las uvas ignoran por completo la estación. Construye uno y disfruta de cosechas fuera de temporada."
+		"Al aire libre espera la estación adecuada. Solo un invernadero reconocido permite cosechar fuera de temporada. La temperatura y la humedad deben seguir siendo adecuadas. Una bodega no basta. Usa un termómetro y revisa la vid."
 	]
 	quest.7B2E000000000003.quest_subtitle: "Cuatro uvas, cuatro temperamentos"
 	quest.7B2E000000000003.title: "Lee el cielo, cultiva la uva"
@@ -4799,8 +4797,8 @@
 	quest.7B2E00000000000C.quest_desc: [
 		"Barras de bar, taburetes, sofás, armarios, portavasos, menús de pizarra, cálidas guirnaldas de luces... el conjunto Kaleidoscope tiene cada accesorio de madera que una taberna necesita."
 		"Construye tu propia tabernita, llena los botelleros con tus cosechas y da la bienvenida a los viajeros del camino."
-			"Las ollas, vaporeras, tablas de cortar, barriles, grifos y taburetes de Kaleidoscope funcionan en artefactos de Create: un camión de comida o una taberna voladora, tú eliges."
-]
+		"Reserva una sala fija para la elaboración. Las 27 piezas forman un solo tonel y Carry On no puede levantarlo. Para una cantina ambulante, lleva el vino embotellado y deja el tonel lleno en su sitio."
+	]
 	quest.7B2E00000000000C.title: "Abre tu propia taberna"
 	quest.7DA4ADB609684513.quest_desc: [
 		"Coloca cuatro bloques de tablones en cruz alrededor de una ramita para hacer una rueda. Rodéala de otros ocho tablones para obtener una rueda grande."
@@ -4859,14 +4857,11 @@
 	quest.5E1A2B3C4D5E6F70.quest_subtitle: "Aislamiento sin un solo lingote"
 	quest.5E1A2B3C4D5E6F70.title: "Adobe y paredes de bodega"
 	quest.7D3E4A5B6C7D8E9F.quest_desc: [
-		"Este pack usa TFC: Real World: el mundo no es aleatorio, es nuestro planeta. Continentes, océanos, altitud y zonas climáticas de Köppen provienen de datos geográficos reales (proyección Equal Earth)."
-		""
-		"Por defecto apareces cerca de las coordenadas reales de Pekín, China (39,9°N, 116,4°E). La temperatura y las precipitaciones varían de forma realista con la latitud: más frío hacia los polos, más calor hacia el ecuador, y la duración de las estaciones también depende de la latitud."
-		""
-		"Consejo: la Tierra es redonda — sigue hacia el norte y de verdad llegarás al Polo Norte. Marca puntos de ruta en JourneyMap antes de cada expedición y planea primero el camino de vuelta."
+		"TFC Real World usa datos geográficos para generar continentes y zonas climáticas. Las marcas de las ciudades sirven para quedar con tu grupo."
+		"Al llegar, busca agua potable, arcilla y refugio. Marca el campamento en JourneyMap y guarda provisiones para la vuelta."
 	]
-	quest.7D3E4A5B6C7D8E9F.quest_subtitle: "Apareces en las coordenadas de Pekín"
-	quest.7D3E4A5B6C7D8E9F.title: "Un mundo real"
+	quest.7D3E4A5B6C7D8E9F.quest_subtitle: "Consulta el clima"
+	quest.7D3E4A5B6C7D8E9F.title: "Mundo real"
 	quest.7B2E000000000026.quest_desc: [
 		"La partitura es el corazón de Music Maker: un papel, un saco de tinta y una pluma. Sostén la partitura y haz clic derecho para abrir el compositor: los tiempos van de izquierda a derecha y el tono de abajo arriba. Haz clic izquierdo en una casilla para colocar una nota; haz clic de nuevo para quitarla."
 		""
@@ -5183,7 +5178,8 @@
 	quest.72AAB20000000001.quest_subtitle: "Haz sitio a la botella"
 	quest.72AAB20000000001.quest_desc: [
 		"Forja una chapa de hierro fundido en un yunque de nivel II o superior. Incluye doblar y estirar, con un golpe al final."
-		"Instálalo en un lateral del barril. Deja un bloque bajo la salida para la botella y un apoyo debajo."
+		"El tonel ocupa 3×3×3 bloques. Colócalo de cara a ti e instala el grifo en el bloque central de la cara frontal. Pon la botella vacía justo debajo del grifo y un bloque de apoyo debajo de la botella."
+		"Si el grifo no encaja, comprueba que no sea un lateral o la parte trasera. No gires una sola pieza con el martillo de ingeniero. Vacía el tonel antes de desmontarlo."
 	]
 	quest.72AAB20000000002.title: "Vino sin viñedo"
 	quest.72AAB20000000002.quest_subtitle: "Prueba arándanos, frambuesas o fresas"
@@ -5243,5 +5239,272 @@
 	quest.72AAB30000000007.quest_desc: [
 		"Consulta la posición de los armazones planos e inclinados en la guía. Monta los tablones, pernos y cornamusas de acero. Sigue los martillos azules para añadir velas, cuerda y ancla."
 		"Marca el puerto. Leva el ancla y despliega las velas. Remonta el viento en zigzag. Recoge las velas antes de fondear donde el ancla alcance el fondo."
+	]
+	quest.72AAB40004000001.title: "Primera llegada"
+	quest.72AAB40004000001.quest_subtitle: "Elige tu punto de partida"
+	quest.72AAB40004000001.quest_desc: [
+		"Al entrar por primera vez en un mundo o servidor, elige una ciudad en el mapa o busca el nombre local o en inglés. Al confirmar, el juego buscará un claro cercano y fijará tu punto de reaparición."
+		"La marca indica una ubicación. Quizá no haya edificios. Si jugáis en grupo, acordad la ciudad antes de confirmar."
+		"Solo se elige una vez. Quedarte, salir o agotar el tiempo cierra la selección. Si no hay un lugar seguro, seguirás en el punto inicial. No necesitas comandos ni permisos de operador."
+		"El marcador de la vista previa ayuda a situarte. No te teletransporta ni cambia tu punto de reaparición. La elección inicial se hace en otra pantalla."
+	]
+	quest.72AAB40005000001.title: "Sigue las muestras"
+	quest.72AAB40005000001.quest_subtitle: "Busca mena suelta"
+	quest.72AAB40005000001.quest_desc: [
+		"Recoge una muestra pequeña de la superficie y abre JourneyMap. Al aumentar el número de muestras de ese tipo, el cliente marca tu ubicación."
+		"En unos cinco bloques se agrupan las marcas iguales. Usa un pico de prospección para encontrar la veta. Sacar muestras de un cofre también puede marcar el lugar."
+	]
+	quest.72AAB40005000002.title: "Pesa la mena"
+	quest.72AAB40005000002.quest_subtitle: "Suma unidades de metal"
+	quest.72AAB40005000002.quest_desc: [
+		"Coloca una tanda en la balanza de bronce. Comprueba las unidades y los lingotes por metal antes de llenar el crisol. Para aleaciones, revisa también las proporciones."
+	]
+	quest.72AAB40006000001.title: "Recuerda los golpes"
+	quest.72AAB40006000001.quest_subtitle: "Prueba con otra pieza"
+	quest.72AAB40006000001.quest_desc: [
+		"Forja una herramienta a mano. Repite la receta con el mismo objetivo y el yunque resaltará el siguiente golpe que recuerda."
+		"Si cambias la secuencia, la pista puede desaparecer. Vigila el calor y las tres reglas finales. Tú das cada golpe."
+	]
+	quest.72AAB40006000002.title: "Dibuja el plan de forja"
+	quest.72AAB40006000002.quest_subtitle: "Comparte la secuencia"
+	quest.72AAB40006000002.quest_desc: [
+		"Pon una muestra y papel en la mesa de diseño de herrería. Elige la receta y ordena los golpes. Comprueba el trabajo y las reglas finales antes de crear el plano."
+		"Usa el plano con el botón derecho para leerlo. Puedes guardar un borrador. Al forjar aún necesitas material caliente y un yunque adecuado."
+	]
+	quest.72AAB40007000001.title: "Pesca con hueso"
+	quest.72AAB40007000001.quest_subtitle: "Prepara el aparejo"
+	quest.72AAB40007000001.quest_desc: [
+		"Combina hueso y sílex para el anzuelo y tres palos para la caña artesanal. Lleva hilo y un flotador de corcho. Agáchate y haz clic derecho con la caña. Monta el sedal, el flotador y el anzuelo."
+		"Lanza la línea. Un cebo adecuado en la mano secundaria acorta la espera. También admite anzuelos forjados."
+	]
+	quest.72AAB40007000002.title: "Mira el flotador"
+	quest.72AAB40007000002.quest_subtitle: "Controla la tensión"
+	quest.72AAB40007000002.quest_desc: [
+		"Haz clic derecho en cuanto se hunda el flotador. Suelta cuando el sedal se ponga rojo y vuelve a tirar al bajar la tensión. Si aflojas demasiado, el pez también escapa."
+		"Refuerza la caña con fibra de yute para peces grandes. Fabrica el diario de pesca con un libro e hilo."
+	]
+	quest.72AAB40008000001.title: "Cosecha de otoño"
+	quest.72AAB40008000001.quest_subtitle: "Árboles y estaciones"
+	quest.72AAB40008000001.quest_desc: [
+		"En otoño, usa las tijeras largas sobre hojas de roble, castaño, nogal americano o palmera. Al norte prueba de septiembre a noviembre y al sur seis meses después. Espera entre intentos."
+		"Asa bellotas, castañas y nueces. Agáchate y usa un coco abierto en un barril sin sellar para sacar el zumo. El pino y el cedro blanco no sirven."
+	]
+	quest.72AAB40009000001.title: "Cuchilla de raspar"
+	quest.72AAB40009000001.quest_subtitle: "Extiende la piel remojada"
+	quest.72AAB40009000001.quest_desc: [
+		"El cuchillo de desollar separa la piel del animal. La cuchilla de raspar se usa sobre una piel remojada extendida en un tronco. Coloca el mango y haz clic derecho sobre la piel."
+		"El cobre y los bronces raspan una fila, el hierro forjado un cuarto, el acero y el acero negro la mitad y el acero rojo o azul toda la piel. Continúa el curtido."
+	]
+	quest.72AAB4000A000001.title: "Huellas junto al río"
+	quest.72AAB4000A000001.quest_subtitle: "Identifica al animal"
+	quest.72AAB4000A000001.quest_desc: [
+		"La fauna de Untamed Wilds y la de TFC comparten el mundo. Animales con nombres parecidos pueden comportarse y dar recursos distintos. Apunta al animal y comprueba el nombre del mod."
+		"Prueba primero con un ciervo de TFC. Lleva un cuchillo de desollar y otro de carnicero con sus mangos. Deja espacio en la mochila. Cada cuchillo de cobre necesita su propia hoja. Consulta la forja en JEI."
+		"Al explorar terreno nuevo, busca bisontes de llanura en campo abierto y bisontes europeos o jabalíes en zonas boscosas. Influyen la temperatura, las lluvias y la densidad del bosque. No se repoblarán los chunks antiguos."
+	]
+	quest.72AAB4000A000002.title: "Primero la piel"
+	quest.72AAB4000A000002.quest_subtitle: "Espera a que caiga"
+	quest.72AAB4000A000002.quest_desc: [
+		"Si queda un cadáver, deja que termine la animación. A velocidad normal tarda unos cinco segundos. Con el cuchillo de desollar en la mano principal, haz clic derecho tres veces. Fíjate en el cambio de piel y recógela."
+		"Otra herramienta puede dejar solo retales. Remoja, raspa y curte la piel. Algunos animales sueltan los recursos directamente."
+	]
+	quest.72AAB4000A000003.title: "Cuatro cortes"
+	quest.72AAB4000A000003.quest_subtitle: "Cambia al cuchillo de carnicero"
+	quest.72AAB4000A000003.quest_desc: [
+		"Con el cuchillo de carnicero en la mano principal, haz dos clics derechos por corte. Tras cuatro cortes, ocho clics en total, desaparece el cuerpo. Recoge la carne, los huesos y los demás recursos."
+		"Con la herramienta equivocada obtendrás de media un 30 % de la carne. Los cortes pequeños pueden perderse. La carne de rinoceronte e hipopótamo también se estropea. Cocínala o consérvala pronto."
+	]
+	quest.72AAB4000B000001.title: "Cartas a casa"
+	quest.72AAB4000B000001.quest_subtitle: "Primero una dirección"
+	quest.72AAB4000B000001.quest_desc: [
+		"Firma Post tiene dos tipos de buzón. Coloca el de recepción en el mundo principal y dale un nombre fácil de recordar. El dueño puede agacharse y usar la mano vacía para cambiarlo."
+		"La bandera levantada indica que ha llegado correo. Hay un límite de cuatro buzones de recepción por persona entre madera y piedra. El roble es solo un ejemplo."
+	]
+	quest.72AAB4000B000002.title: "Envía un mapa"
+	quest.72AAB4000B000002.quest_subtitle: "Elige el destino"
+	quest.72AAB4000B000002.quest_desc: [
+		"Abre el buzón de envío y busca por nombre o @jugador. Elige el buzón de recepción. En la ranura lateral pon una hoja para enviar texto o una tela de arpillera para adjuntar documentos."
+		"Admite seis documentos, uno por ranura. Puedes mandar papel, libro y pluma, un libro firmado o un mapa rellenado. Deja espacio para abrir el paquete. Envía la carga por tren o barco."
+	]
+	quest.0B60FB437AD62D0B.title: "Agua con aceite de oliva"
+	quest.0B60FB437AD62D0B.quest_subtitle: "Un cubo de madera antes de filtrar"
+	quest.3A6ECF3BC2695612.title: "Cuela el aceite"
+	quest.3A6ECF3BC2695612.quest_subtitle: "Un cubo de madera de aceite de oliva"
+	quest.4A2459F2548324B8.title: "Aceite de soja"
+	quest.4A2459F2548324B8.quest_subtitle: "Recoge 1000 mB en un cubo de madera"
+	quest.72AAB4000E000001.title: "Acero en la proyección"
+	quest.72AAB4000E000001.quest_subtitle: "Ocho bloques antes del alto horno"
+	quest.72AAB4000E000001.quest_desc: [
+		"Coloca cuatro láminas de acero, un tablón y un martillo según JEI. Obtendrás ocho bloques revestidos de acero de TFC. Pulsa F3+H y comprueba el código tfc:metal/block/steel."
+		"Colócalos en los huecos para bloques de acero del manual del ingeniero. El molino y el telar mecánico usan uno cada uno, el horno de arco usa seis y la rueda de cangilones nueve. La chapa de acero de IE ocupa otros huecos."
+		"Las máquinas montadas a partir de esta versión recuerdan cada bloque de acero. Al desmontar las antiguas aún puedes recibir bloques de IE."
+	]
+	quest.72AAB4000C000001.title: "Ida y vuelta"
+	quest.72AAB4000C000001.quest_subtitle: "Instala un cuentakilómetros"
+	quest.72AAB4000C000001.quest_desc: [
+		"Monta el indicador en la parte móvil. Anota la lectura, cruza el río y vuelve. Compara distancia total, parcial y vertical. Regresar al inicio también suma distancia."
+		"Si la lectura sigue igual, comprueba que el indicador forme parte del vehículo. Puede omitir los movimientos muy lentos."
+	]
+	quest.72AAB4000C000002.title: "Una carta para el puente"
+	quest.72AAB4000C000002.quest_subtitle: "Marca tu puerto"
+	quest.72AAB4000C000002.quest_desc: [
+		"Usa un mapa, una mesa de cartografía, tablones y palos. Prueba la mesa de mapas y el marcador en el muelle antes de trasladarlos al puente. El marcador admite lámparas de TFC."
+		"Guarda las coordenadas del puerto y la lectura inicial del cuentakilómetros."
+	]
+	quest.72AAB4000C000003.title: "Un brazo articulado"
+	quest.72AAB4000C000003.quest_subtitle: "Empieza con un brazo corto"
+	quest.72AAB4000C000003.quest_desc: [
+		"Monta un brazo en terreno despejado. Ajusta el giro y la inclinación por separado en el controlador. Deja espacio en ambos ejes y prueba ángulos pequeños antes de alargar el brazo."
+		"Usa un acoplamiento de esfuerzo para transmitir giro y otro de fluido para la tubería."
+	]
+	quest.72AAB4000C000004.title: "Sobre el valle"
+	quest.72AAB4000C000004.quest_subtitle: "Prueba la cabina vacía"
+	quest.72AAB4000C000004.quest_desc: [
+		"Coloca una rueda de teleférico en cada uno de dos soportes a distinta altura. Con el cable, haz clic derecho en ambas ruedas por orden. Pon la cabina cerca del centro y aplica rotación de Create a una rueda."
+		"Para soltar el cable, agáchate y haz clic derecho sobre la rueda con la llave de Create."
+	]
+	quest.72AAB4000C000005.title: "Señal de partida"
+	quest.72AAB4000C000005.quest_subtitle: "Acordad las señales"
+	quest.72AAB4000C000005.quest_desc: [
+		"Prepara dos silbatos de vapor y dos mecanismos de precisión. Consulta el patrón de fabricación mecánica de la bocina del dirigible en JEI. Prueba el sonido en el muelle y acordad señales de partida y atraque."
+		"El timbre, la sirena de niebla y la bocina de tren tienen otras recetas. Aquí se pide la del dirigible."
+	]
+	quest.72AAB4000C000006.title: "Calibración bajo la lluvia"
+	quest.72AAB4000C000006.quest_subtitle: "Anota presión y tiempo"
+	quest.72AAB4000C000006.quest_desc: [
+		"Coloca el barómetro junto al ordenador. Mide la presión en hPa a nivel del suelo y repite al ascender sobre el mismo punto. La lluvia también modifica la presión y puede falsear una estimación de altitud."
+		"Añade termómetro, higrómetro y pluviómetro para montar una estación meteorológica en tierra."
+	]
+	quest.72AAB4000C000007.title: "¿Dónde está la proa?"
+	quest.72AAB4000C000007.quest_subtitle: "Orienta el ordenador"
+	quest.72AAB4000C000007.quest_desc: [
+		"Apunta la flecha del controlador de aviónica hacia la proa. Colócalo junto al ordenador o conéctalo por módem con cable. Ejecuta peripherals en el ordenador. Los nombres relativos dependen de la proa."
+		"Revisa los nombres antes de usar programas antiguos si cambias la orientación. Activa el transpondedor para que otros radares identifiquen la nave."
+	]
+	quest.72AAB4000C000008.title: "Aproximación al puerto"
+	quest.72AAB4000C000008.quest_subtitle: "Apunta primero a tierra"
+	quest.72AAB4000C000008.quest_desc: [
+		"El radar emite un solo haz frontal. Conéctalo al ordenador y apunta a la costa. Pide a otro piloto que se acerque despacio por ese haz. Compara el objetivo y la velocidad de aproximación."
+		"Si falta el nombre, revisa el transpondedor de la otra nave. Fuera del haz pierdes el objetivo. Deja una ventana para los giros."
+	]
+	quest.72AAB4000C000009.title: "Nivela la cubierta"
+	quest.72AAB4000C000009.quest_subtitle: "Añade una capa cada vez"
+	quest.72AAB4000C000009.quest_desc: [
+		"Inmoviliza la nave y descarga la mercancía suelta. Localiza el extremo elevado y coloca lastre en la parte baja de ese lado. Añade una capa, suelta la nave y observa."
+		"Mantén Mayús para ver la masa de cada capa, hasta ocho. Prueba la elevación antes de cargar. El lastre también pesa."
+	]
+	quest.72AAB4000C00000A.title: "Reduce potencia al atracar"
+	quest.72AAB4000C00000A.quest_subtitle: "Revisa el ancla"
+	quest.72AAB4000C00000A.quest_desc: [
+		"Ensaya en un muelle poco profundo. Fija el ancla y comprueba el indicador de cuerda y el estado de peso. Prueba a soltarla y recogerla en modo automático o por frecuencia antes de cargar."
+		"Comprueba que esté ligera antes del despegue. Un ancla pesada puede impedir que el dirigible se eleve."
+	]
+	quest.72AAB4000C00000B.title: "Lanza un cabo a tierra"
+	quest.72AAB4000C00000B.quest_subtitle: "Empieza a corta distancia"
+	quest.72AAB4000C00000B.quest_desc: [
+		"Prepara un conector arrojadizo y un cabrestante. Acércate al muelle y apunta a una cara firme y despejada. Para usar el lanzador de mano, lleva la munición en la otra mano."
+		"Para volver a amarrar, apunta un acople sin enlazar a un conector existente. Usa el acople preparado en un cabrestante libre. Revisa alcance y obstáculos."
+	]
+	quest.72AAB4000C00000C.title: "Vista desde la popa"
+	quest.72AAB4000C00000C.quest_subtitle: "Vigila el atraque"
+	quest.72AAB4000C00000C.quest_desc: [
+		"Apunta una cámara remota al muelle. Lleva un enlazador de cámaras y un terminal. Esta cámara muestra vídeo en directo. La cámara del tutorial de planos guarda estructuras."
+		"Con el enlazador, haz clic derecho en dos esquinas opuestas que incluyan la cámara y confirma con otro clic derecho. Agáchate y haz clic derecho para cancelar."
+	]
+	quest.72AAB4000C00000D.title: "Cambia de vista"
+	quest.72AAB4000C00000D.quest_subtitle: "Empieza con una cámara cercana"
+	quest.72AAB4000C00000D.quest_desc: [
+		"Abre el terminal con clic derecho, elige la cámara registrada y pulsa Ver. Ponle un nombre como «Muelle de babor». Busca Aeronautics Camera en los controles y recuerda la tecla de salida."
+		"Si la lista está vacía, selecciona y confirma el área otra vez. La distancia, los chunks descargados y el cambio de dimensión pueden cortar la imagen. Pide a alguien que pilote."
+	]
+	quest.72AAB4000C00000E.title: "Dos aeródromos"
+	quest.72AAB4000C00000E.quest_subtitle: "Da un nombre distinto a cada uno"
+	quest.72AAB4000C00000E.quest_desc: [
+		"Construye dos estaciones cercanas para dirigibles. Instala a bordo el transpondedor de Automated Logistics. Activa el modo de grabación, elige origen y destino y vuela ese tramo a mano."
+		"Graba también el regreso. Detén la nave antes de editar paradas. Selecciona la nave cercana en la estación para revisar la ruta. Vincula el muelle para el atraque automático."
+	]
+	quest.72AAB4000C00000F.title: "Próxima salida"
+	quest.72AAB4000C00000F.quest_subtitle: "Consulta una ruta activa"
+	quest.72AAB4000C00000F.quest_desc: [
+		"Inicia una ruta grabada. Escribe /airships en el chat para ver las salidas. Para filtrar por estación, escribe /airships at seguido de un espacio y el nombre de la estación."
+		"Si no hay resultados, comprueba el recorrido activo y la ortografía. La terminal logística muestra la red desde arriba. Marca la casilla al terminar."
+	]
+	quest.72AAB4000C000010.title: "Si pierdes el vehículo"
+	quest.72AAB4000C000010.quest_subtitle: "No necesitas el bastón"
+	quest.72AAB4000C000010.quest_desc: [
+		"Despeja la zona de proyección. Si vuelca o desaparece, anota las últimas coordenadas, dimensión, hora y nombre para el administrador. Evita proyectar la misma película varias veces seguidas."
+		"El bastón de congelación y las funciones de gestión de sableFinder son para administradores. En supervivencia basta con leer y marcar la casilla."
+	]
+	quest.72AAB4000D000001.title: "Prospección costera"
+	quest.72AAB4000D000001.quest_subtitle: "Explora antes de perforar"
+	quest.72AAB4000D000001.quest_desc: [
+		"Prepara un reloj, aleación de andesita, lingotes de hierro forjado y placas industriales de hierro. Usa el escáner con clic derecho a poca altura en costas, playas rocosas y océanos recién generados. Marca los chunks con indicios."
+		"El escáner estima reservas en chunks cargados. No señala una columna exacta. Las zonas antiguas no reciben yacimientos al actualizar."
+	]
+	quest.72AAB4000D000002.title: "Llega al petróleo"
+	quest.72AAB4000D000002.quest_subtitle: "Alinea el pozo"
+	quest.72AAB4000D000002.quest_desc: [
+		"Mantén W para ver la guía del balancín. Prepara cojinetes, cabezal y manivela. Pega las partes móviles. Bajo el cabezal pon la boca del pozo y una tubería vertical recta. Apuntala la excavación."
+		"La tubería debe llegar a un depósito físico de crudo. Ni la roca madre ni la lectura del escáner bastan por sí solas. Usa una bomba mecánica para llevar el crudo al tanque."
+	]
+	quest.72AAB4000D000003.title: "Dos depósitos de salida"
+	quest.72AAB4000D000003.quest_subtitle: "Empieza con calor normal"
+	quest.72AAB4000D000003.quest_desc: [
+		"Construye un tanque de al menos tres bloques de altura e instala el controlador de destilación. Introduce crudo por el nivel inferior y calienta desde abajo. Lleva el diésel y la gasolina a depósitos separados."
+		"Con calor normal, 100 mB de crudo dan 50 mB de diésel y 50 mB de gasolina. Antes de alimentar de continuo, revisa si ambas salidas tienen espacio y están libres de mezclas."
+	]
+	quest.72AAB4000D000004.title: "El primer giro"
+	quest.72AAB4000D000004.quest_subtitle: "También sirve el biodiésel"
+	quest.72AAB4000D000004.quest_desc: [
+		"Combina dos pistones de motor, un bloque revestido de latón, losas de basalto pulido, un tanque y un mechero según JEI. Conecta una carga pequeña y una sola línea de combustible. La redstone detiene el motor."
+		"Puedes empezar con biodiésel de IE. Este motor genera rotación. Si quieres electricidad busca el generador diésel de IE. Puedes empezar sin yacimiento."
+	]
+	quest.72AAB4000D000005.title: "Surtidor del muelle"
+	quest.72AAB4000D000005.quest_subtitle: "Comprueba la dirección"
+	quest.72AAB4000D000005.quest_desc: [
+		"Conecta combustible a la mitad inferior del surtidor y suministra rotación. Elige el modo de llenado bajo el contador antes de acoplar la boquilla. El vaciado devuelve fluido a las tuberías inferiores."
+		"Prueba con un combustible. Vigila ambos niveles y devuelve la boquilla antes de partir. La manguera se suelta si te alejas demasiado."
+	]
+	quest.72AAB4000D000006.title: "Deja holgura"
+	quest.72AAB4000D000006.quest_subtitle: "Prueba con agua"
+	quest.72AAB4000D000006.quest_desc: [
+		"Prepara conectores de manguera, un acople rápido para fluidos y un carrete. Prueba en tierra con dos depósitos de agua. Fija un extremo y mueve el otro poco a poco."
+		"Una vez conectado, revisa la dirección de la bomba. Deja holgura incluso en el punto más alejado. La manguera puede romperse. Vacía el agua antes de cargar combustible."
+	]
+	quest.72AAB4000F000001.title: "Depósito del motor portátil"
+	quest.72AAB4000F000001.quest_subtitle: "Instala la boca de llenado"
+	quest.72AAB4000F000001.quest_desc: [
+		"Coloca el depósito de Aeronautical Diesel pegado al motor portátil. Instala la boca de llenado en el depósito. Carga con cubos o tuberías por esa boca. Prueba biodiésel común y mira el nivel con gafas de ingeniero."
+		"El depósito admite 16 000 mB por defecto. Cada recarga consume 1000 mB completos. El nivel puede mantenerse mientras se quema la carga anterior."
+	]
+	quest.72AAB4000F000002.title: "Reserva para la vuelta"
+	quest.72AAB4000F000002.quest_subtitle: "Prueba la alarma y el corte"
+	quest.72AAB4000F000002.quest_desc: [
+		"Coloca la alarma de combustible junto al depósito. El umbral predeterminado es del 20%. Al activarse se ilumina y emite una señal de redstone de nivel 15. Un comparador da una lectura gradual."
+		"Prueba en tierra la palanca de corte junto al motor. El receptor inalámbrico también debe tocar el motor y usar el canal del transmisor. Desactiva el corte antes de partir."
+	]
+	quest.72AAB40010000001.title: "En la línea de flotación"
+	quest.72AAB40010000001.quest_subtitle: "Añade flotadores"
+	quest.72AAB40010000001.quest_desc: [
+		"Fija dos flotadores de madera a ambos lados del casco de Sable, uno por banda. Bota el casco vacío, observa la línea de flotación y coloca una caja en el centro. Los flotadores tienen que tocar el líquido."
+		"Usa un barril normal, losas, palos e hilo. Si se inclina, redistribuye la carga antes de añadir flotadores. Las canoas de FirmaCiv no los necesitan."
+	]
+	quest.72AAB40010000002.title: "Brazo extensible"
+	quest.72AAB40010000002.quest_subtitle: "Une dos cabezales neumáticos"
+	quest.72AAB40010000002.quest_desc: [
+		"Ensambla por separado la base y el brazo móvil. Instala un cabezal en cada pieza. Con la varilla neumática en la mano, pulsa sobre ambos cabezales en orden. Deja espacio para el giro y la extensión."
+		"Prueba un recorrido corto sin carga. La fuerza sigue la línea entre los cabezales. Consulta la demostración para comparar longitud, retorno y resistencia."
+	]
+	quest.72AAB40010000003.title: "Tu propio tablero"
+	quest.72AAB40010000003.quest_subtitle: "Instala un interruptor"
+	quest.72AAB40010000003.quest_desc: [
+		"Fabrica el panel con lingotes de hierro forjado, tablas y redstone. Ponlo a la vista y al alcance del piloto. Apunta al panel con el interruptor en la mano principal y revisa la vista previa antes de instalarlo."
+		"Etiqueta el interruptor y deja sitio para un piloto luminoso. Fabrica aparte cable y pelacables. Comprueba en tierra las entradas y salidas antes de conectar el motor."
+	]
+	quest.72AAB40011000001.title: "¿Uno o dos lingotes?"
+	quest.72AAB40011000001.quest_subtitle: "Distingue las chapas"
+	quest.72AAB40011000001.quest_desc: [
+		"Con un lingote de cobre elige la chapa fina de cobre para aviación en el yunque. Termina con tres golpes. La chapa normal de TFC se forja con un lingote doble. Comprueba el nombre y el mod de la pieza."
+		"Funde la chapa fina a 1080°C para recuperar 100 mB de cobre o tritúrala para conseguir 20 porciones de polvo de cobre. No hace falta gastar metal para completar esta nota."
 	]
 }
