@@ -122,15 +122,6 @@ ServerEvents.tags('item', event => {
     //群峦圆石标签（侦测器等红石元件配方用，TFC 挖矿基础石料）
     event.add('kubejs:cobbles', /tfc:rock\/cobble\/.+/)
 
-    // Astikor 马车全家桶标签（任务书提交用，覆盖 34 种 TFC 木变体）
-    event.add('kubejs:cart_wheels', /tfcastikorcarts:wheel\/.+/)
-    event.add('kubejs:hand_carts', /tfcastikorcarts:hand_cart\/.+/)
-    event.add('kubejs:animal_carts', /tfcastikorcarts:animal_cart\/.+/)
-    event.add('kubejs:supply_carts', /tfcastikorcarts:supply_cart\/.+/)
-    event.add('kubejs:plow_carts', /tfcastikorcarts:plow\/.+/)
-    event.add('kubejs:reaper_carts', /tfcastikorcarts:reaper\/.+/)
-    event.add('kubejs:seed_drills', /tfcastikorcarts:seed_drill\/.+/)
-
     event.add('ktfcc:stockpot_ingredient', [
         "farmersdelight:minced_beef",
         "farmersdelight:chicken_cuts",

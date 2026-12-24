@@ -4715,31 +4715,33 @@
 			"Las ollas, vaporeras, tablas de cortar, barriles, grifos y taburetes de Kaleidoscope funcionan en artefactos de Create: un camión de comida o una taberna voladora, tú eliges."
 ]
 	quest.7B2E00000000000C.title: "Abre tu propia taberna"
-	quest.7B2E000000000020.quest_desc: [
-		"Ocho palos alrededor de un solo tablón forman una rueda resistente. Las ruedas son compartidas por todos los carros, así que guarda algunas de repuesto."
+	quest.7DA4ADB609684513.quest_desc: [
+		"Coloca cuatro bloques de tablones en cruz alrededor de una ramita para hacer una rueda. Rodéala de otros ocho tablones para obtener una rueda grande."
+		"Las ruedas son piezas, no bloques. Haz un par para los dos lados del bastidor."
 	]
-	quest.7B2E000000000020.title: "Ruedas en marcha"
-	quest.7B2E000000000021.quest_desc: [
-		"Dos ruedas y unos pocos tablones forman una carretilla de mano: 27 pilas de almacenamiento, tirada por tus propias manos, y baratísima."
-		"Un milagro de mudanza disponible desde la Edad de Cobre (los cofres necesitan sierra): haz clic derecho en los tiradores y arrástrala contigo."
+	quest.7DA4ADB609684513.title: "Ruedas de madera"
+	quest.7176EDDBC906BB72.quest_desc: [
+		"Pon un tablón a cada lado de un tronco y una ramita encima. Monta el eje rígido en un lateral del bastidor con el extremo hacia fuera."
+		"Con la rueda en la mano, haz clic derecho en el extremo exterior. Cada eje admite una rueda. Colócalas simétricamente y deja espacio libre."
 	]
-	quest.7B2E000000000021.title: "La carretilla de mano"
-	quest.7B2E000000000022.quest_desc: [
-		"Siete tablones y dos ruedas; engancha un caballo, burro o mula y deja que tire."
-		"Dos asientos a bordo: el conductor delante, y espacio detrás para un pasajero o animal más. Ondea un estandarte para más estilo."
+	quest.7176EDDBC906BB72.title: "Ejes hacia fuera"
+	quest.44379162B8287336.quest_desc: [
+		"Pon un tronco encima del centro de una fila de tres tablones. Instala el enganche delante, orientado hacia el frente."
+		"Cada enganche admite hasta cuatro adultos de TFC: caballos, burros, mulas, vacas, yaks o bueyes almizcleros. Aliméntalos hasta alcanzar al menos un 30% de familiaridad. Monta a los équidos para que te reconozcan como dueño. Solo su dueño puede uncirlos."
 	]
-	quest.7B2E000000000022.title: "El carro de tiro animal"
-	quest.7B2E000000000023.quest_desc: [
-		"Equipa el arado con una azada para labrar, una pala para compactar senderos de tierra, o un hacha para descortezar troncos. La segadora necesita un conductor y siega cada cultivo a su paso. La sembradora guarda 9 pilas de semillas y siembra a su paso."
-		"Con los tres enganchados, un solo granjero puede atender campos de cualquier tamaño."
+	quest.44379162B8287336.title: "Un enganche al frente"
+	quest.0E74A7D143728B96.quest_desc: [
+		"Selecciona el bastidor ligero, los ejes y el enganche con superpegamento o pegamento de miel. Mantén el clic derecho y tira de la palanca del ensamblador físico para montar el carro."
+		"Lleva cada animal atado justo delante del enganche y haz clic derecho en él. Lleva una rienda por animal y otra en la mano principal. Acércate, haz clic derecho hacia el tiro y sube al carro."
+		"W: avanzar, S: retroceder, A/D: girar, espacio: frenar. Mantén Mayús para caminar a pie. Cambia de objeto o aléjate para soltar las riendas. Si vuelcas, baja, agáchate y haz clic derecho con la mano vacía en cualquier bloque del carro."
 	]
-	quest.7B2E000000000023.quest_subtitle: "Arado, segadora y sembradora"
-	quest.7B2E000000000023.title: "El trío del campo"
-	quest.7B2E000000000024.quest_desc: [
-		"El carro de suministros traga 54 pilas, tiene un asiento y es de tiro animal con soporte de estandarte como sus primos."
-		"Para largas distancias, rutas de mena y mudanzas, carga el doble que una carretilla de mano."
+	quest.0E74A7D143728B96.quest_subtitle: "Montaje, enganche y conducción"
+	quest.0E74A7D143728B96.title: "Toma las riendas"
+	quest.2412FAF6C2780535.quest_desc: [
+		"Combina una rueda de madera con una varilla de hierro forjado. También sirve para las grandes. Dos ruedas con aro del mismo tamaño forman una rueda ancha."
+		"La anchura no aumenta la fuerza de tiro. Prueba el carro vacío en terreno llano. Si pesa demasiado, descarga parte del peso o añade animales."
 	]
-	quest.7B2E000000000024.title: "El carro de suministros"
+	quest.2412FAF6C2780535.title: "Aros de hierro forjado"
 	quest.7B2E000000000025.quest_desc: [
 		"La barca de TFC se fabrica con cinco tablones de TFC. Colócala en el agua y haz clic derecho para subir: la forma más barata de cruzar ríos al principio."
 		"¿Quieres transportar carga por agua? Sujeta un cofre de TFC y haz clic derecho en una barca que ya flote: se convertirá en una barca con cofre, con el espacio de un cofre completo."
@@ -4811,12 +4813,11 @@
 	quest.7B2E000000000028.quest_subtitle: "Que el pueblo escuche tu canción"
 	quest.7B2E000000000028.title: "La caja de música y el metrónomo"
 	quest.7B2E00000000002A.quest_desc: [
-		"Create: Towed enseña al ganado a arrastrar estructuras móviles: ata con una rienda una vaca, un caballo u otro animal grande a un vehículo o mecanismo fisicalizado y lo arrastrará."
-		""
-		"¿Una cosechadora demasiado pesada para el carro? ¿Una base rodante? Prueba con un par de bueyes fornidos. Eso sí, déjales margen en las cuestas."
+		"En Create: Towed, la cuerda (simulated:rope_coupling) une un animal que se pueda atar a un punto de anclaje libre. Admite hasta dos cuerdas por animal."
+		"No es la rienda que se usa para conducir. Prueba los sistemas por separado, nunca los dos a la vez con el mismo animal."
 	]
-	quest.7B2E00000000002A.quest_subtitle: "Hasta un buey puede tirar de un tren"
-	quest.7B2E00000000002A.title: "Tiro animal"
+	quest.7B2E00000000002A.quest_subtitle: "No confundas cuerda y rienda"
+	quest.7B2E00000000002A.title: "Otra forma de remolcar"
 	quest.7B2E00000000002B.quest_desc: [
 		"Unas gafas de aviador más un diagrama de artilugio forman las gafas de delineante. Al llevarlas puestas se activa la vista de dibujo técnico: el mundo se muestra con contornos de plano, y cualquier estructura fisicalizada que mires (barcos, aeronaves) marca su centro de masa y dibuja sus grupos de fuerzas —sustentación, resistencia, empuje, gravedad— como vectores de colores."
 		""
@@ -4833,6 +4834,7 @@
 	quest.7B2E00000000002C.title: "Bloques imitadores"
 	task.7B2E000000000102.title: "Lee lo siguiente y luego pulsa Confirmar"
 	task.7B2E000000000105.title: "Lee lo siguiente y luego pulsa Confirmar"
+	task.3103047341A3FFB6.title: "Lee lo siguiente y luego pulsa Confirmar"
 	task.7B2E000000000108.title: "Lee lo siguiente y luego pulsa Confirmar"
 	task.7B2E000000000110.title: "Lee lo siguiente y luego pulsa Confirmar"
 	quest.7B2E000000000040.title: "Computadora doméstica"

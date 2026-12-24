@@ -630,7 +630,7 @@
 			y: 2.0d
 		}
 		{
-			id: "7B2E000000000020"
+			id: "7DA4ADB609684513"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "00007B2E20000020"
@@ -638,16 +638,16 @@
 				xp: 15
 			}]
 			tasks: [{
-				id: "00007B2E10000020"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:cart_wheels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "6C3DB765DADC2524"
+				item: { count: 1, id: "aeronautics_harness:wooden_wheel" }
 				type: "item"
 			}]
 			x: 0.0d
 			y: 6.0d
 		}
 		{
-			dependencies: ["7B2E000000000020"]
-			id: "7B2E000000000021"
+			dependencies: ["7DA4ADB609684513"]
+			id: "7176EDDBC906BB72"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "00007B2E20000021"
@@ -655,16 +655,16 @@
 				xp: 20
 			}]
 			tasks: [{
-				id: "00007B2E10000021"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:hand_carts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "30B9BEFE372E904B"
+				item: { count: 1, id: "aeronautics_harness:cart_axle" }
 				type: "item"
 			}]
 			x: 1.5d
 			y: 6.0d
 		}
 		{
-			dependencies: ["7B2E000000000021"]
-			id: "7B2E000000000022"
+			dependencies: ["7176EDDBC906BB72"]
+			id: "44379162B8287336"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "00007B2E20000022"
@@ -672,35 +672,47 @@
 				xp: 25
 			}]
 			tasks: [{
-				id: "00007B2E10000022"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:animal_carts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "375B760E2C6ACA63"
+				item: { count: 1, id: "aeronautics_harness:hitch" }
 				type: "item"
 			}]
 			x: 3.0d
 			y: 6.0d
 		}
 		{
-			dependencies: ["7B2E000000000022"]
+			dependencies: ["44379162B8287336"]
 			icon: {
-				id: "astikorcartsredux:oak_plow"
+				id: "simulated:physics_assembler"
 			}
-			id: "7B2E000000000023"
+			id: "0E74A7D143728B96"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "00007B2E20000023"
 				type: "xp"
 				xp: 15
 			}]
-			tasks: [{
-				id: "00007B2E10000023"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5848183E409B878A"
+					item: { count: 1, id: "simulated:physics_assembler" }
+					type: "item"
+				}
+				{
+					id: "03ED516E4DAE1CF4"
+					item: { count: 1, id: "minecraft:lead" }
+					type: "item"
+				}
+				{
+					id: "3103047341A3FFB6"
+					type: "checkmark"
+				}
+			]
 			x: 4.5d
 			y: 6.0d
 		}
 		{
-			dependencies: ["7B2E000000000022"]
-			id: "7B2E000000000024"
+			dependencies: ["44379162B8287336"]
+			id: "2412FAF6C2780535"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "00007B2E20000024"
@@ -708,15 +720,15 @@
 				xp: 25
 			}]
 			tasks: [{
-				id: "00007B2E10000024"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:supply_carts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "4225198FCD6FA493"
+				item: { count: 1, id: "aeronautics_harness:iron_rim_wheel" }
 				type: "item"
 			}]
 			x: 3.0d
 			y: 7.5d
 		}
 		{
-			dependencies: ["7B2E000000000024"]
+			dependencies: ["7176EDDBC906BB72"]
 			id: "7B2E000000000025"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -732,9 +744,9 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["7B2E000000000022"]
+			dependencies: ["44379162B8287336"]
 			icon: {
-				id: "minecraft:lead"
+				id: "simulated:rope_coupling"
 			}
 			id: "7B2E00000000002A"
 			quest_enhance_disable_scroll_paging: false

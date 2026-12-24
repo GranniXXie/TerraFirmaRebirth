@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "Mundo y supervivencia",
-      "text": "$(li)Curvatura del mundo (Eratosthenes): el mundo es redondo y el terreno se curva con la distancia. Para evitar cuelgues al teletransportarse, la vuelta del Nether se limita a $(thing)±19 500$()$()$(br)$(li)Temperatura (Cold Sweat): $(thing)0–40 °C$() es la franja segura; fuera recibes daño. Los jugadores nuevos tienen 20 minutos de gracia$()$(br)$(li)Al morir dejas un cadáver (Corpse) con marcador de muerte automático$()$(br)$(li)Las abejas no consumen miel ni mueren en invierno (comportamiento de Firmalife mantenido)$()$(br)$(li)$(thing)Carros Astikor$() (con compatibilidad TFC) para transporte y viajes por tierra$()$(br)$(li)Compatible con $(thing)Voxy$(): contempla el mundo curvo al completo$()"
+      "text": "$(li)Curvatura del mundo (Eratosthenes): el mundo es redondo y el terreno se curva con la distancia. Para evitar cuelgues al teletransportarse, la vuelta del Nether se limita a $(thing)±19 500$()$()$(br)$(li)Temperatura (Cold Sweat): $(thing)0–40 °C$() es la franja segura; fuera recibes daño. Los jugadores nuevos tienen 20 minutos de gracia$()$(br)$(li)Al morir dejas un cadáver (Corpse) con marcador de muerte automático$()$(br)$(li)Las abejas no consumen miel ni mueren en invierno (comportamiento de Firmalife mantenido)$()$(br)$(li)$(thing)Animal Harness$(): carros para cargas ligeras$()$(br)$(li)Compatible con $(thing)Voxy$(): contempla el mundo curvo al completo$()"
     },
     {
       "type": "patchouli:text",
@@ -53,6 +53,15 @@
       "type": "patchouli:text",
       "title": "Contenido y comodidad",
       "text": "$(li)$(thing)AFC$(): un conjunto completo de árboles y carpintería estilo TFC$()$(br)$(li)$(thing)The Beneath$(): un nether «terrafirmado» para expediciones$()$(br)$(li)Sophisticated Backpacks, Storage Drawers y otros mods de calidad de vida adaptados a TFC$()$(br)$(li)Equipos y reclamaciones FTB, el «$(thing)Guardián 360 de TerraFirma$()» que limpia objetos y las copias automáticas de FTB Backups$()$(br)$(li)$(thing)28 pistas originales$() y una localización hecha por la comunidad$()$(br)$(li)Kit inicial al entrar: libro de misiones, guía, termómetro, mochila y perneras de lana$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Carros de tiro",
+      "text": "Monta las ruedas con clic derecho en el extremo exterior de los ejes. Enganche al frente. Selecciona el carro con superpegamento o pegamento de miel. Mantén el clic derecho y tira de la palanca del ensamblador físico.$(br2)Hasta cuatro adultos por enganche: caballos, burros, mulas, vacas, yaks o bueyes almizcleros. Familiaridad mínima: 30%. Monta primero a los équidos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Trae cada animal atado al frente y haz clic derecho en el enganche. Sujeta otra rienda en la mano principal. Haz clic derecho hacia el tiro y sube al carro.$(br2)W/S: avanzar o retroceder. A/D: girar. Espacio: frenar. Si vuelcas, baja, agáchate y haz clic derecho con la mano vacía en un bloque del carro."
     }
   ]
 }

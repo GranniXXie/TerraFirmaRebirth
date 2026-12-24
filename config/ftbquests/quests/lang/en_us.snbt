@@ -4715,31 +4715,33 @@
 			"Kaleidoscope's pots, steamers, cutting boards, brew barrels, taps and bar stools all work on Create contraptions — a food truck or a flying tavern, your call."
 ]
 	quest.7B2E00000000000C.title: "Open Your Own Tavern"
-	quest.7B2E000000000020.quest_desc: [
-		"Eight sticks around a single plank make one sturdy wheel. Wheels are shared by every cart, so keep a few spare."
+	quest.7DA4ADB609684513.quest_desc: [
+		"Arrange four plank blocks around a twig in a cross for one wooden wheel. Surround it with eight more planks to make a large wheel."
+		"Wheels are parts, not blocks. Make a pair for opposite sides of the frame."
 	]
-	quest.7B2E000000000020.title: "Wheels Rolling"
-	quest.7B2E000000000021.quest_desc: [
-		"Two wheels and a few planks make a hand cart: 27 stacks of storage, pulled by your own two hands, and dirt cheap."
-		"A moving-day miracle available since the Copper Age (chests need a saw) — right-click the handles and drag it along."
+	quest.7DA4ADB609684513.title: "Wooden wheels"
+	quest.7176EDDBC906BB72.quest_desc: [
+		"Place a plank on either side of a log and a twig above it. Fit the rigid cart axle to the side of the frame, facing out."
+		"Right-click the outward end with a wheel. Each axle holds one wheel. Mount them symmetrically with room to turn."
 	]
-	quest.7B2E000000000021.title: "The Hand Cart"
-	quest.7B2E000000000022.quest_desc: [
-		"Seven planks and two wheels; hitch a horse, donkey or mule and let it pull."
-		"Two seats aboard: the driver up front, and room behind for one more passenger or animal. Fly a banner for extra style."
+	quest.7176EDDBC906BB72.title: "Axles out"
+	quest.44379162B8287336.quest_desc: [
+		"Place a log above the middle of a row of three planks. Mount the hitch facing forward at the front of the cart."
+		"Each hitch takes up to four adult TFC horses, donkeys, mules, cattle, yaks or musk oxen. Feed them to at least 30% familiarity. Ride equines to establish ownership; only their owner can hitch them."
 	]
-	quest.7B2E000000000022.title: "The Animal Cart"
-	quest.7B2E000000000023.quest_desc: [
-		"Fit the plow with a hoe to till, a shovel to stamp dirt paths, or an axe to strip logs. The reaper needs a driver and mows down every crop it passes. The seed drill holds 9 stacks of seeds and plants as it goes."
-		"With all three hitched up, one farmer can tend fields of any size."
+	quest.44379162B8287336.title: "A hitch up front"
+	quest.0E74A7D143728B96.quest_desc: [
+		"Select the light frame, axles and hitch with Super Glue or Honey Glue. Hold right-click and pull the Physics Assembler lever to assemble the cart."
+		"Lead each animal close to the front of the hitch and right-click the hitch. Bring a lead per animal and keep a spare in your main hand. Right-click toward the team from nearby, then step aboard."
+		"W forward, S reverse, A/D steer, Space brake. Hold Shift to walk yourself; switch items or move away to let go. If the cart tips, step off and sneak-right-click any cart block with an empty hand."
 	]
-	quest.7B2E000000000023.quest_subtitle: "Plow, reaper and seed drill"
-	quest.7B2E000000000023.title: "The Field Trio"
-	quest.7B2E000000000024.quest_desc: [
-		"The supply cart swallows 54 stacks, seats one, and is animal-drawn with banner support like its cousins."
-		"For long hauls, ore runs and moving day, it carries twice the load of a hand cart."
+	quest.0E74A7D143728B96.quest_subtitle: "Assembly, hitching and driving"
+	quest.0E74A7D143728B96.title: "Take the reins"
+	quest.2412FAF6C2780535.quest_desc: [
+		"Combine a wooden wheel with a wrought iron rod to fit a rim. This works for large wheels too. Two rimmed wheels of the same size make one wide wheel."
+		"Wider wheels do not add pulling power. Test on level ground with an empty cart; reduce the load or add animals if overloaded."
 	]
-	quest.7B2E000000000024.title: "The Supply Cart"
+	quest.2412FAF6C2780535.title: "Wrought iron rims"
 	quest.7B2E000000000025.quest_desc: [
 		"A TFC boat is crafted from five TFC planks. Place it on water and right-click to hop in — the best budget ferry of the early game."
 		"Want to haul cargo by water? Hold a TFC chest and right-click a boat already floating on water, and it upgrades into a chest boat with a full chest of storage."
@@ -4811,12 +4813,11 @@
 	quest.7B2E000000000028.quest_subtitle: "Let the village hear your song"
 	quest.7B2E000000000028.title: "Music Box \\& Metronome"
 	quest.7B2E00000000002A.quest_desc: [
-		"Create: Towed teaches livestock to haul moving structures: leash a cow, horse or other large animal to a physicalized vehicle or contraption and it will drag it along."
-		""
-		"A harvester too heavy for a horse cart? A rolling base? Give a pair of sturdy oxen a try. Just leave them some room on the slopes."
+		"Create: Towed uses a Rope Coupling (simulated:rope_coupling) between a leashable animal and a free rope attachment point. Each animal takes up to two ropes."
+		"This is not the lead used for reins. Try the systems separately, never on the same animal at once."
 	]
-	quest.7B2E00000000002A.quest_subtitle: "Even an ox can pull a train"
-	quest.7B2E00000000002A.title: "Animal Towing"
+	quest.7B2E00000000002A.quest_subtitle: "Ropes are not leads"
+	quest.7B2E00000000002A.title: "A different kind of towing"
 	quest.7B2E00000000002B.quest_desc: [
 		"Aviator's Goggles plus a Contraption Diagram make the Schematician's Goggles. Wearing them switches on a drafting view: the world renders in blueprint outlines, and any physicalized structure you look at (ships, airships) shows its center of mass with its force groups — lift, drag, thrust, gravity — drawn as colored vectors."
 		""
@@ -4833,6 +4834,7 @@
 	quest.7B2E00000000002C.title: "Copycat Blocks"
 	task.7B2E000000000102.title: "Please read the following, then click Confirm"
 	task.7B2E000000000105.title: "Please read the following, then click Confirm"
+	task.3103047341A3FFB6.title: "Please read the following, then click Confirm"
 	task.7B2E000000000108.title: "Please read the following, then click Confirm"
 	task.7B2E000000000110.title: "Please read the following, then click Confirm"
 	quest.7B2E000000000040.title: "Home Computer"

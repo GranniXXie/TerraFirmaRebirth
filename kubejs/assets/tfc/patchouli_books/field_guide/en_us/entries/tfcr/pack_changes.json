@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "World & Survival",
-      "text": "$(li)World curvature (Eratosthenes): the world is round and terrain bends with distance. To prevent teleport crashes, return trips from the Nether are clamped to $(thing)±19,500$()$()$(br)$(li)Temperature (Cold Sweat): $(thing)0–40°C$() is the safe band; outside it you take damage. New players get a 20-minute grace period$()$(br)$(li)Death leaves a corpse (Corpse) with an automatic death waypoint$()$(br)$(li)Bees neither consume honey nor die in winter (kept Firmalife behavior)$()$(br)$(li)$(thing)Astikor Carts$() (with TFC compat) for land hauling and travel$()$(br)$(li)$(thing)Voxy$() distant-terrain rendering supported — see the whole curved world$()"
+      "text": "$(li)World curvature (Eratosthenes): the world is round and terrain bends with distance. To prevent teleport crashes, return trips from the Nether are clamped to $(thing)±19,500$()$()$(br)$(li)Temperature (Cold Sweat): $(thing)0–40°C$() is the safe band; outside it you take damage. New players get a 20-minute grace period$()$(br)$(li)Death leaves a corpse (Corpse) with an automatic death waypoint$()$(br)$(li)Bees neither consume honey nor die in winter (kept Firmalife behavior)$()$(br)$(li)$(thing)Animal Harness$(): build a cart for light freight$()$(br)$(li)$(thing)Voxy$() distant-terrain rendering supported — see the whole curved world$()"
     },
     {
       "type": "patchouli:text",
@@ -53,6 +53,15 @@
       "type": "patchouli:text",
       "title": "Content & Convenience",
       "text": "$(li)$(thing)AFC$(): a full set of TFC-style trees and woodwork$()$(br)$(li)$(thing)The Beneath$(): a TFC-ified nether for expeditions$()$(br)$(li)Sophisticated Backpacks, Storage Drawers and other QoL mods are all TFC-adapted$()$(br)$(li)FTB Teams & claims, the \"$(thing)TerraFirma 360 Guard$()\" item sweeper, and automatic FTB Backups$()$(br)$(li)$(thing)28 original soundtrack tracks$() and a community-made localization$()$(br)$(li)Starter kit on first join: quest book, field guide, thermometer, backpack and wool leggings$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Animal carts",
+      "text": "Fit wheels to outward axle ends by right-clicking. Mount the hitch up front. Select the cart with Super Glue or Honey Glue. Hold right-click and pull the Physics Assembler lever.$(br2)Up to four adult horses, donkeys, mules, cattle, yaks or musk oxen per hitch. Reach 30% familiarity. Mount equines to claim them first."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lead each animal to the front and right-click the hitch. Hold another lead in your main hand. Right-click toward the team, then board.$(br2)W/S for forward/reverse, A/D to steer, Space to brake. If tipped, step off and sneak-right-click any cart block with an empty hand."
     }
   ]
 }

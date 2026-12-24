@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:horse",
+    "tfc:donkey",
+    "tfc:mule",
+    "tfc:cow",
+    "tfc:yak",
+    "tfc:musk_ox"
+  ]
+}

@@ -1,0 +1,2 @@
+# Per hitch, not per vehicle. Lowering this does not detach existing teams.
+max_team_size = 4
