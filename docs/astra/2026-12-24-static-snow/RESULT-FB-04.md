@@ -21,3 +21,94 @@
 **独立问题，缺证，不改实体数据。** [TFCHorse](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/v4.2.16/src/main/java/net/dries007/tfc/common/entities/livestock/horse/TFCHorse.java) 存取调用父类；1.21.1 `AbstractHorse` 从 `SaddleItem` 恢复时检查 `Items.SADDLE`。`Leashable` 分围栏结坐标与持有者 UUID，后者未恢复且实体 tickCount >100 可掉绳，不能解释装备一起消失。[马配置](../../../config/tfc-server.toml)主要是熟悉度、生长和繁育；AstikorCarts Redux / TFCAstikorCarts 1.2.4 看拉车、载客、断距；Towed 1.2.0 `max_ropes_per_entity=2` 管牵引绳。Carry On 禁搬绳结，不是卸载修复。未找到卸载删鞍脚本；[定时清理](../../../kubejs/server_scripts/cleaner_360.js)仅清地面物品。
 
 先补 `horse chairs` 实物、马和绳结 ID。`tfc:horse` / 原版马、原版鞍 / 报告装备、拴栏同区块 / 跨区块 / 玩家持绳 / 另测挂车，各对照原地等候、卸载再加载、重登和停服重启。清理时点前后分别记同一实体 UUID 的 `leash`、`SaddleItem`、身体装备、乘客、绳结、物品实体与两端 GUI；区分掉出再清理、重载不认和客户端不同步。没有对应记录不归责某模组。
+
+## D03
+
+**静态补齐 `2715a35`，待整包加载与风扇实测。** TFC 4.2.16 `#tfc:ore_deposits` 是四矿 × 21 岩性；并非 [Create 脚本](../../../kubejs/server_scripts/recipes/create/create.js) 的 `#c:gravels`（普通砂砾 → 燧石、10% 小褐铁矿），也不是 F111 全部石材兼容问题。TFC 的 `data/tfc/tfc/deposit/` 供淘盘/溜槽查战利品表。TFC Ore Washing 1.1.7 及[包内脚本](../../../kubejs/server_scripts/recipes/tfc/tfcorewashing.js) 已有小矿压制、Rocky Chunks 再洗、净矿块粉碎成脏矿粉及矿粉水洗，不提供这一步。检查通用、Create、TFC 删除和脏粉重建规则，不恢复被删的序列压制。
+
+[四个配方](../../../kubejs/data/kubejs/recipe/splashing/gravel_deposit) `kubejs:splashing/gravel_deposit/<矿种>` 各只用一个[物品标签](../../../kubejs/data/kubejs/tags/item/gravel_deposits) `#kubejs:gravel_deposits/<矿种>`，按 [Create 6.0.10](https://github.com/Creators-of-Create/Create/blob/mc1.21.1-6.0.10/src/main/java/com/simibubi/create/content/kinetics/fan/processing/SplashingRecipe.java) `ingredients[].tag`、`results[].id/count`，不扩大全局砂砾标签。
+
+| 输入 `tfc:deposit/<矿种>/<岩性>` | 首洗唯一产物（各 1） | 再洗主产物（各 1） |
+|---|---|---|
+| native_copper | `tfcorewashing:rocky_chunks_copper` | `tfcorewashing:chunks_copper` |
+| cassiterite | `tfcorewashing:rocky_chunks_cassiterite` | `tfcorewashing:chunks_cassiterite` |
+| native_silver | `tfcorewashing:rocky_chunks_silver` | `tfcorewashing:chunks_silver` |
+| native_gold | `tfcorewashing:rocky_chunks_gold` | `tfcorewashing:chunks_gold` |
+
+首洗不附送小矿或副产物。TFC 花岗岩样本的 alternatives 首项 50% 小矿，包内每小矿压 2 多石矿块；1 块是保守的单步量，不是照搬溜槽概率。**次洗**已有同 ID 两份来源：[仓库数据](../../../kubejs/data/tfcorewashing/recipe/rocky_chunks/splashing)有 60% 安山岩、30% 白云岩、0.1% 蛋白石；发行包另有 15% `dirty_pile_*`。隔离探针包序中后者胜出，四种主产物一致；整包须查实际优先级，不为次洗另加配方。实测 JEI/EMI 逐种查 ID，分开收集两次水洗，换岩性与普通砂砾反测；与 D07 掉落物分测。
+
+## D04
+
+**有多套温度，未认定“最高温倒不出”已修；保留数据，待测。** [TFC+IE 2.2.0](https://modrinth.com/mod/tfc-ie-crossover/version/HvvVI1ak) 原生铝为 1740°C，[流体热定义](../../../kubejs/data/tfc_ie_addon/tfc/fluid_heat/aluminum.json)与[锭回熔](../../../kubejs/data/tfc_ie_addon/recipe/heating/ingots/aluminum.json)覆盖为 **1550°C**，普通铝是 `tfc_ie_addon:metal/aluminum`，比热 0.0042857146。锭/铝土矿原生物品热容 1.4285715/0.5714286，1044/1392 是锻、焊温度。矿料脚本另有 [650 常量](../../../kubejs/server_scripts/const/tfc.js)，如矿团/压块产液 20/80 mB；能生成流体不等于达到流动温度。另查 `tfc_alloy_ext:metal/inferior_aluminum`（1653°C），不要混用。
+
+- [CrucibleInventory.isMolten](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/v4.2.16/src/main/java/net/dries007/tfc/common/blockentities/CrucibleBlockEntity.java) 对有热定义的液体要求 **严格大于** 熔点，物品加热配方及 `Mold.isMolten` 是 ≥。没看到另设 1550 的坩埚/铸造硬顶。TFC `HeatCapability.targetDeviceTemp` 风箱最多加 min(600, 基温/2)，雨减 300；原生木炭 1350、附属焦炭 1550，干燥充分鼓风理论目标 1950/2150，不是实测坩埚读数。查实际加载的温度文件，不能拿温色或任务字样代替。
+- 隔离服干燥、有/无持续风箱，分别一锭和五矿团凑 100 mB，查坩埚实际液名、余量及 1549/1550/1551°C 附近和稳定高温的读数。空普通、耐火锭模各测，`#tfc:usable_in_ingot_mold` 引 `#tfc:molten_metals`，附属已加普通铝。满 100 mB 冷却应得 `immersiveengineering:ingot_aluminum`。若不流，分查原生 1740 是否压过覆盖、劣质成分、输出槽、残液和 D06 步长；不凭 650 常量统一降温。
+
+## D05
+
+**黄铜与 F032 同题，前序只做特定工业板输入；回熔与 F049 关联。维持分材，不改全局标签。**
+
+TFC 原生锭、镐/斧及头为铸铁；[Alloy Extension](https://modrinth.com/mod/tfc-alloy-extension/version/cCQwW1AJ)（文件名 0.1.0-beta，声明 0.0.1）有同路径资源。下表为 `data/tfc/recipe/heating/metal/<形态>/wrought_iron.json` 的覆盖候选（1535°C），并非断言当前服的包序：
+
+| 形态 | 来源 | 液体 mB |
+|---|---|---|
+| `ingot` | Alloy Extension 同 ID 覆盖 | `tfc:metal/wrought_iron` × 100 |
+| `double_ingot` | Alloy Extension 同 ID 覆盖 | `tfc:metal/wrought_iron` × 200 |
+| `pickaxe` | TFC | `tfc:metal/cast_iron` × 100（按耐久折算） |
+| `pickaxe_head` | Alloy Extension 同 ID 覆盖 | `tfc:metal/wrought_iron` × 100 |
+| `axe` | TFC | `tfc:metal/cast_iron` × 100（按耐久折算） |
+| `axe_head` | Alloy Extension 同 ID 覆盖 | `tfc:metal/wrought_iron` × 100 |
+| `chestplate` | Alloy Extension 同 ID 覆盖 | `tfc:metal/wrought_iron` × 800（按耐久折算） |
+
+- `tfc_aeronautics:alloy/andesite_alloy` 要 95–98% `tfc_aeronautics:molten_magmatite` + 2–5% `tfc:metal/cast_iron`，不是通用铁标签。100 mB 普通/耐火模出 1 合金。锻铁余液另有 100 mB 两种锭模回铸锻铁路线（TFC 与扩展发布数据均有）；余量不足先分存/同液补足，另见 D06。[扩展配置](../../../config/tfc_alloy_ext-server.toml) `enableIronInferiorSystem=false`，不能指望混液自动转铸铁。先在干净坩埚分别回熔上表新件及半耐久工具，记录配方来源、流体及 mB；再对比两种铁 95:5，验回铸及搅拌，成本见 D20。若决定兼容，只评审局部合金路线，不把所有锻铁回熔改为铸铁。
+- [OEI 1.0.10 配置](../../../config/oei/common.json) 开 Lite、关 Deeper_Replace；[统一表](../../../kubejs/data/oei/replacements/tfc_unification.json) 有锻铁锭/块等替换目标，未见黄铜或安山合金条目。物品替换不能说明两种铁液通用。
+- [9 月 18 日原文](context/feedback/discord-feedback-assets/discord-sep12-27.txt) 两处都写 Create brass，需截图与机器 ID。两种锭原生都入 `#c:ingots/brass`；若指 `create:crafting/kinetics/smart_chute`，原方要 `#c:plates/brass`（Create 加 `create:brass_sheet`）、溜槽、电子管，**不是锭**。本包锭粒互换指定 TFC 锭 ↔ 9 Create 黄铜粒，存在有意删除。用两种锭分别测标签输入/拆粒，板和薄板分别测智能溜槽，记录 OEI 替换前后 ID、最终配方与实耗；不泛化触媒，不回退 F032。
+
+## D06
+
+**发现静态步长风险，未改倍率，不能解释全部残量。** TFC `Mold.isMolten` 要模内实温 ≥ 对应流体熔点，`IMold.drain` 拒绝冷模。[坩埚](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/v4.2.16/src/main/java/net/dries007/tfc/common/blockentities/CrucibleBlockEntity.java) 加热输入格；`FluidHelpers.transferExact` 只有源和目标模拟转移量都等于请求量才执行。普通/快速倒入间隔配置 4/1 tick。当前扩展 `CruciblePourSpeedMixin` 重定向输入 transferExact 和输出 drain，`pourSpeedMultiplier=4` 将 1 mB 请求变成 4；没有发现仓库 JS 操作这段转移。
+
+- 若该重定向生效，即使模已熔、坩埚有空间，**2 mB 无法一次给 4，14 可能剩 2；84 能整除 4**，后者须另查。反向 `Helpers.mergeOutputFluidIntoSlot` 先实际填，再按余量决定扣源，尤其要查接收空间仅 1–3 mB 时两侧总量。不要脚本清空或生成补偿金属。
+- 只在备份副本比默认 4 与倍率 1（不是已发布更改）。铜/铝、普通/耐火锭模，0、2、14、84、100 mB，冷态、刚达熔点、热态，空坩埚/同液有余量/将满，输入回热和输出补满分测。逐步记两侧量、温度、残液、冷却取锭、重登，合计守恒且热模可排空才算通过。若仅 1 可行，评审全局降速的代价；检查点未启用新修复。
+
+## D07
+
+**独立，待复现。** [SluiceBlockEntity](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/v4.2.16/src/main/java/net/dries007/tfc/common/blockentities/SluiceBlockEntity.java) 在水路完整时每 20 tick 收物，按 `sluiceTicks=100` 周期消耗并在出水口生成物品实体。以 `tfcorewashing:dirty_dust_copper` 为例，发行包 `tfc/deposit/dirty_dust/copper.json` 指向 `tfcorewashing:deposit/dirty_dust/copper`，并非看到 `tfc:sluicing/deposits/...` 文件就一定会走它。核对实际输入与选中表，不用 F048 的白沙概率代替。相同批量，出口空箱无吸取/漏斗接空箱，立即和延时清点，记录入槽、产出 tick、流向、实体 Age/寿命、卸载、满箱及清理广播。[清理脚本](../../../kubejs/server_scripts/cleaner_360.js) 每 144000 tick 清已加载的物品实体（F097 记录），仅是对照，不认定为根因。
+
+## D08
+
+**独立，缺同刻采样。** 9 月 23 日只有请求重启，不归并 F122、雪或截图中的碰撞/坍塌。补服务器、时区、版本、人数、视距、加载区块、活动和天气；隔离服同人数分别空闲/复现/恢复各 120 秒，用 spark 1.10.124 对齐 TPS、MSPT 中位和 P95、主线程热点、GC，另记两客户端 RTT/帧时间。同刻主线程持续超 50 ms 才沿超预算路径追，只有客户端卡则分查网络/渲染。
+
+## D09
+
+**独立，证据不足。** `SINYTRA CONNECTOR IS PRESENT!` 只是提示，缺约 10 KB 的 `message.txt`。快照文件 `connector-2.0.0-beta.17+1.21.1-full.jar`，历史能进游戏不证明该崩溃已修。补原始构建、触发步骤、首个异常和完整因果链及同刻脱敏日志，在同版副本复现后再隔离相关 Fabric 附属，不凭横幅移除 Connector。
+
+## D10
+
+**当前脚本已替换，不重复改。** [Create 原方](https://github.com/Creators-of-Create/Create/blob/mc1.21.1-6.0.10/src/generated/resources/data/create/recipe/crafting/kinetics/goggles.json) `create:crafting/kinetics/goggles` 有两个 `#c:glass_blocks`，本包 [create.js](../../../kubejs/server_scripts/recipes/create/create.js) 已对该 ID 换 `tfc:lens`，保留 `#c:strings`、`#c:plates/gold`。TFC `glassworking/lens`：`tfc:silica_glass_batch` 吹→拉伸→滚→锯，1 透镜。实做两次，查 JEI/EMI 最终两个镜片位、出 1 护目镜及重登，不能只凭 4.1.23r 回复验收。
+
+## D11
+
+**复核 [FB-03](RESULT-FB-03.md#d11) `bd74e1f`，无二次修改。** `27E7D972AE5F15B2`、`35EDA0570B25B5B7` 已检查 `c:glass_blocks/cheap`；`77D3DFE790706C4E` 接受山羊毛皮外套或羊毛上衣，`08C79C6017BF4193` 有羊毛布替代。F016 是吹制配方冲突，不是同一任务谓词。沿用黄沙橙玻璃、玻璃板反测、两套衣物与旧队伍领奖测试。
+
+## D12
+
+**沿用 FB-03 缺证。** [Feytey 9 月 24 日 16:07](context/feedback/discord-feedback-assets/discord-sep12-27.txt#L92) 的四图仍为占位。要原图、两项任务/工具 ID、来源、前置和队伍进度，不猜测、不改判定。
+
+## D13
+
+**已定位，检查点未实施矿脉翻译。** [Create Ore Excavation 1.6.8](https://modrinth.com/mod/create-ore-excavation/version/tivxiPTo) `item.createoreexcavation.vein_finder`、`tooltip.coe.vein_finder.filtered` 已有中英俄西，聊天用 `chat.coe.veinFinder.*`；不能靠重写探矿杖物品名解决。包内 `create.js` 的 `oreVeins` 循环 `vein(Text.of(name), icon)` 和远古残骸、石英两个单独调用都传中文常量。后续应将这些功能性名称改传翻译组件，按 `create:vein/<id>` 对应一组四语键，不改配方 ID、顺序、盐值、放置或产出。核对杖聊天、图鉴和配方页，原图缺失时不把所有中文专名、装饰强行重译。
+
+## D14
+
+**维持机制，采纳使用指引。** [Create SawBlockEntity](https://github.com/Creators-of-Create/Create/blob/mc1.21.1-6.0.10/src/main/java/com/simibubi/create/content/kinetics/saw/SawBlockEntity.java) 保存 `RecipeIndex`，按 `outputMatchesFilter` 和输入筛选；无过滤多结果时不能依赖首轮。把目标轴杆直接放进锯的过滤槽，或放只允许轴杆的 List Filter，勿放输入材料，不必拆锯。对照无过滤/两种过滤，连续投同料、卸载重进再投；若锁定后仍错，补输入与命中的两个配方 ID。不改过滤逻辑。
+
+## D15
+
+**原物品不明，未见所查鲜果静态错分。** TFC 4.2.16 `data/c/tags/item/foods/fruit.json` 有 `tfc:food/` 下 blackberry、blueberry、bunchberry、cloudberry、cranberry、elderberry、gooseberry、raspberry、snowberry、strawberry、wintergreen_berry，`data/tfc/tfc/food/` 各给 fruit 0.8–1.1。`#tfc:foods/jam` 食物定义 fruit 0.8，FirmaLife `toast_with_jam` fruit 0.75 + grain 1。不能外推到所有加工物。补灌木掉落 ID、界面、营养组件和运行时标签，用同一角色分别测鲜果、果酱及制品的实际变化；不碰腐败匹配和 F131。
+
+## D16
+
+**两项独立待测，不调热容或扩容。** TFC `item_heat/native_copper` 单份热容 1.1428572，TFC Ore Washing `item_heat/pellet_briquet/copper` 矿团与压块同为 2.857；`HeatCapability.addTemp` 升温项与热容成反比。单件差约 2.5 倍有数据依据，不代表同量金属耗时。包内普通铜矿、铜矿团各 20 mB，压块 80 mB。固定初温、炉温和风箱，分别测单件及 4 普通矿/4 矿团/1 压块到同温与出液的 tick，记录容器和装载方式。
+
+[VesselItem](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/v4.2.16/src/main/java/net/dries007/tfc/common/items/VesselItem.java) 小陶罐 4 格，每格上限 16，另受实际堆叠和体积限制；[配置](../../../config/tfc-server.toml) ≤ SMALL、液体 3000 mB。`tfc_aeronautics:powder/magmatite` 每份 5 mB、1250°C，95 mB 要 19 份，至少两格，另需 5 mB 铸铁来源。先核物品大小与是否有可达温的适量铁料，再分 16+3、单独铁料检验；不要把液体容量等同于能塞入的固体或保证陶罐能熔铁。与 F041 压制冲突分开。

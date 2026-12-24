@@ -2518,18 +2518,26 @@
       "priority_section": "优先核对",
       "title": "**四类 Gravel Deposit 缺失风扇洗矿到 Rocky Chunks 的配方。** 涉及铜、锡、银、金。维护者当时预计新版修复，并贴了一张附件。[报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545530844104499240) · [维护者截图](https://discord.com/channels/1331817771008397434/1544267771322564629/1545594709437718610)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F111"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "2715a35017b530346f325277f423c8268aede1b6"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d03",
+        "../../../kubejs/data/kubejs/recipe/splashing/gravel_deposit/native_copper.json",
+        "../../../kubejs/data/kubejs/tags/item/gravel_deposits/native_copper.json",
+        "../../../kubejs/server_scripts/recipes/tfc/tfcorewashing.js",
+        "../../../kubejs/server_scripts/recipes/create/create.js"
       ],
-      "resolution_or_next_step": "独立问题：与 F111 同查群峦沙砾输入，须区分含矿砂砾、普通砂砾和脏矿溜槽。"
+      "resolution_or_next_step": "独立问题：F111 普通砂砾不等于四类矿床。新增四个专用物品标签和水洗配方，84 输入各唯一匹配，首洗各 1 对应 Rocky Chunks；次洗同 ID 包序影响副产物，待整包查 JEI/EMI 及实际出料。"
     },
     {
       "id": "D04",
@@ -2537,15 +2545,21 @@
       "priority_section": "优先核对",
       "title": "**坩埚中熔融铝在最高显示温度也倒不出。** 维护者称已修并贴图，历史回复未注明测试构建。[报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545733120815403019) · [维护者截图](https://discord.com/channels/1331817771008397434/1544267771322564629/1545738104562782299)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d04",
+        "../../../kubejs/data/tfc_ie_addon/tfc/fluid_heat/aluminum.json",
+        "../../../kubejs/server_scripts/const/tfc.js",
+        "../../../kubejs/server_scripts/recipes/tfc/tfcorewashing.js",
+        "../../../config/tfc-server.toml"
       ],
-      "resolution_or_next_step": "独立问题：按铝液 ID 分查热数据和接收器。"
+      "resolution_or_next_step": "独立问题：普通铝包内熔点 1550，坩埚需严格超过；矿料另有 650、上游 1740、劣质铝 1653。查有效热数据及两种空锭模，测实际流体与临界温度，未按历史回复结案。"
     },
     {
       "id": "D05",
@@ -2553,19 +2567,26 @@
       "priority_section": "优先核对",
       "title": "**锻铁回熔与安山合金配方。** 玩家说锻铁锭熔成液态锻铁，坩埚安山合金路线期望铸铁，搅拌机路线可用锻铁粒。其提出两种方案，改回熔产物或让液态合金配方接受液态锻铁。同帖还提到黄铜溜槽对黄铜物品识别不一，英文原文指向不明确。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F032",
         "F049"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d05",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "../../../config/tfc_alloy_ext-server.toml",
+        "../../../config/oei/common.json",
+        "../../../kubejs/data/oei/replacements/tfc_unification.json",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "黄铜识别与 F032 同题，但此前只处理部分板材；回熔与 F049 关联。安山合金选材另查，不把成本提案当修复。"
+      "resolution_or_next_step": "与 F032 同题的黄铜识别未随板材修完，智能溜槽用板非锭，需补准确 ID。回熔关联 F049：扩展锭和工具头为锻铁液，整镐/斧仍为铸铁，实查包序、余液回铸和 95:5 合金；不统一改回熔。"
     },
     {
       "id": "D06",
@@ -2573,15 +2594,20 @@
       "priority_section": "优先核对",
       "title": "**锭模有残液无法清空。** 两位玩家分别提到 2、14、84 mB。84 mB 的另一次报告还称无法重新熔化。存在截图占位。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "open_actionable",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d06",
+        "../../../config/tfc_alloy_ext-server.toml",
+        "../../../config/tfc-server.toml",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "独立问题：查锭模部分装填和重熔，不是 F031 热风烧模具。"
+      "resolution_or_next_step": "独立问题：扩展倍率 4 与 TFC transferExact 可能卡住不足 4 mB 的热模，不能解释 84。只在副本做倍率 4/1 对照，分测进出、部分装填、回热和总量；未改全局速度。"
     },
     {
       "id": "D07",
@@ -2589,19 +2615,24 @@
       "priority_section": "优先核对",
       "title": "**洗矿溜槽处理脏矿时掉落物偶尔消失。** 其他玩家解释可能是掉落物超时，并说用漏斗收集后改善。这个解释仍需对照。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F048",
         "F097"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_repo_change_possible",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d07",
+        "../../../config/tfc-server.toml",
+        "../../../kubejs/server_scripts/cleaner_360.js",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "独立问题：同为溜槽的 F048 是白沙出料；F097 记录的地面清理仅作掉落对照。"
+      "resolution_or_next_step": "独立问题：F048 是白沙，F097 的地面清理只是对照。脏矿跟踪活跃战利品表、出水口实体与寿命，比较漏斗与无收集、即时及延时清点。"
     },
     {
       "id": "D08",
@@ -2609,15 +2640,18 @@
       "priority_section": "优先核对",
       "title": "**联机多人同时卡顿。** 9 月 23 日玩家请求重启，没有 TPS、MSPT、在线人数或采样。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "evidence_insufficient",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_repo_change_possible",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d08",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "独立问题：没有 F122 的设备条件或同时段数据，不合并归因。"
+      "resolution_or_next_step": "独立问题：无同刻性能数据，不归并 F122。补时区、在线人数、负载，采空闲/复现/恢复 TPS、MSPT、spark 主线程、GC 与客户端 RTT。"
     },
     {
       "id": "D09",
@@ -2625,15 +2659,18 @@
       "priority_section": "优先核对",
       "title": "**旧崩溃报告称 Sinytra Connector 已加载。** 当前可见文本是通用提示，附件为约 10 KB 的 `message.txt`。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "evidence_insufficient",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_repo_change_possible",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d09",
+        "context/feedback/discord-feedback-assets/discord-sep01-05.txt"
       ],
-      "resolution_or_next_step": "独立问题：Connector 通用提示不足以定责。"
+      "resolution_or_next_step": "独立问题：Connector 横幅不是异常栈；缺 message.txt。核对 beta.17 快照，需旧版与复现构建、首个异常和完整因果链。"
     },
     {
       "id": "D10",
@@ -2641,15 +2678,18 @@
       "priority_section": "优先核对",
       "title": "**工程师护目镜用了不可获得的 Poured Glass。** 玩家建议检查 `tfc:lens`。维护者回复在 4.1.23r 已修。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d10",
+        "../../../kubejs/server_scripts/recipes/create/create.js"
       ],
-      "resolution_or_next_step": "独立问题：护目镜原料可得性与吹瓶冲突不同。"
+      "resolution_or_next_step": "独立问题：当前 create.js 已将护目镜两处玻璃块输入换为 tfc:lens，TFC glassworking/lens 有来源。待整包验证替换与实做。"
     },
     {
       "id": "D11",
@@ -2683,7 +2723,8 @@
         "../../../kubejs/assets/kubejs/lang/en_us.json",
         "../../../kubejs/assets/kubejs/lang/ru_ru.json",
         "../../../kubejs/assets/kubejs/lang/es_es.json",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "RESULT-FB-04.md#d11"
       ],
       "resolution_or_next_step": "独立任务条件已在 FB-03 处理；F016 关联玻璃生产线，吹瓶撞配方不是任务判定根因。27E7D972AE5F15B2、35EDA0570B25B5B7 改收普通及染色玻璃块；77D3DFE790706C4E、08C79C6017BF4193 保留山羊毛皮路线并兼容羊毛衬衫、羊毛布。四语提示已同步，待黄沙橙玻璃与玻璃板反测、两套衣物路线和新旧队伍领奖验证。"
     },
@@ -2702,7 +2743,8 @@
         "context/feedback/1.1.0-discord-astra.md",
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-03.md",
-        "context/feedback/discord-feedback-assets/discord-sep12-27.txt#L92"
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt#L92",
+        "RESULT-FB-04.md#d12"
       ],
       "resolution_or_next_step": "独立问题：沿用 FB-03 缺证结论。9 月 24 日 16:07 Feytey 抄录仅有四个图片占位。需找回四张原图及两项任务 ID、工具 ID、获取方式、队伍前置状态；不猜任务或改条件。"
     },
@@ -2712,15 +2754,19 @@
       "priority_section": "任务、汉化与使用指引",
       "title": "Create 矿脉相关文字仍是中文，9 月 22 日另有人报告 Ore Vein Finder 仍显示中文。维护者当时称会补。另有玩家喜欢现有中文点缀。[英文反馈与原图](https://discord.com/channels/1331817771008397434/1544267771322564629/1545738823818809354) · [维护者回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545742570489913376)",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "open_actionable",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "patch_planned",
       "runtime_status": "not_tested",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d13",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt"
       ],
-      "resolution_or_next_step": "独立问题：矿脉与探测器文案，不是 F093 的找矿平衡。"
+      "resolution_or_next_step": "独立问题：1.6.8 探矿杖物品名已有四语；包内矿脉名称用 Text.of 中文常量。检查点未改，后续转可翻译组件并核杖聊天、图鉴与配方页，保留有意中文专名。"
     },
     {
       "id": "D14",
@@ -2728,15 +2774,19 @@
       "priority_section": "任务、汉化与使用指引",
       "title": "动力锯同一输入同时匹配轴杆和方块切割，玩家说不拆锯重放就难以选中轴杆。对话确认可用产物或 List Filter 锁定配方。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "not_a_bug_or_question_only",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d14",
+        "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
+        "../../../config/create-server.toml"
       ],
-      "resolution_or_next_step": "独立问题：查动力锯产物过滤机制。"
+      "resolution_or_next_step": "独立使用指引：锯多结果按产物过滤，将轴杆或仅允许轴杆的 List Filter 放进过滤槽。待连续投料与重进反测，不破坏过滤器。"
     },
     {
       "id": "D15",
@@ -2744,15 +2794,18 @@
       "priority_section": "任务、汉化与使用指引",
       "title": "灌木浆果被算成蔬菜。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "evidence_insufficient",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-discord-astra.md"
+        "context/feedback/1.1.0-discord-astra.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d15",
+        "context/feedback/discord-feedback-assets/discord-sep01-05.txt"
       ],
-      "resolution_or_next_step": "独立问题：鲜果营养与 F043 的菜谱分别核对。"
+      "resolution_or_next_step": "独立问题：11 种 TFC 鲜浆果在 c:foods/fruit 并有 fruit 营养，果酱另查。缺玩家物品 ID、界面及食用前后营养组件，暂不改分类。"
     },
     {
       "id": "D16",
@@ -2760,18 +2813,23 @@
       "priority_section": "任务、汉化与使用指引",
       "title": "压缩矿石比原矿慢约两倍升温。独立反馈称陶罐配安山合金时有时放不进足够原料。",
       "codex_evidence_status": "",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [
         "F041"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-04.md#d16",
+        "../../../config/tfc-server.toml",
+        "../../../kubejs/server_scripts/recipes/tfc/tfcorewashing.js",
+        "../../../kubejs/server_scripts/recipes/tfc/ore.js"
       ],
-      "resolution_or_next_step": "独立问题：与 F041 对照压块产品，不把压制优先级当热容问题；另查陶罐容量。"
+      "resolution_or_next_step": "独立问题：与 F041 的加工冲突分开。铜矿团/压块热容 2.857 vs 原矿 1.1428572，测单件及等量铜。小陶罐 4 格、每格上限 16、SMALL、3000 mB，另测 19 份粉和可熔铁料。"
     },
     {
       "id": "D17",
