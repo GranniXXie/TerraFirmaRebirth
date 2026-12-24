@@ -1,0 +1,5129 @@
+{
+  "snapshot_at": "2026-12-24 (local tfcr211 read-only scan)",
+  "instance": "E:/TFCR2 1.1/.minecraft/versions/tfcr211",
+  "minecraft_version": "1.21.1",
+  "neoforge_version": "21.1.268",
+  "fml_version": "4.0.45",
+  "neoform_version": "20240808.144430",
+  "version_json_sha256": "48ebf23aeae8ec8d8fcd37b35c776e8af60fd55fe7851d1d313bbfcb20843906",
+  "top_level_jar_count": 262,
+  "embedded_jar_count": 48,
+  "key_mods": {
+    "tfc": [
+      {
+        "version": "4.2.16",
+        "source_jar": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar"
+      }
+    ],
+    "create": [
+      {
+        "version": "6.0.10",
+        "source_jar": "create-1.21.1-6.0.10.jar"
+      }
+    ],
+    "kubejs": [
+      {
+        "version": "2101.7.2-build.381",
+        "source_jar": "kubejs-neoforge-2101.7.2-build.381.jar"
+      }
+    ],
+    "kubejs_tfc": [
+      {
+        "version": "2.1.0",
+        "source_jar": "kubejs_tfc-1.21.1-2.1.0.jar"
+      }
+    ],
+    "sable": [
+      {
+        "version": "2.0.7",
+        "source_jar": "sable-neoforge-1.21.1-2.0.7.jar"
+      }
+    ],
+    "aeronautics": [
+      {
+        "version": "1.3.3",
+        "source_jar": "create-aeronautics-bundled-1.21.1-1.3.3.jar :: META-INF/jarjar/dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar",
+        "embedded": true
+      }
+    ],
+    "simulated": [
+      {
+        "version": "1.3.3",
+        "source_jar": "create-aeronautics-bundled-1.21.1-1.3.3.jar :: META-INF/jarjar/dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+        "embedded": true
+      }
+    ],
+    "rocketnautics": [
+      {
+        "version": "26.12.310",
+        "source_jar": "cosmonautics-26.12.310.jar"
+      }
+    ],
+    "immersiveengineering": [
+      {
+        "version": "12.4.2-194",
+        "source_jar": "ImmersiveEngineering-1.21.1-12.4.2-194.jar"
+      }
+    ],
+    "carryon": [
+      {
+        "version": "2.2.8",
+        "source_jar": "carryon-neoforge-1.21.1-2.2.8.jar"
+      }
+    ],
+    "firmalife": [
+      {
+        "version": "3.0.16",
+        "source_jar": "Firmalife-NeoForge-1.21.1-3.0.16.jar"
+      }
+    ],
+    "woodencog": [
+      {
+        "version": "1.2.18",
+        "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar"
+      }
+    ],
+    "eclipticseasons": [
+      {
+        "version": "0.15.6.2",
+        "source_jar": "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar"
+      }
+    ],
+    "estfc": [
+      {
+        "version": "0.1.6-beta",
+        "source_jar": "estfc-0.1.6-beta.jar"
+      }
+    ],
+    "eclipticseasons_voxycompact": [
+      {
+        "version": "0.2.14-alpha-v3-2",
+        "source_jar": "EclipticSeasons-VoxyCompact-1.21.1-neoforge-0.2.14-alpha-v3-2.jar"
+      }
+    ],
+    "tfc_eratosthenes": [
+      {
+        "version": "4.0.1",
+        "source_jar": "tfc_eratosthenes-NeoForge-1.21.1-4.0.1.jar"
+      }
+    ],
+    "simurail": [
+      {
+        "version": "0.1.11+mc1.21.1",
+        "source_jar": "simurail-0.1.11-mc1.21.1.jar"
+      }
+    ]
+  },
+  "top_level_jars": [
+    {
+      "file": "0Pack2Reload-NeoForge-1.21.1-1.0.1.jar",
+      "size_bytes": 5561,
+      "sha256": "a0c5e1558db5c5bab7547cfe68f75b84ddaad3abcbe7b6a0eb72238e61ff610d",
+      "declared_mods": [
+        {
+          "modId": "opack2reload",
+          "version": "1.21.1-1.0.1",
+          "version_raw": "1.21.1-1.0.1",
+          "display_name": "0Pack2Reload",
+          "source_parent": null,
+          "source_jar": "0Pack2Reload-NeoForge-1.21.1-1.0.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "AdvancedTFCTech-NeoForge-1.21.1-3.3.jar",
+      "size_bytes": 605525,
+      "sha256": "43f10f179dfa4410d0fe2fac9e824d0b5367b784bc5d9d78993dda51271b641a",
+      "declared_mods": [
+        {
+          "modId": "advancedtfctech",
+          "version": "3.3",
+          "version_raw": "3.3",
+          "display_name": "Advanced TFC Tech Unofficial",
+          "source_parent": null,
+          "source_jar": "AdvancedTFCTech-NeoForge-1.21.1-3.3.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "aero_addition-1.0.2.jar",
+      "size_bytes": 31395,
+      "sha256": "2d8a0280c55d12f81a0469b831e3487e557a9cc66cc05c81b1b24cef9b4a2e34",
+      "declared_mods": [
+        {
+          "modId": "aero_addition",
+          "version": "1.0.2",
+          "version_raw": "1.0.2",
+          "display_name": "Aeronautics Addition",
+          "source_parent": null,
+          "source_jar": "aero_addition-1.0.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "aero_cam_sync-1.3.6.jar",
+      "size_bytes": 686062,
+      "sha256": "9cf4f2b8def02922b9ad10cbf1be444c998bb1dded8febe16d1745ae129eced6",
+      "declared_mods": [
+        {
+          "modId": "aero_cam_sync",
+          "version": "1.3.6",
+          "version_raw": "1.3.6",
+          "display_name": "Aeronautics Camera Sync",
+          "source_parent": null,
+          "source_jar": "aero_cam_sync-1.3.6.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "aeronautical_diesel-1.2.1.jar",
+      "size_bytes": 117939,
+      "sha256": "f648f401deac94dbfed0eaa9b0d6eb29e55c506e89ff846241d5400f12f7e5f9",
+      "declared_mods": [
+        {
+          "modId": "aeronautical_diesel",
+          "version": "1.2.1",
+          "version_raw": "1.2.1",
+          "display_name": "Aeronautical Diesel",
+          "source_parent": null,
+          "source_jar": "aeronautical_diesel-1.2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "aeronautics_modernui_compat-1.0.1.jar",
+      "size_bytes": 34796,
+      "sha256": "f8b58a0a28b9ed8c6604e75cad7fb021660b33dc6bd2643d1fcb13dd93216f42",
+      "declared_mods": [
+        {
+          "modId": "aeronautics_modernui_compat",
+          "version": "1.0.1",
+          "version_raw": "1.0.1",
+          "display_name": "Aeronautics: ModernUI Compat",
+          "source_parent": null,
+          "source_jar": "aeronautics_modernui_compat-1.0.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "aeronauticshotairfix-1.1.0.jar",
+      "size_bytes": 342762,
+      "sha256": "7e14856a11b1df80e8d44c0a6b32c0bdcd8d61c1f126e8405bd298e8cbfb680a",
+      "declared_mods": [
+        {
+          "modId": "aeronauticshotairfix",
+          "version": "1.1.0",
+          "version_raw": "1.1.0",
+          "display_name": "Aeronautics Hot Air Fix",
+          "source_parent": null,
+          "source_jar": "aeronauticshotairfix-1.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "aeroworks-1.5.0.jar",
+      "size_bytes": 790152,
+      "sha256": "30bad4bf907ee5ae2849de163634cf9a5bc8507bb4b12d7d291c59f3265d7bad",
+      "declared_mods": [
+        {
+          "modId": "aeroworks",
+          "version": "1.5.0",
+          "version_raw": "1.5.0",
+          "display_name": "Create: Aeroworks",
+          "source_parent": null,
+          "source_jar": "aeroworks-1.5.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "afc-2.1.4-1.21.1.jar",
+      "size_bytes": 6472774,
+      "sha256": "5f0a715ed520f5082cc5a396ef13ffc23b6dcd567a8d92606ba5f4770c9af704",
+      "declared_mods": [
+        {
+          "modId": "afc",
+          "version": "2.1.2-1.21",
+          "version_raw": "2.1.2-1.21",
+          "display_name": "ArborFirmaCraft",
+          "source_parent": null,
+          "source_jar": "afc-2.1.4-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ahandfulofacorns-1.21.1-1.2.jar",
+      "size_bytes": 44580,
+      "sha256": "1c8114ddaf2c57c8fdbd9453f41e030b38075c1b5bf3407125766c606f57b4e9",
+      "declared_mods": [
+        {
+          "modId": "ahandfulofacorns",
+          "version": "1.21.1-1.2",
+          "version_raw": "1.21.1-1.2",
+          "display_name": "A handful of acorns",
+          "source_parent": null,
+          "source_jar": "ahandfulofacorns-1.21.1-1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "airshiptimetable-0.2.0.jar",
+      "size_bytes": 56531,
+      "sha256": "a8d956cb6882218062be69af5bd02ecf8a5ff490d27b646a2145cfee250cf737",
+      "declared_mods": [
+        {
+          "modId": "airshiptimetable",
+          "version": "0.2.0",
+          "version_raw": "0.2.0",
+          "display_name": "Create: Airship Timetable",
+          "source_parent": null,
+          "source_jar": "airshiptimetable-0.2.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "alltheleaks-1.1.12+1.21.1-neoforge.jar",
+      "size_bytes": 562895,
+      "sha256": "ca64ec07c29cadb0e7703e993fbaad26029ebc4203626d2638aefe989e5be74f",
+      "declared_mods": [
+        {
+          "modId": "alltheleaks",
+          "version": "1.1.12+1.21.1-neoforge",
+          "version_raw": "1.1.12+1.21.1-neoforge",
+          "display_name": "All The Leaks",
+          "source_parent": null,
+          "source_jar": "alltheleaks-1.1.12+1.21.1-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "AmbienceMini-1.21.1-2.7.10.jar",
+      "size_bytes": 805314,
+      "sha256": "cfaf1e243d4ce5e693dcf8b393f416af6282055ac81ee6592ea0ecc30953ac52",
+      "declared_mods": [
+        {
+          "modId": "ambience_mini",
+          "version": "2.7.10",
+          "version_raw": "2.7.10",
+          "display_name": "Ambience Mini",
+          "source_parent": null,
+          "source_jar": "AmbienceMini-1.21.1-2.7.10.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "architectury-13.0.11-neoforge.jar",
+      "size_bytes": 584734,
+      "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+      "declared_mods": [
+        {
+          "modId": "architectury",
+          "version": "13.0.11",
+          "version_raw": "13.0.11",
+          "display_name": "Architectury",
+          "source_parent": null,
+          "source_jar": "architectury-13.0.11-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "astikorcartsredux-1.2.4.jar",
+      "size_bytes": 576717,
+      "sha256": "eb03ea0c246df3d465e7a7634e283c80489df91399075191f815f1b954a5e3fe",
+      "declared_mods": [
+        {
+          "modId": "astikorcartsredux",
+          "version": "1.2.4",
+          "version_raw": "1.2.4",
+          "display_name": "AstikorCarts Redux",
+          "source_parent": null,
+          "source_jar": "astikorcartsredux-1.2.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "AsyncParticles-21.1.4.2+1.21.1.jar",
+      "size_bytes": 1259184,
+      "sha256": "14ee75f8cd028df0a08c929f3486fe8cd4e25af3b4670afbe0db9e7ca651d984",
+      "declared_mods": [
+        {
+          "modId": "asyncparticles",
+          "version": "21.1.4.2",
+          "version_raw": "21.1.4.2",
+          "display_name": "AsyncParticles",
+          "source_parent": null,
+          "source_jar": "AsyncParticles-21.1.4.2+1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "baguettelib-1.21.1-NeoForge-2.0.9.jar",
+      "size_bytes": 84920,
+      "sha256": "5d1a394e28b9b18f8b7a6fe76005136d0e9c0339657e8ee5f44e462a9dd14b0d",
+      "declared_mods": [
+        {
+          "modId": "baguettelib",
+          "version": "2.0.9",
+          "version_raw": "2.0.9",
+          "display_name": "BaguetteLib",
+          "source_parent": null,
+          "source_jar": "baguettelib-1.21.1-NeoForge-2.0.9.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ballastmod-0.1.1.jar",
+      "size_bytes": 30381,
+      "sha256": "7200de0da7fc271f51e7e1d7c436228d8b1f95114c58ff9c4dc82622786be699",
+      "declared_mods": [
+        {
+          "modId": "ballastmod",
+          "version": "0.1.1",
+          "version_raw": "0.1.1",
+          "display_name": "Create: Ballast",
+          "source_parent": null,
+          "source_jar": "ballastmod-0.1.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Barrels_2012-NeoForge-1.21.1-3.0.0.jar",
+      "size_bytes": 32281,
+      "sha256": "1b2296a2c7144e03242bd2cb4f52c957588361f258c8371f74ca2e1e5641e472",
+      "declared_mods": [
+        {
+          "modId": "barrels_2012",
+          "version": "3.0.0",
+          "version_raw": "3.0.0",
+          "display_name": "Barrels 2012",
+          "source_parent": null,
+          "source_jar": "Barrels_2012-NeoForge-1.21.1-3.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Beneath-NeoForge-1.21.1-2.0.5.jar",
+      "size_bytes": 1366080,
+      "sha256": "48234d9d30536f3045ed2aef85aa02efcf360b362b408becc5207e49354ba11a",
+      "declared_mods": [
+        {
+          "modId": "beneath",
+          "version": "2.0.5",
+          "version_raw": "2.0.5",
+          "display_name": "Beneath",
+          "source_parent": null,
+          "source_jar": "Beneath-NeoForge-1.21.1-2.0.5.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
+      "size_bytes": 98641,
+      "sha256": "60b548bef04a2f0e1da686ee9035c2e3d4ed0459a17d7a4836fc26af6de6b60e",
+      "declared_mods": [
+        {
+          "modId": "betteradvancements",
+          "version": "0.4.3.21",
+          "version_raw": "0.4.3.21",
+          "display_name": "Better Advancements",
+          "source_parent": null,
+          "source_jar": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "bigcontraptions-neoforge-1.0.jar",
+      "size_bytes": 5861,
+      "sha256": "7ed381abb65639833e8ddb708124c60387823cf3db95bdadc5fceb1b5c37fec8",
+      "declared_mods": [
+        {
+          "modId": "bigcontraptions",
+          "version": "1.0",
+          "version_raw": "1.0",
+          "display_name": "Create: Big Contraptions",
+          "source_parent": null,
+          "source_jar": "bigcontraptions-neoforge-1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "BlockRunner-v21.1.2-1.21.1-NeoForge.jar",
+      "size_bytes": 107012,
+      "sha256": "ff337de308c0ac97f15cb774c08e28a009288eca6c5aaa25c898d0f698bae75c",
+      "declared_mods": [
+        {
+          "modId": "blockrunner",
+          "version": "21.1.2",
+          "version_raw": "21.1.2",
+          "display_name": "Block Runner",
+          "source_parent": null,
+          "source_jar": "BlockRunner-v21.1.2-1.21.1-NeoForge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "size_bytes": 328813,
+      "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76",
+      "declared_mods": [
+        {
+          "modId": "bookshelf",
+          "version": "21.1.81",
+          "version_raw": "21.1.81",
+          "display_name": "Bookshelf",
+          "source_parent": null,
+          "source_jar": "bookshelf-neoforge-1.21.1-21.1.81.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "burningblock-1.0.0.jar",
+      "size_bytes": 92058,
+      "sha256": "eecb87995548ab53f759f961b784a4625ee25397c0d1dfba1194ed0a6bd31e9b",
+      "declared_mods": [
+        {
+          "modId": "burningblock",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Burning Block",
+          "source_parent": null,
+          "source_jar": "burningblock-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "burningblocktfc-1.0.0.jar",
+      "size_bytes": 36956,
+      "sha256": "3d3c7c4d0bf0dad60ff29040d7f18b8b9956b6b10f4b3148d539c3c355eb5580",
+      "declared_mods": [
+        {
+          "modId": "burningblocktfc",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Burning Block TFC",
+          "source_parent": null,
+          "source_jar": "burningblocktfc-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "byepregen-1.21.1-1.1.2.1.jar",
+      "size_bytes": 889377,
+      "sha256": "096589b0722cd1718970e3e6367d3ceba03678b6e4856a214dfc2bb2656a8e65",
+      "declared_mods": [
+        {
+          "modId": "byepregen",
+          "version": "1.1.2.1",
+          "version_raw": "1.1.2.1",
+          "display_name": "ByePregen",
+          "source_parent": null,
+          "source_jar": "byepregen-1.21.1-1.1.2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar",
+      "size_bytes": 3708380,
+      "sha256": "67fe384ae84f947e999a02ebde5f5e7de3a632803304a625beee9c4268509a76",
+      "declared_mods": [
+        {
+          "modId": "c2me",
+          "version": "0.4.0-alpha.0.120+1.21.1",
+          "version_raw": "0.4.0-alpha.0.120+1.21.1",
+          "display_name": "Concurrent Chunk Management Engine",
+          "source_parent": null,
+          "source_jar": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "c2tfc-1.1.0-1.21.1.jar",
+      "size_bytes": 264229,
+      "sha256": "83d57c725b5d4a6d1f62bd6b2c792982a2a6924adf9bf9ffdd7c80d52feb7d7a",
+      "declared_mods": [
+        {
+          "modId": "c2tfc",
+          "version": "1.1.0-1.21.1",
+          "version_raw": "1.1.0-1.21.1",
+          "display_name": "Torque Link Create To TFC 1.21.1",
+          "source_parent": null,
+          "source_jar": "c2tfc-1.1.0-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "cablecars-1.1.2.jar",
+      "size_bytes": 2120554,
+      "sha256": "e11e7b037ad7fdc172c4cc374b0aa424e0ebe8a79092eedd19c011df0951c4a8",
+      "declared_mods": [
+        {
+          "modId": "cablecars",
+          "version": "1.1.2",
+          "version_raw": "1.1.2",
+          "display_name": "Create Cablecars",
+          "source_parent": null,
+          "source_jar": "cablecars-1.1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "cacophony-0.1.0-1.21.1.jar",
+      "size_bytes": 34132879,
+      "sha256": "a326f58e49915ef1a22e859b4ddcf46cc0a101bdcb2cad6f95b14f9f5701440c",
+      "declared_mods": [
+        {
+          "modId": "cacophony",
+          "version": "0.1.0-1.21.1",
+          "version_raw": "0.1.0-1.21.1",
+          "display_name": "Cacophony",
+          "source_parent": null,
+          "source_jar": "cacophony-0.1.0-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "carryon-neoforge-1.21.1-2.2.8.jar",
+      "size_bytes": 370879,
+      "sha256": "de96ef570ae18bdc32d9a9a02e5ff90dfffaf1e04fe3dbe4c8989d7cdb3285b8",
+      "declared_mods": [
+        {
+          "modId": "carryon",
+          "version": "2.2.8",
+          "version_raw": "2.2.8",
+          "display_name": "Carry On",
+          "source_parent": null,
+          "source_jar": "carryon-neoforge-1.21.1-2.2.8.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "CastIronGrill-NeoForge-1.21.1-3.1-tfc4.2.16-fix.jar",
+      "size_bytes": 83919,
+      "sha256": "d3a0ebf73ae36ad086cba2d904f8e21fdcaa64850cb6b71ad764c37980424e1c",
+      "declared_mods": [
+        {
+          "modId": "castirongrill",
+          "version": "3.1",
+          "version_raw": "3.1",
+          "display_name": "TFC Cast Iron Grill",
+          "source_parent": null,
+          "source_jar": "CastIronGrill-NeoForge-1.21.1-3.1-tfc4.2.16-fix.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地重编 TFC 4.2.16 温度接口修正"
+    },
+    {
+      "file": "catalyst-0.17.0.jar",
+      "size_bytes": 34078,
+      "sha256": "e7b61771e6d0dec95814037f61af3e7afd58e5c972d12ab87ca014a1510d3c12",
+      "declared_mods": [
+        {
+          "modId": "catalyst",
+          "version": "0.17.0",
+          "version_raw": "0.17.0",
+          "display_name": "Catalyst",
+          "source_parent": null,
+          "source_jar": "catalyst-0.17.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "size_bytes": 3220921,
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0",
+      "declared_mods": [
+        {
+          "modId": "computercraft",
+          "version": "1.122.0",
+          "version_raw": "1.122.0",
+          "display_name": "CC: Tweaked",
+          "source_parent": null,
+          "source_jar": "cc-tweaked-1.21.1-forge-1.122.0.jar"
+        }
+      ],
+      "embedded_jar_count": 2,
+      "local_patch": null
+    },
+    {
+      "file": "cc_sable-neoforge-1.3.4.jar",
+      "size_bytes": 43338,
+      "sha256": "7504abc1666a03e25ee2b8f99c352571b84edc5f85db24fa492d7b70d77adfeb",
+      "declared_mods": [
+        {
+          "modId": "cc_sable",
+          "version": "1.3.4",
+          "version_raw": "1.3.4",
+          "display_name": "CC: Sable",
+          "source_parent": null,
+          "source_jar": "cc_sable-neoforge-1.3.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
+      "size_bytes": 490733,
+      "sha256": "e78571c5c794e0fa6499331dd1b3ae9171f2f4af1b3b6a814343c5fadca04cbd",
+      "declared_mods": [
+        {
+          "modId": "cccbridge",
+          "version": "1.7.3",
+          "version_raw": "1.7.3",
+          "display_name": "CC:C Bridge",
+          "source_parent": null,
+          "source_jar": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "cdgoillakes-3.0.0.jar",
+      "size_bytes": 18654,
+      "sha256": "d24e759fb3c89940b192469245fb8cc4fffa931c8df175da9705d94336433655",
+      "declared_mods": [
+        {
+          "modId": "cdgoillakes",
+          "version": "3.0.0",
+          "version_raw": "3.0.0",
+          "display_name": "CDG Underground Oil Caves",
+          "source_parent": null,
+          "source_jar": "cdgoillakes-3.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "chat_heads-0.15.7-neoforge-1.21.jar",
+      "size_bytes": 91948,
+      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
+      "declared_mods": [
+        {
+          "modId": "chat_heads",
+          "version": "0.15.7",
+          "version_raw": "0.15.7",
+          "display_name": "Chat Heads",
+          "source_parent": null,
+          "source_jar": "chat_heads-0.15.7-neoforge-1.21.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Chunky-NeoForge-1.4.23.jar",
+      "size_bytes": 340572,
+      "sha256": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274",
+      "declared_mods": [
+        {
+          "modId": "chunky",
+          "version": "1.4.23",
+          "version_raw": "1.4.23",
+          "display_name": "Chunky",
+          "source_parent": null,
+          "source_jar": "Chunky-NeoForge-1.4.23.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "citadel-2.7.1-1.21.1.jar",
+      "size_bytes": 3033076,
+      "sha256": "a2d4c5dd17375090467db9f66d2aae41e17cb0b324902534580078bd23944925",
+      "declared_mods": [
+        {
+          "modId": "citadel",
+          "version": "2.7.1",
+          "version_raw": "2.7.1",
+          "display_name": "Citadel",
+          "source_parent": null,
+          "source_jar": "citadel-2.7.1-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "climbable_ropes-2.2.3.jar",
+      "size_bytes": 104389,
+      "sha256": "d227c3206393c86f03599df3c5336bb66846738496c39e95f7c7de1843524c3d",
+      "declared_mods": [
+        {
+          "modId": "climbable_ropes",
+          "version": "2.2.3",
+          "version_raw": "2.2.3",
+          "display_name": "Climbable Ropes for Create Aeronautics",
+          "source_parent": null,
+          "source_jar": "climbable_ropes-2.2.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "cloth-config-15.0.140-neoforge.jar",
+      "size_bytes": 1163890,
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "declared_mods": [
+        {
+          "modId": "cloth_config",
+          "version": "15.0.140",
+          "version_raw": "15.0.140",
+          "display_name": "Cloth Config v15 API",
+          "source_parent": null,
+          "source_jar": "cloth-config-15.0.140-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ColdSweat-2.4.5.jar",
+      "size_bytes": 2749625,
+      "sha256": "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17",
+      "declared_mods": [
+        {
+          "modId": "cold_sweat",
+          "version": "2.4.5",
+          "version_raw": "2.4.5",
+          "display_name": "Cold Sweat",
+          "source_parent": null,
+          "source_jar": "ColdSweat-2.4.5.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "coldsweat_altitude-0.8.2.jar",
+      "size_bytes": 120832,
+      "sha256": "425f22d0157b7a87bc635e8b518fb34194229aeab82ce2c8ac819ed3748d27ec",
+      "declared_mods": [
+        {
+          "modId": "coldsweat_altitude",
+          "version": "0.8.2",
+          "version_raw": "0.8.2",
+          "display_name": "Cold Sweat: Altitude",
+          "source_parent": null,
+          "source_jar": "coldsweat_altitude-0.8.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "collective-1.21.1-9.7.jar",
+      "size_bytes": 1801799,
+      "sha256": "155e0bb208085cb7ba07a71ead5ce2e7315f402eba397d61017128afc6dfd514",
+      "declared_mods": [
+        {
+          "modId": "collective",
+          "version": "9.7",
+          "version_raw": "9.7",
+          "display_name": "Collective",
+          "source_parent": null,
+          "source_jar": "collective-1.21.1-9.7.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "colorwheel-neoforge-1.3.3+mc1.21.1.jar",
+      "size_bytes": 514652,
+      "sha256": "41674df89ec29fed6ec5518a8a9029c88a2ecd6cfbd82193772146dd7cd6259a",
+      "declared_mods": [
+        {
+          "modId": "colorwheel",
+          "version": "1.3.3+mc1.21.1",
+          "version_raw": "1.3.3+mc1.21.1",
+          "display_name": "Colorwheel",
+          "source_parent": null,
+          "source_jar": "colorwheel-neoforge-1.3.3+mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "connector-2.0.0-beta.17+1.21.1-full.jar",
+      "size_bytes": 4573244,
+      "sha256": "5a4ad10e57b8b1690832d9b77fc488fbe5e7cf41ac5a90d9f569bd78fbea25be",
+      "declared_mods": [],
+      "embedded_jar_count": 2,
+      "local_patch": null
+    },
+    {
+      "file": "continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
+      "size_bytes": 1172399,
+      "sha256": "324b943f53b7843c225426ea0f4313f6bba8d4218f0dd76b872d55bcf22aa227",
+      "declared_mods": [
+        {
+          "modId": "continuity",
+          "version": "3.0.0+0.0.1+1.21.1.neoforge",
+          "version_raw": "3.0.0+0.0.1+1.21.1.neoforge",
+          "display_name": "NeoContinuity",
+          "source_parent": null,
+          "source_jar": "continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "size_bytes": 77555,
+      "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
+      "declared_mods": [
+        {
+          "modId": "controlling",
+          "version": "19.0.5",
+          "version_raw": "19.0.5",
+          "display_name": "Controlling",
+          "source_parent": null,
+          "source_jar": "Controlling-neoforge-1.21.1-19.0.5.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
+      "size_bytes": 1805121,
+      "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
+      "declared_mods": [
+        {
+          "modId": "copycats",
+          "version": "3.0.11+mc.1.21.1-neoforge",
+          "version_raw": "3.0.11+mc.1.21.1-neoforge",
+          "display_name": "Create: Copycats+",
+          "source_parent": null,
+          "source_jar": "copycats-3.0.11+mc.1.21.1-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "coralstfc-1.21.1-neoforge-1.0.3.jar",
+      "size_bytes": 81999,
+      "sha256": "c20119aea119c0f477fd259de4150f6b607b1b4d9665e595aa1dbd24e2bbd3d2",
+      "declared_mods": [
+        {
+          "modId": "coralstfc",
+          "version": "1.0.3",
+          "version_raw": "1.0.3",
+          "display_name": "Corals TFC",
+          "source_parent": null,
+          "source_jar": "coralstfc-1.21.1-neoforge-1.0.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "coroutil-neoforge-1.21.0-1.3.8.jar",
+      "size_bytes": 63981,
+      "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
+      "declared_mods": [
+        {
+          "modId": "coroutil",
+          "version": "1.21.0-1.3.8",
+          "version_raw": "1.21.0-1.3.8",
+          "display_name": "CoroUtil",
+          "source_parent": null,
+          "source_jar": "coroutil-neoforge-1.21.0-1.3.8.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "corpse-neoforge-1.21.1-1.1.22.jar",
+      "size_bytes": 256780,
+      "sha256": "3733d86452b9ac572e924c2946e15e6b7052cc8fc990911f1c79b36ac3651b9f",
+      "declared_mods": [
+        {
+          "modId": "corpse",
+          "version": "1.21.1-1.1.22",
+          "version_raw": "1.21.1-1.1.22",
+          "display_name": "Corpse",
+          "source_parent": null,
+          "source_jar": "corpse-neoforge-1.21.1-1.1.22.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+      "size_bytes": 24162,
+      "sha256": "0236bda4df5f57e708431278b355034f8f318492909809bd20945c393f5fc918",
+      "declared_mods": [
+        {
+          "modId": "corpsecurioscompat",
+          "version": "4.2.1",
+          "version_raw": "4.2.1",
+          "display_name": "Corpse Curios Compatibility",
+          "source_parent": null,
+          "source_jar": "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "cosmonautics-26.12.310.jar",
+      "size_bytes": 22513684,
+      "sha256": "3f746985724f18159d55eec18ad226c69b32a0b9077e11cbf6f5245f0c54d950",
+      "declared_mods": [
+        {
+          "modId": "rocketnautics",
+          "version": "26.12.310",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Create: Cosmonautics",
+          "source_parent": null,
+          "source_jar": "cosmonautics-26.12.310.jar"
+        },
+        {
+          "modId": "dimensional_sable",
+          "version": "1.0.5",
+          "version_raw": "1.0.5",
+          "display_name": "Dimensional Sable",
+          "source_parent": null,
+          "source_jar": "cosmonautics-26.12.310.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create-1.21.1-6.0.10.jar",
+      "size_bytes": 19123767,
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "declared_mods": [
+        {
+          "modId": "create",
+          "version": "6.0.10",
+          "version_raw": "6.0.10",
+          "display_name": "Create",
+          "source_parent": null,
+          "source_jar": "create-1.21.1-6.0.10.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "size_bytes": 33133981,
+      "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
+      "declared_mods": [
+        {
+          "modId": "aeronautics_bundled",
+          "version": "1.3.3",
+          "version_raw": "1.3.3",
+          "display_name": "Create Aeronautics",
+          "source_parent": null,
+          "source_jar": "create-aeronautics-bundled-1.21.1-1.3.3.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "create-aeronautics-camera-neoforge-1.21.1-0.1.0.jar",
+      "size_bytes": 129178,
+      "sha256": "a3c8edb7cdecd3ee973f8a11b5f30474e005b605fd6d93ef51a0f5668faab87c",
+      "declared_mods": [
+        {
+          "modId": "aeronautics_camera",
+          "version": "0.1.0",
+          "version_raw": "0.1.0",
+          "display_name": "Create: Aeronautics Camera",
+          "source_parent": null,
+          "source_jar": "create-aeronautics-camera-neoforge-1.21.1-0.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create-aeronautics-lift-patch-1.1.0.jar",
+      "size_bytes": 6360,
+      "sha256": "1c88ad4acec065ded70d991f4788a445b8dbe4b5493d28d62be346b5d7ea3b3e",
+      "declared_mods": [
+        {
+          "modId": "ldfix",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Create Aeronautics Lift Fix",
+          "source_parent": null,
+          "source_jar": "create-aeronautics-lift-patch-1.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create-odometer-neoforge-1.21.1-1.3.0.jar",
+      "size_bytes": 156799,
+      "sha256": "db63e64d74009c97eb83e3a5deb267753330ed69cdc8f901594a6ff1af373b6c",
+      "declared_mods": [
+        {
+          "modId": "createodometer",
+          "version": "1.3.0",
+          "version_raw": "1.3.0",
+          "display_name": "Create: Odometer",
+          "source_parent": null,
+          "source_jar": "create-odometer-neoforge-1.21.1-1.3.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create-pickywheels-tfc-wind-0.1.0.jar",
+      "size_bytes": 10334,
+      "sha256": "b726a69c3f12c724eb5f87e6d272cec90f4733660e8a6147c39b52ebe1ad3535",
+      "declared_mods": [
+        {
+          "modId": "create_pickywheels_tfc_wind",
+          "version": "0.1.0",
+          "version_raw": "0.1.0",
+          "display_name": "Create PickyWheels TFC Wind",
+          "source_parent": null,
+          "source_jar": "create-pickywheels-tfc-wind-0.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create_aeronautics_automated_logistics-0.7.0.jar",
+      "size_bytes": 1766088,
+      "sha256": "a7f1519f19b54363de387381e0e37192e0a5929c5f72d8e778425c1a39496956",
+      "declared_mods": [
+        {
+          "modId": "create_aeronautics_automated_logistics",
+          "version": "0.7.0",
+          "version_raw": "0.7.0",
+          "display_name": "Create Aeronautics: Automated Logistics",
+          "source_parent": null,
+          "source_jar": "create_aeronautics_automated_logistics-0.7.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create_aeronautics_roller_fix-1.0.4-neoforge-1.21.1.jar",
+      "size_bytes": 8414,
+      "sha256": "032de2040e487a2f61dcee38299d1a50f8be45383ac9fc1001ff713800381b9e",
+      "declared_mods": [
+        {
+          "modId": "create_aeronautics_roller_fix",
+          "version": "1.0.4",
+          "version_raw": "1.0.4",
+          "display_name": "Create Aeronautics Roller Fix",
+          "source_parent": null,
+          "source_jar": "create_aeronautics_roller_fix-1.0.4-neoforge-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create_aeronautics_throwable_rope_connector-0.5.1.jar",
+      "size_bytes": 204689,
+      "sha256": "3e4347a707d67b6915107986f2c3f9a32aef4fe54be9664a7a068d709852d584",
+      "declared_mods": [
+        {
+          "modId": "create_aeronautics_throwable_rope_connector",
+          "version": "0.5.1",
+          "version_raw": "0.5.1",
+          "display_name": "Create Aeronautics: Throwable Rope Connector",
+          "source_parent": null,
+          "source_jar": "create_aeronautics_throwable_rope_connector-0.5.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create_aeronautics_transmission_linkage-0.2.9.jar",
+      "size_bytes": 736565,
+      "sha256": "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41",
+      "declared_mods": [
+        {
+          "modId": "aeronautics_utility_objects",
+          "version": "0.2.9",
+          "version_raw": "0.2.9",
+          "display_name": "Create Aeronautics: Transmission & Linkage",
+          "source_parent": null,
+          "source_jar": "create_aeronautics_transmission_linkage-0.2.9.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create_avionics-neoforge-1.21.1-0.8.3.jar",
+      "size_bytes": 535652,
+      "sha256": "7670e1a1f1b2946965a70ded1984cca95f0b593e50b9210ad28c068fc0b3fe65",
+      "declared_mods": [
+        {
+          "modId": "create_avionics",
+          "version": "0.8.3",
+          "version_raw": "0.8.3",
+          "display_name": "Create: Avionics",
+          "source_parent": null,
+          "source_jar": "create_avionics-neoforge-1.21.1-0.8.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create_cold_sweat-1.1.2.jar",
+      "size_bytes": 214958,
+      "sha256": "7b9260cef82a343e68c7fdbbfd8a955c1cf3bdf1f52b09989ca7971e3cce1224",
+      "declared_mods": [
+        {
+          "modId": "create_cold_sweat",
+          "version": "1.1.2",
+          "version_raw": "1.1.2",
+          "display_name": "Create: Cold Sweat",
+          "source_parent": null,
+          "source_jar": "create_cold_sweat-1.1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "create_connected-1.3.4-mc1.21.1.jar",
+      "size_bytes": 6806594,
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe",
+      "declared_mods": [
+        {
+          "modId": "create_connected",
+          "version": "1.3.4-mc1.21.1",
+          "version_raw": "1.3.4-mc1.21.1",
+          "display_name": "Create: Connected",
+          "source_parent": null,
+          "source_jar": "create_connected-1.3.4-mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "createaeronauticscurios-neoforge-1.21.1-2.4.jar",
+      "size_bytes": 61647,
+      "sha256": "9d8e112ec7d8d90fff211d9e182f12bae3ab097e3de377301fbd0f94694c1b45",
+      "declared_mods": [
+        {
+          "modId": "aeronautics_curios_compat",
+          "version": "2.0",
+          "version_raw": "2.0",
+          "display_name": "Create Aeronautics Curios Compat",
+          "source_parent": null,
+          "source_jar": "createaeronauticscurios-neoforge-1.21.1-2.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "createbetterfps-1.21.1-1.1.6.jar",
+      "size_bytes": 26563,
+      "sha256": "110ae388b2123efecaa8f7a61f5ae4080e351bd96a3e2a6d16e5aa02fb42bec0",
+      "declared_mods": [
+        {
+          "modId": "createbetterfps",
+          "version": "1.1.6",
+          "version_raw": "1.1.6",
+          "display_name": "CreateBetterFps",
+          "source_parent": null,
+          "source_jar": "createbetterfps-1.21.1-1.1.6.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "createdieselgenerators-1.21.1-1.3.16.jar",
+      "size_bytes": 3155795,
+      "sha256": "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd",
+      "declared_mods": [
+        {
+          "modId": "createdieselgenerators",
+          "version": "1.21.1-1.3.16",
+          "version_raw": "1.21.1-1.3.16",
+          "display_name": "Create Diesel Generators",
+          "source_parent": null,
+          "source_jar": "createdieselgenerators-1.21.1-1.3.16.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "CreateEntityControl-0.6.16.10-6.0.x-neoforge-1.21.1.jar",
+      "size_bytes": 382499,
+      "sha256": "f4bc19c3cc386ac8bf2b777954cf47ec1eafc63846dfe5074d05fe2e09a5d49a",
+      "declared_mods": [
+        {
+          "modId": "createentitycontrol",
+          "version": "0.6.16.10-6.0.x",
+          "version_raw": "0.6.16.10-6.0.x",
+          "display_name": "Create:Entity Control",
+          "source_parent": null,
+          "source_jar": "CreateEntityControl-0.6.16.10-6.0.x-neoforge-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar",
+      "size_bytes": 80568,
+      "sha256": "062a395d87f8526bb441d03f47570c72852260e8eff7b7d1c7943d9bf165f267",
+      "declared_mods": [
+        {
+          "modId": "createfastschematiccannon",
+          "version": "2.6.3-neoforge",
+          "version_raw": "2.6.3-neoforge",
+          "display_name": "Create: Fast Schematic Cannon",
+          "source_parent": null,
+          "source_jar": "CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "createliquidfuel-3.0.0-1.21.1.jar",
+      "size_bytes": 21815,
+      "sha256": "e1851b34916270a7b400b6a123df34f90f5b525f3c7d7b1a50d4f6dd870bc103",
+      "declared_mods": [
+        {
+          "modId": "createliquidfuel",
+          "version": "3.0.0-1.21.1",
+          "version_raw": "3.0.0-1.21.1",
+          "display_name": "Create Liquid Fuel",
+          "source_parent": null,
+          "source_jar": "createliquidfuel-3.0.0-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "createoreexcavation-1.21-1.6.8.jar",
+      "size_bytes": 476990,
+      "sha256": "d3a2e1a6e65de7e50ae9e279de399b6535da407abc8e6b4688a56f2e461aab99",
+      "declared_mods": [
+        {
+          "modId": "createoreexcavation",
+          "version": "1.6.8",
+          "version_raw": "1.6.8",
+          "display_name": "Create Ore Excavation",
+          "source_parent": null,
+          "source_jar": "createoreexcavation-1.21-1.6.8.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "createpickywheels-neoforge-1.21.1-6.0.9-6.jar",
+      "size_bytes": 86995,
+      "sha256": "01e68517cd830a1c80363c2cfaa35b354c0ae15721fac97c02b118aec5f7564a",
+      "declared_mods": [
+        {
+          "modId": "createpickywheels",
+          "version": "1.21.1-6.0.9-6",
+          "version_raw": "1.21.1-6.0.9-6",
+          "display_name": "Create Picky Wheels",
+          "source_parent": null,
+          "source_jar": "createpickywheels-neoforge-1.21.1-6.0.9-6.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "createpowertrain-0.3.1-release.jar",
+      "size_bytes": 1828373,
+      "sha256": "e34169069234938b8d0423d7e3425ebf5113999f0354c3e35b72d4dcbdffa80c",
+      "declared_mods": [
+        {
+          "modId": "createpowertrain",
+          "version": "0.3.1-release",
+          "version_raw": "0.3.1-release",
+          "display_name": "Create: Powertrain",
+          "source_parent": null,
+          "source_jar": "createpowertrain-0.3.1-release.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "CreateSableOptimization-0.1.3-tfcr.1.jar",
+      "size_bytes": 65110,
+      "sha256": "56ed50a5a52897ea2002a2e10e4b6db926a9a43c27a5951bb99a110f9ea62650",
+      "declared_mods": [
+        {
+          "modId": "cso",
+          "version": "0.1.3-tfcr.1",
+          "version_raw": "0.1.3-tfcr.1",
+          "display_name": "Create Sable Optimization",
+          "source_parent": null,
+          "source_jar": "CreateSableOptimization-0.1.3-tfcr.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地针对 Sable 2.0.7 / Simulated 1.3.3 / Create 6.0.10 重编"
+    },
+    {
+      "file": "createschematicchecker-3.34.78-6.0-neoforge-1.21.1.jar",
+      "size_bytes": 496707,
+      "sha256": "96a28f01ffb304e32413056e5ceda04130dd1b8be2f04916a70423f3fcd10753",
+      "declared_mods": [
+        {
+          "modId": "createschematicchecker",
+          "version": "3.34.78-6.0",
+          "version_raw": "3.34.78-6.0",
+          "display_name": "Create:Schematic Checker",
+          "source_parent": null,
+          "source_jar": "createschematicchecker-3.34.78-6.0-neoforge-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+      "size_bytes": 1245678,
+      "sha256": "680848c9288935d4458524b98bff0114dd46827e0938734dcb64190bb1b204cf",
+      "declared_mods": [
+        {
+          "modId": "creativecore",
+          "version": "2.13.59",
+          "version_raw": "2.13.59",
+          "display_name": "CreativeCore",
+          "source_parent": null,
+          "source_jar": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "cuisinedelight-1.2.11.jar",
+      "size_bytes": 904001,
+      "sha256": "cb010dfcccb775c291530b52855a60408c4693d846d8da97e3d7f140dd04f819",
+      "declared_mods": [
+        {
+          "modId": "cuisinedelight",
+          "version": "1.2.11",
+          "version_raw": "1.2.11",
+          "display_name": "Cuisine Delight",
+          "source_parent": null,
+          "source_jar": "cuisinedelight-1.2.11.jar"
+        }
+      ],
+      "embedded_jar_count": 4,
+      "local_patch": null
+    },
+    {
+      "file": "cuisinetfc-1.4.2-1.21.1.jar",
+      "size_bytes": 141743,
+      "sha256": "81cd2a0b486bba9e746f8a6e50b7b225b447695396b6ccf55671b57962c095ed",
+      "declared_mods": [
+        {
+          "modId": "cuisinetfc",
+          "version": "1.4.2-1.21.1",
+          "version_raw": "1.4.2-1.21.1",
+          "display_name": "Cuisine TFC",
+          "source_parent": null,
+          "source_jar": "cuisinetfc-1.4.2-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "curios-neoforge-9.6.1+1.21.1.jar",
+      "size_bytes": 411934,
+      "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+      "declared_mods": [
+        {
+          "modId": "curios",
+          "version": "9.6.1+1.21.1",
+          "version_raw": "9.6.1+1.21.1",
+          "display_name": "Curios API",
+          "source_parent": null,
+          "source_jar": "curios-neoforge-9.6.1+1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "CustomSkinLoader_Universal-15.0.1.jar",
+      "size_bytes": 218215,
+      "sha256": "026d8b38ea93edccd647f60568193e79801a377b7bd4e916dcfc0d5482b767fc",
+      "declared_mods": [],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "dashpanels-2.1+neoforge1.21.1.jar",
+      "size_bytes": 891155,
+      "sha256": "2598d248c4820d58c5fb7e19ddf2106960d758b6ff7c419aa4bc57e176b2540b",
+      "declared_mods": [
+        {
+          "modId": "dashpanels",
+          "version": "2.1",
+          "version_raw": "2.1",
+          "display_name": "Dashpanels",
+          "source_parent": null,
+          "source_jar": "dashpanels-2.1+neoforge1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 2,
+      "local_patch": null
+    },
+    {
+      "file": "deployer_got_dizzy-0.1.2.jar",
+      "size_bytes": 5406,
+      "sha256": "0ff774efc6baf2a568a91e169893236b5a4765ad25e28a6ab27eab51e57faf5a",
+      "declared_mods": [
+        {
+          "modId": "deployer_got_dizzy",
+          "version": "0.1.2",
+          "version_raw": "0.1.2",
+          "display_name": "Deployer Got Dizzy",
+          "source_parent": null,
+          "source_jar": "deployer_got_dizzy-0.1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "diegesis-neoforge-1.21.1-1.0.0-beta.28.jar",
+      "size_bytes": 2092212,
+      "sha256": "d310e6fc0b1cf752d1207ab2c051996ce535ba6a4f9fab1795fb2c4ba10a61d8",
+      "declared_mods": [
+        {
+          "modId": "diegesis",
+          "version": "1.0.0-beta.28",
+          "version_raw": "1.0.0-beta.28",
+          "display_name": "Diegesis",
+          "source_parent": null,
+          "source_jar": "diegesis-neoforge-1.21.1-1.0.0-beta.28.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "dieselcompat-1.0.0.jar",
+      "size_bytes": 5410,
+      "sha256": "bbb7a2bb47e233e70b9ea8b9898ad78ed3c7e12406d32f7733f6d3159ffd63e0",
+      "declared_mods": [
+        {
+          "modId": "dieselcompat",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Diesel Generators IE Compat",
+          "source_parent": null,
+          "source_jar": "dieselcompat-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "drivebywire-0.3.0.jar",
+      "size_bytes": 273144,
+      "sha256": "256600adcd4c811dba480752d76048a053760038ff0a45b37d5d3a0164145f8f",
+      "declared_mods": [
+        {
+          "modId": "drivebywire",
+          "version": "0.3.0",
+          "version_raw": "0.3.0",
+          "display_name": "Drive By Wire",
+          "source_parent": null,
+          "source_jar": "drivebywire-0.3.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "drivebywire-typewriter-1.2.0.jar",
+      "size_bytes": 176414,
+      "sha256": "8be920ebdce22666a96e85ae5ac3f359064cfdfcc3a950d1d6589329bebbc43c",
+      "declared_mods": [
+        {
+          "modId": "drivebywiretypewriter",
+          "version": "1.2.0",
+          "version_raw": "1.2.0",
+          "display_name": "Drive By Wire - Typewriter",
+          "source_parent": null,
+          "source_jar": "drivebywire-typewriter-1.2.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "size_bytes": 220193,
+      "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
+      "declared_mods": [
+        {
+          "modId": "dynamic_fps",
+          "version": "3.11.4",
+          "version_raw": "3.11.4",
+          "display_name": "Dynamic FPS",
+          "source_parent": null,
+          "source_jar": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "e33chat-NeoForge-1.21.1-2.4.17.jar",
+      "size_bytes": 568000,
+      "sha256": "e10b7831ce4f2f8ed51229eed6491d77eb61c74fa4f2a2bc58e681e89743c97f",
+      "declared_mods": [
+        {
+          "modId": "e33chat",
+          "version": "2.4.17",
+          "version_raw": "2.4.17",
+          "display_name": "E33Chat",
+          "source_parent": null,
+          "source_jar": "e33chat-NeoForge-1.21.1-2.4.17.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar",
+      "size_bytes": 10330143,
+      "sha256": "a967801992de8e22879369cc2ce2dc8abbee7c5c773ec97b29db7e27aee235c8",
+      "declared_mods": [
+        {
+          "modId": "eclipticseasons",
+          "version": "0.15.6.2",
+          "version_raw": "0.15.6.2",
+          "display_name": "Ecliptic Seasons",
+          "source_parent": null,
+          "source_jar": "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "EclipticSeasons-VoxyCompact-1.21.1-neoforge-0.2.14-alpha-v3-2.jar",
+      "size_bytes": 104819,
+      "sha256": "ea9bbc2be1b05a595ee37dbe283c14aba07cad11fa08163548e873b6bd9ba24d",
+      "declared_mods": [
+        {
+          "modId": "eclipticseasons_voxycompact",
+          "version": "0.2.14-alpha-v3-2",
+          "version_raw": "0.2.14-alpha-v3-2",
+          "display_name": "Ecliptic Seasons : Voxy Compact",
+          "source_parent": null,
+          "source_jar": "EclipticSeasons-VoxyCompact-1.21.1-neoforge-0.2.14-alpha-v3-2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "electroenergetics-1.1.1-TFCR.jar",
+      "size_bytes": 4771386,
+      "sha256": "09ca2425f642c5c888e6b63b4273033a97da38aed6c6c910aed16c1814080e51",
+      "declared_mods": [
+        {
+          "modId": "electroenergetics",
+          "version": "1.21.1-1.1.1",
+          "version_raw": "1.21.1-1.1.1",
+          "display_name": "Create Electro Energetics",
+          "source_parent": null,
+          "source_jar": "electroenergetics-1.1.1-TFCR.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "emi-1.1.24+1.21.1+neoforge.jar",
+      "size_bytes": 1111538,
+      "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
+      "declared_mods": [
+        {
+          "modId": "emi",
+          "version": "1.1.24+1.21.1+neoforge",
+          "version_raw": "1.1.24+1.21.1+neoforge",
+          "display_name": "EMI",
+          "source_parent": null,
+          "source_jar": "emi-1.1.24+1.21.1+neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "emi_accelerator-1.1.4.jar",
+      "size_bytes": 49884,
+      "sha256": "001e602e9d418346f39661a841782a05efb05d3fde2bdd874c13cfe8505a8166",
+      "declared_mods": [
+        {
+          "modId": "emi_accelerator",
+          "version": "1.1.4",
+          "version_raw": "1.1.4",
+          "display_name": "EMI Accelerator",
+          "source_parent": null,
+          "source_jar": "emi_accelerator-1.1.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "enchdesc-neoforge-1.21.1-21.1.10.jar",
+      "size_bytes": 82629,
+      "sha256": "9424c9aff4edf4d8730c931df4253138aeaee745ec839af7078d292bb4eeaa16",
+      "declared_mods": [
+        {
+          "modId": "enchdesc",
+          "version": "21.1.10",
+          "version_raw": "21.1.10",
+          "display_name": "EnchantmentDescriptions",
+          "source_parent": null,
+          "source_jar": "enchdesc-neoforge-1.21.1-21.1.10.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "estfc-0.1.6-beta.jar",
+      "size_bytes": 1318842,
+      "sha256": "b4f18ca83ca5375f9cf46a1865640c4211d78bcdca2380f160d356e4b5ad43fe",
+      "declared_mods": [
+        {
+          "modId": "estfc",
+          "version": "0.1.6-beta",
+          "version_raw": "0.1.6-beta",
+          "display_name": "Ecliptic Seasons TFC Compat",
+          "source_parent": null,
+          "source_jar": "estfc-0.1.6-beta.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "EuphoriaPatcher-1.9.3-r5.8.1-neoforge.jar",
+      "size_bytes": 4210708,
+      "sha256": "9ff48c18cb5fd3425a6c15b16ce16656d6419fdb695e662d9a3cbe5604c40563",
+      "declared_mods": [
+        {
+          "modId": "euphoria_patcher",
+          "version": "1.9.3-r5.8.1-neoforge",
+          "version_raw": "1.9.3-r5.8.1-neoforge",
+          "display_name": "Euphoria Patcher",
+          "source_parent": null,
+          "source_jar": "EuphoriaPatcher-1.9.3-r5.8.1-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+      "size_bytes": 37876692,
+      "sha256": "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1",
+      "declared_mods": [
+        {
+          "modId": "fancymenu",
+          "version": "3.11.2",
+          "version_raw": "3.11.2",
+          "display_name": "FancyMenu",
+          "source_parent": null,
+          "source_jar": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "FarmersDelight-1.21.1-1.3.4.jar",
+      "size_bytes": 3160490,
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "declared_mods": [
+        {
+          "modId": "farmersdelight",
+          "version": "1.3.4",
+          "version_raw": "1.3.4",
+          "display_name": "Farmer's Delight",
+          "source_parent": null,
+          "source_jar": "FarmersDelight-1.21.1-1.3.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "farmerstfc-2.1.8-1.21.1.jar",
+      "size_bytes": 342034,
+      "sha256": "04827d63a6483319bf4952b3c6d01ba28ad50dc013b39b942fd8073a777dac91",
+      "declared_mods": [
+        {
+          "modId": "farmerstfc",
+          "version": "2.1.8-1.21.1",
+          "version_raw": "2.1.8-1.21.1",
+          "display_name": "Farmers TFC",
+          "source_parent": null,
+          "source_jar": "farmerstfc-2.1.8-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "fast-ip-ping-v1.0.11-mc1.21.1-neoforge.jar",
+      "size_bytes": 10413,
+      "sha256": "c93500aa25eaa7bc473e753b8abf4234e7c46713d50bb82b30383ee47e646f5a",
+      "declared_mods": [
+        {
+          "modId": "fastipping",
+          "version": "1.0.11",
+          "version_raw": "1.0.11",
+          "display_name": "Fast IP Ping",
+          "source_parent": null,
+          "source_jar": "fast-ip-ping-v1.0.11-mc1.21.1-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ferritecore-7.0.3-neoforge.jar",
+      "size_bytes": 121559,
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "declared_mods": [
+        {
+          "modId": "ferritecore",
+          "version": "7.0.3",
+          "version_raw": "7.0.3",
+          "display_name": "Ferrite Core",
+          "source_parent": null,
+          "source_jar": "ferritecore-7.0.3-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Firmalife-NeoForge-1.21.1-3.0.16.jar",
+      "size_bytes": 4538818,
+      "sha256": "1c632109b408f9a0b39a637a56f235fe5fef53de81fa57bca0be1e1c9436286c",
+      "declared_mods": [
+        {
+          "modId": "firmalife",
+          "version": "3.0.16",
+          "version_raw": "3.0.16",
+          "display_name": "Firmalife",
+          "source_parent": null,
+          "source_jar": "Firmalife-NeoForge-1.21.1-3.0.16.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "firmalifehardcore-neoforge-0.3.4-beta-tfc4.2.16-fix.jar",
+      "size_bytes": 232567,
+      "sha256": "1453158acd3438e2cdc1ad6a6bd54dafb72ba2ee29a98e41a909949f5d958a53",
+      "declared_mods": [
+        {
+          "modId": "firmalifehardcore",
+          "version": "0.3.4-beta",
+          "version_raw": "0.3.4-beta",
+          "display_name": "FirmaLife HardCore",
+          "source_parent": null,
+          "source_jar": "firmalifehardcore-neoforge-0.3.4-beta-tfc4.2.16-fix.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地重编 TFC 4.2.16 温度接口修正"
+    },
+    {
+      "file": "firmapost-1.0.0-1.21.1.jar",
+      "size_bytes": 387559,
+      "sha256": "ece81f5bc89a7bc6d50f241cd3dec202203e491e1a1736a028eebab0128e7dc7",
+      "declared_mods": [
+        {
+          "modId": "firmapost",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Firma Post",
+          "source_parent": null,
+          "source_jar": "firmapost-1.0.0-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "size_bytes": 5613208,
+      "sha256": "8504d7ceedb7b537ab4b028c17a673e6d428298cc7fc6c330ba843b128361a8c",
+      "declared_mods": [
+        {
+          "modId": "fabric_api",
+          "version": "0.116.15+2.3.6+1.21.1",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Forgified Fabric API",
+          "source_parent": null,
+          "source_jar": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar"
+        },
+        {
+          "modId": "forgified_fabric_api",
+          "version": "0.116.15+2.3.6+1.21.1",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Forgified Fabric API (dummy)",
+          "source_parent": null,
+          "source_jar": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "freeze_staff-1.0.4.jar",
+      "size_bytes": 278886,
+      "sha256": "570a5287abc5fa43daac496ef507b63393651c78ee35ead13f66e6d4b6db96d1",
+      "declared_mods": [
+        {
+          "modId": "freeze_staff",
+          "version": "1.0.4",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Create Aeronautics Freeze Staff",
+          "source_parent": null,
+          "source_jar": "freeze_staff-1.0.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ftb-backups-3-21.1.5.jar",
+      "size_bytes": 91354,
+      "sha256": "b769eb27e8a26c8a894d87ae0bea5c544ebb3ef6712af2f79cd6ef16afe685d4",
+      "declared_mods": [
+        {
+          "modId": "ftbbackups3",
+          "version": "21.1.5",
+          "version_raw": "21.1.5",
+          "display_name": "FTB Backups 3",
+          "source_parent": null,
+          "source_jar": "ftb-backups-3-21.1.5.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ftb-chunks-neoforge-2101.1.25.jar",
+      "size_bytes": 671428,
+      "sha256": "9b6d970fbffd59a1ba39f167bd0561390e526e19dcc2055e3acdd4a5292bb25b",
+      "declared_mods": [
+        {
+          "modId": "ftbchunks",
+          "version": "2101.1.25",
+          "version_raw": "2101.1.25",
+          "display_name": "FTB Chunks",
+          "source_parent": null,
+          "source_jar": "ftb-chunks-neoforge-2101.1.25.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ftb-filter-system-neoforge-21.1.5.jar",
+      "size_bytes": 228337,
+      "sha256": "0d6b9fe2d0d26ed326ed074b18d436d51e2a610042577093b2bba71f895f243b",
+      "declared_mods": [
+        {
+          "modId": "ftbfiltersystem",
+          "version": "21.1.5",
+          "version_raw": "21.1.5",
+          "display_name": "FTB Filter System",
+          "source_parent": null,
+          "source_jar": "ftb-filter-system-neoforge-21.1.5.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ftb-library-neoforge-2101.1.41.jar",
+      "size_bytes": 1709635,
+      "sha256": "c77728d73d363f50736c0e1ef071fd32f9743883e9352684737f352fcc042a7a",
+      "declared_mods": [
+        {
+          "modId": "ftblibrary",
+          "version": "2101.1.41",
+          "version_raw": "2101.1.41",
+          "display_name": "FTB Library",
+          "source_parent": null,
+          "source_jar": "ftb-library-neoforge-2101.1.41.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ftb-quests-neoforge-2101.1.42.jar",
+      "size_bytes": 1748879,
+      "sha256": "06457189752ba30e68580fd5052f3bf9628d4b9089c460bee05263800b705797",
+      "declared_mods": [
+        {
+          "modId": "ftbquests",
+          "version": "2101.1.42",
+          "version_raw": "2101.1.42",
+          "display_name": "FTB Quests",
+          "source_parent": null,
+          "source_jar": "ftb-quests-neoforge-2101.1.42.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ftb-teams-neoforge-2101.1.12.jar",
+      "size_bytes": 308430,
+      "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2",
+      "declared_mods": [
+        {
+          "modId": "ftbteams",
+          "version": "2101.1.12",
+          "version_raw": "2101.1.12",
+          "display_name": "FTB Teams",
+          "source_parent": null,
+          "source_jar": "ftb-teams-neoforge-2101.1.12.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ftb-xmod-compat-neoforge-21.1.15.jar",
+      "size_bytes": 156168,
+      "sha256": "bd402a6d2dd6e32932e4cd4f8b5df40f08b50253d055da01037775fa2d81ccf5",
+      "declared_mods": [
+        {
+          "modId": "ftbxmodcompat",
+          "version": "21.1.15",
+          "version_raw": "21.1.15",
+          "display_name": "FTB XMod Compat",
+          "source_parent": null,
+          "source_jar": "ftb-xmod-compat-neoforge-21.1.15.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "functionalstorage-1.21.1-1.5.8.jar",
+      "size_bytes": 810628,
+      "sha256": "e3e7368c28a24e7de5b877988aa92cc94ca7417c8f60b7d28e7f584a94a51147",
+      "declared_mods": [
+        {
+          "modId": "functionalstorage",
+          "version": "1.21.1-1.5.8",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Functional Storage",
+          "source_parent": null,
+          "source_jar": "functionalstorage-1.21.1-1.5.8.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "fwa+1.21.1-neoforge-1.2.31.jar",
+      "size_bytes": 385558,
+      "sha256": "bb57d6ab7161b3ef0e72a67537728dfc4aee706b4b15a367362903623d8ce1b0",
+      "declared_mods": [
+        {
+          "modId": "fwa",
+          "version": "1.2.31",
+          "version_raw": "1.2.31",
+          "display_name": "Fancy World Animations",
+          "source_parent": null,
+          "source_jar": "fwa+1.21.1-neoforge-1.2.31.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "size_bytes": 639024,
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+      "declared_mods": [
+        {
+          "modId": "geckolib",
+          "version": "4.9.6",
+          "version_raw": "4.9.6",
+          "display_name": "GeckoLib 4",
+          "source_parent": null,
+          "source_jar": "geckolib-neoforge-1.21.1-4.9.6.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "genviewermarker-1.0.0-1.21.1.jar",
+      "size_bytes": 20885,
+      "sha256": "fdfdaa380e7c78c52a47debc8d0cddcd742f30234a5e768052e0ea3edbc61bea",
+      "declared_mods": [
+        {
+          "modId": "genviewermarker",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "GenViewer Marker",
+          "source_parent": null,
+          "source_jar": "genviewermarker-1.0.0-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "globalpacks-neoforge-1.21.1-21.0.6.jar",
+      "size_bytes": 27239,
+      "sha256": "598781933726c596ac95a4dc960861af0746d5713a12fb8a05d4b8cef45ec48d",
+      "declared_mods": [
+        {
+          "modId": "globalpacks",
+          "version": "21.0.6",
+          "version_raw": "21.0.6",
+          "display_name": "Global Packs",
+          "source_parent": null,
+          "source_jar": "globalpacks-neoforge-1.21.1-21.0.6.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "gnetum-3.3.6.jar",
+      "size_bytes": 120726,
+      "sha256": "19471108f3c2d799831ee52bc9d04d99cf745f0c1699b992ee981508befb583b",
+      "declared_mods": [
+        {
+          "modId": "gnetum",
+          "version": "3.3.6",
+          "version_raw": "3.3.6",
+          "display_name": "Gnetum",
+          "source_parent": null,
+          "source_jar": "gnetum-3.3.6.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "handson_tfc_fishing-1.3.2-1.21.1.jar",
+      "size_bytes": 740904,
+      "sha256": "17aa601334ea2941354e874ff0840c47d8ea024455a4a9a0a3cd6725920998f4",
+      "declared_mods": [
+        {
+          "modId": "handson_tfc_fishing",
+          "version": "1.3.2",
+          "version_raw": "1.3.2",
+          "display_name": "Hands-On TFC Fishing",
+          "source_parent": null,
+          "source_jar": "handson_tfc_fishing-1.3.2-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "heavyanchor-1.2.5.jar",
+      "size_bytes": 132125,
+      "sha256": "dbcb95fdd518f8e75ecf2b17291760e3176f536fc7c6918b8eb40d90b4e0bff6",
+      "declared_mods": [
+        {
+          "modId": "heavyanchor",
+          "version": "1.2.5",
+          "version_raw": "1.2.5",
+          "display_name": "Create: Heavy Anchor",
+          "source_parent": null,
+          "source_jar": "heavyanchor-1.2.5.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "horns-and-whistles-neoforge-0.3.0-beta.2.jar",
+      "size_bytes": 1061643,
+      "sha256": "a33172dc9f2a00c4ae9175463159d596fb771351add9f2353fb4cffdd01d71d8",
+      "declared_mods": [
+        {
+          "modId": "create_horns",
+          "version": "0.3.0-beta.2+1.21.1",
+          "version_raw": "0.3.0-beta.2+1.21.1",
+          "display_name": "Create: Horns n' Whistles",
+          "source_parent": null,
+          "source_jar": "horns-and-whistles-neoforge-0.3.0-beta.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "hpslib-1.21.1-neoforge-1.8.0.jar",
+      "size_bytes": 257101,
+      "sha256": "78fbb34b5669ae02e20eafcb0b4292720aa28afaade71a77f9cb8f063ca3b5e0",
+      "declared_mods": [
+        {
+          "modId": "hpslib",
+          "version": "1.8.0",
+          "version_raw": "1.8.0",
+          "display_name": "HPSlib",
+          "source_parent": null,
+          "source_jar": "hpslib-1.21.1-neoforge-1.8.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "size_bytes": 212936,
+      "sha256": "1eac4b5a560a6d094e2a8c82a1253577aa5437d5c34a57bd74571fb59abacc97",
+      "declared_mods": [
+        {
+          "modId": "iceberg",
+          "version": "1.3.3",
+          "version_raw": "1.3.3",
+          "display_name": "Iceberg",
+          "source_parent": null,
+          "source_jar": "Iceberg-1.21.1-neoforge-1.3.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "IMBlocker-5.5.4-neoforge+1.20.6-1.21.8.jar",
+      "size_bytes": 196761,
+      "sha256": "08c5581bda0ab0fbfdbb10c51102685b403f64b0e712517c4b2d918b2c83cea3",
+      "declared_mods": [
+        {
+          "modId": "imblocker",
+          "version": "5.5.4",
+          "version_raw": "5.5.4",
+          "display_name": "IMBlocker",
+          "source_parent": null,
+          "source_jar": "IMBlocker-5.5.4-neoforge+1.20.6-1.21.8.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ImmediatelyFast-NeoForge-1.6.13+1.21.1.jar",
+      "size_bytes": 362740,
+      "sha256": "fa3aec87e9880d0a8ab9663c96ad0206fd59de5e71acfccbebc264f7ad0ae153",
+      "declared_mods": [
+        {
+          "modId": "immediatelyfast",
+          "version": "1.6.13+1.21.1",
+          "version_raw": "1.6.13+1.21.1",
+          "display_name": "ImmediatelyFast",
+          "source_parent": null,
+          "source_jar": "ImmediatelyFast-NeoForge-1.6.13+1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+      "size_bytes": 14232121,
+      "sha256": "45942985a4a4aebf265b8e22a0c54a96208637471f36f2532ff5d4911322debc",
+      "declared_mods": [
+        {
+          "modId": "immersiveengineering",
+          "version": "12.4.2-194",
+          "version_raw": "12.4.2-194",
+          "display_name": "Immersive Engineering",
+          "source_parent": null,
+          "source_jar": "ImmersiveEngineering-1.21.1-12.4.2-194.jar"
+        }
+      ],
+      "embedded_jar_count": 2,
+      "local_patch": null
+    },
+    {
+      "file": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "size_bytes": 2540723,
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "declared_mods": [
+        {
+          "modId": "iris",
+          "version": "1.8.14-beta.1+mc1.21.1",
+          "version_raw": "1.8.14-beta.1+mc1.21.1",
+          "display_name": "Iris",
+          "source_parent": null,
+          "source_jar": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 6,
+      "local_patch": null
+    },
+    {
+      "file": "Jade-1.21.1-NeoForge-15.11.0.jar",
+      "size_bytes": 738061,
+      "sha256": "940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984",
+      "declared_mods": [
+        {
+          "modId": "jade",
+          "version": "15.11.0+neoforge",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Jade",
+          "source_parent": null,
+          "source_jar": "Jade-1.21.1-NeoForge-15.11.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+      "size_bytes": 82315,
+      "sha256": "1e7ce561f66c90446797e57f836c4459bb0dbc408b6bd551e5e18038774641ae",
+      "declared_mods": [
+        {
+          "modId": "jadeaddons",
+          "version": "6.1.2+neoforge",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Jade Addons",
+          "source_parent": null,
+          "source_jar": "JadeAddons-1.21.1-NeoForge-6.1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "jammies-1.21.1-1.1.0.jar",
+      "size_bytes": 126002,
+      "sha256": "77a8742b4850062c417c6b2c259023426f5ce1928958b20bf8622a9d4e054e23",
+      "declared_mods": [
+        {
+          "modId": "jammies",
+          "version": "1.1.0",
+          "version_raw": "1.1.0",
+          "display_name": "Jammies",
+          "source_parent": null,
+          "source_jar": "jammies-1.21.1-1.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "jecharacters-1.21.1-neoforge-5.1.0.jar",
+      "size_bytes": 1612036,
+      "sha256": "cedafb7d455d422654ecb8aa32231f2c3d2337c02636f8e0f264e518ba6bca63",
+      "declared_mods": [
+        {
+          "modId": "jecharacters",
+          "version": "5.1.0",
+          "version_raw": "5.1.0",
+          "display_name": "Just Enough Characters",
+          "source_parent": null,
+          "source_jar": "jecharacters-1.21.1-neoforge-5.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 7,
+      "local_patch": null
+    },
+    {
+      "file": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "size_bytes": 7104181,
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+      "declared_mods": [
+        {
+          "modId": "jei",
+          "version": "19.76.1.484",
+          "version_raw": "19.76.1.484",
+          "display_name": "Just Enough Items",
+          "source_parent": null,
+          "source_jar": "jei-1.21.1-neoforge-19.76.1.484.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "jmi-neoforge-1.21.1-1.9.1.jar",
+      "size_bytes": 109142,
+      "sha256": "5261d7de1880cfad30ddf609e7337be82fa12369edde01c0ca5096cf08fe7ffe",
+      "declared_mods": [
+        {
+          "modId": "jmi",
+          "version": "1.21.1-1.9.1",
+          "version_raw": "1.21.1-1.9.1",
+          "display_name": "JourneyMapIntegration",
+          "source_parent": null,
+          "source_jar": "jmi-neoforge-1.21.1-1.9.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "jmsharedmaps-1.8-1.21.1-neoforge.jar",
+      "size_bytes": 170014,
+      "sha256": "877f87abc5b39567f85dc10df556b12b0effb92368e4dfb928af02438f555cc5",
+      "declared_mods": [
+        {
+          "modId": "jmsharedmaps",
+          "version": "1.8-neoforge",
+          "version_raw": "1.8-neoforge",
+          "display_name": "JourneyMap Shared Maps",
+          "source_parent": null,
+          "source_jar": "jmsharedmaps-1.8-1.21.1-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "journeymap-neoforge-1.21.1-6.0.11.jar",
+      "size_bytes": 4343288,
+      "sha256": "4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2",
+      "declared_mods": [
+        {
+          "modId": "journeymap",
+          "version": "1.21.1-6.0.11",
+          "version_raw": "1.21.1-6.0.11",
+          "display_name": "Journeymap",
+          "source_parent": null,
+          "source_jar": "journeymap-neoforge-1.21.1-6.0.11.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "journeymaptfcintegration-neoforge-1.0.3.jar",
+      "size_bytes": 50758,
+      "sha256": "a189bcf1871d5ffb8e3e9db462467ae2daaa301a1ec7acd543648714c10430ca",
+      "declared_mods": [
+        {
+          "modId": "journeymaptfcintegration",
+          "version": "1.0.1",
+          "version_raw": "1.0.1",
+          "display_name": "JourneyMap TFC Integration",
+          "source_parent": null,
+          "source_jar": "journeymaptfcintegration-neoforge-1.0.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "jupiter-2.3.3-bugfix-1.21.1-neoforge.jar",
+      "size_bytes": 313206,
+      "sha256": "8d6f8fb0050641bc39025bf8c451bc7b436375db32c8fb5a1c5b31e02e2380dd",
+      "declared_mods": [
+        {
+          "modId": "jupiter",
+          "version": "2.3.3-bugfix",
+          "version_raw": "2.3.3-bugfix",
+          "display_name": "Jupiter",
+          "source_parent": null,
+          "source_jar": "jupiter-2.3.3-bugfix-1.21.1-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar",
+      "size_bytes": 134388,
+      "sha256": "4857ff49f674dac569495eb6cd4252cf5bb075c0c2566923b44be434c4c401d2",
+      "declared_mods": [
+        {
+          "modId": "justenoughbreeding",
+          "version": "1.6.2",
+          "version_raw": "1.6.2",
+          "display_name": "Just Enough Breeding",
+          "source_parent": null,
+          "source_jar": "justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "kaleidoscope_contraption-1.0.4.jar",
+      "size_bytes": 475067,
+      "sha256": "015f0549001d8a34c9d04ba6ab0aa2e1bf9c60d34a4c440cd7932dba36cecaa4",
+      "declared_mods": [
+        {
+          "modId": "kaleidoscope_contraption",
+          "version": "1.0.4",
+          "version_raw": "1.0.4",
+          "display_name": "Kaleidoscope Contraption",
+          "source_parent": null,
+          "source_jar": "kaleidoscope_contraption-1.0.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar",
+      "size_bytes": 3696498,
+      "sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
+      "declared_mods": [
+        {
+          "modId": "kaleidoscope_cookery",
+          "version": "1.7.0-neoforge+mc1.21.1",
+          "version_raw": "1.7.0-neoforge+mc1.21.1",
+          "display_name": "Kaleidoscope Cookery",
+          "source_parent": null,
+          "source_jar": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "size_bytes": 1708047,
+      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff",
+      "declared_mods": [
+        {
+          "modId": "kaleidoscope_tavern",
+          "version": "1.2.0-neoforge+mc1.21.1",
+          "version_raw": "1.2.0-neoforge+mc1.21.1",
+          "display_name": "Kaleidoscope Tavern",
+          "source_parent": null,
+          "source_jar": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar",
+      "size_bytes": 736692,
+      "sha256": "9c7d498a306e093529646bb626dc008d72dbfc60790b654a183f11041d90aa7b",
+      "declared_mods": [
+        {
+          "modId": "kaleidoscopetfctavern",
+          "version": "1.0.0-neoforge+mc1.21.1",
+          "version_raw": "1.0.0-neoforge+mc1.21.1",
+          "display_name": "Kaleidoscope TFC Tavern",
+          "source_parent": null,
+          "source_jar": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+      "size_bytes": 1539578,
+      "sha256": "f1222ac3773b2814d40ee6e77129bb27a29d82ec76d7a878ba23d3f5f9f8a392",
+      "declared_mods": [
+        {
+          "modId": "kiwi",
+          "version": "15.8.7+neoforge",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Kiwi Library",
+          "source_parent": null,
+          "source_jar": "Kiwi-1.21.1-NeoForge-15.8.7.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "size_bytes": 618842,
+      "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+      "declared_mods": [
+        {
+          "modId": "konkrete",
+          "version": "1.9.9",
+          "version_raw": "1.9.9",
+          "display_name": "Konkrete",
+          "source_parent": null,
+          "source_jar": "konkrete_neoforge_1.9.9_MC_1.21.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "kotlinforforge-5.13.0-all.jar",
+      "size_bytes": 7364729,
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+      "declared_mods": [],
+      "embedded_jar_count": 11,
+      "local_patch": null
+    },
+    {
+      "file": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+      "size_bytes": 1015871,
+      "sha256": "05ebe849611daafe533fc57ed9b5156edfa9157ced04d38a7860b1e2075984b9",
+      "declared_mods": [
+        {
+          "modId": "krypton_fnp",
+          "version": "0.2.28.1-1.21.1",
+          "version_raw": "0.2.28.1-1.21.1",
+          "display_name": "Krypton FNP",
+          "source_parent": null,
+          "source_jar": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "ktfcc-1.4.1-1.21.1.jar",
+      "size_bytes": 690646,
+      "sha256": "53ac6ac01d98adac6d47106c8777ef439ab4369e09832ba03259dbc572e68762",
+      "declared_mods": [
+        {
+          "modId": "ktfcc",
+          "version": "1.4.1-1.21.1",
+          "version_raw": "1.4.1-1.21.1",
+          "display_name": "Kaleidoscope TFC Cookery",
+          "source_parent": null,
+          "source_jar": "ktfcc-1.4.1-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "kubejs-create-neoforge-2101.3.1-build.18.jar",
+      "size_bytes": 38630,
+      "sha256": "60fab77c339e5757a97a9a1e2d4019ed2a610bd46583d4353c9a13596e01e614",
+      "declared_mods": [
+        {
+          "modId": "kubejs_create",
+          "version": "2101.3.1-build.18",
+          "version_raw": "2101.3.1-build.18",
+          "display_name": "KubeJS Create",
+          "source_parent": null,
+          "source_jar": "kubejs-create-neoforge-2101.3.1-build.18.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "size_bytes": 2295092,
+      "sha256": "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2",
+      "declared_mods": [
+        {
+          "modId": "kubejs",
+          "version": "2101.7.2-build.381",
+          "version_raw": "2101.7.2-build.381",
+          "display_name": "KubeJS",
+          "source_parent": null,
+          "source_jar": "kubejs-neoforge-2101.7.2-build.381.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "kubejs_tfc-1.21.1-2.1.0.jar",
+      "size_bytes": 782222,
+      "sha256": "6836ebcf827d5fb193d3be0c9aad5ac0fe6297975025f5810c0c6472caec0f3c",
+      "declared_mods": [
+        {
+          "modId": "kubejs_tfc",
+          "version": "2.1.0",
+          "version_raw": "2.1.0",
+          "display_name": "KubeJS TFC",
+          "source_parent": null,
+          "source_jar": "kubejs_tfc-1.21.1-2.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "lambdynamiclights-4.8.12+1.21.1.jar",
+      "size_bytes": 2023379,
+      "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
+      "declared_mods": [
+        {
+          "modId": "lambdynlights",
+          "version": "4.8.12+1.21.1",
+          "version_raw": "4.8.12+1.21.1",
+          "display_name": "LambDynamicLights",
+          "source_parent": null,
+          "source_jar": "lambdynamiclights-4.8.12+1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+      "size_bytes": 8552421,
+      "sha256": "44443a6c711ecd0ee027f6ab500dd06823a66c9e297908b2fcd58617bbb2017f",
+      "declared_mods": [
+        {
+          "modId": "ldlib2",
+          "version": "2.2.52",
+          "version_raw": "2.2.52",
+          "display_name": "LowDragLib2",
+          "source_parent": null,
+          "source_jar": "ldlib2-neoforge-1.21.1-2.2.52-all.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "liubai-neoforge-1.21.1-1.0.3.jar",
+      "size_bytes": 215213,
+      "sha256": "f6347e387a1cb52227bde85bfc914213d0a0a0810d5941ea67a95e10e06541f3",
+      "declared_mods": [
+        {
+          "modId": "liubai",
+          "version": "1.0.3-1.21.1",
+          "version_raw": "1.0.3-1.21.1",
+          "display_name": "Liubai",
+          "source_parent": null,
+          "source_jar": "liubai-neoforge-1.21.1-1.0.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "lod-server-support-neoforge-0.14.0+1.21.1.jar",
+      "size_bytes": 17500054,
+      "sha256": "ffcea086f319cb8562c9af44ad69f2239d620d809ecfcb58b9b1eeb4dbe3a3d4",
+      "declared_mods": [
+        {
+          "modId": "lss",
+          "version": "0.14.0",
+          "version_raw": "0.14.0",
+          "display_name": "LOD Server Support",
+          "source_parent": null,
+          "source_jar": "lod-server-support-neoforge-0.14.0+1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "maptablesable-1.21.1.7.jar",
+      "size_bytes": 419325,
+      "sha256": "c2227789835210151fe80116daf1002471b9c8318c34b20c947a9fad60fa507f",
+      "declared_mods": [
+        {
+          "modId": "maptablesable",
+          "version": "1.21.1.7",
+          "version_raw": "1.21.1.7",
+          "display_name": "Map Table",
+          "source_parent": null,
+          "source_jar": "maptablesable-1.21.1.7.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "melody_neoforge_1.0.10_MC_1.21.jar",
+      "size_bytes": 36096,
+      "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+      "declared_mods": [
+        {
+          "modId": "melody",
+          "version": "1.0.10",
+          "version_raw": "1.0.10",
+          "display_name": "Melody",
+          "source_parent": null,
+          "source_jar": "melody_neoforge_1.0.10_MC_1.21.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "size_bytes": 347841,
+      "sha256": "f84cc83e968e7b7afd024eff0d2281249a81c0d7940554f3499188648f92d5b5",
+      "declared_mods": [],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+      "size_bytes": 25228113,
+      "sha256": "258623778012daad6fdd8793add3324b970df62a07c477697c43fe85deef1db6",
+      "declared_mods": [
+        {
+          "modId": "modernui",
+          "version": "3.13.0.1",
+          "version_raw": "3.13.0.1",
+          "display_name": "Modern UI",
+          "source_parent": null,
+          "source_jar": "ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "moonlight-1.21-2.29.4-neoforge.jar",
+      "size_bytes": 1499415,
+      "sha256": "2e84e0ff71501c72431e3c9f09bae41ace170196e27a9d87b61a13f0d95eae2b",
+      "declared_mods": [
+        {
+          "modId": "moonlight",
+          "version": "1.21-2.29.4",
+          "version_raw": "1.21-2.29.4",
+          "display_name": "Moonlight Lib",
+          "source_parent": null,
+          "source_jar": "moonlight-1.21-2.29.4-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "size_bytes": 73938,
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "declared_mods": [
+        {
+          "modId": "mousetweaks",
+          "version": "2.26.1",
+          "version_raw": "2.26.1",
+          "display_name": "Mouse Tweaks",
+          "source_parent": null,
+          "source_jar": "MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+      "size_bytes": 306668,
+      "sha256": "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6",
+      "declared_mods": [
+        {
+          "modId": "nochatreports",
+          "version": "1.21.1-v2.9.1",
+          "version_raw": "1.21.1-v2.9.1",
+          "display_name": "No Chat Reports",
+          "source_parent": null,
+          "source_jar": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "size_bytes": 4020395,
+      "sha256": "c088828b332da215f428c93f55c033bef8357647c6eccafe01fcf6ac4dd2e3f3",
+      "declared_mods": [
+        {
+          "modId": "oelib",
+          "version": "0.3.2",
+          "version_raw": "0.3.2",
+          "display_name": "OELib",
+          "source_parent": null,
+          "source_jar": "oelib-neoforge-1.21.1-0.3.2.jar"
+        }
+      ],
+      "embedded_jar_count": 10,
+      "local_patch": null
+    },
+    {
+      "file": "OneEnoughItem-neoforge-1.21.1-1.0.10.jar",
+      "size_bytes": 266129,
+      "sha256": "e0597fa6a84ac8aa906904c6d32adcc794e290dc129f829d718120d36becb9e0",
+      "declared_mods": [
+        {
+          "modId": "oneenoughitem",
+          "version": "1.0.10",
+          "version_raw": "1.0.10",
+          "display_name": "OneEnoughItem",
+          "source_parent": null,
+          "source_jar": "OneEnoughItem-neoforge-1.21.1-1.0.10.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Opticores-1.0.9 - Neoforge-1.21.1.jar",
+      "size_bytes": 92315,
+      "sha256": "b3146b9e4a18e291921adb79dabb16c0e4027ce6f03fa5f52276605a61c9caab",
+      "declared_mods": [
+        {
+          "modId": "opticores",
+          "version": "${file.jarVersion}",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "OptiCore",
+          "source_parent": null,
+          "source_jar": "Opticores-1.0.9 - Neoforge-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "size_bytes": 1223197,
+      "sha256": "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256",
+      "declared_mods": [
+        {
+          "modId": "owo",
+          "version": "0.12.15.6-beta.1+1.21",
+          "version_raw": "0.12.15.6-beta.1+1.21",
+          "display_name": "oωo",
+          "source_parent": null,
+          "source_jar": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+      "size_bytes": 46623,
+      "sha256": "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f",
+      "declared_mods": [
+        {
+          "modId": "packetfixer",
+          "version": "3.3.1",
+          "version_raw": "3.3.1",
+          "display_name": "PacketFixer",
+          "source_parent": null,
+          "source_jar": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "size_bytes": 646777,
+      "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+      "declared_mods": [
+        {
+          "modId": "patchouli",
+          "version": "1.21.1-93-NEOFORGE",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Patchouli",
+          "source_parent": null,
+          "source_jar": "Patchouli-1.21.1-93-NEOFORGE.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "size_bytes": 5307904,
+      "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa",
+      "declared_mods": [
+        {
+          "modId": "playerrevive",
+          "version": "2.1.3",
+          "version_raw": "2.1.3",
+          "display_name": "PlayerRevive",
+          "source_parent": null,
+          "source_jar": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "polymorph-neoforge-1.2.0+1.21.1.jar",
+      "size_bytes": 172671,
+      "sha256": "4a09b7a3c8ea4f5b79acadb405a18140fe20d882e6930403c46cc7ad49c5ec06",
+      "declared_mods": [
+        {
+          "modId": "polymorph",
+          "version": "1.2.0+1.21.1",
+          "version_raw": "1.2.0+1.21.1",
+          "display_name": "Polymorph",
+          "source_parent": null,
+          "source_jar": "polymorph-neoforge-1.2.0+1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "ponderforkc-1.0.0.jar",
+      "size_bytes": 51739,
+      "sha256": "22d983182d2ad51729296bcd2a32c6e41fbf42278e70932d3eaec64e131438d2",
+      "declared_mods": [
+        {
+          "modId": "ponderforkc",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Ponder for KaleidoscopeCookery",
+          "source_parent": null,
+          "source_jar": "ponderforkc-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar",
+      "size_bytes": 133486,
+      "sha256": "39bd87ba2731d2f2416f464120f9019e733558156dbcf85552ef3d5e0703b11b",
+      "declared_mods": [
+        {
+          "modId": "portable_engine_liquid_fuel",
+          "version": "2.0.0",
+          "version_raw": "2.0.0",
+          "display_name": "Create Aeronautics: Portable Engine Liquid Fuel",
+          "source_parent": null,
+          "source_jar": "portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "precisionprospecting-1.21.1-2.1.jar",
+      "size_bytes": 381915,
+      "sha256": "049709b348002844a7e1cbf0d6a364a32b57bf9f7fbb795143e1309e7f7ea4cf",
+      "declared_mods": [
+        {
+          "modId": "precisionprospecting",
+          "version": "2.1",
+          "version_raw": "2.1",
+          "display_name": "Precision Prospecting",
+          "source_parent": null,
+          "source_jar": "precisionprospecting-1.21.1-2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "prickle-neoforge-1.21.1-21.1.11.jar",
+      "size_bytes": 84812,
+      "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167",
+      "declared_mods": [
+        {
+          "modId": "prickle",
+          "version": "21.1.11",
+          "version_raw": "21.1.11",
+          "display_name": "PrickleMC",
+          "source_parent": null,
+          "source_jar": "prickle-neoforge-1.21.1-21.1.11.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "PuzzlesLib-v21.1.39-1.21.1-NeoForge.jar",
+      "size_bytes": 1080389,
+      "sha256": "305c828c171a5b52867b56686665b525bcf286018496ece81f376806794ba914",
+      "declared_mods": [
+        {
+          "modId": "puzzleslib",
+          "version": "21.1.39",
+          "version_raw": "21.1.39",
+          "display_name": "Puzzles Lib",
+          "source_parent": null,
+          "source_jar": "PuzzlesLib-v21.1.39-1.21.1-NeoForge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "quest_enhance-1.21.1-neoforge-3.21.jar",
+      "size_bytes": 404520,
+      "sha256": "e05ef569c68128803593a97791d1caebb137c9d67a36e46abc6b83c018452eeb",
+      "declared_mods": [
+        {
+          "modId": "quest_enhance",
+          "version": "1.21.1-neoforge-3.21",
+          "version_raw": "1.21.1-neoforge-3.21",
+          "display_name": "Quest Enhance",
+          "source_parent": null,
+          "source_jar": "quest_enhance-1.21.1-neoforge-3.21.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "randomoptimization-1.7.4-all.jar",
+      "size_bytes": 151531,
+      "sha256": "65bf07eb173d62e0722130fa877187e5144bf52159335cc846dd77d7bbd3f19f",
+      "declared_mods": [
+        {
+          "modId": "randomoptimization",
+          "version": "1.7.4",
+          "version_raw": "1.7.4",
+          "display_name": "Random Optimization",
+          "source_parent": null,
+          "source_jar": "randomoptimization-1.7.4-all.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar",
+      "size_bytes": 266884,
+      "sha256": "786acfa0f65c63ad7383c8ee09b652e8a81c6713966d1b544edbd921d9688b1b",
+      "declared_mods": [
+        {
+          "modId": "reeses_sodium_options",
+          "version": "2.2.9+mc1.21.1",
+          "version_raw": "2.2.9+mc1.21.1",
+          "display_name": "Reese's Sodium Options",
+          "source_parent": null,
+          "source_jar": "reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "rhino-2101.2.8-build.91.jar",
+      "size_bytes": 980936,
+      "sha256": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
+      "declared_mods": [
+        {
+          "modId": "rhino",
+          "version": "2101.2.8-build.91",
+          "version_raw": "2101.2.8-build.91",
+          "display_name": "Rhino",
+          "source_parent": null,
+          "source_jar": "rhino-2101.2.8-build.91.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "rnr-1.0.4-1.21.1.jar",
+      "size_bytes": 3409313,
+      "sha256": "13f2c454e64181f3b053439dcf1a286ab728545360d4ff4d2cda72ab44011b06",
+      "declared_mods": [
+        {
+          "modId": "rnr",
+          "version": "1.0.4-1.21.1",
+          "version_raw": "1.0.4-1.21.1",
+          "display_name": "Roads and Roofs",
+          "source_parent": null,
+          "source_jar": "rnr-1.0.4-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "roxy-1.21.1-NeoForge-0.4.2.1.jar",
+      "size_bytes": 2778857,
+      "sha256": "ae556af241a5f330aa3a486890474028571bebf6017b8fc85f6b50baf3ca3e5b",
+      "declared_mods": [
+        {
+          "modId": "roxy",
+          "version": "0.4.2.1",
+          "version_raw": "0.4.2.1",
+          "display_name": "Roxy",
+          "source_parent": null,
+          "source_jar": "roxy-1.21.1-NeoForge-0.4.2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sable-dynamic-lights-1.21.1-2.0.1.jar",
+      "size_bytes": 103621,
+      "sha256": "65893d1623b36670de0438752a7c1e7c023ce1226ead08beea8ee4d4e8938f7b",
+      "declared_mods": [
+        {
+          "modId": "sabledynlights",
+          "version": "2.0.1",
+          "version_raw": "2.0.1",
+          "display_name": "Sable Dynamic Lights",
+          "source_parent": null,
+          "source_jar": "sable-dynamic-lights-1.21.1-2.0.1.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "sable-neoforge-1.21.1-2.0.7.jar",
+      "size_bytes": 13035732,
+      "sha256": "ab8727c58c190263d93c7b2b1f0e2fb0a541a1905ad3b3e999a5c254ee2b7716",
+      "declared_mods": [
+        {
+          "modId": "sable",
+          "version": "2.0.7",
+          "version_raw": "2.0.7",
+          "display_name": "Sable",
+          "source_parent": null,
+          "source_jar": "sable-neoforge-1.21.1-2.0.7.jar"
+        }
+      ],
+      "embedded_jar_count": 3,
+      "local_patch": null
+    },
+    {
+      "file": "sable-photomancy-1.0.1.jar",
+      "size_bytes": 1607474,
+      "sha256": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920",
+      "declared_mods": [
+        {
+          "modId": "sable_schematic_api",
+          "version": "1.0.1",
+          "version_raw": "1.0.1",
+          "display_name": "Sable Photomancy",
+          "source_parent": null,
+          "source_jar": "sable-photomancy-1.0.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Sable_Cleanup_0.4.0.jar",
+      "size_bytes": 1085529,
+      "sha256": "3fda7e5bc60fd6123025aebbad342a82a57789373073f5c848d7649ba4a56964",
+      "declared_mods": [
+        {
+          "modId": "sablecleanup",
+          "version": "0.4.0",
+          "version_raw": "0.4.0",
+          "display_name": "Sable Cleanup",
+          "source_parent": null,
+          "source_jar": "Sable_Cleanup_0.4.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sable_fix_mod-1.1.0.jar",
+      "size_bytes": 1016040,
+      "sha256": "3faa954be48d5057383342ea8988bdc1a0ce257187f2dae91d9d22d55ea2a31c",
+      "declared_mods": [
+        {
+          "modId": "sable_fix_mod",
+          "version": "1.1.0",
+          "version_raw": "1.1.0",
+          "display_name": "Sable Fix Mod",
+          "source_parent": null,
+          "source_jar": "sable_fix_mod-1.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sable_optimized_entities-0.1.1.jar",
+      "size_bytes": 30349,
+      "sha256": "81a8d256dd751177ac920155d69cb441c70c85edcb8bfc7980f6a0fbf7538c91",
+      "declared_mods": [
+        {
+          "modId": "sable_optimized_entities",
+          "version": "0.1.1",
+          "version_raw": "0.1.1",
+          "display_name": "Sable: Optimized Entities",
+          "source_parent": null,
+          "source_jar": "sable_optimized_entities-0.1.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sablecollisiondamage-1.0.8.jar",
+      "size_bytes": 42942,
+      "sha256": "a053bc5aba63563918608dd9a53077d7dc832ce32066322fc0f0235c0deda62a",
+      "declared_mods": [
+        {
+          "modId": "sablecollisiondamage",
+          "version": "1.0.8",
+          "version_raw": "1.0.8",
+          "display_name": "Sable-Collision damage",
+          "source_parent": null,
+          "source_jar": "sablecollisiondamage-1.0.8.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sableexplosionfix-1.0.0.jar",
+      "size_bytes": 4795,
+      "sha256": "456c257f1e4f176cce07b9bbd0e48c31338414a5ed0d277dc8ac57105c4c63cb",
+      "declared_mods": [
+        {
+          "modId": "sableexplosionfix",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Sable Explosion Fix",
+          "source_parent": null,
+          "source_jar": "sableexplosionfix-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sablefinder-1.3.11.jar",
+      "size_bytes": 1308726,
+      "sha256": "481a621e1e386211d6fb3f9be9421889dfb513712ac6422d5bf9e8140f6ccc99",
+      "declared_mods": [
+        {
+          "modId": "sablefinder",
+          "version": "1.3.11",
+          "version_raw": "1.3.11",
+          "display_name": "sableFinder",
+          "source_parent": null,
+          "source_jar": "sablefinder-1.3.11.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "sablefloaters-1.0.0.jar",
+      "size_bytes": 32777,
+      "sha256": "7086df8b3bca25c38d3db493ea9f999ee623e84b0056d3163cd8784bd701e643",
+      "declared_mods": [
+        {
+          "modId": "sablefloaters",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "Sable: Floaters",
+          "source_parent": null,
+          "source_jar": "sablefloaters-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sablejade-1.3.0.jar",
+      "size_bytes": 301532,
+      "sha256": "f26e974115226d83ec363e3d327e739c87ded760d781ca0538181094eb4bb9a2",
+      "declared_mods": [
+        {
+          "modId": "sablejade",
+          "version": "1.3.0",
+          "version_raw": "1.3.0",
+          "display_name": "Jade Sable Compat",
+          "source_parent": null,
+          "source_jar": "sablejade-1.3.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sablemassview-1.0.0.jar",
+      "size_bytes": 5729,
+      "sha256": "8e5632e0ae6ce790b585dac2fd315c3ce58ae31441818f3adae3aa059b25d3af",
+      "declared_mods": [
+        {
+          "modId": "sablemassview",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "SableMassView",
+          "source_parent": null,
+          "source_jar": "sablemassview-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "schematician-0.10.0.jar",
+      "size_bytes": 88238,
+      "sha256": "9034f669c43458ee420ba1e45018f8b7efb1409c2bf2666f58277683951bd74c",
+      "declared_mods": [
+        {
+          "modId": "schematician",
+          "version": "0.10.0",
+          "version_raw": "0.10.0",
+          "display_name": "Schematician",
+          "source_parent": null,
+          "source_jar": "schematician-0.10.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "size_bytes": 77326,
+      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "declared_mods": [
+        {
+          "modId": "searchables",
+          "version": "1.0.2",
+          "version_raw": "1.0.2",
+          "display_name": "Searchables",
+          "source_parent": null,
+          "source_jar": "Searchables-neoforge-1.21.1-1.0.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "seasonhud-neoforge-1.21.1-2.0.9.jar",
+      "size_bytes": 223159,
+      "sha256": "e691c22dbbc3729a6ce1f9a7198ad2f71664541605ca729af76b36233dcfe1e2",
+      "declared_mods": [
+        {
+          "modId": "seasonhud",
+          "version": "2.0.9",
+          "version_raw": "2.0.9",
+          "display_name": "SeasonHud",
+          "source_parent": null,
+          "source_jar": "seasonhud-neoforge-1.21.1-2.0.9.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "simulatedhoses-0.1.8c-beta.jar",
+      "size_bytes": 3139204,
+      "sha256": "e8b6b034cf0404d737b1662588713a6b6377d669ce5b517509425307afaa643b",
+      "declared_mods": [
+        {
+          "modId": "simulatedhoses",
+          "version": "0.1.8c-beta",
+          "version_raw": "0.1.8c-beta",
+          "display_name": "Simulated Hoses",
+          "source_parent": null,
+          "source_jar": "simulatedhoses-0.1.8c-beta.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "simurail-0.1.11-mc1.21.1.jar",
+      "size_bytes": 1502239,
+      "sha256": "57508304abee6730fa75df83c4209732ec0894747364870eac5572a800f046b1",
+      "declared_mods": [
+        {
+          "modId": "simurail",
+          "version": "0.1.11+mc1.21.1",
+          "version_raw": "0.1.11+mc1.21.1",
+          "display_name": "Create Simurail",
+          "source_parent": null,
+          "source_jar": "simurail-0.1.11-mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "skinlayers3d-neoforge-1.10.1-mc1.21.1.jar",
+      "size_bytes": 1966859,
+      "sha256": "b3e10dd28ba72f2bee961e6e783749f15eca84aee804aad74a4d6c97ddde8a79",
+      "declared_mods": [
+        {
+          "modId": "skinlayers3d",
+          "version": "1.10.1",
+          "version_raw": "1.10.1",
+          "display_name": "3d-Skin-Layers",
+          "source_parent": null,
+          "source_jar": "skinlayers3d-neoforge-1.10.1-mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sodium-extra-neoforge-0.9.7-mc1.21.1.jar",
+      "size_bytes": 483383,
+      "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8",
+      "declared_mods": [
+        {
+          "modId": "sodium_extra",
+          "version": "0.9.7+mc1.21.1",
+          "version_raw": "0.9.7+mc1.21.1",
+          "display_name": "Sodium Extra",
+          "source_parent": null,
+          "source_jar": "sodium-extra-neoforge-0.9.7-mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+      "size_bytes": 1298426,
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+      "declared_mods": [
+        {
+          "modId": "sodium",
+          "version": "0.8.15+mc1.21.1",
+          "version_raw": "0.8.15+mc1.21.1",
+          "display_name": "Sodium",
+          "source_parent": null,
+          "source_jar": "sodium-neoforge-0.8.15-mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 5,
+      "local_patch": null
+    },
+    {
+      "file": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "size_bytes": 1377347,
+      "sha256": "033903c00ce6bd61ae242c02c74717fdf086d99e67ff5805c2fcf9b27e8b249d",
+      "declared_mods": [
+        {
+          "modId": "sophisticatedbackpacks",
+          "version": "3.26.27",
+          "version_raw": "3.26.27",
+          "display_name": "Sophisticated Backpacks",
+          "source_parent": null,
+          "source_jar": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sophisticatedcore-1.21.1-1.5.52.2544.jar",
+      "size_bytes": 1888177,
+      "sha256": "5a251b91ca266f5876035ad02deef0b12a757d7c758a82b775f07f20b90fe31e",
+      "declared_mods": [
+        {
+          "modId": "sophisticatedcore",
+          "version": "1.5.52",
+          "version_raw": "1.5.52",
+          "display_name": "Sophisticated Core",
+          "source_parent": null,
+          "source_jar": "sophisticatedcore-1.21.1-1.5.52.2544.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "sound-physics-remastered-neoforge-1.21.1-1.5.1.jar",
+      "size_bytes": 202454,
+      "sha256": "65372ad64422a20f03ad6e39aabaa827c191abbe9be5c35631acc3a8105fe177",
+      "declared_mods": [
+        {
+          "modId": "sound_physics_remastered",
+          "version": "1.21.1-1.5.1",
+          "version_raw": "1.21.1-1.5.1",
+          "display_name": "Sound Physics Remastered",
+          "source_parent": null,
+          "source_jar": "sound-physics-remastered-neoforge-1.21.1-1.5.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "spark-1.10.124-neoforge.jar",
+      "size_bytes": 3642581,
+      "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+      "declared_mods": [
+        {
+          "modId": "spark",
+          "version": "1.10.124",
+          "version_raw": "1.10.124",
+          "display_name": "spark",
+          "source_parent": null,
+          "source_jar": "spark-1.10.124-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "synaxis-1.7.0.jar",
+      "size_bytes": 5264099,
+      "sha256": "9c33546f6e05d47a3e0a1833c9c01c4214f78a59e4791816cbebe31c54b4b3a0",
+      "declared_mods": [
+        {
+          "modId": "synaxis",
+          "version": "1.7.0",
+          "version_raw": "1.7.0",
+          "display_name": "Synaxis",
+          "source_parent": null,
+          "source_jar": "synaxis-1.7.0.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "size_bytes": 120364,
+      "sha256": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+      "declared_mods": [
+        {
+          "modId": "terrablender",
+          "version": "4.1.0.8",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "TerraBlender",
+          "source_parent": null,
+          "source_jar": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+      "size_bytes": 65486079,
+      "sha256": "6ba2f29803a27cb8c10811f4cb6870ad8af7261898b0601dbdf1ba2d63b7ac44",
+      "declared_mods": [
+        {
+          "modId": "tfc",
+          "version": "4.2.16",
+          "version_raw": "4.2.16",
+          "display_name": "TerraFirmaCraft",
+          "source_parent": null,
+          "source_jar": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFC Canes-1.21.1-3.0.0.jar",
+      "size_bytes": 24695,
+      "sha256": "b78709594cc91aa7512a899249ee0389852b88783716ce5005c3c6d192ea3464",
+      "declared_mods": [
+        {
+          "modId": "tfccanes",
+          "version": "3.0.0",
+          "version_raw": "3.0.0",
+          "display_name": "TFC Canes",
+          "source_parent": null,
+          "source_jar": "TFC Canes-1.21.1-3.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc-ability-fix-1.0.0.jar",
+      "size_bytes": 3206,
+      "sha256": "a02f1257103402c9624953be9060f66cbd1b156a05da22cbfee8605a1e524979",
+      "declared_mods": [
+        {
+          "modId": "tfc_ability_fix",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "TFCR TFC Tool Ability Fix",
+          "source_parent": null,
+          "source_jar": "tfc-ability-fix-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc-field-butchery-1.21.1-0.1.0-beta-gpl.jar",
+      "size_bytes": 1095540,
+      "sha256": "c09a97579d6d5687db8056929a00d9009aa8476f70ae7dbcd90697cb162ef598",
+      "declared_mods": [
+        {
+          "modId": "tfcbutchery",
+          "version": "0.1.0-beta",
+          "version_raw": "0.1.0-beta",
+          "display_name": "TFC: Field Butchery",
+          "source_parent": null,
+          "source_jar": "tfc-field-butchery-1.21.1-0.1.0-beta-gpl.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFC-IE-Crossover-NeoForge-1.21.1-2.2.0.jar",
+      "size_bytes": 1248022,
+      "sha256": "705018e5649e04008633c2dd299cefa92ebe3857274a6fe11b4b4caa10a09f58",
+      "declared_mods": [
+        {
+          "modId": "tfc_ie_addon",
+          "version": "2.2.0",
+          "version_raw": "2.2.0",
+          "display_name": "TFC + IE Crossover",
+          "source_parent": null,
+          "source_jar": "TFC-IE-Crossover-NeoForge-1.21.1-2.2.0.jar"
+        }
+      ],
+      "embedded_jar_count": 1,
+      "local_patch": null
+    },
+    {
+      "file": "TFC-Real-World-NeoForge-1.21.1-4.2.3.jar",
+      "size_bytes": 3022444,
+      "sha256": "70517d1241e10d07f0a63b91b208ea2daa7d9919ea1d109b88349c440ce7ea7b",
+      "declared_mods": [
+        {
+          "modId": "tfc_real_world",
+          "version": "4.2.3",
+          "version_raw": "4.2.3",
+          "display_name": "TFC: Real World",
+          "source_parent": null,
+          "source_jar": "TFC-Real-World-NeoForge-1.21.1-4.2.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc-sable-rivers-0.1.1.jar",
+      "size_bytes": 9609,
+      "sha256": "49c3a914f438d1402c3d9e17caadb497e782f9ffa125335870d34910b8e92920",
+      "declared_mods": [
+        {
+          "modId": "tfc_sable_rivers",
+          "version": "0.1.1",
+          "version_raw": "0.1.1",
+          "display_name": "TFC Sable Rivers",
+          "source_parent": null,
+          "source_jar": "tfc-sable-rivers-0.1.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc-scales-0.1.0.jar",
+      "size_bytes": 36020,
+      "sha256": "71b328ce02e61de8954ebe777931694bfba03e5069f0f9d4eb1e1fbbb1c59d77",
+      "declared_mods": [
+        {
+          "modId": "tfc_scales",
+          "version": "0.1.0",
+          "version_raw": "0.1.0",
+          "display_name": "TFC Scales",
+          "source_parent": null,
+          "source_jar": "tfc-scales-0.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc-tool-stats-tooltip-0.2.1.jar",
+      "size_bytes": 10024,
+      "sha256": "54281cd8d5db79bdc53823d52debd830137fcdab6c1f632ceefdf6253a724ba5",
+      "declared_mods": [
+        {
+          "modId": "tfc_tool_stats_tooltip",
+          "version": "0.2.1",
+          "version_raw": "0.2.1",
+          "display_name": "TFC Tool Stats Tooltip",
+          "source_parent": null,
+          "source_jar": "tfc-tool-stats-tooltip-0.2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_aeronautics-0.2.0.jar",
+      "size_bytes": 161287,
+      "sha256": "dd1d8349152333f0d6cdcad92d990d158dc51b7c6b4ab80dc9bb7ae508497b96",
+      "declared_mods": [
+        {
+          "modId": "tfc_aeronautics",
+          "version": "0.2.0",
+          "version_raw": "0.2.0",
+          "display_name": "TFC Aeronautics",
+          "source_parent": null,
+          "source_jar": "tfc_aeronautics-0.2.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_alloy_ext-neoforge-0.1.0-beta.jar",
+      "size_bytes": 182743,
+      "sha256": "f3350fe95d48abe5376ff2e6130cadc272ce38d929584be9d1a3fccac7944d4d",
+      "declared_mods": [
+        {
+          "modId": "tfc_alloy_ext",
+          "version": "0.0.1",
+          "version_raw": "0.0.1",
+          "display_name": "TFC Alloy Extension",
+          "source_parent": null,
+          "source_jar": "tfc_alloy_ext-neoforge-0.1.0-beta.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_cloche-1.1.31.jar",
+      "size_bytes": 114290,
+      "sha256": "787c4c6714cf6420ed553694745067e30029102a5609da9c17ba37761fb76577",
+      "declared_mods": [
+        {
+          "modId": "tfc_cloche_compat",
+          "version": "1.1.1",
+          "version_raw": "1.1.1",
+          "display_name": "TFC Cloche Compat",
+          "source_parent": null,
+          "source_jar": "tfc_cloche-1.1.31.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_coldsweat-2.1.3.jar",
+      "size_bytes": 93825,
+      "sha256": "012606edf8ac1788fdc71045d67c7df670dcee3d0609df87cf49ebe4868a5412",
+      "declared_mods": [
+        {
+          "modId": "tfc_coldsweat",
+          "version": "2.1.3",
+          "version_raw": "2.1.3",
+          "display_name": "TFC Cold Sweat",
+          "source_parent": null,
+          "source_jar": "tfc_coldsweat-2.1.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_eratosthenes-NeoForge-1.21.1-4.0.1.jar",
+      "size_bytes": 35432,
+      "sha256": "a896e15fc908b2ace9ac14a167ecf89f7a8f1ddbae68a598a1e282178fd79a76",
+      "declared_mods": [
+        {
+          "modId": "tfc_eratosthenes",
+          "version": "4.0.1",
+          "version_raw": "4.0.1",
+          "display_name": "TFC Eratosthenes",
+          "source_parent": null,
+          "source_jar": "tfc_eratosthenes-NeoForge-1.21.1-4.0.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_glass_workshop-0.0.3-1.21.1-neoforge.jar",
+      "size_bytes": 206093,
+      "sha256": "557b8953c759db548db09ae945accfe950cbe5353f6959890c52807a3562cf47",
+      "declared_mods": [
+        {
+          "modId": "tfc_glass_workshop",
+          "version": "0.0.3",
+          "version_raw": "0.0.3",
+          "display_name": "TerraFirmaCraft: Glass Workshop",
+          "source_parent": null,
+          "source_jar": "tfc_glass_workshop-0.0.3-1.21.1-neoforge.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_sample_tracker-1.0.0.jar",
+      "size_bytes": 16126,
+      "sha256": "a71a080992913b7a3036f16668c64ef2dd8f1e6a3427b8899b0afb92e720d18f",
+      "declared_mods": [
+        {
+          "modId": "tfc_sample_tracker",
+          "version": "1.0.0",
+          "version_raw": "1.0.0",
+          "display_name": "TFC Sample Waypoints",
+          "source_parent": null,
+          "source_jar": "tfc_sample_tracker-1.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfc_support_indicator-1.0.7+mc1.21.1.jar",
+      "size_bytes": 7699,
+      "sha256": "0451b79463b047310416c2294304c4575a36eedc59c4f0f485c33b61347ec91c",
+      "declared_mods": [
+        {
+          "modId": "tfc_support_indicator",
+          "version": "1.0.7+mc1.21.1",
+          "version_raw": "1.0.7+mc1.21.1",
+          "display_name": "TFC Support Indicator",
+          "source_parent": null,
+          "source_jar": "tfc_support_indicator-1.0.7+mc1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar",
+      "size_bytes": 42890,
+      "sha256": "08a7eb5b25735c1b5cd6a249e70b79c03ad44697616c76ae138d44392d795f2f",
+      "declared_mods": [
+        {
+          "modId": "tfcagedalcohol",
+          "version": "3.1",
+          "version_raw": "3.1",
+          "display_name": "TFC Aged Alcohol",
+          "source_parent": null,
+          "source_jar": "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFCAstikorCarts-1.21.x-1.2.4.jar",
+      "size_bytes": 717655,
+      "sha256": "692ead4bc518a142c288c9709ce4cdb49a42c0bc62ffdd65a9ea8a343e97bcfc",
+      "declared_mods": [
+        {
+          "modId": "tfcastikorcarts",
+          "version": "1.2.4",
+          "version_raw": "1.2.4",
+          "display_name": "TFC Astikor Carts",
+          "source_parent": null,
+          "source_jar": "TFCAstikorCarts-1.21.x-1.2.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFCBetterBlastFurnace-TFCR-1.21.1-2.0.0.jar",
+      "size_bytes": 23383,
+      "sha256": "c0141381622b1c19c333aaf0e5b42baf7b6b97bf96b30a4764cd2c7bb2f7f507",
+      "declared_mods": [
+        {
+          "modId": "tfcbetterbf",
+          "version": "2.0.0",
+          "version_raw": "2.0.0",
+          "display_name": "TFC Better Blast Furnace",
+          "source_parent": null,
+          "source_jar": "TFCBetterBlastFurnace-TFCR-1.21.1-2.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcblacksmithsblueprint-0.1.0.jar",
+      "size_bytes": 205518,
+      "sha256": "98224f1509632ecf1355a4aa6baeb4bdac65967849ef311190b693fa8e531797",
+      "declared_mods": [
+        {
+          "modId": "tfcblacksmithsblueprint",
+          "version": "0.1.0",
+          "version_raw": "0.1.0",
+          "display_name": "TFC Blacksmith's Blueprint",
+          "source_parent": null,
+          "source_jar": "tfcblacksmithsblueprint-0.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcforgememory-1.1.1.jar",
+      "size_bytes": 34510,
+      "sha256": "2a08e1050634e77831cac0a7295aa2814c94e0da9a45eef111850a14db1a2170",
+      "declared_mods": [
+        {
+          "modId": "tfcforgememory",
+          "version": "1.1.1",
+          "version_raw": "1.1.1",
+          "display_name": "TFC Forge Memory",
+          "source_parent": null,
+          "source_jar": "tfcforgememory-1.1.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcgenviewer-1.21.1-2.1.2.jar",
+      "size_bytes": 476499,
+      "sha256": "70f75139fe4f447afe041fe3eb30bb6530835d6754c280c2ad276eff7e306de3",
+      "declared_mods": [
+        {
+          "modId": "tfcgenviewer",
+          "version": "2.1.2",
+          "version_raw": "2.1.2",
+          "display_name": "TFCGenViewer",
+          "source_parent": null,
+          "source_jar": "tfcgenviewer-1.21.1-2.1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFCMusicMaker-1.1.0.jar",
+      "size_bytes": 37296,
+      "sha256": "185b9eb491853b2a812edd5afc43445cf89f5df576103ac85b1b6fb4f83d9c0b",
+      "declared_mods": [
+        {
+          "modId": "tfcmusicmaker",
+          "version": "1.1.0",
+          "version_raw": "1.1.0",
+          "display_name": "TFC Music Maker",
+          "source_parent": null,
+          "source_jar": "TFCMusicMaker-1.1.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcorewashing-1.21.1-neoforge-1.1.7.jar",
+      "size_bytes": 818177,
+      "sha256": "9b0597f1c3a7a48f48704ed81eb1a783ee994de0d204f46bb80a342ef7fda806",
+      "declared_mods": [
+        {
+          "modId": "tfcorewashing",
+          "version": "1.1.7",
+          "version_raw": "1.1.7",
+          "display_name": "TFC Ore Washing",
+          "source_parent": null,
+          "source_jar": "tfcorewashing-1.21.1-neoforge-1.1.7.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcr-fixes-1.7.7.jar",
+      "size_bytes": 36391,
+      "sha256": "2c1b940811dc689e3d38c5a8b6cf7fd44dadcc302784f831a2a2c3d731fa13cd",
+      "declared_mods": [
+        {
+          "modId": "tfcr_fixes",
+          "version": "1.7.7",
+          "version_raw": "1.7.7",
+          "display_name": "TFCR Fixes",
+          "source_parent": null,
+          "source_jar": "tfcr-fixes-1.7.7.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFCRegistryAPI-1.21.x-1.2.jar",
+      "size_bytes": 91559,
+      "sha256": "c546be1e27e78786a1c0b8749a41765824aab8fdd79ed31fcf01690e6335ada8",
+      "declared_mods": [
+        {
+          "modId": "tfcregistryapi",
+          "version": "1.2",
+          "version_raw": "1.2",
+          "display_name": "TFC Registry API",
+          "source_parent": null,
+          "source_jar": "TFCRegistryAPI-1.21.x-1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcsbu-0.4.1-1.21.1.jar",
+      "size_bytes": 412775,
+      "sha256": "7ffff821325feb9e296794314830ede840f09d42d23a06bf910d39c3ea301b05",
+      "declared_mods": [
+        {
+          "modId": "tfcsbu",
+          "version": "0.4.1-1.21.1",
+          "version_raw": "0.4.1-1.21.1",
+          "display_name": "TFC Sophisticated Backpacks Upgrade",
+          "source_parent": null,
+          "source_jar": "tfcsbu-0.4.1-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcscraping-2.0.0.jar",
+      "size_bytes": 178006,
+      "sha256": "446649d6b31eb4f36474d719a7bb1f6c2788b22f47be7f4c9d6d67ad42fb6ba0",
+      "declared_mods": [
+        {
+          "modId": "tfcscraping",
+          "version": "2.0.0",
+          "version_raw": "2.0.0",
+          "display_name": "TFC Scraping Knives",
+          "source_parent": null,
+          "source_jar": "tfcscraping-2.0.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfcsuperhammer-1.0.5-1.21.1.jar",
+      "size_bytes": 377429,
+      "sha256": "fc867cc004a8caefee4b7f115809e808aa039539dd7c88e2ccedaa40336f0ac7",
+      "declared_mods": [
+        {
+          "modId": "tfcsuperhammer",
+          "version": "1.0.5-1.21.1",
+          "version_raw": "1.0.5-1.21.1",
+          "display_name": "TFC Super Hammer",
+          "source_parent": null,
+          "source_jar": "tfcsuperhammer-1.0.5-1.21.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tfctrough-1.5.jar",
+      "size_bytes": 230604,
+      "sha256": "73f15a023ea307b2689f8c444f0e2d2809c470616823d345c65f40ce896a3ef7",
+      "declared_mods": [
+        {
+          "modId": "tfctrough",
+          "version": "1.5",
+          "version_raw": "1.5",
+          "display_name": "TFCtrough",
+          "source_parent": null,
+          "source_jar": "tfctrough-1.5.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TFCVesselTooltip-NeoForge-1.21.1-2.0.jar",
+      "size_bytes": 5983,
+      "sha256": "3bd42f8b8c38c9161d5500483eefbcd36c93e7c5ff1c974bd6e74b01740c2013",
+      "declared_mods": [
+        {
+          "modId": "tfcvesseltooltip",
+          "version": "2.0",
+          "version_raw": "2.0",
+          "display_name": "TFC Vessel Tooltip",
+          "source_parent": null,
+          "source_jar": "TFCVesselTooltip-NeoForge-1.21.1-2.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tipsmod-neoforge-1.21.1-21.1.3.jar",
+      "size_bytes": 121037,
+      "sha256": "242d7ed8d7b78e12be37c09d38ed0dc25e55d3af9d5f4395400b7c57cb30381b",
+      "declared_mods": [
+        {
+          "modId": "tipsmod",
+          "version": "21.1.3",
+          "version_raw": "21.1.3",
+          "display_name": "Tips",
+          "source_parent": null,
+          "source_jar": "tipsmod-neoforge-1.21.1-21.1.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "titamlib-neoforge-1.21.1-1.0.4.jar",
+      "size_bytes": 51566,
+      "sha256": "06946193f3f17707eb74608d429e0bc82139306f9d2412db6063295ef1938178",
+      "declared_mods": [
+        {
+          "modId": "titamlib",
+          "version": "1.0.4",
+          "version_raw": "1.0.4",
+          "display_name": "Titam Lib",
+          "source_parent": null,
+          "source_jar": "titamlib-neoforge-1.21.1-1.0.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "titanium-1.21-4.0.57.jar",
+      "size_bytes": 613262,
+      "sha256": "8a0ef19c0e1aac80dc7628f60e8fa699fd859ef04e7e9e7890d66bb078a50a6c",
+      "declared_mods": [
+        {
+          "modId": "titanium",
+          "version": "4.0.57",
+          "version_raw": "${file.jarVersion}",
+          "display_name": "Titanium",
+          "source_parent": null,
+          "source_jar": "titanium-1.21-4.0.57.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "towed-1.2.0.jar",
+      "size_bytes": 89134,
+      "sha256": "c50a63fb2dabc95a0ceb5892d04c5b4451290a3273950bccca74384e7f8d8406",
+      "declared_mods": [
+        {
+          "modId": "towed",
+          "version": "1.2.0",
+          "version_raw": "1.2.0",
+          "display_name": "Create: Towed",
+          "source_parent": null,
+          "source_jar": "towed-1.2.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "tracks_plus-1.0.6b2.jar",
+      "size_bytes": 612293,
+      "sha256": "eb85699ccf098f1c814d601e747c898543bceb5608381d1f8e266bdfcd3c382b",
+      "declared_mods": [
+        {
+          "modId": "tracks",
+          "version": "1.0.6b2",
+          "version_raw": "1.0.6b2",
+          "display_name": "Create Tracks+",
+          "source_parent": null,
+          "source_jar": "tracks_plus-1.0.6b2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+      "size_bytes": 235345,
+      "sha256": "f7d6811b58a432e4d7f0e80bfcc48210f7a8da251d1c3e528a73c26d0f2a56ed",
+      "declared_mods": [
+        {
+          "modId": "travelerstitles",
+          "version": "1.21.1-NeoForge-5.1.3",
+          "version_raw": "1.21.1-NeoForge-5.1.3",
+          "display_name": "Traveler's Titles",
+          "source_parent": null,
+          "source_jar": "TravelersTitles-1.21.1-NeoForge-5.1.3.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "UntamedWilds-CE-1.2.jar",
+      "size_bytes": 2729411,
+      "sha256": "df046908188fa0b454cafefcfb1dbd1cecc3d9e842d4e49506f758be4bf78879",
+      "declared_mods": [
+        {
+          "modId": "untamedwilds",
+          "version": "1.2",
+          "version_raw": "1.2",
+          "display_name": "Untamed Wilds: CE",
+          "source_parent": null,
+          "source_jar": "UntamedWilds-CE-1.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "voxy-0.2.16-beta+1.21.11.jar",
+      "size_bytes": 12620254,
+      "sha256": "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b",
+      "declared_mods": [],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "wabbanode-companion-neoforge-1.21.1-1.0.1.jar",
+      "size_bytes": 28719,
+      "sha256": "33789b7c8ac39b99dc5096b76b90fe16c646ba645ee7807d887d26db0f707e9b",
+      "declared_mods": [
+        {
+          "modId": "wabbanodecompanion",
+          "version": "1.21.1-1.0.1",
+          "version_raw": "1.21.1-1.0.1",
+          "display_name": "Wabbanode Companion",
+          "source_parent": null,
+          "source_jar": "wabbanode-companion-neoforge-1.21.1-1.0.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "warypredators-0.1.4.jar",
+      "size_bytes": 96991,
+      "sha256": "3ccd7cc3e0f50b6d37621d8d72e7fc889b4d5b7937e7045e095a5cec7a61a2ed",
+      "declared_mods": [
+        {
+          "modId": "warypredators",
+          "version": "0.1.4",
+          "version_raw": "0.1.4",
+          "display_name": "Wary Predators",
+          "source_parent": null,
+          "source_jar": "warypredators-0.1.4.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "Waterflasks-1.21.1-4.0.2.jar",
+      "size_bytes": 96754,
+      "sha256": "56e2e506ffd27d6777904b4c670a94c1ee1b65707faccc8951ade13829a5a265",
+      "declared_mods": [
+        {
+          "modId": "waterflasks",
+          "version": "4.0.2",
+          "version_raw": "4.0.2",
+          "display_name": "Waterflasks",
+          "source_parent": null,
+          "source_jar": "Waterflasks-1.21.1-4.0.2.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "watut-neoforge-1.21.0-1.2.7.jar",
+      "size_bytes": 432269,
+      "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c",
+      "declared_mods": [
+        {
+          "modId": "watut",
+          "version": "1.21.0-1.2.7",
+          "version_raw": "1.21.0-1.2.7",
+          "display_name": "What Are They Up To",
+          "source_parent": null,
+          "source_jar": "watut-neoforge-1.21.0-1.2.7.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "weight-1.2.1.jar",
+      "size_bytes": 58656,
+      "sha256": "38f771a134273c50bb8a31345d6261fa906d0667ebc50d484f5fa41a781aa71b",
+      "declared_mods": [
+        {
+          "modId": "weight",
+          "version": "1.2.1",
+          "version_raw": "1.2.1",
+          "display_name": "Weight",
+          "source_parent": null,
+          "source_jar": "weight-1.2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "westernpump-0.0.14.jar",
+      "size_bytes": 398827,
+      "sha256": "7a9486dabdc6e893b12ca71c36c8156c25dc0fc991a44bc687276e5251bbb599",
+      "declared_mods": [
+        {
+          "modId": "westernpump",
+          "version": "0.0.14",
+          "version_raw": "0.0.14",
+          "display_name": "Create: Western Pump",
+          "source_parent": null,
+          "source_jar": "westernpump-0.0.14.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "size_bytes": 760438,
+      "sha256": "5c41d934847a09fea50cf3c60342d5224c274849485402fe04872d9107d6ae6b",
+      "declared_mods": [
+        {
+          "modId": "woodencog",
+          "version": "1.2.18",
+          "version_raw": "1.2.18",
+          "display_name": "Wooden Cog",
+          "source_parent": null,
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地重编 JEI 温度类修正"
+    },
+    {
+      "file": "worldborder-1.21.1-6.0.jar",
+      "size_bytes": 62281,
+      "sha256": "3d176eef3dbd93efe5a0e3a67639621268610155b9ca804cd2e19500da8b3c2e",
+      "declared_mods": [
+        {
+          "modId": "worldborder",
+          "version": "6.0",
+          "version_raw": "6.0",
+          "display_name": "World Border",
+          "source_parent": null,
+          "source_jar": "worldborder-1.21.1-6.0.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "xercamusic-neoforge-1.21.1-1.2.1.jar",
+      "size_bytes": 9736521,
+      "sha256": "ad73febf4c93fa968bd4d691813d33c4109fd0ac5604452565359a9c375204c6",
+      "declared_mods": [
+        {
+          "modId": "xercamusic",
+          "version": "1.21.1-1.2.1",
+          "version_raw": "1.21.1-1.2.1",
+          "display_name": "Music Maker Mod",
+          "source_parent": null,
+          "source_jar": "xercamusic-neoforge-1.21.1-1.2.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    },
+    {
+      "file": "YungsApi-1.21.1-NeoForge-5.1.6.jar",
+      "size_bytes": 388678,
+      "sha256": "08e1d21690d3213a4c62de6b6cf79f3527afb2e72e0cad0e1848d46eb8f682ca",
+      "declared_mods": [
+        {
+          "modId": "yungsapi",
+          "version": "1.21.1-NeoForge-5.1.6",
+          "version_raw": "1.21.1-NeoForge-5.1.6",
+          "display_name": "YUNG's API",
+          "source_parent": null,
+          "source_jar": "YungsApi-1.21.1-NeoForge-5.1.6.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": null
+    }
+  ],
+  "embedded_mods": [
+    {
+      "modId": "sablecompanion",
+      "version": "1.4.2",
+      "version_raw": "1.4.2",
+      "display_name": "Sable Companion",
+      "source_parent": "ColdSweat-2.4.5.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.4.2.jar",
+      "sha256": "967ed063568c59f9bf7f611983e41f947d6cde9782da802d0e9e20a081c86548",
+      "size_bytes": 34643
+    },
+    {
+      "modId": "connector",
+      "version": "2.0.0-beta.17+1.21.1",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Sinytra Connector",
+      "source_parent": "connector-2.0.0-beta.17+1.21.1-full.jar",
+      "jarjar_entry": "META-INF/jarjar/org.sinytra.connector-2.0.0-beta.17+1.21.1-mod.jar",
+      "sha256": "faa7b2953421237b1029d865a52e403101237aca68eca0bd8651c5dfbe0440b8",
+      "size_bytes": 113345
+    },
+    {
+      "modId": "fabric_api_base",
+      "version": "0.4.42+d1308dedd1",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric API Base",
+      "source_parent": "continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-api-base-0.4.42+d1308dedd1.jar",
+      "sha256": "b6a164870fd416498d4ee4e308871fbb06280c5bad30a6be808fc4275e269ba4",
+      "size_bytes": 34808
+    },
+    {
+      "modId": "fabric_renderer_api_v1",
+      "version": "3.4.0+9c40919e19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric Renderer API (v1)",
+      "source_parent": "continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-renderer-api-v1-3.4.0+9c40919e19.jar",
+      "sha256": "76eb831f1d0d0f3313ddcaf89f80c4ea2010a43711f99f284583160fc7a03f7d",
+      "size_bytes": 58015
+    },
+    {
+      "modId": "fabric_renderer_indigo",
+      "version": "1.7.0-slim+4198af7119",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric Renderer - Indigo",
+      "source_parent": "continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-renderer-indigo-1.7.0-slim+4198af7119.jar",
+      "sha256": "5f45a60684bb60b263c26db7f6a938b2912e920d1ed4ef8573c4ae6d393a5c2c",
+      "size_bytes": 109361
+    },
+    {
+      "modId": "flywheel",
+      "version": "1.0.6",
+      "version_raw": "1.0.6",
+      "display_name": "Flywheel",
+      "source_parent": "create-1.21.1-6.0.10.jar",
+      "jarjar_entry": "META-INF/jarjar/flywheel-neoforge-1.21.1-1.0.6.jar",
+      "sha256": "31dda15c205eb596d3b3449ef03f6af7363a6cd35b3da4bfe916b304f9e5337e",
+      "size_bytes": 873570
+    },
+    {
+      "modId": "ponder",
+      "version": "1.0.82+mc1.21.1",
+      "version_raw": "1.0.82+mc1.21.1",
+      "display_name": "Ponder",
+      "source_parent": "create-1.21.1-6.0.10.jar",
+      "jarjar_entry": "META-INF/jarjar/ponder-neoforge-1.0.82+mc1.21.1.jar",
+      "sha256": "0cf4611ad853042b689ac386184c5bbe02950efcffddb49e5f604e82baddb0dc",
+      "size_bytes": 820109
+    },
+    {
+      "modId": "aeronautics",
+      "version": "1.3.3",
+      "version_raw": "1.3.3",
+      "display_name": "Create Aeronautics",
+      "source_parent": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "jarjar_entry": "META-INF/jarjar/dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar",
+      "sha256": "91a3656860eb7685c4fae635d8afccb64b0b0bdf0e076d50e573627f5714d358",
+      "size_bytes": 25636383
+    },
+    {
+      "modId": "offroad",
+      "version": "1.3.3",
+      "version_raw": "1.3.3",
+      "display_name": "Create Offroad",
+      "source_parent": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "jarjar_entry": "META-INF/jarjar/dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.3.jar",
+      "sha256": "4f46c8a789b6fcacd3269df0ae0e5af0cf0633c5715af64d70b02d6c4e21f532",
+      "size_bytes": 830490
+    },
+    {
+      "modId": "simulated",
+      "version": "1.3.3",
+      "version_raw": "1.3.3",
+      "display_name": "Create Simulated",
+      "source_parent": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "jarjar_entry": "META-INF/jarjar/dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar",
+      "sha256": "6a7d67e29029836ee366bd5d7d8a67e2581923975ad00e8fa478cad9dcb624c8",
+      "size_bytes": 6317195
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "create_connected-1.3.4-mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "createdieselgenerators-1.21.1-1.3.16.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "torqueapi",
+      "version": "1.3.3",
+      "version_raw": "1.3.3",
+      "display_name": "TorqueAPI",
+      "source_parent": "createschematicchecker-3.34.78-6.0-neoforge-1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/TorqueAPI-1.21.1-neoforge-1.3.3.jar",
+      "sha256": "b6eaf113a268278bbc4d3e5dd4bee1f5969da3e0b763443ea84a5b39cd7cad25",
+      "size_bytes": 145620
+    },
+    {
+      "modId": "l2core",
+      "version": "3.0.7+43",
+      "version_raw": "3.0.7+43",
+      "display_name": "L2Core",
+      "source_parent": "cuisinedelight-1.2.11.jar",
+      "jarjar_entry": "META-INF/jarjar/l2core-3.0.7+43.jar",
+      "sha256": "6187c441eab90c933f3582153588910a8b662d383c211ec44d8e4951a62e4c5c",
+      "size_bytes": 386978
+    },
+    {
+      "modId": "fancytabsections",
+      "version": "6.0-NEOFORGE-1.21.1",
+      "version_raw": "6.0-NEOFORGE-1.21.1",
+      "display_name": "Fancy Tab Sections",
+      "source_parent": "dashpanels-2.1+neoforge1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fancytabsections-6.0-NEOFORGE-1.21.1.jar",
+      "sha256": "a26f98f32c10a68227dd5c8209cfed57c194f26d7ec59b4115c4e8ce5b76fc88",
+      "size_bytes": 114225
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "dashpanels-2.1+neoforge1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "electroenergetics-1.1.1-TFCR.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "fabric_api_base",
+      "version": "0.4.42+d1308ded19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric API Base",
+      "source_parent": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-api-base-0.4.42+d1308ded19.jar",
+      "sha256": "bdf464c6df587b4aa87df2cbe326acbbb307727d3e27dbaf58d592c429e6eac3",
+      "size_bytes": 34805
+    },
+    {
+      "modId": "fabric_block_view_api_v2",
+      "version": "1.0.10+9afaaf8c19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric BlockView API (v2)",
+      "source_parent": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar",
+      "sha256": "87da93c4ef283e0ce66f8da67d6cba93d9884c55152014a49c2b6f4f861bec48",
+      "size_bytes": 25631
+    },
+    {
+      "modId": "fabric_renderer_api_v1",
+      "version": "3.4.0+acb05a3919",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric Renderer API (v1)",
+      "source_parent": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-renderer-api-v1-3.4.0+acb05a3919.jar",
+      "sha256": "0a504d27ddf494df91bcf59a3bdc584ef0fd41753323c86bb6e242e4b7958a27",
+      "size_bytes": 57937
+    },
+    {
+      "modId": "fabric_rendering_data_attachment_v1",
+      "version": "0.3.48+73761d2e19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric Rendering Data Attachment (v1)",
+      "source_parent": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar",
+      "sha256": "a720c7a1e73583e0fed5110556290df023d158750740bc00e4040d6cd2cb9af1",
+      "size_bytes": 20497
+    },
+    {
+      "modId": "commonnetworking",
+      "version": "1.0.21-1.21.1",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Common Networking",
+      "source_parent": "journeymap-neoforge-1.21.1-6.0.11.jar",
+      "jarjar_entry": "META-INF/jarjar/common-networking-neoforge-1.0.21-1.21.1.jar",
+      "sha256": "4f4c0047ec37b17e7a63856a5d180fc194bf8ee8d9e142815426aea0b81f9357",
+      "size_bytes": 26017
+    },
+    {
+      "modId": "journeymap_api",
+      "version": "2.0.0-1.21.1",
+      "version_raw": "2.0.0-1.21.1",
+      "display_name": "JourneyMap API",
+      "source_parent": "journeymap-neoforge-1.21.1-6.0.11.jar",
+      "jarjar_entry": "META-INF/jarjar/journeymap-api-neoforge-2.0.0-1.21.1.jar",
+      "sha256": "f8136f135d7476d4a998a777d197fb08bf83a24c4bd892e58bc9af329f9cf919",
+      "size_bytes": 133667
+    },
+    {
+      "modId": "fabric_api_base",
+      "version": "0.4.42+d1308ded19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric API Base",
+      "source_parent": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-api-base-0.4.42+d1308ded19.jar",
+      "sha256": "bdf464c6df587b4aa87df2cbe326acbbb307727d3e27dbaf58d592c429e6eac3",
+      "size_bytes": 34805
+    },
+    {
+      "modId": "kotlinforforge",
+      "version": "5.13.0",
+      "version_raw": "5.13.0",
+      "display_name": "Kotlin For Forge",
+      "source_parent": "kotlinforforge-5.13.0-all.jar",
+      "jarjar_entry": "META-INF/jarjar/thedarkcolour.kffmod-5.13.0.jar",
+      "sha256": "8b92f4926d7015d47ed7a0ac15551ee18b82e7866b8f5998d7bb2bafe97809c2",
+      "size_bytes": 71724
+    },
+    {
+      "modId": "betteradvancedtooltips",
+      "version": "2101.1.0-build.1",
+      "version_raw": "2101.1.0-build.1",
+      "display_name": "Better Advanced Tooltips",
+      "source_parent": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "jarjar_entry": "META-INF/jarjar/better-advanced-tooltips-2101.1.0-build.1.jar",
+      "sha256": "8fe810b03fd212720465956292a5a9b23b59259bbffe86b60fd65fe0558bcf5f",
+      "size_bytes": 33167
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "maptablesable-1.21.1.7.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "mezz_config",
+      "version": "0.7.6",
+      "version_raw": "0.7.6",
+      "display_name": "MezzConfig",
+      "source_parent": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "jarjar_entry": "META-INF/jarjar/mezz_config-1.21.1-neoforge-0.7.6.jar",
+      "sha256": "b1f017e659c13c72895174a6b2aab18f6c391eaf9cf36a13425c105f362773ab",
+      "size_bytes": 384904
+    },
+    {
+      "modId": "oelib_bless",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Bless",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/bless-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "3cf2c8489021054c6078b83ef7892194748f757a7d051cdfa6503c04e9fcad1a",
+      "size_bytes": 249347
+    },
+    {
+      "modId": "oelib_compat",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Compatibility",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/compat-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "8b58b06bd34413925e83c86fc3fdc5bd390d4277bc14fe83a2fa32ad38fc7f62",
+      "size_bytes": 16007
+    },
+    {
+      "modId": "oelib_config",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Config",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/config-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "ddd131a13227150dc7d98d45590984e66a245d6e1f8dac24bdc30a5b2dbfd9a7",
+      "size_bytes": 323920
+    },
+    {
+      "modId": "oelib_data",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Data",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/data-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "26bc7cd0db6fa1356f0c27354e3ada057b498c20b079f0ed78e43c51335c0eaf",
+      "size_bytes": 825580
+    },
+    {
+      "modId": "oelib_dev",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Dev",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/dev-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "46818ee31f6f3ac7f21063fb051d6efb968383cbcdc1090dbf401bef58c34b6e",
+      "size_bytes": 81251
+    },
+    {
+      "modId": "oelib_event",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Event",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/event-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "67b793d69931a610ff1856d8cc8052b66703ac8436310d6dc36663ea302fee10",
+      "size_bytes": 30999
+    },
+    {
+      "modId": "oelib_misc",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Misc",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/misc-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "a282e0b9dfb2373f3de2610f84c8fcb04f7a7f9ffb23327ff62b4105e82eea89",
+      "size_bytes": 2357546
+    },
+    {
+      "modId": "oelib_network",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Network",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/network-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "60364bda510a84c1ef2dc5168befd5d995525d7b54677dd6625639da0c894e1d",
+      "size_bytes": 60742
+    },
+    {
+      "modId": "oelib_registry",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Registry",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/registry-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "6678082e6ebe52ed1346542755b208a78564cdf0890153e072dc2fd7f408661b",
+      "size_bytes": 78975
+    },
+    {
+      "modId": "oelib_renderer",
+      "version": "0.3.2",
+      "version_raw": "0.3.2",
+      "display_name": "OELib Renderer",
+      "source_parent": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "jarjar_entry": "META-INF/jarjar/renderer-neoforge-1.21.1-0.3.2.jar",
+      "sha256": "fd5da27c47a8efb979ceae2f173faeaaf4469aacf18ae8a4011bf0c36ecea402",
+      "size_bytes": 11121
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "sable-dynamic-lights-1.21.1-2.0.1.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "sable-neoforge-1.21.1-2.0.7.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "veil",
+      "version": "4.6.0",
+      "version_raw": "4.6.0",
+      "display_name": "Veil",
+      "source_parent": "sable-neoforge-1.21.1-2.0.7.jar",
+      "jarjar_entry": "META-INF/jarjar/veil-neoforge-1.21.1-4.6.0.jar",
+      "sha256": "c0a3ee1ac776a8fa1a2cde78722964265fd7bc51bb2d166d46b09765f9c9211d",
+      "size_bytes": 3408731
+    },
+    {
+      "modId": "owo",
+      "version": "0.12.15.1-beta.6+1.21",
+      "version_raw": "0.12.15.1-beta.6+1.21",
+      "display_name": "oωo",
+      "source_parent": "sablefinder-1.3.11.jar",
+      "jarjar_entry": "META-INF/jarjar/owo-lib-neoforge-0.12.15.1-beta.6+1.21.jar",
+      "sha256": "036bb69feabaea7a5a71ec6b2cd095cf569c90af433562efc609551b93c5373a",
+      "size_bytes": 1221022
+    },
+    {
+      "modId": "sablecompanion",
+      "version": "1.6.0",
+      "version_raw": "1.6.0",
+      "display_name": "Sable Companion",
+      "source_parent": "simulatedhoses-0.1.8c-beta.jar",
+      "jarjar_entry": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+      "sha256": "873633e35046e3761b277ff8a1ecad0d55d9a3014fa81a0b084c9aecba1f3bed",
+      "size_bytes": 35444
+    },
+    {
+      "modId": "fabric_api_base",
+      "version": "0.4.42+d1308ded19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric API Base",
+      "source_parent": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-api-base-0.4.42+d1308ded19.jar",
+      "sha256": "55845058007a954f8ffc2dc313731faf391f48ed52b1b7d31a752a887173ac23",
+      "size_bytes": 34806
+    },
+    {
+      "modId": "fabric_block_view_api_v2",
+      "version": "1.0.10+9afaaf8c19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric BlockView API (v2)",
+      "source_parent": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar",
+      "sha256": "87da93c4ef283e0ce66f8da67d6cba93d9884c55152014a49c2b6f4f861bec48",
+      "size_bytes": 25631
+    },
+    {
+      "modId": "fabric_renderer_api_v1",
+      "version": "3.4.1+9125b6dc19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric Renderer API (v1)",
+      "source_parent": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-renderer-api-v1-3.4.1+9125b6dc19.jar",
+      "sha256": "4ed08ff998f7fbc809bd31ef0212f583b13bb14ee5c39e881b8b30aa7e7c6359",
+      "size_bytes": 58939
+    },
+    {
+      "modId": "fabric_rendering_data_attachment_v1",
+      "version": "0.3.48+73761d2e19",
+      "version_raw": "${file.jarVersion}",
+      "display_name": "Forgified Fabric Rendering Data Attachment (v1)",
+      "source_parent": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar",
+      "sha256": "a720c7a1e73583e0fed5110556290df023d158750740bc00e4040d6cd2cb9af1",
+      "size_bytes": 20497
+    },
+    {
+      "modId": "sodium",
+      "version": "0.8.15+mc1.21.1",
+      "version_raw": "0.8.15+mc1.21.1",
+      "display_name": "Sodium",
+      "source_parent": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+      "jarjar_entry": "META-INF/jarjar/net.caffeinemc.sodium-neoforge-0.8.15+mc1.21.1-mod.jar",
+      "sha256": "a65961b7aba6bb67af3fb3c0c9055f5bbcd77f84a9a6105ece7b6f34be557db1",
+      "size_bytes": 1230310
+    }
+  ],
+  "local_patched_jars": [
+    {
+      "file": "CastIronGrill-NeoForge-1.21.1-3.1-tfc4.2.16-fix.jar",
+      "size_bytes": 83919,
+      "sha256": "d3a0ebf73ae36ad086cba2d904f8e21fdcaa64850cb6b71ad764c37980424e1c",
+      "declared_mods": [
+        {
+          "modId": "castirongrill",
+          "version": "3.1",
+          "version_raw": "3.1",
+          "display_name": "TFC Cast Iron Grill",
+          "source_parent": null,
+          "source_jar": "CastIronGrill-NeoForge-1.21.1-3.1-tfc4.2.16-fix.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地重编 TFC 4.2.16 温度接口修正"
+    },
+    {
+      "file": "CreateSableOptimization-0.1.3-tfcr.1.jar",
+      "size_bytes": 65110,
+      "sha256": "56ed50a5a52897ea2002a2e10e4b6db926a9a43c27a5951bb99a110f9ea62650",
+      "declared_mods": [
+        {
+          "modId": "cso",
+          "version": "0.1.3-tfcr.1",
+          "version_raw": "0.1.3-tfcr.1",
+          "display_name": "Create Sable Optimization",
+          "source_parent": null,
+          "source_jar": "CreateSableOptimization-0.1.3-tfcr.1.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地针对 Sable 2.0.7 / Simulated 1.3.3 / Create 6.0.10 重编"
+    },
+    {
+      "file": "firmalifehardcore-neoforge-0.3.4-beta-tfc4.2.16-fix.jar",
+      "size_bytes": 232567,
+      "sha256": "1453158acd3438e2cdc1ad6a6bd54dafb72ba2ee29a98e41a909949f5d958a53",
+      "declared_mods": [
+        {
+          "modId": "firmalifehardcore",
+          "version": "0.3.4-beta",
+          "version_raw": "0.3.4-beta",
+          "display_name": "FirmaLife HardCore",
+          "source_parent": null,
+          "source_jar": "firmalifehardcore-neoforge-0.3.4-beta-tfc4.2.16-fix.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地重编 TFC 4.2.16 温度接口修正"
+    },
+    {
+      "file": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+      "size_bytes": 760438,
+      "sha256": "5c41d934847a09fea50cf3c60342d5224c274849485402fe04872d9107d6ae6b",
+      "declared_mods": [
+        {
+          "modId": "woodencog",
+          "version": "1.2.18",
+          "version_raw": "1.2.18",
+          "display_name": "Wooden Cog",
+          "source_parent": null,
+          "source_jar": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar"
+        }
+      ],
+      "embedded_jar_count": 0,
+      "local_patch": "本地重编 JEI 温度类修正"
+    }
+  ],
+  "removed_since_1_0_or_rejected": [
+    {
+      "name": "simulatedcoasters",
+      "detail": "模拟过山车 0.1.5 已移出；任务和残留清理仍未做",
+      "verification": "本次 262 个顶层 JAR 文件名中未找到同名模组文件"
+    },
+    {
+      "name": "jei_swift_copy",
+      "detail": "JEI Swift Copy 已移出",
+      "verification": "本次 262 个顶层 JAR 文件名中未找到同名模组文件"
+    },
+    {
+      "name": "chatanimation",
+      "detail": "Chat Animation 已移出",
+      "verification": "本次 262 个顶层 JAR 文件名中未找到同名模组文件"
+    },
+    {
+      "name": "Advanced TFC Info",
+      "detail": "后从可选批次移出",
+      "verification": "文件名仍有近似项，需按 modId 核对"
+    },
+    {
+      "name": "sable-drydock",
+      "detail": "13:17 碰撞 VerifyError 后移出，不是当前包组成部分",
+      "verification": "本次 262 个顶层 JAR 文件名中未找到同名模组文件"
+    }
+  ],
+  "important_caveats": [
+    "repo main and manifest.json remain 1.0.0; they do NOT describe this runtime.",
+    "Some versions are declared as Maven placeholders resolved from MANIFEST.MF; raw value is also preserved.",
+    "Embedded mods are listed separately and do not imply a separate top-level JAR exists.",
+    "A GitHub commit in this branch does not modify the local instance or official server."
+  ]
+}
