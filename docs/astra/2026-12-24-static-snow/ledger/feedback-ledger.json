@@ -158,10 +158,11 @@
         "F006",
         "F012"
       ],
-      "code_status": "no_change_by_design",
-      "runtime_status": "test_queued",
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [
-        "4660d9b1180db7d3acb2aa96ea95d5f505143de6"
+        "4660d9b1180db7d3acb2aa96ea95d5f505143de6",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
@@ -169,9 +170,10 @@
         "context/feedback/patches/carryon.patch",
         "../../../config/carryon-common.toml",
         "RESULT-FB-01.md#f130",
-        "RESULT-ENV-AUDIT.md#f130"
+        "RESULT-ENV-AUDIT.md#f130",
+        "../../codex/2026-12-25/gameplay-checks.md"
       ],
-      "resolution_or_next_step": "森罗酒馆及 AFC、TFC、Beneath 桶体在禁搬范围，报障桶实际 ID 仍待采集；空、满、酿造中逐面测试并重登，与合成和扳手分开。"
+      "resolution_or_next_step": "实机核对森罗酒馆空桶、4000 mB 和酿造中状态的全部 27 个部件，共 81 次 Carry On 均被拦截。已被搬在手中的历史异常状态不在此次验证范围。"
     },
     {
       "id": "F005",
@@ -184,20 +186,23 @@
         "F006",
         "F062"
       ],
-      "code_status": "committed_static_fix",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
         "de8d177f58ea8d41515f0474bdaf4f6ea5d9013d",
-        "e0d12b8ebac28be4835b0d9161fed2f4d542c11b"
+        "e0d12b8ebac28be4835b0d9161fed2f4d542c11b",
+        "57bcbe5f0a425c3342513810de299cb1fc3594df",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
         "../../../kubejs/data/oei/replacements/tfc_unification.json",
         "RESULT-FB-01.md#f005",
-        "RESULT-ENV-AUDIT.md#f005"
+        "RESULT-ENV-AUDIT.md#f005",
+        "../../codex/2026-12-25/gameplay-checks.md"
       ],
-      "resolution_or_next_step": "IE 12.4.2-194 隔离解码制酸无余桶、三档蓄电池酸桶位可匹配；以 _manual_only 排除 Create 物品级额外返桶。整包核 OEI 后的空木桶 ID、复用、快捷合成和自动路径。"
+      "resolution_or_next_step": "红石酸输入限定一桶水和四份红石。半桶、改名、果汁和空桶均未命中。实机生存工作台领取低、中、高压蓄电池后，每个配方恰好剩一个群峦空木桶。自动化和连续快捷制作仍需另测。"
     },
     {
       "id": "F006",
@@ -205,25 +210,28 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "合成森罗酒桶后大桶被返还（P097）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F005",
         "F130"
       ],
       "code_status": "committed_static_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "2a42f3e5c67aa17dc45c66506e87588eeb3cae22",
-        "e0d12b8ebac28be4835b0d9161fed2f4d542c11b"
+        "e0d12b8ebac28be4835b0d9161fed2f4d542c11b",
+        "57bcbe5f0a425c3342513810de299cb1fc3594df",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../kubejs/data/kaleidoscopetfctavern/recipe/crafting/kaleidoscope_tavernbarrel.json",
         "RESULT-FB-01.md#f006",
         "RESULT-ENV-AUDIT.md#f006",
-        "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js"
+        "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
+        "../../codex/2026-12-25/gameplay-checks.md"
       ],
-      "resolution_or_next_step": "build.381 隔离解码：20 木种新桶及混材匹配，移植版返 4、新配方返 0。保留同 ID 数据覆盖，事件只将最终 ID 加 _manual_only。查整包唯一 ID、工作台净耗四桶、机械合成器拒绝及重登。"
+      "resolution_or_next_step": "实机 36 种空大桶、21 组组合通过匹配，装水、装物品和改名大桶未通过，生存工作台实际领取 4 组成品均未返还大桶。机械合成链不在本次通过范围。"
     },
     {
       "id": "F007",
@@ -315,15 +323,18 @@
       "related_ids": [
         "F130"
       ],
-      "code_status": "no_repo_change_possible",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "context/feedback/1.1.0-integration.md",
-        "RESULT-FB-01.md#f012"
+        "RESULT-FB-01.md#f012",
+        "../../codex/2026-12-25/gameplay-checks.md"
       ],
-      "resolution_or_next_step": "扳手旋转与 Carry On 分开复现；先记录桶和扳手 ID、朝向及主副位置，空桶／定量满桶分面旋转，清点方块、掉落、液量并重登。"
+      "resolution_or_next_step": "复现工程师锤把单个酒桶部件转偏，未复现整个桶消失。修复后空桶、盛液和酿造中合计 36 次均未错向，其他模组的扳手待补具体 ID。"
     },
     {
       "id": "F013",
@@ -501,18 +512,21 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "甜浆果汁能生产却找不到入桶路径（P081、P145、P246、B06）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F016",
         "F059",
         "F062",
         "F039"
       ],
-      "code_status": "committed_partial_fix",
-      "runtime_status": "test_queued",
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "fb93738eb51fee11c8cb6f9c19adf269855b0f91",
-        "611959fe362717a3cc34f4ceeae1c69e4d3b4ec5"
+        "611959fe362717a3cc34f4ceeae1c69e4d3b4ec5",
+        "456951073ec72fd97c42d480c4ed17b20db5d134",
+        "57bcbe5f0a425c3342513810de299cb1fc3594df",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
@@ -520,9 +534,10 @@
         "../../../kubejs/server_scripts/recipes/tavern_berry.js",
         "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
         "RESULT-FB-02.md#f019",
-        "RESULT-ENV-AUDIT.md#f019"
+        "RESULT-ENV-AUDIT.md#f019",
+        "../../codex/2026-12-25/gameplay-checks.md"
       ],
-      "resolution_or_next_step": "核实 11 种浆果、两条独立配方和两项 TFC 容器白名单；满 1000 mB 取液，对照管道、注液器与 TFC 大桶；森罗桶先加满 4000 mB 再加浆果，空瓶用于取酒。"
+      "resolution_or_next_step": "实测每 8 份新鲜蓝莓压出 1000 mB 甜浆果汁，可用木桶取出。四桶汁和另 16 份新鲜蓝莓酿出 16 瓶，龙头取一瓶后剩余 15 份，已核对存档。"
     },
     {
       "id": "F020",
@@ -638,23 +653,27 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "多方块钢块的生存获取路径（P242、B18）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F020",
         "F049",
         "F102"
       ],
-      "code_status": "no_change_by_design",
-      "runtime_status": "test_queued",
-      "commit_shas": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "57bcbe5f0a425c3342513810de299cb1fc3594df",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../kubejs/server_scripts/recipes/ie/remove.js",
         "context/feedback/current-mod-jar-filenames.txt",
         "../../../config/ftbquests/quests/chapters/4EBBE730662AEE77.snbt",
-        "RESULT-FB-02.md#f024"
+        "RESULT-FB-02.md#f024",
+        "../../codex/2026-12-25/gameplay-checks.md"
       ],
-      "resolution_or_next_step": "IE 通用匹配器允许同方块储存标签的 TFC 镀钢块。保留压块／模具删除；磨粉机 1、电弧炉 6、斗轮 9 个储存位与钢板块分开验证成型及拆解。另补高炉零件 ID。"
+      "resolution_or_next_step": "已核对 4 种投影机器。群峦镀钢块整机拆回及混装后重启按位置拆回通过。原先没有来源记录的旧机器保持原回收行为。"
     },
     {
       "id": "F025",
@@ -941,15 +960,19 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "多套葡萄品种与酒类原料不互认（P101、P125、P126、P127、P266）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "57bcbe5f0a425c3342513810de299cb1fc3594df",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../codex/2026-12-25/gameplay-checks.md"
+      ],
+      "resolution_or_next_step": "酒馆的四种葡萄及蓝莓逐种压榨和酿造，颜色、辅料用量和腐败限制已说明。八种群峦原酒各实测 4000 mB 无辅料分装，均为 16 份，装走一瓶后各余 15 份。保留群峦密封陈酿和 Firmalife 葡萄，各自用途及全套跨模组互认仍需逐对判断。"
     },
     {
       "id": "F040",
@@ -1161,15 +1184,19 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "进档后光影或 Voxy 每次需要重载（P286、B20）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "99f8e26891248c5acf8ad076a4f7f268e77543f9",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../codex/2026-12-25/client-performance.md"
+      ],
+      "resolution_or_next_step": "复现 Reimagined 更新提示中的数字字模编译失败。关闭提示和自动检查后冷启动进档及跨维度通过。Voxy 默认 128，三种附加光影均已实机短测。其他版本的启动报错仍需附具体光影、驱动和日志。"
     },
     {
       "id": "F053",
@@ -1209,15 +1236,18 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "温室蜂巢仍寒冷、引蜂率偏低（P326、P387）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../codex/2026-12-25/gameplay-checks.md"
+      ],
+      "resolution_or_next_step": "单放蜂篮的房间复查后会丢失，木蜂箱未触发同一问题。已补蜂篮温室识别，复查和跳时通过。实测两种诱饵在 30 朵花失败、31 朵通过，保温框减 2°C 且不叠加。尚未统计完整蜂季的引蜂成功率。"
     },
     {
       "id": "F056",
@@ -1241,15 +1271,19 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "沃土、水稻、葡萄藤和温室判定（P376、P386、P387）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "57bcbe5f0a425c3342513810de299cb1fc3594df",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../codex/2026-12-25/gameplay-checks.md"
+      ],
+      "resolution_or_next_step": "温室登记补入两色 Firmalife 种植藤与酒馆葡萄架，复测酒馆葡萄架和红葡萄藤。普通地窖和露天不跳过季节限制。沃土、水稻及全年自然结果另验。"
     },
     {
       "id": "F058",
@@ -1479,15 +1513,18 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "跳时后温室封闭判定反复失效（B03）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../codex/2026-12-25/gameplay-checks.md"
+      ],
+      "resolution_or_next_step": "复现无有效接收方的房间在周期复查时丢失，单凭跳时没有让带种植盆的对照间失效。另复现关服前新增温室没有写入房间数据。修正接收标签和保存时序。五室、开顶、复封、跳时、重启结果见实测记录。此结论限于受控样本，原玩家存档尚未核对。"
     },
     {
       "id": "F102",
@@ -1809,17 +1846,21 @@
       "id": "F078",
       "source": "玩家反馈表/B站/QQ",
       "priority_section": "P2 一般问题（36）",
-      "title": "手杖未减免雪层与草丛减速〔待修复〕（P268、P269、P273，玩家补充）",
+      "title": "手杖未减免雪层与草丛减速（P268、P269、P273，玩家补充）",
       "codex_evidence_status": "静态核实",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "456951073ec72fd97c42d480c4ed17b20db5d134",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../codex/2026-12-25/arrival-and-progression.md"
+      ],
+      "resolution_or_next_step": "实机测得无杖、木杖、精制杖的水平速度比例。雪层与群峦雪堆 0.60 / 0.95 / 1.00，蓝草 0.92 / 0.99 / 1.00。修复限于标签内的群峦减速。"
     },
     {
       "id": "F079",
@@ -2071,15 +2112,18 @@
       "priority_section": "P2 一般问题（36）",
       "title": "Bliss 夜间地面密集星点挡视野（B01）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../codex/2026-12-25/client-performance.md"
+      ],
+      "resolution_or_next_step": "在主世界低空启用 Bliss 时复现额外的宇航学星层覆盖前景。修复只限主世界 Y < 1000 的 Bliss，恢复正常反射后重启夜间对照通过。"
     },
     {
       "id": "F105",
@@ -2212,24 +2256,27 @@
       "priority_section": "P2 一般问题（36）",
       "title": "航空蓝图从拍摄到投放的教程素材（Q09）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F127",
         "F008"
       ],
       "code_status": "committed_static_fix",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "da9cda256f19601e149737fd42da78c58d527538",
-        "e0bee9733d8cef6380b432e8cc3e3d1110403a81"
+        "e0bee9733d8cef6380b432e8cc3e3d1110403a81",
+        "ef5b0ab95a161d4e5bb1fc8034a5edcd83b40891",
+        "8809967127c6eefcac908b36f5d8a214ff70881b"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "RESULT-QUEST-MANUAL-1_1.md",
         "../../../config/ftbquests/quests/chapters/770B76471F7F0E60.snbt",
-        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfcr/flight_plans.json"
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfcr/flight_plans.json",
+        "../../codex/2026-12-25/arrival-and-progression.md"
       ],
-      "resolution_or_next_step": "QUEST-MANUAL-1_1：航空学新增 6A11B10000000001–05 可选链、四语手册及状态提示。实测大/小空载结构、报价、手稿复用、胶卷消耗及摆位。"
+      "resolution_or_next_step": "五步任务已加入 11 幅实机插图，中文实机逐页打开，四语引用一致。大型跨区块打印与投放兼容性归入独立验收。"
     },
     {
       "id": "F127",
