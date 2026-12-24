@@ -1,5 +1,5 @@
 {
-  "name": "Welcome to TerraFirma: Rebirth",
+  "name": "Welcome to TerraFirma: Rebirth · 1.1.0release",
   "category": "tfc:tfcr",
   "icon": "ftbquests:book",
   "sortnum": 0,
@@ -11,12 +11,14 @@
     },
     {
       "type": "patchouli:text",
-      "title": "Version Info",
-      "text": "$(li)Pack version: $(thing)TFCR2 1.0.0-release$()$()$(br)$(li)Game: Minecraft 1.21.1 (NeoForge)$()$(br)$(li)TerraFirmaCraft: TNG 4.2.8$()$(br2)A stable release, recommended for long-term survival worlds. Found something odd? Tell the dev team — every report makes the pack better."
+      "title": "1.1.0release",
+      "text": "TFCR2 · 1.1.0release$(br)Minecraft 1.21.1 · NeoForge$(br)TerraFirmaCraft 4.2.16$(br2)$(l:tfcr/pack_changes)What changed$()$(br2)$(l:tfcr/flight_plans)Flight Plans$()"
     },
     {
       "type": "patchouli:image",
-      "images": ["kubejs:textures/fieldguide/welcome.png"],
+      "images": [
+        "kubejs:textures/fieldguide/welcome.png"
+      ],
       "title": "TerraFirma Awaits",
       "border": true,
       "text": "From the first knapped stone to one small step on the Moon."

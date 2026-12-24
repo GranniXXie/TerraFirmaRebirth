@@ -86,7 +86,7 @@ element {
 
 element {
   interactable = true
-  source = TerraFirma Rebirth 2 · 1.0.0-release%n%MC 1.21.1 / NeoForge%n%Created by TFCR Team
+  source = TerraFirma Rebirth 2 · 1.1.0release%n%MC 1.21.1 / NeoForge%n%Created by TFCR Team
   source_mode = direct
   shadow = true
   scale = 1.0

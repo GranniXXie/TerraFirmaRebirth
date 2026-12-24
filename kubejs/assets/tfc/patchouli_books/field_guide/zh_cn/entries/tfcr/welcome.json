@@ -1,5 +1,5 @@
 {
-  "name": "欢迎来到群峦：重生",
+  "name": "欢迎来到群峦：重生 · 1.1.0release",
   "category": "tfc:tfcr",
   "icon": "ftbquests:book",
   "sortnum": 0,
@@ -11,12 +11,14 @@
     },
     {
       "type": "patchouli:text",
-      "title": "版本信息",
-      "text": "$(li)整合包版本：$(thing)群峦重生2 · 1.0.0-release$()$()$(br)$(li)游戏版本：Minecraft 1.21.1（NeoForge）$()$(br)$(li)群峦传说：次世代 4.2.8$()$(br2)本版为正式版，已趋于稳定，推荐用于长期生存游玩。遇到任何问题欢迎联系制作组——你的每一条反馈都在让这个包变得更好。"
+      "title": "1.1.0release",
+      "text": "TFCR2 · 1.1.0release$(br)Minecraft 1.21.1 · NeoForge$(br)TerraFirmaCraft 4.2.16$(br2)$(l:tfcr/pack_changes)查看本版改动$()$(br2)$(l:tfcr/flight_plans)航空蓝图$()"
     },
     {
       "type": "patchouli:image",
-      "images": ["kubejs:textures/fieldguide/welcome.png"],
+      "images": [
+        "kubejs:textures/fieldguide/welcome.png"
+      ],
       "title": "群峦星欢迎你",
       "border": true,
       "text": "从第一块打制石器，到踏上月面的那一小步。"

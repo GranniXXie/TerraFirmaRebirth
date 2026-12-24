@@ -1,10 +1,29 @@
 {
-  "name": "整合包改动总览",
+  "name": "整合包改动总览 · 1.1.0release",
   "category": "tfc:tfcr",
   "icon": "create:cogwheel",
   "sortnum": 2,
   "read_by_default": true,
   "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "畜力车改用 Animal Harness，旧车不自动转换。每环最多 4 头成年牲畜，熟悉度至少 30%，马属先认主。驾驶方法见本条末尾。$(br2)铁、铜、染色把手与改色配方均开放。",
+      "title": "1.1.0release"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Simurail：从“物流运输与列车”的车站分支做物理转向架，先在直轨低速试刹。复制已装配的载具见：$(br2)$(l:tfcr/flight_plans)航空蓝图$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "合规温室内，木制蜂箱和野生蜂箱用室内温度，可帮助抵御室外低温。仍需周围有花并满足蜂群、巢脾等条件，不自动产蜜。",
+      "anchor": "hives",
+      "title": "Firmalife × TFCR"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蜂箱温度显示滞后？站在蜂箱旁试下方命令，只刷新周围 12 格，不会修好漏风的墙。反馈为中文。$(br2)旧客户端想同步抽屉显示距离，退出后手动改为 10（更低可保留）。$(br2)/flbg refresh$(br2)DRAWER_RENDER_RANGE = 10"
+    },
     {
       "type": "patchouli:text",
       "text": "群峦：重生以保留各模组原生玩法为原则，在系统层面做了大量打通与适配。本条目从全局概括整合包与「原版群峦 + 各模组默认体验」的主要差异——这不是更新日志，而是一份系统导览，与任务书各章节一一对应。$(br2)具体配方以 JEI 与任务书为准。"

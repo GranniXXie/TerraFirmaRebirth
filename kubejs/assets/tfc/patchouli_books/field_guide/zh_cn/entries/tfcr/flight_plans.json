@@ -1,0 +1,49 @@
+{
+  "name": "航空蓝图",
+  "category": "tfc:tfcr",
+  "icon": "sable_schematic_api:camera",
+  "sortnum": 5,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:camera",
+      "text": "拍摄已装配的物理结构。拿空载小车练习：长按右键取景，左键选中并保存。大型载具要退后换角度。$(br2)任务书：航空学 → 物理装配器右侧。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:blueprint_manuscript",
+      "text": "右键手稿，选本地蓝图，点左上角箭头确认。核对名称再放进打印机。$(br2)手稿可以复用。手稿不是剪贴板；蓝图桌也不是胶卷打印机。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:film_printer",
+      "text": "手稿＋空胶卷 → 打印机。材料箱贴紧后面或底面，不能隔空或斜放。点右上角启动，看报价，按清单补料。剪贴板可抄清单。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:film",
+      "text": "没动静？检查手稿是否选好、箱子能否取料、暂停按钮和红石信号。输出受阻就腾空输出槽。$(br2)取出带数据的胶卷。成功投放一次消耗一卷。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:projector_screen",
+      "text": "正面示例：$(br)幕 幕 幕$(br)幕 定 幕$(br)幕 幕 幕$(br2)3×3 是起步示例。厚 1 格，填满矩形。8 块幕布围着 1 个定位块，别再贴第二块。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:projector_screen_locator",
+      "text": "无幕布或超出锥角？定位块正面垂直于幕布朝外，镜头等高直射中心。超限则缩小：最多 4096 块，射线最远 256 格。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sable_schematic_api:projector",
+      "text": "底座用于合成放映机。装入成片，核对名称与物理体数，点投放。检查时不要移动机器、幕布或更换胶卷。数据无效？先查是否误装空卷，再核对原稿重印。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "FAILED",
+      "text": "FAILED：投放前报“计划投放的物理体与世界地形相交”？先清理放映机和幕布之间的铁轨、台阶等障碍。整架载具都得放得下，竖着出现时尤其要留高度。人站到侧面。$(br2)与物理体相交：移开其他载具。已成功投放却缺块？记录原件、成片和实物的差异，另行反馈。"
+    }
+  ]
+}

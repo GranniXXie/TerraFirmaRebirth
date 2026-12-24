@@ -1,5 +1,5 @@
 {
-  "name": "Добро пожаловать в TerraFirma: Rebirth",
+  "name": "Добро пожаловать в TerraFirma: Rebirth · 1.1.0release",
   "category": "tfc:tfcr",
   "icon": "ftbquests:book",
   "sortnum": 0,
@@ -11,12 +11,14 @@
     },
     {
       "type": "patchouli:text",
-      "title": "Информация о версии",
-      "text": "$(li)Версия сборки: $(thing)TFCR2 1.0.0-release$()$()$(br)$(li)Игра: Minecraft 1.21.1 (NeoForge)$()$(br)$(li)TerraFirmaCraft: TNG 4.2.8$()$(br2)Стабильный релиз, рекомендованный для долгого выживания. Нашли что-то странное? Сообщите команде — каждый отчёт делает сборку лучше."
+      "title": "1.1.0release",
+      "text": "TFCR2 · 1.1.0release$(br)Minecraft 1.21.1 · NeoForge$(br)TerraFirmaCraft 4.2.16$(br2)$(l:tfcr/pack_changes)Изменения$()$(br2)$(l:tfcr/flight_plans)Чертежи летательных аппаратов$()"
     },
     {
       "type": "patchouli:image",
-      "images": ["kubejs:textures/fieldguide/welcome.png"],
+      "images": [
+        "kubejs:textures/fieldguide/welcome.png"
+      ],
       "title": "TerraFirma ждёт",
       "border": true,
       "text": "От первого сколотого камня — до маленького шага по Луне."

@@ -1022,7 +1022,7 @@
 	quest.1DFA57F00DCEED01.title: "Guía de optimización para PC de gama baja"
 	quest.219E58F012A1322A.quest_desc: [
 		"¡Bienvenido a TerraFirma: Rebirth (TFCR)!"
-		"Estás jugando: TerraFirma Rebirth 2 · 1.0.0-release"
+		"Estás jugando: TerraFirma Rebirth 2 · 1.1.0release"
 		""
 		"&l&aEsta es la build Release — estable y recomendada para partidas largas de supervivencia. Si encuentras errores, ¡infórmalos al equipo del pack!"
 		""
@@ -1896,7 +1896,7 @@
 		"{\"text\":\"Complementary Shaders - Unbound\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://modrinth.com/shader/complementary-unbound/version/r5.8.1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"¿FPS bajos con shaders? Ve a Opciones de vídeo → Paquetes de shaders → Configuración del paquete y baja el perfil de calidad (arriba a la izquierda) a Medium o Low: las sombras, los reflejos del agua y las nubes volumétricas son lo que más cuesta."
-		"Si el contador marca FPS altos pero el juego da tirones, asegúrate de estar en la última versión: 1.0.0-release corrigió dos picos del hilo de renderizado que causaban tirones periódicos."
+		"Versión actual: 1.1.0release. Si hay tirones con FPS altos, indica el intervalo, el lugar y los ajustes. En 1.0 se corrigieron dos costes periódicos de renderizado."
 	]
 	quest.3BE8BA6DBF8C0672.quest_subtitle: "El aroma de una tarjeta gráfica"
 	quest.3BE8BA6DBF8C0672.title: "Compatibilidad de shaders"

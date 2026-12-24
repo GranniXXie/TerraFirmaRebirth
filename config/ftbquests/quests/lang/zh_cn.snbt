@@ -863,7 +863,7 @@
 	quest.1DFA57F00DCEED01.title: "低配/集显电脑优化指南"
 	quest.219E58F012A1322A.quest_desc: [
 		"欢迎您游玩群峦:重生(简称TFCR) !"
-		"您正在游玩的版本为：群峦重生2 · 1.0.0-release"
+		"您正在游玩的版本为：群峦重生2 · 1.1.0release"
 		""
 		"&l&a当前为Release正式版本，已趋于稳定，推荐用于长期生存游玩。如遇任何BUG，请及时联系整合包制作组！"
 		""
@@ -1640,7 +1640,7 @@
 		"{\"text\":\"打开网页\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://modrinth.com/shader/complementary-unbound/version/r5.8.1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"开光影后帧数偏低？进入 视频设置→光影包→光影包设置，把左上角的画质档位（Profile）调低到 Medium 或 Low 即可明显提帧——阴影精度、水面反射和体积云是开销大头。"
-		"如果帧数显示很高但玩着一卡一卡，请确认你玩的是最新版本：1.0.0-release 修复了两处会造成周期性掉帧的渲染线程开销。"
+		"本版为 1.1.0release。帧数高却仍卡顿？留意掉帧是否有规律，反馈时附上场景与配置。1.0 版曾修正两处周期性渲染开销。"
 	]
 	quest.3BE8BA6DBF8C0672.quest_subtitle: "显卡的香气"
 	quest.3BE8BA6DBF8C0672.title: "光影的适配与兼容"

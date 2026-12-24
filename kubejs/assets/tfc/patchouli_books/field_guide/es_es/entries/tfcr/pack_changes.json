@@ -1,10 +1,29 @@
 {
-  "name": "Qué cambia el pack",
+  "name": "Qué cambia el pack · 1.1.0release",
   "category": "tfc:tfcr",
   "icon": "create:cogwheel",
   "sortnum": 2,
   "read_by_default": true,
   "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Animal Harness sustituye a los carros anteriores sin conversión automática. Hasta cuatro adultos por enganche, familiaridad ≥30 %. Doma primero a los équidos. Se permiten asas de hierro, cobre, teñidas y cambios de color.",
+      "title": "1.1.0release"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Simurail: sigue la rama de la estación en Logística y trenes. Prueba el bogie físico y el freno a baja velocidad en vía recta. Para copiar vehículos:$(br2)$(l:tfcr/flight_plans)Planos aéreos$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En un invernadero válido, las colmenas de madera y silvestres usan la temperatura interior. Ayuda frente al frío, pero siguen haciendo falta flores cercanas, colonia y demás condiciones. No produce miel automáticamente.",
+      "anchor": "hives",
+      "title": "Firmalife × TFCR"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "¿Temperatura atrasada? El comando de abajo actualiza las lecturas en 12 bloques, no arregla paredes. Responde en chino. En clientes antiguos cierra el juego y ajusta el alcance de cajones a 10 o menos.$(br2)/flbg refresh$(br2)DRAWER_RENDER_RANGE = 10"
+    },
     {
       "type": "patchouli:text",
       "text": "TerraFirma: Rebirth respeta el estilo de cada mod mientras conecta sus sistemas entre sí. Esta entrada es un recorrido global por las diferencias del pack frente a «TFC vanilla más mods por defecto»: no un registro de cambios, sino un mapa de sistemas que refleja los capítulos del Libro de misiones.$(br2)Las recetas exactas están en JEI y en el Libro de misiones."

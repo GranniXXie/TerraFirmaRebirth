@@ -5,7 +5,9 @@ A hardcore, progression-driven **TerraFirmaCraft** total-conversion modpack for
 **aeronautics and a crewed Moon landing**.
 
 > **TerraFirma Rebirth 2** is the 1.21.1 NeoForge branch, current release
-> **1.0.0-release** (direct, save-compatible successor of TFCR 4.1.24-hotfix2).
+> **1.1.0release**. Back up worlds and team data before upgrading. Removed
+> vehicles do not migrate automatically. The earlier 1.0.0 release was the
+> direct, save-compatible successor of TFCR 4.1.24-hotfix2.
 > The 1.20.1 line continues separately as **TerraFirma Rebirth Classic**
 > (3.2-release / community DLC 3.4.2-release).
 
@@ -18,7 +20,7 @@ actually write and maintain by hand:
 | `kubejs/assets` + `kubejs/data` | Quest-book translations (zh_cn / en_us / ru_ru / ...), custom textures, datapack content |
 | `config/` | Mod configuration tuned for the pack (FTB Quests book lives in `config/ftbquests/quests/`) |
 | `global_packs/` | Required resource/data packs shipped with the instance |
-| `manifest.json` / `modlist.html` | The full mod list (CurseForge format) |
+| `manifest.json` / `modlist.html` | Release metadata and mod list (not a full 1.1 lockfile) |
 
 > ⚠️ **No mod jars are stored in this repo.** See
 > [Setting up a dev instance](#setting-up-a-dev-instance).
@@ -26,9 +28,9 @@ actually write and maintain by hand:
 ## Setting up a dev instance
 
 1. Install **Prism Launcher** (or CurseForge App).
-2. Download the latest release of the pack from CurseForge and import it,
-   **or** create a blank 1.21.1 NeoForge instance and let the launcher resolve
-   `manifest.json`.
+2. Import the matching 1.1 release or use a copy of the 1.1 development
+   instance. Do not reconstruct it from `manifest.json` alone: its file list
+   and loader data still reflect the earlier export.
 3. Clone this repo and copy everything into the instance's `.minecraft/`
    folder, overwriting when asked:
 
