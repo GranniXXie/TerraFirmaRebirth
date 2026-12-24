@@ -1,0 +1,23 @@
+{
+  "name": "Cellar & Greenhouse System",
+  "category": "tfc:firmalifehardcore",
+  "icon": "minecraft:clock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() replaces the Climate Station with automatic detection. Its recipe is disabled. Enclose a room spanning up to 24 blocks horizontally and 8 vertically.$(br2)If qualifying glass open to the sky covers at least 50% of the roof, use the $(l:firmalifehardcore/greenhouse)greenhouse$() base temperature. Otherwise the base is 4°C. $(l:firmalifehardcore/cellar)Preservation$() uses the effective temperature."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Receivers",
+      "text": "Changes to walls, doors or receivers trigger checks. An empty room with no receivers may stop being tracked.$(br2)$(li)Food: put $(l:firmalife/food_shelves)shelves$(), $(l:firmalife/hangers)hangers$() or large vessels inside.$()$(br)$(li)Crops: both $(l:firmalife/planters#planters)planters$() and sprinklers receive greenhouse status. Planters do not determine the room type.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Checks & Permissions",
+      "text": "Check the planter with a hoe, then look for shade, gaps and excessive spans.$(br2)$(thing)Permission level 2$(): run $(thing)/flhc cellar info$() inside or $(thing)/flhc cellar list$() for the dimension.$(br2)$(thing)Level 4$(): recalc rescans; clear clears the tracking cache. No commands are required to build."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

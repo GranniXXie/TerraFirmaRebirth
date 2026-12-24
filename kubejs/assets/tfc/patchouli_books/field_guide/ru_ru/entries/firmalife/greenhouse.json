@@ -1,0 +1,74 @@
+{
+  "name": "Теплица",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "FirmaLife HardCore распознаёт $(thing)теплицу$() автоматически. $(l:firmalife/climate_station)Климатическая станция$() не нужна, материал не задаёт уровень.$(br2)Как и для $(l:firmalife/cellar)погреба$(), замкните помещение: до 24 блоков по горизонтали и 8 по вертикали. Не менее $(thing)50%$() крыши должно составлять подходящее стекло с открытым небом над ним."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Начните со стен из камня или досок и крыши из блоков обычного или цветного стекла. Подойдут также литое стекло TFC и секции крыши теплиц Firmalife.$(br2)Стеклянные и стеновые панели не засчитываются. Из 10 блоков крыши достаточно 5 подходящих под открытым небом. Закройте один из них сверху — останется 40%."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Обработанная древесина, медь, железо и нержавеющая сталь — выбор материала. Первые три со временем меняют вид.$(br2)Тепловое сопротивление: вощёные кирпичи — 0,75; цельные блоки саманного кирпича, укреплённый грунт, камень и доски — 0,55; стекло и металлические блоки — 0,25."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "treated_lumber",
+      "recipe": "firmalife:crafting/treated_lumber",
+      "text": "Обработайте доски $(l:firmalife/beekeeping#beeswax)воском$(). $(thing)Обработанные доски$() идут на детали теплицы и пробки."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Пусть p — доля крыши из подходящего стекла под открытым небом. Базовая температура теплицы: 4 + 40p (°C). При половине крыши это 24°C, при всей крыше — 44°C.$(br2)Реальная температура зависит и от погоды, и от среднего сопротивления. См. $(l:firmalifehardcore/greenhouse)расчёт и проверку$().",
+      "title": "Крыша и температура"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Можно сочетать стены, двери, скаты, верхушки крыши, стеновые и кровельные панели, люки. Не оставляйте проёмов. Порт в стене не заменяет остекление крыши.$(br2)Войдите внутрь и проверьте помещение командой $(thing)/flhc cellar info$() (с правами уровня 2)."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Старые схемы, а не уровни. Станция не нужна.",
+      "multiblocks": [
+        "firmalife:treated_wood_greenhouse",
+        "firmalife:copper_greenhouse",
+        "firmalife:iron_greenhouse",
+        "firmalife:stainless_steel_greenhouse"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/planters)Лотки$() нужны растениям, а не для определения типа помещения. $(l:firmalife/irrigation)Оросители$() тоже получают статус теплицы. Пустая комната при повторной проверке может исчезнуть из списка.$(br2)В сборке работают и $(l:tfcr/pack_changes#hives)ульи в теплице$(). Тепло не заменяет цветы и пчелиную семью."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Далее показаны железные детали. Для других вариантов смотрите рецепты с обработанными досками, медными стержнями или стержнями из $(l:firmalife/stainless_steel)нержавеющей стали$(). Для порта нужны соответствующая стена и медная труба."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_door",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof_top"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_trapdoor",
+      "recipe2": "firmalife:crafting/iron_greenhouse_panel_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_panel_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_port"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7
+}

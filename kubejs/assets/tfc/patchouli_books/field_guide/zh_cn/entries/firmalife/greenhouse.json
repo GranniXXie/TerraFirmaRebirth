@@ -5,12 +5,68 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)【本条目的旧版机制已失效】$()$(br2)本整合包中，温室系统已被$(thing)群峦生活硬核版$()完全重写：不再需要气象站，也没有温室等级之分。$(br2)封闭空间的屋顶中，能看到天空的玻璃比例达到 $(thing)50%$() 即被自动判定为温室。温室温度由玻璃比例与墙体热阻共同决定（基准 4°C + 40 × 玻璃比例）。$(br2)完整的建造与温度说明请查阅硬核版分类下的$(l:firmalifehardcore/greenhouse)《温室（新版）》$()。"
+      "text": "本包由 FirmaLife HardCore 自动识别$(thing)温室$()，不需要$(l:firmalife/climate_station)气象站$()，也不按材质分级。$(br2)和$(l:firmalife/cellar)地窖$()一样，先围出封闭空间，水平跨度不超过 24 格，竖直不超过 8 格。屋顶中至少 $(thing)50%$() 是能见天的合格玻璃顶，就算温室。"
     },
     {
       "type": "patchouli:text",
-      "title": "速查",
-      "text": "$(li)水平跨度不超过 24 格，竖直不超过 8 格。$()$(br)$(li)墙体热阻越高越保温：密封砖系列为高；泥砖整块、带支撑土、石头、原木为中；玻璃、金属块为低。$()$(br)$(li)温室内放置$(l:firmalife/planters)种植盆$()即可全年种植。$()$(br)$(li)站在温室内输入 $(thing)/flhc cellar info$() 可查看判定详情。$()"
+      "text": "先试一间小温室。用石头或木板封墙，在屋顶放普通或染色玻璃块。群峦浇筑玻璃和温室专用屋顶、顶板、薄屋顶也能计入。$(br2)玻璃板、墙板不是合格屋顶。10 格屋顶有 5 格合格且见天就够；遮掉其中一格便只剩 40%。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "防腐木、铜、铁和不锈钢是建材选择，不是升级顺序。防腐木会风化，铜会氧化，铁会生锈；不锈钢不会风化。$(br2)想换材料保温，先看热阻：密封砖系列 0.75；泥砖整块、带支撑土、石头和木板等 0.55；玻璃和金属块 0.25。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "treated_lumber",
+      "recipe": "firmalife:crafting/treated_lumber",
+      "text": "用$(l:firmalife/beekeeping#beeswax)蜂蜡$()处理木材，得到$(thing)防腐木材$()。温室木构件和软木塞都用得上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用 p 表示见天的合格玻璃顶占比，温室基准温度为 4 + 40p（°C）。一半是 24°C，全部是 44°C。$(br2)基准不是实测温度！室外气温和平均热阻也影响作物。过热或过冷时看$(l:firmalifehardcore/greenhouse)温度公式与排查$()。",
+      "title": "温度与屋顶"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "温室构件包括墙、门、斜屋顶、顶板，以及薄墙板、活板门、薄屋顶等。可以混搭，别留下孔洞。墙体装灌溉接口时，仍要检查屋顶是否达标。$(br2)在室内输入 $(thing)/flhc cellar info$()（需权限等级 2） 检查空间。"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "旧版造型示例，不是等级或施工要求。忽略气象站。",
+      "multiblocks": [
+        "firmalife:treated_wood_greenhouse",
+        "firmalife:copper_greenhouse",
+        "firmalife:iron_greenhouse",
+        "firmalife:stainless_steel_greenhouse"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/planters)种植盆$()是种作物的容器，不是判定温室的必需结构。$(l:firmalife/irrigation)洒水器$()也能接收温室状态；空房复检时可能不再被记录。$(br2)本包另有$(l:tfcr/pack_changes#hives)温室蜂箱$()。仍要有花和蜂群，不能靠升温自动产蜜。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "后四页是铁制构件的配方。需要不同外观时，可查防腐木材、铜杆或$(l:firmalife/stainless_steel)不锈钢$()杆的对应版本。温室接口还需要同材质墙体和铜制管道。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_door",
+      "recipe2": "firmalife:crafting/iron_greenhouse_roof_top"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_trapdoor",
+      "recipe2": "firmalife:crafting/iron_greenhouse_panel_roof"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/iron_greenhouse_panel_wall",
+      "recipe2": "firmalife:crafting/iron_greenhouse_port"
     }
   ],
   "read_by_default": true,

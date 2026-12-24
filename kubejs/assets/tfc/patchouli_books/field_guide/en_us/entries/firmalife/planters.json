@@ -1,0 +1,83 @@
+{
+  "name": "Planters",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:large_planter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "planters",
+      "text": "$(thing)Planters$() hold crops in a $(l:firmalife/greenhouse)greenhouse$(); they do not control it. No $(l:firmalife/climate_station)Climate Station$() or material upgrade is needed.$(br2)Leave room for skylight and check status with a $(thing)hoe$(). Like $(l:food/crops)field crops$(), plants use $(l:food/fertilizers)nutrients$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/watering_can",
+      "text": "Press $(item)$(k:key.use)$() with a $(thing)watering can$() to water nearby planters. Press $(item)$(k:key.use)$() on a water source to refill. Hydroponics use a pipe instead."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/large_planter",
+      "text": "Sow one seed in a $(thing)Large Planter$(). Press $(item)$(k:key.use)$() to harvest when ripe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use it for $(l:firmalife/greenhouse_crops#large)larger crops$() like grains, tomatoes and jute. Grain does not require a copper greenhouse."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/quad_planter",
+      "text": "The four plants in a $(thing)Quad Planter$() share nutrients. Harvest each ripe plant with $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Grow $(l:firmalife/greenhouse_crops#quad)smaller crops$() such as beets, carrots and potatoes, as well as $(l:firmalife/herbs_and_spices)herbs$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/bonsai_planter",
+      "text": "Plant a sapling in a $(thing)Bonsai Planter$(). Pick the fruit with $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Suitable $(l:firmalife/greenhouse_crops#bonsai)fruit trees$() include apple, cocoa and fig. Bananas go in a Hanging Planter."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/hanging_planter",
+      "text": "Hang the $(thing)Hanging Planter$() under a solid block. Crops grow upside down. Harvest with $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use seeds for $(l:firmalife/greenhouse_crops#hanging)hanging crops$() like squash, pumpkin or melon. Use a sapling for bananas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/trellis_planter",
+      "text": "Grow berry bushes on a $(thing)Trellis Planter$(). Pick berries with $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stack an empty trellis above a mature bush for a chance to $(thing)propagate$() it upwards. Grow $(l:firmalife/greenhouse_crops#trellis)grapes and berry bushes$() here; cranberries need hydroponics."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/hydroponic_planter",
+      "text": "Grow $(l:firmalife/greenhouse_crops#hydroponic)rice and cranberries$() in a $(thing)Hydroponic Planter$(). Harvest as for a quad planter. Skip the watering can."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hydroponics still need water. Place a working $(l:firmalife/irrigation)irrigation pipe$() directly under the planter. If growth stops, check the pipe and the pump's water supply."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sweeper",
+      "text": "Drive a $(thing)Sweeper$() with a rotating $(thing)axle$() underneath. It harvests planters other than Quad and Hydroponic."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/picker",
+      "text": "Power a $(thing)Picker$() with redstone from above. It reaches down to harvest Quad and Hydroponic Planters."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

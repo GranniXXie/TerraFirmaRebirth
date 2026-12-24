@@ -1,0 +1,33 @@
+{
+  "name": "Cellars",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A $(thing)cellar$() needs no $(l:firmalife/climate_station)Climate Station$(). Enclose a room spanning at most 24 blocks horizontally and 8 vertically. Use an opaque roof to avoid making a greenhouse.$(br2)The base is 4°C, not a fixed indoor temperature. Better insulation keeps the room closer to that base. See $(l:firmalifehardcore/cellar)Cellars (New)$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "firmalife:cellar",
+      "name": "Cellar Layout",
+      "text": "Legacy layout only. Ignore the station and close any gaps with insulating blocks.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/sealed_bricks",
+      "recipe2": "firmalife:crafting/sealed_brick_door"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Get $(thing)beeswax$() through $(l:firmalife/beekeeping)beekeeping$(). Start with planks, stone or full mud brick blocks (0.55), then upgrade to sealed bricks (0.75). Glass and metal blocks rate only 0.25.$(br2)The 4× double-door multiplier applies to the doors, not the room. You can also $(l:firmalife/cheese#aging)age cheese$() here."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put $(l:firmalife/food_shelves)food shelves$(), $(l:firmalife/hangers)hangers$() or large vessels inside. Check the $(thing)effective temperature$(): preservation starts at ≤ 16°C, tier 2 at ≤ 8°C and tier 3 at ≤ 0°C. Above 16°C there is no cellar bonus.$(br2)Check the room from inside with $(thing)/flhc cellar info$() (permission level 2)."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

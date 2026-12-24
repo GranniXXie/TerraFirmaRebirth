@@ -1,0 +1,28 @@
+{
+  "name": "Bodegas (nuevas)",
+  "category": "tfc:firmalifehardcore",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() detecta recintos cerrados. $(l)No hace falta estación climática.$() La base es 4°C. Un tragaluz grande puede activar el modo $(l:firmalifehardcore/greenhouse)invernadero$().$(br2)Interior = base + (exterior − base) × (1 − resistencia media).$(br2)A mayor resistencia, más se acerca la temperatura a la base."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Resistencia térmica",
+      "text": "$(li)$(thing)Alta (0,75)$(): ladrillos sellados y variantes.$()$(br)$(li)$(thing)Media (0,55)$(): bloques enteros de adobe, tierra reforzada, piedra, tierra, tablones y troncos.$()$(br)$(li)$(thing)Baja (0,25)$(): cristal, paneles de cristal, bloques de metal y depósitos de riego.$()$(br2)Puertas: media. Pon dos seguidas, una justo detrás de otra. El factor $(thing)4×$() se aplica solo a las puertas."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Conservación",
+      "text": "Cuenta la $(thing)temperatura efectiva interior$(), incluidos los límites:$(br)$(li)≤ 16°C: nivel 1.$()$(br)$(li)≤ 8°C: nivel 2.$()$(br)$(li)≤ 0°C: nivel 3.$()$(br2)Por encima de 16°C no hay bonificación. Compara la vida útil restante de alimentos de la misma tanda, no solo la temperatura exterior."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Construcción",
+      "text": "$(li)Hasta 24 bloques en horizontal y 8 en vertical.$()$(br)$(li)Pon estantes, colgadores o vasijas grandes dentro. Guarda la comida y sella las vasijas allí.$()$(br)$(li)Observa los cambios de temperatura con la señal de redstone del $(thing)termómetro$().$()$(br2)Ver $(l:firmalife/cellar)recetas de construcción$() o $(l:firmalifehardcore/climate_station)comprobaciones$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

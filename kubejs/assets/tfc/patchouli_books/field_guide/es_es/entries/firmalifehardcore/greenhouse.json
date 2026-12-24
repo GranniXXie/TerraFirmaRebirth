@@ -15,12 +15,12 @@
     {
       "type": "patchouli:text",
       "title": "Consejos de construcción",
-      "text": "$(li)Luz horizontal ≤ 24 bloques, vertical ≤ 8 bloques (según la configuración del servidor).$()$(br)$(li)Vale tanto bloques especiales de invernadero como bloques normales con nivel de resistencia térmica.$()$(br)$(li)El suelo puede ser cualquier bloque sólido.$()$(br)$(li)Coloca $(l:firmalife/planters)jardineras$() dentro para cultivar todo el año.$()"
+      "text": "$(li)Hasta 24 bloques en horizontal y 8 en vertical (según el servidor).$()$(br)$(li)Cierra el recinto con piezas de invernadero o bloques aislantes. Ver $(l:firmalife/greenhouse)techo y recetas$().$(br)$(li)Las $(l:firmalife/planters)jardineras$() sirven para cultivar, no para activar el recinto. Revisa la luz, el agua y la temperatura.$()"
     },
     {
       "type": "patchouli:text",
       "title": "Colmenas y comprobación",
-      "text": "Las colmenas y colmenas silvestres dentro de un invernadero válido usan su temperatura interior para proteger a las abejas del frío exterior (visible en el tooltip de azada y Jade).$(br2)Las abejas siguen necesitando flores cercanas y las condiciones normales de Firmalife: no producen miel automáticamente.$(br2)Si la temperatura mostrada tarda en actualizarse, ejecuta $(thing)/flbg refresh$() junto a ellas (radio 12 bloques). Usa $(thing)/flhc cellar info$() dentro para comprobar la detección del espacio."
+      "text": "En el invernadero, las $(l:tfcr/pack_changes#hives)colmenas de madera y silvestres$() usan la temperatura interior. Aún necesitan flores, colonia y panales.$(br2)Si la azada o Jade no se actualizan, usa $(thing)/flbg refresh$() cerca (radio: 12 bloques).$(br2)Comprueba el recinto desde dentro con $(thing)/flhc cellar info$() (permiso de nivel 2)."
     }
   ],
   "read_by_default": true,

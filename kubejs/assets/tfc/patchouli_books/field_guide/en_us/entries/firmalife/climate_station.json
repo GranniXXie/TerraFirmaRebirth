@@ -1,0 +1,60 @@
+{
+  "name": "Climate Station",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:climate_station",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(thing)Climate Station$() is a legacy controller. FirmaLife HardCore detects $(l:firmalife/greenhouse)greenhouses$() and $(l:firmalife/cellar)cellars$() automatically. $(l)No station is needed$(); its recipe is disabled.$(br2)Enclose the room and add a planter or food shelf. There is no need to press $(item)$(k:key.use)$() on a controller."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Legacy appearances only. Ice and water do not indicate room status in this pack.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:climate_station[stasis=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:climate_station[stasis=false]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Both rooms have the same span limits: 24 blocks horizontally and 8 vertically.$()$(br)$(li)For planting, check $(l:firmalifehardcore/greenhouse)roof coverage and temperature$().$()$(br)$(li)For storage or aging $(l:firmalife/cheese#cheesecloth)cheese$(), see $(l:firmalifehardcore/cellar)insulation and preservation$().$()",
+      "title": "Building a Room"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/climate_station",
+      "text": "Original Climate Station recipe, disabled with FirmaLife HardCore.",
+      "flag": "!mod:firmalifehardcore"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stand inside and run $(thing)/flhc cellar info$() (permission level 2). If no room is listed, check for gaps, measure the spans and put a receiver inside. See $(l:firmalifehardcore/climate_station)automatic detection$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

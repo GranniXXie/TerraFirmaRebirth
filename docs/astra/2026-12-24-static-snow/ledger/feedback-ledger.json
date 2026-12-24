@@ -368,16 +368,19 @@
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
-        "95b031e32f698c7ea00f3f22ca46b63671a5be51"
+        "95b031e32f698c7ea00f3f22ca46b63671a5be51",
+        "0f4dd70cc75d1285eb89209f6c2795a108b030b6"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-03.md#f108",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/metalworking/steel.json",
-        "RESULT-QUEST-MANUAL-1_1.md"
+        "RESULT-QUEST-MANUAL-1_1.md",
+        "RESULT-QUEST-MANUAL-P0P1.md",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/es_es/entries/metalworking/steel.json"
       ],
-      "resolution_or_next_step": "TFC 4.2.16 中文 metalworking/steel 第 8 页改为纹银 10–15%，英俄原页正确，西语缺页回退英文。待四语核书、JEI 和黑钢/钢/铋铜/纹银 50/25/15/10 实配。 QUEST-MANUAL-1_1：4.2.16 合金 JSON 与中英俄第八页一致；50/25/15/10 合法。西语独立页仍待补。"
+      "resolution_or_next_step": "TFC 4.2.16 中文 metalworking/steel 第 8 页改为纹银 10–15%，英俄原页正确，西语缺页回退英文。待四语核书、JEI 和黑钢/钢/铋铜/纹银 50/25/15/10 实配。 QUEST-MANUAL-1_1：4.2.16 合金 JSON 与中英俄第八页一致；50/25/15/10 合法。西语独立页仍待补。 QUEST-MANUAL-P0P1：补西语 metalworking/steel 独立页。四语第 8 页及 551595D5332986B2 已同步黑钢 50–55%、钢 20–25%、铋铜 10–15%、纹银（plata esterlina）10–15%，示例 50/25/15/10。待切四语核对配方页、翻页及实际熔炼。"
     },
     {
       "id": "F015",
@@ -393,7 +396,8 @@
       "code_status": "committed_static_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
-        "339ae848681bee863ade62f392ef0ccd56bb6c6d"
+        "339ae848681bee863ade62f392ef0ccd56bb6c6d",
+        "0f4dd70cc75d1285eb89209f6c2795a108b030b6"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
@@ -411,9 +415,10 @@
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/firmalife/greenhouse.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/firmalifehardcore/cellar.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/firmalifehardcore/cellar.json",
-        "RESULT-QUEST-MANUAL-1_1.md"
+        "RESULT-QUEST-MANUAL-1_1.md",
+        "RESULT-QUEST-MANUAL-P0P1.md"
       ],
-      "resolution_or_next_step": "5D2476EFA33AE63A 四语与中文地窖、温室、硬核版中英地窖说明已将泥砖整块及带支撑土改为中档，未改数值。复核本地重编包标签与资源，固定尺寸换墙实测 0.55 / 0.75。 QUEST-MANUAL-1_1：核实高档为密封砖系列，泥砖与支撑土属中档。手册空间上限文本与服务器模板 24/8 不同，待按加载值统一。"
+      "resolution_or_next_step": "5D2476EFA33AE63A 四语与中文地窖、温室、硬核版中英地窖说明已将泥砖整块及带支撑土改为中档，未改数值。复核本地重编包标签与资源，固定尺寸换墙实测 0.55 / 0.75。 QUEST-MANUAL-1_1：核实高档为密封砖系列，泥砖与支撑土属中档。手册空间上限文本与服务器模板 24/8 不同，待按加载值统一。 QUEST-MANUAL-P0P1：四语新旧地窖、温室与任务 5D2476EFA33AE63A 等已统一水平 24 / 竖直 8、泥砖整块及带支撑土中档 0.55、密封砖高档 0.75、玻璃及金属块低档 0.25；双门 4 倍只作用于门。仅文案，待实测边界及换墙。"
     },
     {
       "id": "F016",
@@ -716,9 +721,10 @@
         "context/feedback/1.1.0-feedback.md",
         "../../../config/firmalifehardcore-server.toml",
         "context/feedback/current-mod-jar-filenames.txt",
-        "RESULT-FB-02.md#f028"
+        "RESULT-FB-02.md#f028",
+        "RESULT-QUEST-MANUAL-P0P1.md"
       ],
-      "resolution_or_next_step": "硬核版按有效温度从 ≤0、≤8、≤16°C 判档。对照同批食品在 1、0、−1°C 的特质、实际寿命、刷新与重登，不改数值。"
+      "resolution_or_next_step": "硬核版按有效温度从 ≤0、≤8、≤16°C 判档。对照同批食品在 1、0、−1°C 的特质、实际寿命、刷新与重登，不改数值。 QUEST-MANUAL-P0P1：补充静态证据：以本地重编 HardCore 为准，tierFromTemperature 在 ≤0°C 返回 3，但 traitForTier 和食品架、悬挂架的分支只显式处理 1、2，3 走默认基础特质。可能解释倒退，非实机结论；本轮仅按配置写温度档位。需用同批食物在 1/0/−1°C 对照特质与剩余寿命，另行核修。"
     },
     {
       "id": "F029",

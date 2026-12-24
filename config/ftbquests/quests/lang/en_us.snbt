@@ -908,11 +908,11 @@
 	]
 	quest.1DAD44FCD6E74DC0.title: "Damage Types"
 	quest.1DD8C59B7FC94A8A.quest_desc: [
-		"Greenhouse crops need planters, and different planters grow different crops — the seed tooltip tells you which one it needs."
+		"Check which planter suits your seed: large for tomatoes, quad for carrots, hydroponic for rice, hanging for banana saplings. See Greenhouse Crops in the Field Guide for the full table."
 		""
-		"Planters can be fertilized like farmland, but need watering every so often. Unwatered crops won't grow. Build an automatic irrigation system or water by hand with a watering can."
+		"Water regular planters with a watering can or sprinkler. For hydroponics, run a pipe with water directly below the planter; the can is no substitute."
 		""
-		"Crops have preferred temperature ranges — even in a greenhouse they can be too cold or too hot. Aim at a crop to see whether the temperature suits it."
+		"No growth? Hold a hoe and check greenhouse status and skylight, then temperature, water and nutrients."
 	]
 	quest.1DD8C59B7FC94A8A.quest_subtitle: "Time to water every day"
 	quest.1DD8C59B7FC94A8A.title: "Planters"
@@ -985,9 +985,7 @@
 		""
 		"If the contraption has a container, drops go into it."
 	]
-	quest.2121C8FA109E1C34.quest_desc: [
-		"Blue steel requires weak blue steel first — an alloy of black steel, steel, bismuth bronze and sterling silver."
-	]
+	quest.2121C8FA109E1C34.quest_desc: ["Blue steel requires weak blue steel first — an alloy of black steel, steel, bismuth bronze and sterling silver."]
 	quest.2121C8FA109E1C34.title: "Sterling Silver Ingot"
 	quest.2199434138EE8F2D.quest_desc: [
 		"The space helmet, fed by a pressurized air supply, lets you breathe in space and underwater; the jetpack toggles with G, burns fuel for thrust, briefly defies gravity when you hold space, and doubles as an air supply for the helmet."
@@ -1228,13 +1226,13 @@
 		"Cranes can be chained — see the Ponder scene for usage."
 	]
 	quest.2949C7D752F14BA5.quest_desc: [
-		"Greenhouse irrigation is driven by the pump station. Find water near the greenhouse, mount the pump station above it and hook up power — it is now a true fluid container with 500 mB storage; each irrigation tank stacked above adds 500 mB (up to 3), fill rate scales with speed, and fluid pipes work too."
+		"Put the pumping station directly over a water source and drive it with mechanical power. Faster rotation speeds up refilling. It holds 500 mB plus 500 mB per irrigation tank stacked directly above (up to 3)."
 		""
-		"Sprinklers no longer spray forever — each spray consumes 5 mB of stored water. Whether water arrives depends on pump pressure: pressure = pump height + tank count + speed − sprinkler height; zero or above means it works. Even unpowered, height difference plus tank water can barely supply it."
+		"Put the sprinkler in a valid greenhouse. Each spray needs 5 mB and pressure ≥ 0. Pressure = pump Y + counted tanks + RPM (rounded down) − sprinkler Y. With no rotation, gravity may still deliver stored water."
 		""
-		"Copper pipes run at most 32 blocks. Replacing one greenhouse wall with the connector keeps the seal even with pipes passing through a wall-embedded irrigation tank — it's a natural wall-penetrating port and doubles as greenhouse wall."
+		"The pipe search stops at 64 steps; that is not the pumping height. Try a short run. Regular and oxidized pipes do not join directly. Cross walls with greenhouse ports or embedded tanks."
 		""
-		"Finally, place sprinklers above or below any pipe. A downward sprinkler covers a 5x5x6 area centered one block below it; an upward one is the reverse."
+		"Feed a hanging sprinkler from above. It covers a 5×5 area on each of the 6 layers below. Reverse this for the floor sprinkler. Look for droplets."
 	]
 	quest.2949C7D752F14BA5.quest_subtitle: "No more daily watering"
 	quest.2949C7D752F14BA5.title: "Automatic Irrigation"
@@ -1704,17 +1702,13 @@
 	quest.35EB4D21853E71CD.quest_subtitle: "The stone from the stars"
 	quest.35EB4D21853E71CD.title: "Levitating Stone"
 	quest.35EDA0570B25B5B7.quest_desc: [
-		"For the glass task, collect one clear or stained glass block (orange counts), not a pane. Collect a greenhouse block and a planter separately."
+		"&6Collect for the quest:&r one greenhouse block, one clear or stained glass block (orange counts) and one planter. Panes do not count. The quest checks items, not the room."
 		""
-		"Greenhouse blocks come in four materials — treated wood, copper, iron, stainless steel — all valid for greenhouse walls. They no longer have tiers or crop restrictions; a greenhouse is judged on three things only: whether the space is enclosed, the ratio of glass in the roof, and the walls' insulation."
+		"&4Room check:&r enclose the space (up to 24 blocks across and 8 high). At least 50% of the roof must be qualifying glass with clear sky above. No Climate Station. Mix treated wood, copper, iron and stainless steel freely; there are no tiers."
 		""
-		"Building is simple: enclose a space (floor is your choice), and let more than half the roof be sky-visible glass. The system scans automatically every 5 seconds — no extra devices needed."
+		"&4A planter holds crops. It is not required for greenhouse detection.&r Sprinklers also receive greenhouse status. An empty room with no receivers may drop out of tracking when rechecked."
 		""
-		"&4Key point: an enclosed space alone is NOT a greenhouse — you must place planters inside before it starts working. Only planters judged 'in a valid greenhouse' let crops grow year-round; aim at a planter to see its current status."
-		""
-		"Once built: place planters → sow seeds (each seed says which planter it needs) → ensure water supply (pump station + irrigation tanks, see later quests) → aim at crops to check temperature. With all that, crops grow year-round regardless of season or latitude."
-		""
-		"Except for stainless steel, greenhouse blocks slowly weather and look aged — purely cosmetic. For a warmer interior, choose wall materials with higher thermal resistance; see the 'Cellar' section."
+		"Match the planter to the seed and leave skylight above it. Hold a hoe to check status, then check temperature, water and nutrients. For insulation, see Cellars."
 	]
 	quest.35EDA0570B25B5B7.title: "Building a Greenhouse"
 	quest.35F4AC7FB65C9134.quest_desc: [
@@ -2664,9 +2658,7 @@
 	]
 	quest.54DE12BD51525A1F.quest_subtitle: "Fermentation"
 	quest.54DE12BD51525A1F.title: "Yeast"
-	quest.551595D5332986B2.quest_desc: [
-		"Mix black steel, steel, bismuth bronze, and sterling silver in the right proportions to get weak blue steel."
-	]
+	quest.551595D5332986B2.quest_desc: ["Weak blue steel by volume: 50–55% black steel, 20–25% steel, 10–15% bismuth bronze, 10–15% sterling silver. Example in that order: 50/25/15/10 = 100%."]
 	quest.551595D5332986B2.quest_subtitle: "Blue steel, lite edition"
 	quest.553B6BDFE376C572.quest_desc: [
 		"Cookie dough must be made in a mixing bowl — three kinds of cookies in total. Cookie dough can only be baked in an oven."
@@ -2973,11 +2965,11 @@
 	]
 	quest.5D23F7FDFBBEEA0F.title: "Contraption Control"
 	quest.5D2476EFA33AE63A.quest_desc: [
-		"The cellar preserves food in bulk — the colder, the longer it keeps. The new cellar no longer needs a weather station: enclose a space with well-insulated blocks and the system recognizes it automatically, granting preservation to containers inside. The sealed blocks and sealed doors that make up a cellar need beeswax to craft."
+		"No Climate Station is needed. Enclose a room up to 24 blocks across and 8 high. Use an opaque roof to avoid making a greenhouse. A cellar's base is 4°C; the actual temperature also depends on outdoor temperature and average resistance."
 		""
-		"Walls come in three thermal-resistance tiers: high (sealed bricks and their variants), medium (full mud brick blocks, supported dirt, stone, cobblestone, dirt, planks, logs, support beams, etc.), low (glass, metal blocks). Build with high-resistance blocks where you can. Doors count as medium, and double doors give a 4x bonus — remember to install double doors. Max size: 15 blocks horizontally, 5 vertically."
+		"High (0.75): sealed bricks and variants (need beeswax). Medium (0.55): full mud brick blocks, reinforced soil, stone, cobble, dirt, planks and logs. Low (0.25): glass and metal blocks. Doors count as medium. Put two doors one directly behind the other; the 4× multiplier applies only to them."
 		""
-		"Preservation starts at 16°C or below, improves at 8°C or below, and is best below 0°C. Digging a cellar in a cold biome gets twice the result with half the effort. Hold a support beam in your main hand and a hammer in your off-hand and right-click dirt or grass to reinforce it into supported dirt — it resists collapse and provides medium insulation for cellar walls."
+		"Effective indoor temperature sets the tier: ≤ 16°C for 1, ≤ 8°C for 2, ≤ 0°C for 3. No cellar bonus above 16°C. Compare food from the same batch. To reinforce dirt or grass, use a support beam in your main hand with a hammer in your off hand."
 		""
 		"After building, you must place matching containers inside to finish: food shelves preserve most foods, hanging racks preserve meat, and large vessels and cheese wheels benefit too. &4Note: only containers inside a valid space get preservation — outside, they're ordinary furniture.&r A thermometer's redstone signal strength helps you gauge the indoor temperature."
 	]
@@ -3685,15 +3677,13 @@
 	]
 	quest.7462F6172057CEDB.title: "Ice Cream"
 	quest.746A9E679F0E48FA.quest_desc: [
-		"The greenhouse lets your crops grow year-round, ignoring season and latitude. It grows fruit trees, crops, and bushes."
+		"Start with a small greenhouse to extend the growing season. FirmaLife HardCore detects the room automatically. You need neither a Climate Station nor material upgrades."
 		""
-		"The new greenhouse no longer needs a weather station — the system auto-detects qualifying enclosed spaces: up to 24 blocks horizontally and 8 vertically, with at least half the roof made of sky-visible glass."
+		"Enclose a room spanning up to 24 blocks horizontally and 8 vertically. &4At least 50% of the roof must be qualifying glass open to the sky&r. Exactly half counts."
 		""
-		"Three essentials, all required: an &4enclosed space&r, a &4roof of which over half is sky-visible glass&r, and &4planters placed inside&r. An empty house won't grow anything — crops go in planters."
+		"Use clear or stained glass blocks, TFC poured glass or greenhouse roof pieces. Panes and wall panels do not count. Check for tree cover or another floor blocking the sky."
 		""
-		"\"Glass\" here is broad: vanilla stained glass, TFC poured glass, and the greenhouse block's roof and wall panels all count. But note — roof blocks must see the sky directly; anything stacked above voids them."
-		""
-		"More glass roofing means a warmer interior: base temperature starts at 4°C and a full glass roof reaches 44°C. Wall insulation (thermal resistance) decides how stable the temperature stays. Yield trails farmland, but maturity is faster — a greenhouse at scale can even beat open fields."
+		"For qualifying roof fraction p, the greenhouse base is 4 + 40p (°C): 24°C at half coverage, 44°C at full coverage. Outdoor temperature and average thermal resistance affect the actual reading. Check for heat or cold stress."
 	]
 	quest.746A9E679F0E48FA.title: "Greenhouse"
 	quest.7499A6AE4621A389.quest_desc: [

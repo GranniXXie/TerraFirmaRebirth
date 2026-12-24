@@ -1,0 +1,23 @@
+{
+  "name": "地窖与温室系统",
+  "category": "tfc:firmalifehardcore",
+  "icon": "minecraft:clock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() 用自动检测取代气象站。原配方已停用。封闭空间的水平跨度最多 24 格，竖直最多 8 格。$(br2)见天的合格玻璃顶占屋顶的 50% 或以上时，按$(l:firmalifehardcore/greenhouse)温室$()计算基准温度。否则基准为 4°C。$(l:firmalifehardcore/cellar)地窖保鲜$()看有效室温。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "接收方",
+      "text": "改动墙体、门或接收方后，系统会重新检查。没有接收方的空房可能不再被跟踪。$(br2)$(li)存粮：把$(l:firmalife/food_shelves)食品架$()、$(l:firmalife/hangers)悬挂架$()或大陶缸放在室内。$()$(br)$(li)种植：$(l:firmalife/planters#planters)种植盆$()和洒水器都接收温室状态。盆用于种植，不决定温室类型。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "检查与权限",
+      "text": "先拿锄头看种植盆，检查屋顶遮挡、孔洞和跨度。$(br2)$(thing)权限等级 2$()：在室内用 $(thing)/flhc cellar info$() 查当前位置，$(thing)/flhc cellar list$() 列出本维度的空间。$(br2)$(thing)等级 4$()：recalc 强制重扫，clear 清空跟踪缓存。建造无需指令。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

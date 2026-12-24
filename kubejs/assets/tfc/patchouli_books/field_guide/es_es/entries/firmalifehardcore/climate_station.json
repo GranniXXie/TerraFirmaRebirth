@@ -1,0 +1,23 @@
+{
+  "name": "Bodegas e invernaderos",
+  "category": "tfc:firmalifehardcore",
+  "icon": "minecraft:clock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() sustituye la estación climática por la detección automática. Su receta está desactivada. Límites: 24 bloques en horizontal y 8 en vertical.$(br2)Si el cristal válido con cielo despejado cubre al menos el 50% del techo, se usa la base del $(l:firmalifehardcore/greenhouse)invernadero$(). Si no, la base es 4°C. La $(l:firmalifehardcore/cellar)conservación$() depende de la temperatura efectiva."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Receptores",
+      "text": "Los cambios de paredes, puertas o receptores provocan una revisión. Una sala vacía puede dejar de registrarse.$(br2)$(li)Comida: coloca $(l:firmalife/food_shelves)estantes$(), $(l:firmalife/hangers)colgadores$() o vasijas grandes.$()$(br)$(li)Cultivos: las $(l:firmalife/planters#planters)jardineras$() y los aspersores reciben el efecto. La jardinera no define el recinto.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Comprobaciones",
+      "text": "Revisa la jardinera con la azada y busca sombras, huecos y dimensiones excesivas.$(br2)$(thing)Permiso de nivel 2$(): usa $(thing)/flhc cellar info$() dentro o $(thing)/flhc cellar list$() para la dimensión.$(br2)$(thing)Nivel 4$(): recalc repite el análisis y clear borra la caché. Para construir no necesitas comandos."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}
