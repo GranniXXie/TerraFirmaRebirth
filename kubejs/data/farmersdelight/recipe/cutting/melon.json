@@ -4,13 +4,13 @@
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"item": "tfc:melon"
 				},
 				{
-					"item": "tfc:melon"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		}
 	],
 	"result": [

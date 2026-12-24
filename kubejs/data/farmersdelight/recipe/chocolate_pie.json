@@ -13,24 +13,24 @@
 		"b": {
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"item": "firmalife:food/cocoa_powder"
 				},
 				{
-					"item": "firmalife:food/cocoa_powder"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		"c": {
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"item": "farmersdelight:pie_crust"
 				},
 				{
-					"item": "farmersdelight:pie_crust"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		}
 	},
 	"pattern": [

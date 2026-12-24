@@ -8,24 +8,24 @@
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"item": "tfc:food/baked_potato"
 				},
 				{
-					"item": "tfc:food/baked_potato"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"tag": "c:foods/cooked_beef"
 				},
 				{
-					"tag": "c:foods/cooked_beef"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"fluid": {

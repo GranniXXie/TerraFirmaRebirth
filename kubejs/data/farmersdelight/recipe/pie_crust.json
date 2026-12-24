@@ -15,13 +15,13 @@
 		"b": {
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"tag": "c:foods/dough"
 				},
 				{
-					"tag": "c:foods/dough"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		"c": {
 			"fluid": {

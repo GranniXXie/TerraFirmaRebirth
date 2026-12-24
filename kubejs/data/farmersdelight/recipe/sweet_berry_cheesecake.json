@@ -20,24 +20,24 @@
 		"b": {
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"tag": "farmerstfc:berry"
 				},
 				{
-					"tag": "farmerstfc:berry"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		"c": {
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"item": "farmersdelight:pie_crust"
 				},
 				{
-					"item": "farmersdelight:pie_crust"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		}
 	}
 }

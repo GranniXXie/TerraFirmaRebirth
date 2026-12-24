@@ -8,13 +8,13 @@
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"item": "tfc:food/onion"
 				},
 				{
-					"item": "tfc:food/onion"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"fluid": {
@@ -26,57 +26,57 @@
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
-				},
-				{
 					"item": "tfc:food/baked_potato"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
-				{
-					"type": "tfc:not_rotten"
-				},
 				{
 					"tag": "c:foods/cooked_mutton"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
-				{
-					"type": "tfc:not_rotten"
-				},
 				{
 					"tag": "c:foods/cooked_mutton"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
-				{
-					"type": "tfc:not_rotten"
-				},
 				{
 					"tag": "c:foods/cooked_mutton"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
-				{
-					"type": "tfc:not_rotten"
-				},
 				{
 					"tag": "farmerstfc:berry"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"item": "minecraft:bowl"
@@ -84,13 +84,13 @@
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"tag": "farmerstfc:berry"
 				},
 				{
-					"tag": "farmerstfc:berry"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		}
 	]
 }

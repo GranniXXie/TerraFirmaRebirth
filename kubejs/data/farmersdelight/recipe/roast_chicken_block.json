@@ -8,57 +8,57 @@
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"item": "tfc:food/onion"
 				},
 				{
-					"item": "tfc:food/onion"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
-				{
-					"type": "tfc:not_rotten"
-				},
 				{
 					"item": "minecraft:egg"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
-				{
-					"type": "tfc:not_rotten"
-				},
 				{
 					"tag": "c:foods/bread"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
-				{
-					"type": "tfc:not_rotten"
-				},
 				{
 					"item": "tfc:food/carrot"
+				},
+				{
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"children": [
 				{
-					"type": "tfc:not_rotten"
+					"tag": "farmerstfc:foods/cooked_chicken_type"
 				},
 				{
-					"tag": "farmerstfc:foods/cooked_chicken_type"
+					"type": "tfc:not_rotten"
 				}
 			],
-			"type": "neoforge:intersection"
+			"type": "tfc:and"
 		},
 		{
 			"fluid": {
