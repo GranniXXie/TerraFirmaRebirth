@@ -371,15 +371,21 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "泥砖和支撑土在四语任务书中标错热阻（P007、P008、P009、P010、P011、P012、P013、P023、P025、P130、P197、P311）",
       "codex_evidence_status": "静态核实",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "open_actionable",
+      "related_ids": [
+        "F028"
+      ],
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "../../../config/firmalifehardcore-server.toml",
+        "../../../kubejs/data/firmalifehardcore/tags/block/thermal_insulation/medium.json",
+        "../../../config/ftbquests/quests/chapters/1DB0103735EB5676.snbt",
+        "RESULT-FB-02.md#f015"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "泥砖整块及支撑土为中档 0.55，密封砖系列高档 0.75。保留数值，固定尺寸换墙实测；5D2476EFA33AE63A 四语与手册留 FB-03。"
     },
     {
       "id": "F016",
@@ -387,15 +393,25 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "玻璃吹制有四组相同原料、相同步骤（P396）",
       "codex_evidence_status": "静态核实",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F019",
+        "D11"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "fbc3a0857bb763ddf907732b846145b67a417fc0"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/data/kaleidoscopetfctavern/recipe/glassworking/kaleidoscope_tavernempty_bottle_1.json",
+        "../../../kubejs/data/kaleidoscopetfctavern/recipe/glassworking/kaleidoscope_tavernempty_bottle_2.json",
+        "../../../kubejs/data/kaleidoscopetfctavern/recipe/glassworking/kaleidoscope_tavernempty_bottle_3.json",
+        "../../../kubejs/data/kaleidoscopetfctavern/recipe/glassworking/kaleidoscope_tavernempty_bottle_4.json",
+        "RESULT-FB-02.md#f016"
+      ],
+      "resolution_or_next_step": "四条空瓶同 ID 覆盖为吹、夹、吹、锯，样本静态冲突消除；四种玻璃原料分测新旧工序、酒瓶和 6 只酒杯，D11 任务条件另案。"
     },
     {
       "id": "F017",
@@ -403,15 +419,23 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "未完成纸浆注液指定原版水（P322）",
       "codex_evidence_status": "静态核实",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F062"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "fb93738eb51fee11c8cb6f9c19adf269855b0f91"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "../../../kubejs/server_scripts/recipes/create/remove.js",
+        "../../../kubejs/server_scripts/tags/item.js",
+        "RESULT-FB-02.md#f017"
+      ],
+      "resolution_or_next_step": "纸浆分步注液限 #tfc:any_fresh_water，仍 200 mB。记录静水、河水与泵内实际 ID，测连续两轮及盐水、温泉、欠量拒收。"
     },
     {
       "id": "F018",
@@ -419,15 +443,22 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "灌溉喷头在有压力时不喷水（P362）",
       "codex_evidence_status": "上游有修复",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "upstream_version_may_fix",
+      "related_ids": [
+        "F057",
+        "F101"
+      ],
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "../../../config/firmalife-server.toml",
+        "../../../config/firmalifehardcore-server.toml",
+        "RESULT-FB-02.md#f018"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "FirmaLife 3.0.16 有上游喷头修订，硬核版还介入管网判定。对照短直管测泵存量、转速、耗水及根部湿度，不据版本关闭。"
     },
     {
       "id": "F019",
@@ -435,15 +466,27 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "甜浆果汁能生产却找不到入桶路径（P081、P145、P246、B06）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F016",
+        "F059",
+        "F062",
+        "F039"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "fb93738eb51fee11c8cb6f9c19adf269855b0f91",
+        "611959fe362717a3cc34f4ceeae1c69e4d3b4ec5"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/tags/fluid.js",
+        "../../../kubejs/server_scripts/recipes/tavern_berry.js",
+        "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
+        "RESULT-FB-02.md#f019"
+      ],
+      "resolution_or_next_step": "甜浆果汁加入 TFC 木桶与大桶白名单，显式注液仅收默认空桶。与葡萄汁对照满 1000 mB 取液、管道、注液器及 4000 mB 森罗酒桶，逐段记首个失败点。"
     },
     {
       "id": "F020",
@@ -451,15 +494,24 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "热解石墨粉有加热配方却可能不能升温（P324）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F045",
+        "F024"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "f51ffd5f1251f40f3c1f37358e52ee883cf2dd1a"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/recipes/tfc/tfc.js",
+        "../../../kubejs/data/immersiveengineering/tfc/item_heat/dust_hop_graphite.json",
+        "../../../config/ftbquests/quests/chapters/4EBBE730662AEE77.snbt",
+        "RESULT-FB-02.md#f020"
+      ],
+      "resolution_or_next_step": "仅 HOP 粉补 0.7 热容，保留 1540°C。比较新旧物品热组件、风箱木炭炉入槽和出锭；另验 697A86EBB3FDC50C 的粉制电极。"
     },
     {
       "id": "F021",
@@ -467,15 +519,24 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "凿子、小刀等工具一次加工就消失（P053、P166、P228、P264）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F058",
+        "F061"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "51a8ec9d981d516376b04f4bc592c9256c4127da"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/data/create/tags/recipe_serializer/automation_ignore.json",
+        "../../../kubejs/server_scripts/recipes/tfc/stone_processing.js",
+        "../../../config/create-server.toml",
+        "RESULT-FB-02.md#f021"
+      ],
+      "resolution_or_next_step": "用 Create 序列化器排除标签阻止高级无序合成在空余物上下文吞工具；影响机械合成器及动态结果。保留机械手正常磨损。分测新铜／铁凿与刀、末耐久及旧自动线。"
     },
     {
       "id": "F022",
@@ -483,15 +544,25 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "工作盆不识别热源或超级加热（P021、P073、P225、P025）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F030",
+        "F041",
+        "F046"
+      ],
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "../../../config/woodencog-common.toml",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "../../../kubejs/data/createliquidfuel/compat/high_power_biodiesel.json",
+        "../../../kubejs/server_scripts/portable_engine_fill.js",
+        "RESULT-FB-02.md#f022"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "Create 要求 SEETHING，木炭炉按方块档位，Wooden Cog 自有配方另读实温。液体燃料 3.0.0 仍有旧格式回退。用高岭土比烈焰蛋糕、两种柴油及木炭炉 6／7 档，记录实际状态和产物。"
     },
     {
       "id": "F023",
@@ -499,15 +570,21 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "铺路任务只认红砖，EMI 找不到路（P100、P137、P138）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "open_actionable",
+      "related_ids": [
+        "F021"
+      ],
+      "code_status": "patch_planned",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "../../../config/ftbquests/quests/chapters/4F8BDDA81B610A6E.snbt",
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "RESULT-FB-02.md#f023"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "426E11D4D6257FD2 的石砖子项只收红砖成路三形态，另两项收材料。未改；核准 #rnr:sett_road_items 和旧进度兼容，分测石砖、成路、石板、石子与 EMI。"
     },
     {
       "id": "F024",
@@ -515,15 +592,23 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "多方块钢块的生存获取路径（P242、B18）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F020",
+        "F049",
+        "F102"
+      ],
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/recipes/ie/remove.js",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "../../../config/ftbquests/quests/chapters/4EBBE730662AEE77.snbt",
+        "RESULT-FB-02.md#f024"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "IE 通用匹配器允许同方块储存标签的 TFC 镀钢块。保留压块／模具删除；磨粉机 1、电弧炉 6、斗轮 9 个储存位与钢板块分开验证成型及拆解。另补高炉零件 ID。"
     },
     {
       "id": "F025",
@@ -579,15 +664,20 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "地窖 0°C 附近保鲜等级疑似倒退（P203、P204、P205、P206）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F015"
+      ],
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "../../../config/firmalifehardcore-server.toml",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "RESULT-FB-02.md#f028"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "硬核版按有效温度从 ≤0、≤8、≤16°C 判档。对照同批食品在 1、0、−1°C 的特质、实际寿命、刷新与重登，不改数值。"
     },
     {
       "id": "F029",
@@ -611,15 +701,20 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "焦煤块与烟煤的燃料兼容性（P019、P071）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "open_actionable",
+      "related_ids": [
+        "F022"
+      ],
+      "code_status": "patch_planned",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "../../../kubejs/server_scripts/recipes/create/create.js",
+        "RESULT-FB-02.md#f030"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "TFC+IE 为焦炭块提供 1550°C 燃料数据，但所查入炉标签只见焦炭单件，烟煤走 coals。未改；先取最终 forge_fuel，再逐项分测木炭炉与燃烧室。"
     },
     {
       "id": "F031",
@@ -668,15 +763,21 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "轨道或砂轮要求原版石质半砖（P044、P116）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "open_actionable",
+      "related_ids": [
+        "F029",
+        "F111"
+      ],
+      "code_status": "patch_planned",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "../../../kubejs/server_scripts/recipes/create/remove.js",
+        "RESULT-FB-02.md#f033"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "砂轮原版数据直接写石台阶，轨道序列另查 create:sleepers。未改；先核最终有效配方和标签，分别测原版、安山岩与另一种 TFC 平滑半砖。"
     },
     {
       "id": "F034",
@@ -732,15 +833,22 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "群峦岩浆块无法水洗成黑曜石（P069、P304）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "current_audit_status": "open_actionable",
+      "related_ids": [
+        "F034",
+        "F111"
+      ],
+      "code_status": "patch_planned",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "../../../kubejs/server_scripts/tags/block.js",
+        "../../../kubejs/server_scripts/recipes/create/remove.js",
+        "RESULT-FB-02.md#f037"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "Create 原水洗只收原版岩浆块，烹饪用方块标签不是水洗输入。未改；核最终配方冲突，同风扇对照原版和七种 TFC 物品，含流纹岩。"
     },
     {
       "id": "F038",
@@ -860,15 +968,26 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "高炉保温板目标熔点与设备不符（P167）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F020",
+        "F064",
+        "F102",
+        "D27"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "f51ffd5f1251f40f3c1f37358e52ee883cf2dd1a"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/recipes/tfc/tfc.js",
+        "../../../kubejs/server_scripts/recipes/tfc/remove.js",
+        "../../../kubejs/data/tfcbetterbf/tfc/item_heat/insulation.json",
+        "RESULT-FB-02.md#f045"
+      ],
+      "resolution_or_next_step": "保温板按 600 单位锻铁件补热容 17.142857，不降 1535°C。分设备验入槽、实温、600 mB 铸铁回收及冷板用于耐火砖。"
     },
     {
       "id": "F046",
@@ -1068,15 +1187,23 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "粗面团与面包面团的搅拌路径混淆（P138、P212）",
       "codex_evidence_status": "信息有分歧",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F021",
+        "F061"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "51a8ec9d981d516376b04f4bc592c9256c4127da"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/data/create/tags/recipe_serializer/automation_ignore.json",
+        "../../../kubejs/server_scripts/recipes/create/dough_mixing.js",
+        "RESULT-FB-02.md#f058"
+      ],
+      "resolution_or_next_step": "保留六谷物两套原生搅拌，F021 排除高级无序回退。用水和酵种液各 100 mB 分测，核甜味剂标签、选中配方、产量及显示。"
     },
     {
       "id": "F059",
@@ -1084,15 +1211,23 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "变压器油桶要求与实际材料显示矛盾（P226、P227、P228）",
       "codex_evidence_status": "信息有分歧",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F019",
+        "F062"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "611959fe362717a3cc34f4ceeae1c69e4d3b4ec5"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/tags/fluid.js",
+        "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
+        "RESULT-FB-02.md#f059"
+      ],
+      "resolution_or_next_step": "保护显式油类注液不覆盖满桶。核变压器等三配方实际 ID、1000 mB 变压器油木桶组件、余桶与钢桶，显示矛盾未验。"
     },
     {
       "id": "F060",
@@ -1132,15 +1267,26 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "桶无法装水与缺少铁桶（P263、Q05）",
       "codex_evidence_status": "信息有分歧",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "current_audit_status": "runtime_reproduction_required",
+      "related_ids": [
+        "F005",
+        "F017",
+        "F019",
+        "F059"
       ],
-      "resolution_or_next_step": ""
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "611959fe362717a3cc34f4ceeae1c69e4d3b4ec5"
+      ],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/recipes/fluid_bucket_fixes.js",
+        "../../../kubejs/server_scripts/tags/fluid.js",
+        "../../../config/tfc-server.toml",
+        "RESULT-FB-02.md#f062"
+      ],
+      "resolution_or_next_step": "仅保护显式空木桶注液，未开放铁桶。分手持和注液器测三种桶、静水、流动河水与海水，回归原内容保留及制酸。"
     },
     {
       "id": "F063",
@@ -1292,15 +1438,18 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "羊毛纱熏肉需要先卤制（B07）",
       "codex_evidence_status": "静态核实",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "no_change_by_design",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "../../../config/firmalife-server.toml",
+        "context/feedback/current-mod-jar-filenames.txt",
+        "RESULT-FB-02.md#f104"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "熏肉需未腐、未熏且带 tfc:brined 的生肉；配置范围 6。同批生肉、仅盐腌与已卤制肉，从近距离篝火起测交互和边界。"
     },
     {
       "id": "F111",
@@ -1308,15 +1457,22 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "群峦沙砾与原石在部分机械动力机器中不通用（B14）",
       "codex_evidence_status": "待补证",
-      "current_audit_status": "pending_current_audit",
-      "related_ids": [],
+      "current_audit_status": "evidence_insufficient",
+      "related_ids": [
+        "F029",
+        "F033",
+        "F037"
+      ],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_blocked",
       "commit_shas": [],
       "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+        "context/feedback/1.1.0-feedback.md",
+        "../../../kubejs/server_scripts/const/tfc.js",
+        "../../../kubejs/server_scripts/recipes/tfc/stone_processing.js",
+        "RESULT-FB-02.md#f111"
       ],
-      "resolution_or_next_step": ""
+      "resolution_or_next_step": "脚本 20 种岩性未含凝灰岩，不能认定为玩家所指。需机器及配方 ID；用安山岩、凝灰岩和另一岩性对照粉碎与压实。"
     },
     {
       "id": "F112",
