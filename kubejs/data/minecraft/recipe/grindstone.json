@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "minecraft:planks"
+    },
+    "-": [
+      {
+        "item": "minecraft:stone_slab"
+      },
+      {
+        "tag": "c:stones/smooth_slabs"
+      }
+    ],
+    "I": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "I-I",
+    "# #"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:grindstone"
+  }
+}
