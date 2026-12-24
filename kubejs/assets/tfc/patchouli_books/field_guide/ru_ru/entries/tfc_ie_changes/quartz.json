@@ -1,0 +1,40 @@
+{
+  "name": "Кварцевые жеоды",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "minecraft:quartz",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:quartz",
+      "title": "Сбор кварца",
+      "link_recipes": false,
+      "text": "За малый, средний или большой кристалл кирка даёт 1 кварц, а за зрелую друзу — 2. Разбейте блок кварца из TFC IE киркой на разделочной доске и получите 4 кварца."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " Q ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "Q": "tfc_ie_addon:mineral/quartz_cluster",
+          "0": "tfc_ie_addon:mineral/budding_quartz"
+        }
+      },
+      "name": "Сохраните основу",
+      "text": "Оставьте блок под друзой. На нём вырастут новые кристаллы.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

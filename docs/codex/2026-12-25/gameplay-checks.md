@@ -47,6 +47,14 @@
 
 单独破坏已标记部件的战利品也返回一块镀钢块。更新前已经组装且没有记录来源的设备无法推断原料，别用旧设备验证新回收逻辑。
 
+## 石英芽与掉落
+
+小、中、大石英芽的表曾要求未安装的 Mekanism 提供石英粉。这三种方块在整合包里实际存在，旧表载入失败会影响开采。现在沿用现有的成熟晶簇与砧板配方，统一掉落原版石英。四语手册在沉浸工程联动章节里解释采集时机、保留母岩和拆分石英块。原料名称相近时，以物品 ID 和实际可用配方为准。
+
+在测试场用探针摆放带母岩的三个生长阶段和成熟晶簇。无 OP 生存角色用无附魔钢镐调用正常破坏流程，四次都成功。对照战利品表预览和世界内生成的掉落实体，依次收到 1、1、1、2 份 minecraft:quartz，四个母岩保留。确认 farmersdelight:cutting/quartz 配方已注册。这次没有等待自然生长，也没有测试时运、精准采集或实际的砧板拆分。
+
+Aquaculture 没有安装。五份旧宝箱数据现在仅在对应模组加载时启用，避免其中两张旧表在本包里无条件解析。没有验证把 Aquaculture 加回来之后的旧格式兼容性。此次未安装额外前置。
+
 ## 野生动物与群峦
 
 已安装 [Untamed Wilds CE](https://www.curseforge.com/minecraft/mc-mods/untamed-wilds-ce) 1.2 和 [TFC Field Butchery](https://www.curseforge.com/minecraft/mc-mods/tfc-field-butchery) 0.1.0-beta。保留这对组合。原本主要的兼容问题在新地形的动物品种选择。
@@ -60,9 +68,12 @@
 从本次合入的实例导出物品与流体注册表，以及实际载入的配方 ID 数组。用 Python 3.10 或更新版本在仓库根目录运行。检查不改存档。
 
     python tools/check_guides.py --registry path/to/registry.json
+    python tools/check_loot.py path/to/registry.json --absent aquaculture
     python tools/audit_field_guide.py path/to/mods path/to/recipes.json
 
 第一份导出是含 items 和 fluids 两个字符串数组的 JSON 对象，第二份是配方标识组成的 JSON 数组。静态脚本核对任务 ID、依赖、翻译、图片、手册锚点和配方。资源包优先级、模型、任务提交和界面显示仍以实际进游戏为准。
+
+掉落检查只遍历整合包自己的 kubejs/data 目录。确认没有安装 Aquaculture 后，使用上面的 --absent 参数。本次 89 个生效表含 334 个直接物品条目，全部可在导出的物品表中找到。跳过 5 个带有对应加载条件的宝箱表。若装回该模组，应去掉参数并重新导出注册表。脚本不模拟时运、爆炸、标签或第三方 JAR 的内容。
 
 ## 温室、养蜂与保存
 

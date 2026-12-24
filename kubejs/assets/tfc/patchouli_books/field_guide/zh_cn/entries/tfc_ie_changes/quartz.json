@@ -1,0 +1,40 @@
+{
+  "name": "石英晶洞",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "minecraft:quartz",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:quartz",
+      "title": "采集石英",
+      "link_recipes": false,
+      "text": "在晶洞里寻找长在母岩上的石英芽。用镐采下小型、中型或大型石英芽，每个掉落 1 份石英。耐心等到晶簇长成，就能采到 2 份。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " Q ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "Q": "tfc_ie_addon:mineral/quartz_cluster",
+          "0": "tfc_ie_addon:mineral/budding_quartz"
+        }
+      },
+      "name": "留住母岩",
+      "text": "只采上面的晶体，留下底部的母岩，它还能继续长出石英芽。砧板上用镐处理沉浸工程联动的石英块，一块可得 4 份石英。",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

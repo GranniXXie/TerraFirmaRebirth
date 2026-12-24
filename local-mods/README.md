@@ -79,7 +79,7 @@ All Rights Reserved: do not put the JAR in overrides or mirror the binary. See t
 | `tracks_plus-*.jar` | CurseForge: https://www.curseforge.com/minecraft/mc-mods/create-track |
 | `voxy-*.jar` | Modrinth: https://modrinth.com/mod/voxy (bundled with the author's modpack permission) |
 | `lod-server-support-*.jar` | Modrinth: https://modrinth.com/mod/lod-server-support |
-| `Opticores-*.jar` | Bundled in the CF release package; ask on Discord |
+| `Opticores-1.1.1+1.21.x.jar` | [OptiCore 1.1.1 on Modrinth](https://modrinth.com/mod/opticores/version/sdoLjZoP). Replace 1.0.9 in the client. The new metadata declares MIT while the embedded LICENSE_opticores still says CC0 1.0. Use the upstream download for this candidate. |
 | `sable_fix_mod-*.jar` | Bundled in the CF release package; ask on Discord |
 | `sableexplosionfix-*.jar` | Bundled in the CF release package; ask on Discord |
 

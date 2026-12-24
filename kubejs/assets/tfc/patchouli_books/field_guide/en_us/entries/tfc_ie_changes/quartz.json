@@ -1,0 +1,40 @@
+{
+  "name": "Quartz Geodes",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "minecraft:quartz",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:quartz",
+      "title": "Gathering Quartz",
+      "link_recipes": false,
+      "text": "Mine a quartz bud of any size with a pickaxe for 1 quartz. Wait for a full cluster to get 2. On a cutting board, use a pickaxe to split a TFC IE quartz block into 4 quartz."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " Q ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "Q": "tfc_ie_addon:mineral/quartz_cluster",
+          "0": "tfc_ie_addon:mineral/budding_quartz"
+        }
+      },
+      "name": "Keep the Base",
+      "text": "Leave the block below the crystal intact. New buds grow on it.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

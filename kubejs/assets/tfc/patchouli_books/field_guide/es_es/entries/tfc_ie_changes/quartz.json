@@ -1,0 +1,40 @@
+{
+  "name": "Geodas de cuarzo",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "minecraft:quartz",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:quartz",
+      "title": "Recoger cuarzo",
+      "link_recipes": false,
+      "text": "Con un pico obtienes 1 cuarzo de un brote de cualquier tamaño y 2 de un cúmulo maduro. En la tabla de cortar, usa el pico para dividir un bloque de cuarzo de TFC IE en 4 unidades."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " Q ",
+            "   "
+          ],
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "Q": "tfc_ie_addon:mineral/quartz_cluster",
+          "0": "tfc_ie_addon:mineral/budding_quartz"
+        }
+      },
+      "name": "Conserva la base",
+      "text": "Deja intacto el bloque de debajo. En él crecerán nuevos brotes.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

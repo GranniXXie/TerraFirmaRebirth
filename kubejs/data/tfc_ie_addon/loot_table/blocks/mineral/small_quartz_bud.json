@@ -12,7 +12,7 @@
               "condition": "minecraft:survives_explosion"
             }
           ],
-          "name": "mekanism:dust_quartz"
+          "name": "minecraft:quartz"
         }
       ]
     }
