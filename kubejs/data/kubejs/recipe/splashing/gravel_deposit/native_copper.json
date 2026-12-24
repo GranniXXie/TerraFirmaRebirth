@@ -1,0 +1,14 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "tag": "kubejs:gravel_deposits/native_copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "tfcorewashing:rocky_chunks_copper",
+      "count": 1
+    }
+  ]
+}

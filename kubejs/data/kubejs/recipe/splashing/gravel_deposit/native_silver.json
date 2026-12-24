@@ -1,0 +1,14 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "tag": "kubejs:gravel_deposits/native_silver"
+    }
+  ],
+  "results": [
+    {
+      "id": "tfcorewashing:rocky_chunks_silver",
+      "count": 1
+    }
+  ]
+}

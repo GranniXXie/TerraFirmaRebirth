@@ -1,0 +1,14 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "tag": "kubejs:gravel_deposits/cassiterite"
+    }
+  ],
+  "results": [
+    {
+      "id": "tfcorewashing:rocky_chunks_cassiterite",
+      "count": 1
+    }
+  ]
+}
