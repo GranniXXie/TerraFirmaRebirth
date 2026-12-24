@@ -54,7 +54,9 @@
 	quest.0079DF1195F93142.quest_subtitle: "Slate, limestone, shale and the like, found near the surface"
 	quest.0079DF1195F93142.title: "Borax"
 	quest.008E955FDCA4F0CB.quest_desc: [
-		"Graphite powder, kaolinite powder and clay can be crafted into fire clay — the material used for a whole series of blast furnace components later on."
+		"Craft one Fire Clay with 4 Kaolinite Powder, 4 Graphite Powder and 1 clay ball. Alternatively, put Kaolinite Powder in the four corners, the clay ball in the center and Coke Powder in the other four slots."
+		""
+		"Only one Fire Clay is needed for this quest. Save up 5 for your first crucible. Later, you’ll also need fire clay for blast furnace bricks."
 	]
 	quest.008E955FDCA4F0CB.title: "Tempered a Thousand Times"
 	quest.00DDF32FC3452477.quest_desc: [
@@ -370,6 +372,8 @@
 		"If you desperately need a tree, try tree fertilizer — it grows a sapling instantly."
 	]
 	quest.0AD32C7C666A7387.quest_desc: [
+		"Shape 5 Fire Clay into an Unfired Crucible, keeping both sides and the bottom row intact. Fire it in a pit kiln and collect the finished crucible. The unfired one doesn’t count."
+		""
 		"The crucible is vanilla TFC's highest-tier metallurgy block, used on top of a charcoal forge. It has nine smelting slots and stores 4000 mB of molten metal. Its temperature follows the forge below and can likewise be pushed to brilliant white with a bellows."
 		""
 		"Metal melted in the crucible stays stored inside; place a mold or small vessel in the rightmost slot to fill it with molten metal."
@@ -2277,10 +2281,8 @@
 	]
 	quest.4841F51E141440D5.quest_subtitle: "If you won't change the environment, change yourself"
 	quest.4841F51E141440D5.title: "Change Yourself"
-	quest.484748376883382B.quest_desc: [
-		"You can use Create's two grinding recipes to mill graphite powder directly; otherwise you'll have to go through ore processing."
-	]
-	quest.484748376883382B.title: "Graphite Powder"
+	quest.484748376883382B.quest_desc: ["Keep one piece of Graphite in your inventory. This step checks for Graphite, not Graphite Powder. Once it counts, grind it in a quern or a Create millstone to get 4 Graphite Powder."]
+	quest.484748376883382B.title: "Set Aside Some Graphite"
 	quest.486E1B9CF4D2EFB9.quest_desc: [
 		"Compared to vanilla MC, the TerraFirma world doesn't spawn monsters every night — but faster-draining hunger, hard-to-get food, predators roaming the wilds, and tougher travel make survival harder instead. Securing the supplies you need to stay alive as early as possible is crucial."
 		""
@@ -3408,6 +3410,8 @@
 		"Load the metals into a small vessel in proportion, as when smelting copper. Hover over the vessel and it will tell you whether the mix makes an alloy. Once confirmed, fire it in a pit kiln."
 		""
 		"Get the ratio wrong and you'll smelt an unknown alloy instead. You can try to rescue it in a charcoal forge by correcting the ratio — but pour it into a mold, and that metal is wasted for good."
+		""
+		"A small vessel is enough for bronze. Save any graphite and kaolin clay you find for fire clay. Chapter V, the Iron Age, will show you how to make a crucible. Set it on a charcoal forge to check the proportions of molten metals as you add them."
 	]
 	quest.69A8552ABEA84FCD.title: "Alloys"
 	quest.69D9F9E88DEDCC2E.quest_desc: [

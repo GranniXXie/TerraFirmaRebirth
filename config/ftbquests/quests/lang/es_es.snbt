@@ -54,7 +54,9 @@
 	quest.0079DF1195F93142.quest_subtitle: "Pizarra, caliza, lutita y similares, cerca de la superficie"
 	quest.0079DF1195F93142.title: "Bórax"
 	quest.008E955FDCA4F0CB.quest_desc: [
-		"El polvo de grafito, el polvo de caolinita y la arcilla pueden combinarse en arcilla refractaria: el material usado para toda una serie de componentes del alto horno más adelante."
+		"Combina en la mesa de trabajo 4 porciones de polvo de caolinita, 4 de polvo de grafito y 1 bola de arcilla para obtener 1 de arcilla refractaria. Otra receta: polvo de caolinita en las cuatro esquinas, la bola de arcilla en el centro y polvo de coque en los otros 4 huecos."
+		""
+		"Esta misión solo pide una unidad de arcilla refractaria. Reúne 5 para tu primer crisol. Más adelante también la usarás para los ladrillos refractarios del alto horno."
 	]
 	quest.008E955FDCA4F0CB.title: "Templado mil veces"
 	quest.00DDF32FC3452477.quest_desc: [
@@ -370,6 +372,8 @@
 		"Si necesitas un árbol desesperadamente, prueba el fertilizante de árboles: hace crecer un retoño al instante."
 	]
 	quest.0AD32C7C666A7387.quest_desc: [
+		"Moldea 5 unidades de arcilla refractaria dejando intactas las dos columnas laterales y la fila inferior. Cuece el crisol en un horno de fosa y recógelo. Sin cocer no cuenta."
+		""
 		"El crisol es el bloque de metalurgia de mayor nivel del TFC vanilla, y se usa sobre una forja de carbón. Tiene nueve ranuras de fundición y almacena 4000 mB de metal fundido. Su temperatura sigue a la de la forja de abajo y también puede llevarse al blanco brillante con un fuelle."
 		""
 		"El metal fundido en el crisol permanece almacenado dentro; coloca un molde o una vasija pequeña en la ranura de la derecha para llenarlo de metal fundido."
@@ -2277,10 +2281,8 @@
 	]
 	quest.4841F51E141440D5.quest_subtitle: "Si no cambias el entorno, cámbiate a ti mismo"
 	quest.4841F51E141440D5.title: "Cámbiate a ti mismo"
-	quest.484748376883382B.quest_desc: [
-		"Puedes usar las dos recetas de molienda de Create para moler polvo de grafito directamente; si no, tendrás que pasar por el procesamiento de menas."
-	]
-	quest.484748376883382B.title: "Polvo de grafito"
+	quest.484748376883382B.quest_desc: ["Guarda 1 trozo de grafito en el inventario. La misión detecta el grafito, no el polvo. Cuando cuente, muélelo en el molino de mano de TFC o con la muela de Create para obtener 4 porciones de polvo de grafito."]
+	quest.484748376883382B.title: "Reserva un trozo de grafito"
 	quest.486E1B9CF4D2EFB9.quest_desc: [
 		"Comparado con el MC vanilla, el mundo TerraFirma no genera monstruos cada noche — pero el hambre que se vacía más rápido, la comida difícil de conseguir, los depredadores que rondan la naturaleza y los viajes más duros hacen que sobrevivir sea más difícil. Asegurar cuanto antes los suministros que necesitas para seguir vivo es crucial."
 		""
@@ -3408,6 +3410,8 @@
 		"Carga los metales en un recipiente pequeño en proporción, como al fundir cobre. Pasa el cursor sobre el recipiente y te dirá si la mezcla da una aleación. Una vez confirmado, hornéalo en un horno de fosa."
 		""
 		"Si fallas la proporción, fundirás en cambio una aleación desconocida. Puedes intentar rescatarla en una forja de carbón corrigiendo la proporción — pero viértela en un molde, y ese metal se pierde para siempre."
+		""
+		"Para hacer bronce basta con una vasija pequeña. Guarda el grafito y el caolín que encuentres para preparar arcilla refractaria. En el capítulo V, la Edad del Hierro, aprenderás a hacer un crisol. Ponlo sobre la forja de carbón para ver las proporciones de los metales fundidos a medida que los añades."
 	]
 	quest.69A8552ABEA84FCD.title: "Aleaciones"
 	quest.69D9F9E88DEDCC2E.quest_desc: [
