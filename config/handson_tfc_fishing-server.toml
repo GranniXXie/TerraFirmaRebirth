@@ -1,0 +1,3 @@
+[tfc]
+    # Keep weight scaling and seasonal chance; cap one landing at four raw fish.
+    max_items_per_fish = 4
