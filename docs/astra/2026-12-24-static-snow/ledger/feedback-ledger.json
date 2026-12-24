@@ -1498,15 +1498,28 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "锻铁炉出现灰堆的说明顺序容易误读（B05）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "5ada88bdaf57ddcee728a8d2662d4f4cade2cb12"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-03CLEAN.md#f103",
+        "../../../config/ftbquests/quests/chapters/14D88E05BCC5293E.snbt",
+        "../../../config/ftbquests/quests/chapters/78A071BB4504038C.snbt",
+        "../../../config/ftbquests/quests/lang/en_us.snbt",
+        "../../../config/ftbquests/quests/lang/es_es.snbt",
+        "../../../config/ftbquests/quests/lang/ru_ru.snbt",
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/metalworking/bloomery.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/metalworking/bloomery.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/metalworking/bloomery.json"
+      ],
+      "resolution_or_next_step": "四语锻铁炉指引和手册先讲原料与成叠木炭同在才收料、收料后才见灰堆，纠正默认时长及方坯到锻铁锭的流程。不改条件或配方。待对比单投、分次与合投的首次灰堆、点火、时长和产量。"
     },
     {
       "id": "F104",
@@ -1878,15 +1891,26 @@
       "priority_section": "P2 一般问题（36）",
       "title": "过山车锁链材料标注（P245）",
       "codex_evidence_status": "信息有分歧",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "5ada88bdaf57ddcee728a8d2662d4f4cade2cb12"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-03CLEAN.md#f084",
+        "../../../config/ftbquests/quests/chapters/770B76471F7F0E60.snbt",
+        "../../../config/ftbquests/quests/chapters/081A4C6416F8C6F4.snbt",
+        "../../../config/ftbquests/quests/lang/en_us.snbt",
+        "../../../config/ftbquests/quests/lang/es_es.snbt",
+        "../../../config/ftbquests/quests/lang/ru_ru.snbt",
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt",
+        "../../../kubejs/server_scripts/recipes/misc.js"
+      ],
+      "resolution_or_next_step": "当前环境已移除模拟过山车。删除含锻铁锁链检测的三任务链、对应四语键、专属翻译和脚本规则；未改锁链配方，Simurail 另用全新 ID。待备份旧档并核对未领奖、航空章完成率及旧队重登，不自动迁移。"
     },
     {
       "id": "F085",
@@ -2054,15 +2078,27 @@
       "priority_section": "P2 一般问题（36）",
       "title": "可可树有生成条目，任务缺少找树指引（B10）",
       "codex_evidence_status": "静态核实",
-      "current_audit_status": "pending_current_audit",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
-      "evidence_links": [
-        "context/feedback/1.1.0-feedback.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_queued",
+      "commit_shas": [
+        "5ada88bdaf57ddcee728a8d2662d4f4cade2cb12"
       ],
-      "resolution_or_next_step": ""
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md",
+        "context/environment/CURRENT-ENVIRONMENT.json",
+        "RESULT-FB-03CLEAN.md#f107",
+        "../../../config/ftbquests/quests/chapters/6B17A41CA8B64EFB.snbt",
+        "../../../config/ftbquests/quests/lang/en_us.snbt",
+        "../../../config/ftbquests/quests/lang/es_es.snbt",
+        "../../../config/ftbquests/quests/lang/ru_ru.snbt",
+        "../../../config/ftbquests/quests/lang/zh_cn.snbt",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/firmalife/fruit_trees.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/firmalife/fruit_trees.json",
+        "../../../kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/firmalife/fruit_trees.json"
+      ],
+      "resolution_or_next_step": "补齐四语找树、结果期采豆、取苗、烤炉和刀切指引，手册区分生成所需地下水与生长水分。待在适生新区块抽样，核实采收物、未腐豆加工和三步任务计数。"
     },
     {
       "id": "F109",
