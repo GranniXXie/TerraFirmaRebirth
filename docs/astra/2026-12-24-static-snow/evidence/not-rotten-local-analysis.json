@@ -1,0 +1,248 @@
+{
+  "stats": {
+    "json_occurrences": 511,
+    "and_first": 0,
+    "and_nonfirst": 480,
+    "outside_and": 31,
+    "files_with_and_first": 0,
+    "files_with_outside_and": 10
+  },
+  "and_first_examples": [],
+  "outside_and_all": [
+    {
+      "file": "data/farmersdelight/recipe/bacon_sandwich.json",
+      "path": "$.ingredients[0].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:bacon_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:cooked_bacon\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/tomato\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/bacon_sandwich.json",
+      "path": "$.ingredients[1].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:bacon_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:cooked_bacon\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/tomato\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/bacon_sandwich.json",
+      "path": "$.ingredients[2].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:bacon_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:cooked_bacon\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/tomato\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/bacon_sandwich.json",
+      "path": "$.ingredients[3].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:bacon_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:cooked_bacon\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/tomato\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/chicken_sandwich.json",
+      "path": "$.ingredients[0].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:chicken_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_chicken\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/chicken_sandwich.json",
+      "path": "$.ingredients[1].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:chicken_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_chicken\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/chicken_sandwich.json",
+      "path": "$.ingredients[2].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:chicken_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_chicken\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/chicken_sandwich.json",
+      "path": "$.ingredients[3].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:chicken_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_chicken\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cabbage\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/chocolate_pie.json",
+      "path": "$.key.b.children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shaped\", \"category\": \"misc\", \"group\": \"fd_chocolate_pie\", \"key\": {\"a\": {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, \"b\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"firmalife:food/cocoa_powder\"}], \"type\": \"neoforge:intersection\"}, \"c\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:pie_crust\"}], \"type\": \"neoforge:intersection\"}}, \"pattern\": [\"a\", \"b\", \"c\"], \"result\": {\"count\": 1, \"id\": \"farmersdelight:chocolate_pie\"}, \"neoforge:conditions\": [{\"type\": \"neoforge:mod_loaded\", \"modid\": \"firmalife\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/chocolate_pie.json",
+      "path": "$.key.c.children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shaped\", \"category\": \"misc\", \"group\": \"fd_chocolate_pie\", \"key\": {\"a\": {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, \"b\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"firmalife:food/cocoa_powder\"}], \"type\": \"neoforge:intersection\"}, \"c\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:pie_crust\"}], \"type\": \"neoforge:intersection\"}}, \"pattern\": [\"a\", \"b\", \"c\"], \"result\": {\"count\": 1, \"id\": \"farmersdelight:chocolate_pie\"}, \"neoforge:conditions\": [{\"type\": \"neoforge:mod_loaded\", \"modid\": \"firmalife\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/cutting/melon.json",
+      "path": "$.ingredients[0].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"farmersdelight:cutting\", \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:melon\"}], \"type\": \"neoforge:intersection\"}], \"result\": [{\"item\": {\"id\": \"tfc:food/melon_slice\", \"count\": 6}}], \"tool\": {\"tag\": \"c:tools/knife\"}}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/egg_sandwich.json",
+      "path": "$.ingredients[0].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:egg_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_egg\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/egg_sandwich.json",
+      "path": "$.ingredients[1].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:egg_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_egg\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/egg_sandwich.json",
+      "path": "$.ingredients[2].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:egg_sandwich\", \"count\": 2}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_egg\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/pie_crust.json",
+      "path": "$.key.b.children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shaped\", \"result\": {\"id\": \"farmersdelight:pie_crust\", \"count\": 1}, \"pattern\": [\"aba\", \" c \"], \"key\": {\"a\": {\"item\": \"minecraft:sugar\"}, \"b\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/dough\"}], \"type\": \"neoforge:intersection\"}, \"c\": {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}}}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/roast_chicken_block.json",
+      "path": "$.ingredients[0].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:roast_chicken_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"minecraft:egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:foods/cooked_chicken_type\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"item\": \"minecraft:bowl\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/roast_chicken_block.json",
+      "path": "$.ingredients[1].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:roast_chicken_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"minecraft:egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:foods/cooked_chicken_type\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"item\": \"minecraft:bowl\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/roast_chicken_block.json",
+      "path": "$.ingredients[2].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:roast_chicken_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"minecraft:egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:foods/cooked_chicken_type\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"item\": \"minecraft:bowl\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/roast_chicken_block.json",
+      "path": "$.ingredients[3].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:roast_chicken_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"minecraft:egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:foods/cooked_chicken_type\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"item\": \"minecraft:bowl\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/roast_chicken_block.json",
+      "path": "$.ingredients[4].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:roast_chicken_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"minecraft:egg\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/bread\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/carrot\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:foods/cooked_chicken_type\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"item\": \"minecraft:bowl\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/shepherds_pie_block.json",
+      "path": "$.ingredients[0].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:shepherds_pie_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, {\"item\": \"minecraft:bowl\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/shepherds_pie_block.json",
+      "path": "$.ingredients[2].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:shepherds_pie_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, {\"item\": \"minecraft:bowl\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/shepherds_pie_block.json",
+      "path": "$.ingredients[3].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:shepherds_pie_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, {\"item\": \"minecraft:bowl\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/shepherds_pie_block.json",
+      "path": "$.ingredients[4].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:shepherds_pie_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, {\"item\": \"minecraft:bowl\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/shepherds_pie_block.json",
+      "path": "$.ingredients[5].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:shepherds_pie_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, {\"item\": \"minecraft:bowl\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/shepherds_pie_block.json",
+      "path": "$.ingredients[6].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:shepherds_pie_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, {\"item\": \"minecraft:bowl\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/shepherds_pie_block.json",
+      "path": "$.ingredients[8].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:shepherds_pie_block\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/onion\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_mutton\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, {\"item\": \"minecraft:bowl\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/stuffed_potato.json",
+      "path": "$.ingredients[0].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:stuffed_potato\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_beef\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/stuffed_potato.json",
+      "path": "$.ingredients[1].children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shapeless\", \"result\": {\"id\": \"farmersdelight:stuffed_potato\", \"count\": 1}, \"ingredients\": [{\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"tfc:food/baked_potato\"}], \"type\": \"neoforge:intersection\"}, {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"c:foods/cooked_beef\"}], \"type\": \"neoforge:intersection\"}, {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}]}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/sweet_berry_cheesecake.json",
+      "path": "$.key.b.children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shaped\", \"result\": {\"id\": \"farmersdelight:sweet_berry_cheesecake\", \"count\": 1}, \"pattern\": [\"a\", \"b\", \"c\"], \"key\": {\"a\": {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, \"b\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, \"c\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:pie_crust\"}], \"type\": \"neoforge:intersection\"}}}"
+    },
+    {
+      "file": "data/farmersdelight/recipe/sweet_berry_cheesecake.json",
+      "path": "$.key.c.children[0]",
+      "parent_key": "children",
+      "parent_type": "neoforge:intersection",
+      "context": "{\"type\": \"minecraft:crafting_shaped\", \"result\": {\"id\": \"farmersdelight:sweet_berry_cheesecake\", \"count\": 1}, \"pattern\": [\"a\", \"b\", \"c\"], \"key\": {\"a\": {\"fluid\": {\"tag\": \"kubejs:milks\", \"amount\": 100}, \"type\": \"tfc:fluid_content\"}, \"b\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"tag\": \"farmerstfc:berry\"}], \"type\": \"neoforge:intersection\"}, \"c\": {\"children\": [{\"type\": \"tfc:not_rotten\"}, {\"item\": \"farmersdelight:pie_crust\"}], \"type\": \"neoforge:intersection\"}}}"
+    }
+  ],
+  "source_facts": [
+    "PreciseIngredient.getItems() defaults to BuiltInRegistries.ITEM.stream().map(Item::getDefaultInstance).filter(!empty).map(this::modifyStackForDisplay): full item registry expansion.",
+    "AndIngredient.getItems() uses Arrays.stream(children.getFirst().getItems()) and applies PreciseIngredient.modifyStackForDisplay from subsequent children.",
+    "Local notRotten(ingredient) helper returns TFC.ingredient.notRotten().and(ingredient), placing modifier first.",
+    "NotRottenIngredient.test=!FoodCapability.isRotten(stack); display modifier=FoodCapability.setInvisibleNonDecaying(stack)."
+  ],
+  "stats_verified_by_parent": {
+    "total": 511,
+    "by_parent_type": {
+      "neoforge:intersection": 31,
+      "tfc:and": 480
+    },
+    "at_index_zero_by_parent_type": {
+      "neoforge:intersection": 31
+    }
+  },
+  "neoforge_intersection_source_fact": "NeoForge 1.21.1 IntersectionIngredient.getItems() = children.stream().flatMap(child -> Arrays.stream(child.getItems())).filter(this::test). Every child getItems() is evaluated, so a tfc:not_rotten child expands the full item registry regardless of child order.",
+  "tfc_and_source_fact": "TFC 4.2.16 AndIngredient.getItems() = Arrays.stream(children.getFirst().getItems()).map(... precise.modifyStackForDisplay ...). Only first child supplies base display stacks; later precise children only modify them."
+}
