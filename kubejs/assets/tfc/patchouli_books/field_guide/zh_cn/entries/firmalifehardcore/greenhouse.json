@@ -1,0 +1,28 @@
+{
+  "name": "温室（新版）",
+  "category": "tfc:firmalifehardcore",
+  "icon": "minecraft:glass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() 重写了温室系统。$(l)不再需要气候站$()——系统自动检测。$(br2)温室的关键是$(l)玻璃屋顶$()。封闭空间的屋顶中，玻璃方块所占比例达到 $(thing)50%$() 即被判定为温室。玻璃屋顶必须能$(l)看到天空$()才能计入。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "温度计算",
+      "text": "温室基准温度 = 4°C + $(thing)40 × 棚顶比例$()。$(br2)例如：100% 玻璃屋顶 → 基准 44°C，50% 玻璃屋顶 → 基准 24°C。$(br2)有效温度 = 基准 + (室外 - 基准) × (1 - 平均热阻)。$(br2)墙体热阻同样重要——用高热阻方块建造温室墙体可以更好地保温。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "建造建议",
+      "text": "$(li)水平跨度不超过 24 格，竖直不超过 8 格（受服务器 maxHorizontalSpan / maxVerticalSpan 配置控制）。$()$(br)$(li)温室墙体可以使用温室专用方块，也可以用普通方块——只要在热阻等级中即可。$()$(br)$(li)地板可以是非空气方块。$()$(br)$(li)温室内可放置$(l:firmalife/planters)种植盆$()进行全年种植。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "温室养蜂与查询",
+      "text": "本包支持蜂箱与野生蜂箱接入温室温度：把蜂箱放进判定成功的温室内，蜂箱会使用温室室内温度帮助抵御低温（显示温度会同步到锄头提示与 Jade）。$(br2)蜂箱仍需周围有花源并满足群峦生活原本的蜂群与巢脾条件，不会自动产蜜。$(br2)若显示温度未及时更新，可站在蜂箱旁输入 $(thing)/flbg refresh$() 刷新附近 12 格蜂箱。站在温室内输入 $(thing)/flhc cellar info$() 可查看空间判定详情。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

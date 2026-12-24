@@ -1,0 +1,28 @@
+{
+  "name": "Invernaderos (nuevos)",
+  "category": "tfc:firmalifehardcore",
+  "icon": "minecraft:glass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() ha reescrito el sistema de invernaderos. $(l)Ya no se necesita estación climática$(): la detección es automática.$(br2)La clave es el $(l)techo de cristal$(): un espacio cerrado se reconoce como invernadero cuando al menos el $(thing)50%$() de su techo es cristal con $(l)vista despejada al cielo$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cálculo de temperatura",
+      "text": "Temperatura base = 4°C + $(thing)40 × proporción de cristal$().$(br2)Ejemplo: 100% cristal → 44°C; 50% cristal → 24°C.$(br2)Temperatura efectiva = Base + (Exterior − Base) × (1 − Resistencia media).$(br2)Los muros de mayor resistencia térmica conservan mejor el calor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Consejos de construcción",
+      "text": "$(li)Luz horizontal ≤ 24 bloques, vertical ≤ 8 bloques (según la configuración del servidor).$()$(br)$(li)Vale tanto bloques especiales de invernadero como bloques normales con nivel de resistencia térmica.$()$(br)$(li)El suelo puede ser cualquier bloque sólido.$()$(br)$(li)Coloca $(l:firmalife/planters)jardineras$() dentro para cultivar todo el año.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Colmenas y comprobación",
+      "text": "Las colmenas y colmenas silvestres dentro de un invernadero válido usan su temperatura interior para proteger a las abejas del frío exterior (visible en el tooltip de azada y Jade).$(br2)Las abejas siguen necesitando flores cercanas y las condiciones normales de Firmalife: no producen miel automáticamente.$(br2)Si la temperatura mostrada tarda en actualizarse, ejecuta $(thing)/flbg refresh$() junto a ellas (radio 12 bloques). Usa $(thing)/flhc cellar info$() dentro para comprobar la detección del espacio."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

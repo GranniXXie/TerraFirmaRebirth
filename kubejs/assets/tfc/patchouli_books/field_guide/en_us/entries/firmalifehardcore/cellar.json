@@ -20,7 +20,7 @@
     {
       "type": "patchouli:text",
       "title": "Building Tips",
-      "text": "$(li)Use high-resistance blocks (e.g. Sealed Bricks) for walls.$()$(br)$(li)Double doors are much more effective than single doors (4× bonus).$()$(br)$(li)Size limits: horizontal span ≤ 15 blocks, vertical ≤ 5 blocks.$()$(br)$(li)Place Food Shelves, Hangers, or Large Vessels inside after construction — they auto-receive preservation.$()$(br)$(li)Use a $(thing)Thermometer$()'s redstone signal to gauge indoor temperature.$()"
+      "text": "$(li)Use high-resistance blocks (e.g. Sealed Bricks) for walls.$()$(br)$(li)Double doors are much more effective than single doors (4× bonus).$()$(br)$(li)Size limits: horizontal span ≤ 24 blocks, vertical ≤ 8 blocks.$()$(br)$(li)Place Food Shelves, Hangers, or Large Vessels inside after construction — they auto-receive preservation.$()$(br)$(li)Use a $(thing)Thermometer$()'s redstone signal to gauge indoor temperature.$()"
     }
   ],
   "read_by_default": true,

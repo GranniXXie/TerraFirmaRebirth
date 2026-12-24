@@ -1,0 +1,28 @@
+{
+  "name": "Greenhouses (New)",
+  "category": "tfc:firmalifehardcore",
+  "icon": "minecraft:glass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() has rewritten the greenhouse system. $(l)No Climate Station needed$() — detection is automatic.$(br2)The key to a greenhouse is the $(l)glass roof$(). An enclosed space is recognized as a greenhouse when its roof has at least $(thing)50%$() glass blocks. Glass must have a $(l)clear view of the sky$() to count."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Temperature Calculation",
+      "text": "Greenhouse Base Temp = 4°C + $(thing)40 × Canopy Ratio$().$(br2)Example: 100% glass roof → 44°C base. 50% glass roof → 24°C base.$(br2)Effective Temp = Base + (Outdoor − Base) × (1 − Average Resistance).$(br2)Wall resistance still matters — use high-resistance blocks for greenhouse walls to maintain warmth."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Building Tips",
+      "text": "$(li)Horizontal span ≤ 24 blocks, vertical ≤ 8 blocks (set by server maxHorizontalSpan / maxVerticalSpan).$()$(br)$(li)Greenhouse-specific blocks or regular blocks in the thermal resistance tiers work.$()$(br)$(li)Floors may be non-air blocks.$()$(br)$(li)Place $(l:firmalife/planters)Planters$() inside for year-round crop growth.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Beehives & Inspection",
+      "text": "Beehives and Wild Beehives inside a valid greenhouse use its indoor temperature to help protect bees from outdoor cold (shown in hoe/Jade tooltips).$(br2)Bees still need nearby flowers and normal Firmalife hive conditions — greenhouses do not produce honey automatically.$(br2)If temperature readouts lag, stand nearby and run $(thing)/flbg refresh$() (radius 12 blocks). Inside a greenhouse, run $(thing)/flhc cellar info$() to inspect space detection."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}
