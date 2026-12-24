@@ -109,12 +109,7 @@
 		}
 		{
 			dependencies: ["3334A1823AF502AF"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc:block/wood/trapdoor/kapok"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:wood/trapdoor/kapok" }
 			id: "4525DB7844975EC1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -147,12 +142,7 @@
 		}
 		{
 			dependencies: ["764432C063391A2C"]
-			icon: {
-				components: {
-					"ftbquests:icon": "jei:textures/jei/atlas/gui/icons/info.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:knowledge_book" }
 			id: "4AF0C372CFFE8D7C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

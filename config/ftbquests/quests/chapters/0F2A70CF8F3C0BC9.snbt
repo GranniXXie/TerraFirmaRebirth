@@ -23,6 +23,7 @@
 			}]
 			tasks: [{
 				id: "662C4C98C1A4FD34"
+				icon: { id: "tfc:wood/axle/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:axles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -41,12 +42,14 @@
 			tasks: [
 				{
 					id: "0377ED28C89ADDBF"
+					icon: { id: "tfc:wood/water_wheel/acacia" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:water_wheels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "2AD94E48DAB96EAF"
+					icon: { id: "tfc:windmill_blade/orange" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:windmill_blades)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
@@ -167,6 +170,7 @@
 			}]
 			tasks: [{
 				id: "3CDE44BFA6AEBFBB"
+				icon: { id: "tfc:wood/gear_box/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:gear_boxes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -184,6 +188,7 @@
 			}]
 			tasks: [{
 				id: "70B893D38E421281"
+				icon: { id: "tfc:wood/clutch/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:clutches)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

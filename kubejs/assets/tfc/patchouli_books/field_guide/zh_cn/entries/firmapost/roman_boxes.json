@@ -1,0 +1,31 @@
+{
+  "name": "罗马式邮筒",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:roman_mailbox/marble",
+  "sortnum": 3,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:roman_mailbox/marble": 0,
+    "firmapost:roman_post_box/marble": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:roman_mailbox/marble",
+      "text": "六块同种石砖和一锭青铜制作石制收信箱。和木制收信箱共用上限。铜牌升起时记得取件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:roman_mailbox/marble"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:roman_post_box/marble",
+      "text": "七块同种石砖加一张青铜薄板做石制寄信箱。适合放在火车站或港口。寄件规则和木制寄信箱相同。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:roman_post_box/marble"
+    }
+  ]
+}

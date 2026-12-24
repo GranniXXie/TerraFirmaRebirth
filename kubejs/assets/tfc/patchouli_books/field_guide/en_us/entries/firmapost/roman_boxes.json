@@ -1,0 +1,31 @@
+{
+  "name": "Roman post",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:roman_mailbox/marble",
+  "sortnum": 3,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:roman_mailbox/marble": 0,
+    "firmapost:roman_post_box/marble": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:roman_mailbox/marble",
+      "text": "Use six matching stone bricks and a bronze ingot for a stone mailbox. It counts toward the same limit. A raised disc signals new mail."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:roman_mailbox/marble"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:roman_post_box/marble",
+      "text": "Seven matching stone bricks and one bronze sheet make a stone post box for a station or port. The same mailing rules apply."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:roman_post_box/marble"
+    }
+  ]
+}

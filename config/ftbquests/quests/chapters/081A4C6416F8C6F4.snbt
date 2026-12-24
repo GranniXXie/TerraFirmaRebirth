@@ -102,6 +102,7 @@
 				}
 				{
 					id: "5EA01C3913088725"
+					icon: { id: "create:white_seat" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(create:seats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -436,6 +437,7 @@
 			}]
 			tasks: [{
 				id: "3D2AF0E70F3A9F1C"
+				icon: { id: "create:white_postbox" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(create:postboxes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -487,6 +489,7 @@
 			}]
 			tasks: [{
 				id: "7196DF1E1867BDFB"
+				icon: { id: "create:white_table_cloth" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(create:dyed_table_cloths)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

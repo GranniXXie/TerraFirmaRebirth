@@ -31,7 +31,7 @@
     {
       "type": "patchouli:text",
       "title": "世界与生存",
-      "text": "$(li)地球曲率（Eratosthenes）：世界是圆的，地形随距离弯曲。为防传送崩溃，从下界返回主世界时落点限制在 $(thing)±19500$() 以内$()$(br)$(li)温度（Cold Sweat）：$(thing)0~40°C$() 为安全区间，超出缓慢掉血；开局有 20 分钟适应期$()$(br)$(li)死亡留下尸体（Corpse）并自动生成死亡路径点$()$(br)$(li)冬季蜂群不耗蜜、不死亡（Firmalife 特性保留）$()$(br)$(li)$(thing)Animal Harness$()：组装畜力车，运输轻货$()$(br)$(li)支持 $(thing)Voxy$() 超远距地形渲染，曲率世界一览无余"
+      "text": "$(li)地球曲率（Eratosthenes）：世界是圆的，地形随距离弯曲。为防传送崩溃，从下界返回主世界时落点限制在 $(thing)±19500$() 以内$()$(br)$(li)温度（Cold Sweat）：$(thing)0~40°C$() 为安全区间，超出缓慢掉血；开局有 20 分钟适应期$()$(br)$(li)死亡留下尸体（Corpse）并自动生成死亡路径点$()$(br)$(li)长期低温时会耗蜜，入冬前给蜂箱留足口粮$(br)$(li)$(thing)Animal Harness$()：组装畜力车，运输轻货$()$(br)$(li)支持 $(thing)Voxy$() 超远距地形渲染，曲率世界一览无余"
     },
     {
       "type": "patchouli:text",

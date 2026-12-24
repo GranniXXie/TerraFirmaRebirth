@@ -32,3 +32,4 @@ earlyWindowSquir = false
 #dependencyOverrides.targetMod = ["-dep1", "+dep2"]
 [dependencyOverrides]
 	sable = ["-scalablelux"]
+	kubejs = ["+jammies"]

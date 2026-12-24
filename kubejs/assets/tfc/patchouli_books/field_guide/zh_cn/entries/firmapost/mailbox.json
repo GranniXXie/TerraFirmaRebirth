@@ -1,0 +1,26 @@
+{
+  "name": "收信箱",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:mailbox/oak",
+  "sortnum": 0,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:mailbox/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:mailbox/oak",
+      "text": "在主世界把收信箱安在家门口，起一个好认的名字。箱主可空手潜行右键更名。每人最多有 4 个收信箱。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:mailbox/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "侧面的小旗升起，表示有邮件。右键打开收信箱取出。箱内有一行储物格，满后还有最多 6 封待投。寄件人看到队列已满时，请先清空箱子。",
+      "title": "取件"
+    }
+  ]
+}

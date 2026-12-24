@@ -31,7 +31,7 @@
     {
       "type": "patchouli:text",
       "title": "Mundo y supervivencia",
-      "text": "$(li)Curvatura del mundo (Eratosthenes): el mundo es redondo y el terreno se curva con la distancia. Para evitar cuelgues al teletransportarse, la vuelta del Nether se limita a $(thing)±19 500$()$()$(br)$(li)Temperatura (Cold Sweat): $(thing)0–40 °C$() es la franja segura; fuera recibes daño. Los jugadores nuevos tienen 20 minutos de gracia$()$(br)$(li)Al morir dejas un cadáver (Corpse) con marcador de muerte automático$()$(br)$(li)Las abejas no consumen miel ni mueren en invierno (comportamiento de Firmalife mantenido)$()$(br)$(li)$(thing)Animal Harness$(): carros para cargas ligeras$()$(br)$(li)Compatible con $(thing)Voxy$(): contempla el mundo curvo al completo$()"
+      "text": "$(li)Curvatura del mundo (Eratosthenes): el mundo es redondo y el terreno se curva con la distancia. Para evitar cuelgues al teletransportarse, la vuelta del Nether se limita a $(thing)±19 500$()$()$(br)$(li)Temperatura (Cold Sweat): $(thing)0–40 °C$() es la franja segura; fuera recibes daño. Los jugadores nuevos tienen 20 minutos de gracia$()$(br)$(li)Al morir dejas un cadáver (Corpse) con marcador de muerte automático$()$(br)$(li)Reserva miel para los periodos de frío prolongado$(br)$(li)$(thing)Animal Harness$(): carros para cargas ligeras$()$(br)$(li)Compatible con $(thing)Voxy$(): contempla el mundo curvo al completo$()"
     },
     {
       "type": "patchouli:text",

@@ -47,6 +47,7 @@
 			}]
 			tasks: [{
 				id: "6AE1200E2E3764EE"
+				icon: { id: "minecraft:dark_oak_log" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:log_pile_logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -149,12 +150,7 @@
 		}
 		{
 			dependencies: ["7AB3B0971A26532F"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc:block/devices/charcoal_forge/4"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:charcoal" }
 			id: "5825DCEF4C80B843"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

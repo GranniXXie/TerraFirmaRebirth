@@ -1,0 +1,26 @@
+{
+  "name": "Почтовый ящик",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:mailbox/oak",
+  "sortnum": 0,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:mailbox/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:mailbox/oak",
+      "text": "В обычном мире поставьте ящик у дома и назовите его. Владелец может переименовать его, присев и нажав правую кнопку пустой рукой. Лимит — четыре ящика."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:mailbox/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поднятый флажок сообщает о письме. Откройте ящик и заберите почту. Внутри один ряд, в очереди до шести отправлений. Если очередь заполнена, освободите место.",
+      "title": "Получение почты"
+    }
+  ]
+}

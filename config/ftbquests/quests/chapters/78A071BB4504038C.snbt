@@ -42,6 +42,7 @@
 					id: "tfc:metal/ingot/bronze"
 				}
 				id: "210920420609923F"
+				icon: { id: "tfc:metal/ingot/bismuth_bronze" }
 				item: { components: { "ftbfiltersystem:filter": "or(or(item_tag(c:ingots/bismuth_bronze) item_tag(c:sheets/bismuth_bronze) item_tag(c:double_ingots/bismuth_bronze) item_tag(tfc:tools/bismuth_bronze)) or(item_tag(c:ingots/bronze) item_tag(c:sheets/bronze) item_tag(c:double_ingots/bronze) item_tag(tfc:tools/bronze)) or(item_tag(c:ingots/black_bronze) item_tag(c:sheets/black_bronze) item_tag(c:double_ingots/black_bronze) item_tag(tfc:tools/black_bronze)))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -96,6 +97,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "2DFC7DECC338069A"
+				icon: { id: "tfc:metal/anvil/bronze" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/anvil/bronze) item(tfc:metal/anvil/black_bronze) item(tfc:metal/anvil/bismuth_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -133,12 +135,7 @@
 				"1061F636FD641E92"
 				"450A080198B48675"
 			]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc:block/devices/bloomery/on"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:bloomery" }
 			id: "5F07780C19DAB647"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -164,12 +161,7 @@
 		}
 		{
 			dependencies: ["5F07780C19DAB647"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc:block/devices/bloomery/off"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:bloomery" }
 			id: "07A894FCB5BD3AFC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -319,6 +311,7 @@
 					id: "tfc:metal/double_ingot/bronze"
 				}
 				id: "6D0275C3F7FE72FC"
+				icon: { id: "tfc:metal/double_ingot/bismuth_bronze" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/double_ingot/bismuth_bronze) item(tfc:metal/double_ingot/black_bronze) item(tfc:metal/double_ingot/bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

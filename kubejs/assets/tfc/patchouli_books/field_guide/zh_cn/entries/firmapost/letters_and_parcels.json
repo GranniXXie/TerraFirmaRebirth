@@ -1,0 +1,23 @@
+{
+  "name": "信件与文件包",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:letter",
+  "sortnum": 2,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:letter": 0,
+    "firmapost:parcel": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:letter",
+      "text": "手持信件右键阅读，落款是寄件人。看过后还能保存。试着给远方的矿队寄一封信，约定补给地点。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:parcel",
+      "text": "背包留出空间，手持文件包右键拆包。文件进入背包，随附的文字变成一封信。想寄回地图，在寄信箱中另寄一包。"
+    }
+  ]
+}

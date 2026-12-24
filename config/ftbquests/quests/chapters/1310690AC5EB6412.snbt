@@ -225,12 +225,7 @@
 		}
 		{
 			dependencies: ["3384CC87F75CE3D8"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/blast_furnace_front_on"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:blast_furnace" }
 			id: "5B6105124524CE66"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -340,12 +335,7 @@
 		}
 		{
 			dependencies: ["34CF2CC505369BDE"]
-			icon: {
-				components: {
-					"ftbquests:icon": "immersiveengineering:block/conveyor/vertical"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "immersiveengineering:conveyor_vertical" }
 			id: "6A6AEEC2EE72BF27"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -362,12 +352,7 @@
 		}
 		{
 			dependencies: ["34CF2CC505369BDE"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/nether_portal"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:obsidian" }
 			id: "2968899F318BFF88"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -496,12 +481,7 @@
 		}
 		{
 			dependencies: ["14B141E51322E51E"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc:block/ore/graphite"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:ore/graphite" }
 			id: "1B4D5C533AA2E5AF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

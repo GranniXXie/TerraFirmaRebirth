@@ -1,0 +1,6 @@
+{
+  "name": "Settlement post",
+  "description": "Set up a route in the Overworld to exchange messages, books and filled maps.",
+  "icon": "firmapost:mailbox/oak",
+  "sortnum": 10
+}

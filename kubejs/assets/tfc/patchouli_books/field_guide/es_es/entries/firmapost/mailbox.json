@@ -1,0 +1,26 @@
+{
+  "name": "Buzón de entrada",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:mailbox/oak",
+  "sortnum": 0,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:mailbox/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:mailbox/oak",
+      "text": "Coloca el buzón junto a casa en la superficie y dale un nombre claro. El dueño puede cambiarlo agachándose y usando la mano vacía. Cada jugador puede tener cuatro."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:mailbox/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Una bandera levantada indica que hay correo. Abre el buzón y recógelo. Hay una fila de espacio y hasta seis entregas en espera. Si se llena la cola, vacía el buzón.",
+      "title": "Recoger el correo"
+    }
+  ]
+}

@@ -113,6 +113,7 @@
 				{
 					count: 8L
 					id: "0455277A546EDAAB"
+					icon: { id: "minecraft:dark_oak_log" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:log_pile_logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -184,12 +185,7 @@
 		}
 		{
 			dependencies: ["50CACCF2DA505DBE"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc:block/devices/charcoal_forge/5"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:bellows" }
 			id: "566687685C6612A2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -286,6 +282,7 @@
 					id: "tfc:ceramic/unfired_ingot_mold"
 				}
 				id: "4D43A0432C16E173"
+				icon: { id: "tfc:ceramic/unfired_ingot_mold" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:unfired_molds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -335,6 +332,7 @@
 					id: "tfc:powder/native_copper"
 				}
 				id: "11E618C89692FAE1"
+				icon: { id: "tfc:powder/native_copper" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:powder/native_copper) item(tfc:ore/small_tetrahedrite) item(tfc:ore/small_native_copper) item(tfc:ore/small_malachite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -485,6 +483,7 @@
 					id: "tfc:metal/ingot/copper"
 				}
 				id: "75F90780E2F05ED6"
+				icon: { id: "minecraft:copper_ingot" }
 				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:ingots/copper) item_tag(c:sheets/copper) item_tag(c:double_ingots/copper) item_tag(tfc:tools/copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -620,6 +619,7 @@
 			}]
 			tasks: [{
 				id: "75BB3B93F34D1F5B"
+				icon: { id: "minecraft:beetroot_seeds" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:seeds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -824,12 +824,7 @@
 		}
 		{
 			dependencies: ["33D468009A3EC3C0"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:item/clay_ball"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:clay_ball" }
 			id: "3A42F619D5B43142"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -868,12 +863,7 @@
 		}
 		{
 			dependencies: ["5034E5C35DD76F0F"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc_coldsweat:item/silk_chestplate"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc_coldsweat:silk_chestplate" }
 			id: "00EBCE85242695EF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [

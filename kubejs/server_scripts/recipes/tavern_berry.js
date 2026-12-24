@@ -23,7 +23,8 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'kaleidoscope_tavern:pressing_tub',
         fluid: 'kaleidoscope_tavern:sweet_berries_juice',
-        ingredient: { tag: 'kubejs:tavern_berries' }
+        fluid_amount: 125,
+        ingredient: { type: 'tfc:and', children: [{ tag: 'kubejs:tavern_berries' }, { type: 'tfc:not_rotten' }] }
     }).id('kubejs:pressing_tub/tfc_berries_juice')
 
     // 酒桶：甜浆果汁 + 群峦浆果 + 空瓶 → 甜浆果酒（对标原版 barrel/sweet_berry_wine）
@@ -31,7 +32,7 @@ ServerEvents.recipes(event => {
         type: 'kaleidoscope_tavern:barrel',
         carrier: { item: 'kaleidoscope_tavern:empty_bottle' },
         fluid: 'kaleidoscope_tavern:sweet_berries_juice',
-        ingredients: [{ tag: 'kubejs:tavern_berries' }],
+        ingredients: [{ type: 'tfc:and', children: [{ tag: 'kubejs:tavern_berries' }, { type: 'tfc:not_rotten' }] }],
         result: { count: 1, id: 'kaleidoscope_tavern:sweet_berry_wine' }
     }).id('kubejs:barrel/sweet_berry_wine_from_tfc_berries')
 })

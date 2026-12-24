@@ -66,10 +66,11 @@ RecipeViewerEvents.removeEntries('item', event => {
             return
         }
         // 原版船/箱船/竹筏：*_(chest_)boat 或 *_raft（竹筏）
-        if (ns == 'minecraft' && (/_(chest_)?boat$/.test(path) || /_raft$/.test(path))) {
+        if ((ns == 'minecraft' && (/_(chest_)?boat$/.test(path) || /_raft$/.test(path))) ||
+            ((ns == 'tfc' || ns == 'afc' || ns == 'beneath') && path.indexOf('wood/boat/') == 0)) {
             event.remove(key)
             boatCount++
         }
     })
-    console.log('[TFCR] hidden: lecterns=' + lecternCount + ', vanilla boats=' + boatCount)
+    console.log('[TFCR] hidden: lecterns=' + lecternCount + ', simple boats=' + boatCount)
 })

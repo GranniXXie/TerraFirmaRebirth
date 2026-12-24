@@ -1,0 +1,31 @@
+{
+  "name": "Correo romano",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:roman_mailbox/marble",
+  "sortnum": 3,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:roman_mailbox/marble": 0,
+    "firmapost:roman_post_box/marble": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:roman_mailbox/marble",
+      "text": "Con seis ladrillos de la misma roca y un lingote de bronce fabrica un buzón de entrada de piedra. Comparte el límite normal. El disco levantado indica correo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:roman_mailbox/marble"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:roman_post_box/marble",
+      "text": "Siete ladrillos iguales y una chapa de bronce dan un buzón de envío de piedra para la estación o el puerto. Se aplican las mismas reglas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:roman_post_box/marble"
+    }
+  ]
+}

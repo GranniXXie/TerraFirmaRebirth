@@ -31,7 +31,7 @@
     {
       "type": "patchouli:text",
       "title": "World & Survival",
-      "text": "$(li)World curvature (Eratosthenes): the world is round and terrain bends with distance. To prevent teleport crashes, return trips from the Nether are clamped to $(thing)±19,500$()$()$(br)$(li)Temperature (Cold Sweat): $(thing)0–40°C$() is the safe band; outside it you take damage. New players get a 20-minute grace period$()$(br)$(li)Death leaves a corpse (Corpse) with an automatic death waypoint$()$(br)$(li)Bees neither consume honey nor die in winter (kept Firmalife behavior)$()$(br)$(li)$(thing)Animal Harness$(): build a cart for light freight$()$(br)$(li)$(thing)Voxy$() distant-terrain rendering supported — see the whole curved world$()"
+      "text": "$(li)World curvature (Eratosthenes): the world is round and terrain bends with distance. To prevent teleport crashes, return trips from the Nether are clamped to $(thing)±19,500$()$()$(br)$(li)Temperature (Cold Sweat): $(thing)0–40°C$() is the safe band; outside it you take damage. New players get a 20-minute grace period$()$(br)$(li)Death leaves a corpse (Corpse) with an automatic death waypoint$()$(br)$(li)Leave honey in the hive for long cold spells$(br)$(li)$(thing)Animal Harness$(): build a cart for light freight$()$(br)$(li)$(thing)Voxy$() distant-terrain rendering supported — see the whole curved world$()"
     },
     {
       "type": "patchouli:text",

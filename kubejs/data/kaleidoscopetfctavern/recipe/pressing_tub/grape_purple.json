@@ -1,0 +1,16 @@
+{
+  "type": "kaleidoscope_tavern:pressing_tub",
+  "fluid": "kaleidoscopetfctavern:purple_grape_juice",
+  "fluid_amount": 125,
+  "ingredient": {
+    "type": "tfc:and",
+    "children": [
+      {
+        "item": "kaleidoscopetfctavern:grape_purple"
+      },
+      {
+        "type": "tfc:not_rotten"
+      }
+    ]
+  }
+}

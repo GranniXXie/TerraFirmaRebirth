@@ -4,12 +4,7 @@
 	filename: "6e436a1df98c1a1a"
 	group: "787619235D44E5B6"
 	hide_quest_details_until_startable: true
-	icon: {
-		components: {
-			"ftbquests:icon": "create:block/belt_scroll"
-		}
-		id: "ftbquests:custom_icon"
-	}
+	icon: { id: "create:belt_connector" }
 	id: "6E436A1DF98C1A1A"
 	images: [ ]
 	order_index: 1
@@ -416,12 +411,7 @@
 		}
 		{
 			dependencies: ["5ABB6D4AA0F9C3E4"]
-			icon: {
-				components: {
-					"ftbquests:icon": "ftblibrary:icons/left"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "create:gearbox" }
 			id: "2ADA31FF3CDC6B85"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -438,12 +428,7 @@
 		}
 		{
 			dependencies: ["1963C4D0F2C52430"]
-			icon: {
-				components: {
-					"ftbquests:icon": "fancymenu:textures/back_icon.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "create:gearshift" }
 			id: "78E37868E67448FF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

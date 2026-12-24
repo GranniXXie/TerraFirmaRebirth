@@ -1,0 +1,76 @@
+{
+  "criteria": {
+    "purple": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tfc:wooden_bucket",
+            "components": {
+              "tfc:fluid": {
+                "id": "kaleidoscopetfctavern:purple_grape_juice",
+                "amount": 1000
+              }
+            }
+          }
+        ]
+      }
+    },
+    "red": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tfc:wooden_bucket",
+            "components": {
+              "tfc:fluid": {
+                "id": "kaleidoscopetfctavern:red_grape_juice",
+                "amount": 1000
+              }
+            }
+          }
+        ]
+      }
+    },
+    "white": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tfc:wooden_bucket",
+            "components": {
+              "tfc:fluid": {
+                "id": "kaleidoscopetfctavern:white_grape_juice",
+                "amount": 1000
+              }
+            }
+          }
+        ]
+      }
+    },
+    "green": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tfc:wooden_bucket",
+            "components": {
+              "tfc:fluid": {
+                "id": "kaleidoscopetfctavern:green_grape_juice",
+                "amount": 1000
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "purple",
+      "red",
+      "white",
+      "green"
+    ]
+  ]
+}

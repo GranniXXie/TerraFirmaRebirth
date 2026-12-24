@@ -29,6 +29,7 @@
 					id: "tfc:metal/shears/wrought_iron"
 				}
 				id: "19E2E653781E8BEA"
+				icon: { id: "minecraft:shears" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/shear)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -70,6 +71,7 @@
 			}]
 			tasks: [{
 				id: "15E49C1455ECA7DC"
+				icon: { id: "minecraft:oak_fence" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:wooden_fences)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

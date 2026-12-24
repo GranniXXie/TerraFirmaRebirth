@@ -45,6 +45,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "01F0BFC6E0F2968B"
+				icon: { id: "tfc:wood/tool_rack/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:tool_racks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -93,6 +94,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4C84B19B236A0C05"
+				icon: { id: "functionalstorage:oak_4" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(functionalstorage:drawer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

@@ -1,0 +1,31 @@
+{
+  "name": "寄信箱",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:post_box/oak",
+  "sortnum": 1,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:post_box/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:post_box/oak",
+      "text": "右键寄信箱，搜索收信箱的名称，也可以输入 @玩家名 查对方的箱子。先点选收信箱，再写信或装文件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:post_box/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "只寄文字，侧格放一张纸。附文件时侧格换成一块粗麻布。六个文件格每格只能放一张纸、一本书与笔、一本成书或一张已绘地图。其他货物请用车、船或火车运送。",
+      "title": "可以寄什么"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "主世界投递的基础时间为 1200 刻，每格距离再加 2 刻，总计最多 240000 刻。服务器稳定在 20 TPS 时，寄往 600 格外约需两分钟。",
+      "title": "路上要多久"
+    }
+  ]
+}

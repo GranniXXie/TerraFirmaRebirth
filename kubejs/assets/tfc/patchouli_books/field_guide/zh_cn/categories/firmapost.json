@@ -1,0 +1,6 @@
+{
+  "name": "聚落邮政",
+  "description": "在主世界建立通信点，把信件、书籍和已绘地图寄给旅伴。",
+  "icon": "firmapost:mailbox/oak",
+  "sortnum": 10
+}

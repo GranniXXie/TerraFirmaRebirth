@@ -4,12 +4,7 @@
 	filename: "38dd63ee1530257b"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
-	icon: {
-		components: {
-			"ftbquests:icon": "minecraft:block/nether_portal"
-		}
-		id: "ftbquests:custom_icon"
-	}
+	icon: { id: "minecraft:obsidian" }
 	id: "38DD63EE1530257B"
 	images: [ ]
 	order_index: 0
@@ -21,12 +16,7 @@
 		{
 			dependencies: ["2968899F318BFF88"]
 			hide_details_until_startable: false
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/nether_portal"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:obsidian" }
 			id: "4D00107C01892548"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -60,6 +50,7 @@
 					id: "tfc:metal/scythe/wrought_iron"
 				}
 				id: "69D8B9DBE3724505"
+				icon: { id: "tfc:metal/scythe/bismuth_bronze" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/scythe)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

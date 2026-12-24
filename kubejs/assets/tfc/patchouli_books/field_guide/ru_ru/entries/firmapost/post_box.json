@@ -1,0 +1,31 @@
+{
+  "name": "Ящик для отправки",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:post_box/oak",
+  "sortnum": 1,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:post_box/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:post_box/oak",
+      "text": "Откройте ящик для отправки. Ищите по названию или введите @игрок для поиска ящиков владельца. Выберите адрес и добавьте текст или документы."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:post_box/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для письма сбоку положите бумагу, для бандероли — мешковину. В каждую из шести ячеек можно вложить один лист, книгу с пером, подписанную книгу или заполненную карту. Грузы перевозите сами.",
+      "title": "Что можно отправить"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Доставка занимает 1200 тактов плюс два за блок пути, максимум 240000. При 20 TPS на 600 блоков уйдёт около двух минут.",
+      "title": "Срок доставки"
+    }
+  ]
+}

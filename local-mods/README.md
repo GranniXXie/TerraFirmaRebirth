@@ -4,6 +4,14 @@ These jars ship inside the CurseForge release package (`overrides/mods/`)
 but are **not** resolvable from `manifest.json`, so a dev instance needs them
 dropped into `mods/` manually.
 
+## 1.1.0 candidate · cities and boat progression
+
+Install both dependencies on the client and server. Do not stack multiple builds of the same mod.
+
+- Build [TFCR Fixes 1.8.0](https://github.com/GranniXXie/tfcr-fixes/commit/036742bf08433cbeb6fde5ea7b0ddad047b1ef0d) and replace 1.7.18. The tested binary is 93,220 bytes with SHA-256 `6b4401b9d2066ef8500798ffa92b9e31face83da259f6fd029c9a68404f4c9d5`. Its city selector uses TFC Real World 4.2.3. The 1.1 runtime uses NeoForge 21.1.268, Minecraft 1.21.1 and Java 21.
+- Install [Firma Civilization Unofficial Port 1.0.4](https://www.curseforge.com/minecraft/mc-mods/firma-civilization-unofficial-port/files/10458119) from project 1860146, file 10458119. SHA-256 `e0ee57c3e2c1b40647d27ccef1fb971806850d2cd320b0c24de541f469556ab1`. AlekiShips is embedded. The CurseForge entry is in the manifest.
+- Apply the matching KubeJS assets, data and scripts, FirmaCiv server config and FTB quest files. Keep an independent save backup before adding registry content. See the [test notes](../docs/codex/2026-12-25/arrival-and-progression.md).
+
 ## 1.1 branch: required on both sides (not an overrides jar)
 
 The file list inherited from the 1.0 manifest is **not** a 1.1 lockfile. Use the 1.1 snapshot plus

@@ -1,0 +1,23 @@
+{
+  "name": "Письма и бандероли",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:letter",
+  "sortnum": 2,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:letter": 0,
+    "firmapost:parcel": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:letter",
+      "text": "Используйте письмо, чтобы прочитать текст и подпись. Его можно сохранить. Договоритесь с шахтёрами о месте доставки припасов."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:parcel",
+      "text": "Освободите место и откройте бандероль. Документы попадут в инвентарь, записка станет письмом. Чтобы вернуть карту, отправьте новую бандероль."
+    }
+  ]
+}

@@ -24,6 +24,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "443C2F52F4F5B3D9"
+				icon: { id: "tfcorewashing:rocky_chunks_bauxite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ores/rocky_chunks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -42,6 +43,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "15F788FC04D5B5A8"
+				icon: { id: "tfcorewashing:dirty_dust_bauxite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ores/dirty_dusts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -72,6 +74,7 @@
 					id: "tfc:powder/limonite"
 				}
 				id: "26C8EAF54132A7F4"
+				icon: { id: "tfcorewashing:chromium_powder" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ores/clean_dusts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -96,6 +99,7 @@
 					id: "tfcorewashing:briquet_limonite"
 				}
 				id: "3F8C79609858F241"
+				icon: { id: "tfcorewashing:briquet_bauxite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:metal/briquet)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -147,6 +151,7 @@
 			}]
 			tasks: [{
 				id: "7128F44BEF98A572"
+				icon: { id: "tfcorewashing:chunks_bauxite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ores/chunks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -176,6 +181,7 @@
 					id: "tfcorewashing:pellet_limonite"
 				}
 				id: "2929DC3F621AD0B3"
+				icon: { id: "tfcorewashing:pellet_bauxite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:metal/pellet)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

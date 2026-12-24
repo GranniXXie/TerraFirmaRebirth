@@ -4,12 +4,7 @@
 	filename: "30d400559258e039"
 	group: "787619235D44E5B6"
 	hide_quest_details_until_startable: true
-	icon: {
-		components: {
-			"ftbquests:icon": "electroenergetics:block/fluid/transformer_oil_flow"
-		}
-		id: "ftbquests:custom_icon"
-	}
+	icon: { id: "create:fluid_tank" }
 	id: "30D400559258E039"
 	images: [ ]
 	order_index: 3

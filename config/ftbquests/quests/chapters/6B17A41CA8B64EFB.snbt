@@ -60,6 +60,7 @@
 			}]
 			tasks: [{
 				id: "731CD690BCF11DBB"
+				icon: { id: "tfc:food/barley_grain" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/grain)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -93,6 +94,7 @@
 					id: "firmalife:food/barley_flatbread"
 				}
 				id: "3C6071E63010B287"
+				icon: { id: "firmalife:food/wheat_flatbread" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:foods/flatbreads)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -130,6 +132,7 @@
 			tasks: [{
 				id: "745A51E4DA8B3D32"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "firmalife:yeast_starter" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 0.5d
@@ -164,6 +167,7 @@
 					id: "tfc:food/barley_bread"
 				}
 				id: "17692347054FBAEA"
+				icon: { id: "minecraft:bread" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/bread)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -220,6 +224,7 @@
 			}]
 			tasks: [{
 				id: "58E95D258FC31C07"
+				icon: { id: "tfc:jar/blackberry" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:foods/sealed_preserves)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -350,12 +355,7 @@
 			dependencies: ["2D90F91942AE919A"]
 			hide_dependent_lines: true
 			hide_details_until_startable: false
-			icon: {
-				components: {
-					"ftbquests:icon": "kaleidoscope_cookery:item/suspicious_stir_fry"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:ceramic/pot" }
 			id: "597A3BAD284A1B8F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -473,6 +473,7 @@
 					id: "firmalife:food/milk_chocolate"
 				}
 				id: "34DC788010195E24"
+				icon: { id: "firmalife:food/milk_chocolate" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:foods/chocolate)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -569,6 +570,7 @@
 			}]
 			tasks: [{
 				id: "3DB5F3BE3690CE9B"
+				icon: { id: "firmalife:rajya_metok_wheel" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:foods/cheese_wheels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -594,6 +596,7 @@
 					id: "firmalife:food/milk_chocolate_blend"
 				}
 				id: "22E8A65EDCA8A705"
+				icon: { id: "firmalife:food/milk_chocolate_blend" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:foods/chocolate_blends)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -627,6 +630,7 @@
 					id: "firmalife:food/chocolate_chip_cookie"
 				}
 				id: "2BCC339127E80058"
+				icon: { id: "firmalife:food/hardtack" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:food/hardtack) item(firmalife:food/sugar_cookie) item(firmalife:food/chocolate_chip_cookie))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -652,6 +656,7 @@
 					id: "minecraft:pumpkin_pie"
 				}
 				id: "28012B4C6BC7C725"
+				icon: { id: "minecraft:pumpkin_pie" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:pumpkin_pie) item(firmalife:food/cooked_pie))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -702,6 +707,7 @@
 					id: "firmalife:food/vanilla_ice_cream"
 				}
 				id: "490491A151D75BBE"
+				icon: { id: "firmalife:food/vanilla_ice_cream" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:food/vanilla_ice_cream) item(firmalife:food/strawberry_ice_cream) item(firmalife:food/chocolate_ice_cream))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -963,6 +969,7 @@
 			}]
 			tasks: [{
 				id: "5DB6B6297663947C"
+				icon: { id: "firmalife:wood/stomping_barrel/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:stomping_barrels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -980,6 +987,7 @@
 			}]
 			tasks: [{
 				id: "47371DDAB4810D4F"
+				icon: { id: "firmalife:wood/barrel_press/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:barrel_presses)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -1035,11 +1043,12 @@
 			tasks: [
 				{
 					id: "1DA5FE394B8C0D74"
-					item: { components: { "ftbfiltersystem:filter": "item(firmalife:vat)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: { count: 1, id: "firmalife:vat" }
 					type: "item"
 				}
 				{
 					id: "652DEAE7AF654660"
+					icon: { id: "firmalife:wood/wine_shelf/acacia" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:wine_shelves)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -1178,6 +1187,7 @@
 			tasks: [{
 				id: "7003779E656D1255"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "tfc:olive_oil_water" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: -0.5d
@@ -1195,6 +1205,7 @@
 			tasks: [{
 				id: "3D4885E6097CFF8C"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "tfc:olive_oil" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 0.5d
@@ -1212,6 +1223,7 @@
 			tasks: [{
 				id: "44A068493FB55673"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "firmalife:soybean_oil" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: -2.0d

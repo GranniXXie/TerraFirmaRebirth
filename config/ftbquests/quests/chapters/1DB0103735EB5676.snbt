@@ -37,11 +37,13 @@
 				}
 				{
 					id: "6890DA0AA3B7CA7B"
+					icon: { id: "firmalife:wood/food_shelf/acacia" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:shelves)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "77A113D116A793AA"
+					icon: { id: "firmalife:wood/hanger/acacia" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(firmalife:hangers)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -206,6 +208,7 @@
 			tasks: [
 				{
 					id: "1ED56DE150AF30AD"
+					icon: { id: "tfc:ceramic/large_vessel" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:fired_large_vessels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -223,12 +226,7 @@
 		}
 		{
 			dependencies: ["4B9C11A6C3097BD9"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/fire_1"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:ceramic/pot" }
 			id: "3A55B82F4CB9279F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -296,6 +294,7 @@
 			tasks: [{
 				id: "729FF3A05284429F"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "tfc:brine" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 6.0d
@@ -338,6 +337,7 @@
 			tasks: [{
 				id: "7064B7AECA5A5DF4"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "tfc:vinegar" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 7.5d

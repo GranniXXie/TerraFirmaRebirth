@@ -246,12 +246,7 @@
 		}
 		{
 			dependencies: ["75307F48C0278496"]
-			icon: {
-				components: {
-					"ftbquests:icon": "fancymenu:textures/back_icon.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:book" }
 			id: "3A78004CF696FED3"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

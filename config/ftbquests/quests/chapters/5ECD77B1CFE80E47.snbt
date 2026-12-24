@@ -434,12 +434,7 @@
 				"3DA307C6BE5C30E9"
 				"65EA9C50849C6157"
 			]
-			icon: {
-				components: {
-					"ftbquests:icon": "ftblibrary:icons/globe"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:compass" }
 			id: "75307F48C0278496"
 			quest_enhance_disable_scroll_paging: false
 			shape: "heart"

@@ -1,0 +1,31 @@
+{
+  "name": "Buzón de envío",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:post_box/oak",
+  "sortnum": 1,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:post_box/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:post_box/oak",
+      "text": "Abre el buzón de envío. Busca por nombre o usa @jugador para encontrar los buzones del dueño. Elige un destino y escribe o añade documentos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:post_box/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa papel en el hueco lateral para cartas y arpillera para documentos. Cada uno de los seis huecos admite una hoja, libro y pluma, libro escrito o mapa usado. Transporta la carga en carro, barco o tren.",
+      "title": "¿Qué puedo enviar?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La entrega tarda 1200 ticks más dos por bloque, hasta 240 000 ticks. A 20 TPS, 600 bloques se recorren en unos dos minutos.",
+      "title": "Tiempo de entrega"
+    }
+  ]
+}

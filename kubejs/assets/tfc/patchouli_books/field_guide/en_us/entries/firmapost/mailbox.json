@@ -1,0 +1,26 @@
+{
+  "name": "Mailbox",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:mailbox/oak",
+  "sortnum": 0,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:mailbox/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:mailbox/oak",
+      "text": "Place your mailbox outside your home in the Overworld. Give it a recognizable name. The owner can sneak and use it with an empty hand to rename it. Each player may own four."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:mailbox/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A raised flag means mail has arrived. Use the box to collect it. There is one row of storage and room for up to six waiting deliveries. Empty the box if a sender reports a full queue.",
+      "title": "Collecting mail"
+    }
+  ]
+}

@@ -40,6 +40,7 @@
 					id: "tfc:metal/ingot/copper"
 				}
 				id: "1B48E861C345E1D5"
+				icon: { id: "minecraft:copper_ingot" }
 				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:ingots/copper) item_tag(c:sheets/copper) item_tag(c:double_ingots/copper) item_tag(tfc:tools/copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -130,6 +131,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "54240DA183D227F5"
+				icon: { id: "tfc:wood/lumber/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:lumber)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -155,6 +157,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "39A51AB5E8F25AB1"
+				icon: { id: "tfc:wood/workbench/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:workbenches)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -180,6 +183,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "62B6805EFB0147E0"
+				icon: { id: "tfc:wood/support/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:support_beams)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -231,6 +235,7 @@
 					id: "tfc:metal/ingot/bronze"
 				}
 				id: "3F6B7D443F20C468"
+				icon: { id: "tfc:metal/ingot/bismuth_bronze" }
 				item: { components: { "ftbfiltersystem:filter": "or(or(item_tag(c:ingots/bismuth_bronze) item_tag(c:sheets/bismuth_bronze) item_tag(c:double_ingots/bismuth_bronze) item_tag(tfc:tools/bismuth_bronze)) or(item_tag(c:ingots/bronze) item_tag(c:sheets/bronze) item_tag(c:double_ingots/bronze) item_tag(tfc:tools/bronze)) or(item_tag(c:ingots/black_bronze) item_tag(c:sheets/black_bronze) item_tag(c:double_ingots/black_bronze) item_tag(tfc:tools/black_bronze)))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -353,6 +358,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "6086F5DB54CF4A66"
+				icon: { id: "tfc:rock/smooth/andesite" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:rock/smooth/andesite) item(tfc:rock/smooth/basalt) item(tfc:rock/smooth/chalk) item(tfc:rock/smooth/chert) item(tfc:rock/smooth/claystone) item(tfc:rock/smooth/conglomerate) item(tfc:rock/smooth/dacite) item(tfc:rock/smooth/diorite) item(tfc:rock/smooth/dolomite) item(tfc:rock/smooth/gabbro) item(tfc:rock/smooth/gneiss) item(tfc:rock/smooth/granite) item(tfc:rock/smooth/limestone) item(tfc:rock/smooth/marble) item(tfc:rock/smooth/phyllite) item(tfc:rock/smooth/quartzite) item(tfc:rock/smooth/rhyolite) item(tfc:rock/smooth/schist) item(tfc:rock/smooth/shale) item(tfc:rock/smooth/slate) item(tfc:rock/smooth/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -403,6 +409,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "201D320CBB61C622"
+				icon: { id: "tfc:rock/raw/andesite" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:rock/raw/andesite) item(tfc:rock/raw/basalt) item(tfc:rock/raw/chalk) item(tfc:rock/raw/chert) item(tfc:rock/raw/claystone) item(tfc:rock/raw/conglomerate) item(tfc:rock/raw/dacite) item(tfc:rock/raw/diorite) item(tfc:rock/raw/dolomite) item(tfc:rock/raw/gabbro) item(tfc:rock/raw/gneiss) item(tfc:rock/raw/granite) item(tfc:rock/raw/limestone) item(tfc:rock/raw/marble) item(tfc:rock/raw/phyllite) item(tfc:rock/raw/quartzite) item(tfc:rock/raw/rhyolite) item(tfc:rock/raw/schist) item(tfc:rock/raw/shale) item(tfc:rock/raw/slate) item(tfc:rock/raw/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -421,6 +428,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "734570B3185BA11A"
+				icon: { id: "minecraft:oak_planks" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -451,6 +459,7 @@
 						id: "tfc:ore/rich_sphalerite"
 					}
 					id: "2A20B0D39AAA8952"
+					icon: { id: "tfc:ore/small_sphalerite" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_sphalerite) item(tfc:ore/poor_sphalerite) item(tfc:ore/normal_sphalerite) item(tfc:ore/rich_sphalerite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
@@ -463,6 +472,7 @@
 						id: "tfc:ore/rich_bismuthinite"
 					}
 					id: "11D57E478B305644"
+					icon: { id: "tfc:ore/small_bismuthinite" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_bismuthinite) item(tfc:ore/poor_bismuthinite) item(tfc:ore/normal_bismuthinite) item(tfc:ore/rich_bismuthinite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
@@ -475,6 +485,7 @@
 						id: "tfc:ore/rich_native_silver"
 					}
 					id: "74DC32B510E37B59"
+					icon: { id: "tfc:ore/poor_native_silver" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/poor_native_silver) item(tfc:ore/normal_native_silver) item(tfc:ore/rich_native_silver) item(tfc:ore/small_native_silver))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
@@ -487,6 +498,7 @@
 						id: "tfc:ore/rich_native_gold"
 					}
 					id: "5B84E3ACBC5E51C7"
+					icon: { id: "tfc:ore/poor_native_gold" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/poor_native_gold) item(tfc:ore/normal_native_gold) item(tfc:ore/rich_native_gold) item(tfc:ore/small_native_gold))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
@@ -499,6 +511,7 @@
 						id: "tfc:ore/rich_cassiterite"
 					}
 					id: "79DF713E612E4D6C"
+					icon: { id: "tfc:ore/small_cassiterite" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_cassiterite) item(tfc:ore/poor_cassiterite) item(tfc:ore/normal_cassiterite) item(tfc:ore/rich_cassiterite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
@@ -539,6 +552,7 @@
 			}]
 			tasks: [{
 				id: "5AF629D8279F0214"
+				icon: { id: "minecraft:oak_sapling" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:saplings)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -547,12 +561,7 @@
 		}
 		{
 			dependencies: ["3501024A6D495590"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfcorewashing:item/briquet_bauxite"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfcorewashing:briquet_bauxite" }
 			id: "4D54513E21ADC4B6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [

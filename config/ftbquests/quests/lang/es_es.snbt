@@ -209,9 +209,7 @@
 	quest.0436DD294285DBC9.quest_subtitle: "La oveja no tiene objeciones"
 	quest.0436DD294285DBC9.title: "Esquilar ovejas"
 	quest.045DD6FE26295735.quest_desc: [
-		"Haz clic derecho con un tarro de cristal vacío en una colmena que rezuma miel para llenarlo. Las abejas pueden atacarte en el proceso, según lo tranquilas que estén."
-		""
-		"Fabrica un tarro de miel lleno una vez para obtener miel cruda: un edulcorante que puede sustituir al azúcar."
+		"La tarea pide el panal de una colmena silvestre. Instala primero una colonia de paja. Romper el nido o su soporte enfada a las abejas. Prepara el traje completo de apicultor. El panal aromático también sirve de cebo."
 	]
 	quest.048A9394DA1A65F2.quest_desc: [
 		"La compostadora rotativa es la versión mejorada del compostador, movida por rotación al estilo TerraFirma. Tiene el doble de capacidad e incluso acepta un poco de carne y huesos."
@@ -854,9 +852,9 @@
 	quest.1A4ACE662911DA36.quest_subtitle: "Roca sedimentaria cerca de la superficie"
 	quest.1A4ACE662911DA36.title: "Salitre"
 	quest.1A55D63A9A97B3C0.quest_desc: [
-		"Mezcla cal con agua dulce en un barril para obtener agua de cal, en proporción 1:500 mB. Sella una piel con agua de cal en un barril para obtener una piel remojada."
+		"Mezcla 1000 mB de agua dulce con dos porciones de cal o de fundente en un barril abierto. Llena un cubo de madera con agua de cal. Devuélvela al barril, añade una piel cruda y séllalo."
 	]
-	quest.1A55D63A9A97B3C0.quest_subtitle: "Ca(OH)2"
+	quest.1A55D63A9A97B3C0.quest_subtitle: "Un cubo lleno"
 	quest.1A55D63A9A97B3C0.title: "Agua de cal"
 	quest.1A8A48BED6032904.quest_desc: [
 		"Busca malaquita en mármol, caliza, tiza o dolomita. Los depósitos superficiales (Y 40–100) y de montaña (Y 40–300) son de tamaño 20. En Y -30…70 también se forman otros más grandes y densos (tamaño 30)."
@@ -941,11 +939,10 @@
 	quest.1C1BC469151DF73C.quest_subtitle: "El molino de energía"
 	quest.1C1BC469151DF73C.title: "Noria"
 	quest.1CCF818F5DA33242.quest_desc: [
-		"Abre la colmena, haz clic izquierdo para coger el cuchillo, pasa el cursor sobre un panal que contenga una reina y haz clic derecho para obtener cera de abeja. Esto quita la reina del panal."
-		""
-		"La cera de abeja es un material muy útil en muchas recetas."
+		"Toma el cuchillo con el cursor y haz clic derecho en el marco lleno o combina ambos en la cuadrícula. Recoge la cera y el marco raspado."
+		"La reina se queda en la colmena. Lleva el marco raspado a la centrifugadora."
 	]
-	quest.1CCF818F5DA33242.quest_subtitle: "Matar la gallina de los huevos de oro"
+	quest.1CCF818F5DA33242.quest_subtitle: "Conserva el marco raspado"
 	quest.1CFD2728D3CFCDA4.quest_desc: [
 		"La tasa de conversión real del caolín es terriblemente baja, así que llévate a casa cada pedazo que encuentres: al menos un cofre grande lleno."
 	]
@@ -1442,10 +1439,10 @@
 	]
 	quest.2C8CA898AC4C8DFE.title: "Aleación de andesita"
 	quest.2C90232F314ABFDC.quest_desc: [
-		"A continuación, añade cal al jugo de caña filtrado para alcalinizarlo."
+		"Combina azúcar con un marco de colmena vacío. Consulta el capítulo de apicultura para instalar la colmena y cosechar miel. Reserva también azúcar para el zumo de uva verde."
 	]
-	quest.2C90232F314ABFDC.quest_subtitle: "Añadiendo el clarificante"
-	quest.2C90232F314ABFDC.title: "Alcalinización"
+	quest.2C90232F314ABFDC.quest_subtitle: "Azúcar y un marco vacío"
+	quest.2C90232F314ABFDC.title: "Azúcar para las abejas"
 	quest.2CF285001286EB5B.quest_desc: [
 		"Algunas máquinas de Create pueden trabajar en artilugios — pierden la ejecución de recetas y conservan solo la interacción con el mundo. Otras SOLO funcionan en artilugios, con funcionalidad similar."
 		""
@@ -1820,10 +1817,10 @@
 	]
 	quest.35EDA0570B25B5B7.title: "Construyendo un invernadero"
 	quest.35F4AC7FB65C9134.quest_desc: [
-		"Mezcla aceite uno a uno con la lejía de hervir ceniza de madera para obtener jabón líquido."
+		"Sella hilo y sebo en un barril. Recoge una vela sin teñir de TFC cuando termine el proceso."
 	]
-	quest.35F4AC7FB65C9134.quest_subtitle: "Principalmente sales metálicas de ácidos grasos"
-	quest.35F4AC7FB65C9134.title: "Añadiendo lejía "
+	quest.35F4AC7FB65C9134.quest_subtitle: "40 mB de sebo por hilo"
+	quest.35F4AC7FB65C9134.title: "Luz de vela"
 	quest.3606AB504297B1DA.quest_desc: [
 		"La válvula de fluido controla si pasa el fluido; la dirección de la rotación de entrada la abre o la cierra."
 	]
@@ -2062,7 +2059,7 @@
 	]
 	quest.3D4A2683955E9A3E.title: "Lácteos"
 	quest.3D512BAC43861997.quest_desc: [
-		"Las jabalinas hacen daño perforante y son herramientas de caza comunes. Mantén clic derecho para lanzar; todas menos las de piedra hacen daño extra al lanzarse, y las jabalinas lanzadas pueden recuperarse."
+		"El daño base al lanzar depende del material. Piedra 3, cobre 4,875 y acero 8,625. La descripción puede redondear. La armadura y los encantamientos influyen en el golpe."
 	]
 	quest.3D512BAC43861997.title: "Jabalina de piedra"
 	quest.3DA307C6BE5C30E9.quest_desc: [
@@ -2370,10 +2367,11 @@
 	quest.4826595E2F983E4D.quest_subtitle: "Roca intrusiva, vetas largas y finas"
 	quest.4826595E2F983E4D.title: "Esmeralda"
 	quest.483C8248CC9656DB.quest_desc: [
-		"Cada una de estas grasas líquidas tiene sus usos —por ejemplo, sellar una con una piel preparada grande rinde una piel impermeable grande—, pero todas comparten uno: hacer jabón. Si tienes aceite de oliva, también sirve para jabón."
+		"Llena una olla con 1000 mB de agua dulce. Pon grasa en cada una de las cinco ranuras y mantén la olla a 600 °C hasta terminar. Recoge 1000 mB de sebo en un cubo de madera."
+		"Úsalo para velas o para impermeabilizar la piel del kayak."
 	]
-	quest.483C8248CC9656DB.quest_subtitle: "Como todos saben, fundir manteca requiere agua"
-	quest.483C8248CC9656DB.title: "Fundición de grasa animal"
+	quest.483C8248CC9656DB.quest_subtitle: "Cinco trozos de grasa"
+	quest.483C8248CC9656DB.title: "Fundir sebo"
 	quest.4841F51E141440D5.quest_desc: [
 		"Algún equipo aumenta tu tolerancia a la temperatura, marcado con una barra de color en el objeto. Los colores significan:"
 		""
@@ -2410,10 +2408,10 @@
 	]
 	quest.48F4F67F7CE0B7A9.title: "Equitación"
 	quest.49192023FED0246F.quest_desc: [
-		"El jugo de caña debe sellarse en un barril con una red de yute para filtrarlo. Una red de yute usada se ensucia: lávala del mismo modo que lavas la caña."
+		"Sella una caña fresca con 600 mB de agua dulce. Saca el azúcar al terminar y reserva una porción para el colmenar. Mantén la proporción para lotes mayores."
 	]
-	quest.49192023FED0246F.quest_subtitle: "Eliminando impurezas"
-	quest.49192023FED0246F.title: "Filtrado"
+	quest.49192023FED0246F.quest_subtitle: "600 mB de agua dulce por tallo"
+	quest.49192023FED0246F.title: "Azúcar de barril"
 	quest.49545DEE6C45E26B.quest_desc: [
 		"Logística — el único sistema sin el que ningún mod tecnológico puede vivir, y Create lo hace con variedad y belleza."
 		""
@@ -2765,10 +2763,10 @@
 		"Sella árido con tinte para obtener polvo de hormigón de ese color, y luego deja que toque agua para convertirse en hormigón."
 	]
 	quest.540385BF2750046C.quest_desc: [
-		"Las abejas con afinidad de cultivo al máximo suministran los tres nutrientes a cada bloque de cultivo en un área de al menos 11x3x11. Con suficientes abejas, el ritmo de suministro puede igualar incluso al consumo del cultivo: la apicultura tardía significa no volver a fertilizar."
+		"La colmena revisa tierras de cultivo a cinco bloques por eje. Cada acierto repone un nutriente al azar. El límite aumenta con el rasgo hasta el 50%. Sigue rotando y abonando los cultivos."
 	]
-	quest.540385BF2750046C.quest_subtitle: "¿Quién necesita fertilizante?"
-	quest.540385BF2750046C.title: "Afinidad de cultivos"
+	quest.540385BF2750046C.quest_subtitle: "Aporte de nutrientes"
+	quest.540385BF2750046C.title: "Afinidad agrícola"
 	quest.54149DFBE04F9DCE.quest_desc: [
 		"El modpack tiene una comunidad internacional en Discord: comparte tu experiencia, pide ayuda, reporta bugs, da tu opinión y consigue recursos y noticias. ¡Lee los anuncios al unirte!"
 		"{\"text\":\"Únete a nuestro Discord\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/Fc7v5EXmkK\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -2935,12 +2933,11 @@
 		"Pon una chimenea encima de cualquiera de los dos y actívala con redstone para calentar o enfriar los alrededores."
 	]
 	quest.57848BD26ABF0A51.quest_desc: [
-		"Coloca una piel remojada sobre un tronco con clic derecho, luego haz clic derecho con un cuchillo hasta que su superficie cambie de color por completo para obtener una piel raspada. Remoja la piel raspada en agua dulce de nuevo para una piel preparada. Después de eso, necesitarás tanino."
-		""
-		"El tanino requiere al menos 1000mB de agua dulce más cualquier cantidad de madera blanda — abedul, abeto de Douglas, roble, secuoya, nogal, castaño o arce. Cada 1000mB de agua consume un tronco y rinde 1000mB de tanino."
+		"Extiende la piel remojada en un tronco, ráspala con un cuchillo y enjuágala en agua dulce."
+		"Sella un tronco apto, como el de roble, con 1000 mB de agua dulce. Recoge un cubo de madera lleno de tanino. Devuélvelo, ajusta la cantidad al tamaño de la piel preparada y séllala dentro."
 	]
-	quest.57848BD26ABF0A51.quest_subtitle: "Remoja y remoja, raspa y raspa"
-	quest.57848BD26ABF0A51.title: "Curtido de cuero"
+	quest.57848BD26ABF0A51.quest_subtitle: "Remoja, raspa y enjuaga"
+	quest.57848BD26ABF0A51.title: "Tanino y cuero"
 	quest.5784D52F2EECFFBF.quest_desc: [
 		"Las transmisiones de cadena conectadas en paralelo transmiten estrés. Sujeta una llave y haz clic derecho en cualquier número de cajas de engranajes para rotarlas sin romper la conexión."
 	]
@@ -3207,7 +3204,7 @@
 	quest.5E2EF32B142A1F00.quest_subtitle: "¿Forja? ¿Qué es la forja?"
 	quest.5E2EF32B142A1F00.title: "Un martillo, un trato"
 	quest.5E38466ECBAE7D75.quest_desc: [
-		"El bastón te libera del arrastre de la nieve y la hierba; el bastón de hierro mejorado tiene más durabilidad."
+		"Lleva el bastón en cualquier mano. En nieve y plantas compatibles, el de madera elimina siete octavos de la ralentización y el refinado la elimina por completo."
 	]
 	quest.5E48820D1D48EF38.quest_desc: [
 		"La mayoría de las máquinas y algunas herramientas de Immersive Engineering consumen electricidad. La red eléctrica de IE consiste en generadores, cables y acumuladores."
@@ -3279,7 +3276,7 @@
 	quest.5F30596BED8AEA3E.quest_subtitle: "Lutita, pizarra y pedernal cerca de la superficie"
 	quest.5F30596BED8AEA3E.title: "Silvita"
 	quest.5F3C3C090807C218.quest_desc: [
-		"Un jabón convierte 1000 mB de agua dulce en agua jabonosa: lo único que puede lavar contenedores."
+		"Sella una piel grande preparada con 100 mB de sebo. También hay una receta con aceite de oliva. Busca el kayak y su pala específica."
 	]
 	quest.6050BE2843485525.quest_desc: [
 		"El soplado de vidrio necesita bloques chapados en latón: rodea un bloque de aire (excepto arriba) con 5 bloques chapados para una cubeta de fundición; construye una plataforma de 3x3 de 9 para una mesa de fundición. La cubeta funde bloques de vidrio; la mesa funde paneles de vidrio."
@@ -3378,12 +3375,10 @@
 	]
 	quest.621EBB2650EAE6B1.title: "Procesado químico"
 	quest.623782A2AD073C26.quest_desc: [
-		"La caña de azúcar lavada debe exprimirse en un molino de mano, con un barril abierto debajo. El jugo fluye al barril mientras el bagazo prensado se queda en el molino — el bagazo sirve de combustible o compost."
-		""
-		"Hervir cualquier jugo de caña excepto el clarificado en una olla da azúcar perecedero — el único azúcar con fecha de caducidad. Una vez echado a perder, ya no sirve como azúcar."
+		"Cosecha caña de azúcar de TFC. Prepara agua dulce y un barril antes de que se pudra. No hace falta molerla."
 	]
-	quest.623782A2AD073C26.quest_subtitle: "Jugo de caña prensado &e5S&f"
-	quest.623782A2AD073C26.title: "Exprimido"
+	quest.623782A2AD073C26.quest_subtitle: "Un tallo fresco"
+	quest.623782A2AD073C26.title: "Cosecha de caña"
 	quest.623B724AD16ACB18.quest_desc: [
 		"Una vez desbloqueado Create, la prensa mecánica reemplaza al martillo vía «ensamblaje secuenciado» — las rocas de andesita que aparecen a mitad de receta son intermedios; sigue prensándolas."
 		""
@@ -3484,14 +3479,10 @@
 	]
 	quest.665E4D6991D4423F.title: "Almacenamiento & logística"
 	quest.6683F85B13BEC586.quest_desc: [
-		"La colmena cría abejas y produce miel y cera de abeja. Se hace de un bloque de paja, madera aserrada y panales — puede alojar hasta un número fijo de panales dentro."
-		""
-		"Con temperatura adecuada y flores cerca, cada panal tiene una probabilidad diaria de atraer una reina — máximo 5% con cincuenta flores alrededor. Una reina por panal como mucho."
-		""
-		"De vez en cuando, una reina alojada intenta dos cosas: criar y recolectar miel."
+		"Fabricarla requiere dos marcos, un bloque de paja y seis maderas. Abre la tapa y añade marcos vacíos. Consulta el capítulo de apicultura para atraer abejas, trasladar a la reina, pasar el invierno y extraer miel."
 	]
-	quest.6683F85B13BEC586.quest_subtitle: "Zzz~ zzz~ zzz~"
-	quest.6683F85B13BEC586.title: "Apicultura"
+	quest.6683F85B13BEC586.quest_subtitle: "Aliada de la granja"
+	quest.6683F85B13BEC586.title: "Colmena de madera"
 	quest.66A9DD15750C952E.quest_desc: [
 		"El estrés es una fuerza rotacional producida por el giro de los generadores — las fuentes de estrés. Cuatro cosas a tener en cuenta:"
 		""
@@ -3641,14 +3632,11 @@
 		"La caja de engranajes programable secuencia la rotación en el tiempo: controla con precisión cuánto se mueve o cuánto gira un artilugio."
 	]
 	quest.6B4A1551D821D424.quest_desc: [
-		"Pon una colmena de paja cerca de una colmena silvestre activa en el bosque y espera a que salga un enjambre. Comprueba con la azada si hay reina y traslada la colmena de paja junto a una de madera con cuadros vacíos. Con suficiente calor, las abejas podrán instalarse allí."
-		""
-		"Durante la floración necesitan abundantes flores cerca y cuadros vacíos. Raspa la cera de un cuadro lleno con un cuchillo y pon el cuadro raspado en la centrifugadora para extraer la miel."
-		""
-		"Deja miel para el invierno. En un invernadero válido, la colmena de madera aprovecha la temperatura interior, pero sigue necesitando flores. Consulta «Qué cambia el pack» en la guía de campo."
+		"En un día cálido busca una colmena silvestre que gotee miel bajo un árbol. Deja intactos la colmena y su soporte. Teje una colmena de paja."
+		"Sigue el camino central para trasladar la colonia y recoger cera y miel. Arriba hay una ruta con cebo y abajo consejos sobre invierno y enfermedades. Mira la colmena con una azada en la mano para inspeccionarla."
 	]
-	quest.6B4A1551D821D424.quest_subtitle: "De la colmena de paja a la de madera"
-	quest.6B4A1551D821D424.title: "Tu primera colonia de abejas"
+	quest.6B4A1551D821D424.quest_subtitle: "Empieza bajo un árbol"
+	quest.6B4A1551D821D424.title: "Tras el enjambre"
 	quest.6B58C0FBF30A5BFD.quest_desc: [
 		"Fundir cobre necesita materia prima de cobre usable. Puedes usar una batea — tallada de arcilla como la demás cerámica y endurecida por calor. Sostenla y haz clic derecho en cualquier grava, luego ponte en el agua y mantén clic derecho para tener probabilidad de polvo de cobre nativo."
 		""
@@ -3696,7 +3684,7 @@
 		"Sala una base de pan plano, rómpela en totopos, y combínala con salsa de tomate, queso rallado y cualquier carne para hacer nachos."
 	]
 	quest.6DD8702EF10DC5C2.quest_desc: [
-		"Sostén un bastón en tu mano principal o secundaria para volverte inmune a la ralentización de hierba, nieve y similares."
+		"Lleva el bastón en cualquier mano. En nieve y plantas compatibles, el de madera elimina siete octavos de la ralentización y el refinado la elimina por completo."
 		""
 		"Completar esta misión desbloquea el capítulo secundario «Guía de exploración»."
 	]
@@ -4145,19 +4133,10 @@
 		"El grafito se necesita también en otros sitios: reúne todo el que puedas, al menos un inventario lleno."
 	]
 	quest.79677EAC27182F25.quest_desc: [
-		"Las reinas portan distintos rasgos:"
-		""
-		"Resistencia al frío: mejor tolerancia a bajas temperaturas"
-		"Productividad: producción de miel más rápida"
-		"Mutante: herencia de rasgos más fuerte por la descendencia"
-		"Fertilidad: mayor probabilidad de cría"
-		"Afinidad de cultivos: permite a la colmena fertilizar tierras de cultivo cercanas"
-		"Curación natural: genera flores alrededor de la colmena"
-		"Calma: baja la probabilidad de que las abejas te ataquen tras la cosecha"
-		""
-		"Una reina porta un subconjunto aleatorio cuando se muda; la cría tiene probabilidad de transmitir rasgos. Niveles de rasgo más altos son más fuertes. Cuidado, eso sí — una reina con demasiado Mutante puede dar a su descendencia enfermedades genéticas, dejándola incapaz de producir miel."
+		"La resistencia al frío fija el umbral térmico. La producción influye en la miel, la fertilidad en la división y la calma en las picaduras. También importan los cultivos, la restauración y la resistencia a enfermedades."
+		"Al dividirse, la colonia transmite rasgos. Muchas mutaciones pueden causar enfermedades genéticas. Conserva varias líneas sanas."
 	]
-	quest.79677EAC27182F25.title: "Rasgos de abejas"
+	quest.79677EAC27182F25.title: "Rasgos de la reina"
 	quest.796AEB66DF6C4865.quest_desc: [
 		"Las señales de tren guardan principalmente cruces y tramos con múltiples trenes — bien usadas, previenen colisiones."
 		""
@@ -4780,37 +4759,38 @@
 	]
 	quest.7B2E000000000004.title: "¡Hora de la vendimia!"
 	quest.7B2E000000000005.quest_desc: [
-		"Cinco maderos forman una tina de prensado. Echa las uvas dentro y písalas (clic derecho): cada uva rinde 125 mB del zumo correspondiente."
-		"El zumo puede beberse directamente, recogerse con un cubo de madera o almacenarse en un barril."
+		"Forma una U con cinco maderas para fabricar la tina. Introduce con el botón derecho uvas frescas de TFC Tavern o bayas de TFC de un solo tipo. Salta y aterriza dentro varias veces."
+		"Cada fruta da 125 mB. Ocho llenan un cubo de madera. Vacía la tina antes de cambiar de color. La fruta podrida no sirve. Puedes empezar sin vides."
 	]
-	quest.7B2E000000000005.title: "La tina de prensado"
+	quest.7B2E000000000005.title: "Tu primer zumo"
 	quest.7B2E000000000006.quest_desc: [
-		"Sujeta un cubo de madera vacío y haz clic derecho en la tina para extraer el zumo prensado. Guarda los cuatro colores en cubos separados: nada de mezclar sabores."
+		"Pisa ocho uvas frescas del mismo color para obtener 1000 mB. Recógelos con un cubo de madera de TFC y espera a que se registre antes de verterlo."
+		"Sirve el zumo de uva morada, roja, blanca o verde. Un cubo vacío, agua o zumo de bayas no cuentan. Las bayas tienen su propia rama."
 	]
-	quest.7B2E000000000006.title: "Zumo a cubos"
+	quest.7B2E000000000006.title: "Un cubo de mosto"
 	quest.7B2E000000000007.quest_desc: [
-		"Las botellas vienen del soplado de vidrio de TFC: coloca un lote de vidrio de olivino en la mesa de soplado y trabájalo en el orden Soplar, Soplar, Pellizcar, Serrar."
-		"Más adelante gastarás muchas botellas: sopla unas cuantas de más mientras estás en ello."
+		"Usa mezcla de vidrio de olivino o de sílice. Sopla dos veces, pellizca y corta con la sierra. Comprueba que obtengas la botella vacía de la taberna."
+		"Deja sitio justo debajo del grifo y coloca allí la botella. Una tanda de vino de uva puro puede dar dieciséis botellas."
 	]
-	quest.7B2E000000000007.title: "Botellas vacías"
+	quest.7B2E000000000007.title: "Botellas de taberna"
 	quest.7B2E000000000008.quest_desc: [
-		"Dos barriles de TFC, un tronco y algo de madera se ensamblan en el barril de elaboración de Kaleidoscope."
-		"Llénalo de zumo, carga botellas vacías y espera: una botella fermenta en 2400 ticks. El barril madura a través de siete grados: cuanto más esperes, más rico y fuerte se vuelve el vino."
+		"Fabrica el barril de taberna con cuatro barriles de TFC, dos troncos y dos maderas. Abre la tapa y vierte cuatro cubos iguales por la abertura. Añade después los ingredientes."
+		"Los zumos morado, rojo y blanco fermentan solos. Al verde añade azúcar para el Riesling. Al de bayas añade bayas frescas de TFC. Usa una pila de dieciséis para una tanda completa. Con menos saldrá menos vino."
+		"Con la mano vacía, pulsa el borde superior junto a la abertura para cerrar. Si la receta falla, todo se vuelve vinagre. No introduzcas botellas ni extras."
 	]
-	quest.7B2E000000000008.quest_subtitle: "Deja que el tiempo haga su trabajo"
-	quest.7B2E000000000008.title: "El barril de elaboración"
+	quest.7B2E000000000008.quest_subtitle: "Cuatro cubos del mismo zumo, 4000 mB"
+	quest.7B2E000000000008.title: "Llena antes de cerrar"
 	quest.7B2E000000000009.quest_desc: [
-		"¡Abre el barril y toma tu vino! Agáchate y haz clic derecho para dejar una botella en el suelo, luego haz clic derecho para apilar más, hasta cuatro por montón: así se surten los estantes de una taberna."
-		"Pruébalo: el vino púrpura otorga Prisa, perfecto para una dura jornada de trabajo."
+		"Revisa el barril tras cerrar. Al iniciarse la elaboración puedes servir el vino o dejarlo madurar del nivel 1 al 6. Coloca una botella de taberna vacía justo debajo del grifo, ábrelo y recoge la botella llena."
+		"Cuenta el vino morado, tinto o blanco simple, el Riesling seco o el vino de bayas dulces. Prueba después los vinos florales y de hielo."
 	]
-	quest.7B2E000000000009.title: "Primera cosecha"
+	quest.7B2E000000000009.title: "Primera botella del grifo"
 	quest.7B2E00000000000A.quest_desc: [
-		"Dos formas de ir más allá de lo básico: añade dieciséis flores cualquiera al barril para vino de flores, o dieciséis bloques de hielo para vino de hielo."
-		"Los licores elaborados en barriles de TFC —cerveza, sidra, whisky, whisky de centeno, whisky de maíz, vodka, ron y sake— también pueden embotellarse en el barril de elaboración."
-		"Forja una plancha de hierro colado en un yunque de nivel 2 para hacer un grifo, instálalo en el barril, y servir una copa ganará algo de ceremonia."
+		"Llena con 4000 mB de zumo morado, rojo o blanco. Añade una sola pila de dieciséis flores iguales o dieciséis bloques de hielo normal y cierra."
+		"La uva verde y la blanca son distintas. Comprueba el mod del zumo y el resultado en el visor de recetas antes de cerrar."
 	]
-	quest.7B2E00000000000A.quest_subtitle: "Vinos de flores, vinos de hielo y licores"
-	quest.7B2E00000000000A.title: "Un ramo de sabores"
+	quest.7B2E00000000000A.quest_subtitle: "Vino floral y vino de hielo"
+	quest.7B2E00000000000A.title: "Una segunda tanda"
 	quest.7B2E00000000000B.quest_desc: [
 		"Ata una parra silvestre a una brújula y te señalará las parras silvestres aún no descubiertas cercanas (receta: brújula + cualquier parra silvestre)."
 		"Un verdadero ahorro de tiempo al cazar las cuatro variedades."
@@ -5117,5 +5097,99 @@
 		"{\"text\":\"[Desactivar Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
 		"En Ajustes de vídeo → Voxy → Rendering, sube Render Distance de 128 a 192, aplica los cambios y repite el mismo recorrido. Si va fluido, prueba 256. Cambia un ajuste cada vez."
 		"¿Comando desconocido o sin respuesta? Puede que el servidor aún no tenga el script. También puedes usar Esc → Opciones → Ajustes de vídeo → Voxy → General → Enable Voxy y aplicar los cambios."
+	]
+	quest.5F3C3C090807C218.title: "Piel para el kayak"
+	quest.5F3C3C090807C218.quest_subtitle: "Impermeabiliza una piel grande"
+	quest.3D512BAC43861997.quest_subtitle: "Mantén pulsado usar y suelta"
+	quest.72AAB10000000001.title: "Captura una colonia"
+	quest.72AAB10000000001.quest_subtitle: "Seis de paja y dos palos"
+	quest.72AAB10000000001.quest_desc: [
+		"Coloca la colmena de paja a 15 bloques o menos de una colmena silvestre activa. Un rastro de partículas indica el traslado. Espera a que termine y confirma con la azada que haya reina antes de moverla."
+		"Solo cabe una porción de miel. Transporta una sola colmena de paja para evitar la sobrecarga."
+	]
+	quest.72AAB10000000002.title: "¿Sin colmenas silvestres?"
+	quest.72AAB10000000002.quest_subtitle: "Pon cebo en la colmena de paja"
+	quest.72AAB10000000002.quest_desc: [
+		"Usa un panal aromático o silvestre en una colmena de paja sin reina. Planta al menos 31 flores válidas a cinco bloques o menos en cada eje. Una flor alta cuenta una vez."
+		"Con calor, flores y cebo, cada comprobación diaria tiene una probabilidad de 1 entre 8 de atraer una reina. Deja la colmena en su sitio."
+	]
+	quest.72AAB10000000003.title: "Marcos vacíos"
+	quest.72AAB10000000003.quest_subtitle: "Empieza con tres"
+	quest.72AAB10000000003.quest_desc: [
+		"Coloca cinco maderas en X para hacer un marco. La receta de la colmena usa dos. Reserva al menos otro para la miel."
+		"Guarda repuestos para sustituir los marcos llenos. Un marco aislante ocupa un hueco y no recoge miel nueva."
+	]
+	quest.72AAB10000000004.title: "Un hogar para la reina"
+	quest.72AAB10000000004.quest_subtitle: "Cuatro huecos en la colmena de madera"
+	quest.72AAB10000000004.quest_desc: [
+		"Colócala a cinco bloques o menos de la colmena de paja habitada. Deja libres la parte superior y los cuatro lados. Abre la tapa e inserta un marco vacío con el botón derecho."
+		"Espera a que la temperatura supere el umbral de la colonia y termine el traslado. Antes de retirar la colmena de paja, revisa reina, temperatura y flores con la azada."
+	]
+	quest.72AAB10000000005.title: "Primer marco lleno"
+	quest.72AAB10000000005.quest_subtitle: "Flores, espacio y calor"
+	quest.72AAB10000000005.quest_desc: [
+		"Mantén al menos diez flores válidas a un máximo de cinco bloques por eje. Comprueba el recuento con la azada. Deja un marco vacío y revisa si hay parásitos."
+		"Al anochecer abre la tapa y retira marcos con la mano vacía para reducir las picaduras. Deja alimento y repón los marcos. Para fomentar la división, deja que llenen los cuatro huecos."
+	]
+	quest.72AAB10000000006.title: "Primero la cera"
+	quest.72AAB10000000006.quest_subtitle: "Conserva el marco raspado"
+	quest.72AAB10000000006.quest_desc: [
+		"Toma el cuchillo con el cursor y haz clic derecho en el marco lleno o combina ambos en la cuadrícula. Recoge la cera y el marco raspado."
+		"La reina se queda en la colmena. Lleva el marco raspado a la centrifugadora."
+	]
+	quest.72AAB10000000007.title: "Extrae la miel"
+	quest.72AAB10000000007.quest_subtitle: "Recupera el marco"
+	quest.72AAB10000000007.quest_desc: [
+		"Introduce el marco raspado en la centrifugadora. Gírala a mano con el botón de usar o conecta un eje arriba. Recoge la miel cruda al lado y reutiliza el marco vacío."
+		"Combina miel cruda fresca con un marco vacío para preparar una reserva de invierno."
+	]
+	quest.72AAB10000000008.title: "Reservas de invierno"
+	quest.72AAB10000000008.quest_subtitle: "Lana y alimento"
+	quest.72AAB10000000008.quest_desc: [
+		"Combina un marco con lana de TFC. Un marco aislante baja el umbral de frío 2 °C. Varios no se acumulan. Un invernadero válido puede ayudar. Comprueba la lectura con la azada y conserva las flores."
+		"El frío prolongado o la falta de marcos utilizables hacen que consuman reservas. El intervalo está fijado en 12 ciclos diarios. La reina puede morir de hambre. Añade marcos con miel o azúcar antes del invierno y vuelve a los vacíos en primavera."
+	]
+	quest.72AAB10000000009.title: "¿Aún no hay miel?"
+	quest.72AAB10000000009.quest_subtitle: "Revisión en orden"
+	quest.72AAB10000000009.quest_desc: [
+		"Comprueba reina, marco vacío, temperatura por encima del límite, diez flores y espacio libre arriba y a los lados. La producción tarda un tiempo."
+		"Si la azada indica parásitos, abre la colmena de madera y aplica moho azul. No cura la varroa. Separa las colonias afectadas. Las enfermedades genéticas impiden la división."
+	]
+	quest.72AAB1000000000A.title: "Una segunda colonia"
+	quest.72AAB1000000000A.quest_subtitle: "Deja espacio para dividirla"
+	quest.72AAB1000000000A.quest_desc: [
+		"Coloca una colmena sin reina con marcos vacíos a cinco bloques o menos de la original. Deja espacio libre en torno a ambas y permite que la sana acumule cuatro porciones de miel con tiempo cálido."
+		"La reina debe madurar. Una fertilidad mayor acorta la espera. No muevas las colmenas mientras veas partículas. Vuelve a cosechar cuando llegue la nueva reina."
+	]
+	quest.045DD6FE26295735.title: "Panal silvestre"
+	quest.045DD6FE26295735.quest_subtitle: "Conserva la colonia original"
+	quest.1CCF818F5DA33242.title: "Primero la cera"
+	quest.79677EAC27182F25.quest_subtitle: "Inspecciona con la azada"
+	quest.7B2E000000000005.quest_subtitle: "Uvas o bayas"
+	quest.7B2E000000000006.quest_subtitle: "Elige entre cuatro colores"
+	quest.7B2E000000000007.quest_subtitle: "Listas para el grifo"
+	quest.7B2E000000000009.quest_subtitle: "Vino de uva, Riesling o de bayas"
+	quest.72AAB20000000001.title: "Monta el grifo"
+	quest.72AAB20000000001.quest_subtitle: "Haz sitio a la botella"
+	quest.72AAB20000000001.quest_desc: [
+		"Forja una chapa de hierro fundido en un yunque de nivel II o superior. Incluye doblar y estirar, con un golpe al final."
+		"Instálalo en un lateral del barril. Deja un bloque bajo la salida para la botella y un apoyo debajo."
+	]
+	quest.72AAB20000000002.title: "Vino sin viñedo"
+	quest.72AAB20000000002.quest_subtitle: "Prueba arándanos, frambuesas o fresas"
+	quest.72AAB20000000002.quest_desc: [
+		"Reúne 48 bayas frescas del mismo tipo. Pisa 32 en cuatro tandas y llena un cubo cada ocho. Añade las 16 restantes cuando esté lleno el barril de taberna."
+		"Si no puedes sacar zumo, revisa el volumen y vacía el cubo. El de bayas va directo al barril sin completar la tarea del mosto de uva."
+	]
+	quest.72AAB20000000003.title: "Taberna del bosque"
+	quest.72AAB20000000003.quest_subtitle: "Embotella vino de bayas dulces"
+	quest.72AAB20000000003.quest_desc: [
+		"Prepara el barril de taberna, el grifo y la botella. Cierra la tanda de la receta anterior. Guarda una botella de vino de bayas en el inventario para la tarea del primer vino."
+	]
+	quest.72AAB20000000004.title: "Envejecimiento en barril de TFC"
+	quest.72AAB20000000004.quest_subtitle: "Otra bodega"
+	quest.72AAB20000000004.quest_desc: [
+		"Sella 10 000 mB de cerveza de TFC en un barril de TFC durante 691 200 ticks. La cerveza envejecida sigue siendo un fluido."
+		"Busca sidra, sake y whisky añejos. Este proceso es independiente de los niveles de maduración de la taberna. No añadas vino embotellado."
 	]
 }

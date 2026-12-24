@@ -1,0 +1,23 @@
+{
+  "name": "Letters and documents",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:letter",
+  "sortnum": 2,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:letter": 0,
+    "firmapost:parcel": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:letter",
+      "text": "Use a letter to read it and check the signature. You can keep it afterwards. Try arranging a resupply point with a distant mining crew."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:parcel",
+      "text": "Make room before using a parcel to unwrap it. The documents enter your inventory. Any note becomes a letter. Send a new parcel to return a map."
+    }
+  ]
+}

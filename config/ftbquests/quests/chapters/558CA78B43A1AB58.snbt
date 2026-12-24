@@ -4,12 +4,7 @@
 	filename: "558ca78b43a1ab58"
 	group: "7230BCDFA3557B8C"
 	hide_quest_details_until_startable: true
-	icon: {
-		components: {
-			"ftbquests:icon": "kubejs:block/andesite_cobblestone_generator"
-		}
-		id: "ftbquests:custom_icon"
-	}
+	icon: { id: "tfc:stone/axe/igneous_extrusive" }
 	id: "558CA78B43A1AB58"
 	images: [ ]
 	order_index: 0
@@ -163,12 +158,7 @@
 		}
 		{
 			dependencies: ["56EF78C5DC998A39"]
-			icon: {
-				components: {
-					"ftbquests:icon": "tfc:item/calendar_clock"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:calendar_clock" }
 			id: "1F58485DED80F718"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -229,12 +219,7 @@
 		}
 		{
 			dependencies: ["4621165AE02945E7"]
-			icon: {
-				components: {
-					"ftbquests:icon": "cold_sweat:item/thermometer/thermometer"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:thermometer" }
 			id: "5B2FCE4917369975"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -251,12 +236,7 @@
 		}
 		{
 			dependencies: ["4C42A21E7B59CC9F"]
-			icon: {
-				components: {
-					"ftbquests:icon": "ftbquests:item/book"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "ftbquests:book" }
 			id: "1AE74184E202E553"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -305,6 +285,7 @@
 			tasks: [
 				{
 					id: "647457E224B50784"
+					icon: { id: "tfc:rock/loose/granite" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:rock_knapping)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -316,6 +297,7 @@
 						id: "tfc:wood/twig/oak"
 					}
 					id: "2BD52BB6D11D27AE"
+					icon: { id: "tfc:wood/twig/acacia" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:twigs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -334,6 +316,7 @@
 			}]
 			tasks: [{
 				id: "1D1D67A5499C168B"
+				icon: { id: "tfc:stone/knife_head/igneous_extrusive" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:stone/knife_head/igneous_extrusive) item(tfc:stone/knife_head/igneous_intrusive) item(tfc:stone/knife_head/metamorphic) item(tfc:stone/knife_head/sedimentary))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -645,6 +628,7 @@
 			}]
 			tasks: [{
 				id: "41CD490C2271BED5"
+				icon: { id: "minecraft:dark_oak_log" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:log_pile_logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -700,12 +684,7 @@
 		}
 		{
 			dependencies: ["288B45ED152DEEB8"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/hay_block_side"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:straw" }
 			id: "6DFB6BDC60580B5E"
 			progression_mode: "linear"
 			quest_enhance_disable_scroll_paging: false
@@ -809,12 +788,7 @@
 		}
 		{
 			dependencies: ["56EF78C5DC998A39"]
-			icon: {
-				components: {
-					"ftbquests:icon": "electroenergetics:block/fluid/transformer_oil_flow"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "create:fluid_tank" }
 			id: "4D519734EF3819FC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

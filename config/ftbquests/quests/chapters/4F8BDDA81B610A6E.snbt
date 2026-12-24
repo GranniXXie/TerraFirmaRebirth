@@ -35,6 +35,7 @@
 					id: "rnr:metal/mattock/copper"
 				}
 				id: "2021310B7FB7BA06"
+				icon: { id: "rnr:metal/mattock/bismuth_bronze" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:tools_mattocks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -75,6 +76,7 @@
 				}
 				{
 					id: "6F0053AEEC9A79A7"
+					icon: { id: "rnr:gravel_fill/granite" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:gravel_road_items)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
 					type: "item"
@@ -101,16 +103,19 @@
 			tasks: [
 				{
 					id: "5D2E03F3790B1001"
+					icon: { id: "tfc:brick/granite" }
 					item: { components: { "ftbfiltersystem:filter": "or(item_tag(rnr:sett_road_items) item(rnr:brick_road) item(rnr:brick_road_slab) item(rnr:brick_road_stairs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "231920BF7ED9DCE8"
+					icon: { id: "rnr:flagstone/granite" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:flagstone_road_items)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "6A8B851E088706C9"
+					icon: { id: "tfc:rock/loose/granite" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:cobble_road_items)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -139,6 +144,7 @@
 			tasks: [{
 				id: "7FD46996AEE1CF0A"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "rnr:concrete" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 10.5d
@@ -172,6 +178,7 @@
 			}]
 			tasks: [{
 				id: "2D68FC14A54D978E"
+				icon: { id: "tfc:rock/bricks/andesite" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:rock/bricks/andesite) item(tfc:rock/bricks/basalt) item(tfc:rock/bricks/chalk) item(tfc:rock/bricks/chert) item(tfc:rock/bricks/claystone) item(tfc:rock/bricks/conglomerate) item(tfc:rock/bricks/dacite) item(tfc:rock/bricks/diorite) item(tfc:rock/bricks/dolomite) item(tfc:rock/bricks/gabbro) item(tfc:rock/bricks/gneiss) item(tfc:rock/bricks/granite) item(tfc:rock/bricks/limestone) item(tfc:rock/bricks/marble) item(tfc:rock/bricks/phyllite) item(tfc:rock/bricks/quartzite) item(tfc:rock/bricks/rhyolite) item(tfc:rock/bricks/schist) item(tfc:rock/bricks/shale) item(tfc:rock/bricks/slate) item(tfc:rock/bricks/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -241,6 +248,7 @@
 			}]
 			tasks: [{
 				id: "6E4718F804168039"
+				icon: { id: "minecraft:white_concrete_powder" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:colored_concrete_powder)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -295,6 +303,7 @@
 			}]
 			tasks: [{
 				id: "1AC0F8D0ACF60815"
+				icon: { id: "tfc:rock/raw/andesite" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:rock/raw/andesite) item(tfc:rock/raw/basalt) item(tfc:rock/raw/chalk) item(tfc:rock/raw/chert) item(tfc:rock/raw/claystone) item(tfc:rock/raw/conglomerate) item(tfc:rock/raw/dacite) item(tfc:rock/raw/diorite) item(tfc:rock/raw/dolomite) item(tfc:rock/raw/gabbro) item(tfc:rock/raw/gneiss) item(tfc:rock/raw/granite) item(tfc:rock/raw/limestone) item(tfc:rock/raw/marble) item(tfc:rock/raw/phyllite) item(tfc:rock/raw/quartzite) item(tfc:rock/raw/rhyolite) item(tfc:rock/raw/schist) item(tfc:rock/raw/shale) item(tfc:rock/raw/slate) item(tfc:rock/raw/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -312,6 +321,7 @@
 			}]
 			tasks: [{
 				id: "34D4491A56E9CEBB"
+				icon: { id: "tfc:rock/smooth/andesite" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:rock/smooth/andesite) item(tfc:rock/smooth/basalt) item(tfc:rock/smooth/chalk) item(tfc:rock/smooth/chert) item(tfc:rock/smooth/claystone) item(tfc:rock/smooth/conglomerate) item(tfc:rock/smooth/dacite) item(tfc:rock/smooth/diorite) item(tfc:rock/smooth/dolomite) item(tfc:rock/smooth/gabbro) item(tfc:rock/smooth/gneiss) item(tfc:rock/smooth/granite) item(tfc:rock/smooth/limestone) item(tfc:rock/smooth/marble) item(tfc:rock/smooth/phyllite) item(tfc:rock/smooth/quartzite) item(tfc:rock/smooth/rhyolite) item(tfc:rock/smooth/schist) item(tfc:rock/smooth/shale) item(tfc:rock/smooth/slate) item(tfc:rock/smooth/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

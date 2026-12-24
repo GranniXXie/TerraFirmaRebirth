@@ -1,0 +1,6 @@
+{
+  "name": "Correo de asentamientos",
+  "description": "Abre una ruta en la superficie para intercambiar cartas, libros y mapas.",
+  "icon": "firmapost:mailbox/oak",
+  "sortnum": 10
+}

@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "tavern"
 	group: "47652EC60BA7B927"
-	hide_quest_details_until_startable: true
+	hide_quest_details_until_startable: false
 	id: "7B2E000000000100"
 	images: [ ]
 	order_index: 11
@@ -21,6 +21,9 @@
 				xp: 15
 			}]
 			tasks: [{
+				icon: {
+					id: "kaleidoscopetfctavern:wild_grapevine_purple"
+				}
 				id: "00007B2E10000001"
 				item: { components: { "ftbfiltersystem:filter": "item_tag(kaleidoscopetfctavern:grapevine)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
@@ -39,7 +42,7 @@
 			}]
 			tasks: [{
 				id: "00007B2E1000000B"
-				item: { components: { "ftbfiltersystem:filter": "item(kaleidoscopetfctavern:grapevine_locator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { count: 1, id: "kaleidoscopetfctavern:grapevine_locator" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -56,7 +59,7 @@
 			}]
 			tasks: [{
 				id: "00007B2E10000002"
-				item: { components: { "ftbfiltersystem:filter": "item(kaleidoscope_tavern:trellis)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { count: 1, id: "kaleidoscope_tavern:trellis" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -65,6 +68,11 @@
 		{
 			dependencies: ["7B2E000000000002"]
 			icon: {
+				components: {
+					"tfc:food": {
+						creation_date: 5040000L
+					}
+				}
 				id: "kaleidoscopetfctavern:grape_purple"
 			}
 			id: "7B2E000000000003"
@@ -84,6 +92,11 @@
 		{
 			dependencies: ["7B2E000000000003"]
 			icon: {
+				components: {
+					"tfc:food": {
+						creation_date: 5040000L
+					}
+				}
 				id: "kaleidoscopetfctavern:grape_red"
 			}
 			id: "7B2E000000000004"
@@ -94,6 +107,14 @@
 				xp: 20
 			}]
 			tasks: [{
+				icon: {
+					components: {
+						"tfc:food": {
+							creation_date: 5040000L
+						}
+					}
+					id: "kaleidoscopetfctavern:grape_purple"
+				}
 				id: "00007B2E10000004"
 				item: { components: { "ftbfiltersystem:filter": "item_tag(kaleidoscopetfctavern:grape)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
@@ -102,7 +123,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["7B2E000000000002"]
 			id: "7B2E000000000005"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -112,7 +132,7 @@
 			}]
 			tasks: [{
 				id: "00007B2E10000005"
-				item: { components: { "ftbfiltersystem:filter": "item(kaleidoscope_tavern:pressing_tub)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { count: 1, id: "kaleidoscope_tavern:pressing_tub" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -128,9 +148,18 @@
 				xp: 15
 			}]
 			tasks: [{
+				advancement: "tfcr:cellar/grape_juice"
+				criterion: ""
+				icon: {
+					components: {
+						"tfc:food": {
+							creation_date: 5040000L
+						}
+					}
+					id: "kaleidoscopetfctavern:grape_purple"
+				}
 				id: "00007B2E10000006"
-				item: { components: { "ftbfiltersystem:filter": "or(and(item(tfc:wooden_bucket) component(fuzzy:{\\\\\\\\\\\\\\\"tfc:fluid\\\\\\\\\\\\\\\":{id:\\\\\\\\\\\\\\\"kaleidoscopetfctavern:purple_grape_juice\\\\\\\\\\\\\\\",amount:1000}})) and(item(tfc:wooden_bucket) component(fuzzy:{\\\\\\\\\\\\\\\"tfc:fluid\\\\\\\\\\\\\\\":{id:\\\\\\\\\\\\\\\"kaleidoscopetfctavern:red_grape_juice\\\\\\\\\\\\\\\",amount:1000}})) and(item(tfc:wooden_bucket) component(fuzzy:{\\\\\\\\\\\\\\\"tfc:fluid\\\\\\\\\\\\\\\":{id:\\\\\\\\\\\\\\\"kaleidoscopetfctavern:white_grape_juice\\\\\\\\\\\\\\\",amount:1000}})) and(item(tfc:wooden_bucket) component(fuzzy:{\\\\\\\\\\\\\\\"tfc:fluid\\\\\\\\\\\\\\\":{id:\\\\\\\\\\\\\\\"kaleidoscopetfctavern:green_grape_juice\\\\\\\\\\\\\\\",amount:1000}})))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: 4.5d
 			y: 1.5d
@@ -146,18 +175,14 @@
 			}]
 			tasks: [{
 				id: "00007B2E10000007"
-				item: { components: { "ftbfiltersystem:filter": "item(kaleidoscope_tavern:empty_bottle)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { count: 1, id: "kaleidoscope_tavern:empty_bottle" }
 				type: "item"
 			}]
 			x: 6.0d
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"7B2E000000000004"
-				"7B2E000000000006"
-				"7B2E000000000007"
-			]
+			dependencies: ["7B2E000000000005"]
 			id: "7B2E000000000008"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -167,14 +192,18 @@
 			}]
 			tasks: [{
 				id: "00007B2E10000008"
-				item: { components: { "ftbfiltersystem:filter": "item(kaleidoscope_tavern:barrel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { count: 1, id: "kaleidoscope_tavern:barrel" }
 				type: "item"
 			}]
 			x: 6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["7B2E000000000008"]
+			dependencies: [
+				"7B2E000000000008"
+				"7B2E000000000007"
+				"72AAB20000000001"
+			]
 			id: "7B2E000000000009"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -183,8 +212,16 @@
 				xp: 40
 			}]
 			tasks: [{
+				icon: {
+					components: {
+						"tfc:food": {
+							creation_date: 5040000L
+						}
+					}
+					id: "kaleidoscopetfctavern:purple_wine"
+				}
 				id: "00007B2E10000009"
-				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscopetfctavern:purple_wine) item(kaleidoscopetfctavern:red_wine) item(kaleidoscopetfctavern:white_wine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscopetfctavern:purple_wine) item(kaleidoscopetfctavern:red_wine) item(kaleidoscopetfctavern:white_wine) item(kaleidoscope_tavern:riesling_dry_white) item(kaleidoscope_tavern:sweet_berry_wine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -193,6 +230,11 @@
 		{
 			dependencies: ["7B2E000000000009"]
 			icon: {
+				components: {
+					"tfc:food": {
+						creation_date: 5040000L
+					}
+				}
 				id: "kaleidoscopetfctavern:flower_purple_wine"
 			}
 			id: "7B2E00000000000A"
@@ -228,6 +270,64 @@
 			}]
 			x: 9.0d
 			y: 1.5d
+		}
+		{
+			dependencies: ["7B2E000000000007"]
+			id: "72AAB20000000001"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AAB20000020001"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "72AAB20000010001"
+				item: { count: 1, id: "kaleidoscope_tavern:tap" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B2E000000000005"]
+			icon: { id: "tfc:food/blueberry" }
+			id: "72AAB20000000002"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB20000010002"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72AAB20000000002"]
+			id: "72AAB20000000003"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AAB20000020003"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "72AAB20000010003"
+				item: { count: 1, id: "kaleidoscope_tavern:sweet_berry_wine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B2E000000000008"]
+			icon: { id: "tfcagedalcohol:bucket/aged_beer" }
+			id: "72AAB20000000004"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB20000010004"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -1.5d
 		}
 	]
 }

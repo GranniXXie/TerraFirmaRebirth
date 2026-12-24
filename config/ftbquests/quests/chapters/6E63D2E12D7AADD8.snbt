@@ -153,12 +153,7 @@
 		}
 		{
 			dependencies: ["2C8CA898AC4C8DFE"]
-			icon: {
-				components: {
-					"ftbquests:icon": "create:fluid/chocolate_flow"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "create:fluid_pipe" }
 			id: "4C395797A48CBFFF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

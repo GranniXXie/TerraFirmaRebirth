@@ -209,9 +209,7 @@
 	quest.0436DD294285DBC9.quest_subtitle: "The sheep has no objection"
 	quest.0436DD294285DBC9.title: "Shearing Sheep"
 	quest.045DD6FE26295735.quest_desc: [
-		"Right-click a honey-looking hive with an empty glass jar to fill it with honey. Bees may attack you in the process, depending on how calm they are."
-		""
-		"Craft a full honey jar once to get raw honey — a sweetener that can replace sugar."
+		"This task checks for the comb dropped by a wild hive. Establish bees in a skep first. Breaking the hive or its support angers the bees. Prepare a full beekeeper suit. Aromatic honeycomb also works as bait."
 	]
 	quest.048A9394DA1A65F2.quest_desc: [
 		"The compost tumbler is the upgraded composter, powered by TerraFirma-style rotation. It has twice the capacity and can even take a little meat and bone."
@@ -854,9 +852,9 @@
 	quest.1A4ACE662911DA36.quest_subtitle: "Sedimentary rock near the surface"
 	quest.1A4ACE662911DA36.title: "Saltpeter"
 	quest.1A55D63A9A97B3C0.quest_desc: [
-		"Mix lime with fresh water in a barrel to get limewater, at a ratio of 1:500 mB. Seal a hide with limewater in a barrel to get a soaked hide."
+		"Mix 1,000 mB of fresh water with two lime powders or two flux in an open barrel. Scoop out a full wooden bucket of limewater for the quest. Pour it back, add raw hide and seal."
 	]
-	quest.1A55D63A9A97B3C0.quest_subtitle: "Ca(OH)2"
+	quest.1A55D63A9A97B3C0.quest_subtitle: "A full bucket"
 	quest.1A55D63A9A97B3C0.title: "Limewater"
 	quest.1A8A48BED6032904.quest_desc: [
 		"Look for malachite in marble, limestone, chalk, or dolomite. Surface (Y 40–100) and mountain (Y 40–300) clusters are size 20. A larger, denser variety (size 30) forms at Y -30 to 70."
@@ -941,11 +939,10 @@
 	quest.1C1BC469151DF73C.quest_subtitle: "The power mill"
 	quest.1C1BC469151DF73C.title: "Water Wheel"
 	quest.1CCF818F5DA33242.quest_desc: [
-		"Open the hive, left-click to pick up the knife, hover over a comb that holds a queen and right-click to get beeswax. This removes the queen from the comb."
-		""
-		"Beeswax is a very useful material in many recipes."
+		"Pick up a knife in your inventory and right-click the full frame, or craft them together. Collect the beeswax and recover the scraped frame."
+		"The queen stays in the hive. Take the scraped frame to the centrifuge."
 	]
-	quest.1CCF818F5DA33242.quest_subtitle: "Killing the goose that lays golden eggs"
+	quest.1CCF818F5DA33242.quest_subtitle: "Keep the scraped frame"
 	quest.1CFD2728D3CFCDA4.quest_desc: [
 		"Kaolin's actual conversion rate is terribly low, so haul home every bit you find — at least a large chest's worth."
 	]
@@ -1442,10 +1439,10 @@
 	]
 	quest.2C8CA898AC4C8DFE.title: "Andesite Alloy"
 	quest.2C90232F314ABFDC.quest_desc: [
-		"Next, add lime to the filtered cane juice to alkalize it."
+		"Craft sugar with an empty beehive frame to make a sugared frame. See the beekeeping chapter for hive setup and harvest. Save a little sugar for green grape juice too."
 	]
-	quest.2C90232F314ABFDC.quest_subtitle: "Adding the clarifier"
-	quest.2C90232F314ABFDC.title: "Alkalizing"
+	quest.2C90232F314ABFDC.quest_subtitle: "One sugar and an empty frame"
+	quest.2C90232F314ABFDC.title: "Sugar for the apiary"
 	quest.2CF285001286EB5B.quest_desc: [
 		"Some Create machines can work on contraptions — they lose recipe execution and keep only world interaction. Others ONLY work on contraptions, with similar functionality."
 		""
@@ -1820,10 +1817,10 @@
 	]
 	quest.35EDA0570B25B5B7.title: "Building a Greenhouse"
 	quest.35F4AC7FB65C9134.quest_desc: [
-		"Mix oil one-to-one with the lye from boiling wood ash to get liquid soap."
+		"Seal string with tallow in a barrel. Collect a plain TFC candle when the process finishes."
 	]
-	quest.35F4AC7FB65C9134.quest_subtitle: "Mainly fatty-acid metal salts"
-	quest.35F4AC7FB65C9134.title: "Adding Lye "
+	quest.35F4AC7FB65C9134.quest_subtitle: "40 mB of tallow per string"
+	quest.35F4AC7FB65C9134.title: "A little light"
 	quest.3606AB504297B1DA.quest_desc: [
 		"The fluid valve controls whether fluid passes; the direction of input rotation toggles it open or shut."
 	]
@@ -2062,9 +2059,9 @@
 	]
 	quest.3D4A2683955E9A3E.title: "Dairy"
 	quest.3D512BAC43861997.quest_desc: [
-		"Javelins deal piercing damage and are common hunting tools. Hold right-click to throw; all but stone javelins deal extra damage when thrown, and thrown javelins can be recovered."
+		"Base thrown damage depends on material. Stone deals 3, copper 4.875 and steel 8.625. Tooltips may round these values. Armor and enchantments affect the hit."
 	]
-	quest.3D512BAC43861997.title: "Stone Javelin"
+	quest.3D512BAC43861997.title: "Stone javelin"
 	quest.3DA307C6BE5C30E9.quest_desc: [
 		"Weld a weak red steel ingot with a black steel ingot for a high-carbon red steel ingot; smith that into a red steel ingot."
 		""
@@ -2370,10 +2367,11 @@
 	quest.4826595E2F983E4D.quest_subtitle: "Intrusive rock, long thin veins"
 	quest.4826595E2F983E4D.title: "Emerald"
 	quest.483C8248CC9656DB.quest_desc: [
-		"Each of these liquid fats has its own uses — for example, sealing one with a large prepared hide yields a large waterproof hide — but they all share one: making soap. If you have olive oil, that works for soap too."
+		"Fill a pot with 1,000 mB of fresh water. Place blubber in each of the five slots and keep it at 600 °C until ready. Collect 1,000 mB of tallow in a wooden bucket."
+		"Use it for candles or waterproofing a kayak hide."
 	]
-	quest.483C8248CC9656DB.quest_subtitle: "As everyone knows, rendering lard takes water"
-	quest.483C8248CC9656DB.title: "Rendering Animal Fat"
+	quest.483C8248CC9656DB.quest_subtitle: "Five pieces of blubber"
+	quest.483C8248CC9656DB.title: "Render tallow"
 	quest.4841F51E141440D5.quest_desc: [
 		"Some gear increases your temperature tolerance, marked by a colored bar on the item. The colors mean:"
 		""
@@ -2410,10 +2408,10 @@
 	]
 	quest.48F4F67F7CE0B7A9.title: "Horseback Riding"
 	quest.49192023FED0246F.quest_desc: [
-		"Sugarcane juice must be sealed in a barrel with a jute net to filter it. A used jute net gets dirty — wash it the same way you wash sugarcane."
+		"Seal a fresh cane with 600 mB of fresh water in a barrel. Take out the sugar when ready. Keep one for the apiary. Scale both inputs together for larger batches."
 	]
-	quest.49192023FED0246F.quest_subtitle: "Removing impurities"
-	quest.49192023FED0246F.title: "Filtering"
+	quest.49192023FED0246F.quest_subtitle: "600 mB of fresh water per stalk"
+	quest.49192023FED0246F.title: "Sugar by the barrel"
 	quest.49545DEE6C45E26B.quest_desc: [
 		"Logistics — the one system no tech mod can live without, and Create does it with variety and beauty."
 		""
@@ -2765,10 +2763,10 @@
 		"Seal aggregate with dye to get concrete powder of that color, then let it touch water to become concrete."
 	]
 	quest.540385BF2750046C.quest_desc: [
-		"Bees with maxed crop affinity supply all three nutrients to every farmland block in at least an 11x3x11 area. With enough bees, the supply rate can even match crop consumption — late-game beekeeping means no more fertilizing."
+		"Hives check farmland within five blocks along each axis. A successful roll adds one random nutrient. The cap rises with affinity and reaches 50% at most. Keep rotating and feeding crops."
 	]
-	quest.540385BF2750046C.quest_subtitle: "Who needs fertilizer?"
-	quest.540385BF2750046C.title: "Crop Affinity"
+	quest.540385BF2750046C.quest_subtitle: "Supplemental nutrients"
+	quest.540385BF2750046C.title: "Crop affinity"
 	quest.54149DFBE04F9DCE.quest_desc: [
 		"The modpack has an international community on Discord — share your experience, ask for help, report bugs, give feedback, and get resources and news. Read the announcements when you join!"
 		"{\"text\":\"Join our Discord\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/Fc7v5EXmkK\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -2935,12 +2933,11 @@
 		"Put a chimney on top of either and activate it with redstone to heat or cool the surroundings."
 	]
 	quest.57848BD26ABF0A51.quest_desc: [
-		"Place a soaked hide on a log with right-click, then right-click with a knife until its surface fully changes color to get a scraped hide. Soak the scraped hide in fresh water again for a prepared hide. After that, you'll need tannin."
-		""
-		"Tannin takes at least 1000mB of fresh water plus any amount of softwood — birch, Douglas fir, oak, sequoia, hickory, chestnut, or maple. Every 1000mB of water consumes one log and yields 1000mB of tannin."
+		"Lay soaked hide on a log, scrape with a knife and rinse in fresh water to get prepared hide."
+		"Seal a tannin log, such as oak, with 1,000 mB of fresh water. Collect a full wooden bucket of tannin. Return it to the barrel, add enough for the size of your prepared hide and seal with the hide."
 	]
-	quest.57848BD26ABF0A51.quest_subtitle: "Soak and soak, scrape and scrape"
-	quest.57848BD26ABF0A51.title: "Tanning Leather"
+	quest.57848BD26ABF0A51.quest_subtitle: "Soak, scrape and rinse"
+	quest.57848BD26ABF0A51.title: "Tannin and leather"
 	quest.5784D52F2EECFFBF.quest_desc: [
 		"Chain drives connected in parallel transmit stress. Hold a wrench and right-click any number of gearboxes to rotate them without breaking the connection."
 	]
@@ -3207,7 +3204,7 @@
 	quest.5E2EF32B142A1F00.quest_subtitle: "Smithing? What's smithing?"
 	quest.5E2EF32B142A1F00.title: "One Hammer, One Deal"
 	quest.5E38466ECBAE7D75.quest_desc: [
-		"The walking stick frees you from the drag of snow and grass; the upgraded iron cane has more durability."
+		"Hold a cane in either hand. On snow and supported plants, a wooden cane removes seven eighths of the slowdown. A refined cane removes it entirely."
 	]
 	quest.5E48820D1D48EF38.quest_desc: [
 		"Most machines and some tools in Immersive Engineering consume electricity. IE's power grid consists of generators, wires, and accumulators."
@@ -3279,7 +3276,7 @@
 	quest.5F30596BED8AEA3E.quest_subtitle: "Shale, slate, and chert near the surface"
 	quest.5F30596BED8AEA3E.title: "Sylvite"
 	quest.5F3C3C090807C218.quest_desc: [
-		"One soap turns 1000mB of fresh water into soapy water — the only thing that can wash containers."
+		"Seal one large prepared hide with 100 mB of tallow. Olive oil also has a recipe. Look up the kayak and its own paddle before setting out."
 	]
 	quest.6050BE2843485525.quest_desc: [
 		"Glassblowing needs brass-plated blocks: surround one block of air (except the top) with 5 plated blocks for a casting basin; build a 3x3 platform of 9 for a casting table. The basin casts glass blocks; the table casts glass panes."
@@ -3378,12 +3375,10 @@
 	]
 	quest.621EBB2650EAE6B1.title: "Chemical Processing"
 	quest.623782A2AD073C26.quest_desc: [
-		"Washed sugarcane must be juiced in a quern, with an open barrel beneath it. The juice flows into the barrel while the pressed bagasse stays in the quern — bagasse works as fuel or compost."
-		""
-		"Boiling any sugarcane juice except clarified juice in a pot gives perishable sugar — the only sugar with a shelf life. Once spoiled, it's no longer usable as sugar."
+		"Harvest TFC sugarcane and put it in your inventory. Get fresh water and a barrel before the cane spoils. No quern is needed."
 	]
-	quest.623782A2AD073C26.quest_subtitle: "&e5S&f-pressed cane juice"
-	quest.623782A2AD073C26.title: "Juicing"
+	quest.623782A2AD073C26.quest_subtitle: "Keep one fresh stalk"
+	quest.623782A2AD073C26.title: "Harvest sugarcane"
 	quest.623B724AD16ACB18.quest_desc: [
 		"Once Create is unlocked, the mechanical press replaces the hammer via \"sequenced assembly\" — andesite rocks appearing mid-recipe are intermediates; just keep pressing them."
 		""
@@ -3484,14 +3479,10 @@
 	]
 	quest.665E4D6991D4423F.title: "Storage & Logistics"
 	quest.6683F85B13BEC586.quest_desc: [
-		"The beehive keeps bees and produces honey and beeswax. It's made from a straw block, lumber, and honeycombs — it can hold up to a set number of combs inside."
-		""
-		"With suitable temperature and flowers nearby, each comb has a daily chance to attract a queen — maxing at 5% with fifty flowers around. One queen per comb at most."
-		""
-		"Every so often, a housed queen attempts two things: breeding and gathering honey."
+		"Craft a hive with two frames, one thatch and six lumber. Open the lid and add spare empty frames. See the beekeeping chapter for attracting bees, settling a queen, winter care and spinning honey."
 	]
-	quest.6683F85B13BEC586.quest_subtitle: "Buzz~ buzz~ buzz~"
-	quest.6683F85B13BEC586.title: "Beekeeping"
+	quest.6683F85B13BEC586.quest_subtitle: "A farm companion"
+	quest.6683F85B13BEC586.title: "Wooden beehive"
 	quest.66A9DD15750C952E.quest_desc: [
 		"Stress is a rotational force produced by the spinning of generators — the stress sources. Four things to keep in mind:"
 		""
@@ -3641,14 +3632,11 @@
 		"The programmable gearbox sequences rotation over time — precisely controlling how far a contraption moves or how far it turns."
 	]
 	quest.6B4A1551D821D424.quest_desc: [
-		"Place a skep near an active wild hive in a forest and wait for a swarm. Use a hoe to check for a queen, then move the skep beside a wooden hive with empty frames so the bees can move in when it’s warm."
-		""
-		"Keep plenty of flowers nearby during bloom and leave empty frames for honey. Scrape wax off a full frame with a knife, then put the scraped frame in a centrifuge to extract the honey."
-		""
-		"Leave some honey for winter. In this pack a wooden hive in a valid greenhouse uses the indoor temperature but still needs flowers. See What the Pack Changes in the Field Guide."
+		"On a warm day look for a dripping wild hive hanging under a tree. Leave the hive and its support intact and make a skep."
+		"Follow the middle path to move the colony and harvest wax and honey. The upper path uses bait if no wild bees are nearby. The lower path covers winter and disease. Look at a hive with a hoe in hand to inspect it."
 	]
-	quest.6B4A1551D821D424.quest_subtitle: "From skep to wooden hive"
-	quest.6B4A1551D821D424.title: "Your First Bee Colony"
+	quest.6B4A1551D821D424.quest_subtitle: "Start under a tree"
+	quest.6B4A1551D821D424.title: "Follow the swarm"
 	quest.6B58C0FBF30A5BFD.quest_desc: [
 		"Copper smelting needs usable copper feedstock. You can use a gold pan — knapped from clay like other pottery and hardened by heat. Hold it and right-click any gravel, then stand in water and hold right-click for a chance at native copper powder."
 		""
@@ -3696,7 +3684,7 @@
 		"Salt a flatbread shell, smash it into corn chips, and combine with tomato sauce, shredded cheese, and any meat for nachos."
 	]
 	quest.6DD8702EF10DC5C2.quest_desc: [
-		"Hold a walking stick in your main or off hand to become immune to slowing from grass, snow, and the like."
+		"Hold a cane in either hand. On snow and supported plants, a wooden cane removes seven eighths of the slowdown. A refined cane removes it entirely."
 		""
 		"Completing this quest unlocks the \"Exploration Guide\" side chapter."
 	]
@@ -4145,19 +4133,10 @@
 		"Graphite is needed elsewhere too — gather as much as you can, at least an inventory's worth."
 	]
 	quest.79677EAC27182F25.quest_desc: [
-		"Queens carry different traits:"
-		""
-		"Cold hardiness: better low-temperature tolerance"
-		"Productivity: faster honey production"
-		"Mutant: stronger trait inheritance by offspring"
-		"Fertility: higher chance of breeding"
-		"Crop affinity: lets the hive fertilize nearby farmland"
-		"Natural healing: spawns flowers around the hive"
-		"Calmness: lowers the chance bees attack you after harvest"
-		""
-		"A queen carries a random subset when she moves in; breeding has a chance to pass traits down. Higher trait levels are stronger. Beware, though — a queen with too much Mutant may give offspring genetic diseases, making them unable to produce honey."
+		"Hardiness sets the cold limit. Production affects honey yield, fertility affects swarm timing and calmness affects harvest risk. Look for crop affinity, nature restoration and disease resistance too."
+		"Splits can pass traits on. High mutation can lead to genetic disease. Keep several healthy lines."
 	]
-	quest.79677EAC27182F25.title: "Bee Traits"
+	quest.79677EAC27182F25.title: "Queen traits"
 	quest.796AEB66DF6C4865.quest_desc: [
 		"Train signals mainly guard crossings and stretches with multiple trains — used well, they prevent collisions."
 		""
@@ -4780,37 +4759,38 @@
 	]
 	quest.7B2E000000000004.title: "Harvest Time!"
 	quest.7B2E000000000005.quest_desc: [
-		"Five pieces of lumber make a pressing tub. Toss grapes in and stomp away (right-click) — each grape yields 125 mB of matching juice."
-		"Juice can be drunk straight, scooped up with a wooden bucket, or stored in a barrel."
+		"Arrange five lumber in a U to craft a pressing tub. Use one variety of fresh TFC Tavern grapes or TFC berries on it. Jump and land inside repeatedly to press them."
+		"Each fruit gives 125 mB. Eight fill one wooden bucket. Drain the tub before changing colors. Rotten fruit cannot be pressed. You can start here without vines."
 	]
-	quest.7B2E000000000005.title: "The Pressing Tub"
+	quest.7B2E000000000005.title: "Press your first juice"
 	quest.7B2E000000000006.quest_desc: [
-		"Hold an empty wooden bucket and right-click the tub to draw out your pressed juice. Keep the four colors in their own buckets — no mixing flavors."
+		"Press eight fresh grapes of one color into 1,000 mB. Use an empty TFC wooden bucket on the tub. Let the quest register before pouring it out."
+		"Purple, red, white or green grape juice counts. Water, an empty bucket and sweet berry juice do not. Berries have their own branch."
 	]
-	quest.7B2E000000000006.title: "Juice by the Bucket"
+	quest.7B2E000000000006.title: "A bucket of grape juice"
 	quest.7B2E000000000007.quest_desc: [
-		"Bottles come from TFC glassblowing: place an olivine glass batch on the blowing table and work it in the order Blow, Blow, Pinch, Saw."
-		"You will go through plenty of bottles later — blow a few extra while you are at it."
+		"Use olivine or silica glass batch. Blow twice, pinch and saw. Check that the result is a Tavern empty bottle."
+		"Leave space directly below the tap. Place the bottle there for filling. A batch of plain grape wine can yield sixteen bottles."
 	]
-	quest.7B2E000000000007.title: "Empty Bottles"
+	quest.7B2E000000000007.title: "Tavern bottles"
 	quest.7B2E000000000008.quest_desc: [
-		"Two TFC barrels, a log and some lumber assemble into the Kaleidoscope brewing barrel."
-		"Fill it with juice, load empty bottles, and wait: a bottle ferments in 2400 ticks. The barrel ages through seven grades — the longer you wait, the richer and stronger the wine becomes."
+		"Craft a Tavern barrel with four TFC barrels, two logs and two lumber. Open the lid and pour four identical buckets into the opening before adding ingredients."
+		"Purple, red and white juices work alone. Green juice takes sugar for Riesling. Sweet berry juice takes fresh TFC berries. Use a single stack of sixteen extras for a full batch. Fewer give less wine."
+		"With an empty hand use the top rim beside the opening to close. A mismatch turns the batch into vinegar. Keep bottles, other juices and extra ingredients out."
 	]
-	quest.7B2E000000000008.quest_subtitle: "Let time do the work"
-	quest.7B2E000000000008.title: "The Brewing Barrel"
+	quest.7B2E000000000008.quest_subtitle: "Four buckets of one juice, 4,000 mB"
+	quest.7B2E000000000008.title: "Fill before closing"
 	quest.7B2E000000000009.quest_desc: [
-		"Tap the barrel and take your wine! Sneak-right-click to set a bottle on the ground, then right-click to stack more, up to four per pile — that is how tavern shelves are stocked."
-		"Take a sip: purple wine grants Haste, perfect for a hard day's work."
+		"Check the barrel after closing. Once brewing begins, the wine can be drawn or left to mature from level 1 to 6. Place a Tavern empty bottle directly below the tap, use the tap and collect the filled bottle."
+		"Any plain purple, red or white grape wine, dry Riesling or sweet berry wine counts. Try flower and ice wines next."
 	]
-	quest.7B2E000000000009.title: "First Vintage"
+	quest.7B2E000000000009.title: "First bottle from the tap"
 	quest.7B2E00000000000A.quest_desc: [
-		"Two ways to go beyond the basics: add sixteen of any flower to the barrel for flower wine, or sixteen ice blocks for ice wine."
-		"Spirits brewed in TFC barrels — beer, cider, whiskey, rye whiskey, corn whiskey, vodka, rum and sake — can all be bottled in the brewing barrel too."
-		"Smith a cast iron sheet on a tier-2 anvil into a tap, fit it on the barrel, and pouring a drink gains some ceremony."
+		"Fill with 4,000 mB of purple, red or white juice. With the lid open, add a single stack of sixteen identical flowers or sixteen blocks of regular ice, then close."
+		"Green and white grapes differ. Check the juice’s mod name and the intended result in the recipe viewer before committing the batch."
 	]
-	quest.7B2E00000000000A.quest_subtitle: "Flower wines, ice wines and spirits"
-	quest.7B2E00000000000A.title: "A Bouquet of Flavors"
+	quest.7B2E00000000000A.quest_subtitle: "Flower and ice wines"
+	quest.7B2E00000000000A.title: "A different second batch"
 	quest.7B2E00000000000B.quest_desc: [
 		"Lash a wild vine to a compass and it will point you toward undiscovered wild grapevines nearby (recipe: compass + any wild grapevine)."
 		"A real time-saver when hunting down all four varieties."
@@ -5117,5 +5097,99 @@
 		"{\"text\":\"[Disable Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
 		"For a longer view, open Video Settings → Voxy → Rendering. Raise Render Distance from 128 to 192, apply, then travel the same route. Try 256 only if it stays smooth. Change one setting at a time."
 		"Unknown command or no response? The server may not have the script yet. You can also use Esc → Options → Video Settings → Voxy → General → Enable Voxy, then apply the change."
+	]
+	quest.5F3C3C090807C218.title: "Waterproof a kayak hide"
+	quest.5F3C3C090807C218.quest_subtitle: "Soak a large prepared hide"
+	quest.3D512BAC43861997.quest_subtitle: "Hold use and release to throw"
+	quest.72AAB10000000001.title: "Catch a colony"
+	quest.72AAB10000000001.quest_subtitle: "Six straw and two sticks"
+	quest.72AAB10000000001.quest_desc: [
+		"Place the skep within 15 blocks of an active wild hive. A trail of particles marks the swarm. Wait for it to end, then use a hoe to confirm the skep has a queen before moving it."
+		"The skep carries the colony but holds only one portion of honey. Carry one skep at a time to avoid overburdening yourself."
+	]
+	quest.72AAB10000000002.title: "No wild hive nearby?"
+	quest.72AAB10000000002.quest_subtitle: "Bait the skep"
+	quest.72AAB10000000002.quest_desc: [
+		"Use aromatic or wild honeycomb on a queenless skep. Plant at least 31 valid flowers within five blocks along each axis. Double flowers count once."
+		"While the skep is baited, warm and surrounded by enough flowers, each daily check has a 1 in 8 chance of attracting a queen. Leave it in place."
+	]
+	quest.72AAB10000000003.title: "Make empty frames"
+	quest.72AAB10000000003.quest_subtitle: "Start with three"
+	quest.72AAB10000000003.quest_desc: [
+		"Arrange five lumber in an X for one empty frame. Two go into the hive recipe. Reserve at least one more for storing honey."
+		"Keep spares to replace full frames. An insulating frame uses one slot and cannot collect new honey."
+	]
+	quest.72AAB10000000004.title: "Settle the queen"
+	quest.72AAB10000000004.quest_subtitle: "Four slots in a wooden hive"
+	quest.72AAB10000000004.quest_desc: [
+		"Set the hive within five blocks of the occupied skep. Leave the top and all four sides clear of walls and other hives. Open the lid and use an empty frame on the hive."
+		"Wait until it is warmer than the colony’s cold limit and the swarm finishes. Check the new hive for a queen, temperature and flowers with a hoe before removing the skep."
+	]
+	quest.72AAB10000000005.title: "Your first full frame"
+	quest.72AAB10000000005.quest_subtitle: "Flowers, space and warmth"
+	quest.72AAB10000000005.quest_desc: [
+		"Keep at least ten valid flowers within five blocks on each axis. Check the count with a hoe. Leave an empty frame and inspect the colony for infection."
+		"Wait for darkness before opening the lid and taking frames with an empty hand to reduce stings. Leave food and replace frames. To encourage a split, let the bees fill all four slots first."
+	]
+	quest.72AAB10000000006.title: "Wax first"
+	quest.72AAB10000000006.quest_subtitle: "Keep the scraped frame"
+	quest.72AAB10000000006.quest_desc: [
+		"Pick up a knife in your inventory and right-click the full frame, or craft them together. Collect the beeswax and recover the scraped frame."
+		"The queen stays in the hive. Take the scraped frame to the centrifuge."
+	]
+	quest.72AAB10000000007.title: "Spin out the honey"
+	quest.72AAB10000000007.quest_subtitle: "Recover the frame"
+	quest.72AAB10000000007.quest_desc: [
+		"Put a scraped frame in the centrifuge. Turn it by hand using the use button or power it from an axle above. Collect the raw honey beside the machine and reuse the empty frame."
+		"Combine fresh raw honey with an empty frame to make a honeyed frame for winter feed."
+	]
+	quest.72AAB10000000008.title: "Winter stores"
+	quest.72AAB10000000008.quest_subtitle: "Wool and reserve food"
+	quest.72AAB10000000008.quest_desc: [
+		"Combine a frame with TFC wool. One insulating frame lowers the cold limit by 2 °C. More do not stack. A valid greenhouse can help. Check the hoe reading and keep flowers nearby."
+		"If it stays too cold or usable frames run out, the colony uses reserves. The interval is set to 12 daily cycles. A starving colony can lose its queen. Supply honeyed or sugared frames before winter and switch back to empty frames in spring."
+	]
+	quest.72AAB10000000009.title: "No honey yet?"
+	quest.72AAB10000000009.quest_subtitle: "Inspect in order"
+	quest.72AAB10000000009.quest_desc: [
+		"Check the queen, an empty frame, temperature above the limit, ten flowers and clear space above and on all four sides. Honey production still takes time."
+		"If the hoe reports parasites, open the wooden hive and use blue mold. This does not cure Varroa. Separate affected hives from healthy ones. Genetic disease prevents splitting."
+	]
+	quest.72AAB1000000000A.title: "A second colony"
+	quest.72AAB1000000000A.quest_subtitle: "Leave room for a split"
+	quest.72AAB1000000000A.quest_desc: [
+		"Place a queenless hive with empty frames within five blocks of the old hive. Keep both clear and let the healthy parent build up four portions of honey in warm weather."
+		"The queen must mature. Higher fertility shortens the wait. Leave both hives in place while particles move and resume harvesting after the new queen arrives."
+	]
+	quest.045DD6FE26295735.title: "Wild honeycomb"
+	quest.045DD6FE26295735.quest_subtitle: "Protect your starting colony"
+	quest.1CCF818F5DA33242.title: "Wax first"
+	quest.79677EAC27182F25.quest_subtitle: "Inspect with a hoe"
+	quest.7B2E000000000005.quest_subtitle: "Grapes or berries"
+	quest.7B2E000000000006.quest_subtitle: "Any of four colors"
+	quest.7B2E000000000007.quest_subtitle: "Ready for the tap"
+	quest.7B2E000000000009.quest_subtitle: "Plain grape wine, Riesling or berry wine"
+	quest.72AAB20000000001.title: "Fit a tap"
+	quest.72AAB20000000001.quest_subtitle: "Make room for the bottle"
+	quest.72AAB20000000001.quest_desc: [
+		"Forge a cast iron sheet into a Tavern tap on a tier II or better anvil. Include a bend and a draw, ending on a hit."
+		"Mount it on the side of the barrel. Leave one block for a bottle below the outlet and support the bottle from below."
+	]
+	quest.72AAB20000000002.title: "Wine without a vineyard"
+	quest.72AAB20000000002.quest_subtitle: "Try blueberries, raspberries or strawberries"
+	quest.72AAB20000000002.quest_desc: [
+		"Gather 48 fresh berries of one kind. Press 32 in four lots, drawing a bucket after each eight. Add the other 16 after the Tavern barrel is full."
+		"If you cannot draw juice, check the amount and empty the bucket. Berry juice can go straight into the barrel without completing the grape juice quest."
+	]
+	quest.72AAB20000000003.title: "Woodland tavern"
+	quest.72AAB20000000003.quest_subtitle: "Bottle sweet berry wine"
+	quest.72AAB20000000003.quest_desc: [
+		"Prepare a Tavern barrel, tap and empty bottle. Close the batch described above. Keep one bottle of sweet berry wine in your inventory for the first wine quest too."
+	]
+	quest.72AAB20000000004.title: "Aging in a TFC barrel"
+	quest.72AAB20000000004.quest_subtitle: "A different cellar"
+	quest.72AAB20000000004.quest_desc: [
+		"Seal 10,000 mB of TFC beer in a TFC barrel. The recipe takes 691,200 ticks and produces aged beer as a fluid."
+		"Search for aged cider, sake or whiskey in the recipe viewer. This process is independent of Tavern maturity levels. Keep bottled Tavern wine out."
 	]
 }

@@ -63,6 +63,7 @@
 			}]
 			tasks: [{
 				id: "3677854702B8FBB3"
+				icon: { id: "tfc:rock/aqueduct/granite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:aqueducts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -287,6 +288,7 @@
 			}]
 			tasks: [{
 				id: "0B1D267229904C51"
+				icon: { id: "firmalife:plant/cocoa_sapling" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:plant/cocoa_sapling) item(tfc:plant/orange_sapling) item(tfc:plant/red_apple_sapling) item(tfc:plant/plum_sapling) item(tfc:plant/banana_sapling) item(firmalife:plant/fig_sapling) item(tfc:plant/cherry_sapling) item(tfc:plant/green_apple_sapling) item(tfc:plant/lemon_sapling) item(tfc:plant/olive_sapling) item(tfc:plant/peach_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -304,6 +306,7 @@
 			}]
 			tasks: [{
 				id: "7755EE68DCFD0C03"
+				icon: { id: "tfc:plant/cloudberry_bush" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:plant/cloudberry_bush) item(tfc:plant/strawberry_bush) item(tfc:plant/wintergreen_berry_bush) item(tfc:plant/cranberry_bush) item(tfc:plant/gooseberry_bush) item(firmalife:plant/pineapple_bush) item(firmalife:plant/nightshade_bush) item(tfc:plant/blackberry_bush) item(tfc:plant/raspberry_bush) item(tfc:plant/blueberry_bush) item(tfc:plant/elderberry_bush) item(tfc:plant/snowberry_bush) item(tfc:plant/bunchberry_bush))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -403,16 +406,19 @@
 			tasks: [
 				{
 					id: "7BB82F7E0D41A852"
+					icon: { id: "firmalife:copper_greenhouse_wall" }
 					item: { components: { "ftbfiltersystem:filter": "or(item_tag(firmalife:greenhouse/copper) item_tag(firmalife:greenhouse/exposed_copper) item_tag(firmalife:greenhouse/iron) item_tag(firmalife:greenhouse/oxidized_copper) item_tag(firmalife:greenhouse/rusted_iron) item_tag(firmalife:greenhouse/stainless_steel) item_tag(firmalife:greenhouse/treated_wood) item_tag(firmalife:greenhouse/weathered_copper) item_tag(firmalife:greenhouse/weathered_treated_wood))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "4C40F7FE7CDD6B06"
+					icon: { id: "minecraft:glass" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(c:glass_blocks/cheap)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "6A2E4C1F0B9D3E71"
+					icon: { id: "firmalife:quad_planter" }
 					item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:quad_planter) item(firmalife:large_planter) item(firmalife:bonsai_planter) item(firmalife:trellis_planter) item(firmalife:hanging_planter) item(firmalife:hydroponic_planter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}

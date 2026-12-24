@@ -1,0 +1,31 @@
+{
+  "name": "Post box",
+  "category": "tfc:firmapost",
+  "icon": "firmapost:post_box/oak",
+  "sortnum": 1,
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "firmapost:post_box/oak": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmapost:post_box/oak",
+      "text": "Use a post box. Search for a mailbox by name or enter @player to find its owner’s boxes. Select a destination before writing or adding documents."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmapost:post_box/oak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For a message put paper in the side slot. For documents use burlap instead. Each of six slots accepts one sheet of paper, book and quill, written book or filled map. Move cargo by cart, ship or rail.",
+      "title": "What can I send?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Allow 1,200 ticks plus two ticks per block, capped at 240,000 ticks. At 20 TPS, a trip of 600 blocks takes about two minutes.",
+      "title": "Delivery time"
+    }
+  ]
+}

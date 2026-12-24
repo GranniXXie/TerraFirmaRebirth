@@ -23,6 +23,7 @@
 			}]
 			tasks: [{
 				id: "5BE584CCF82EABF5"
+				icon: { id: "tfc:wood/loom/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:looms)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -60,6 +61,7 @@
 			}]
 			tasks: [{
 				id: "4C8402313AE0DC04"
+				icon: { id: "tfc:wood/barrel/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "or(item_tag(tfc:barrels) item_tag(c:barrels))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -78,6 +80,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "5D3E45472F031B99"
+				icon: { id: "tfc:wood/sluice/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:sluices)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -96,6 +99,7 @@
 			tasks: [{
 				id: "079103B740014653"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "tfc:limewater" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 7.0d
@@ -113,6 +117,7 @@
 			tasks: [{
 				id: "1C4A8F885E131B92"
 				item: { components: { "tfc:fluid": { amount: 1000, id: "tfc:tannin" } }, count: 1, id: "tfc:wooden_bucket" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 8.5d
@@ -175,6 +180,7 @@
 			}]
 			tasks: [{
 				id: "5929E1A7ECBF76EC"
+				icon: { id: "minecraft:ender_chest" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:chests)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -249,7 +255,7 @@
 			}]
 			tasks: [{
 				id: "5FADEF5BF5DE51E0"
-				item: { count: 1, id: "tfc:wooden_bucket" }
+				item: { count: 1, id: "firmalife:sugared_beehive_frame" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -266,7 +272,7 @@
 			}]
 			tasks: [{
 				id: "5C50DE55DBDF91F3"
-				item: { count: 1, id: "tfc:wooden_bucket" }
+				item: { count: 1, id: "tfc:food/sugarcane" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -283,7 +289,7 @@
 			}]
 			tasks: [{
 				id: "0674DF30AE8DCC87"
-				item: { count: 1, id: "tfc:wooden_bucket" }
+				item: { count: 1, id: "minecraft:sugar" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -292,7 +298,7 @@
 		{
 			dependencies: ["398B6DAC78DC2CFE"]
 			icon: {
-				id: "tfc:wooden_bucket"
+				id: "tfc:blubber"
 			}
 			id: "483C8248CC9656DB"
 			quest_enhance_disable_scroll_paging: false
@@ -304,20 +310,20 @@
 			tasks: [
 				{
 					id: "5908AEB0AD729F2C"
-					item: { count: 1, id: "tfc:wooden_bucket" }
+					item: { count: 1, id: "tfc:blubber" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "6B963E646BD86CA3"
-					item: { count: 1, id: "tfc:wooden_bucket" }
+					item: { count: 1, id: "tfc:ceramic/pot" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "047D4970DB5992BC"
 					item: { components: { "tfc:fluid": { amount: 1000, id: "tfc:tallow" } }, count: 1, id: "tfc:wooden_bucket" }
-					optional_task: true
+					match_components: "fuzzy"
 					type: "item"
 				}
 			]
@@ -335,7 +341,7 @@
 			}]
 			tasks: [{
 				id: "07B50DC7FF0FD4F2"
-				item: { count: 1, id: "tfc:wooden_bucket" }
+				item: { count: 1, id: "tfc:candle" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -352,6 +358,7 @@
 			}]
 			tasks: [{
 				id: "2A5B1FF41D5ADE11"
+				icon: { id: "tfc:powder/amethyst" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:gem_powders)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -387,11 +394,13 @@
 			tasks: [
 				{
 					id: "4E4DDE3E32896783"
+					icon: { id: "tfc:blowpipe" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:all_blowpipes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "7028146C69F413E4"
+					icon: { id: "tfc:silica_glass_batch" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:glass_batches)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -410,6 +419,7 @@
 			}]
 			tasks: [{
 				id: "720418CA908F5AE9"
+				icon: { id: "minecraft:glass" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:glass_blocks/cheap)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -449,6 +459,7 @@
 			}]
 			tasks: [{
 				id: "0E30F531B5DC62DD"
+				icon: { id: "tfc:gem/topaz" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:gem/topaz) item(tfc:gem/sapphire) item(tfc:gem/ruby) item(tfc:gem/amethyst) item(tfc:gem/opal) item(tfc:gem/pyrite) item(tfc:gem/emerald) item(tfc:gem/lapis_lazuli) item(tfc:gem/diamond))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -484,6 +495,7 @@
 			}]
 			tasks: [{
 				id: "002284142525AC27"
+				icon: { id: "tfc:wood/axle/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:axles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -502,6 +514,7 @@
 			tasks: [
 				{
 					id: "65307F41D169C965"
+					icon: { id: "tfc:wood/workbench/acacia" }
 					item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:workbenches)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
@@ -526,6 +539,7 @@
 			}]
 			tasks: [{
 				id: "1DD01F8FD58DED67"
+				icon: { id: "tfc:wood/lumber/acacia" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:lumber)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -598,7 +612,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["35F4AC7FB65C9134"]
+			dependencies: ["483C8248CC9656DB"]
 			id: "5F3C3C090807C218"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -608,7 +622,7 @@
 			}]
 			tasks: [{
 				id: "336ACF9D9B9FF7A2"
-				item: { count: 1, id: "tfc:wooden_bucket" }
+				item: { count: 1, id: "firmacivport:large_waterproof_hide" }
 				type: "item"
 			}]
 			x: 7.0d

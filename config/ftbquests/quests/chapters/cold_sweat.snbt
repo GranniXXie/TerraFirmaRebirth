@@ -4,12 +4,7 @@
 	filename: "cold_sweat"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
-	icon: {
-		components: {
-			"ftbquests:icon": "tfc:item/thermometer"
-		}
-		id: "ftbquests:custom_icon"
-	}
+	icon: { id: "tfc:thermometer" }
 	id: "02A13B679E524809"
 	images: [ ]
 	order_index: 1
@@ -44,12 +39,7 @@
 		}
 		{
 			dependencies: ["47D557DEACB82596"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/campfire_fire"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:firestarter" }
 			id: "6FD979AE52D97E48"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -67,12 +57,7 @@
 		}
 		{
 			dependencies: ["6FD979AE52D97E48"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/lava_flow"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:magma_block" }
 			id: "59B8A8468EEC484D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -264,6 +249,7 @@
 			}]
 			tasks: [{
 				id: "4DD1A00DBDF57F87"
+				icon: { id: "cold_sweat:goat_fur" }
 				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:furs/goat) item(cold_sweat:goat_fur) item(tfc:wool_cloth))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -312,12 +298,7 @@
 		}
 		{
 			dependencies: ["1DFF940337685C7D"]
-			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:block/blue_ice"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "minecraft:blue_ice" }
 			id: "119CEDE0A8B2E7F2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -343,6 +324,7 @@
 			}]
 			tasks: [{
 				id: "6AA62F26098A9C60"
+				icon: { id: "cold_sweat:goat_fur_chestplate" }
 				item: { components: { "ftbfiltersystem:filter": "or(item(cold_sweat:goat_fur_chestplate) item(tfc_coldsweat:wool_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
