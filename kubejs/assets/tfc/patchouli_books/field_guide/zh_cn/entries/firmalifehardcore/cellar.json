@@ -1,0 +1,28 @@
+{
+  "name": "地窖（新版）",
+  "category": "tfc:firmalifehardcore",
+  "icon": "firmalife:sealed_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FirmaLife HardCore$() 重写了地窖系统。$(l)不再需要气候站$()——系统会自动检测符合条件的封闭空间。$(br2)地窖的核心原理：用高$(l)热阻$()的方块围成一个封闭空间，降低室内温度波动。室内温度 = 基准温度 + (室外温度 - 基准温度) × (1 - 平均热阻)。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "热阻等级",
+      "text": "方块按照热阻分为三个等级：$(br)$(li)$(thing)高 (0.75)$()：密封砖、密封砖墙$()$(br)$(li)$(thing)中 (0.55)$()：泥砖整块、带支撑土、石头、圆石、岩块、泥土、草地、石砖、木板、原木、wattle、支撑梁、黑曜石$()$(br)$(li)$(thing)低 (0.25)$()：玻璃、玻璃板、金属块$()$(br2)门算作中等热阻。双门有 $(thing)4 倍$() 加成。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "保鲜等级",
+      "text": "地窖有效温度越低，保鲜效果越好：$(br)$(li)$(thing)SHELVED$()：≤ 16°C，基础防腐$()$(br)$(li)$(thing)SHELVED_2$()：≤ 8°C，中等防腐$()$(br)$(li)$(thing)SHELVED_3$()：≤ 0°C，最佳防腐$()$(br2)温度高于 16°C 的空间不产生保鲜效果。在寒冷生物群系建造地窖可以获得更低的有效温度。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "建造建议",
+      "text": "$(li)尽量使用高热阻方块（如密封砖）建造墙体。$()$(br)$(li)双门比单门效果好得多（4 倍加成）。$()$(br)$(li)空间大小有限制：水平跨度不超过 15 格，竖直不超过 5 格。$()$(br)$(li)建造完成后放置食品架、风干架或大缸，它们会自动获得保鲜效果。$()$(br)$(li)使用$(thing)温度计$()的红石信号强度可以判断室内温度。$()"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

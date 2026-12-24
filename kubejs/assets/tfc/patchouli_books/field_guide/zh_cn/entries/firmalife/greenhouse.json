@@ -10,7 +10,7 @@
     {
       "type": "patchouli:text",
       "title": "速查",
-      "text": "$(li)水平跨度不超过 15 格，竖直不超过 5 格。$()$(br)$(li)墙体热阻越高越保温：密封砖、泥砖为高；石头、原木为中；玻璃、金属块为低。$()$(br)$(li)温室内放置$(l:firmalife/planters)种植盆$()即可全年种植。$()$(br)$(li)站在温室内输入 $(thing)/flhc cellar info$() 可查看判定详情。$()"
+      "text": "$(li)水平跨度不超过 15 格，竖直不超过 5 格。$()$(br)$(li)墙体热阻越高越保温：密封砖系列为高；泥砖整块、带支撑土、石头、原木为中；玻璃、金属块为低。$()$(br)$(li)温室内放置$(l:firmalife/planters)种植盆$()即可全年种植。$()$(br)$(li)站在温室内输入 $(thing)/flhc cellar info$() 可查看判定详情。$()"
     }
   ],
   "read_by_default": true,

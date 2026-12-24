@@ -2987,9 +2987,9 @@
 	quest.5D2476EFA33AE63A.quest_desc: [
 		"The cellar preserves food in bulk — the colder, the longer it keeps. The new cellar no longer needs a weather station: enclose a space with well-insulated blocks and the system recognizes it automatically, granting preservation to containers inside. The sealed blocks and sealed doors that make up a cellar need beeswax to craft."
 		""
-		"Walls come in three thermal-resistance tiers: high (mud bricks, sealed bricks, supported dirt), medium (stone, cobblestone, dirt, planks, logs, support beams, etc.), low (glass, metal blocks). Build with high-resistance blocks where you can. Doors count as medium, and double doors give a 4x bonus — remember to install double doors. Max size: 15 blocks horizontally, 5 vertically."
+		"Walls come in three thermal-resistance tiers: high (sealed bricks and their variants), medium (full mud brick blocks, supported dirt, stone, cobblestone, dirt, planks, logs, support beams, etc.), low (glass, metal blocks). Build with high-resistance blocks where you can. Doors count as medium, and double doors give a 4x bonus — remember to install double doors. Max size: 15 blocks horizontally, 5 vertically."
 		""
-		"Preservation starts at 16°C or below, improves at 8°C or below, and is best below 0°C. Digging a cellar in a cold biome gets twice the result with half the effort. Hold a support beam in your main hand and a hammer in your off-hand and right-click dirt or grass to reinforce it into supported dirt — collapse-proof and a top-tier cellar wall."
+		"Preservation starts at 16°C or below, improves at 8°C or below, and is best below 0°C. Digging a cellar in a cold biome gets twice the result with half the effort. Hold a support beam in your main hand and a hammer in your off-hand and right-click dirt or grass to reinforce it into supported dirt — it resists collapse and provides medium insulation for cellar walls."
 		""
 		"After building, you must place matching containers inside to finish: food shelves preserve most foods, hanging racks preserve meat, and large vessels and cheese wheels benefit too. &4Note: only containers inside a valid space get preservation — outside, they're ordinary furniture.&r A thermometer's redstone signal strength helps you gauge the indoor temperature."
 	]
