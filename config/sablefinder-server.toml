@@ -1,0 +1,3 @@
+[suggestions]
+    # Only /sablefinder view_uuid suggestions. The full scans are operator-only.
+    cacheTtlMs = 120000

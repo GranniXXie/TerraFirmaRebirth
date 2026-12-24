@@ -1,0 +1,7 @@
+{
+  "item.freeze_staff.freeze_staff.tooltip.summary": "_Operator tool_ (level 2). Holds a single _Simulated contraption_ still until released.",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour1": "_Freezes_ only the targeted contraption, not its neighbours or rope links.",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour2": "_Releases_ only the targeted contraption.",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour3": "Also affects _only_ the target. Group freezing is disabled.",
+  "item.freeze_staff.freeze_staff.admin_only": "Using the Freeze Staff requires permission level 2."
+}

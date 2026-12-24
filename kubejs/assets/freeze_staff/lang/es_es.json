@@ -1,0 +1,20 @@
+{
+  "item.freeze_staff.freeze_staff": "Vara de inmovilización",
+  "item.freeze_staff.freeze_staff.frozen": "Estructura inmovilizada",
+  "item.freeze_staff.freeze_staff.unfrozen": "Estructura liberada",
+  "item.freeze_staff.freeze_staff.frozen_with": "Estructura inmovilizada (+%s conectadas)",
+  "item.freeze_staff.freeze_staff.unfrozen_with": "Estructura liberada (+%s conectadas)",
+  "message.freeze_staff.structure_frozen": "Esta estructura está inmovilizada",
+  "item.freeze_staff.freeze_staff.tooltip.summary": "_Herramienta de operador_ (nivel 2). Inmoviliza un solo _mecanismo de Simulated_ hasta que se libere.",
+  "item.freeze_staff.freeze_staff.tooltip.condition1": "Clic derecho en un mecanismo",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour1": "_Inmoviliza_ solo el objetivo, sin afectar a los que estén en contacto o unidos por cuerdas.",
+  "item.freeze_staff.freeze_staff.tooltip.condition2": "Clic derecho en un mecanismo inmovilizado",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour2": "_Libera_ solo el objetivo.",
+  "item.freeze_staff.freeze_staff.tooltip.condition3": "Clic derecho en un mecanismo al agacharte",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour3": "También afecta _solo al objetivo_. La inmovilización en grupo está desactivada.",
+  "item.freeze_staff.freeze_staff.tooltip.condition4": "Clic derecho en otro lugar al agacharte",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour4": "Muestra las marcas _a través de las paredes_ durante 3 segundos. Después se desvanecen.",
+  "item.freeze_staff.freeze_staff.tooltip.condition5": "En la mano",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour5": "Los mecanismos inmovilizados se marcan con _franjas_.",
+  "item.freeze_staff.freeze_staff.admin_only": "La vara requiere un nivel de permisos de 2."
+}

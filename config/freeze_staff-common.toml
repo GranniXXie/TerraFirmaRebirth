@@ -1,0 +1,3 @@
+# TFCR: freeze and release only the targeted structure, never by contact or rope.
+freezeNearbySubmodules = false
+freezeRopeConnectedSubmodules = false

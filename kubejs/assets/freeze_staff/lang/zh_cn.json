@@ -1,0 +1,20 @@
+{
+  "item.freeze_staff.freeze_staff": "冻结杖",
+  "item.freeze_staff.freeze_staff.frozen": "结构已冻结",
+  "item.freeze_staff.freeze_staff.unfrozen": "结构已解冻",
+  "item.freeze_staff.freeze_staff.frozen_with": "结构已冻结（另有 %s 个相连结构）",
+  "item.freeze_staff.freeze_staff.unfrozen_with": "结构已解冻（另有 %s 个相连结构）",
+  "message.freeze_staff.structure_frozen": "此结构已冻结",
+  "item.freeze_staff.freeze_staff.tooltip.summary": "_管理工具_（权限等级 2）。让单个_模拟结构_保持静止，直至手动解冻。",
+  "item.freeze_staff.freeze_staff.tooltip.condition1": "右击结构",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour1": "只_冻结_目标结构，不波及接触或绳索相连的结构。",
+  "item.freeze_staff.freeze_staff.tooltip.condition2": "右击冻结的结构",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour2": "只_解冻_目标结构。",
+  "item.freeze_staff.freeze_staff.tooltip.condition3": "潜行时右击结构",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour3": "同样_只影响目标_。本包已关闭连带冻结。",
+  "item.freeze_staff.freeze_staff.tooltip.condition4": "潜行时右击其他位置",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour4": "让标记_透墙显示_ 3 秒，然后逐渐恢复。",
+  "item.freeze_staff.freeze_staff.tooltip.condition5": "手持时",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour5": "冻结的结构上会显示_条纹_标记。",
+  "item.freeze_staff.freeze_staff.admin_only": "使用冻结杖需要 2 级权限。"
+}

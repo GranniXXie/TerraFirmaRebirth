@@ -1,0 +1,20 @@
+{
+  "item.freeze_staff.freeze_staff": "Жезл заморозки",
+  "item.freeze_staff.freeze_staff.frozen": "Конструкция заморожена",
+  "item.freeze_staff.freeze_staff.unfrozen": "Конструкция разморожена",
+  "item.freeze_staff.freeze_staff.frozen_with": "Конструкция заморожена (связанных: +%s)",
+  "item.freeze_staff.freeze_staff.unfrozen_with": "Конструкция разморожена (связанных: +%s)",
+  "message.freeze_staff.structure_frozen": "Эта конструкция заморожена",
+  "item.freeze_staff.freeze_staff.tooltip.summary": "_Инструмент оператора_ (уровень 2). Удерживает одну _конструкцию Simulated_ на месте до разморозки.",
+  "item.freeze_staff.freeze_staff.tooltip.condition1": "ПКМ по конструкции",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour1": "_Замораживает_ только выбранную конструкцию, не затрагивая соседние и связанные тросом.",
+  "item.freeze_staff.freeze_staff.tooltip.condition2": "ПКМ по замороженной конструкции",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour2": "_Размораживает_ только выбранную конструкцию.",
+  "item.freeze_staff.freeze_staff.tooltip.condition3": "Shift + ПКМ по конструкции",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour3": "Тоже действует _только на цель_. Групповая заморозка отключена.",
+  "item.freeze_staff.freeze_staff.tooltip.condition4": "Shift + ПКМ в другом месте",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour4": "Метки видны _сквозь стены_ 3 секунды, затем плавно исчезают.",
+  "item.freeze_staff.freeze_staff.tooltip.condition5": "В руке",
+  "item.freeze_staff.freeze_staff.tooltip.behaviour5": "Замороженные конструкции помечены _полосами_.",
+  "item.freeze_staff.freeze_staff.admin_only": "Для использования жезла нужен уровень прав 2."
+}
