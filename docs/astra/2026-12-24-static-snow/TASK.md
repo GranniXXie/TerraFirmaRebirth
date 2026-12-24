@@ -8,7 +8,7 @@
 
 优先级从高到低：
 
-1. 玩家反馈 F001–F130、Discord D01–D29，以及它们关联的官服崩溃／超时稳定性问题；
+1. 玩家反馈 F001–F130、Discord D01–D29、后续新增玩家反馈（含 F131），以及它们关联的官服崩溃／超时稳定性问题；
 2. Codex 已经拍板但尚未落地的修改（铁把手、气压／工业板试验、Carry On、任务和清理决定）；
 3. 上一批新增发现的 15 个配方失败、失效标签、Region$Point 刷屏和 estfc 预取问题；
 4. Ecliptic Seasons “只留雪景”配置（用户已拍板方向，任务在 `STATIC-AND-SNOW-TASK.md` 中保留）。
@@ -54,7 +54,7 @@
 
 持续台账：
 
-- `ledger/feedback-ledger.json`：预置 **159 个唯一主题（130 F＋29 D）**，记录当前审查状态、代码状态、运行状态、关联条目、commit SHA 和下一步；
+- `ledger/feedback-ledger.json`：保留原有 159 个 ID，并允许后续追加新玩家反馈（当前 count 以台账文件为准），记录当前审查状态、代码状态、运行状态、关联条目、commit SHA 和下一步；
 - `ledger/crash-groups-summary.json`：244 组崩溃／超时索引的分类汇总。
 
 原始 62MB 图片版 HTML、原始崩溃 ZIP、原始日志和标注“仅供维护组”的内部备忘没有上传公开仓库。F121／F122 的公开测试说明在 `context/feedback/F121-F122-public-test-notes.md`。处理 F121 时不得把疑似利用步骤或玩家线索写入公开 GitHub。
@@ -79,7 +79,7 @@
 
 每轮 Astra 必须：
 
-1. 读取现有 `feedback-ledger.json`，保留所有 159 项，不丢 ID、不重复 ID；若发现前一轮状态与实际文件不符，修正状态并说明；
+1. 读取现有 `feedback-ledger.json`，保留原有 159 个 ID 及全部追加条目，不丢 ID、不重复 ID；新增反馈按新 ID 追加，`count` 同步为 `len(items)`；若发现前一轮状态与实际文件不符，修正状态并说明；
 2. 对本轮实际审查的条目更新 `current_audit_status`、`related_ids`、`code_status`、`runtime_status`、`evidence_links` 和 `resolution_or_next_step`；没审查的条目保持原状态；
 3. 把相互重复的 F／D 条目标成关联，但不要因“像重复”就漏掉其中独有的复现条件；
 4. 每个逻辑批次用清楚 commit message 提交。涉及当前台账 `commit_shas` 时，确保最终远端 HEAD 能找到相关改动；

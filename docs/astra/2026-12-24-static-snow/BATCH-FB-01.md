@@ -75,7 +75,7 @@
 ## 7. 台账、验证、提交和推送
 
 更新 `ledger/feedback-ledger.json` 中你实际审查／修改的条目：
-- 不删除任何条目，159 个总数和唯一 ID 保持不变；
+- 不删除任何条目，保留原有 159 个 ID 及后续追加的反馈，保持 ID 唯一，count 以台账文件为准；
 - `code_status` 只在确有代码提交时写 `committed_static_fix`；
 - `runtime_status` 保持 `not_tested` 或改成有理由的 `test_queued`，绝不能写 `test_passed`；
 - `commit_shas` 可写本批次最终提交哈希（可在提交前最后一笔补充，或单独 docs commit）；
@@ -90,7 +90,7 @@
 - JavaScript 基本语法检查（如环境有 `node`，用 `node --check`）；
 - 铁把手规则只放行 iron_handle，没有放开其它 handle；
 - F123 气压数组非负、Y≤500 不变、500 以上单调不增、1800 起为 0；
-- 159 条反馈台账 ID 完整；
+- 原有 159 个 ID 及全部追加反馈 ID 完整，`count == len(items)`；
 - `git diff --check`，无 JAR、日志、凭据或私密备忘。
 
 可以分成逻辑清楚的多个 commit。最后：
