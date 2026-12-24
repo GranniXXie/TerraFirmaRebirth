@@ -150,5 +150,114 @@
 			x: 1.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["4569D647280858BE"]
+			icon: { id: "firmacivport:canoe_with_paddle_icon_only" }
+			id: "72AAB30000000001"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB30000010001"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AAB30000000001"]
+			id: "72AAB30000000002"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AAB30000020002"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "72AAB30000010002"
+				item: { count: 1, id: "firmacivport:canoe_paddle" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AAB30000000002"]
+			icon: { id: "firmacivport:canoe_icon_only" }
+			id: "72AAB30000000003"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB30000010003"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AAB30000000001"]
+			id: "72AAB30000000004"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AAB30000020004"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "72AAB30000010004"
+				item: { count: 1, id: "firmacivport:kayak" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["72AAB30000000001"]
+			id: "72AAB30000000005"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AAB30000020005"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "72AAB30000010005"
+				item: { count: 1, id: "firmacivport:watercraft_frame_angled" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72AAB30000000005"]
+			id: "72AAB30000000006"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AAB30000020006"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "72AAB30000010006"
+				item: { count: 1, id: "alekiships:oarlock" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72AAB30000000006"]
+			id: "72AAB30000000007"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AAB30000020007"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "72AAB30000010007"
+				item: { count: 1, id: "firmacivport:medium_triangular_sail" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
 	]
 }

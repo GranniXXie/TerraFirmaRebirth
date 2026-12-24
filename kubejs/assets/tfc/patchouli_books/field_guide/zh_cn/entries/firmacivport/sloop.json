@@ -1,0 +1,213 @@
+{
+  "name": "单桅帆船",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:sloop_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "先在水面留好船坞和出港航道。船架要同时用到斜面和平面两种。备好硬木板、铜螺栓、钢制系缆桩、帆、绳和锚。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/sloop_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/watercraft_frame_flat"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "  12 ",
+            "  34 ",
+            " 1562",
+            " 30a4",
+            " 3aa4",
+            " 3aa4",
+            " 7889"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_right]",
+          "2": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_left]",
+          "3": "firmacivport:watercraft_frame_angled[facing=north,shape=straight]",
+          "4": "firmacivport:watercraft_frame_angled[facing=south,shape=straight]",
+          "5": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_right]",
+          "6": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_left]",
+          "7": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_left]",
+          "8": "firmacivport:watercraft_frame_angled[facing=east,shape=straight]",
+          "9": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]",
+          "0": "firmacivport:watercraft_frame_flat",
+          "a": "firmacivport:watercraft_frame_flat"
+        }
+      },
+      "name": "Sloop Scaffolding",
+      "enable_visualize": true,
+      "text": "按投影摆好船架，检查首尾。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "  12 ",
+            "  34 ",
+            " 1562",
+            " 30a4",
+            " 3aa4",
+            " 3aa4",
+            " 7889"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=3]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=3]",
+          "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=3]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=3]",
+          "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=3]",
+          "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=3]",
+          "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=3]",
+          "0": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=3]",
+          "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=3]"
+        }
+      },
+      "name": "Sloop Scaffolding",
+      "enable_visualize": true,
+      "text": "每格加四块硬木木板，如橡木。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "  12 ",
+            "  34 ",
+            " 1562",
+            " 30a4",
+            " 3aa4",
+            " 3aa4",
+            " 7889"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
+          "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]",
+          "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]"
+        }
+      },
+      "name": "Sloop Scaffolding",
+      "enable_visualize": true,
+      "text": "副手持锤，每格装四枚铜螺栓。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "     ",
+            " L  R",
+            "     ",
+            "     ",
+            "     ",
+            " L  R"
+          ],
+          [
+            "  12 ",
+            "  34 ",
+            " 1562",
+            " 30a4",
+            " 3aa4",
+            " 3aa4",
+            " 7889"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
+          "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]",
+          "a": "firmacivport:wood/watercraft_frame/flat/oak[frame_processed=7]",
+          "L": "alekiships:cleat[facing=north]",
+          "R": "alekiships:cleat[facing=south]"
+        }
+      },
+      "name": "Sloop Scaffolding",
+      "enable_visualize": true,
+      "text": "安装钢制系缆桩。蓝锤提示会指引后续装配。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/small_triangular_sail",
+      "recipe2": "firmacivport:crafting/medium_triangular_sail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe2": "firmacivport:crafting/rope_coil",
+      "text": "备好缆绳和锚。"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "firmacivport:anvil/anchor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "收好锚再张帆，观察风向表。逆风时沿之字形航线逐段前进。靠岸先收帆，在锚能够到海床的浅水抛锚。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/sailing.png"
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Estaciones del paquete",
+  "icon": "eclipticseasons:calendar",
+  "category": "eclipticseasons:core",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Este mod aporta paisaje estacional y nieve. Consulta temperatura, lluvia, suelo y siembra en la guía de TFC. Los invernaderos y sótanos siguen las reglas de Firmalife HardCore."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los núcleos estacionales, pergaminos de oración y aparatos de humedad están desactivados. Sigue el capítulo de agricultura para construir un invernadero cerrado."
+    }
+  ]
+}

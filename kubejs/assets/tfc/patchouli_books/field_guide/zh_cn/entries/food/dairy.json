@@ -1,0 +1,34 @@
+{
+  "name": "凝乳与奶酪",
+  "category": "tfc:food",
+  "icon": "firmalife:cheddar_wheel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "取 2000 mB 牛奶和一份凝乳酶，在群峦大桶里密封。取到凝乳后，按每 1000 mB 一块奶酪布的比例继续密封。滤出乳清，留下固体凝乳。"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/curdled_milk"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheesecloth"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/food/milk_curd"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheddar_wheel",
+      "text": "用新鲜凝乳和盐做奶酪轮。查看$(l:firmalife/cheese)奶酪$()了解后续熟成。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14,
+  "extra_recipe_mappings": {
+    "minecraft:milk_bucket": 0,
+    "tfc:food/cheese": 0
+  }
+}

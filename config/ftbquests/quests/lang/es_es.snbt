@@ -4830,12 +4830,11 @@
 	]
 	quest.2412FAF6C2780535.title: "Aros de hierro forjado"
 	quest.7B2E000000000025.quest_desc: [
-		"La barca de TFC se fabrica con cinco tablones de TFC. Colócala en el agua y haz clic derecho para subir: la forma más barata de cruzar ríos al principio."
-		"¿Quieres transportar carga por agua? Sujeta un cofre de TFC y haz clic derecho en una barca que ya flote: se convertirá en una barca con cofre, con el espacio de un cofre completo."
-		"No busques las recetas de las barcas vanilla: las tablas vanilla no existen en este mundo y esas recetas son solo residuos. Las barcas de TFC son el camino."
+		"Sigue la rama de navegación en Exploración para construir barcos de FirmaCiv. Usa el bote para compañeros y ganado, y la balandra para travesías. Instala cofres en espacios de carga compatibles."
+		"Las barcas simples y con cofre están desactivadas. El kayak se puede llevar por tierra."
 	]
-	quest.7B2E000000000025.quest_subtitle: "Barcas y barcas con cofre"
-	quest.7B2E000000000025.title: "Transporte fluvial"
+	quest.7B2E000000000025.quest_subtitle: "Reserva el puesto de mando"
+	quest.7B2E000000000025.title: "Transporte por agua"
 	quest.436FA5779CCC1FE4.quest_desc: [
 		"El horno es una estructura multibloque para cocer objetos en masa: su corazón es un fogón, revestido con ladrillos de arcilla o ladrillos refractarios (los de arcilla son mucho más baratos). El fogón debe quedar totalmente cerrado, con una rejilla encima para que el calor suba a la cámara."
 		""
@@ -5191,5 +5190,47 @@
 	quest.72AAB20000000004.quest_desc: [
 		"Sella 10 000 mB de cerveza de TFC en un barril de TFC durante 691 200 ticks. La cerveza envejecida sigue siendo un fluido."
 		"Busca sidra, sake y whisky añejos. Este proceso es independiente de los niveles de maduración de la taberna. No añadas vino embotellado."
+	]
+	quest.72AAB30000000001.title: "Viaje por agua"
+	quest.72AAB30000000001.quest_subtitle: "Busca un lugar para construir"
+	quest.72AAB30000000001.quest_desc: [
+		"Construye con FirmaCiv. Las barcas simples, con cofre, balsas y equivalentes de TFC están desactivados. Abre Construcción naval y navegación en la guía y consulta el esquema del casco."
+		"Usa canoa en los ríos, kayak para portear, bote de remos para viajar en grupo y balandra de la edad del acero para largas travesías."
+	]
+	quest.72AAB30000000002.title: "Primera pala"
+	quest.72AAB30000000002.quest_subtitle: "Empieza con pino"
+	quest.72AAB30000000002.quest_desc: [
+		"Coloca un palo y una madera en diagonal. Lleva sierra, hacha y encendedor a la orilla. Alinea tres troncos de pino pelados horizontalmente de extremo a extremo."
+		"Sierra la parte superior, talla con el hacha y prende el interior. Espera un ciclo de horno de pozo. Revisa especie, orientación y corteza si algo falla."
+	]
+	quest.72AAB30000000003.title: "Prueba de navegación"
+	quest.72AAB30000000003.quest_subtitle: "Rema desde popa"
+	quest.72AAB30000000003.quest_desc: [
+		"La canoa aparece como entidad. Lleva la pala y siéntate atrás. Practica la salida, el giro y el atraque en aguas poco profundas. No ocupes el asiento de mando con carga."
+		"Repara las grietas con madera. Marca la tarea al volver al punto de partida."
+	]
+	quest.72AAB30000000004.title: "Cruza la divisoria"
+	quest.72AAB30000000004.quest_subtitle: "Kayak portátil"
+	quest.72AAB30000000004.quest_desc: [
+		"Sella una piel grande preparada con 100 mB de sebo o aceite de oliva. Consulta Artesanía. Lleva el kayak y su pala doble."
+		"En la orilla puedes romper el kayak para transportarlo. Los demás barcos suelen devolver solo parte de los materiales."
+	]
+	quest.72AAB30000000005.title: "Armazón del bote"
+	quest.72AAB30000000005.quest_subtitle: "Usa el esquema de la guía"
+	quest.72AAB30000000005.quest_desc: [
+		"Orienta los armazones inclinados hacia dentro como en el esquema del bote. Revisa cada esquina. Añade cuatro tablones iguales de madera dura, como roble, por armazón."
+		"Con el martillo en la otra mano, coloca cuatro pernos de cobre por armazón. Un lingote da cuatro en un yunque de nivel II o superior."
+	]
+	quest.72AAB30000000006.title: "Instala las chumaceras"
+	quest.72AAB30000000006.quest_subtitle: "Hierro forjado"
+	quest.72AAB30000000006.quest_desc: [
+		"Fórjalas en un yunque de nivel III, colócalas en el centro e instala ambos remos. Practica de cara a popa antes de llevar compañeros o ganado."
+		"Reserva una de las tres plazas para quien rema. Descarga antes de desmontar."
+	]
+	quest.72AAB30000000007.title: "Alta mar"
+	quest.72AAB30000000007.quest_subtitle: "Balandra de la edad del acero"
+	quest.72AAB30000000007.quest_desc: [
+		"Consulta la posición de los armazones planos e inclinados en la guía. Monta los tablones, pernos y cornamusas de acero. Sigue los martillos azules para añadir velas, cuerda y ancla."
+		"Marca el puerto. Leva el ancla y despliega las velas. Remonta el viento en zigzag. Recoge las velas antes de fondear donde el ancla alcance el fondo."
 	]
 }

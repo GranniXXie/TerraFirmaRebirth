@@ -1,0 +1,30 @@
+{
+  "name": "Каяк",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:kayak_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Каяк удобен в одиночку на маршрутах с волоками. Разберите его на берегу и возьмите с собой. Нужна двухлопастная байдарочная лопасть."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/kayak_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/kayak",
+      "recipe2": "firmacivport:crafting/kayak_paddle"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "soaking",
+      "recipe": "firmacivport:barrel/large_waterproof_hide_olive",
+      "text": "Для большой обработанной шкуры нужно 100 мВ оливкового масла или жира."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

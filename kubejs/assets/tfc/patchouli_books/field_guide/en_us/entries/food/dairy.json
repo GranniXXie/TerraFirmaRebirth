@@ -1,0 +1,34 @@
+{
+  "name": "Curds and cheese",
+  "category": "tfc:food",
+  "icon": "firmalife:cheddar_wheel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seal 2,000 mB of cow’s milk with one rennet in a TFC barrel. Next, seal the curdled milk with one cheesecloth per 1,000 mB. This separates whey from solid curds."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/curdled_milk"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheesecloth"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/food/milk_curd"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheddar_wheel",
+      "text": "Combine fresh curds with salt. See $(l:firmalife/cheese)cheese$() for aging."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14,
+  "extra_recipe_mappings": {
+    "minecraft:milk_bucket": 0,
+    "tfc:food/cheese": 0
+  }
+}

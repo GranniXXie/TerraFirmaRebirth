@@ -1,0 +1,26 @@
+{
+  "name": "刮皮机",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:fleshing_machine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "刮皮机代替在原木上逐格刮皮。先把生皮浸泡好，接通电源。将刮皮刀片装到滚筒上，再投入浸泡过的皮。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedtfctech:crafting/fleshing_machine"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "advancedtfctech:crafting/fleshing_blades",
+      "text": "至少三级砧。持刀片右键机器进行安装。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "advancedtfctech:fleshing_machine": 0,
+    "advancedtfctech:fleshing_blades": 0
+  }
+}

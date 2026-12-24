@@ -1,0 +1,35 @@
+{
+  "name": "Quern and millstone",
+  "category": "tfc:crafting",
+  "icon": "tfc:quern",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Set down a quern and fit its handstone. Use an ingredient on it and turn the handle with an empty hand. Collect the result and watch the stone’s durability. Check the input’s mod before grinding."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/quern"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/saltpeter"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfcorewashing:chunks/quern/chunks_sulfur_quern",
+      "text": "Ore Washing sulfur chunks grind into dirty dust. Wash it afterwards."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Use a powered Create millstone on TFC sulfur ore. One gives four sulfur powder.",
+      "item": "tfc:ore/sulfur"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

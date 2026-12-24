@@ -1,0 +1,35 @@
+{
+  "name": "手推磨与动力研磨",
+  "category": "tfc:crafting",
+  "icon": "tfc:quern",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "制作手推磨，装好磨石。拿着原料右键放入，用空手操作手柄。磨完取走产物，注意磨石耐久。磨粉前先看物品来自哪个模组。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/quern"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/saltpeter"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfcorewashing:chunks/quern/chunks_sulfur_quern",
+      "text": "洗矿附属的硫磺碎块磨成脏粉，需要继续清洗。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "群峦硫磺矿可用机械动力的动力磨石研磨，一份出四份硫磺粉。",
+      "item": "tfc:ore/sulfur"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

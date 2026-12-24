@@ -1,0 +1,54 @@
+{
+  "name": "从哪里下水",
+  "category": "tfc:firmacivport",
+  "icon": "alekiships:anchor",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "本包关闭了原版和群峦系简易船配方。沿海选一片开阔浅水，在岸边留出工地。$(br2)铜器时代从$(l:firmacivport/canoe)独木舟$()开始。需要陆路搬运，选择$(l:firmacivport/kayak)皮艇$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/boats.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "运牲畜或结伴出发，造$(l:firmacivport/rowboat)划艇$()。炼钢后可造$(l:firmacivport/sloop)单桅帆船$()。除了皮艇，拆船通常只能回收部分材料。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/piloting.png"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先坐到驾驶位，带上对应的桨。箱子和牲畜别占用驾驶座。系缆桩可接拴绳。见到裂纹就靠岸，独木舟用木料，船架造的船用对应木板修理。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/paddles.png"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "firmacivport:textures/gui/book/leads.png"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "firmacivport:textures/gui/book/customization.png"
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

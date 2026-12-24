@@ -1,0 +1,26 @@
+{
+  "name": "Descarnadora",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:fleshing_machine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sustituye el raspado sobre un tronco. Remoja las pieles y conecta la máquina. Instala las cuchillas en el tambor antes de introducirlas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedtfctech:crafting/fleshing_machine"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "advancedtfctech:crafting/fleshing_blades",
+      "text": "Usa un yunque de nivel III o superior. Monta las cuchillas con clic derecho."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "advancedtfctech:fleshing_machine": 0,
+    "advancedtfctech:fleshing_blades": 0
+  }
+}

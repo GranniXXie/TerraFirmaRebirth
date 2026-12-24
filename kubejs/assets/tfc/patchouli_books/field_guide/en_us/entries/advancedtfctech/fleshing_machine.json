@@ -1,0 +1,26 @@
+{
+  "name": "Fleshing machine",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:fleshing_machine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This machine replaces scraping hides on a log. Soak the hides and supply power. Fit the fleshing blades to the drum before feeding soaked hides."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedtfctech:crafting/fleshing_machine"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "advancedtfctech:crafting/fleshing_blades",
+      "text": "Use a tier III anvil or better. Use the blades on the machine to install them."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "advancedtfctech:fleshing_machine": 0,
+    "advancedtfctech:fleshing_blades": 0
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Долблёнка",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:canoe_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Возьмите пилу, топор и огниво. У воды выложите три обтёсанных сосновых бревна торцами друг к другу по одной горизонтальной оси."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/canoe_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+        }
+      },
+      "name": "Just a Log",
+      "enable_visualize": false,
+      "text": "Выложите три обтёсанных бревна."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+        }
+      },
+      "name": "Weird Slabs",
+      "enable_visualize": false,
+      "text": "Спилите верх у трёх брёвен."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+        }
+      },
+      "name": "A Strange Sculpture",
+      "enable_visualize": false,
+      "text": "Придайте форму топором и подожгите изнутри."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Выждите время обжига в ямной печи. Сядьте сзади с веслом для каноэ и попробуйте поворот. Если пила не работает, проверьте породу, кору и направление брёвен."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/canoe_paddle"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

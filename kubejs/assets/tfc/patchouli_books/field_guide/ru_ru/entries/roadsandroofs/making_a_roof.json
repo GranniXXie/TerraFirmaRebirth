@@ -1,0 +1,26 @@
+{
+  "name": "Строительство крыши",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:roof_frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Положите доски в углы, палки по сторонам, центр оставьте пустым. Получите шесть каркасов. Сделайте скат и покройте его соломой или черепицей."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame",
+      "anchor": "roof_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_slab"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 30
+}

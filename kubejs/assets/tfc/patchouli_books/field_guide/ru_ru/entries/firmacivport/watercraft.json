@@ -1,0 +1,54 @@
+{
+  "name": "Первый спуск",
+  "category": "tfc:firmacivport",
+  "icon": "alekiships:anchor",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Простые лодки и плоты отключены. Найдите просторное мелководье и место на берегу. В медном веке подойдёт $(l:firmacivport/canoe)долблёнка$(). Для переноски возьмите $(l:firmacivport/kayak)каяк$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/boats.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для животных и друзей есть $(l:firmacivport/rowboat)шлюпка$(). После освоения стали постройте $(l:firmacivport/sloop)шлюп$(). Разборка возвращает лишь часть материалов, кроме каяка."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/piloting.png"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Сядьте на место рулевого с подходящим веслом. Не занимайте его грузом. За кнехт можно привязать поводок. Чините долблёнку пиломатериалом, а наборный корпус подходящими досками."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/paddles.png"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "firmacivport:textures/gui/book/leads.png"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "firmacivport:textures/gui/book/customization.png"
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

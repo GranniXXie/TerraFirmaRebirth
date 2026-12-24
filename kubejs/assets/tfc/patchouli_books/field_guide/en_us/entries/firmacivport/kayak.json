@@ -1,0 +1,30 @@
+{
+  "name": "Kayak",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:kayak_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use a kayak for solo trips with portages. Break it on shore to carry it. Pack the double paddle made for kayaks."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/kayak_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/kayak",
+      "recipe2": "firmacivport:crafting/kayak_paddle"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "soaking",
+      "recipe": "firmacivport:barrel/large_waterproof_hide_olive",
+      "text": "Use 100 mB of olive oil or tallow per large prepared hide."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

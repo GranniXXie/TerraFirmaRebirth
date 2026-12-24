@@ -1,0 +1,25 @@
+{
+  "name": "Planos y electrodos",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:blueprint",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Elige el plano de componentes o moldes para la mesa de trabajo. Los electrodos de grafito se fabrican con la embotelladora. El plano antiguo está desactivado."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_components"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_molds"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Instala el electrodo en el horno de arco. Se desgasta, así que revisa la receta de la embotelladora y prepara repuestos."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

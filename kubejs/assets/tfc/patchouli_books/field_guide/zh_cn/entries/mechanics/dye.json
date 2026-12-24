@@ -1,0 +1,29 @@
+{
+  "name": "染色与漂白",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:red_dye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "染料物品和染液用途不同。用陶锅和淡水把染料做成染液。检查大桶配方的液量，再加入待染物。"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_concrete_powder"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_dyeable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "陶锅里用木灰与淡水制碱液。要把彩色床漂白，大桶里每张床配 25 mB 碱液，密封 1200 刻。",
+      "anchor": "lye"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/bleach_bed"
+    }
+  ],
+  "read_by_default": true
+}

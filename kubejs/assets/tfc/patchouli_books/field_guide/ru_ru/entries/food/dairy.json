@@ -1,0 +1,34 @@
+{
+  "name": "Творог и сыр",
+  "category": "tfc:food",
+  "icon": "firmalife:cheddar_wheel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Запечатайте 2000 мВ коровьего молока с порцией сычужного фермента в бочке TFC. Затем добавьте по одной сырной ткани на 1000 мВ и закройте снова. Получатся сыворотка и сгустки."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/curdled_milk"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheesecloth"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/food/milk_curd"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheddar_wheel",
+      "text": "Соедините свежие сгустки с солью. Созревание описано в статье $(l:firmalife/cheese)Сыр$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14,
+  "extra_recipe_mappings": {
+    "minecraft:milk_bucket": 0,
+    "tfc:food/cheese": 0
+  }
+}

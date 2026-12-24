@@ -1,0 +1,142 @@
+{
+  "name": "划艇",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:rowboat_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "铸铁和锻铁阶段可以规划三座划艇。留出上船、装货和转向的水面。驾驶时面朝船尾，两边都要装桨。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/rowboat_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/watercraft_frame_angled"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_right]",
+          "2": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_left]",
+          "0": "firmacivport:watercraft_frame_angled[facing=north,shape=straight]",
+          "4": "firmacivport:watercraft_frame_angled[facing=south,shape=straight]",
+          "5": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_left]",
+          "6": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "斜船架朝内。注意四角的朝向。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=3]",
+          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=3]",
+          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=3]",
+          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "每格加四块同种硬木木板，例如山核桃木。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "副手持锤，主手给每个船架装四枚铜螺栓。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " LR",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]",
+          "L": "alekiships:oarlock[facing=north]",
+          "R": "alekiships:oarlock[facing=south]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "在中间装锻铁桨架。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alekiships:crafting/oar",
+      "text": "把桨安装在桨架上。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

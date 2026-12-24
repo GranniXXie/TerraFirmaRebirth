@@ -1,0 +1,35 @@
+{
+  "name": "Варенье и банки",
+  "category": "tfc:mechanics",
+  "icon": "tfc:jar/green_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Возьмите стеклянные банки TFC и свежие фрукты. Проверьте рецепт варки выбранного фрукта. Следите за сроком хранения и приготовьте хлеб до вскрытия."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jar/green_apple_unsealed"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Закройте свежую банку крышкой из списка Jammies. Дата сохранится. Испорченное варенье закрыть снова нельзя.",
+      "item": "tfc:jar/green_apple_unsealed"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_bread_jam_sandwich_sxj_jar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/shelf/oak"
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "recipe": "tfc:barrel/clean_jar",
+      "text": "Вымойте ненужные банки для повторного использования.",
+      "anchor": "jar"
+    }
+  ],
+  "read_by_default": true
+}

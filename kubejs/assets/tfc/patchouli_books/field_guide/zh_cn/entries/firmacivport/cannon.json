@@ -1,0 +1,23 @@
+{
+  "name": "舰载装备",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:cannon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "大型船只还有甲板装备选项。在配方查看器中查看此项的锻造要求。先练习转向、收帆和停泊，装配时给驾驶位和通道留出空间。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/cannon_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/cannon"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

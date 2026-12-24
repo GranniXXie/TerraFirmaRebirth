@@ -1,0 +1,29 @@
+{
+  "name": "Dyeing and bleaching",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:red_dye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dye items and liquid dye serve different recipes. Prepare liquid dye with fresh water in a pot. Check the barrel volume before loading the item."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_concrete_powder"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_dyeable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Prepare lye from wood ash and fresh water in a pot. Seal a colored bed with 25 mB of lye in a barrel for 1,200 ticks to bleach it.",
+      "anchor": "lye"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/bleach_bed"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,15 @@
+{
+  "name": "本包的种植与季节",
+  "icon": "eclipticseasons:calendar",
+  "category": "eclipticseasons:core",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "本包用节气系统显示季节景观和积雪。作物温度、降水、土壤与播种时机请看群峦手册。温室和地窖按 Firmalife HardCore 的房间规则工作。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本包停用了节气温室核心、祈愿卷轴和湿度设备。请按任务书农耕章节搭建封闭温室，别为这些停用物品备料。"
+    }
+  ]
+}

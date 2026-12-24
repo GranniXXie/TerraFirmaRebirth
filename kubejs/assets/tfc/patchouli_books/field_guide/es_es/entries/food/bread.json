@@ -1,0 +1,43 @@
+{
+  "name": "Pan y pan plano",
+  "category": "tfc:food",
+  "icon": "tfc:food/barley_bread",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Trilla la cebada y muele el grano. La masa básica de TFC da pan plano. Para pan con levadura sella fruta seca con agua dulce en un barril."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_grain"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_dough_1"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough_tfc"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/yeast_starter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "Harina fresca, 100 mB de fermento y un endulzante dan cuatro masas."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough",
+      "text": "También sirve el horno de Firmalife a 200 °C."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

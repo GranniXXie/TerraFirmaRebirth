@@ -1,0 +1,15 @@
+{
+  "name": "Seasons in this pack",
+  "icon": "eclipticseasons:calendar",
+  "category": "eclipticseasons:core",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seasonal visuals and snow use Ecliptic Seasons. For crop temperature, rain, soil and planting dates see the TFC Field Guide. Greenhouses and cellars use Firmalife HardCore room checks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Seasonal greenhouse cores, prayer scrolls and humidity devices are disabled. Use the farming chapter of the quest book to build an enclosed greenhouse."
+    }
+  ]
+}

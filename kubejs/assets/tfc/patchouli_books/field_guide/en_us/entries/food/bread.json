@@ -1,0 +1,43 @@
+{
+  "name": "Bread and flatbread",
+  "category": "tfc:food",
+  "icon": "tfc:food/barley_bread",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Thresh barley and grind the grain into flour. Plain TFC dough bakes into flatbread. For a risen loaf, first seal dried fruit with fresh water to make starter."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_grain"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_dough_1"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough_tfc"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/yeast_starter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "Fresh flour, 100 mB of starter and sweetener make four portions of dough."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough",
+      "text": "A Firmalife oven works at 200 °C too."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

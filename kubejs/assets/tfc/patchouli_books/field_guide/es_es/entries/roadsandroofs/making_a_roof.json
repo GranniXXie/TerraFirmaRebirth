@@ -1,0 +1,26 @@
+{
+  "name": "Construir un tejado",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:roof_frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pon madera en las esquinas, palos a los lados y deja el centro vacío. Salen seis marcos. Forma la pendiente y aplica paja o tejas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame",
+      "anchor": "roof_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_slab"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 30
+}

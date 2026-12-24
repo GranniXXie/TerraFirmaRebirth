@@ -1,0 +1,25 @@
+{
+  "name": "Чертежи и электроды",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:blueprint",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Подберите чертёж деталей или форм для верстака. Графитовые электроды делают в разливочной машине. Старый чертёж отключён."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_components"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_molds"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поставьте электрод в дуговую печь. Он изнашивается, поэтому проверьте рецепт разлива и сделайте запас."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

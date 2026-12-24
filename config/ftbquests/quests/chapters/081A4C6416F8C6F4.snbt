@@ -732,6 +732,7 @@
 		}
 		{
 			dependencies: ["7176EDDBC906BB72"]
+			icon: { id: "firmacivport:rowboat_icon_only" }
 			id: "7B2E000000000025"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

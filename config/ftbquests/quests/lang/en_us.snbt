@@ -4830,12 +4830,11 @@
 	]
 	quest.2412FAF6C2780535.title: "Wrought iron rims"
 	quest.7B2E000000000025.quest_desc: [
-		"A TFC boat is crafted from five TFC planks. Place it on water and right-click to hop in — the best budget ferry of the early game."
-		"Want to haul cargo by water? Hold a TFC chest and right-click a boat already floating on water, and it upgrades into a chest boat with a full chest of storage."
-		"Don't bother looking up vanilla boat or chest boat recipes — vanilla planks don't exist in this world; those recipes are leftovers. TFC boats are the way."
+		"Follow the water branch in Exploration to build FirmaCiv vessels. Use a rowboat for companions and livestock, a sloop for voyages. Fit chests only in compatible cargo positions."
+		"Simple boats and chest boats are disabled. Use a kayak for portages."
 	]
-	quest.7B2E000000000025.quest_subtitle: "Boats & Chest Boats"
-	quest.7B2E000000000025.title: "Waterway Transport"
+	quest.7B2E000000000025.quest_subtitle: "Save a seat for the pilot"
+	quest.7B2E000000000025.title: "Water transport"
 	quest.436FA5779CCC1FE4.quest_desc: [
 		"The kiln is a multiblock structure for firing items in bulk: its heart is a firebox, walled in with clay bricks or fire bricks (clay bricks are far cheaper). The firebox must be fully enclosed, with a grate on top to let the heat rise into the chamber."
 		""
@@ -5191,5 +5190,47 @@
 	quest.72AAB20000000004.quest_desc: [
 		"Seal 10,000 mB of TFC beer in a TFC barrel. The recipe takes 691,200 ticks and produces aged beer as a fluid."
 		"Search for aged cider, sake or whiskey in the recipe viewer. This process is independent of Tavern maturity levels. Keep bottled Tavern wine out."
+	]
+	quest.72AAB30000000001.title: "Take to the water"
+	quest.72AAB30000000001.quest_subtitle: "Find a place to build"
+	quest.72AAB30000000001.quest_desc: [
+		"Build with FirmaCiv. Vanilla boats, chest boats, rafts and basic TFC-style boats are disabled. Open Boatbuilding and navigation in the Field Guide and preview a hull before laying it out."
+		"Use a canoe on rivers, a kayak for portages or a rowboat for companions. A steel-age sloop is suited to long voyages."
+	]
+	quest.72AAB30000000002.title: "Your first paddle"
+	quest.72AAB30000000002.quest_subtitle: "Start with pine"
+	quest.72AAB30000000002.quest_desc: [
+		"Arrange a stick and lumber diagonally for a paddle. Bring a saw, axe and fire starter to the shore. Lay three stripped pine logs end to end along one horizontal axis."
+		"Saw off the tops, shape the three pieces with an axe and light the inside. Wait one pit-kiln cycle. Check the wood, orientation and bark if a step fails."
+	]
+	quest.72AAB30000000003.title: "Sea trial"
+	quest.72AAB30000000003.quest_subtitle: "Paddle from the stern"
+	quest.72AAB30000000003.quest_desc: [
+		"The canoe launches as an entity. Bring the canoe paddle, take the stern seat and practise starting, turning and landing in shallow water. Leave the pilot seat clear of cargo."
+		"Repair cracks with lumber. Check this task after paddling back to your starting point."
+	]
+	quest.72AAB30000000004.title: "Across the watershed"
+	quest.72AAB30000000004.quest_subtitle: "A portable kayak"
+	quest.72AAB30000000004.quest_desc: [
+		"Waterproof a large prepared hide with 100 mB of tallow or olive oil in a sealed barrel. See Handicrafts. Take the kayak and its own paddle."
+		"Break the kayak on shore to carry it. Other vessels usually return only some of their materials."
+	]
+	quest.72AAB30000000005.title: "Lay out a rowboat"
+	quest.72AAB30000000005.quest_subtitle: "Use the Field Guide preview"
+	quest.72AAB30000000005.quest_desc: [
+		"Face the angled frames inward as shown in the Rowboat preview. Check each corner. Fit four matching hardwood planks, such as oak, per frame."
+		"Hold a hammer off hand. Fit four copper bolts per frame. One copper ingot yields four bolts on a tier II anvil or better."
+	]
+	quest.72AAB30000000006.title: "Fit the oarlocks"
+	quest.72AAB30000000006.quest_subtitle: "Wrought iron"
+	quest.72AAB30000000006.quest_desc: [
+		"Forge oarlocks on a tier III anvil, fit them at the center and attach the oars on both sides. Practise rowing facing aft before bringing companions or livestock."
+		"Reserve a pilot seat on the three-seat rowboat. Unload before dismantling."
+	]
+	quest.72AAB30000000007.title: "Open water"
+	quest.72AAB30000000007.quest_subtitle: "A steel-age sloop"
+	quest.72AAB30000000007.quest_desc: [
+		"Check the Sloop preview for flat and angled frame positions. Plank, bolt and fit steel cleats. Follow the blue hammer prompts for rigging, rope and anchor."
+		"Mark your home port. Weigh anchor, deploy sails and follow the wind indicator. Tack upwind. Furl sails before dropping anchor in water shallow enough for it to reach bottom."
 	]
 }

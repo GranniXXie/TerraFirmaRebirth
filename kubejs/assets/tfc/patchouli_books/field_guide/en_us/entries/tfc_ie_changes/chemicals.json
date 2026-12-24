@@ -1,0 +1,31 @@
+{
+  "name": "Mineral powders for engineering",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:powder/saltpeter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Saltpeter can be ground by hand. For sulfur, check whether you have TFC ore or chunks from Ore Washing. They follow different paths."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/saltpeter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/fertilizer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "A Create millstone gives four powder per TFC sulfur ore. Quern the Ore Washing chunks and wash their dirty dust. Look up other uses in the recipe viewer.",
+      "anchor": "sulfur",
+      "item": "tfc:powder/sulfur"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfcorewashing:chunks/quern/chunks_sulfur_quern"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

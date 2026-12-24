@@ -1,0 +1,35 @@
+{
+  "name": "Preserves and jars",
+  "category": "tfc:mechanics",
+  "icon": "tfc:jar/green_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use TFC glass jars and fresh fruit. Check the cooking recipe for that fruit. Watch the expiry date on the jar and prepare bread before opening it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jar/green_apple_unsealed"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Use a lid accepted by Jammies to reseal a fresh jar. Its date is preserved. Rotten preserves cannot be resealed.",
+      "item": "tfc:jar/green_apple_unsealed"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_bread_jam_sandwich_sxj_jar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/shelf/oak"
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "recipe": "tfc:barrel/clean_jar",
+      "text": "Clean unwanted jars before refilling them.",
+      "anchor": "jar"
+    }
+  ],
+  "read_by_default": true
+}

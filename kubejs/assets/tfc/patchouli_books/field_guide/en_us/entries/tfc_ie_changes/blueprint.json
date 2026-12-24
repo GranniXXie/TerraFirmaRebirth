@@ -1,0 +1,25 @@
+{
+  "name": "Blueprints and electrodes",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:blueprint",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Choose the correct blueprint for components or molds at the workbench. Use the bottling machine for graphite electrodes. The old electrode blueprint is disabled."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_components"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_molds"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Install the electrode in the arc furnace. It wears out, so check the bottling recipe and make spares."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

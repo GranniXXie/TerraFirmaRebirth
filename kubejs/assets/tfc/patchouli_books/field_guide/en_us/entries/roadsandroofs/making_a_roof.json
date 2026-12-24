@@ -1,0 +1,26 @@
+{
+  "name": "Building a roof",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:roof_frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place lumber in the four corners and sticks on the four sides. Leave the center empty for six roof frames. Shape the slope, then use straw or tiles on the frames."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame",
+      "anchor": "roof_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_slab"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 30
+}

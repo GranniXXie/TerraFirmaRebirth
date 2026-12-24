@@ -1,0 +1,23 @@
+{
+  "name": "Ship fittings",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:cannon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Large ships have optional deck fittings. Check the recipe viewer for forging requirements. Practise steering, furling and docking first. Keep the helm and walkways clear."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/cannon_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/cannon"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

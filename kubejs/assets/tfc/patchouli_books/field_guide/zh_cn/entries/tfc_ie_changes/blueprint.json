@@ -1,0 +1,25 @@
+{
+  "name": "工程师蓝图与电极",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:blueprint",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蓝图有不同类别。在工程师装配台制作部件或模具前，先核对所需类别。本包的石墨电极走装瓶机路线，旧电极蓝图已停用。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_components"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/blueprint_molds"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "安装在电弧炉内，使用时逐渐磨损。先查装瓶机配方，再准备更换用的电极。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

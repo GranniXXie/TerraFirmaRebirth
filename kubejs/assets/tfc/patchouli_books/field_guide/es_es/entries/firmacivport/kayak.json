@@ -1,0 +1,30 @@
+{
+  "name": "Kayak",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:kayak_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El kayak sirve para viajes en solitario por agua y tierra. Rómpelo en la orilla para llevarlo. Usa su propia pala doble."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/kayak_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/kayak",
+      "recipe2": "firmacivport:crafting/kayak_paddle"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "soaking",
+      "recipe": "firmacivport:barrel/large_waterproof_hide_olive",
+      "text": "Impermeabiliza una piel grande preparada con 100 mB de aceite de oliva o sebo."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

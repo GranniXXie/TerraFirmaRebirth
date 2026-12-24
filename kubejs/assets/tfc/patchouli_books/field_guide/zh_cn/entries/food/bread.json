@@ -1,0 +1,43 @@
+{
+  "name": "烤面包与扁面包",
+  "category": "tfc:food",
+  "icon": "tfc:food/barley_bread",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "以大麦为例。先脱粒，再把谷粒磨成粉。普通群峦面团加热会做出扁面包。想烤蓬松面包，先在大桶里用果干和淡水培养酵种。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_grain"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_dough_1"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough_tfc"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/yeast_starter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "新鲜面粉、100 mB 酵种和甜味剂做四份发酵面团。"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough",
+      "text": "也能在 Firmalife 烤炉中以 200 °C 烘烤。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

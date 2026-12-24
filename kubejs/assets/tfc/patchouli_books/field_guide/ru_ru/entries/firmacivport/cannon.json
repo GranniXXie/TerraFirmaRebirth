@@ -1,0 +1,23 @@
+{
+  "name": "Корабельное оснащение",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:cannon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "На больших судах есть дополнительное оснащение палубы. Условия ковки смотрите в рецептах. Сначала освойте управление и швартовку. Не загромождайте руль и проходы."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/cannon_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/cannon"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

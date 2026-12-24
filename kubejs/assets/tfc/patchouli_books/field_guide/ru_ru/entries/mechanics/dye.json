@@ -1,0 +1,29 @@
+{
+  "name": "Окраска и отбеливание",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:red_dye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Красители и растворы нужны для разных рецептов. Приготовьте раствор в котелке с пресной водой. Перед загрузкой проверьте объём в бочке."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_concrete_powder"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_dyeable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Приготовьте щёлок из золы и пресной воды. Для отбеливания кровати закройте её в бочке с 25 мВ щёлока на 1200 тактов.",
+      "anchor": "lye"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/bleach_bed"
+    }
+  ],
+  "read_by_default": true
+}

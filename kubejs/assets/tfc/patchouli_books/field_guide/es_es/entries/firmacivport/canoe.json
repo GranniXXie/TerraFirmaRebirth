@@ -1,0 +1,87 @@
+{
+  "name": "Canoa",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:canoe_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lleva sierra, hacha y encendedor. Junto al agua coloca tres troncos de pino pelados, alineados horizontalmente de extremo a extremo."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/canoe_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+        }
+      },
+      "name": "Just a Log",
+      "enable_visualize": false,
+      "text": "Alinea tres troncos pelados."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+        }
+      },
+      "name": "Weird Slabs",
+      "enable_visualize": false,
+      "text": "Sierra las tres partes superiores."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+        }
+      },
+      "name": "A Strange Sculpture",
+      "enable_visualize": false,
+      "text": "Dale forma con el hacha y prende el interior."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Espera un ciclo de horno de pozo. Siéntate atrás con la pala de canoa y prueba a girar. Si la sierra no funciona, revisa especie, corteza y orientación."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/canoe_paddle"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

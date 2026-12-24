@@ -1,0 +1,29 @@
+{
+  "name": "Tintes y blanqueado",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:red_dye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los tintes sólidos y líquidos tienen recetas distintas. Prepara el líquido en una olla con agua dulce. Revisa el volumen antes de cargar el barril."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_concrete_powder"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/red_dyeable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Prepara lejía con ceniza y agua dulce. Sella una cama de color en un barril con 25 mB de lejía durante 1200 ticks.",
+      "anchor": "lye"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/bleach_bed"
+    }
+  ],
+  "read_by_default": true
+}

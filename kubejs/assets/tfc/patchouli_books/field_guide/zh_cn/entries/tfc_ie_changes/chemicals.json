@@ -1,0 +1,31 @@
+{
+  "name": "沉浸工程的矿粉",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:powder/saltpeter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "硝石可以手推研磨。处理硫磺前要分清群峦矿物和洗矿附属的碎块，两个输入的加工路线不同。"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/saltpeter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/fertilizer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "每份群峦硫磺矿在动力磨石中出四份粉。洗矿碎块先用手推磨，再洗脏粉。其他用途查配方查看器。",
+      "anchor": "sulfur",
+      "item": "tfc:powder/sulfur"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfcorewashing:chunks/quern/chunks_sulfur_quern"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

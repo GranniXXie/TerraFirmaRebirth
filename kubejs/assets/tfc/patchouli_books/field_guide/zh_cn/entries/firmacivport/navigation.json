@@ -1,0 +1,36 @@
+{
+  "name": "航海定位",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:sextant",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "航海钟读经度，六分仪读纬度，气压计读相对海面的高度。手持仪器使用即可读数。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/navigation.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/nav_clock"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/sextant"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/barometer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "出生地图用真实世界模组的投影。航海仪器有自己的换算比例，到港以世界地图标记与方块坐标为准。出海前记下母港。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

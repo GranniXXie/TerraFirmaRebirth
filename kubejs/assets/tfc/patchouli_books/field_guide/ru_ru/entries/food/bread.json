@@ -1,0 +1,43 @@
+{
+  "name": "Хлеб и лепёшки",
+  "category": "tfc:food",
+  "icon": "tfc:food/barley_bread",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Обмолотите ячмень и смелите зерно. Из обычного теста TFC выйдет лепёшка. Для пышного хлеба закройте сухофрукты с пресной водой в бочке для закваски."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_grain"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_dough_1"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough_tfc"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/yeast_starter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "Свежая мука, 100 мВ закваски и подсластитель дают четыре порции теста."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmalife:heating/food/barley_dough",
+      "text": "Подойдёт и печь Firmalife при 200 °C."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

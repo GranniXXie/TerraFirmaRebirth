@@ -1,0 +1,35 @@
+{
+  "name": "果酱与罐藏",
+  "category": "tfc:mechanics",
+  "icon": "tfc:jar/green_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用群峦玻璃罐和新鲜果实做果酱。查对应水果的熬制配方。罐装后留意物品提示上的保质期，开封前备好面包。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jar/green_apple_unsealed"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "加上 Jammies 接受的盖子可重新封罐。日期会保留，腐坏的果酱无法重封。",
+      "item": "tfc:jar/green_apple_unsealed"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_bread_jam_sandwich_sxj_jar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/shelf/oak"
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "recipe": "tfc:barrel/clean_jar",
+      "text": "空出不用的罐子，洗净后重新灌装。",
+      "anchor": "jar"
+    }
+  ],
+  "read_by_default": true
+}

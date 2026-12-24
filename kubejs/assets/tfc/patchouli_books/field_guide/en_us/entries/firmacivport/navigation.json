@@ -1,0 +1,36 @@
+{
+  "name": "Navigation",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:sextant",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use the navigator’s timepiece for longitude, the sextant for latitude and the barometer for altitude above sea level. Hold and use each instrument."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/navigation.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/nav_clock"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/sextant"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/barometer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The arrival map uses the Real World projection. Instruments use a separate scale. Save the home port as a waypoint and check block coordinates when returning."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

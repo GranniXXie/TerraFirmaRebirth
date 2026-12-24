@@ -1,0 +1,26 @@
+{
+  "name": "从屋架到屋顶",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:roof_frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "四角放木料，四边放木棍，中间留空，一次做六个屋架。先排好坡面，再拿茅草或陶瓦右键屋架铺面。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame",
+      "anchor": "roof_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rnr:crafting/roof_frame_slab"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 30
+}

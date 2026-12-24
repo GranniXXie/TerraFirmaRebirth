@@ -1,0 +1,35 @@
+{
+  "name": "Жернова и мельница",
+  "category": "tfc:crafting",
+  "icon": "tfc:quern",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Установите жернова и верхний камень. Положите сырьё и поверните ручку пустой рукой. Заберите продукт и следите за износом камня. Проверьте мод сырья."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/quern"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/saltpeter"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfcorewashing:chunks/quern/chunks_sulfur_quern",
+      "text": "Куски серы из Ore Washing дают грязную пыль. Промойте её."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Серу TFC измельчайте на мельнице Create с приводом. Одна руда даёт четыре порции порошка.",
+      "item": "tfc:ore/sulfur"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

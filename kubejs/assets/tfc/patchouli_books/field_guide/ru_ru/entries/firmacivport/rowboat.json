@@ -1,0 +1,142 @@
+{
+  "name": "Шлюпка",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:rowboat_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В железном веке постройте трёхместную шлюпку. Оставьте место для посадки и поворота. Гребец сидит лицом к корме. Установите оба весла."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/rowboat_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/watercraft_frame_angled"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_right]",
+          "2": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_left]",
+          "0": "firmacivport:watercraft_frame_angled[facing=north,shape=straight]",
+          "4": "firmacivport:watercraft_frame_angled[facing=south,shape=straight]",
+          "5": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_left]",
+          "6": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "Наклонные рамы направьте внутрь. Проверьте углы."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=3]",
+          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=3]",
+          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=3]",
+          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "В каждую раму вставьте четыре доски одной твёрдой породы, например гикори."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "   ",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "Возьмите молот во вторую руку и установите четыре медных болта на раму."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " LR",
+            "   "
+          ],
+          [
+            " 12",
+            " 04",
+            " 56"
+          ]
+        ],
+        "mapping": {
+          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]",
+          "L": "alekiships:oarlock[facing=north]",
+          "R": "alekiships:oarlock[facing=south]"
+        }
+      },
+      "name": "Rowboat Scaffolding",
+      "enable_visualize": true,
+      "text": "В центре установите уключины из кованого железа."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alekiships:crafting/oar",
+      "text": "Закрепите вёсла в уключинах."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

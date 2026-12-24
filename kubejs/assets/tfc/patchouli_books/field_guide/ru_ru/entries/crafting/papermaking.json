@@ -1,0 +1,51 @@
+{
+  "name": "Бумага и пергамент",
+  "category": "tfc:crafting",
+  "icon": "tfc:unrefined_paper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Нарежьте папирус ножом, вымочите полоски в пресной воде и сотките на станке. Посмотрите обработку грубой бумаги в рецептах. Другой путь — пергамент."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/papyrus_strip"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/soaked_papyrus_strip"
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "recipe": "tfc:loom/unrefined_paper"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:map"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:writable_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kubejs:crafting/lectern",
+      "text": "В сборке используется общая кафедра."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Возьмите пемзу, молот и очищенную шкуру. Затем добавьте известь, муку и свежее яйцо. Бумага нужна для $(l:firmapost/post_box)отправки писем$().",
+      "anchor": "parchment"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/treated_hide_from_large"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/paper"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

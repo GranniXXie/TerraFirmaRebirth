@@ -1,0 +1,34 @@
+{
+  "name": "Cuajada y queso",
+  "category": "tfc:food",
+  "icon": "firmalife:cheddar_wheel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sella 2000 mB de leche de vaca con cuajo en un barril de TFC. Luego sella la leche cuajada con una tela de queso por cada 1000 mB. Obtendrás suero y cuajada sólida."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/curdled_milk"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheesecloth"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmalife:barrel_sealed/food/milk_curd"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheddar_wheel",
+      "text": "Combina cuajada fresca y sal. Consulta $(l:firmalife/cheese)quesos$() para la maduración."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14,
+  "extra_recipe_mappings": {
+    "minecraft:milk_bucket": 0,
+    "tfc:food/cheese": 0
+  }
+}

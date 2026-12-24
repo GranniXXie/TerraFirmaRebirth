@@ -1,0 +1,30 @@
+{
+  "name": "皮艇",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:kayak_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "单人水陆交替旅行可以选皮艇。上岸拆下就能携带。用专用双头桨，独木舟桨不能替代。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/kayak_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/kayak",
+      "recipe2": "firmacivport:crafting/kayak_paddle"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "soaking",
+      "recipe": "firmacivport:barrel/large_waterproof_hide_olive",
+      "text": "大张预制皮革用橄榄油或动物油防水，每张 100 mB。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

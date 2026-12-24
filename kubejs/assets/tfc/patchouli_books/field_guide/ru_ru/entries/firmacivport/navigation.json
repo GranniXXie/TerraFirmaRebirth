@@ -1,0 +1,36 @@
+{
+  "name": "Навигация",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:sextant",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Часы показывают долготу, секстант широту, барометр высоту над морем. Возьмите прибор в руку и используйте его."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/navigation.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/nav_clock"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/sextant"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/barometer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Карта старта использует проекцию Real World, а приборы свою шкалу. Отметьте порт на карте и при возвращении сверьте координаты блоков."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

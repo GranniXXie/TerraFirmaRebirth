@@ -1,0 +1,35 @@
+{
+  "name": "Molino de mano y mecánico",
+  "category": "tfc:crafting",
+  "icon": "tfc:quern",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Instala el molino y la piedra superior. Añade el ingrediente y gira la manivela con la mano vacía. Recoge el resultado y comprueba el desgaste de la piedra y el mod del material."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/quern"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/food/barley_flour"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/saltpeter"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfcorewashing:chunks/quern/chunks_sulfur_quern",
+      "text": "Los trozos de azufre de Ore Washing dan polvo sucio. Lávalo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "El molino motorizado de Create da cuatro polvos por mena de azufre de TFC.",
+      "item": "tfc:ore/sulfur"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

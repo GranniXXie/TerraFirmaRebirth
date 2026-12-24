@@ -1,0 +1,26 @@
+{
+  "name": "Мездрильный станок",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:fleshing_machine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Станок заменяет обработку шкур на бревне. Вымочите шкуры и подключите питание. Установите ножи на барабан, затем подайте вымоченные шкуры."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedtfctech:crafting/fleshing_machine"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "advancedtfctech:crafting/fleshing_blades",
+      "text": "Нужна наковальня уровня III или выше. Нажмите по станку с ножами в руке."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "advancedtfctech:fleshing_machine": 0,
+    "advancedtfctech:fleshing_blades": 0
+  }
+}

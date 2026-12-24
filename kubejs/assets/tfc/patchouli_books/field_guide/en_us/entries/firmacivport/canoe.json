@@ -1,0 +1,87 @@
+{
+  "name": "Dugout canoe",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:canoe_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Bring a saw, axe and fire starter. Line up three stripped pine logs end to end on one horizontal axis near water."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/canoe_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+        }
+      },
+      "name": "Just a Log",
+      "enable_visualize": false,
+      "text": "Align three stripped logs."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+        }
+      },
+      "name": "Weird Slabs",
+      "enable_visualize": false,
+      "text": "Saw off the three tops."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+        }
+      },
+      "name": "A Strange Sculpture",
+      "enable_visualize": false,
+      "text": "Shape with an axe, then ignite inside."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wait one pit-kiln cycle for hollowing. Take the rear seat with a canoe paddle and practise turning. If the saw fails, check wood species, stripping and orientation."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/canoe_paddle"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

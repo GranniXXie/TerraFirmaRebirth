@@ -1,0 +1,36 @@
+{
+  "name": "Navegación",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:sextant",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Usa el reloj náutico para la longitud, el sextante para la latitud y el barómetro para la altitud sobre el mar."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/navigation.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/nav_clock"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/sextant"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/barometer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El mapa inicial usa la proyección de Real World y los instrumentos otra escala. Guarda el puerto como marcador y comprueba las coordenadas de bloque al volver."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

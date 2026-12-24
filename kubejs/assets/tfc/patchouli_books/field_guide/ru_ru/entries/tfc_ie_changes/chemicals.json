@@ -1,0 +1,31 @@
+{
+  "name": "Минеральные порошки",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:powder/saltpeter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Селитру можно молоть вручную. Для серы проверьте, что у вас в руках, руда TFC или куски из Ore Washing. У них разные рецепты."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/saltpeter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/fertilizer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Мельница Create даёт четыре порции порошка за руду TFC. Куски Ore Washing измельчите вручную и промойте пыль. Другие применения есть в рецептах.",
+      "anchor": "sulfur",
+      "item": "tfc:powder/sulfur"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfcorewashing:chunks/quern/chunks_sulfur_quern"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

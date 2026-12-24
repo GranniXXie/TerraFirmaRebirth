@@ -1,0 +1,54 @@
+{
+  "name": "Primera botadura",
+  "category": "tfc:firmacivport",
+  "icon": "alekiships:anchor",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las barcas simples y balsas están desactivadas. Busca aguas poco profundas y sitio en la orilla. Empieza con una $(l:firmacivport/canoe)canoa$() de la edad del cobre o un $(l:firmacivport/kayak)kayak$() portátil."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/boats.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa un $(l:firmacivport/rowboat)bote$() para animales o compañeros. Con acero construye una $(l:firmacivport/sloop)balandra$(). Salvo el kayak, al romper un barco solo recuperas parte de los materiales."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/piloting.png"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ocupa el puesto de mando con la pala correcta. No lo tapes con carga. Ata una rienda a la cornamusa. Repara la canoa con madera aserrada y los cascos de armazón con tablones a juego."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/paddles.png"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "firmacivport:textures/gui/book/leads.png"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "firmacivport:textures/gui/book/customization.png"
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

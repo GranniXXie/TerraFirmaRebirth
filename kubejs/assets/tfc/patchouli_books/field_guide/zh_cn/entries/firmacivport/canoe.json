@@ -1,0 +1,87 @@
+{
+  "name": "独木舟",
+  "category": "tfc:firmacivport",
+  "icon": "firmacivport:canoe_with_paddle_icon_only",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "备锯、斧和点火工具。找三根同种松木去皮原木，沿同一水平轴首尾排成一条直线。先在水边试做。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmacivport:textures/gui/book/canoe_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "0": "tfc:wood/stripped_log/douglas_fir[axis=x]",
+          "B": "tfc:wood/stripped_log/douglas_fir[axis=x]"
+        }
+      },
+      "name": "Just a Log",
+      "enable_visualize": false,
+      "text": "先排三节去皮原木。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=5,facing=east,end=true]"
+        }
+      },
+      "name": "Weird Slabs",
+      "enable_visualize": false,
+      "text": "锯去三节顶部。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " F ",
+            " 0 ",
+            " B "
+          ]
+        ],
+        "mapping": {
+          "F": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=west,end=true]",
+          "0": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=false]",
+          "B": "firmacivport:wood/canoe_component_block/douglas_fir[canoe_carved=11,facing=east,end=true]"
+        }
+      },
+      "name": "A Strange Sculpture",
+      "enable_visualize": false,
+      "text": "用斧继续削到图示形状，再从内部点火。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "等一个坑窑的烧制时长，让船体烧空。驾驶位在船尾，拿上独木舟桨，先在岸边试转向。若锯子不动，先查木种、去皮和朝向。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmacivport:crafting/canoe_paddle"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}
