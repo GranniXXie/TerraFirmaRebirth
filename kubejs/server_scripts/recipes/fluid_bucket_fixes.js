@@ -75,7 +75,13 @@ ServerEvents.recipes(event => {
             ],
             result: { count: 1, id: 'immersiveengineering:redstone_acid_bucket' }
         }
-    }).id('kubejs:crafting/redstone_acid')
+    }).id('kubejs:crafting/redstone_acid_manual_only')
+
+    // Create 6.0.10 机械合成器直接取物品余物，绕过上面的 IE 包装和酒桶的 consume。
+    // 仅这两条用 Create 的 _manual_only 后缀；酒桶先按移植版同 ID 读入 data 覆盖，
+    // 再改最终 ID，不另注册第二份，也不全局禁用 kubejs:shaped 或 IE 序列化器。
+    const tavernBarrel = 'kaleidoscopetfctavern:crafting/kaleidoscope_tavernbarrel'
+    event.forEachRecipe({ id: tavernBarrel }, recipe => recipe.id(`${tavernBarrel}_manual_only`))
 
     // ===== 8. create 蛋糕：一桶奶(1000mB) + 糖 + 蛋 + 面团 =====
     event.remove({ id: 'create:crafting/curiosities/cake' })
