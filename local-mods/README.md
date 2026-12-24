@@ -40,10 +40,14 @@ All Rights Reserved: do not put the JAR in overrides or mirror the binary. See t
   `getItems()`/`getStackingIds()` result for every `NotRottenIngredient` wrapper and clears selected static caches on level/world teardown).
 - Isolated sandbox A/B evidence: `docs/astra/2026-12-24-static-snow/evidence/memory-jar-ab-20261224.json`
   (live ItemStack instances 5.06M -> 0.65M, GC-after heap ~388 MB lower, clean exit, zero mixin/script errors).
-- **Requires `tfcr-fixes` 1.7.17+ on both sides.** Also fixes an independent pre-existing crash: AllTheLeaks 1.1.12
+- **Requires `tfcr-fixes` 1.7.18 on both sides.** 1.7.17+ fixed an independent pre-existing crash: AllTheLeaks 1.1.12
   `UntrackedIssue001` vs JEI 19.76.1.484 `AbstractMethodError` on `LevelEvent.Unload` (dimension switch / respawn).
-  `tfcr-fixes` 1.7.17 source is on `tfcr-fixes` `main` (`9dd354f`); local verified jar SHA-256 is
-  `ce55474e705211121c9481b290214fde8311a905772df8c6a744050ac50257ca` (54,157 bytes) — upload/publish it via the normal release flow.
+  **1.7.18 also fixes F028 cellar preservation tier inversion** (`tier 1/2/3` were mapped to `SHELVED_2`/`SHELVED_3`/`SHELVED` so ≤0°C regressed;
+  now maps to `SHELVED`/`SHELVED_2`/`SHELVED_3` and `HUNG`/`HUNG_2`/`HUNG_3`, with stale-trait cleanup on transitions, item transfer and sealed vessels).
+  `tfcr-fixes` 1.7.18 source is on `tfcr-fixes` `main` (merge `6d02db8`, report `RESULT-F028-1.7.18.md`); verified jar is 60,407 bytes, SHA-256
+  `07497a40e2f18314a3995b7ccf8f8a20ae8e5c022d3fa34ed339a2c8da31647c` — upload/publish it via the normal release flow.
+- Server note: `tfcr-fixes` 1.7.18 targets the pack's fixed HardCore build `firmalifehardcore-neoforge-0.3.4-beta-tfc4.2.16-fix.jar`
+  (HardCore bytecode unchanged by the F028 fix; server and client must use the same HardCore fix jar and `tfcr-fixes` 1.7.18).
 
 ## Our own builds (GitHub Releases)
 
