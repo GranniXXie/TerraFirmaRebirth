@@ -45,21 +45,6 @@ ServerEvents.recipes(event => {
     // 只换接头和两种夹具的板材，不重建带颜色组件和模组条件的配方。
     event.replaceInput({ mod: 'simulatedhoses', type: 'minecraft:crafting_shapeless' }, '#c:plates/iron', iron)
 
-    // KubeJS Create 把 sequence 标为 other，外层 replaceInput 不会进入部署步骤。
-    // 同 ID 保留原三轮工序，仅将第二步的板材收窄到 F032。
-    const truck = 'create_horns:sequenced_assembly/truck_airhorn'
-    const part = 'create_horns:incomplete_truck_airhorn'
-    event.remove({ id: truck })
-    event.custom({
-        type: 'create:sequenced_assembly',
-        ingredient: { item: 'create:fluid_tank' },
-        transitional_item: { id: part },
-        loops: 3,
-        sequence: [
-            { type: 'create:deploying', ingredients: [{ item: part }, { item: 'create:fluid_pipe' }], results: [{ id: part }] },
-            { type: 'create:deploying', ingredients: [{ item: part }, { tag: iron.slice(1) }], results: [{ id: part }] },
-            { type: 'create:pressing', ingredients: [{ item: part }], results: [{ id: part }] }
-        ],
-        results: [{ id: 'create_horns:truck_airhorn' }]
-    }).id(truck)
+    // KubeJS Create 把 sequence 标为 other，外层 replaceInput 不会进入部署步骤；
+    // event.custom 在标签绑定前解析会因空标签失败，改为数据包同路径 JSON 覆盖（保留原 3 轮工序，第二步收窄到 F032）。
 })
