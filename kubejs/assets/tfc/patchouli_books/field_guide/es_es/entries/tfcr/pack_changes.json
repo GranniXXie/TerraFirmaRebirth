@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Voxy está desactivado por defecto. Comprueba la RAM y la GPU y actívalo desde el catalejo del capítulo 0 de misiones o en Ajustes de vídeo.$(br2)Animal Harness sustituye a los carros anteriores sin conversión automática. Hasta cuatro adultos por enganche, familiaridad ≥30 %. Doma primero a los équidos. Se permiten asas de hierro, cobre, teñidas y cambios de color.",
+      "text": "Voxy está activo a 128 chunks. Para apagarlo, usa la misión del catalejo del capítulo 0.$(br2)Animal Harness sustituye a los carros anteriores sin conversión automática. Hasta cuatro adultos por enganche, familiaridad ≥30 %. Doma primero a los équidos. Se permiten asas de hierro, cobre, teñidas y cambios de color.",
       "title": "1.1.0release"
     },
     {

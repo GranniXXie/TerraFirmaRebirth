@@ -1100,7 +1100,7 @@
 		""
 		"&e&lOtros consejos"
 		"Asigna unos 6 GB de RAM; asignar más empeora el rendimiento (las iGPU comparten la memoria del sistema)."
-		"No uses shaders. Voxy viene integrado y desactivado por defecto: si lo activaste tú mismo, desactívalo en los ajustes de vídeo antes de usar shaders."
+		"Si tu equipo tiene solo 8 GB de RAM, desactiva los shaders y Voxy. Aunque asignes 8 GB a Java, necesitas más RAM y memoria de vídeo. Si hay tirones, prueba 64 chunks o desactiva Voxy."
 	]
 	quest.1DFA57F00DCEED01.quest_subtitle: "El secreto para ganar FPS"
 	quest.1DFA57F00DCEED01.title: "Guía de optimización para PC de gama baja"
@@ -1983,13 +1983,13 @@
 	]
 	quest.3BE6B2F8C725A33B.quest_subtitle: "Una tormenta de savia y serrín"
 	quest.3BE8BA6DBF8C0672.quest_desc: [
-		"¡El equipo del pack ha preparado shaders perfectamente adaptados al mundo TerraFirma!"
+		"Shaders en TFC"
 		""
 		"Recomendamos encarecidamente:"
 		"ComplementaryReimagined_r5.8.1 + EuphoriaPatches_1.9.3"
 		"ComplementaryUnbound_r5.8.1 + EuphoriaPatches_1.9.3"
 		""
-		"No solo adaptamos por completo estos dos queridos shaderpacks a TerraFirma, sino que también los optimizamos para Create y Voxy."
+		"Recorre un camino sin shaders y vuelve con ellos. Si el agua, las plantas o el cielo se ven mal, repite sin Voxy y anota el shader y tu tarjeta gráfica."
 		""
 		"¡El pack ya incluye el mod EuphoriaPatches; descarga los shaderpacks en los enlaces de abajo!"
 		""
@@ -2135,8 +2135,8 @@
 		"La tubería de fluido inteligente filtra qué fluido puede pasar: su ranura de filtro acepta cubos llenos de fluido o filtros para controlar la admisión."
 	]
 	quest.4097F05E5EEADD26.quest_desc: [
-		"El renderizado de terreno lejano Voxy viene integrado (funciona en NeoForge mediante la capa de traducción Roxy), pero en 1.1.0release está desactivado por defecto. Si tu PC y tu RAM lo permiten (se recomiendan 8 GB o más de memoria asignada), actívalo con un clic desde la tarea de Voxy en el capítulo 0."
-		"También puedes cambiarlo manualmente en Ajustes > Vídeo > Voxy. Sin Voxy bastan unos 6 GB de RAM; en PCs con 16 GB de RAM o menos se recomienda mantenerlo desactivado."
+		"Voxy está activo a 128 chunks. Para apagarlo, usa la misión del catalejo del capítulo 0."
+		"En Ajustes de vídeo → Voxy → Rendering, sube Render Distance de 128 a 192, aplica los cambios y repite el mismo recorrido. Si va fluido, prueba 256. Cambia un ajuste cada vez."
 		""
 		"Abajo: una demo en vivo de Voxy activado en esta versión:"
 		"{image:kubejs:textures/quest/voxypic.png width:199 height:105 align:center fit:true}"
@@ -5111,11 +5111,11 @@
 	quest.6A11B10000000C01.title: "Voxy: rendimiento y terreno lejano"
 	task.6A11B11000000C01.title: "Leído (la casilla no cambia el estado de Voxy)"
 	quest.6A11B10000000C01.quest_desc: [
-		"Voxy está desactivado por defecto y solo afecta a tu cliente. Comprueba el controlador gráfico. Recomendamos asignar al pack al menos 8 GB de memoria de Java en el lanzador."
-		"El terreno lejano consume más memoria de Java y de vídeo, exige más a la CPU y la GPU y puede reducir los FPS. Si tu equipo tiene 16 GB de RAM, déjalo desactivado al principio. Tras ajustar la memoria, reinicia el juego y comprueba el rendimiento."
+		"Voxy está activo a 128 chunks. Para apagarlo, usa la misión del catalejo del capítulo 0."
+		"Si tu equipo tiene solo 8 GB de RAM, desactiva los shaders y Voxy. Aunque asignes 8 GB a Java, necesitas más RAM y memoria de vídeo. Si hay tirones, prueba 64 chunks o desactiva Voxy."
 		"{\"text\":\"[Activar Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 		"{\"text\":\"[Desactivar Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
-		"Si hay tirones, vuelve aquí para desactivar Voxy, desactiva los shaders o reduce Render distance en Ajustes de vídeo → Voxy → Rendering."
+		"En Ajustes de vídeo → Voxy → Rendering, sube Render Distance de 128 a 192, aplica los cambios y repite el mismo recorrido. Si va fluido, prueba 256. Cambia un ajuste cada vez."
 		"¿Comando desconocido o sin respuesta? Puede que el servidor aún no tenga el script. También puedes usar Esc → Opciones → Ajustes de vídeo → Voxy → General → Enable Voxy y aplicar los cambios."
 	]
 }

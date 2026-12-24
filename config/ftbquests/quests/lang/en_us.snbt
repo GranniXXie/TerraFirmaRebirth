@@ -1100,7 +1100,7 @@
 		""
 		"&e&lOther tips"
 		"Allocate about 6 GB of RAM - more is actually worse (iGPUs share system memory)."
-		"Do not use shaders. Voxy is built in and disabled by default — if you enabled Voxy yourself, turn it off in Video Settings before using shaders."
+		"If your PC has only 8 GB of RAM, turn off shaders and Voxy first. Even an 8 GB Java heap leaves extra RAM and VRAM costs. For stutter, try 64 chunks, then turn Voxy off if needed."
 	]
 	quest.1DFA57F00DCEED01.quest_subtitle: "The secret to big FPS gains"
 	quest.1DFA57F00DCEED01.title: "Low-End PC Optimization Guide"
@@ -1983,13 +1983,13 @@
 	]
 	quest.3BE6B2F8C725A33B.quest_subtitle: "A storm of sap and sawdust"
 	quest.3BE8BA6DBF8C0672.quest_desc: [
-		"The pack team has prepared shaders perfectly adapted to the TerraFirma world!"
+		"Shaders in TFC"
 		""
 		"We strongly recommend:"
 		"ComplementaryReimagined_r5.8.1 + EuphoriaPatches_1.9.3"
 		"ComplementaryUnbound_r5.8.1 + EuphoriaPatches_1.9.3"
 		""
-		"We not only fully adapted these two beloved shaderpacks to TerraFirma, but also optimized them for Create and Voxy."
+		"Walk a route without shaders, then return with shaders on. If water, foliage or sky looks wrong, retry without Voxy and note your shader and GPU."
 		""
 		"The pack already bundles the EuphoriaPatches mod — grab the shaderpacks from the links below!"
 		""
@@ -2135,8 +2135,8 @@
 		"The smart fluid pipe filters what fluid may pass: its filter slot accepts fluid-filled buckets or filters to control intake."
 	]
 	quest.4097F05E5EEADD26.quest_desc: [
-		"Voxy distant-terrain rendering is built in (running on NeoForge through the Roxy translation layer) and is disabled by default in 1.1.0release. If your PC and RAM can handle it (8 GB or more heap recommended), go to Chapter 0 (Before You Play) and click the Voxy toggle task to turn it on with one click."
-		"You can also toggle it manually in Settings > Video Settings > Voxy. With Voxy off, ~6 GB of RAM is enough; on PCs with 16 GB total RAM or less, keeping it off is recommended."
+		"Voxy starts at 128 chunks. To disable it, use the spyglass quest in Chapter 0."
+		"For a longer view, open Video Settings → Voxy → Rendering. Raise Render Distance from 128 to 192, apply, then travel the same route. Try 256 only if it stays smooth. Change one setting at a time."
 		""
 		"Below: a live demo of Voxy enabled in this version:"
 		"{image:kubejs:textures/quest/voxypic.png width:199 height:105 align:center fit:true}"
@@ -5111,11 +5111,11 @@
 	quest.6A11B10000000C01.title: "Voxy: performance and distant terrain"
 	task.6A11B11000000C01.title: "Read (this box does not toggle Voxy)"
 	quest.6A11B10000000C01.quest_desc: [
-		"Voxy is off by default and only affects your client. Check your graphics driver first. We recommend allocating at least 8 GB of Java heap to this pack in the launcher."
-		"Distant terrain needs more heap, VRAM, CPU and GPU time. FPS may drop. With 16 GB of system RAM, leave it off at first. Restart after changing the allocation and check performance."
+		"Voxy starts at 128 chunks. To disable it, use the spyglass quest in Chapter 0."
+		"If your PC has only 8 GB of RAM, turn off shaders and Voxy first. Even an 8 GB Java heap leaves extra RAM and VRAM costs. For stutter, try 64 chunks, then turn Voxy off if needed."
 		"{\"text\":\"[Enable Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 		"{\"text\":\"[Disable Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
-		"If the game stutters, come back here to disable Voxy, turn off shaders or lower Render distance under Video Settings → Voxy → Rendering."
+		"For a longer view, open Video Settings → Voxy → Rendering. Raise Render Distance from 128 to 192, apply, then travel the same route. Try 256 only if it stays smooth. Change one setting at a time."
 		"Unknown command or no response? The server may not have the script yet. You can also use Esc → Options → Video Settings → Voxy → General → Enable Voxy, then apply the change."
 	]
 }
