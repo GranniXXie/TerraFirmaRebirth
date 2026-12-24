@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "00496B8300E85E64"
+	filename: "00496b8300e85e64"
 	group: "787619235D44E5B6"
 	hide_quest_details_until_startable: true
 	id: "00496B8300E85E64"
@@ -16,6 +16,7 @@
 			dependencies: ["0F5B2728A7868BC3"]
 			hide_dependency_lines: false
 			id: "2BFB2821B55B2EDE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6167116872A6A6E2"
 				type: "xp"
@@ -33,6 +34,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "6E0D1DF72B94ADC9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "63F80917C51F1D24"
 				type: "xp"
@@ -49,6 +51,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "5E2EF32B142A1F00"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "302A7B3FE96081A3"
 				type: "xp"
@@ -65,6 +68,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "09FF39E8779DCF92"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6CBEE76D499D0EC6"
 				type: "xp"
@@ -81,6 +85,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "2B6C10EBEFAC8A8E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3AA19C9C7CE43EB7"
 				type: "xp"
@@ -97,6 +102,7 @@
 		{
 			dependencies: ["01439887E8F1802C"]
 			id: "1450C76C168E8678"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "46BB157C51CB25D5"
 				type: "xp"
@@ -113,6 +119,7 @@
 		{
 			dependencies: ["0F5B2728A7868BC3"]
 			id: "53072FE9D8040846"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "014D3C101EA9BF4B"
@@ -140,6 +147,7 @@
 		{
 			dependencies: ["53072FE9D8040846"]
 			id: "01439887E8F1802C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "76F5B0270114E0BC"
 				type: "xp"
@@ -163,6 +171,7 @@
 		{
 			dependencies: ["01439887E8F1802C"]
 			id: "2828BD31C3610C8A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "03471F3B7383CF84"
 				type: "xp"
@@ -179,6 +188,7 @@
 		{
 			dependencies: ["0F5B2728A7868BC3"]
 			id: "73B13479C0974BB1"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "666C42C836BD60E5"
 				type: "xp"
@@ -202,6 +212,7 @@
 		{
 			dependencies: ["1450C76C168E8678"]
 			id: "3CE7C06DCC97A989"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "0678F25049F4AD3D"
@@ -229,6 +240,7 @@
 		{
 			dependencies: ["2828BD31C3610C8A"]
 			id: "76DC471C7BADA161"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7F86CEBBC97626B8"
 				type: "xp"
@@ -251,6 +263,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "79A04CC6D7668085"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "070795396DE5EC92"
 				type: "xp"
@@ -277,6 +290,7 @@
 				id: "create:rotation_speed_controller"
 			}
 			id: "353810193654E546"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0CA1283B4CD010D5"
 				type: "xp"
@@ -292,6 +306,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "45A01E8B81172528"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5853C528C67C1B52"
 				type: "xp"
@@ -308,6 +323,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "36541C2252B8E3CF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0D14AEBBD135E241"
 				type: "xp"
@@ -324,6 +340,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "7BE7CAB908F1EB40"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "068F3899A58B6604"
 				type: "xp"
@@ -340,6 +357,7 @@
 		{
 			dependencies: ["2BFB2821B55B2EDE"]
 			id: "21B6C2F8ECC10BF3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1EB57432C86A4A4F"
 				type: "xp"
@@ -359,6 +377,7 @@
 				id: "create:mechanical_press"
 			}
 			id: "0F5B2728A7868BC3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "76CA8CABB4F2D7E2"
 				type: "xp"
@@ -374,6 +393,7 @@
 		{
 			dependencies: ["01439887E8F1802C"]
 			id: "76AE9CD057733C01"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7A4D0CE17C93C1EB"
 				type: "xp"
@@ -402,6 +422,7 @@
 		{
 			dependencies: ["01439887E8F1802C"]
 			id: "051EA6F7628BA048"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "794FCBE0B21BC589"
 				type: "xp"

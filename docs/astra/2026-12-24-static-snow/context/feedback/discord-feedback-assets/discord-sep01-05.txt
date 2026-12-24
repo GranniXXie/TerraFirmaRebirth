@@ -1,0 +1,190 @@
+GranniXie
+grannixie
+在线
+﻿
+这是 #suggestion-and-bug-report 频道的起点。
+ACupOfChicory [CEu],  — 2026/9/1 17:56
+Compressed ore thingies heats very slowly (2 times slowe) compared to ore
+Quadrum [TFG],  — 2026/9/1 19:36
+The recipe for Engineer's Goggles (from Create) uses "Poured Glass", which is uncraftable and does not exist. Using the Lens tfc:lens would probably make more sense ;)
+Voicechat would also be quite nice :D 
+https://modrinth.com/plugin/simple-voice-chat
+Modrinth
+Simple Voice Chat - Minecraft Plugin
+A working voice chat in Minecraft!
+
+Noromical — 2026/9/2 03:28
+Berries from bushes count as Vegetables, should be Fruits
+
+Noromical — 2026/9/2 03:51
+https://www.curseforge.com/minecraft/mc-mods/toms-storage
+Mod Suggestion: Tom's Simple Storage
+This uses entirely vanilla resources to create an inventory interlink system, so you can connect all your chests together, and access them all thru a single interface, might need some recipe adjustments for TFC
+CurseForge
+Tom's Simple Storage Mod
+Simple vanilla style storage mod
+52.6M Downloads | Mods
+
+Mordia [HYTL],  — 2026/9/2 06:12
+I added this to my instance and it works great! There's even an addon already out there that does the recipe adjustments and adds some compat between tfc and toms https://modrinth.com/mod/toms_simple_storage_in_tfc
+Modrinth
+Toms_Simple_Storage_in_TFC - Minecraft Mod
+A compat mod of Tom's Simple Storage for tfc
+
+Noromical — 2026/9/2 07:15
+Oh sweet!
+ [TFG], 
+GranniXie [WABB],  — 2026/9/2 11:00
+fixed in 4.1.23r
+ [TFG], 
+GranniXie [WABB],  — 2026/9/2 11:01
+this requires much more bandwidth for the server, and everybody uses discord rather than this mod lately, but sure you can add it for yourself and your friend if you start a server for yourself
+ [WABB], 
+Quadrum [TFG],  — 2026/9/2 14:47
+Fair point
+GranniXie [WABB],  — 2026/9/2 16:33
+will consider it in future, but right now we won't add new mods with such content, as it may causes numourous bugs that we have not time to fix
+Noromical — 2026/9/2 23:24
+Can someone tell me why the 3.1.2 version keeps re-installing itself as a separate profile on my Curseforge?
+I've deleted the profile three times now, even cleared the archive, and every time I boot up my computer, it re-installs
+Quadrum [TFG],  — 2026/9/3 01:01
+You described the problem yourself, throw Curseforge in the trash and get a launcher that actually works ;)
+Quadrum [TFG],  — 2026/9/3 01:01
+https://prismlauncher.org/
+Home - Prism Launcher
+An open source Minecraft launcher with the ability to manage multiple instances, accounts and mods. Focused on user freedom and free redistributability.
+GranniXie [WABB],  — 2026/9/3 01:19
+3.1.2 is an old version, just play 4.1 instead
+it's way too old, out of maintenance
+ [WABB], 
+Noromical — 2026/9/3 01:33
+I know it's old, I just want to know why it keeps reinstalling itself, when my world is on the 4.1 version XD
+GranniXie [WABB],  — 2026/9/3 01:34
+that's odd
+Idk to be honest
+strange behavior
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/3 04:43
+https://www.curseforge.com/minecraft/mc-mods/tfc-regrowing-forests
+CurseForge
+TFC Regrowing Forests
+Makes the forests in the world of TerraFirmaCraft slowly spread
+86.3K Downloads | Mods
+TFC Regrowing Forests avatar
+i think is a good idea since reforesting all with saplings is a pain
+bc got low chance of get tree saplings
+also ive notice sometimes vessels bugs when try to put enough stuff to make andesite alloy
+ [ᛑᛗᛛ], 
+GranniXie [WABB],  — 2026/9/3 11:01
+uh man I remove it for a decent purpose
+it spread saplings like nothing else do, crazy ass preset
+Quadrum [TFG],  — 2026/9/3 16:55
+Can you change the preset? I think having regrowing forests would be such a nice immersion mod
+oh btw, small client-side addition: https://www.curseforge.com/minecraft/mc-mods/mapfrontiers
+CurseForge
+MapFrontiers
+Addon for Journey Map that allows you to divide the map into regions and assign them names and colors.
+3.9M Downloads | Mods
+MapFrontiers avatar
+图片
+ [TFG], 
+Cheetoes [๑ï],  — 2026/9/3 18:56
+Best not for server side, tends to be a mess if unmitigated
+I would know, I make the mess
+ [๑ï], 
+illith — 2026/9/3 19:02
+can confirm, you are the worst with MF
+Cheetoes [๑ï],  — 2026/9/3 19:08
+:3 sometimes a giant penis for my base territory for the entire server to see is necessary for moral
+GranniXie [WABB],  — 2026/9/3 19:13
+nice idea man but can't make it to 4.1.24 update this time
+ [TFG], 
+GranniXie [WABB],  — 2026/9/3 19:13
+1
+gonna add it in future
+Noromical — 2026/9/3 22:08
+https://www.curseforge.com/minecraft/mc-mods/distant-horizons
+Doesn't affect gameplay, but it looks GORGEOUS to stand on top of a mountain and see everywhere you've been
+CurseForge
+Distant Horizons: A Level of Detail mod
+Massively increase render distance without harming performance.
+26.2M Downloads | Mods
+Distant Horizons: A Level of Detail mod avatar
+Quadrum [TFG],  — 2026/9/4 03:29
+I think Voxy is already present on the server (why not on the client????)
+Latest crash report
+---- Minecraft Crash Report ----
+// Hi. I'm Connector, and I'm a crashaholic
+=========================
+SINYTRA CONNECTOR IS PRESENT!
+Please verify issues are not caused by Connector before reporting them to mod authors.
+If you're unsure, file a report on Connector's issue tracker found at https://github.com/Sinytra/Connector/issues.
+
+message.txt
+10 KB
+Cheetoes [๑ï],  — 2026/9/4 04:30
+已转发
+@multiflexe
+附件文件类型：unknown
+voxy-offline-0.2.15-beta-m3t4f1v3-1.21.1.jar
+11.96 MB
+#server-chat  •  2026/8/31
+If you put this voxy file in your mods folder you’ll be able to see your explored chunks very far
+@Noromical
+Sometimes its a bit buggy and will show giant blocks in the distance but 90% of the time it’s good
+GranniXie [WABB],  — 2026/9/4 09:24
+we've supported voxy already
+ [WABB], 
+Noromical — 2026/9/4 09:30
+Yeah, I wasn't seeing Voxy because; as stated earlier, apparently it's server side, but not client side
+GranniXie [WABB],  — 2026/9/4 09:37
+you can just download these two
+图片
+in this particular mod version! @Noromical
+Noromical — 2026/9/4 09:37
+Thank you!
+GranniXie [WABB],  — 2026/9/4 09:44
+check links in ⁠tutorials
+ [TFG], 
+GranniXie [WABB],  — 2026/9/4 09:56
+it doesn't allow distribution apparently, but now we can use voxy and roxy together, I'll upload a pack includes voxy in few days
+Noromical — 2026/9/4 23:46
+For the glass-making quest, can we possibly tweak it so it registers any color of glass instead? I have an overabundance of yellow sand from iron processing, so I'd used that, which gave orange glass, but didn't progress the quest at all, as it was waiting on normal-colored glass.
+GranniXie [WABB],  — 2026/9/4 23:47
+oh fair point, but it gotta be done in next update, can't catch the train for this one
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/4 23:48
+Got limestone , marble oe chalk gravel?
+Noromical — 2026/9/4 23:48
+No problem! It's a minor thing, and there's a couple quests that similarly could be broadened in what they check for (Like one that calls for specifically a goat-fur parka)
+ [ᛑᛗᛛ], 
+Noromical — 2026/9/4 23:48
+Nope XD I'm in a Dolomite biome surrounded by claystone and basalt
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/4 23:48
+F
+Noromical — 2026/9/4 23:49
+At least Dolomite is a flux stone, small mercies
+Quadrum [TFG],  — 2026/9/5 04:27
+All the recipes for washing Gravel Deposits (Copper, Tin, Silver, Gold) with the create fan into Rocky Chunks by washing are missing
+ [TFG], 
+GranniXie [WABB],  — 2026/9/5 08:41
+should fixed in new update
+图片
+iqGooog — 2026/9/5 16:16
+I don't know if this is a bug or not, but it makes me lose any desire to play. I crossed the world border, died of suffocation, and got buried alive. And I had just traveled 10,000 blocks. 
+GranniXie [WABB],  — 2026/9/5 16:41
+you can check ftb backup files, should have backup, and what you describe I've never encounter it, nor reported by any player, can you try to visit world broder in creative mode and test it through? border is like x=39900-40000
+normally it will tp you to the opposite direction of the world
+with your boat altogether
+was it happened in the NA server? @iqGooog
+iqGooog — 2026/9/5 16:45
+I am just a player on your server, so I don't have creative mode to test this. The only thing I can do is give you the coordinates where I died inside the stone.
+@GranniXie
+GranniXie [WABB],  — 2026/9/5 17:04
+fixed already in next update
+curseforge's staff doesn't working in weekends
+dang it
+Quadrum [TFG],  — 2026/9/5 17:51
+I can't pour molten aluminium from my crucible, even at the highest temperature. Its just stuck
+ [TFG], 
+GranniXie [WABB],  — 2026/9/5 18:11
+just wait for the update
+﻿

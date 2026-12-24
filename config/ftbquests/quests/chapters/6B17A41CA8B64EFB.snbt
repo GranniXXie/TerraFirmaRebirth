@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "6B17A41CA8B64EFB"
+	filename: "6b17a41ca8b64efb"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	id: "6B17A41CA8B64EFB"
@@ -15,6 +15,7 @@
 		{
 			dependencies: ["597A3BAD284A1B8F"]
 			id: "793F53C4B462F2C6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "16AF0908DB8B7567"
 				type: "xp"
@@ -51,6 +52,7 @@
 				id: "tfc:food/barley_grain"
 			}
 			id: "02ED753941A99D46"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "52B6B59B5E5894E8"
 				type: "xp"
@@ -75,6 +77,7 @@
 				id: "firmalife:food/barley_flatbread"
 			}
 			id: "75A6E4F55999EF2B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "327F25A69D7EA88B"
 				type: "xp"
@@ -102,6 +105,7 @@
 				id: "firmalife:tile_oven_hopper"
 			}
 			id: "5897ED90F5479263"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4D3F12A702BA23C0"
 				type: "xp"
@@ -117,6 +121,7 @@
 		{
 			dependencies: ["02ED753941A99D46"]
 			id: "54DE12BD51525A1F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5D24510FD0E5B48E"
 				type: "xp"
@@ -142,6 +147,7 @@
 				id: "tfc:food/barley_bread"
 			}
 			id: "43C440FC3D7E1296"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "49B846F5E5E3EB76"
 				type: "xp"
@@ -173,6 +179,7 @@
 				id: "castirongrill:cast_iron_grill"
 			}
 			id: "5EDC9490C9358F90"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7087DD713BEF8FB2"
 				type: "xp"
@@ -205,6 +212,7 @@
 				id: "tfc:jar/red_apple"
 			}
 			id: "52B6A3277A603A50"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "562030281A6DAF21"
 				type: "xp"
@@ -222,6 +230,7 @@
 			dependencies: ["597A3BAD284A1B8F"]
 			dependency_requirement: "all_started"
 			id: "4C0F061FE6239576"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5531EA4DC939A803"
 				type: "xp"
@@ -238,6 +247,7 @@
 		{
 			dependencies: ["5EDC9490C9358F90"]
 			id: "35761A414FD15CF7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6DF731814C1D8D53"
 				type: "xp"
@@ -254,6 +264,7 @@
 		{
 			dependencies: ["35761A414FD15CF7"]
 			id: "183EEF139E3C4BCC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "60A052A9BA2C323A"
 				type: "xp"
@@ -270,6 +281,7 @@
 		{
 			dependencies: ["183EEF139E3C4BCC"]
 			id: "76D47D6D1E129FDA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6B7FC67EB9C8A22E"
 				type: "xp"
@@ -296,6 +308,7 @@
 				id: "tfc:wooden_bucket"
 			}
 			id: "3C5338C73A49C6E7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6C4738F0CDBEFA5A"
 				type: "xp"
@@ -320,6 +333,7 @@
 				id: "tfc:wooden_bucket"
 			}
 			id: "0B3408BA5F50B009"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "18E1BFEA0F420CB4"
 				type: "xp"
@@ -343,6 +357,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "597A3BAD284A1B8F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6D9876F65E910514"
 				type: "xp"
@@ -366,6 +381,7 @@
 				id: "tfc:food/barley_bread_sandwich"
 			}
 			id: "568E34E1A29A4085"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "361E0D763A675EF9"
 				type: "xp"
@@ -384,6 +400,7 @@
 				id: "firmalife:ashtray"
 			}
 			id: "5AACBBDDE7A39F4C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "24D17302CFA558CA"
 				type: "xp"
@@ -399,6 +416,7 @@
 		{
 			dependencies: ["5AACBBDDE7A39F4C"]
 			id: "081423E323406D0D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0C0AC4D9037A9B7C"
 				type: "xp"
@@ -423,6 +441,7 @@
 				id: "tfc:food/fruit_salad"
 			}
 			id: "4459F03597D66E94"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "434269775668705B"
 				type: "xp"
@@ -438,6 +457,7 @@
 		{
 			dependencies: ["20CAEFF29E12B9CC"]
 			id: "70513B8852F6B525"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3D639A894D70B335"
 				type: "xp"
@@ -462,6 +482,7 @@
 		{
 			dependencies: ["597A3BAD284A1B8F"]
 			id: "0658304215058402"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "792F08E05C8DBAEF"
 				type: "xp"
@@ -485,6 +506,7 @@
 		{
 			dependencies: ["55CD54B87E4D036C"]
 			id: "39DE2E8BC467A29A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "594EC9AEDDD5F4CF"
 				type: "xp"
@@ -504,6 +526,7 @@
 				id: "tfc:firepit"
 			}
 			id: "140CA6C75C16C942"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4838DAA1EB9FC395"
 				type: "xp"
@@ -522,6 +545,7 @@
 				id: "tfc:pot"
 			}
 			id: "5DB20464EE18F00B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "73C3955D1E412C0B"
 				type: "xp"
@@ -537,6 +561,7 @@
 		{
 			dependencies: ["0B94A6058F1333A5"]
 			id: "6DFA1AB53E305B80"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2CD6D68CEA5626D4"
 				type: "xp"
@@ -553,6 +578,7 @@
 		{
 			dependencies: ["36A613F0590DA6C6"]
 			id: "20CAEFF29E12B9CC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3C6527F2B6E0ADDA"
 				type: "xp"
@@ -585,6 +611,7 @@
 				id: "firmalife:food/chocolate_chip_cookie"
 			}
 			id: "553B6BDFE376C572"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "71028D7A2C03EE1B"
 				type: "xp"
@@ -609,6 +636,7 @@
 		{
 			dependencies: ["0658304215058402"]
 			id: "2523764808A716D2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3F38F1619D1050D2"
 				type: "xp"
@@ -633,6 +661,7 @@
 		{
 			dependencies: ["0658304215058402"]
 			id: "66407ACF80A57EDE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "363022BFD9AE2CAA"
 				type: "xp"
@@ -657,6 +686,7 @@
 				id: "firmalife:food/vanilla_ice_cream"
 			}
 			id: "7462F6172057CEDB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6AFFFFA372DFBD67"
 				type: "xp"
@@ -681,6 +711,7 @@
 		{
 			dependencies: ["597A3BAD284A1B8F"]
 			id: "706A3B314141D990"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "690B8BC23C0399DF"
 				type: "xp"
@@ -697,6 +728,7 @@
 		{
 			dependencies: ["597A3BAD284A1B8F"]
 			id: "1BEFEAB3F8B3817A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "635C756EA9E95138"
 				type: "xp"
@@ -713,6 +745,7 @@
 		{
 			dependencies: ["706A3B314141D990"]
 			id: "2A25AFA7C429656D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2788B45A7205A4C9"
 				type: "xp"
@@ -737,6 +770,7 @@
 				id: "firmalife:food/cocoa_powder"
 			}
 			id: "36A613F0590DA6C6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "058D2498EED02D20"
 				type: "xp"
@@ -760,6 +794,7 @@
 		{
 			dependencies: ["1BEFEAB3F8B3817A"]
 			id: "6F70765067E7AAF1"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "37D74364D6DA46CD"
 				type: "xp"
@@ -779,6 +814,7 @@
 				"597A3BAD284A1B8F"
 			]
 			id: "2E714780F701D299"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3487DBDB2557AF6D"
 				type: "xp"
@@ -795,6 +831,7 @@
 		{
 			dependencies: ["0658304215058402"]
 			id: "04CBBF61E5ACDAD5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "591CA354302946ED"
 				type: "xp"
@@ -818,6 +855,7 @@
 		{
 			dependencies: ["0658304215058402"]
 			id: "52DA99CB3706297B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "769705206E6028BB"
 				type: "xp"
@@ -834,6 +872,7 @@
 		{
 			dependencies: ["597A3BAD284A1B8F"]
 			id: "21B43782428F07D8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6A1AD335D82FBF7D"
 				type: "xp"
@@ -850,6 +889,7 @@
 		{
 			dependencies: ["21B43782428F07D8"]
 			id: "55CD54B87E4D036C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "37E810079F5E5F96"
 				type: "xp"
@@ -866,6 +906,7 @@
 		{
 			dependencies: ["21B43782428F07D8"]
 			id: "61AE320791B6E084"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0271DC280287E7B4"
 				type: "xp"
@@ -890,6 +931,7 @@
 				id: "firmalife:food/red_grapes"
 			}
 			id: "61145C1D390AB6BB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7A7195F80723D196"
 				type: "xp"
@@ -913,6 +955,7 @@
 		{
 			dependencies: ["08E78907ED01EFB3"]
 			id: "3384B5B44F4B831F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0100BC7FB09E6244"
 				type: "xp"
@@ -929,6 +972,7 @@
 		{
 			dependencies: ["3384B5B44F4B831F"]
 			id: "3C5CE18D51751BCE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "14CF6770C8369A3C"
 				type: "xp"
@@ -945,6 +989,7 @@
 		{
 			dependencies: ["597A3BAD284A1B8F"]
 			id: "5BB4AB2A25BFA739"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5CA42334A3283772"
 				type: "xp"
@@ -961,6 +1006,7 @@
 		{
 			dependencies: ["3C5CE18D51751BCE"]
 			id: "497C472062AAA77F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5AE8FA307D520812"
 				type: "xp"
@@ -980,6 +1026,7 @@
 		{
 			dependencies: ["497C472062AAA77F"]
 			id: "71B0E775AAEE1B13"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "30873E3320792BB9"
 				type: "xp"
@@ -1003,6 +1050,7 @@
 		{
 			dependencies: ["5BB4AB2A25BFA739"]
 			id: "6FC10036FFFE31D7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "49A56E700585DDA1"
 				type: "xp"
@@ -1019,6 +1067,7 @@
 		{
 			dependencies: ["6FC10036FFFE31D7"]
 			id: "1AF92C46694147BF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "20F67DD291348622"
 				type: "xp"
@@ -1035,6 +1084,7 @@
 		{
 			dependencies: ["1AF92C46694147BF"]
 			id: "783269DF5A7A2183"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3C2112630FBD97F9"
 				type: "xp"
@@ -1051,6 +1101,7 @@
 		{
 			dependencies: ["783269DF5A7A2183"]
 			id: "6D1264B9FF3D4E23"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "32300A7E5EC97312"
 				type: "xp"
@@ -1067,6 +1118,7 @@
 		{
 			dependencies: ["783269DF5A7A2183"]
 			id: "1654D34A7C0C9198"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5D948B82E806C5D4"
 				type: "xp"
@@ -1083,6 +1135,7 @@
 		{
 			dependencies: ["783269DF5A7A2183"]
 			id: "129AB7613941AE8B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "57EF50B78463DBF9"
 				type: "xp"
@@ -1099,6 +1152,7 @@
 		{
 			dependencies: ["597A3BAD284A1B8F"]
 			id: "363CEADA6EDB2674"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "72F329A17865D8D7"
 				type: "xp"
@@ -1115,6 +1169,7 @@
 		{
 			dependencies: ["363CEADA6EDB2674"]
 			id: "0B60FB437AD62D0B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6F427F0CEBCEDC8C"
 				type: "xp"
@@ -1131,6 +1186,7 @@
 		{
 			dependencies: ["0B60FB437AD62D0B"]
 			id: "3A6ECF3BC2695612"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3EA9B93BC817217F"
 				type: "xp"
@@ -1147,6 +1203,7 @@
 		{
 			dependencies: ["61AE320791B6E084"]
 			id: "4A2459F2548324B8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "081C52D23594F678"
 				type: "xp"
@@ -1166,6 +1223,7 @@
 				id: "minecraft:milk_bucket"
 			}
 			id: "0B94A6058F1333A5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "14F30A12A2F809E6"
 				type: "xp"
@@ -1181,6 +1239,7 @@
 		{
 			dependencies: ["081423E323406D0D"]
 			id: "7FEDA6C95FF9F710"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "04CB6431D4BC8057"
 				type: "xp"
@@ -1197,6 +1256,7 @@
 		{
 			dependencies: ["61145C1D390AB6BB"]
 			id: "08E78907ED01EFB3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5E5B27A776FF04AB"
 				type: "xp"

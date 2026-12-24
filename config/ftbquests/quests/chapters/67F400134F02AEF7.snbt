@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_min_width: 1
 	default_quest_shape: ""
-	filename: "67F400134F02AEF7"
+	filename: "67f400134f02aef7"
 	group: ""
 	hide_quest_details_until_startable: true
 	icon: {
@@ -27,6 +27,7 @@
 				id: "patchouli:guide_book"
 			}
 			id: "219E58F012A1322A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4A01C1A77585B174"
 				type: "xp"
@@ -49,6 +50,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "54149DFBE04F9DCE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2105AC567728C8CF"
 				type: "xp"
@@ -71,6 +73,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "764432C063391A2C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "338EC0F7C584875E"
 				type: "xp"
@@ -90,6 +93,7 @@
 				id: "ftbquests:book"
 			}
 			id: "17B4BC82A921F900"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1691B0942A864C60"
 				type: "xp"
@@ -112,6 +116,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "4525DB7844975EC1"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "6E6E203FF54E0E6D"
@@ -149,6 +154,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "4AF0C372CFFE8D7C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "78DF13465D773D39"
 				type: "xp"
@@ -171,6 +177,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "3334A1823AF502AF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6ECE477913A1F153"
 				type: "xp"
@@ -190,6 +197,7 @@
 				id: "create:cogwheel"
 			}
 			id: "1DFA57F00DCEED01"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1DFA57F00DCEED03"
 				type: "xp"
@@ -209,6 +217,7 @@
 				id: "minecraft:filled_map"
 			}
 			id: "7D3E4A5B6C7D8E9F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7D3E4A5B6C7D8EA1"
 				type: "xp"

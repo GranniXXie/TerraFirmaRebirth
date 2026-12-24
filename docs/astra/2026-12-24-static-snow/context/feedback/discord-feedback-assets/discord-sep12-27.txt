@@ -1,0 +1,134 @@
+GranniXie
+grannixie
+在线
+﻿
+C0lin2000 [GTS],  — 2026/9/12 23:13
+已转发
+图片
+#suggestion-and-bug-report  •  2026/9/11
+Tommy C — 2026/9/12 23:22
+just use a diff shader like complimentary
+bliss gets way darker anyways to where night is unseeable
+C0lin2000 [GTS],  — 2026/9/12 23:22
+but that specific shader looks good aside from the glitch
+Tommy C — 2026/9/12 23:23
+i dont think this is the packs problem rather than the shader itself
+ [GTS], 
+Cheetoes [๑ï],  — 2026/9/13 08:27
+there's so many shaders dude, bliss cannot be the best of em all
+Noromical — 2026/9/18 23:33
+Wrought Iron Ingots are melting into liquid Wrought Iron, rather than back into Cast Iron like it should 
+So, because I wasn't paying attention, I ended up with this
+图片
+Noromical — 2026/9/18 23:41
+Either, it would make sense to have wrought iron melt into cast, or have molten wrought iron be accepted in the Andesite Alloy recipe (especially since in the mixer, you can still use wrought iron nuggets in the recipe)
+Also, the Brass Chute doesn't allow for Create brass ingots, requiring Create brass specifically instead
+ACupOfChicory [CEu],  — 2026/9/19 00:53
+Why it would
+Wrought iron is different from cast iron
+ [CEu], 
+Noromical — 2026/9/19 00:54
+I mean, yes, it very much is. Working an iron bloom into wrought iron creates a crystalline structure that gives it the strength needed for a tool. Once you melt it, you lose that crystalline structure, thus creating cast iron, which is the same base element, just melted and allowed to cool from a liquid state
+When you melt down wrought iron, you lose the part that makes it wrought iron
+ACupOfChicory [CEu],  — 2026/9/19 00:57
+That would be not fun bruh
+You literally rejected my idea for more fuels that would have made game more realistic because it wasn't fun
+And now you suggesting feature that adds realism but takes away fun
+Double standards is good, but double standards is bad
+🥀
+Noromical — 2026/9/19 00:58
+I'm suggesting a way to allow Wrought Iron ingots to be used in the recipe for Andesite Alloy, besides, there's a long list of wrought iron items that melt into Cast Iron already, while others melt into molten Wrought Iron, with seemingly no consistency between them
+In fact, most Wrought Iron tools melt into cast iron, but armor and tool heads melt into cast iron
+What I'm asking for is either
+A: Wrought Iron Ingots melt into Cast Iron
+OR
+B: Molten Wrought Iron be an acceptable recipe substitute for Cast Iron when making Molten Andesite Alloy
+There is a fundamental difference between asking for a slightly easier way to handle having your iron already processed and still usable for Create, and adding additional steps to processing, for the sake of adding additional steps.
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/20 01:44
+the ingot molds cant be empty :S
+图片
+ [ᛑᛗᛛ], 
+ACupOfChicory [CEu],  — 2026/9/20 01:53
+ye i fucking HATE that issue
+mine always stuck on 2mb
+your are on 14
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/20 01:54
+got one stucked in 84 :S
+that really dont melt
+and fill it is a waste of time bc need to redo all setup
+MarcX [TM],  — 2026/9/20 15:26
+idk if this is a bug or what but when im washing my dirty ore in the sluice it just randomly disapears
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/20 19:48
+All stuff despawn after a certain time if not stored/ placed
+Remenar — 2026/9/20 22:34
+yup
+lost so many ores cause i be forgetting about em lol
+finally got to iron so i made some hoppers and its just drop and forget now
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/20 23:00
+Once i reached wrought iron ive made a whole process line for ore Washing
+Noromical — 2026/9/22 11:29
+Ore Vein Finder is still in Chinese btw
+Pope Rattus Ze Sixth [WUWA],  — 2026/9/22 11:52
+These sharing recipes (the first time sawing gives the shafts while every other time will result in block cutting results until saw is broken and replaced)
+图片
+图片
+ [WUWA], 
+Noromical — 2026/9/22 12:39
+If you put a filter in the filter slot on the saw, it can lock the recipe to what you're looking to have made
+Pope Rattus Ze Sixth [WUWA],  — 2026/9/22 12:40
+Thank you I been just mining and replacing it to get shafts 😭
+Noromical — 2026/9/22 12:41
+Yeah, you can either make a List Filter and set it to the shaft, or just put a shaft into the actual filter slot to lock the recipe
+ [WUWA], 
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/22 22:49
+Just put a shaft in filter place to craft it
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/23 05:30
+@grannixie when got the chance pls restart the server. The lag for all is being a pain
+Noromical — 2026/9/24 02:13
+Does anybody know how well crop growing on an airship works?
+I know it works just fine in vanilla, but TFC uses a LOT more, and I'm unsure how well a given climate's rainfall transfers for crop hydration if the soil is on a contraption
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/24 02:15
+I guess you can make a greenhouse or use IE garden clotch
+Feytey [RUNE],  — 2026/9/24 16:07
+Low priority bug, but these 2 quests don't complete when you make the corresponding tools
+图片
+图片
+图片
+图片
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/24 21:04
+Yes. Never has been fixed
+Noromical — 2026/9/25 12:57
+The Create process for working Iron Blooms can only use Iron Hammers
+I suggest setting it to allow Steel hammers as well, so the same setup can be used to process both Pig Iron and Iron Blooms 
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/25 21:10
+Need to use steel hammer to make steel
+Got no sense to turn all in steel hammer bc in early Stage you wouldnt be able to use create automátion for wrought iron ingot
+ [ᛑᛗᛛ], 
+Noromical — 2026/9/25 22:35
+I know, the suggestion is to also allow steel hammers for the processing of Iron Blooms.
+
+For example, I have a looping belt system with 2 deployers and a press
+
+It works for both iron blooms AND steel, the only difference is the number of passes and the hammer in the deployer.
+
+What I'm suggesting is that the iron blooms be workable by steel hammers in the deployers as well as iron so I don't have to keep swapping the hammers out based on what I'm making.
+Basically letting the higher tier hammers still do lower tier work
+__ShadowToken [ᛑᛗᛛ],  — 2026/9/25 22:37
+I see. Ive made the whole system bc also can change the press for another deployer and make precisión mechanism
+Noromical — 2026/9/27 13:54
+I have a complaint.
+Cheesecloth is consumed when making Mozzarella
+As someone who has made mozzarella IRL, the cheesecloth is 100% reusable.
+ACupOfChicory [CEu],  — 2026/9/27 18:04
+https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-immersive-eating/files/all?page=1&pageSize=20&showAlphaFiles=show
+CurseForge
+Kaleidoscope: Immersive Eating
+Brings brand-new eating animations and an immersive experience to Kaleidoscope Cookery, giving the otherwise simple eating process richer visual expression. It also supports custom animations for items.
+62.2K Downloads | Mods
+Kaleidoscope: Immersive Eating avatar
+Remenar — 2026/9/27 19:32
+lol
+yeah idk why they did it like that
+but ive seen it being consumed in every tfc pack with firmalife
+its just base firmalife i think
+﻿

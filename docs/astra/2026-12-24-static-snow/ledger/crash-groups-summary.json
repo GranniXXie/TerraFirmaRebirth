@@ -1,0 +1,216 @@
+{
+  "source": "context/feedback/1.1.0-crash-index.md",
+  "caveat": "Groups may duplicate one underlying incident; timestamps/methods are triage leads, not proof of root cause.",
+  "parsed_group_rows": 244,
+  "category_summary": [
+    {
+      "clue": "超时 · 待查",
+      "group_count": 81,
+      "top_methods": [
+        [
+          "`Unsafe.park`",
+          4
+        ],
+        [
+          "`SubLevelInclusiveLevelEntityGetter.get`",
+          4
+        ],
+        [
+          "`Rapier3D.step`",
+          3
+        ],
+        [
+          "`AndIngredient.test`",
+          3
+        ],
+        [
+          "`ItemStackHooks.onCompareItemStackComponents`",
+          3
+        ],
+        [
+          "`ServerTileCache.readLegacyTileFile`",
+          3
+        ],
+        [
+          "`WireLifetimeModule.finishSimulation`",
+          2
+        ],
+        [
+          "`SyncedBlockEntity.notifyUpdate`",
+          2
+        ]
+      ],
+      "example_first_report": "2026-12-20_15.23.17"
+    },
+    {
+      "clue": "竹叶清 · NbtOps 转换异常",
+      "group_count": 59,
+      "top_methods": [
+        [
+          "`WorldTrashData.save`",
+          59
+        ]
+      ],
+      "example_first_report": "2026-11-30_21.16.14"
+    },
+    {
+      "clue": "蒸笼 · 保存或同步",
+      "group_count": 18,
+      "top_methods": [
+        [
+          "`SteamerBlockEntity.saveAdditional`",
+          18
+        ]
+      ],
+      "example_first_report": "2026-08-31_09.24.42"
+    },
+    {
+      "clue": "末影珍珠 · IE 等区块",
+      "group_count": 15,
+      "top_methods": [
+        [
+          "`Raytracer.ray`",
+          15
+        ]
+      ],
+      "example_first_report": "2026-12-21_19.32.50"
+    },
+    {
+      "clue": "Sable · 结构区块访问",
+      "group_count": 13,
+      "top_methods": [
+        [
+          "`EmbeddedPlotLevelAccessor.getBlockState`",
+          12
+        ],
+        [
+          "`Rapier3D.newVoxelCollider`",
+          1
+        ]
+      ],
+      "example_first_report": "2026-12-19_02.37.16"
+    },
+    {
+      "clue": "厨房锅 · 物品编码异常",
+      "group_count": 11,
+      "top_methods": [
+        [
+          "`PotBlockEntity.saveAdditional`",
+          11
+        ]
+      ],
+      "example_first_report": "2026-10-31_18.44.47"
+    },
+    {
+      "clue": "Create · 伐木检查",
+      "group_count": 10,
+      "top_methods": [
+        [
+          "`TreeCutter.validateCut`",
+          8
+        ],
+        [
+          "`AllTags$AllBlockTags.matches`",
+          1
+        ],
+        [
+          "`TreeCutter.isLog`",
+          1
+        ]
+      ],
+      "example_first_report": "2026-11-03_06.11.15"
+    },
+    {
+      "clue": "Create · 碰撞空指针",
+      "group_count": 9,
+      "top_methods": [
+        [
+          "`ContinuousOBBCollider.collideMany`",
+          9
+        ]
+      ],
+      "example_first_report": "2026-09-01_18.48.14"
+    },
+    {
+      "clue": "Sable · 已移除结构拆分",
+      "group_count": 9,
+      "top_methods": [
+        [
+          "`SubLevelAssemblyHelper.assembleBlocks`",
+          9
+        ]
+      ],
+      "example_first_report": "2026-12-20_00.28.30"
+    },
+    {
+      "clue": "Java 堆内存不足",
+      "group_count": 5,
+      "top_methods": [
+        [
+          "`DropStatisticsStorage.saveByDate`",
+          3
+        ],
+        [
+          "`—`",
+          2
+        ]
+      ],
+      "example_first_report": "2026-11-20_11.36.09"
+    },
+    {
+      "clue": "TFC · 香蕉植株状态",
+      "group_count": 4,
+      "top_methods": [
+        [
+          "`BananaPlantBlock.tick`",
+          4
+        ]
+      ],
+      "example_first_report": "2026-11-13_19.49.36"
+    },
+    {
+      "clue": "仅有 Watchdog 栈",
+      "group_count": 3,
+      "top_methods": [
+        [
+          "`ServerWatchdog.run`",
+          3
+        ]
+      ],
+      "example_first_report": "2026-12-20_00.29.34"
+    },
+    {
+      "clue": "物理刚体已移除",
+      "group_count": 3,
+      "top_methods": [
+        [
+          "`RapierPhysicsPipeline.assertBodyValid`",
+          3
+        ]
+      ],
+      "example_first_report": "2026-09-26_23.28.08"
+    },
+    {
+      "clue": "竹叶清 · 保存期间超时",
+      "group_count": 3,
+      "top_methods": [
+        [
+          "`DropStatisticsStorage.saveByDate`",
+          3
+        ]
+      ],
+      "example_first_report": "2026-12-11_01.27.45"
+    },
+    {
+      "clue": "TFC · 融雪补算",
+      "group_count": 1,
+      "top_methods": [
+        [
+          "`WeatherHelpers.getPoiRecords`",
+          1
+        ]
+      ],
+      "example_first_report": "2026-12-20_14.50.30"
+    }
+  ]
+}

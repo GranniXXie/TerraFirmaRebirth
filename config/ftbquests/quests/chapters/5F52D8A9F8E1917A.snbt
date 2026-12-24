@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "5F52D8A9F8E1917A"
+	filename: "5f52d8a9f8e1917a"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -28,6 +28,7 @@
 				id: "tfc:ore/normal_limonite"
 			}
 			id: "6072E13DC350724C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "12BF7CBBD688CE09"
 				type: "xp"
@@ -50,6 +51,7 @@
 				id: "tfc:metal/pickaxe/wrought_iron"
 			}
 			id: "73D9CB8C59B7F6A6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "38939C5F9A2A62DD"
 				type: "xp"
@@ -71,6 +73,7 @@
 				id: "tfc:metal/propick/wrought_iron"
 			}
 			id: "72843FF131D446B7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7C737AA8A56339A4"
 				type: "xp"
@@ -92,6 +95,7 @@
 				id: "tfc:ore/normal_native_copper"
 			}
 			id: "70DFA9BB33B8B524"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "156DE8DD136A6A3F"
 				type: "checkmark"
@@ -108,6 +112,7 @@
 				id: "tfc:ore/normal_tetrahedrite"
 			}
 			id: "334C1658B421E704"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4D34B4D79C698207"
 				type: "checkmark"
@@ -124,6 +129,7 @@
 				id: "tfc:ore/normal_malachite"
 			}
 			id: "1A8A48BED6032904"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "60199870E9A976CE"
 				type: "checkmark"
@@ -140,6 +146,7 @@
 				id: "tfc:ore/normal_hematite"
 			}
 			id: "7E07F5E0C5A3983A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "77F9B20FD42024FD"
 				type: "checkmark"
@@ -156,6 +163,7 @@
 				id: "tfc:ore/normal_magnetite"
 			}
 			id: "014E3312B13E7457"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "13C88AE89493A85B"
 				type: "checkmark"
@@ -172,6 +180,7 @@
 				id: "tfc:ore/normal_limonite"
 			}
 			id: "4644474B31278A94"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "53BA76CE8BA2B618"
 				type: "checkmark"
@@ -188,6 +197,7 @@
 				id: "tfc:ore/normal_native_silver"
 			}
 			id: "63D803AB50F9247D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "693989D612460363"
 				type: "checkmark"
@@ -204,6 +214,7 @@
 				id: "tfc:ore/normal_native_gold"
 			}
 			id: "5375F4D5C6207816"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "687B9CC64AE968AB"
 				type: "checkmark"
@@ -220,6 +231,7 @@
 				id: "tfc:ore/normal_cassiterite"
 			}
 			id: "4E73C5BC16FA0E74"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0FF2DF478389DD54"
 				type: "checkmark"
@@ -236,6 +248,7 @@
 				id: "tfc:ore/normal_sphalerite"
 			}
 			id: "1E9D624342B76DEE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7CCE16DCC7876AF7"
 				type: "checkmark"
@@ -252,6 +265,7 @@
 				id: "tfc:ore/normal_bismuthinite"
 			}
 			id: "16AC8D3CB8FA3933"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7DD1F41AA29A812D"
 				type: "checkmark"
@@ -268,6 +282,7 @@
 				id: "tfc:ore/normal_garnierite"
 			}
 			id: "08F44649495B615A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C4ADF76986470E1"
 				type: "checkmark"
@@ -284,6 +299,7 @@
 				id: "tfc_ie_addon:ore/normal_bauxite"
 			}
 			id: "7B91F6170388E9D8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F44B991E67CA3E3"
 				type: "checkmark"
@@ -300,6 +316,7 @@
 				id: "tfc_ie_addon:ore/normal_uraninite"
 			}
 			id: "478AAC782ABD463B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "72C7DB585FD4E5C9"
 				type: "checkmark"
@@ -316,6 +333,7 @@
 				id: "tfc_ie_addon:ore/normal_galena"
 			}
 			id: "5E2ABBBF1C21DBB3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7D74B90D4B08E13D"
 				type: "checkmark"
@@ -332,6 +350,7 @@
 				id: "firmalife:ore/normal_chromite"
 			}
 			id: "1DFE9CB59336AF65"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C96A5178D4B4CBC"
 				type: "checkmark"
@@ -345,6 +364,7 @@
 				id: "tfc:ore/lignite"
 			}
 			id: "4EF8B05F318CA79E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2134E746B5BFF0DB"
 				type: "checkmark"
@@ -358,6 +378,7 @@
 				id: "tfc:ore/bituminous_coal"
 			}
 			id: "4D4464605DAA18DC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "54D44E454265B863"
 				type: "checkmark"
@@ -374,6 +395,7 @@
 				id: "tfc:kaolin_clay"
 			}
 			id: "75A03C25A18922C3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4BCC611A0A18E650"
 				type: "checkmark"
@@ -387,6 +409,7 @@
 				id: "tfc:ore/graphite"
 			}
 			id: "0A5B42FDCB46B18B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "42060EDDCF4FDB79"
 				type: "checkmark"
@@ -400,6 +423,7 @@
 				id: "tfc:ore/cinnabar"
 			}
 			id: "58FC62BF4D2DF3B1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "36E2C80D8CC19429"
 				type: "checkmark"
@@ -413,6 +437,7 @@
 				id: "tfc:ore/cryolite"
 			}
 			id: "6B327EF0395DA47B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1D8C3A53A8CC9D95"
 				type: "checkmark"
@@ -426,6 +451,7 @@
 				id: "tfc:ore/saltpeter"
 			}
 			id: "1A4ACE662911DA36"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7EFD543240539B2E"
 				type: "checkmark"
@@ -439,6 +465,7 @@
 				id: "tfc:ore/sulfur"
 			}
 			id: "32CCA4DFDD85BD46"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "23569FADD223F795"
 				type: "checkmark"
@@ -452,6 +479,7 @@
 				id: "tfc:ore/sylvite"
 			}
 			id: "5F30596BED8AEA3E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1BDAAF2F79B4A9E7"
 				type: "checkmark"
@@ -465,6 +493,7 @@
 				id: "tfc:ore/halite"
 			}
 			id: "1499D994BE32EB6D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2C44C7E767BD9DAC"
 				type: "checkmark"
@@ -478,6 +507,7 @@
 				id: "tfc:ore/borax"
 			}
 			id: "0079DF1195F93142"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "17B7136747434F9F"
 				type: "checkmark"
@@ -491,6 +521,7 @@
 				id: "tfc:ore/lapis_lazuli"
 			}
 			id: "4C79708B45817652"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "370DCC7845DAF3CE"
 				type: "checkmark"
@@ -504,6 +535,7 @@
 				id: "tfc:ore/diamond"
 			}
 			id: "3148DC2DBA3849AE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "598F1C670B451EEB"
 				type: "checkmark"
@@ -517,6 +549,7 @@
 				id: "tfc:ore/emerald"
 			}
 			id: "4826595E2F983E4D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2451ED66D66FF0B9"
 				type: "checkmark"
@@ -530,6 +563,7 @@
 				id: "tfc:ore/opal"
 			}
 			id: "0BC70390C3F82272"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "43C3349F7C31923A"
 				type: "checkmark"
@@ -543,6 +577,7 @@
 				id: "tfc:ore/amethyst"
 			}
 			id: "5635F6BCFB5B4838"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6ECD8E0AB6A78FAA"
 				type: "checkmark"
@@ -556,6 +591,7 @@
 				id: "rocketnautics:titanium_ingot"
 			}
 			id: "7C09A11E0000ED01"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C09A11E0000ED02"
 				type: "checkmark"
@@ -566,6 +602,7 @@
 		{
 			dependencies: ["73D9CB8C59B7F6A6"]
 			id: "5262E6B3F0A4C72F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "724FDD68FF33D660"
 				type: "xp"
@@ -588,6 +625,7 @@
 		{
 			dependencies: ["73D9CB8C59B7F6A6"]
 			id: "3BD5B18C86A48A8F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3A88A2FD22F4EC8F"
 				type: "xp"

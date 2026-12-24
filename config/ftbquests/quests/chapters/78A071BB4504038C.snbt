@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "78A071BB4504038C"
+	filename: "78a071bb4504038c"
 	group: "7230BCDFA3557B8C"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -26,6 +26,7 @@
 				id: "tfc:metal/ingot/bronze"
 			}
 			id: "0F66B28732EAA8C5"
+			quest_enhance_disable_scroll_paging: false
 			require_sequential_tasks: true
 			rewards: [{
 				id: "5959340163ECC70A"
@@ -50,6 +51,7 @@
 		{
 			dependencies: ["17DCD1E10495ABA7"]
 			id: "1061F636FD641E92"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "572EA930B8F82A74"
@@ -85,6 +87,7 @@
 				id: "tfc:metal/anvil/bronze"
 			}
 			id: "450A080198B48675"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "25585F78A3D7CDC1"
 				type: "xp"
@@ -105,6 +108,7 @@
 				id: "tfc:firebox"
 			}
 			id: "436FA5779CCC1FE4"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "16CE0519D8447E5B"
 				type: "xp"
@@ -136,6 +140,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "5F07780C19DAB647"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "5DBDE8C5B60D15BC"
@@ -166,6 +171,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "07A894FCB5BD3AFC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "479602CD9C6F94E6"
@@ -196,6 +202,7 @@
 		{
 			dependencies: ["07A894FCB5BD3AFC"]
 			id: "273C77FEE01501F3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4375EE6C1D7F6B30"
 				type: "xp"
@@ -213,6 +220,7 @@
 		{
 			dependencies: ["273C77FEE01501F3"]
 			id: "19007A8B1BC8381F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3F7EE283F3F7CEFC"
 				type: "xp"
@@ -230,6 +238,7 @@
 		{
 			dependencies: ["19007A8B1BC8381F"]
 			id: "51D48CEFF7CABA0D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "45AE1E4F9603CD4F"
@@ -272,6 +281,7 @@
 				id: "tfc:metal/ingot/cast_iron"
 			}
 			id: "17DCD1E10495ABA7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7559A38E959EFF8A"
 				type: "xp"
@@ -294,6 +304,7 @@
 				id: "tfc:metal/double_ingot/bronze"
 			}
 			id: "13D0A02DCEA6CD13"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "41B8C2E75C21AB7C"
 				type: "xp"
@@ -324,6 +335,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "47B95BC50C5BF469"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "426DE7EC10364FD6"
@@ -346,6 +358,7 @@
 		{
 			dependencies: ["47B95BC50C5BF469"]
 			id: "276F1852697AE589"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "75A213203A99544B"
 				type: "xp"

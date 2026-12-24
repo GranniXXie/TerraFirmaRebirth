@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "7F68F8A72B162FA0"
+	filename: "7f68f8a72b162fa0"
 	group: "787619235D44E5B6"
 	icon: {
 		components: {
@@ -24,6 +24,7 @@
 				id: "rocketnautics:rocket_thruster"
 			}
 			id: "00572026F4A12262"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "612F57E0A5A54ADF"
 				type: "xp"
@@ -42,6 +43,7 @@
 				"3BE8BA6DBF8C0672"
 			]
 			id: "34FFDE76B445328D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5575AAE5615BC450"
 				type: "xp"
@@ -58,6 +60,7 @@
 		{
 			dependencies: ["34FFDE76B445328D"]
 			id: "27042E3F6BBBCAD8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1DD7624EDDC37808"
 				type: "xp"
@@ -81,6 +84,7 @@
 		{
 			dependencies: ["27042E3F6BBBCAD8"]
 			id: "269CABDFE57142E2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5729416937B8C020"
 				type: "xp"
@@ -104,6 +108,7 @@
 		{
 			dependencies: ["269CABDFE57142E2"]
 			id: "5EC0DE11FE000002"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5EC0DE11FE000012"
 				type: "xp"
@@ -130,6 +135,7 @@
 				id: "immersiveengineering:high_power_biodiesel_bucket"
 			}
 			id: "791B4E8780BEA31C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4B33B9ACFE676A92"
 				type: "xp"
@@ -146,6 +152,7 @@
 		{
 			dependencies: ["791B4E8780BEA31C"]
 			id: "58B6D43ABBD7C9FD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1E3A75A6C2B807A8"
 				type: "xp"
@@ -169,6 +176,7 @@
 		{
 			dependencies: ["58B6D43ABBD7C9FD"]
 			id: "29A4B21CB648052D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0C85E51E700A24F4"
 				type: "xp"
@@ -192,6 +200,7 @@
 		{
 			dependencies: ["29A4B21CB648052D"]
 			id: "7D4CB2C7344BFAAC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6E3B4D5E232157C9"
 				type: "xp"
@@ -214,6 +223,7 @@
 		}
 		{
 			id: "2199434138EE8F2D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "00D125A620D9AD79"
 				type: "xp"
@@ -237,6 +247,7 @@
 		{
 			dependencies: ["269CABDFE57142E2"]
 			id: "7F3BD13A6D3468CF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "54EED6430467E1AF"
 				type: "xp"
@@ -256,6 +267,7 @@
 				id: "rocketnautics:sputnik"
 			}
 			id: "5D95BC05FB558E94"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2CE543A8ECBA310F"
 				type: "xp"
@@ -271,6 +283,7 @@
 		{
 			dependencies: ["58B6D43ABBD7C9FD"]
 			id: "4BADFA04EF810F23"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "05B396D0D4AA8328"
 				type: "xp"
@@ -294,6 +307,7 @@
 		{
 			dependencies: ["2199434138EE8F2D"]
 			id: "19908A9AD562B70D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "72E396EDB2961B84"
 				type: "xp"
@@ -320,6 +334,7 @@
 				id: "rocketnautics:lunar_regolith"
 			}
 			id: "6C30EA272020B7E0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "218D2E60B917B4F7"
@@ -350,6 +365,7 @@
 				id: "computercraft:computer_advanced"
 			}
 			id: "7B2E000000000051"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000251"
 				type: "xp"

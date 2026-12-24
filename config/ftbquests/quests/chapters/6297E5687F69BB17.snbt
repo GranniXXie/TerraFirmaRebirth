@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "6297E5687F69BB17"
+	filename: "6297e5687f69bb17"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	id: "6297E5687F69BB17"
@@ -15,6 +15,7 @@
 		{
 			dependencies: ["7959D79EC0E70740"]
 			id: "711B685C4DC7E982"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2BB21CA2C2D99DD3"
 				type: "xp"
@@ -31,6 +32,7 @@
 		{
 			dependencies: ["344C0DE52BB39203"]
 			id: "67D2C6C98E9AF653"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3ED3D8617241BA3E"
 				type: "xp"
@@ -50,6 +52,7 @@
 				"7959D79EC0E70740"
 			]
 			id: "536B325277444A5F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "05297A648B46B26B"
 				type: "xp"
@@ -66,6 +69,7 @@
 		{
 			dependencies: ["7959D79EC0E70740"]
 			id: "4302389524B381E8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "59A6106859A20489"
 				type: "xp"
@@ -83,6 +87,7 @@
 		{
 			dependencies: ["1702D2412B7F5094"]
 			id: "1A55D63A9A97B3C0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7EB06378B82D2D6E"
 				type: "xp"
@@ -99,6 +104,7 @@
 		{
 			dependencies: ["1A55D63A9A97B3C0"]
 			id: "57848BD26ABF0A51"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "641A88DFE3CF305F"
 				type: "xp"
@@ -115,6 +121,7 @@
 		{
 			dependencies: ["57848BD26ABF0A51"]
 			id: "0EBEBC430F74E991"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "7A061D1792DC5F2E"
@@ -142,6 +149,7 @@
 		{
 			dependencies: ["0EBEBC430F74E991"]
 			id: "7AD5BC6414AFE439"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4E6DF93E87F60E3B"
 				type: "xp"
@@ -158,6 +166,7 @@
 		{
 			dependencies: ["7959D79EC0E70740"]
 			id: "68FAF5722D9330E6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "117318A37FB63FA4"
 				type: "xp"
@@ -174,6 +183,7 @@
 		{
 			dependencies: ["0EBEBC430F74E991"]
 			id: "4B56E71B921DDA48"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3729F7E3EA8E5E34"
 				type: "xp"
@@ -193,6 +203,7 @@
 				"182E9BA1C950EDD7"
 			]
 			id: "4B92A8A1B66D3449"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0355FF0DD21283D2"
 				type: "xp"
@@ -213,6 +224,7 @@
 				id: "tfc:ceramic/pot"
 			}
 			id: "398B6DAC78DC2CFE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6A903C9E2A6C7DEC"
 				type: "xp"
@@ -228,6 +240,7 @@
 		{
 			dependencies: ["49192023FED0246F"]
 			id: "2C90232F314ABFDC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "446B5AC49AE6CA6E"
 				type: "xp"
@@ -244,6 +257,7 @@
 		{
 			dependencies: ["398B6DAC78DC2CFE"]
 			id: "623782A2AD073C26"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "40585A24A793F3F4"
 				type: "xp"
@@ -260,6 +274,7 @@
 		{
 			dependencies: ["623782A2AD073C26"]
 			id: "49192023FED0246F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "458078515CD496B2"
 				type: "xp"
@@ -279,6 +294,7 @@
 				id: "tfc:wooden_bucket"
 			}
 			id: "483C8248CC9656DB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6D83600A845BA9BE"
 				type: "xp"
@@ -310,6 +326,7 @@
 		{
 			dependencies: ["483C8248CC9656DB"]
 			id: "35F4AC7FB65C9134"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6CA460D9378E3BA2"
 				type: "xp"
@@ -326,6 +343,7 @@
 		{
 			dependencies: ["182E9BA1C950EDD7"]
 			id: "5F0253B6892FD526"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "274F1A6D0B2B6CE3"
 				type: "xp"
@@ -342,6 +360,7 @@
 		{
 			dependencies: ["5F0253B6892FD526"]
 			id: "5422D3DA32695947"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2169865A2EA56E80"
 				type: "xp"
@@ -358,6 +377,7 @@
 		{
 			dependencies: ["5422D3DA32695947"]
 			id: "4B563160ACEE9B03"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7E1431CD2CBE404F"
 				type: "xp"
@@ -381,6 +401,7 @@
 		{
 			dependencies: ["6050BE2843485525"]
 			id: "27E7D972AE5F15B2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7FF5514DDD8C1C1E"
 				type: "xp"
@@ -397,6 +418,7 @@
 		{
 			dependencies: ["4B563160ACEE9B03"]
 			id: "6050BE2843485525"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "524E2C3C6CE904E5"
 				type: "xp"
@@ -418,6 +440,7 @@
 				"4073B1CE55962375"
 			]
 			id: "237003BA6B1A4983"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7734B9D23CD12350"
 				type: "xp"
@@ -435,6 +458,7 @@
 			dependencies: ["4B56E71B921DDA48"]
 			hide_dependency_lines: false
 			id: "102E427D31CED155"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1E2E25B2C5396E32"
 				type: "xp"
@@ -451,6 +475,7 @@
 		{
 			dependencies: ["6C2A997579F144FB"]
 			id: "40DF0E9B77C38D92"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "02311AFCEB90D37B"
 				type: "xp"
@@ -467,6 +492,7 @@
 		{
 			dependencies: ["098B2C65DDD98688"]
 			id: "7959D79EC0E70740"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "156FC77F198AC6C1"
 				type: "xp"
@@ -491,6 +517,7 @@
 			dependencies: ["76A888D663A57A86"]
 			hide_details_until_startable: false
 			id: "098B2C65DDD98688"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5A76B6980C56BE81"
 				type: "xp"
@@ -511,6 +538,7 @@
 				id: "tfc:quern"
 			}
 			id: "182E9BA1C950EDD7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "61D87233F9FFDD87"
 				type: "xp"
@@ -526,6 +554,7 @@
 		{
 			dependencies: ["1A55D63A9A97B3C0"]
 			id: "0AFC300FD356CFA5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B6439273CB96A62"
 				type: "xp"
@@ -542,6 +571,7 @@
 		{
 			dependencies: ["1A55D63A9A97B3C0"]
 			id: "6C2A997579F144FB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "2F31E5797113D1E4"
@@ -569,6 +599,7 @@
 		{
 			dependencies: ["35F4AC7FB65C9134"]
 			id: "5F3C3C090807C218"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0442581411A8DBCD"
 				type: "xp"
@@ -585,6 +616,7 @@
 		{
 			dependencies: ["7959D79EC0E70740"]
 			id: "6DD8702EF10DC5C2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3B9E99FF34436B38"
 				type: "xp"
@@ -601,6 +633,7 @@
 		{
 			dependencies: ["398B6DAC78DC2CFE"]
 			id: "0E9DCEC6190B6CC9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3E2AA6C1C399AA92"
 				type: "xp"
@@ -617,6 +650,7 @@
 		{
 			dependencies: ["182E9BA1C950EDD7"]
 			id: "0490196856A3B732"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "241DCDFAD6A4846D"
 				type: "xp"
@@ -633,6 +667,7 @@
 		{
 			dependencies: ["4B92A8A1B66D3449"]
 			id: "6D0D57C8EED694B0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4D9B3CD8A5717A4E"
 				type: "xp"
@@ -649,6 +684,7 @@
 		{
 			dependencies: ["7959D79EC0E70740"]
 			id: "1D8D0D09087A335F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "604EAC163DDF4546"
 				type: "xp"
@@ -665,6 +701,7 @@
 		{
 			dependencies: ["711B685C4DC7E982"]
 			id: "344C0DE52BB39203"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "728830DC1FBDE271"
 				type: "xp"
@@ -681,6 +718,7 @@
 		{
 			dependencies: ["536B325277444A5F"]
 			id: "1702D2412B7F5094"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5BECC4179BA49C61"
 				type: "xp"
@@ -699,6 +737,7 @@
 				id: "minecraft:glass_pane"
 			}
 			id: "0CF4459CAC90B58C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "29132A005FEFE128"
 				type: "xp"
@@ -720,6 +759,7 @@
 				id: "tfc:ceramic_blowpipe_with_glass"
 			}
 			id: "543F2A726CFEC300"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "07E45B91C48C7657"
 				type: "xp"
@@ -735,6 +775,7 @@
 		{
 			dependencies: ["0CF4459CAC90B58C"]
 			id: "4073B1CE55962375"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0937B4E18893D907"
 				type: "xp"
@@ -764,6 +805,7 @@
 				id: "tfc:gem_saw"
 			}
 			id: "55AC70FCD93F2F64"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2F8247F9A386727B"
 				type: "xp"
@@ -793,6 +835,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "34968B0E98E0361B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "748DBA13FD186DE3"
 				type: "xp"
@@ -808,6 +851,7 @@
 		{
 			dependencies: ["0EBEBC430F74E991"]
 			id: "36E9E8D7BFAA90D5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "601E71F3DCB0C2ED"
 				type: "xp"
@@ -824,6 +868,7 @@
 		{
 			dependencies: ["5F0253B6892FD526"]
 			id: "715669E7D546E425"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "14A81894B8A7C752"
 				type: "xp"
@@ -843,6 +888,7 @@
 				id: "tfc:wood/barrel/white_cedar"
 			}
 			id: "598D35828347926B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "67BDA7DEF6CB2546"
 				type: "xp"
@@ -858,6 +904,7 @@
 		{
 			dependencies: ["536B325277444A5F"]
 			id: "434F32943A1F60DD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0A92D89F53BB60F2"
 				type: "xp"

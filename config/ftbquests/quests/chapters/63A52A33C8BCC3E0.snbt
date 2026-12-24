@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "63A52A33C8BCC3E0"
+	filename: "63a52a33c8bcc3e0"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	id: "63A52A33C8BCC3E0"
@@ -17,6 +17,7 @@
 			hide_dependent_lines: true
 			hide_details_until_startable: false
 			id: "665E4D6991D4423F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5648B7D3DA0C66FE"
 				type: "checkmark"
@@ -30,6 +31,7 @@
 				id: "tfc:wood/chest/blackwood"
 			}
 			id: "2544550FCC093678"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5A0EC547336BF3C5"
 				type: "checkmark"
@@ -40,6 +42,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "78F298F669A621AE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "01F0BFC6E0F2968B"
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:tool_racks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -51,6 +54,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "2A8A8C83490EFD87"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "527CA7978E95DEA7"
 				item: { count: 1, id: "immersiveengineering:crate" }
@@ -62,6 +66,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "683C3DDCD3FC40C5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "160BCEF11971CD82"
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
@@ -73,6 +78,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "55B61AF8ADD0794C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2EB0B9F81F70C7DC"
 				item: { count: 1, id: "minecraft:chest" }
@@ -84,6 +90,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "2703BCA3E265C338"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4C84B19B236A0C05"
 				item: { components: { "ftbfiltersystem:filter": "item_tag(functionalstorage:drawer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -95,6 +102,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "7A4DA3A53A991C89"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "072A5AD771324A85"
@@ -126,6 +134,7 @@
 				id: "create:chute"
 			}
 			id: "00DDF32FC3452477"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "22F3F903C7DD57B6"
 				type: "checkmark"
@@ -136,6 +145,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "756262F78A02A4B8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "16D09CAE2F5D0A12"
 				item: { count: 1, id: "farmersdelight:wooden_basket" }
@@ -147,6 +157,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "66E91517B379FE16"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1BEBD56F14F99507"
 				item: { count: 1, id: "minecraft:hopper" }
@@ -158,6 +169,7 @@
 		{
 			dependencies: ["665E4D6991D4423F"]
 			id: "105AB4CF8D7237F4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0658BD65A88EA7AB"
 				item: { count: 1, id: "immersiveengineering:conveyor_basic" }

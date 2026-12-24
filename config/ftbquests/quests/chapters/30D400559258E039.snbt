@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "30D400559258E039"
+	filename: "30d400559258e039"
 	group: "787619235D44E5B6"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -21,6 +21,7 @@
 		{
 			dependencies: ["27AD50F2899C636A"]
 			id: "1005BE3C28B3739A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5D07960BCCA3BD59"
 				type: "xp"
@@ -38,6 +39,7 @@
 		{
 			dependencies: ["3C85EA3C2F146C7D"]
 			id: "73BBB17D0DB1E4FC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "16253AA123280FD0"
 				type: "xp"
@@ -54,6 +56,7 @@
 		{
 			dependencies: ["1005BE3C28B3739A"]
 			id: "6ACB2CD1D0982CA2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "70240CB00FCABDBF"
 				type: "xp"
@@ -70,6 +73,7 @@
 		{
 			dependencies: ["1005BE3C28B3739A"]
 			id: "5B08E6A714006B4D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "401C4D197C0ACAA4"
 				type: "xp"
@@ -86,6 +90,7 @@
 		{
 			dependencies: ["1005BE3C28B3739A"]
 			id: "1FD35953ED9DE026"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "155E2BB56BF25ED0"
 				type: "xp"
@@ -102,6 +107,7 @@
 		{
 			dependencies: ["1005BE3C28B3739A"]
 			id: "5AA66C0488CCD153"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "40C6B1BE0D2A45B5"
 				type: "xp"
@@ -118,6 +124,7 @@
 		{
 			dependencies: ["5AA66C0488CCD153"]
 			id: "44B6DA3984A355EC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5328AC6210B65C5B"
 				type: "xp"
@@ -135,6 +142,7 @@
 		{
 			dependencies: ["3C85EA3C2F146C7D"]
 			id: "7B0CE0C43D0C5FA7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "13AC14DE8AFC2833"
 				type: "xp"
@@ -151,6 +159,7 @@
 			dependencies: ["3C85EA3C2F146C7D"]
 			hide_dependency_lines: false
 			id: "408992F05F89C9EC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "055717FA49E50C86"
 				type: "xp"
@@ -170,6 +179,7 @@
 				id: "createoreexcavation:drilling_machine"
 			}
 			id: "2EFC30C54F4F811C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "625823F6EE05EAB6"
 				type: "xp"
@@ -193,6 +203,7 @@
 		{
 			dependencies: ["1FD35953ED9DE026"]
 			id: "2643DF4CC466346D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "41913BAC7E3B3810"
 				type: "xp"
@@ -210,6 +221,7 @@
 		{
 			dependencies: ["3C85EA3C2F146C7D"]
 			id: "3606AB504297B1DA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "51D53D9CDA8CBE0B"
 				type: "xp"
@@ -226,6 +238,7 @@
 		{
 			dependencies: ["6ACB2CD1D0982CA2"]
 			id: "57E5109A0CB2FC03"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "03D23FCE7F389E89"
 				type: "xp"
@@ -249,6 +262,7 @@
 		{
 			dependencies: ["27AD50F2899C636A"]
 			id: "684FD1CC8061A1BA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "35476A822C69096A"
 				type: "xp"
@@ -271,6 +285,7 @@
 				id: "tfc:metal/ingot/copper"
 			}
 			id: "27AD50F2899C636A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5EAE21AF11ACC644"
 				type: "xp"
@@ -286,6 +301,7 @@
 		{
 			dependencies: ["27AD50F2899C636A"]
 			id: "3C85EA3C2F146C7D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "06BE66755E2605D7"
 				type: "xp"
@@ -302,6 +318,7 @@
 		{
 			dependencies: ["1005BE3C28B3739A"]
 			id: "20B02062076B307A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "735F7E360677357A"
 				type: "xp"
@@ -318,6 +335,7 @@
 		{
 			dependencies: ["27AD50F2899C636A"]
 			id: "33AA8BC85792D78B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "137579E7A9686C92"
 				type: "xp"

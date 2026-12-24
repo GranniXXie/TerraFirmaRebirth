@@ -21,10 +21,11 @@
    git clone --branch astra/static-snow-20261224 https://github.com/GranniXXie/TerraFirmaRebirth.git
    ```
 2. 使用 Astra 当前可用的最强推理／编程模型，推理强度设为最高。
-3. 给 agent 的初始指令可以非常短：
-   > 读取根目录 AGENTS.md 和 docs/astra/2026-12-24-static-snow/TASK.md，完整执行该任务。直接修改、验证、commit 并 push 到原任务分支，不要修改 main，不要调用其他 AI API。
-4. agent 必须能运行仓库内命令和 `git push origin astra/static-snow-20261224`。
-5. 完成后由另一个 agent（Kimi）复核远端 diff、静态验证和 RESULT.md，再决定是否合并到 main 或同步回本地实例。未经用户确认不要合并 main。
+3. 给 agent 的第一轮初始指令：
+   > 读取根目录 AGENTS.md 和 docs/astra/2026-12-24-static-snow/TASK.md，按玩家反馈优先顺序执行其中默认的 BATCH-FB-01。直接修改、更新台账、静态验证、commit 并 push 到原任务分支，不要修改 main，不要调用其他 AI API。
+4. 后续轮次使用同一分支和持久台账，每次明确指定一个批次，例如 FB-02、FB-03 或 ST-01。不要重新从零覆盖反馈台账。模型选 Astra 当前可用的最强推理／编程模型，推理强度最高。
+5. agent 必须能运行仓库内命令和 `git push origin astra/static-snow-20261224`。
+6. 每轮完成后由另一个 agent（Kimi）复核远端 diff、静态验证和 RESULT 文件；需要本地运行时验证的修改，备份后应用到测试实例，再把结果回填。未经用户确认不要合并 main。
 
 ## 本次同步范围
 

@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "0655694423AEC222"
+	filename: "0655694423aec222"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -18,6 +18,7 @@
 		{
 			dependencies: ["322DA724CB100A09"]
 			id: "5E38466ECBAE7D75"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7EDFCBD791A5CFFF"
 				type: "xp"
@@ -38,6 +39,7 @@
 				id: "tfccanes:refined_walking_cane"
 			}
 			id: "4569D647280858BE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5CF24ACF286F6537"
 				type: "xp"
@@ -59,6 +61,7 @@
 				id: "tfc:metal/boots/wrought_iron"
 			}
 			id: "322DA724CB100A09"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "71014A1B9035660F"
 				type: "xp"
@@ -74,6 +77,7 @@
 		{
 			dependencies: ["322DA724CB100A09"]
 			id: "48F4F67F7CE0B7A9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "26558F3EE32E2EFD"
 				type: "xp"
@@ -92,6 +96,7 @@
 				id: "minecraft:rail"
 			}
 			id: "0F17A8D9D2F281E7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "261060E6D18679E5"
 				type: "xp"
@@ -110,6 +115,7 @@
 				id: "create:cart_assembler"
 			}
 			id: "15D5737B671A7F2A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3B3B15C42920B226"
 				type: "xp"
@@ -131,6 +137,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "3C5CA88FF94EE6F0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "537853EF25E9DAD5"
 				type: "xp"

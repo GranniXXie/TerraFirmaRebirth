@@ -1,0 +1,70 @@
+diff --git a/kubejs/data/kubejs/tags/item/tfcr/industrial_plates/copper.json b/kubejs/data/kubejs/tags/item/tfcr/industrial_plates/copper.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..6049e36a0ae305768197ae8b8fb8746ebd889229
+--- /dev/null
++++ b/kubejs/data/kubejs/tags/item/tfcr/industrial_plates/copper.json
+@@ -0,0 +1,7 @@
++{
++  "replace": false,
++  "values": [
++    "create:copper_sheet",
++    "immersiveengineering:plate_copper"
++  ]
++}
+diff --git a/kubejs/data/kubejs/tags/item/tfcr/industrial_plates/iron.json b/kubejs/data/kubejs/tags/item/tfcr/industrial_plates/iron.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..1219972227b3c6cbc6d5b67e86a2ef52ef9e9620
+--- /dev/null
++++ b/kubejs/data/kubejs/tags/item/tfcr/industrial_plates/iron.json
+@@ -0,0 +1,7 @@
++{
++  "replace": false,
++  "values": [
++    "create:iron_sheet",
++    "immersiveengineering:plate_iron"
++  ]
++}
+diff --git a/kubejs/server_scripts/recipes/create/create.js b/kubejs/server_scripts/recipes/create/create.js
+index dcf67ec38af8840daeaed53efefc4cd71a1cfeef..04c8519e9542de444deb8e842c5113a9f2244969 100644
+--- a/kubejs/server_scripts/recipes/create/create.js
++++ b/kubejs/server_scripts/recipes/create/create.js
+@@ -518,7 +518,7 @@
+     ], {
+         a:"create:brass_casing",
+         b:"afc:rubber_bar",
+-        c:"create:iron_sheet"
++        c:"#kubejs:tfcr/industrial_plates/iron"
+     }).id('create:crafting/kinetics/elevator_pulley')
+ 
+     event.shaped("create:hose_pulley", [
+@@ -528,7 +528,7 @@
+     ], {
+         a:"create:copper_casing",
+         b:"afc:rubber_bar",
+-        c:"create:copper_sheet"
++        c:"#kubejs:tfcr/industrial_plates/copper"
+     }).id('create:crafting/kinetics/hose_pulley')
+ 
+     pressing("create:belt_connector", "afc:rubber_bar")
+diff --git a/kubejs/server_scripts/recipes/kubejs.js b/kubejs/server_scripts/recipes/kubejs.js
+index 48122b927c6648c52098b6e184d259ac72879dba..66bf019118f2788f5ab8a288e756104616550a27 100644
+--- a/kubejs/server_scripts/recipes/kubejs.js
++++ b/kubejs/server_scripts/recipes/kubejs.js
+@@ -27,7 +27,7 @@
+         'QLQ'
+     ],
+     {
+-        L: 'create:iron_sheet',
++        L: '#kubejs:tfcr/industrial_plates/iron',
+         Q: "#c:chests/wooden",
+     }).id('kubejs:chest')
+     
+@@ -37,7 +37,7 @@
+         'QLQ'
+     ],
+     {
+-        L: 'create:iron_sheet',
++        L: '#kubejs:tfcr/industrial_plates/iron',
+         Q: "#c:chests/wooden",
+     }).id('kubejs:barrel')
+ 

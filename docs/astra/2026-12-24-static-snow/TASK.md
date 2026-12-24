@@ -1,156 +1,85 @@
-# Astra 任务：修复静态配方／标签／刷屏问题，并将 Ecliptic 调成“只留雪景”
+# Astra 总任务：优先解决 Codex 整理的玩家反馈与稳定性问题
 
-你是 TFCR2 整合包的高级 NeoForge、TFC、KubeJS 修复工程师。请直接修改本 Git 仓库、运行静态验证、提交并推送结果，不要只给建议。
+你是 TFCR2 整合包的高级 NeoForge、TFC、KubeJS 与任务书修复工程师。请直接修改 Git 仓库、运行静态验证、commit 并 push，不要只给方案。
 
-## 0. Git 工作规则
+## 最高优先级原则
 
-- 只在分支 `astra/static-snow-20261224` 工作。开始和结束前执行 `git status`、`git fetch origin`，确认不覆盖远端新提交。
-- 不得修改、合并或推送 `main`，不得 force-push。
-- 提交使用清晰的中文或英文 commit message，推送到 `origin/astra/static-snow-20261224`。
-- 不要调用其他 AI API。不要读取或打印任何凭据、token、API Key 或认证配置文件。
-- 不提交 JAR、存档、完整日志或机器个人配置。
+用户最新明确拍板：**之前 Codex 从玩家反馈中整理的问题，是重中之重。**
 
-## 1. 工作环境和证据位置
+优先级从高到低：
 
-本任务只在本仓库内工作，不假设能访问用户电脑的 `E:\TFCR2 1.1`。当前分支已经同步：
+1. 玩家反馈 F001–F130、Discord D01–D29，以及它们关联的官服崩溃／超时稳定性问题；
+2. Codex 已经拍板但尚未落地的修改（铁把手、气压／工业板试验、Carry On、任务和清理决定）；
+3. 上一批新增发现的 15 个配方失败、失效标签、Region$Point 刷屏和 estfc 预取问题；
+4. Ecliptic Seasons “只留雪景”配置（用户已拍板方向，任务在 `STATIC-AND-SNOW-TASK.md` 中保留）。
 
-- `kubejs/`：本地 `tfcr211` 实例当前 KubeJS 开发层快照；
-- `config/`：本任务所需的 Ecliptic、estfc、Carry On、Cold Sweat、Voxy、Roxy 相关配置；
-- `docs/astra/2026-12-24-static-snow/context/`：Kimi 接手记录和 Codex 相关清单；
-- `evidence/`：从 `latest.log` 提取的完整报错和计数；
-- `reference/original-recipes/`：15 个失败配方在对应 JAR 中的原始 JSON，15 个均已找到；
-- `reference/schema-examples/`：从当前版本 JAR 提取的正常 schema 参考；
-- `reference/mod-tag-sources/`：部分模组 JAR 内嵌标签的原始 JSON；
-- `reference/reference-manifest.json`：以上参考的来源 JAR 与 ZIP 内部路径清单。
+如果用户／启动者指定了某个批次，只执行该批次，不要跳去范围外的大改。若没有指定批次，默认执行 [`BATCH-FB-01.md`](BATCH-FB-01.md)，不是执行旧的静态／雪景任务。
 
-先阅读根目录 `AGENTS.md`、本文件和 `context/HANDOFF-KIMI-20261223.md`，再核对证据文件。仓库 `main` 和 `manifest.json` 仍代表 1.0.0 开发状态，不要把它们当成本次模组的准确版本清单。
+## 工作规则
 
-当前版本基准：Minecraft 1.21.1、NeoForge 21.1.268、TFC 4.2.16、Create 6.0.10、KubeJS TFC 2.1.0、Wooden Cog 的本地 TFCR 修正版 1.2.18。当前模组 JAR 共 262 个顶层文件。
+- 只在分支 `astra/static-snow-20261224` 工作；不得修改、合并或推送 `main`，不得 force-push。
+- 开始前 `git fetch origin` 并确认工作树基于远端分支最新提交。结束后 push 到 `origin/astra/static-snow-20261224`，不得只在本地 commit。
+- 不读取、打印或提交凭据、token、API Key、认证文件。不调用其它 AI API。
+- 不提交模组 JAR、存档、完整日志、原始官服压缩包、私服数据或内部敏感复现步骤。
+- 不直接修改／提交 JAR；优先使用当前 KubeJS 脚本、`kubejs/data` 覆盖、`config/` 配置和任务／手册资源。
+- 保留整合包有意的配方删除和进度设计。修复配方前必须搜索 `ServerEvents.recipes` 的删除规则，避免新配方随后又被删掉。
+- 需要改模组版本、添加或移除 JAR、改本地 PCL 启动参数或官服文件时，不要假装已经在本仓库完成；写出准确的本地变更说明或补丁，由本地执行者备份后实施。
 
-## 2. Ecliptic Seasons：只留雪景
+## 反馈资料与台账
 
-用户已经拍板：**只保留远景及世界中的积雪、雪线等视觉效果，不要第二套季节生存玩法。** TFC 本体的日历、作物、温室以及 Cold Sweat 的体温机制保持权威。
+全部可公开材料位于 `context/feedback/`：
 
-逐项研究并关闭 Ecliptic 与之重叠的玩法，包括季节性作物和农业限制、骨粉限制、中暑等体温机制、动态昼夜长度、太阳天气，以及你查源码后确认会影响这些系统的其他配置。当前重点文件：
+- `1.1.0-feedback.md`：中文反馈表、B 站、QQ，共 **130 个主题 F001–F130**，含 P0／P1 等优先级、Codex 证据状态和复查方法；
+- `1.1.0-discord-astra.md`：**D01–D29**，29 个主题及历史处置线索；`discord-feedback-assets/` 是对应小型附件；
+- `1.1.0-crash-index.md`：335 份官服报告合并为 **244 组**的公开索引；
+- `1.1.0-triage.md`：IE 末影珍珠路径检查、官服竹叶清／L2Serial 保存异常、雪天融雪 POI、蒸笼、料理锅编码、Sable 结构拆分等初步归因；
+- `1.1.0-update-checklist.md`：Codex 的总更新清单；
+- `1.1.0-integration.md`：Carry On、气压和工业板材的详细试验设计与回滚说明；
+- `patches/` 与 `patch-workspaces/`：上述三组试验的补丁和文本覆盖内容；
+- `TFCR2-1.1.0-ModAudit.xlsx`：模组审计表，可用 Python openpyxl 读取；
+- `current-mod-jar-filenames.txt`：本地当前 262 个顶层 JAR 的文件名清单。
 
-- `config/eclipticseasons-common.toml`
-- `config/eclipticseasons-client.toml`
-- `config/estfc-common.toml`
-- `config/eclipticseasons_voxycompact-common.toml`
-- `config/voxy-config.json`
-- `config/roxy-compat.json`
+持续台账：
 
-当前已知默认或现状包括：
+- `ledger/feedback-ledger.json`：预置 **159 个唯一主题（130 F＋29 D）**，记录当前审查状态、代码状态、运行状态、关联条目、commit SHA 和下一步；
+- `ledger/crash-groups-summary.json`：244 组崩溃／超时索引的分类汇总。
 
-```toml
-# eclipticseasons-common.toml（注意嵌套配置节，不要只看扁平键名）
-EnableSeasonalCrop = true
-RestrictBoneMeal = true
-HeatStroke = true
-DynamicDaylightDuration = true
-UseSolarWeather = true
-SeasonalSimulationLevel = "AGRICULTURE"
+原始 62MB 图片版 HTML、原始崩溃 ZIP、原始日志和标注“仅供维护组”的内部备忘没有上传公开仓库。F121／F122 的公开测试说明在 `context/feedback/F121-F122-public-test-notes.md`。处理 F121 时不得把疑似利用步骤或玩家线索写入公开 GitHub。
 
-# estfc-common.toml
-tfcPhysicalSnow = false
-dhTempPrefetchRadius = 8192
-dhTempRequestsPerTick = 512
-dhTempServerThreads = 24
-dhTempServerSubmitPerTick = 1024
-debugLogs = false
-```
+## 状态纪律：避免把“整理过”写成“修好了”
 
-必须查当前精确版本的配置注释、公开源码或上游文档，确认：
+必须分别维护三种状态：
 
-1. 每个字段实际作用域和合法取值，特别是 `SeasonalSimulationLevel`；
-2. 关闭季节玩法后，远景雪和视觉积雪是否仍工作；
-3. `tfcPhysicalSnow=false` 与 Ecliptic 视觉雪、TFC 实体雪层的关系，不要盲目翻转；
-4. 关闭项是否会影响 Ecliptic 的融雪／积雪视觉更新；
-5. 是否还有未列出的玩法重叠项。
+1. **代码／配置状态**：是否已经有可审查的修改；
+2. **重启日志／加载状态**：配方、标签、脚本是否不再报错；
+3. **实机／隔离服状态**：是否按条目复现步骤验证通过。
 
-直接按“只留雪景”修改配置，不要再询问用户选择。保留 Ecliptic 三件套，不要退回 Roxy。只有证实无法分离时才停止该项修改并给出证据。
+- “上游有修复”且当前 JAR 版本号符合，只能写 `upstream_version_may_fix` 或 `already_changed_current_snapshot`，并保留 runtime 待测；
+- 模组移除、上游版本升级可能解决旧问题，但旧存档方块、任务或附属兼容性仍需测试；
+- 需要性能采样、多人联机、旧档、重登、碰撞或渲染观察的问题，不能靠静态读文件关闭；
+- 设计建议不是 bug。未经明确拍板不要大改平衡，给“采纳／延期／维持现状并补文档”的建议与理由；
+- 信息不足就写 `evidence_insufficient` 和所需最小证据，不要编造根因。
 
-## 3. 修复 15 个最终加载失败的配方
+## 跨多轮执行和台账更新
 
-唯一列表见 `evidence/recipe-errors.txt`。共 30 行 `Error parsing recipe`，去重为 15 个 ID：
+完整执行顺序见 [`BATCHES.md`](BATCHES.md)。反馈体量很大，采用“多轮小批次、每轮真实修改、持久台账”的方式，而不是一次调用粗略扫完全部问题。
 
-- 12 个 `woodencog`：3 个 welding、1 个 milling、8 个泥砖楼梯／台阶 cutting；
-- `tfc_cloche_compat:cloche/afc_tree_mpingo_blackwood`；
-- `kaleidoscopetfctavern:crafting/shapless/kaleidoscope_tavern_sandwich_board_rose`；
-- `firmalife:crafting/unjarring_food/raw_honey`。
+每轮 Astra 必须：
 
-规则：
+1. 读取现有 `feedback-ledger.json`，保留所有 159 项，不丢 ID、不重复 ID；若发现前一轮状态与实际文件不符，修正状态并说明；
+2. 对本轮实际审查的条目更新 `current_audit_status`、`related_ids`、`code_status`、`runtime_status`、`evidence_links` 和 `resolution_or_next_step`；没审查的条目保持原状态；
+3. 把相互重复的 F／D 条目标成关联，但不要因“像重复”就漏掉其中独有的复现条件；
+4. 每个逻辑批次用清楚 commit message 提交。涉及当前台账 `commit_shas` 时，确保最终远端 HEAD 能找到相关改动；
+5. 写本轮 `RESULT-*.md`，区分“仓库已改”“本地快照已改”“重启已验证”“实机已验证”；
+6. 运行 JSON／TOML／JS 基本语法、ID 和 `git diff --check` 等可行静态验证；
+7. push 并核对 `origin/astra/static-snow-20261224`。
 
-1. 同时检查 JAR 原 JSON、`kubejs/data/` 中已有的同 ID 覆盖、日志完整错误，以及 `schema-examples`。
-2. 不要机械地做 `item → id` 替换。cutting 的输入还暴露 `tfc:mud_bricks/...` 未知物品 ID 和 ingredient／fluid 解析问题；必须找当前真实方块／物品 ID 和 Create 6.0.10 cutting 格式。
-3. cloche 配方报错涉及 `afc:wood/wood/mpingo_blackwood` 及输出 schema，不能只看表面字段。查明当前 ArborFirmaCraft 真实物品 ID 和当前 cloche recipe schema。
-4. `rose_sandwich_board` 报错为未知物品 ID，查明 kaleidoscope tavern 当前真实物品名，不能简单删除整条配方来消日志。
-5. 开蜂蜜罐配方是实际玩法，必须保留。
-6. 优先使用同 ID 的 `kubejs/data/<namespace>/recipe/<path>.json` 覆盖。若现有覆盖已损坏，直接修它。不要提交或拆改 JAR。
-7. 保留整合包故意的配方删除规则；修复前搜索 `ServerEvents.recipes` 中相关 `event.remove`，避免修出一个随后又被脚本删掉的配方。
-8. 若选择 KubeJS 脚本重建，需保证配方 ID 和原玩法意图明确，并检查与 data 覆盖不会重复冲突。
+## 当前已同步状态
 
-## 4. 修复失效标签，不能只为了消日志删除保护
+- 当前 `kubejs/` 与本地实例在统一换行后内容一致；
+- 当前 `config/ftbquests` 已同步本地内容（36 个内容不同文件已更新）；
+- Carry On、Ecliptic、estfc 等相关配置已同步；
+- `main` 和 `manifest.json` 仍是 1.0 基线，不能用它们判断当前模组版本；
+- 本地实例和官服不会因为 GitHub 分支提交而自动改变。后续必须由本地执行者备份、同步并实机测试，再把测试结果回填台账。
 
-完整日志和 `from ...` 来源标签在 `evidence/tag-errors.txt`。包括：
-
-- `create:non_movable`：KubeJS `non_movable.json` 中 `tfc:sluice`、`#tfc:barrels`、`immersiveengineering:alloy_kiln`；该标签整体失败会影响机械结构搬运保护；
-- `create:safe_nbt`：`tracks:suspension_track`、`tracks:track_drive_wheel`，日志来源标为 `mod/tracks`，而本地模组文件名是 `tracks_plus-1.0.6b2.jar`；不要把来源简单当成 KubeJS；
-- `kubejs:heavy_vehicles`：`minecraft:pale_oak_boat`、`minecraft:pale_oak_chest_boat`，1.21.1 不存在，可考虑单条 `optional:true`；
-- `carryon:block_blacklist` 和 `kaleidoscope_cookery:cookery_mod_items`：来自 `kaleidoscope_cookery` JAR 的 `kalc/quark/...` 引用；
-- `woodencog:unburnable` 与 `tfc:unfired_pottery`：缺 `woodencog:fireclay_crucible`、`woodencog:unfired_fireclay_crucible`，需要查真实坩埚名／ID；
-- `tfcsbu:forge_tools`：未安装的 `touhou_little_maid:smart_slab_has_maid`。
-
-规则：
-
-- 先查正确替代 ID、标签类型和来源。不要为了消日志直接删掉 sluice／桶／合金窑应有的保护，或删掉整个标签。
-- 对自己维护的 KubeJS JSON 可直接编辑；未来版本物品可用单条 `optional:true`。
-- 对模组 JAR 内嵌标签，优先用当前 KubeJS 支持的 `ServerEvents.tags('<type>', event => ...)` 删除无效 entry，保留其它有效 entry。参考 `kubejs/server_scripts/tags/` 现有写法。
-- 正确区分 block 与 item 标签，例如 `non_movable`、`safe_nbt`、`unburnable` 的 registry 类型必须先核实。
-- Carry On 的 TOML `blacklist.forbiddenTiles` 313 条目前有效，不要覆盖或误删；标签黑名单也应恢复。
-- 目标：重启后不再出现这些标签的 `Couldn't load tag`，同时功能仍有效。
-
-## 5. 处理 `Region$Point` 刷屏和 estfc 预取
-
-日志源是 TFC Eratosthenes 4.0.1 的 `PointMixin`，logger 为 `net.dries007.tfc.world.region.Region$Point`，INFO 打印 `canceled land/island/mountain at point`。`estfc` 的 `debugLogs=false` 不能关闭它。当前 `latest.log` 中该类记录约 36.8 万行。
-
-处理要求：
-
-- 不移除 Eratosthenes；它可能参与世界生成。
-- 当前版本 JSON 的 `logging.client.argument` 是 `-Dlog4j.configurationFile=${path}`，使用 Mojang 共享 log 配置。不要随便放一个仓库根目录 `log4j2.xml` 就声称会生效。
-- 查清楚 PCL／Minecraft 启动时如何让自定义 log4j2 XML 生效。若仓库文件本身不能自动生效，应提供一个带完整默认配置和精确 RegexFilter 的版本化配置文件，并写清用户／实例的部署步骤；不要建议修改会被所有实例共享的 Mojang 原文件。
-- 过滤器只针对 `net.dries007.tfc.world.region.Region$Point` 的 `canceled ... at point` 消息，不全局屏蔽 INFO/WARN/ERROR。
-- 审查 `estfc` 预取配置，选择保守的初始测试值降低线程与提交压力，同时说明远景气候预热会变慢。可参考但不要盲抄：`radius=2048`、`threads=4`、`submit=256/tick`、`requests=128/tick`。说明它们只是待实测起点，不是最佳值，也不是 TPS 提升证明。
-
-## 6. 验证、提交和交付
-
-在本仓库环境中完成：
-
-- `git diff --check`；
-- 所有新增／修改 JSON 用 Python 或 Node 严格解析；
-- 检查同 ID 覆盖路径、namespace、文件路径一致；
-- 搜索确认 15 个目标配方没有遗漏、拼写错误或重复冲突的自定义注册；
-- 搜索标签脚本，确认 tag 类型和 `event.remove` 语法与仓库当前 KubeJS 写法一致；
-- TOML 用 Python 3.11+ `tomllib` 解析；
-- 确认没有 JAR、日志、密钥、凭据或无关个人配置进入提交。
-
-本仓库不能代替游戏运行时。不要声称已进游戏验证。若具备运行环境可额外测试，否则在报告中明确写“静态验证通过，重启日志／实机待验证”。
-
-创建报告 `docs/astra/2026-12-24-static-snow/RESULT.md`，包括：
-
-1. 修改文件与关键配置值；
-2. 15 个配方各自根因和处理方式；
-3. 每个标签的处理方式与功能依据；
-4. 雪景保留／季节玩法关闭的依据；
-5. log4j 配置如何真正生效，以及用户需要做的部署动作；
-6. 已执行的静态验证命令和结果；
-7. 用户下一次在本机测试的步骤：备份实例文件、同步哪些仓库文件、重启后检查哪些日志关键字、JEI／JEI 替代界面及实机测试项目；
-8. 未完成的运行时验证。
-
-最后 commit 并执行：
-
-```bash
-git push origin astra/static-snow-20261224
-```
-
-确认远端分支包含你的提交，再结束任务。
+现在按启动指令执行指定批次；未指定时执行 `BATCH-FB-01.md`。

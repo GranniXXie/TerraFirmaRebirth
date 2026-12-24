@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "36A3BF356D26BFC5"
+	filename: "36a3bf356d26bfc5"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	hide_quest_until_deps_visible: true
@@ -16,6 +16,7 @@
 		{
 			dependencies: ["4525DB7844975EC1"]
 			id: "5A304CBBF873084F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "772B785289C95BFF"
@@ -39,6 +40,7 @@
 		{
 			dependencies: ["4525DB7844975EC1"]
 			id: "5A60D485AF132B1A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5A378742EAE10C0A"
 				item: { count: 1, id: "create:crafting_blueprint" }
@@ -50,6 +52,7 @@
 		{
 			dependencies: ["4525DB7844975EC1"]
 			id: "0ABF6F581A681D48"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3C332018BBF8C3A6"
 				item: { count: 1, id: "create:tree_fertilizer" }
@@ -61,6 +64,7 @@
 		{
 			dependencies: ["4525DB7844975EC1"]
 			id: "71DE0C4DC2E26005"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "5E1DDC9131736B67"
@@ -82,6 +86,7 @@
 				id: "xercamusic:music_sheet"
 			}
 			id: "7B2E000000000026"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000111"
 				type: "xp"
@@ -107,6 +112,7 @@
 				id: "xercamusic:guitar"
 			}
 			id: "7B2E000000000027"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000112"
 				type: "xp"
@@ -126,6 +132,7 @@
 				id: "xercamusic:music_box"
 			}
 			id: "7B2E000000000028"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000113"
 				type: "xp"
@@ -151,6 +158,7 @@
 				id: "computercraft:computer_normal"
 			}
 			id: "7B2E000000000040"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000240"
 				type: "xp"
@@ -170,6 +178,7 @@
 				id: "computercraft:disk_drive"
 			}
 			id: "7B2E000000000041"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000241"
 				type: "xp"
@@ -196,6 +205,7 @@
 				id: "computercraft:monitor_normal"
 			}
 			id: "7B2E000000000042"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000242"
 				type: "xp"
@@ -221,6 +231,7 @@
 				id: "computercraft:printer"
 			}
 			id: "7B2E000000000043"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000243"
 				type: "xp"
@@ -240,6 +251,7 @@
 				id: "computercraft:pocket_computer_normal"
 			}
 			id: "7B2E000000000044"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000244"
 				type: "xp"
@@ -259,6 +271,7 @@
 				id: "computercraft:turtle_normal"
 			}
 			id: "7B2E000000000045"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000245"
 				type: "xp"
@@ -285,6 +298,7 @@
 				id: "computercraft:cable"
 			}
 			id: "7B2E000000000046"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000246"
 				type: "xp"
@@ -311,6 +325,7 @@
 				id: "computercraft:wireless_modem_normal"
 			}
 			id: "7B2E000000000047"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000247"
 				type: "xp"
@@ -330,6 +345,7 @@
 				id: "cccbridge:source_block"
 			}
 			id: "7B2E000000000048"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000248"
 				type: "xp"
@@ -357,6 +373,7 @@
 			}
 			id: "7B2E000000000049"
 			optional: true
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000249"
 				type: "xp"
@@ -390,6 +407,7 @@
 			}
 			id: "7B2E00000000004A"
 			optional: true
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E00000000024A"
 				type: "xp"
@@ -409,6 +427,7 @@
 				id: "minecraft:enchanting_table"
 			}
 			id: "7B2E000000000050"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000260"
 				type: "xp"

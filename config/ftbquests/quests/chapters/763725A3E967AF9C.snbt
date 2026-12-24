@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "763725A3E967AF9C"
+	filename: "763725a3e967af9c"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	id: "763725A3E967AF9C"
@@ -15,6 +15,7 @@
 		{
 			dependencies: ["4A494F83E795394C"]
 			id: "0436DD294285DBC9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "563C3BADCE1D9250"
 				type: "xp"
@@ -45,6 +46,7 @@
 				id: "farmersdelight:milk_bottle"
 			}
 			id: "425D15D6FDA4B24F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2F727C7044E3FA4A"
 				type: "xp"
@@ -60,6 +62,7 @@
 		{
 			dependencies: ["7089417845BA2E11"]
 			id: "743AA1D336A9629C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "57030B82B4C74DF9"
 				type: "xp"
@@ -76,6 +79,7 @@
 		{
 			dependencies: ["2BD6562746D0B990"]
 			id: "1F55F5EE7E3CA276"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "418730289EDD5DD8"
 				type: "xp"
@@ -101,6 +105,7 @@
 				id: "tfc:spawn_egg/pig"
 			}
 			id: "7089417845BA2E11"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "30C86F24A8449B50"
 				type: "xp"
@@ -124,6 +129,7 @@
 				id: "tfc:food/barley"
 			}
 			id: "14B2CA889CED1685"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "63F751352754E148"
 				type: "xp"
@@ -149,6 +155,7 @@
 				id: "firmalife:bucket/yak_milk"
 			}
 			id: "3C11714A5B52041C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "77BF57A370FCDC09"
 				type: "xp"
@@ -172,6 +179,7 @@
 				id: "tfc:spawn_egg/musk_ox"
 			}
 			id: "4A494F83E795394C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0990CC9E7A41FC3E"
 				type: "xp"
@@ -195,6 +203,7 @@
 				id: "tfc:spawn_egg/goat"
 			}
 			id: "7D9E434665E86F03"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1AD95B9AC1658FBA"
 				type: "xp"
@@ -219,6 +228,7 @@
 				id: "minecraft:egg"
 			}
 			id: "2BD6562746D0B990"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "38C1EC94169E2A59"
 				type: "xp"
@@ -242,6 +252,7 @@
 				id: "tfc:spawn_egg/horse"
 			}
 			id: "1B4770643123E26F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1476EAC1AF894AA6"
 				type: "xp"
@@ -265,6 +276,7 @@
 				id: "tfc:spawn_egg/dog"
 			}
 			id: "0BD0439BCE9C2B81"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "08407131C54F3C1C"
 				type: "xp"
@@ -288,6 +300,7 @@
 				id: "tfc:spawn_egg/ocelot"
 			}
 			id: "5CA2336EA00F02B0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "375744835C1C733C"
 				type: "xp"

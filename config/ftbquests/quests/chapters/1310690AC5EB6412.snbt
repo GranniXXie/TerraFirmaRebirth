@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "1310690AC5EB6412"
+	filename: "1310690ac5eb6412"
 	group: "7230BCDFA3557B8C"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -22,6 +22,7 @@
 			dependencies: ["224F7F841626C5E1"]
 			hide_dependency_lines: false
 			id: "0D35BFD32CAB74BD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "1702552A9BE7FBD1"
@@ -55,6 +56,7 @@
 			}
 			id: "224F7F841626C5E1"
 			progression_mode: "linear"
+			quest_enhance_disable_scroll_paging: false
 			require_sequential_tasks: false
 			rewards: [{
 				id: "05F8798CFD999EE5"
@@ -77,6 +79,7 @@
 				id: "tfc:metal/sheet/wrought_iron"
 			}
 			id: "6B782E8668D1B1DC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "445362E5B2DC27AA"
 				type: "xp"
@@ -109,6 +112,7 @@
 				id: "tfc:kaolin_clay"
 			}
 			id: "1CFD2728D3CFCDA4"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7FDF8C1B93A5B934"
 				type: "xp"
@@ -128,6 +132,7 @@
 				"484748376883382B"
 			]
 			id: "008E955FDCA4F0CB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "53DDAEABBDB999FF"
 				type: "xp"
@@ -145,6 +150,7 @@
 		{
 			dependencies: ["6B782E8668D1B1DC"]
 			id: "2323C0FFE654EBC9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "17BDE485CF2244B8"
 				type: "xp"
@@ -162,6 +168,7 @@
 		{
 			dependencies: ["008E955FDCA4F0CB"]
 			id: "0AD32C7C666A7387"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6E16C5CD6D1AA750"
 				type: "xp"
@@ -183,6 +190,7 @@
 				"7BF9BE06D63A303D"
 			]
 			id: "3384CC87F75CE3D8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5AF4C47130454348"
 				type: "xp"
@@ -200,6 +208,7 @@
 		{
 			dependencies: ["008E955FDCA4F0CB"]
 			id: "7BF9BE06D63A303D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "26DC4D066A42CEAB"
 				type: "xp"
@@ -223,6 +232,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "5B6105124524CE66"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5298B0F453C8F509"
 				type: "xp"
@@ -239,6 +249,7 @@
 		{
 			dependencies: ["32DDD057F12B1AC5"]
 			id: "46DF54D6E0F92F32"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "0E6E37E2A8FEB08B"
@@ -290,6 +301,7 @@
 				id: "tfc:metal/ingot/wrought_iron"
 			}
 			id: "34CF2CC505369BDE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "49D98D01E291827B"
 				type: "xp"
@@ -313,6 +325,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "5ED9F15870E8BD9F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2008AAC8BBBC6A13"
 				type: "xp"
@@ -334,6 +347,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "6A6AEEC2EE72BF27"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0AD108A3B844736D"
 				type: "xp"
@@ -355,6 +369,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "2968899F318BFF88"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0BB4D9F7D5C5724A"
 				type: "xp"
@@ -376,6 +391,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "14B141E51322E51E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6E51930198264604"
 				type: "xp"
@@ -391,6 +407,7 @@
 		{
 			dependencies: ["1B4D5C533AA2E5AF"]
 			id: "795D9C428C6E5193"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "13CB4C0D517A90A9"
 				type: "xp"
@@ -408,6 +425,7 @@
 		{
 			dependencies: ["1CFD2728D3CFCDA4"]
 			id: "7E2FC20911AAC17A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "14799ED612FC528C"
@@ -432,6 +450,7 @@
 		{
 			dependencies: ["795D9C428C6E5193"]
 			id: "484748376883382B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "47E39B82EB4AA714"
@@ -462,6 +481,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "1059656A3A30BD26"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "44DD6C5D1D7ACF27"
 				type: "xp"
@@ -483,6 +503,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "1B4D5C533AA2E5AF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4FE720F1150FCB45"
 				type: "xp"
@@ -499,6 +520,7 @@
 		{
 			dependencies: ["5B6105124524CE66"]
 			id: "32DDD057F12B1AC5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "16093FFB7C7DF203"
 				type: "xp"
@@ -521,6 +543,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "7499A6AE4621A389"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "48B2BC25F799B06D"
 				type: "xp"

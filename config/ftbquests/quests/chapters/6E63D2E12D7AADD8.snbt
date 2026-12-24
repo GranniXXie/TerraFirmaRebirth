@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "6E63D2E12D7AADD8"
+	filename: "6e63d2e12d7aadd8"
 	group: "787619235D44E5B6"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -28,6 +28,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "648DA94A24E63FD6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "12C1A082B023E00F"
 				type: "xp"
@@ -44,6 +45,7 @@
 		{
 			dependencies: ["4AC4D0ABB02B7448"]
 			id: "2C8CA898AC4C8DFE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1696179358579C67"
 				type: "xp"
@@ -63,6 +65,7 @@
 				id: "create:wrench"
 			}
 			id: "1E988359FD5A5E6A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "1EED39D8352CC81C"
@@ -96,6 +99,7 @@
 		{
 			dependencies: ["648DA94A24E63FD6"]
 			id: "4AC4D0ABB02B7448"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "21F2095BF3869150"
 				type: "xp"
@@ -115,6 +119,7 @@
 				id: "create:goggles"
 			}
 			id: "5979F68E21EE3E30"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4801F55ED74F2A81"
 				type: "xp"
@@ -133,6 +138,7 @@
 				id: "create:super_glue"
 			}
 			id: "3AC8BBC5D8A18D03"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2C3CFD291CBBE2F4"
 				type: "xp"
@@ -154,6 +160,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "4C395797A48CBFFF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4FD5EF895787BC8C"
 				type: "xp"
@@ -172,6 +179,7 @@
 				id: "create:large_cogwheel"
 			}
 			id: "7E4A47E018C581AD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "770D3407944C54E2"
 				type: "xp"
@@ -190,6 +198,7 @@
 				id: "create:steam_engine"
 			}
 			id: "26F1F343873FDBD3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "56CA27B5CEDC2050"
 				type: "xp"
@@ -208,6 +217,7 @@
 				id: "electroenergetics:electric_shock_sign"
 			}
 			id: "5105F3A8FA8B8991"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0FBC215F9370A097"
 				type: "xp"
@@ -226,6 +236,7 @@
 				id: "create:smart_fluid_pipe"
 			}
 			id: "49545DEE6C45E26B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "65FF777F229FDF8D"
 				type: "xp"
@@ -241,6 +252,7 @@
 		{
 			dependencies: ["648DA94A24E63FD6"]
 			id: "18F6E5DCEAF82F45"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "14E4350A34A64C6D"
 				type: "xp"
@@ -257,6 +269,7 @@
 		{
 			dependencies: ["648DA94A24E63FD6"]
 			id: "207021C554EEE032"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1D2CB619EDF78F15"
 				type: "xp"
@@ -279,6 +292,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "3426F71FFE26FC02"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6E15F2B5E9F7C367"
 				type: "xp"
@@ -294,6 +308,7 @@
 		{
 			dependencies: ["648DA94A24E63FD6"]
 			id: "3868F993DA506EFB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "5C8F0B0243C74EE3"

@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "4F8BDDA81B610A6E"
+	filename: "4f8bdda81b610a6e"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	id: "4F8BDDA81B610A6E"
@@ -21,6 +21,7 @@
 				id: "rnr:metal/mattock/copper"
 			}
 			id: "14A11CD892C4F1F3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3F56A882CC6FC2E6"
 				type: "xp"
@@ -43,6 +44,7 @@
 		{
 			dependencies: ["14A11CD892C4F1F3"]
 			id: "7824ECE738C254DA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "70726EDF599702FC"
 				type: "xp"
@@ -59,6 +61,7 @@
 		{
 			dependencies: ["14A11CD892C4F1F3"]
 			id: "55A61A306BAB68A8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0A4CD7B6BBE792C0"
 				type: "xp"
@@ -89,6 +92,7 @@
 		{
 			dependencies: ["55A61A306BAB68A8"]
 			id: "426E11D4D6257FD2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "68810C621C9824BA"
 				type: "xp"
@@ -126,6 +130,7 @@
 				id: "tfc:wooden_bucket"
 			}
 			id: "33A7DF6877E1156F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5533B184A264CCED"
 				type: "xp"
@@ -142,6 +147,7 @@
 		{
 			dependencies: ["29868E685B95DCE5"]
 			id: "059C1DB7E27EF2BE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7E158211E65058C3"
 				type: "xp"
@@ -158,6 +164,7 @@
 		{
 			dependencies: ["059C1DB7E27EF2BE"]
 			id: "354C40286C33986F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "59B0E3D00E5FB6EA"
 				type: "xp"
@@ -174,6 +181,7 @@
 		{
 			dependencies: ["1658AD7F89A9C484"]
 			id: "29868E685B95DCE5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "48F69F8416E8225B"
 				type: "xp"
@@ -192,6 +200,7 @@
 			hide_dependent_lines: true
 			hide_details_until_startable: false
 			id: "1658AD7F89A9C484"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "53D3E0A4EB3B2545"
 				type: "xp"
@@ -207,6 +216,7 @@
 		{
 			dependencies: ["29868E685B95DCE5"]
 			id: "3EDEBC9A4690B413"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1E28B5E9837D364C"
 				type: "xp"
@@ -223,6 +233,7 @@
 		{
 			dependencies: ["3EDEBC9A4690B413"]
 			id: "53EBC57A2404CC13"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5F817DA5BF58713F"
 				type: "xp"
@@ -239,6 +250,7 @@
 		{
 			dependencies: ["1658AD7F89A9C484"]
 			id: "3F0784CD76D70976"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "241D5B26EDAAE0B7"
 				type: "xp"
@@ -255,6 +267,7 @@
 		{
 			dependencies: ["1658AD7F89A9C484"]
 			id: "4F69388DB45DEB39"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "64008522FA087015"
 				type: "xp"
@@ -274,6 +287,7 @@
 		{
 			dependencies: ["1658AD7F89A9C484"]
 			id: "7781AB49727EB18C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5F32F6A261AF7149"
 				type: "xp"
@@ -290,6 +304,7 @@
 		{
 			dependencies: ["1658AD7F89A9C484"]
 			id: "4A3E47C3873C7F23"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "09AF54B489D8194E"
 				type: "xp"
@@ -306,6 +321,7 @@
 		{
 			dependencies: ["1658AD7F89A9C484"]
 			id: "020B7513E972F64E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6DD4D193AEE30257"
 				type: "xp"
@@ -325,6 +341,7 @@
 				id: "rnr:wood/shingles/cypress_stairs"
 			}
 			id: "3A01FA1E3321994A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "146A2FF2E0612173"
 				type: "xp"
@@ -343,6 +360,7 @@
 				id: "copycats:copycat_block"
 			}
 			id: "7B2E00000000002C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000117"
 				type: "xp"

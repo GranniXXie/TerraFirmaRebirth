@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "714F689E91085F1A"
+	filename: "714f689e91085f1a"
 	group: "47652EC60BA7B927"
 	id: "714F689E91085F1A"
 	images: [ ]
@@ -20,6 +20,7 @@
 			id: "minecraft:bee_spawn_egg"
 		}
 		id: "6B4A1551D821D424"
+		quest_enhance_disable_scroll_paging: false
 		tasks: [{
 			id: "7EE7E98E5C21AD5D"
 			type: "checkmark"

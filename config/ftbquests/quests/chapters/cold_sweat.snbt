@@ -28,6 +28,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "79336C37B1AB604C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0A122EE96471CEE7"
 				type: "xp"
@@ -50,6 +51,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "6FD979AE52D97E48"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7673BAA459884259"
 				type: "xp"
@@ -72,6 +74,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "59B8A8468EEC484D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "748AF7A2135AD8F6"
 				type: "xp"
@@ -92,6 +95,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "57768FB38825611D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0C7B7FB5491A946B"
 				type: "xp"
@@ -121,6 +125,7 @@
 		{
 			dependencies: ["57768FB38825611D"]
 			id: "220E00DDC712BD11"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3AF3C68D563EF8DB"
 				type: "xp"
@@ -138,6 +143,7 @@
 		{
 			dependencies: ["79336C37B1AB604C"]
 			id: "61730A756764E281"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "680A6AF99CAF0D4A"
 				type: "xp"
@@ -157,6 +163,7 @@
 				id: "cold_sweat:hearth"
 			}
 			id: "7B60B2649CFF790C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "19E185A30811317C"
 				type: "xp"
@@ -174,6 +181,7 @@
 		{
 			dependencies: ["7B60B2649CFF790C"]
 			id: "0E650687F02D8523"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "510ABE8B04A15A48"
@@ -213,6 +221,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "47D557DEACB82596"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "63A608A4B78310D8"
 				type: "xp"
@@ -231,6 +240,7 @@
 				id: "minecraft:leather_helmet"
 			}
 			id: "4841F51E141440D5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "12D22BE3577BAFF1"
 				type: "xp"
@@ -246,6 +256,7 @@
 		{
 			dependencies: ["77D3DFE790706C4E"]
 			id: "08C79C6017BF4193"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "38C2533A6DB9AE7E"
 				type: "xp"
@@ -263,6 +274,7 @@
 			dependencies: ["08C79C6017BF4193"]
 			dependency_requirement: "one_completed"
 			id: "3C199CD2E93E3A39"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "53EB858895B93E05"
 				type: "xp"
@@ -285,6 +297,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "1DFF940337685C7D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0BB68BAEB37B7359"
 				type: "xp"
@@ -306,6 +319,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "119CEDE0A8B2E7F2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5C609859916A2457"
 				type: "xp"
@@ -321,6 +335,7 @@
 		{
 			dependencies: ["4841F51E141440D5"]
 			id: "77D3DFE790706C4E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "144AB031E506B769"
 				type: "xp"

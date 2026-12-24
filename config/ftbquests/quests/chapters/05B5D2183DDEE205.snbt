@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "05B5D2183DDEE205"
+	filename: "05b5d2183ddee205"
 	group: "7230BCDFA3557B8C"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -20,6 +20,7 @@
 	quests: [
 		{
 			id: "7FE1A1E9B7570F36"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "126E9479946AF449"
 				type: "xp"
@@ -49,6 +50,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "7F5295A9A2EBF122"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "030F0E6A3627D1DF"
 				type: "xp"
@@ -70,6 +72,7 @@
 				id: "tfc:metal/pickaxe/copper"
 			}
 			id: "48E61577434BAE55"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "5C4774002F6DD0F8"
@@ -94,6 +97,7 @@
 		{
 			dependencies: ["7F5295A9A2EBF122"]
 			id: "7A6BEFCF3EC358AC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7D4C21312B659539"
 				type: "xp"
@@ -111,6 +115,7 @@
 		{
 			dependencies: ["7A6BEFCF3EC358AC"]
 			id: "14B52DDE8430672C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "70F373AF842F38C9"
 				type: "xp"
@@ -128,6 +133,7 @@
 		{
 			dependencies: ["3B2B3B973F81A152"]
 			id: "76A888D663A57A86"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "7C77AC37691D6F57"
@@ -152,6 +158,7 @@
 		{
 			dependencies: ["0FF8890123C28762"]
 			id: "5D6BE2A315BFBD2A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "6236D882667BBCC8"
@@ -182,6 +189,7 @@
 				id: "tfc:metal/ingot/bronze"
 			}
 			id: "5DFBD6CE29081618"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "4CCBDF957E0BFC0B"
@@ -232,6 +240,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "4BFBFADA2F05761D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "182083C4DC434B0A"
 				type: "xp"
@@ -262,6 +271,7 @@
 				id: "tfc:metal/anvil/copper"
 			}
 			id: "52AAAE7D38BCC11B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "2A9B5529839A75DD"
@@ -292,6 +302,7 @@
 				id: "tfc:metal/propick/copper"
 			}
 			id: "0FF8890123C28762"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "16479E8AFA68966B"
 				type: "xp"
@@ -309,6 +320,7 @@
 		{
 			dependencies: ["7F5295A9A2EBF122"]
 			id: "2FD8C89C38B920CE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "653415C56858EB85"
 				type: "xp"
@@ -326,6 +338,7 @@
 		{
 			dependencies: ["52E9C7D0D7DD3379"]
 			id: "5EE8F779D4D53AC8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6FFED15B996410AB"
 				type: "xp"
@@ -343,6 +356,7 @@
 		{
 			dependencies: ["5EE8F779D4D53AC8"]
 			id: "0E65B41C92E17572"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "19A42D4DD5532951"
@@ -374,6 +388,7 @@
 		{
 			dependencies: ["2FD8C89C38B920CE"]
 			id: "52E9C7D0D7DD3379"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "41E028584F0F9FB1"
 				type: "xp"
@@ -391,6 +406,7 @@
 		{
 			dependencies: ["14B52DDE8430672C"]
 			id: "3B2B3B973F81A152"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0D4955BAB509F59A"
 				type: "xp"
@@ -414,6 +430,7 @@
 				id: "tfc:ore/rich_sphalerite"
 			}
 			id: "3501024A6D495590"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7E61329B10713CA8"
 				type: "xp"
@@ -491,6 +508,7 @@
 		{
 			dependencies: ["7F5295A9A2EBF122"]
 			id: "7BC7AB9444785C70"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "037D1C15C8A83DBB"
 				type: "xp"
@@ -507,6 +525,7 @@
 		{
 			dependencies: ["7BC7AB9444785C70"]
 			id: "45C78FC9FC33C382"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7C97C261CB9FB6BC"
 				type: "xp"
@@ -529,6 +548,7 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "4D54513E21ADC4B6"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "0250EF58DF2076F6"
@@ -557,6 +577,7 @@
 				id: "tfc:metal/ingot/unknown"
 			}
 			id: "69A8552ABEA84FCD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "749275F936887477"
 				type: "xp"

@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "47DD51DB4C53611E"
+	filename: "47dd51db4c53611e"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	icon: {
@@ -21,6 +21,7 @@
 		{
 			dependencies: ["617276B60F099919"]
 			id: "2422EF40DDF3F28F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2F4ABADC62BCA85D"
 				type: "xp"
@@ -37,6 +38,7 @@
 		{
 			dependencies: ["012786034E6351BF"]
 			id: "6683F85B13BEC586"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "71F11E01407242B6"
 				type: "xp"
@@ -53,6 +55,7 @@
 		{
 			dependencies: ["67E943030D84B61C"]
 			id: "60DC564F1749B35A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0BAAB5D5E1FCAABB"
 				type: "xp"
@@ -69,6 +72,7 @@
 		{
 			dependencies: ["7EDA53565EA26940"]
 			id: "26E91EAA9E4DB9EF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4E8303A791AF2899"
 				type: "xp"
@@ -101,6 +105,7 @@
 				id: "firmalife:copper_pipe"
 			}
 			id: "2949C7D752F14BA5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2834B4167A7B11CA"
 				type: "xp"
@@ -134,6 +139,7 @@
 		{
 			dependencies: ["35EDA0570B25B5B7"]
 			id: "1DD8C59B7FC94A8A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "23062609692CA229"
 				type: "xp"
@@ -179,6 +185,7 @@
 			dependencies: ["2422EF40DDF3F28F"]
 			hide_dependency_lines: false
 			id: "048A9394DA1A65F2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6125E760B7B0DACB"
 				type: "xp"
@@ -199,6 +206,7 @@
 				id: "minecraft:netherite_hoe"
 			}
 			id: "012786034E6351BF"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5B59E2DE7DE55646"
 				type: "xp"
@@ -217,6 +225,7 @@
 				id: "minecraft:wheat_seeds"
 			}
 			id: "3F1BA95908C2732B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6C5541D8700D4B7F"
 				type: "xp"
@@ -235,6 +244,7 @@
 				id: "firmalife:iron_greenhouse_wall"
 			}
 			id: "746A9E679F0E48FA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0FAA6FCBA07586BB"
 				type: "xp"
@@ -253,6 +263,7 @@
 				id: "tfc:plant/green_apple_sapling"
 			}
 			id: "7EDA53565EA26940"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "43E12D7539BE22E6"
 				type: "xp"
@@ -268,6 +279,7 @@
 		{
 			dependencies: ["1D31CA89AF9F2910"]
 			id: "45BA1D7C95494A6A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5065FA1BA5D1672F"
 				type: "xp"
@@ -284,6 +296,7 @@
 		{
 			dependencies: ["012786034E6351BF"]
 			id: "29CA2AC0C401C889"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "377517E72280AAA7"
 				type: "xp"
@@ -303,6 +316,7 @@
 				id: "firmalife:watering_can"
 			}
 			id: "67E943030D84B61C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7D8D06F10C63D660"
 				type: "xp"
@@ -321,6 +335,7 @@
 				id: "create:tree_fertilizer"
 			}
 			id: "617276B60F099919"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6D8BD4E0597F7F45"
 				type: "xp"
@@ -344,6 +359,7 @@
 				id: "tfc:food/sugarcane"
 			}
 			id: "33F3478160739D5C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "42EA96519832839C"
 				type: "xp"
@@ -362,6 +378,7 @@
 				id: "firmalife:fruit_leaf"
 			}
 			id: "1D31CA89AF9F2910"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0EF0CA168FF652DA"
 				type: "xp"
@@ -377,6 +394,7 @@
 		{
 			dependencies: ["746A9E679F0E48FA"]
 			id: "35EDA0570B25B5B7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "31A75AB7E157B8C7"
 				type: "xp"
@@ -413,6 +431,7 @@
 				id: "tfc:food/tomato"
 			}
 			id: "75513C79E446A03F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "51CE167613CAF404"
 				type: "xp"
@@ -428,6 +447,7 @@
 		{
 			dependencies: ["2422EF40DDF3F28F"]
 			id: "5EDC59121C7C0BE5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6E13D4FD397CAAF0"
 				type: "xp"
@@ -444,6 +464,7 @@
 		{
 			dependencies: ["2422EF40DDF3F28F"]
 			id: "1E66BAB348387E16"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "401F03DECDD6189B"
 				type: "xp"
@@ -466,6 +487,7 @@
 				id: "tfc:metal/knife/wrought_iron"
 			}
 			id: "3719F7703554F320"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0502852581E61929"
 				type: "xp"
@@ -481,6 +503,7 @@
 		{
 			dependencies: ["3719F7703554F320"]
 			id: "1BFBC2F00C7974E8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "20398E6709D34EA5"
 				type: "xp"
@@ -497,6 +520,7 @@
 		{
 			dependencies: ["7EDA53565EA26940"]
 			id: "7AC9CE65945FF732"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "77383DCE27653062"
 				type: "xp"
@@ -513,6 +537,7 @@
 		{
 			dependencies: ["6683F85B13BEC586"]
 			id: "045DD6FE26295735"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4137B89B6B8C69D8"
 				type: "xp"
@@ -529,6 +554,7 @@
 		{
 			dependencies: ["6683F85B13BEC586"]
 			id: "1CCF818F5DA33242"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "381B52094F79610E"
 				type: "xp"
@@ -548,6 +574,7 @@
 				id: "tfc:plant/red_apple_sapling"
 			}
 			id: "49E9A981425AB2FC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7F51A779CE7C574B"
 				type: "xp"
@@ -571,6 +598,7 @@
 				id: "minecraft:bee_spawn_egg"
 			}
 			id: "79677EAC27182F25"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1B011E12D3EECC5F"
 				type: "xp"
@@ -586,6 +614,7 @@
 		{
 			dependencies: ["2422EF40DDF3F28F"]
 			id: "540385BF2750046C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4B9C1EFBD2DC7C7F"
 				type: "xp"

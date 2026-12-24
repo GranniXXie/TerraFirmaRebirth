@@ -1,0 +1,26 @@
+{
+  "feedback_items": 159,
+  "f_items": 130,
+  "d_items": 29,
+  "crash_group_rows_parsed": 244,
+  "quest_files_copied_content_changed": 36,
+  "quest_files_new_to_repo": [],
+  "omitted_materials": [
+    {
+      "source": "research/1.1.0-feedback.html",
+      "reason": "62 MB screenshot HTML; complete text F001-F130 is included."
+    },
+    {
+      "source": "crashes.zip and raw server logs",
+      "reason": "Raw operational logs can contain private player/server data; public index and triage are included."
+    },
+    {
+      "source": "research/1.1.0-feedback-internal.md",
+      "reason": "Marked internal-only; replaced with sanitized F121-F122-public-test-notes.md."
+    },
+    {
+      "source": "ZIP test archives",
+      "reason": "Equivalent patches and unpacked text overrides are included; no archives committed."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "770B76471F7F0E60"
+	filename: "770b76471f7f0e60"
 	group: "787619235D44E5B6"
 	icon: {
 		components: {
@@ -24,6 +24,7 @@
 				id: "simulated:physics_assembler"
 			}
 			id: "1F67CB96F0EF37A2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "38E9F74CB8AA20D1"
 				type: "xp"
@@ -39,6 +40,7 @@
 		{
 			dependencies: ["1F67CB96F0EF37A2"]
 			id: "0E9454F2656BBB89"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "0EA9FE2D2F5A908F"
@@ -70,6 +72,7 @@
 		{
 			dependencies: ["0E9454F2656BBB89"]
 			id: "2D68D0EECF694474"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "738128529EB757BD"
 				type: "xp"
@@ -86,6 +89,7 @@
 		{
 			dependencies: ["2D68D0EECF694474"]
 			id: "0A4C81319EA728EC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3D6DD4CF5EC80DA1"
 				type: "xp"
@@ -102,6 +106,7 @@
 		{
 			dependencies: ["0A4C81319EA728EC"]
 			id: "142140E2E271B7D2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2B7184D6BBD8B7FC"
 				type: "xp"
@@ -124,6 +129,7 @@
 		}
 		{
 			id: "5B19B19323DCF81D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0BE13D9512ACAD05"
 				type: "xp"
@@ -147,6 +153,7 @@
 		{
 			dependencies: ["5B19B19323DCF81D"]
 			id: "362650C4D6EE8386"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0F5B7B60C8A6257D"
 				type: "xp"
@@ -169,6 +176,7 @@
 		}
 		{
 			id: "68B1EFDD124CFF4F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "27E1361FB5F5186E"
 				type: "xp"
@@ -192,6 +200,7 @@
 		}
 		{
 			id: "02988D2038D79AD9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6F91E3EB56BB1663"
 				type: "xp"
@@ -207,6 +216,7 @@
 		}
 		{
 			id: "5417DFB03897C1A0"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "053FF7667F441DA9"
 				type: "xp"
@@ -229,6 +239,7 @@
 		}
 		{
 			id: "70858B757E28F524"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "0A13F7C69D153F95"
 				type: "xp"
@@ -251,6 +262,7 @@
 		}
 		{
 			id: "35EB4D21853E71CD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "472BC71E716BCB67"
 				type: "xp"
@@ -266,6 +278,7 @@
 		}
 		{
 			id: "6A199E4C85A3D13F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "378CC6E96AEB4C7A"
 				type: "xp"
@@ -294,6 +307,7 @@
 		{
 			dependencies: ["2D68D0EECF694474"]
 			id: "70295CA9D4E03DDA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "37846D74AFE72395"
 				type: "xp"
@@ -309,6 +323,7 @@
 		}
 		{
 			id: "4A99F71C49461D9E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3C8844BC56B17F75"
 				type: "xp"
@@ -332,6 +347,7 @@
 		{
 			dependencies: ["4A99F71C49461D9E"]
 			id: "5A71C0B2E9D34F01"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5A71C0B2E9D34F02"
 				type: "xp"
@@ -365,6 +381,7 @@
 		{
 			dependencies: ["4A99F71C49461D9E"]
 			id: "57C85AE49C68DE22"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4CCEA2D4BBF005A7"
 				type: "xp"
@@ -388,6 +405,7 @@
 		{
 			dependencies: ["2D68D0EECF694474"]
 			id: "7DBE6817E1F6E30F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "09D45FD617032FC9"
 				type: "xp"
@@ -405,6 +423,7 @@
 		{
 			dependencies: ["7DBE6817E1F6E30F"]
 			id: "7AB085673037FF4A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5C5C40BF85059D6F"
 				type: "xp"
@@ -421,6 +440,7 @@
 		{
 			dependencies: ["7AB085673037FF4A"]
 			id: "2AAA5BC1B8F2C8C9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "720926651ADE5F64"
 				type: "xp"
@@ -443,6 +463,7 @@
 		}
 		{
 			id: "14AB9880993734CD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "356E39C27CAF8D1E"
 				type: "xp"
@@ -458,6 +479,7 @@
 		}
 		{
 			id: "528D8FB5A7903F41"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "4573BC2B666FD0D8"
 				type: "xp"
@@ -481,6 +503,7 @@
 		{
 			dependencies: ["528D8FB5A7903F41"]
 			id: "35B744A70CF5346E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2FF5616ED8F3B0E8"
 				type: "xp"
@@ -503,6 +526,7 @@
 		}
 		{
 			id: "7D5E480E38E98AD5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "6E520D3494C2CC85"
 				type: "xp"
@@ -521,6 +545,7 @@
 				id: "simulated:docking_connector"
 			}
 			id: "7B071B5BED46039A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3072300FB00B7419"
 				type: "xp"
@@ -536,9 +561,13 @@
 		}
 		{
 			icon: {
-				id: "simulatedcoasters:coaster_track"
+				components: {
+					"ftbquests:missing_item": "simulatedcoasters:coaster_track"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "7C0A57E11B3D9A24"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7C0A57E11B3D9A11"
 				type: "xp"
@@ -547,12 +576,12 @@
 			tasks: [
 				{
 					id: "7C0A57E11B3D9A01"
-					item: { count: 1, id: "simulatedcoasters:coaster_anchorpoint" }
+					item: { components: { "ftbquests:missing_item": "simulatedcoasters:coaster_anchorpoint" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "7C0A57E11B3D9A02"
-					item: { count: 1, id: "simulatedcoasters:coaster_track" }
+					item: { components: { "ftbquests:missing_item": "simulatedcoasters:coaster_track" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -562,9 +591,13 @@
 		{
 			dependencies: ["7C0A57E11B3D9A24"]
 			icon: {
-				id: "simulatedcoasters:coaster_cart"
+				components: {
+					"ftbquests:missing_item": "simulatedcoasters:coaster_cart"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "3F9D2B44C6E87A15"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "3F9D2B44C6E87A11"
 				type: "xp"
@@ -573,7 +606,7 @@
 			tasks: [
 				{
 					id: "3F9D2B44C6E87A01"
-					item: { count: 1, id: "simulatedcoasters:coaster_cart" }
+					item: { components: { "ftbquests:missing_item": "simulatedcoasters:coaster_cart" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
@@ -588,9 +621,13 @@
 		{
 			dependencies: ["3F9D2B44C6E87A15"]
 			icon: {
-				id: "simulatedcoasters:red_balloon"
+				components: {
+					"ftbquests:missing_item": "simulatedcoasters:red_balloon"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "5E1C8A072D4F6B93"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "5E1C8A072D4F6B11"
 				type: "xp"
@@ -599,12 +636,12 @@
 			tasks: [
 				{
 					id: "5E1C8A072D4F6B01"
-					item: { count: 1, id: "simulatedcoasters:rivet" }
+					item: { components: { "ftbquests:missing_item": "simulatedcoasters:rivet" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "5E1C8A072D4F6B02"
-					item: { count: 1, id: "simulatedcoasters:red_balloon" }
+					item: { components: { "ftbquests:missing_item": "simulatedcoasters:red_balloon" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -617,6 +654,7 @@
 				id: "schematician:schematicians_goggles"
 			}
 			id: "7B2E00000000002B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7B2E000000000116"
 				type: "xp"

@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "0F2A70CF8F3C0BC9"
+	filename: "0f2a70cf8f3c0bc9"
 	group: "47652EC60BA7B927"
 	hide_quest_details_until_startable: true
 	id: "0F2A70CF8F3C0BC9"
@@ -15,6 +15,7 @@
 		{
 			dependencies: ["1B29C064B62C5CCE"]
 			id: "36635352EDEFED02"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7FD433819254CE3A"
 				type: "xp"
@@ -31,6 +32,7 @@
 		{
 			dependencies: ["7346528C14F14C00"]
 			id: "1B29C064B62C5CCE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "74AA667A222D32BE"
 				type: "xp"
@@ -60,6 +62,7 @@
 		{
 			dependencies: ["36635352EDEFED02"]
 			id: "5BB99D08032A6CD3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7FEBD4AA00F6B240"
 				type: "xp"
@@ -78,6 +81,7 @@
 				id: "tfc:steel_pump"
 			}
 			id: "4C915E1A95A2EB1A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "617D12F57DF226DC"
 				type: "xp"
@@ -107,6 +111,7 @@
 				id: "tfc:crankshaft"
 			}
 			id: "1AB737C31EDC08D5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7CE60090E3801F1F"
 				type: "xp"
@@ -138,6 +143,7 @@
 				id: "afc:wood/water_wheel/eucalyptus"
 			}
 			id: "7346528C14F14C00"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "54B1414D9BB4BE1F"
 				type: "xp"
@@ -153,6 +159,7 @@
 		{
 			dependencies: ["36635352EDEFED02"]
 			id: "1920E4FABD8DC5AD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "27E5713D7A659FA7"
 				type: "xp"
@@ -169,6 +176,7 @@
 		{
 			dependencies: ["1920E4FABD8DC5AD"]
 			id: "3DBEC5FDBDA6531C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "2757CB28731C903D"
 				type: "xp"
@@ -185,6 +193,7 @@
 		{
 			dependencies: ["36635352EDEFED02"]
 			id: "1597FFAC1D8851E8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "7F168EA594D91064"
 				type: "xp"
@@ -204,6 +213,7 @@
 				id: "tfc:bellows"
 			}
 			id: "16C867DD567F1FBB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "512F77F580D40936"
 				type: "xp"

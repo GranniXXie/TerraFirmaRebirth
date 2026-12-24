@@ -1,0 +1,2577 @@
+{
+  "schema_version": 1,
+  "status_enums": {
+    "current_audit_status": [
+      "pending_current_audit",
+      "already_changed_current_snapshot",
+      "upstream_version_may_fix",
+      "open_actionable",
+      "runtime_reproduction_required",
+      "evidence_insufficient",
+      "design_decision_required",
+      "not_a_bug_or_question_only"
+    ],
+    "code_status": [
+      "not_assessed",
+      "no_repo_change_possible",
+      "patch_planned",
+      "committed_static_fix",
+      "committed_partial_fix",
+      "no_change_by_design"
+    ],
+    "runtime_status": [
+      "not_tested",
+      "test_queued",
+      "test_passed",
+      "test_failed",
+      "test_blocked"
+    ]
+  },
+  "count": 159,
+  "items": [
+    {
+      "id": "F121",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "联机物品数量异常，需核查服务端记录（Q01）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F122",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "自动化运行时服务器 TPS 骤降（Q02）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F001",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "飞艇测试超平坦世界重进失败（P047）",
+      "codex_evidence_status": "上游有修复",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F002",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "森罗汤锅接水后大桶变成原版桶（P186）",
+      "codex_evidence_status": "上游有修复",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F003",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "搬运织布机疑似复制纱线和布（P175、P176）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F004",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "多方块从非主部件搬运后失去交互（P319、P094）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F130",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "单人搬起大酒桶后无法放下（Q14）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F005",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "红石酸合成和蓄电池返桶可能改变容器数量（P108、P194）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F006",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "合成森罗酒桶后大桶被返还（P097）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F007",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "温室斜坡伪装后崩溃且无法重进（P106）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F008",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "过山车与 Photomancy 共存时蓝图缺块（P352、Q11）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F009",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "物理化后传动破坏、胶失效或远离后结构消失（P339、P340、P346）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F010",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "有液体的注液器下方置物台疑似吞物（P398）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F011",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "食物架交换后保鲜状态或食物数量异常（P259）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F012",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "扳手旋转酒桶后消失（P188）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F013",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "醋奶转化超过容量后余奶消失（P189）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F014",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P0 存档、丢物与官服（17）",
+      "title": "打开某项 W 思索时闪退（P317）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F108",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "脆蓝钢中文攻略误写纯银，应为纹银（B11）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F015",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "泥砖和支撑土在四语任务书中标错热阻（P007、P008、P009、P010、P011、P012、P013、P023、P025、P130、P197、P311）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F016",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "玻璃吹制有四组相同原料、相同步骤（P396）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F017",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "未完成纸浆注液指定原版水（P322）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F018",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "灌溉喷头在有压力时不喷水（P362）",
+      "codex_evidence_status": "上游有修复",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F019",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "甜浆果汁能生产却找不到入桶路径（P081、P145、P246、B06）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F020",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "热解石墨粉有加热配方却可能不能升温（P324）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F021",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "凿子、小刀等工具一次加工就消失（P053、P166、P228、P264）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F022",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "工作盆不识别热源或超级加热（P021、P073、P225、P025）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F023",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "铺路任务只认红砖，EMI 找不到路（P100、P137、P138）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F024",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "多方块钢块的生存获取路径（P242、B18）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F025",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "腐败、收藏与食物堆叠（P274、P386）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F026",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "靠近地上精妙背包时明显掉帧（P278、P279、P394）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F027",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "特定位置分配率飙升、长时间帧率持续下降（P382）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F028",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "地窖 0°C 附近保鲜等级疑似倒退（P203、P204、P205、P206）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F029",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "安山岩石子在磨坊与粉碎轮产物不同（P015、P103、P104）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F030",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "焦煤块与烟煤的燃料兼容性（P019、P071）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F031",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "模具风扇烧制后很快消失（P033）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F032",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "Create 与群峦黄铜互认不足（P035、P140、P239、P284、Q06）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F033",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "轨道或砂轮要求原版石质半砖（P044、P116）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F034",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "含水方块、管道与岩浆产生不同石材（P045、P065、P306）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F035",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "园艺玻璃罩果树只出树苗、沃土未加产（P059、P093）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F036",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "落地蛋糕食用后不恢复饱食（P063、P162）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F037",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "群峦岩浆块无法水洗成黑曜石（P069、P304）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F038",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "海龟原版升级与便携电脑升级失败（P093）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F039",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "多套葡萄品种与酒类原料不互认（P101、P125、P126、P127、P266）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F040",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "红砖烤炉一次只取出一件（P102、P296）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F041",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "四份矿粉压块与超级加热烧结冲突（P131）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F042",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "不锈钢锅处理果酱、鸡蛋及定量石灰水（P134、P231、P232）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F043",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "餐食营养、返碗与相同原料的菜品匹配（P149、P233、P234、P386）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F044",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "黑钢套疑似免疫多种伤害（P161）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F045",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "高炉保温板目标熔点与设备不符（P167）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F046",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "动力臂不能使用装岩浆的红蓝钢桶（P171）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F047",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "作物受热与地图温度不符（P180、P181、P182、P386）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F048",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "白沙洗矿没有产出（P235）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F049",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "铁钢、金料与金属棒跨模组不兼容（P237、P238、P262、P328）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F050",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "茶饮只在第一次生效（P240）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F051",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "下界锻炉熄火后无法再点燃或残留界面（P280）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F052",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "进档后光影或 Voxy 每次需要重载（P286、B20）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F053",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "抬升地形河道水面异常（P292）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F054",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "生铁锻钢时缺少矿渣（P313）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F055",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "温室蜂巢仍寒冷、引蜂率偏低（P326、P387）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F056",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "高度计在群峦高地量程不足（P348）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F057",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "沃土、水稻、葡萄藤和温室判定（P376、P386、P387）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F058",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "粗面团与面包面团的搅拌路径混淆（P138、P212）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F059",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "变压器油桶要求与实际材料显示矛盾（P226、P227、P228）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F060",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "防腐木实际有另一条搅拌路径（P249、P398）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F061",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "加工状态在配方显示中容易混淆（P119、P154、P215）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F062",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "桶无法装水与缺少铁桶（P263、Q05）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F063",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "新建服务器单人连接一段时间后掉线（P309）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F064",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "炼铁高炉所需板材数量疑似标高（P061）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F065",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "生存蓝图获取与蜂蜜焊枪模式（P075、P095、P342、P355）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F066",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "锅炉不进水（P221）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F067",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "月壤配方疑似中断（P346）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F100",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "热源融雪时产生雪球（B02）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F101",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "跳时后温室封闭判定反复失效（B03）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F102",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "高炉没有检测到投入物（B04）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F103",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "锻铁炉出现灰堆的说明顺序容易误读（B05）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F104",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "羊毛纱熏肉需要先卤制（B07）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F111",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "群峦沙砾与原石在部分机械动力机器中不通用（B14）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F112",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "腐败食材经森罗料理后疑似恢复正常（B15）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F115",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "风箱任务存在，但冶金线可能错过提示（B19）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F123",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P1 进度与性能（63）",
+      "title": "热气球升至约 4000 米后疑似失重（Q03）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F068",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "精妙背包工具替换升级未触发（P170）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F069",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "树皮仍可绕过造纸生产线（P027）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F070",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "创造移动结构时发生碰撞破坏（P049）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F071",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "搬走蔓越莓后生成额外水源（P083）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F072",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "大桶与流体抽屉不能直接交换大豆油（P151）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F073",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "未染色雪花砖不能凿制（P153）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F074",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "新土壤无法耕种或堆木（P164）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F075",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "飞艇站重命名后地图图标异常放大（P191）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F076",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "普通车轮与巨型车轮配方重复（P224）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F077",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "采收番茄反复返木棍（P247）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F078",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "手杖未减免雪层与草丛减速〔待修复〕（P268、P269、P273，玩家补充）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F079",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "鹤嘴锄重复压低石子路（P294）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F080",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "种子榨油与原蜜发酵产量（P369、P371）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F081",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "砍树后残留悬空原木（P390）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F082",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "风车高度与群系倍率（P158）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F083",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "玉米烹煮是否遗漏碱化条件（P202）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F084",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "过山车锁链材料标注（P245）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F085",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "谷物沙拉作用不明确（P029）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F086",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "熟鸡肉缺失（P111）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F087",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "已删除路线仍有入门指引（P147）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F088",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "有修复配方但操作无效（P218）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F089",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "动物饲料与任务物品搜索缺口（P256、P391）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F090",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "注液配方图示与实物不符（P331）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F091",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "失落残页来源不清（P378）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F092",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "箱子整理、AFC 按钮、时运与残留配方（P391）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F099",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "Bliss 夜间地面密集星点挡视野（B01）",
+      "codex_evidence_status": "待实测",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F105",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "Voxy 导入世界指令不能提交（B08）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F107",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "可可树有生成条目，任务缺少找树指引（B10）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F109",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "生存载具撞地破坏能否调整（B12）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F110",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "黄铁矿不能炼铁，是否挤占铁矿生成（B13）",
+      "codex_evidence_status": "信息有分歧",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F118",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "滴水石锥获取路径不明（B23）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F119",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "鹤嘴锄无法夯实路面（B24）",
+      "codex_evidence_status": "待补证",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F120",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "工业大麻有野生作物生成配置（B25）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F126",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "航空蓝图从拍摄到投放的教程素材（Q09）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F127",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "放映机提示物理体与地形相交（Q10）",
+      "codex_evidence_status": "有线索",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F129",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P2 一般问题（36）",
+      "title": "斯普特尼克 1 号的说明仍显示英文（Q13）",
+      "codex_evidence_status": "静态核实",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F093",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "安山岩矿脉、找矿与远程搬迁建议（P057、P067、P087、P088）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F094",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "番茄炒蛋改用生蛋（P230）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F095",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "冰掉落、坑窑时长、敌对生物与资源分布（P005、P017、P031、P288、P290、P298）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F096",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "粗布、制革、蜂产品、倒计时与架子批量操作（P037、P042、P084、P236、P282、P302）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F097",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "新增模组、铁路、航空工具和后期内容（P051、P055、P085、P184、P251、P252、P253、P254、P255、P300、P343、P344、P345、P347、P354）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F098",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "法拉第套装耐久与材料成本（P380）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F106",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "把坩埚引导提前到铜器阶段（B09）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F113",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "前期耗时与任务奖励（B16）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F114",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "建筑投影需要可生存取得的原版石木（B17）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F116",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "允许手动迁移蜂王与蜂群（B21）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F117",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "分开产卵巢脾与储蜜巢脾（B22）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F124",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "用金属锭或粒焊接修复工具（Q04）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F125",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "提升泥砖保温效果（Q08）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "F128",
+      "source": "玩家反馈表/B站/QQ",
+      "priority_section": "P3 设计建议（14）",
+      "title": "斯普特尼克 1 号的合成成本偏低（Q12）",
+      "codex_evidence_status": "玩法建议",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-feedback.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D01",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**跨世界边界后传进石头并窒息。** 玩家已经航行约一万格，称死亡点在石头里。维护者说明预期应携船传到对侧，提到 X≈39,900–40,000，随后称下次更新已修。服务器名称、坐标和修复构建号未在这段对话中确认。[报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545709155363459134) · [修复回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545721388252397660)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D02",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**马离开一段时间后丢拴绳和骑乘装备。** 同一玩家称发生三次，“horse chairs”的实际物品 ID 待确认。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1545919414107644076)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D03",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**四类 Gravel Deposit 缺失风扇洗矿到 Rocky Chunks 的配方。** 涉及铜、锡、银、金。维护者当时预计新版修复，并贴了一张附件。[报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545530844104499240) · [维护者截图](https://discord.com/channels/1331817771008397434/1544267771322564629/1545594709437718610)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D04",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**坩埚中熔融铝在最高显示温度也倒不出。** 维护者称已修并贴图，历史回复未注明测试构建。[报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545733120815403019) · [维护者截图](https://discord.com/channels/1331817771008397434/1544267771322564629/1545738104562782299)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D05",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**锻铁回熔与安山合金配方。** 玩家说锻铁锭熔成液态锻铁，坩埚安山合金路线期望铸铁，搅拌机路线可用锻铁粒。其提出两种方案，改回熔产物或让液态合金配方接受液态锻铁。同帖还提到黄铜溜槽对黄铜物品识别不一，英文原文指向不明确。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D06",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**锭模有残液无法清空。** 两位玩家分别提到 2、14、84 mB。84 mB 的另一次报告还称无法重新熔化。存在截图占位。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D07",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**洗矿溜槽处理脏矿时掉落物偶尔消失。** 其他玩家解释可能是掉落物超时，并说用漏斗收集后改善。这个解释仍需对照。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D08",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**联机多人同时卡顿。** 9 月 23 日玩家请求重启，没有 TPS、MSPT、在线人数或采样。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D09",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**旧崩溃报告称 Sinytra Connector 已加载。** 当前可见文本是通用提示，附件为约 10 KB 的 `message.txt`。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D10",
+      "source": "Discord",
+      "priority_section": "优先核对",
+      "title": "**工程师护目镜用了不可获得的 Poured Glass。** 玩家建议检查 `tfc:lens`。维护者回复在 4.1.23r 已修。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D11",
+      "source": "Discord",
+      "priority_section": "任务、汉化与使用指引",
+      "title": "制玻璃任务只认普通玻璃。黄沙产出橙玻璃时进度不动。另有一项任务指定山羊毛派克大衣。[玻璃任务原报告与回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545460409195298887) · [派克大衣报告](https://discord.com/channels/1331817771008397434/1544267771322564629/1545460547452141599)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D12",
+      "source": "Discord",
+      "priority_section": "任务、汉化与使用指引",
+      "title": "9 月 24 日，Feytey 称两项任务做出对应工具也无法完成，另一名玩家说长期如此。粘贴件里四张图只有占位，无法确认工具和任务名。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D13",
+      "source": "Discord",
+      "priority_section": "任务、汉化与使用指引",
+      "title": "Create 矿脉相关文字仍是中文，9 月 22 日另有人报告 Ore Vein Finder 仍显示中文。维护者当时称会补。另有玩家喜欢现有中文点缀。[英文反馈与原图](https://discord.com/channels/1331817771008397434/1544267771322564629/1545738823818809354) · [维护者回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545742570489913376)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D14",
+      "source": "Discord",
+      "priority_section": "任务、汉化与使用指引",
+      "title": "动力锯同一输入同时匹配轴杆和方块切割，玩家说不拆锯重放就难以选中轴杆。对话确认可用产物或 List Filter 锁定配方。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D15",
+      "source": "Discord",
+      "priority_section": "任务、汉化与使用指引",
+      "title": "灌木浆果被算成蔬菜。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D16",
+      "source": "Discord",
+      "priority_section": "任务、汉化与使用指引",
+      "title": "压缩矿石比原矿慢约两倍升温。独立反馈称陶罐配安山合金时有时放不进足够原料。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D17",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "Bliss 特定场景呈现异常，且夜间很暗。9 月 12 日引用 9 月 11 日旧图，几位玩家在讨论换用 Complementary。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D18",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "裸枝模型仍着色，秋色混入浅绿。玩家猜测是 Voxy 兼容资源包或模组冲突。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1546040803988869130)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D19",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "玩家建议 Distant Horizons，另有旧讨论认为 Voxy 只有服务端支持，非官方转发版本会偶发远处巨块。维护者提到 Voxy/Roxy 配合与分发限制。[远景建议](https://discord.com/channels/1331817771008397434/1544267771322564629/1545072945288970281) · [维护者回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1545251084996444171)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D20",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "安山合金搅拌建议从每份 1 锭提高到 2 锭，或用铁粉替铁粒。玩家用 5 mB 与 1/9 锭比较成本。维护者认为曾调过，请玩家复测。[建议](https://discord.com/channels/1331817771008397434/1544267771322564629/1545971259815370762) · [回复](https://discord.com/channels/1331817771008397434/1544267771322564629/1546029543129616424)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D21",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "动力臂加工铁坯建议允许钢锤处理低阶铁坯，保留铁锤可用。玩家现用两个动力臂、一个压机和循环传送带生产粗铁与钢，只需交换锤子及通过次数。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D22",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "坩埚后期温度与燃料分级。提案最后澄清为保留木炭到彩钢，仅钛等高阶材料考虑焦炭，另建议显示数值温度。其他玩家担心额外资源搜集与多人服务器煤炭枯竭。[提案](https://discord.com/channels/1331817771008397434/1544267771322564629/1546036539379818577) · [反对意见](https://discord.com/channels/1331817771008397434/1544267771322564629/1546121182590271549) · [澄清](https://discord.com/channels/1331817771008397434/1544267771322564629/1546125155758121041)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D23",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "机械动力风扇给锻造间降温，飞艇停驻或移动时的 TFC 作物降雨、补水，玩家提到温室与园艺玻璃罩作为思路。[风扇提案所在频道](https://discord.com/channels/1331817771008397434/1544267771322564629)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D24",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "Boat Sprint 改善海上长途移动，建议 PURE 配置。Simple Voice Chat 有人提议，维护者当时考虑服务端带宽。[Boat Sprint 原帖](https://discord.com/channels/1331817771008397434/1544267771322564629/1545776915238092930)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D25",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "Tom’s Simple Storage 加 TFC 兼容附属。玩家称自行装过可用，维护者暂缓增加新内容。TFC Regrowing Forests 的建议来自树苗难获得，维护者说此前因默认扩散过快移除。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D26",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "MapFrontiers 建议客户端使用，有人担心多人共享标区滥用。另有独立截图频道请求，维护者已建频道。[地图附属建议](https://discord.com/channels/1331817771008397434/1544267771322564629/1544994220434137119) · [截图频道确认](https://discord.com/channels/1331817771008397434/1544267771322564629/1546029345850789909)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D27",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "质疑 TFC Better Blast Furnace 在 1.21 的必要性。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1546040803988869130)",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D28",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "FirmaLife 做马苏里拉消耗奶酪布。玩家建议可回收，另一人认为上游默认如此。另有人推荐 Kaleidoscope: Immersive Eating。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    },
+    {
+      "id": "D29",
+      "source": "Discord",
+      "priority_section": "渲染、设计与模组建议",
+      "title": "CurseForge 中旧版 3.1.2 profile 删除后重启电脑又出现，玩家的存档仍在 4.1。",
+      "codex_evidence_status": "",
+      "current_audit_status": "pending_current_audit",
+      "related_ids": [],
+      "code_status": "not_assessed",
+      "runtime_status": "not_tested",
+      "commit_shas": [],
+      "evidence_links": [
+        "context/feedback/1.1.0-discord-astra.md"
+      ],
+      "resolution_or_next_step": ""
+    }
+  ]
+}
