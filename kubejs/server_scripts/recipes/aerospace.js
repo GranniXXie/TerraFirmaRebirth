@@ -115,6 +115,13 @@ ServerEvents.recipes(event => {
     // 越野轮胎/土豆炮塔：原版干海带(块) → AFC 橡胶
     event.replaceInput({ mod: 'offroad' }, 'minecraft:dried_kelp', 'afc:rubber_bar')
     event.replaceInput({ mod: 'offroad' }, 'minecraft:dried_kelp_block', 'afc:rubber_bar')
+    // F076. The two kelp inputs used to collapse to an identical cross.
+    // Upgrade a large tire without adding a second axle. Keep the public recipe ID.
+    event.remove({ id: 'offroad:monstrous_tire' })
+    event.shaped('offroad:monstrous_tire', [' R ', 'RWR', ' R '], {
+        R: 'afc:rubber_bar',
+        W: 'offroad:large_tire'
+    }).id('offroad:monstrous_tire')
     event.replaceInput({ id: 'aeronautics:mechanical_crafting/mounted_potato_cannon' }, 'minecraft:dried_kelp_block', 'afc:rubber_bar')
 
     // 便携引擎降配：老配方要TFC高炉+引擎总成，太贵。改成储液罐+鼓风机+6张锻铁薄板

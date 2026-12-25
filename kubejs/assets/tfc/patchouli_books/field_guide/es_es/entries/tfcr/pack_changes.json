@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Voxy está activo a 128 chunks. Para apagarlo, usa la misión del catalejo del capítulo 0.$(br2)Animal Harness sustituye a los carros anteriores sin conversión automática. Hasta cuatro adultos por enganche, familiaridad ≥30 %. Doma primero a los équidos. Se permiten asas de hierro, cobre, teñidas y cambios de color.",
+      "text": "Voxy empieza con 64 chunks. Usa el catalejo del capítulo 0 para activar o desactivar el terreno lejano.$(br2)Animal Harness sustituye a los carros anteriores sin conversión automática. Hasta cuatro adultos por enganche, familiaridad ≥30 %. Doma primero a los équidos. Se permiten asas de hierro, cobre, teñidas y cambios de color.",
       "title": "1.1.0release"
     },
     {
@@ -32,7 +32,7 @@
     {
       "type": "patchouli:text",
       "title": "Mundo y supervivencia",
-      "text": "La curvatura de la Tierra cambia el horizonte. Al volver del Nether las coordenadas se limitan a ±19500. Si vives más lejos, planea la vuelta antes de salir.$(br2)Lleva un termómetro y marca el campamento. Usa $(k:corpse.death_history) para consultar tus muertes."
+      "text": "Cruza la línea de cambio de fecha al este u oeste para dar la vuelta al mundo. El recorrido se acorta cerca de los polos. Sigue recto al cruzar.$(br2)Marca tu campamento. Consulta tu última muerte con $(k:corpse.death_history)."
     },
     {
       "type": "patchouli:text",
@@ -98,7 +98,7 @@
       "type": "patchouli:text",
       "anchor": "distance",
       "title": "Ver más lejos",
-      "text": "En Ajustes de vídeo abre Voxy → Rendering. Sube Render Distance de 128 a 192. Repite el mismo trayecto. Si va fluido, prueba 256.$(br2)Si hay tirones, vuelve a 128 o apaga Voxy con el catalejo del capítulo 0."
+      "text": "En Ajustes de vídeo → Voxy → Rendering sube Render Distance de 64 a 96. Recorre el mismo tramo de ida y vuelta girando la cámara. Si va fluido, prueba con 128.$(br2)Si da tirones, vuelve a 64 o repite la ruta sin shaders."
     },
     {
       "type": "patchouli:text",

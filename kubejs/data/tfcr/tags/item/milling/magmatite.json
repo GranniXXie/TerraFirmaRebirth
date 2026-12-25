@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#tfc:stones/loose/igneous_extrusive"
+  ],
+  "remove": [
+    "tfc:rock/loose/andesite"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Fishing pole",
+  "category": "tfc:tfcr",
+  "icon": "handson_tfc_fishing:rod",
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "handson_tfc_fishing:angler_journal": 3,
+    "handson_tfc_fishing:bone_hook": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Three twigs",
+      "text": "Your first pole comes with an Angler's Journal. A $(l:food/fishing)metal rod$() takes bait differently.",
+      "recipe": "handson_tfc_fishing:rod"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Rig the pole",
+      "text": "Make hooks from bone and flint. Sneak and right-click with the pole to fit line, float and hook. Cast over deep water with wheat seeds in your off hand.",
+      "recipe": "handson_tfc_fishing:cork_float"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Watch the float",
+      "text": "Use $(k:key.use) as the float goes under. If the fish runs left, sweep right. Ease off when the line turns red and lift again.$(br2)For larger fish, bind the pole with jute and upgrade with ash lumber. To get the effect of large bait, use a wrought iron hook or better."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Two journals",
+      "text": "Store tackle in the basket. The Angler's Journal tracks stars and records.$(br2)Press $(k:key.tfcr_field_notes.open) to browse Field Notes. Select the fish. Blue marks show catch seasons. The location is yours on shore.",
+      "item": "handson_tfc_fishing:tackle_basket"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Inland waters",
+      "text": "Check annual means. Salmon take rivers or lakes at −8 to 12 °C and 250–500 mm of rain. Lake trout need still water.$(br2)The inland peak runs from local May to October. Shift by six months across the equator. A biome match is a clue. Depth, climate and bait still matter."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sea depth",
+      "text": "Count water blocks straight down from the float. Cod need at least five blocks of salt water and at most 18 °C. Pufferfish need three and at least 10 °C. Tropical fish need three and at least 18 °C. Use annual means.$(br2)A single fish yields at most four portions. Pack only what you can keep fresh."
+    }
+  ]
+}

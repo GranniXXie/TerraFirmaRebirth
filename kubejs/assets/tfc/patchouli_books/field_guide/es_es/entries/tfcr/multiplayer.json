@@ -23,7 +23,7 @@
     {
       "type": "patchouli:text",
       "title": "Consejos en línea",
-      "text": "$(li)Es normal que el cliente tenga mods extra solo visuales (shaders, sonido); no afectan al juego en línea$()$(br)$(li)Al volver del Nether más allá de $(thing)±19 500$() serás reposicionado en el límite: no construyas tu base ahí fuera$()$(br)$(li)Las colmenas tampoco consumen miel en invierno en el servidor: tranquilo$()$(br)$(li)¿Sospechas de un error? Reprodúcelo primero en un jugador y repórtalo con registros en la comunidad$()"
+      "text": "En el Nether vuelve hacia el centro al acercarte a X ±5000 o Z ±2500. Si la salida cae fuera del mapa, prueba con otro portal más cerca del origen.$(br2)Antes de bajar busca suelo firme lejos de la lava."
     },
     {
       "type": "patchouli:text",

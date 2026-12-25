@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "minecraft:raw_gold"
+  },
+  "result_fluid": {
+    "id": "tfc:metal/gold",
+    "amount": 20
+  },
+  "temperature": 1060
+}

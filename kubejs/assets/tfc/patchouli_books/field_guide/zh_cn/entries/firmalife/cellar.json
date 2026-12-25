@@ -9,9 +9,67 @@
     },
     {
       "type": "patchouli:multiblock",
-      "multiblock_id": "firmalife:cellar",
-      "name": "地窖外形示例",
-      "text": "旧图仅示意外形。忽略气象站，用合适的墙材补齐外壳。",
+      "multiblock": {
+        "pattern": [
+          [
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO"
+          ],
+          [
+            "_SSSSSSS",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_SSSSSSS"
+          ],
+          [
+            "_MMMMMMM",
+            "_M_____M",
+            "_M_____M",
+            "UU_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_MMMMMMM",
+            "_M____HM",
+            "_M_____M",
+            "DD_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "0RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR"
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:rock/bricks/chalk",
+          "M": "tfc:mud_bricks/alfisol",
+          "R": "tfc:rock/bricks/basalt",
+          "S": "firmalife:sealed_bricks",
+          "O": "tfc:wood/planks/oak",
+          "U": "firmalife:sealed_brick_door[half=upper,facing=south]",
+          "D": "firmalife:sealed_brick_door[half=lower,facing=south]",
+          "H": "firmalife:wood/food_shelf/oak[facing=north]"
+        }
+      },
+      "name": "双门地窖",
+      "text": "脚下放白垩岩砖作门槛。沿同一直线进两扇门，中间不留空。室内 5×5，净高 3 格。架子靠后墙。",
       "enable_visualize": true
     },
     {
@@ -21,11 +79,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)蜂蜡$()来自$(l:firmalife/beekeeping)养蜂$()。可先用木板、石头或泥砖整块（热阻 0.55）建造，再换成密封砖（0.75）。玻璃与金属块仅 0.25。$(br2)双层门的 4 倍倍率针对门，不是整个房间。地窖也能用来$(l:firmalife/cheese#aging)熟化奶酪$()。"
+      "text": "$(thing)蜂蜡$()来自$(l:firmalife/beekeeping)养蜂$()。可先用木板、石头或泥砖整块（热阻 0.55）建造，再换成密封砖（0.75）。玻璃与金属块仅 0.25。$(br2)沿进门方向连续两格各装一扇门，中间不留空。左右并排无加成。只有门的热阻乘 4。这里也可以$(l:firmalife/cheese#aging)熟化奶酪$()。"
     },
     {
       "type": "patchouli:text",
       "text": "把$(l:firmalife/food_shelves)食品架$()、$(l:firmalife/hangers)悬挂架$()或大陶缸放在室内。看$(thing)有效室温$()：≤ 16°C 开始保鲜，≤ 8°C 进入第二档，≤ 0°C 进入第三档；超过 16°C 则无地窖加成。$(br2)若不生效，进屋输入 $(thing)/flhc cellar info$()（需权限等级 2） 核对空间和温度。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:blue_ice",
+      "text": "把室内地板换成$(thing)蓝冰$()。5×5 地面铺两排，额外降 3.2°C。铺满最多降 8°C，至少需 4 块。墙面、第二层和温室无加成。食物仍会腐败。"
     }
   ],
   "read_by_default": true,

@@ -41,3 +41,7 @@ journeymap/data/
 journeymap/icon/
 journeymap/defaultconfig.json
 config/*.bak
+
+# Python validation tools
+__pycache__/
+*.pyc

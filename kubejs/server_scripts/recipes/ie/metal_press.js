@@ -74,22 +74,6 @@ ServerEvents.recipes(event => {
         ).id(`${preId}${metal[1]}_sheet_to_double_sheet`)
     })
 
-    //杆：1锭压2杆（杆模具），不用在铁砧上一个个手打
-    tfc_metals.forEach(id => {
-        metal_press(
-            `2x tfc:metal/rod/${id}`,
-            `tfc:metal/ingot/${id}`,
-            "immersiveengineering:mold_rod",
-            2400
-        ).id(`${preId}rod_${id}`)
-    })
-
-    other_metals.forEach(metal => {
-        metal_press(
-            `2x ${metal[0]}:metal/rod/${metal[1]}`,
-            `${metal[0]}:metal/ingot/${metal[1]}`,
-            "immersiveengineering:mold_rod",
-            2400
-        ).id(`${preId}rod_${metal[1]}`)
-    })
+    // 原版铁锭会被 OEI 统一到锻铁。仅保留 TFC-IE 的锻铁杆配方，避免同模具抢料。
+    event.remove({ id: 'immersiveengineering:metalpress/rod_iron' })
 })

@@ -1,0 +1,28 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:gravels"
+    },
+    {
+      "tag": "c:gravels"
+    },
+    {
+      "tag": "c:sands"
+    },
+    {
+      "tag": "c:sands"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:crude_oil",
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "createdieselgenerators:asphalt_block",
+      "count": 4
+    }
+  ],
+  "type": "create:mixing"
+}

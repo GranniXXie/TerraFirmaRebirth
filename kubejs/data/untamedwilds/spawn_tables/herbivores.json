@@ -1,0 +1,17 @@
+{
+  "name": "herbivores",
+  "entries": [
+    {
+      "type": "untamedwilds:hippo",
+      "weight": 1,
+      "size_min": 1,
+      "size_max": 2
+    },
+    {
+      "type": "untamedwilds:rhino",
+      "weight": 3,
+      "size_min": 1,
+      "size_max": 2
+    }
+  ]
+}

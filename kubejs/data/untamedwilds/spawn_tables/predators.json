@@ -1,0 +1,17 @@
+{
+  "name": "predators",
+  "entries": [
+    {
+      "type": "untamedwilds:monitor",
+      "weight": 3,
+      "size_min": 1,
+      "size_max": 1
+    },
+    {
+      "type": "untamedwilds:large_snake",
+      "weight": 1,
+      "size_min": 1,
+      "size_max": 1
+    }
+  ]
+}

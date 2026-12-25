@@ -356,5 +356,18 @@
 			x: 4.5d
 			y: 0.5d
 		}
+		{
+			dependencies: ["5E1A2B3C4D5E6F70"]
+			id: "72AAB60008000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60008010001"
+				item: { count: 1, id: "minecraft:blue_ice" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
 	]
 }

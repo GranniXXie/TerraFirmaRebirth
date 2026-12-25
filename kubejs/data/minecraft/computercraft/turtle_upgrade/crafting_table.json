@@ -1,0 +1,11 @@
+{
+  "type": "computercraft:workbench",
+  "item": [
+    {
+      "tag": "tfc:workbenches"
+    },
+    {
+      "item": "minecraft:crafting_table"
+    }
+  ]
+}

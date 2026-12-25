@@ -9,9 +9,67 @@
     },
     {
       "type": "patchouli:multiblock",
-      "multiblock_id": "firmalife:cellar",
-      "name": "Cellar Layout",
-      "text": "Legacy layout only. Ignore the station and close any gaps with insulating blocks.",
+      "multiblock": {
+        "pattern": [
+          [
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO"
+          ],
+          [
+            "_SSSSSSS",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_SSSSSSS"
+          ],
+          [
+            "_MMMMMMM",
+            "_M_____M",
+            "_M_____M",
+            "UU_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_MMMMMMM",
+            "_M____HM",
+            "_M_____M",
+            "DD_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "0RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR"
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:rock/bricks/chalk",
+          "M": "tfc:mud_bricks/alfisol",
+          "R": "tfc:rock/bricks/basalt",
+          "S": "firmalife:sealed_bricks",
+          "O": "tfc:wood/planks/oak",
+          "U": "firmalife:sealed_brick_door[half=upper,facing=south]",
+          "D": "firmalife:sealed_brick_door[half=lower,facing=south]",
+          "H": "firmalife:wood/food_shelf/oak[facing=north]"
+        }
+      },
+      "name": "Cellar entrance",
+      "text": "Anchor on the chalk brick step. Enter through both doors in a line. The 5×5 room is 3 blocks high.",
       "enable_visualize": true
     },
     {
@@ -21,11 +79,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Get $(thing)beeswax$() through $(l:firmalife/beekeeping)beekeeping$(). Start with planks, stone or full mud brick blocks (0.55), then upgrade to sealed bricks (0.75). Glass and metal blocks rate only 0.25.$(br2)The 4× double-door multiplier applies to the doors, not the room. You can also $(l:firmalife/cheese#aging)age cheese$() here."
+      "text": "Get $(thing)beeswax$() through $(l:firmalife/beekeeping)beekeeping$(). Start with planks, stone or full mud brick blocks (0.55), then upgrade to sealed bricks (0.75). Glass and metal blocks rate only 0.25.$(br2)Place one door directly behind the other. Side-by-side doors give no bonus. Only door resistance is quadrupled. You can $(l:firmalife/cheese#aging)age cheese$() here."
     },
     {
       "type": "patchouli:text",
       "text": "Put $(l:firmalife/food_shelves)food shelves$(), $(l:firmalife/hangers)hangers$() or large vessels inside. Check the $(thing)effective temperature$(): preservation starts at ≤ 16°C, tier 2 at ≤ 8°C and tier 3 at ≤ 0°C. Above 16°C there is no cellar bonus.$(br2)Check the room from inside with $(thing)/flhc cellar info$() (permission level 2)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:blue_ice",
+      "text": "Use $(thing)blue ice$() for the cellar floor. Two rows out of five cool it by 3.2°C. A full floor of at least four cools it by 8°C. No bonus for walls, extra layers or greenhouses. Food still spoils."
     }
   ],
   "read_by_default": true,

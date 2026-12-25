@@ -1,0 +1,33 @@
+{
+  "name": "Horno de fosa",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/gui/book/icons/pit_kiln.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cava un hoyo de un bloque de ancho y uno de profundidad al aire libre. El fondo y los cuatro lados deben ser sólidos. Deja la parte superior libre.$(br2)Cuece hasta cuatro piezas pequeñas de arcilla juntas. Las grandes van de una en una."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Reúne ocho haces de paja, ocho troncos y un $(l:getting_started/firepit#firestarter)encendedor$().$(br2)Con la arcilla cruda en la mano, apunta al fondo y pulsa $(k:tfc.key.place_block). Coloca las otras piezas a su lado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Añade primero los ocho haces de paja y después los ocho troncos. Enciende la parte superior. Recoge la cerámica cuando se apague el fuego.$(br2)La cocción dura $(cfg:pitKilnTicks) y alcanza $(cfg:pitKilnTemperature)."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/pit_kiln_1.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_2.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_3.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_4.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_5.png"
+      ],
+      "text": "Pasos desde la arcilla hasta el encendido.",
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

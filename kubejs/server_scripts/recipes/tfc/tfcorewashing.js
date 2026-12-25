@@ -1,5 +1,5 @@
 ServerEvents.recipes(event => {
-    const {pressing, crushing, splashing, mixing, compacting} = event.recipes.create
+    const {pressing, crushing, splashing, compacting} = event.recipes.create
     const {heating} = event.recipes.tfc
 
     // 删除模组自带的矿团/矿砖熔化配方（数值相同但 ID 不同会并存，提示框显示两套数值）：
@@ -196,29 +196,32 @@ ServerEvents.recipes(event => {
     // Pellet recipes: 4x powder + water → pellet (automated mixing in basin)
     // Maps pellet ID suffix → [powder input, metal name, fluid path]
     const pelletRecipes = [
-        ["bauxite",     "4x #c:ores/clean_dusts/aluminum",  "aluminum",  "tfc_ie_addon:metal/aluminum"],
-        ["bismuthinite","4x #c:ores/clean_dusts/bismuth",   "bismuth",   "tfc:metal/bismuth"],
-        ["cassiterite", "4x #c:ores/clean_dusts/tin",       "tin",       "tfc:metal/tin"],
-        ["chromium",    "4x #c:ores/clean_dusts/chromium",  "chromium",  "firmalife:metal/chromium"],
-        ["copper",      "4x tfc:powder/native_copper",      "copper",    "tfc:metal/copper"],
-        ["galena",      "4x #c:ores/clean_dusts/lead",      "lead",      "tfc_ie_addon:metal/lead"],
-        ["garnierite",  "4x #c:ores/clean_dusts/nickel",    "nickel",    "tfc:metal/nickel"],
-        ["gold",        "4x #c:ores/clean_dusts/gold",      "gold",      "tfc:metal/gold"],
-        ["hematite",    "4x tfc:powder/hematite",           "cast_iron", "tfc:metal/cast_iron"],
-        ["limonite",    "4x tfc:powder/limonite",           "cast_iron", "tfc:metal/cast_iron"],
-        ["magnetite",   "4x tfc:powder/magnetite",          "cast_iron", "tfc:metal/cast_iron"],
-        ["malachite",   "4x tfc:powder/malachite",          "copper",    "tfc:metal/copper"],
-        ["silver",      "4x #c:ores/clean_dusts/silver",    "silver",    "tfc:metal/silver"],
-        ["sphalerite",  "4x #c:ores/clean_dusts/zinc",      "zinc",      "tfc:metal/zinc"],
-        ["tetrahedrite","4x tfc:powder/tetrahedrite",        "copper",    "tfc:metal/copper"],
-        ["uraninite",   "4x #c:ores/clean_dusts/uranium",   "uranium",   "tfc_ie_addon:metal/uranium"],
+        ["bauxite",     "#c:ores/clean_dusts/aluminum",  "aluminum",  "tfc_ie_addon:metal/aluminum"],
+        ["bismuthinite","#c:ores/clean_dusts/bismuth",   "bismuth",   "tfc:metal/bismuth"],
+        ["cassiterite", "#c:ores/clean_dusts/tin",       "tin",       "tfc:metal/tin"],
+        ["chromium",    "#c:ores/clean_dusts/chromium",  "chromium",  "firmalife:metal/chromium"],
+        ["copper",      "tfc:powder/native_copper",      "copper",    "tfc:metal/copper"],
+        ["galena",      "#c:ores/clean_dusts/lead",      "lead",      "tfc_ie_addon:metal/lead"],
+        ["garnierite",  "#c:ores/clean_dusts/nickel",    "nickel",    "tfc:metal/nickel"],
+        ["gold",        "#c:ores/clean_dusts/gold",      "gold",      "tfc:metal/gold"],
+        ["hematite",    "tfc:powder/hematite",           "cast_iron", "tfc:metal/cast_iron"],
+        ["limonite",    "tfc:powder/limonite",           "cast_iron", "tfc:metal/cast_iron"],
+        ["magnetite",   "tfc:powder/magnetite",          "cast_iron", "tfc:metal/cast_iron"],
+        ["malachite",   "tfc:powder/malachite",          "copper",    "tfc:metal/copper"],
+        ["silver",      "#c:ores/clean_dusts/silver",    "silver",    "tfc:metal/silver"],
+        ["sphalerite",  "#c:ores/clean_dusts/zinc",      "zinc",      "tfc:metal/zinc"],
+        ["tetrahedrite","tfc:powder/tetrahedrite",        "copper",    "tfc:metal/copper"],
+        ["uraninite",   "#c:ores/clean_dusts/uranium",   "uranium",   "tfc_ie_addon:metal/uranium"],
     ]
 
     pelletRecipes.forEach(([id, powderInput, metal, fluid]) => {
-        mixing(
-            `tfcorewashing:pellet_${id}`,
-            [powderInput, Fluid.water(250)]
-        ).id(`tfcorewashing:mixing/pellet_${id}`)
+        // 明确四份物品，避免把粉末标签解析成 4 mB 液体。
+        const dust = powderInput.startsWith('#') ? { tag: powderInput.slice(1) } : { item: powderInput }
+        event.custom({
+            type: 'create:mixing',
+            ingredients: [dust, dust, dust, dust, { type: 'neoforge:single', fluid: 'minecraft:water', amount: 250 }],
+            results: [{ id: `tfcorewashing:pellet_${id}` }]
+        }).id(`tfcorewashing:mixing/pellet_${id}`)
 
         // Briquet: 4x pellet 压块机压缩 → briquet（与手工合成 4→1 完全等价，不吃助焊剂/水）
         compacting(
@@ -235,5 +238,18 @@ ServerEvents.recipes(event => {
         heating(`tfcorewashing:briquet_${id}`, metal_temperature[metal])
         .resultFluid(Fluid.of(fluid, 80))
         .id(`tfcorewashing:heating/briquet_${id}`)
+
+        // Keep the same mass, energy and time per ingot as IE's twenty-powder batch.
+        // One pellet is 20 mB, one briquet 80 mB. Never round a single piece up.
+        const metalIngot = fluid.indexOf('tfc_ie_addon:') === 0
+            ? 'immersiveengineering:ingot_' + metal
+            : fluid.replace(':metal/', ':metal/ingot/')
+        const arcId = 'tfcr:arc_furnace/washed_' + id
+        event.custom(arc_furnace_json(
+            metalIngot, '5x tfcorewashing:pellet_' + id, [], 100, 25600
+        )).id(arcId + '_pellet')
+        event.custom(arc_furnace_json(
+            '4x ' + metalIngot, '5x tfcorewashing:briquet_' + id, [], 400, 102400
+        )).id(arcId + '_briquet')
     })
 })

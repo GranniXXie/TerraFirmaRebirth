@@ -1,0 +1,8 @@
+{
+  "loader": "tfc:fluid_container",
+  "parent": "neoforge:item/default",
+  "textures": {
+    "base": "tfc:item/bucket/wooden_bucket_empty",
+    "fluid": "tfc:item/bucket/wooden_bucket_overlay"
+  }
+}

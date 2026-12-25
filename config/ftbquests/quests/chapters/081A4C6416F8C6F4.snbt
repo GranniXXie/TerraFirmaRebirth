@@ -792,5 +792,44 @@
 			x: -3.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["7B2E000000000025"]
+			icon: { id: "firmacivport:small_triangular_sail" }
+			id: "72AAB60004000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60004010001"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["72AAB60004000001"]
+			icon: { id: "create:track_station" }
+			id: "72AAB60004000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60004010002"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["72AAB60004000002"]
+			icon: { id: "aeronautics:andesite_propeller" }
+			id: "72AAB60004000003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60004010003"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
 	]
 }

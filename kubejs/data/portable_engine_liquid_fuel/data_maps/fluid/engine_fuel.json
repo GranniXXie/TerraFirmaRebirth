@@ -2,19 +2,43 @@
   "replace": false,
   "values": {
     "immersiveengineering:biodiesel": {
-      "burn_time": 40000
+      "burn_time": 18000
     },
-    "immersiveengineering:high_power_biodiesel": {
-      "burn_time": 80000
+    "createdieselgenerators:biodiesel": {
+      "burn_time": 18000
     },
     "createdieselgenerators:diesel": {
       "burn_time": 20000
     },
     "createdieselgenerators:gasoline": {
-      "burn_time": 16000
+      "burn_time": 24000
     },
-    "createdieselgenerators:biodiesel": {
-      "burn_time": 18000
+    "immersiveengineering:plantoil": {
+      "burn_time": 8000
+    },
+    "createdieselgenerators:plant_oil": {
+      "burn_time": 8000
+    },
+    "electroenergetics:plant_oil": {
+      "burn_time": 8000
+    },
+    "firmalife:soybean_oil": {
+      "burn_time": 8000
+    },
+    "tfc:olive_oil": {
+      "burn_time": 8000
+    },
+    "tfc:canola_oil": {
+      "burn_time": 8000
+    },
+    "immersiveengineering:ethanol": {
+      "burn_time": 12000
+    },
+    "createdieselgenerators:ethanol": {
+      "burn_time": 12000
+    },
+    "createdieselgenerators:crude_oil": {
+      "burn_time": 4000
     }
   }
 }

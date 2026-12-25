@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "LBL",
+    " L "
+  ],
+  "key": {
+    "S": {
+      "tag": "c:strings"
+    },
+    "L": {
+      "tag": "tfc:lumber"
+    },
+    "B": {
+      "item": "tfc:ceramic/bowl"
+    }
+  },
+  "result": {
+    "id": "tfcr_fixes:travel_lunch",
+    "count": 1
+  }
+}

@@ -1,12 +1,18 @@
 ServerEvents.tags('fluid', event => {
-    // 宇航学火箭燃料：沉浸工程生物燃油
-    // 宇航学燃料机制 = rocketnautics:rocket_fuel 流体标签，进标签即可用，消耗速率由模组配置统一控制
-    // 火箭不能用岩浆（从标签移除），只能烧正经燃料
-    event.remove('rocketnautics:rocket_fuel', 'minecraft:lava')
-    event.add('rocketnautics:rocket_fuel', [
-        'immersiveengineering:biodiesel',
-        'immersiveengineering:high_power_biodiesel'
+    // Match TFC olive and canola oils. Industrial consumers share the tag.
+    event.add('c:plantoil', 'firmalife:soybean_oil')
+    event.add('aeronautical_diesel:fuels', [
+        'tfc:olive_oil', 'tfc:canola_oil', 'firmalife:soybean_oil',
+        'immersiveengineering:plantoil', 'immersiveengineering:ethanol', 'electroenergetics:plant_oil',
+        'immersiveengineering:biodiesel', 'immersiveengineering:high_power_biodiesel'
     ])
+
+    // Keep native refined petroleum and gas tags. Agricultural fuel needs upgrading.
+    event.remove('rocketnautics:rocket_fuel', [
+        'minecraft:lava', 'minecraft:flowing_lava',
+        'immersiveengineering:biodiesel', 'createdieselgenerators:biodiesel'
+    ])
+    event.add('rocketnautics:rocket_fuel', 'immersiveengineering:high_power_biodiesel')
 
     // 木桶可盛装的流体扩充（TFC 默认只放行 ingredients 标签里的食用流体）
     // 主要是引擎燃料类，玩家需要桶装转移给便携引擎/喷气背包加注

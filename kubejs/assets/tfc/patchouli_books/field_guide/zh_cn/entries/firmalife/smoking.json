@@ -1,0 +1,54 @@
+{
+  "name": "烟熏",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/venison.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在两根结实的柱子之间留三格，拿三根羊毛纱右键柱子内侧。羊毛纱会拉成一条水平线。$(br2)把篝火放在中间那段线的正下方，取下锅和烤架。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "PSSSP"
+          ],
+          [
+            "P   P"
+          ],
+          [
+            "P F P"
+          ],
+          [
+            "RR0RR"
+          ]
+        ],
+        "mapping": {
+          "P": "tfc:wood/log/oak",
+          "S": "firmalife:wool_string[axis=x]",
+          "F": "tfc:firepit[lit=true]",
+          "R": "tfc:rock/bricks/granite",
+          "0": "tfc:rock/bricks/granite"
+        }
+      },
+      "name": "烟熏",
+      "text": "线和火之间空一格，两根柱子中间空三格。",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先拿新鲜生肉或生鱼试做。每份加 125 mB 卤水，在大桶里密封。完成后，手持带「卤水卤制」的肉右键正对篝火的线段。$(br2)抹盐不能代替浸卤水。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每段最多挂八份同种肉。下面六格内要有篝火，烧原木并持续加热八个游戏小时。$(br2)加肉、取肉或火冷都会重置时间。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "空手右键取一份，蹲下空手右键取整批。$(br2)支持烟熏的奶酪可直接挂，肉要先卤制。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 15
+}

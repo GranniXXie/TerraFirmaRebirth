@@ -15,6 +15,21 @@
       "burnTime": 36,
       "superHeat": true,
       "amountConsumedPerTick": 1
+    },
+    "createdieselgenerators:biodiesel": {
+      "burnTime": 24,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "createdieselgenerators:diesel": {
+      "burnTime": 28,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "createdieselgenerators:gasoline": {
+      "burnTime": 22,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
     }
   }
 }

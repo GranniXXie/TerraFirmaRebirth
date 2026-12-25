@@ -948,5 +948,18 @@
 			x: 8.5d
 			y: -2.5d
 		}
+		{
+			dependencies: ["098B2C65DDD98688"]
+			id: "72AAB60002000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60002010001"
+				item: { count: 1, id: "tfcr_fixes:travel_lunch" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
 	]
 }

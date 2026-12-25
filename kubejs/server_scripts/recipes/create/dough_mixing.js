@@ -5,21 +5,34 @@
 ServerEvents.recipes(event => {
     const grains = ['barley', 'maize', 'oat', 'rice', 'rye', 'wheat']
 
-    // TFC 粗面团：面粉 + 100mb 水 → 1 面团（恢复 3.4.2 时期的自动化，玩家点名要求）
+    // 与手作保持相同的新鲜度门槛。标签、物品和流体需要显式区分。
+    const usable = part => ({ type: 'tfc:and', children: [part, { type: 'tfc:not_rotten' }] })
+
+    // TFC 粗面团：面粉 + 100 mB 水 → 1 面团
     grains.forEach(g => {
-        event.recipes.create.mixing(
-            `tfc:food/${g}_dough`,
-            [`tfc:food/${g}_flour`, Fluid.of('minecraft:water', 100)]
-        ).id(`kubejs:mixing/dough/${g}`)
+        event.custom({
+            type: 'create:mixing',
+            ingredients: [
+                usable({ item: `tfc:food/${g}_flour` }),
+                { type: 'neoforge:single', fluid: 'minecraft:water', amount: 100 }
+            ],
+            results: [{ id: `tfc:food/${g}_dough`, count: 1 }]
+        }).id(`kubejs:mixing/dough/${g}`)
     })
 
     // firmalife 面包面团：面粉 + 100mb 酵种液 + 甜味剂 → 2 面团
     //（手工版 4 个，自动化减半防止纯挂机白嫖，与手工作坊保持差价）
     grains.forEach(g => {
-        event.recipes.create.mixing(
-            Item.of(`firmalife:food/${g}_dough`, 2),
-            [`tfc:food/${g}_flour`, Fluid.of('firmalife:yeast_starter', 100), '#tfc:foods/sweeteners']
-        ).id(`kubejs:mixing/bread_dough/${g}`)
+        // 字符串形式的甜味料标签会被流体优先的配方解析器读成 1000 mB。
+        event.custom({
+            type: 'create:mixing',
+            ingredients: [
+                usable({ item: `tfc:food/${g}_flour` }),
+                usable({ tag: 'tfc:foods/sweeteners' }),
+                { type: 'neoforge:single', fluid: 'firmalife:yeast_starter', amount: 100 }
+            ],
+            results: [{ id: `firmalife:food/${g}_dough`, count: 2 }]
+        }).id(`kubejs:mixing/bread_dough/${g}`)
     })
 
     // 蓝冰链起点：4 雪块 + 1000mb 水（不加热）→ 4 冰

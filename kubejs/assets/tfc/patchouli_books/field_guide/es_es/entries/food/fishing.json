@@ -1,0 +1,69 @@
+{
+  "name": "Pesca",
+  "category": "tfc:food",
+  "icon": "tfc:metal/fishing_rod/copper",
+  "read_by_default": true,
+  "sortnum": 18,
+  "extra_recipe_mappings": {
+    "tag:c:tools/fishing_rod": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Dos tipos de caña",
+      "text": "Tres ramitas bastan para una $(l:tfcr/angler)caña artesanal$(). Usa aparejos propios y el Diario de pesca.$(br2)La caña metálica sigue funcionando. Lleva anzuelo. Ponle cebo donde veas peces nadando.$(br2)Para aguas profundas, consulta las $(l:food/fishing#trapping)nasas$() y las $(l:food/fishing#buoys)boyas$()."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/fish_hook/copper",
+      "text": "Forja un anzuelo de cobre en el $(l:metalworking/anvils)yunque$(). También sirve para la caña artesanal."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Caña de cobre",
+      "text": "Usa cebo pequeño. El grande requiere una caña de hierro forjado o superior.",
+      "recipe": "tfc:crafting/metal/fishing_rod/copper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Poner el cebo",
+      "text": "En supervivencia, abre el inventario. Toma semillas de trigo y haz clic derecho sobre la caña de cobre. Revisa su descripción.$(br2)El pescado crudo es cebo grande. Puedes usarlo con cañas de hierro forjado o de acero de cualquier tipo.$(br2)Para el cebo en la otra mano, consulta la $(l:tfcr/angler)caña artesanal$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Recoger el sedal",
+      "text": "Apunta cerca de los peces y pulsa $(k:key.use) para lanzar. Cuando piquen, pulsa $(k:key.use) a intervalos. Vigila la barra. Si tiras muy rápido, el pez se escapa.$(br2)Para registrar la especie y la estación en el Diario de campo, usa la caña artesanal."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/fishing.png"
+      ],
+      "text": "La barra de la caña sustituye a la de experiencia."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Nasa",
+      "text": "Puedes capturar langostas, cangrejos de río, isópodos y cangrejos herradura.",
+      "anchor": "trapping",
+      "recipe": "tfc:crafting/lobster_trap"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Revisar la nasa",
+      "text": "Pon la nasa bajo el agua cerca de los crustáceos y pulsa $(k:key.use) con bacalao crudo.$(br2)Un cebo dura hasta tres capturas. La nasa se cierra al llenarse o al quedarse sin cebo. Usa $(k:key.use) con la mano vacía para recogerlo todo antes de recargar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Boyas",
+      "text": "La boya te permite localizar la nasa y bajarla a mayor profundidad.",
+      "anchor": "buoys",
+      "recipe": "tfc:crafting/buoy/red"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bajar la nasa",
+      "text": "Con la nasa en la mano, pulsa $(k:key.use) sobre la boya. Cada cuerda que añadas la baja un bloque.$(br2)Al volver, usa la boya con la mano vacía para subir la nasa y recuperar la cuerda."
+    }
+  ]
+}

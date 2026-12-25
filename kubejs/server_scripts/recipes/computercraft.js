@@ -34,17 +34,13 @@ ServerEvents.recipes(event => {
     event.shaped('16x minecraft:glass_pane', ['GGG', 'GGG'], { G: 'minecraft:glass' })
         .id('kubejs:crafting/glass_pane')
 
-    // ---- 海龟工具升级：钻石 → 红钢（普通）/ 蓝钢（高级）----
+    // ---- 海龟工具升级：钻石 → 红钢或蓝钢，两种机型均可----
     // CC 的升级装配由特殊配方（turtle_upgrade）+ 数据文件（computercraft/turtle_upgrade/*.json）
     // 驱动，EMI 里的组合配方只是展示（impostor 类型永远不可合成，CC 官方设计）。
     // 原数据文件只认拿不到的钻石工具 → 海龟永远装不上工具。
     // 现由 kubejs/data/kubejs/computercraft/turtle_upgrade/red|blue_steel_*.json 注册
     // 群峦红/蓝钢工具，显示配方由 data/computercraft/recipe/turtle_* 覆盖同步。
-    // 巧匠海龟（工作台升级）：原版工作台被 TFC 禁用，无法注册为升级项，直接隐藏展示配方。
-    ;[
-        'computercraft:turtle_normal/minecraft/crafting_table',
-        'computercraft:turtle_advanced/minecraft/crafting_table'
-    ].forEach(id => event.remove({ id: id }))
+    // 巧匠海龟使用任意群峦工作台，保留原升级 ID 兼容老存档。
 
     // ---- CC:C Bridge ----
     // 幻翼人偶：皮革胸甲 → 皮革（皮革甲被TFC禁用）

@@ -9,9 +9,67 @@
     },
     {
       "type": "patchouli:multiblock",
-      "multiblock_id": "firmalife:cellar",
-      "name": "Пример погреба",
-      "text": "Старая схема. Станция не нужна; закройте проёмы изолирующими блоками.",
+      "multiblock": {
+        "pattern": [
+          [
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO"
+          ],
+          [
+            "_SSSSSSS",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_SSSSSSS"
+          ],
+          [
+            "_MMMMMMM",
+            "_M_____M",
+            "_M_____M",
+            "UU_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_MMMMMMM",
+            "_M____HM",
+            "_M_____M",
+            "DD_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "0RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR"
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:rock/bricks/chalk",
+          "M": "tfc:mud_bricks/alfisol",
+          "R": "tfc:rock/bricks/basalt",
+          "S": "firmalife:sealed_bricks",
+          "O": "tfc:wood/planks/oak",
+          "U": "firmalife:sealed_brick_door[half=upper,facing=south]",
+          "D": "firmalife:sealed_brick_door[half=lower,facing=south]",
+          "H": "firmalife:wood/food_shelf/oak[facing=north]"
+        }
+      },
+      "name": "Вход в погреб",
+      "text": "Начало на пороге из мелового кирпича. Двери идут подряд. Внутри 5×5, высота 3 блока.",
       "enable_visualize": true
     },
     {
@@ -21,11 +79,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Получите $(thing)воск$() с помощью $(l:firmalife/beekeeping)пчеловодства$(). Начните с досок, камня или цельных блоков саманного кирпича (0,55), затем замените их вощёными кирпичами (0,75). У стекла и металла всего 0,25.$(br2)Множитель 4× действует на двойную дверь, а не на весь погреб. Здесь можно $(l:firmalife/cheese#aging)выдерживать сыр$()."
+      "text": "Получите $(thing)воск$() с помощью $(l:firmalife/beekeeping)пчеловодства$(). Начните с досок, камня или цельных блоков саманного кирпича (0,55), затем замените их вощёными кирпичами (0,75). У стекла и металла всего 0,25.$(br2)Двери идут подряд без промежутка. Две створки рядом бонуса не дают. В 4 раза растёт только сопротивление дверей. Здесь можно $(l:firmalife/cheese#aging)выдерживать сыр$()."
     },
     {
       "type": "patchouli:text",
       "text": "Поставьте внутри $(l:firmalife/food_shelves)полки для еды$(), $(l:firmalife/hangers)вешалки$() или большие сосуды. Бонус зависит от $(thing)температуры внутри$(): при ≤ 16°C — первая ступень, при ≤ 8°C — вторая, при ≤ 0°C — третья. Выше 16°C бонуса нет.$(br2)Проверка изнутри: $(thing)/flhc cellar info$() (с правами уровня 2)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:blue_ice",
+      "text": "Пол из $(thing)синего льда$() охлаждает погреб. Два ряда из пяти дают 3,2°C, весь пол от четырёх блоков даёт 8°C. Стены, второй слой и теплицы не учитываются. Еда всё ещё портится."
     }
   ],
   "read_by_default": true,

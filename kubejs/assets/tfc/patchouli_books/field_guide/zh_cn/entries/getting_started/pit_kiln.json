@@ -1,0 +1,33 @@
+{
+  "name": "坑窑",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/gui/book/icons/pit_kiln.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在户外挖一个一格宽、一格深的坑。四周和底部用实心方块围好，坑口别盖。$(br2)坑窑用来烧陶。每次放最多四件小陶坯，大件单独放。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "准备八束干草、八根原木和一个$(l:getting_started/firepit#firestarter)取火器$()。$(br2)手持陶坯，对准坑底按 $(k:tfc.key.place_block)。移动准星，分开放好其余陶坯。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先右键铺八束干草，再右键放八根原木。点燃顶部，等火自然熄灭后收取。$(br2)预计用时 $(cfg:pitKilnTicks)，最高温度 $(cfg:pitKilnTemperature)。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/pit_kiln_1.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_2.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_3.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_4.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_5.png"
+      ],
+      "text": "从陶坯到点火，翻看各个阶段。",
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

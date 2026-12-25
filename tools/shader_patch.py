@@ -65,6 +65,37 @@ def add_ids(name: str, original: bytes, groups: dict[str, list[str]]) -> tuple[b
     return (text.rstrip("\r\n") + newline + SIGN + newline).encode("utf-8"), added
 
 
+def add_preset(target: Path) -> None:
+    if target.name == BSL:
+        settings = Path(__file__).resolve().parent / "presets" / (target.name + ".txt")
+        profile = target.with_name(target.name + ".txt")
+        if not profile.exists():
+            with profile.open("xb") as output_settings:
+                output_settings.write(settings.read_bytes())
+
+
+def bsl_uniforms(original: bytes) -> bytes:
+    # BSL guards the shader expression behind MC_VERSION >= 12109, but
+    # the Voxy declaration asks Iris 1.21.1 for this uniform unconditionally.
+    digest = hashlib.sha256(original).hexdigest()
+    if digest == "b3f4ce22d20570b22e95e05c46e192f69a63c8bbf11d09b9472e04f08dcd4b58":
+        return original
+    if digest != "6ddfc15933c10a91c025343afd9d179fc293f7d93d58c6370aa827c9819507a6":
+        raise ValueError("Review upstream BSL Voxy declarations before patching.")
+    return re.sub(rb'(?m)^[ \t]*"endFlashIntensity",\r?\n', b"", original)
+
+
+def bsl_oit(original: bytes) -> bytes:
+    # Colorwheel 1.3.3 falls back to RGBA8 on the invalid RGBA86 enum.
+    # Name that format explicitly. Do not change the final BSL light target.
+    digest = hashlib.sha256(original).hexdigest()
+    if digest == "78b54262f91f221771d39bfc6f6232c12fbe5864bb5b2bc6660759ca113148f9":
+        return original
+    if digest != "3692258ba21087b87a50dcfac9e1dcf56e41817cfeccb3612f71ecb8b194154c":
+        raise ValueError("Review upstream BSL OIT declarations before patching.")
+    return original.replace(b"RGBA86", b"RGBA8")
+
+
 def patch(source: Path, output: Path) -> None:
     if output.resolve() == source.resolve():
         raise ValueError("Choose a separate destination.")
@@ -86,25 +117,39 @@ def patch(source: Path, output: Path) -> None:
                 raise ValueError(f"Expected one shader block map in {name}")
             member = maps[0]
             result, added = add_ids(name, original.read(member), groups)
-            if not added:
-                print(f"{name} already patched")
+            changed = {member: result} if added else {}
+            if name == BSL:
+                uniforms = "shaders/program/voxy.json"
+                raw = original.read(uniforms)
+                cleaned = bsl_uniforms(raw)
+                if cleaned != raw:
+                    changed[uniforms] = cleaned
+                oit = "shaders/colorwheel.properties"
+                raw = original.read(oit)
+                cleaned = bsl_oit(raw)
+                if cleaned != raw:
+                    changed[oit] = cleaned
+            if not changed:
+                add_preset(dest)
+                print(f"{name} already patched. Keep the input archive.")
                 continue
             with zipfile.ZipFile(buf, "w") as out:
                 out.comment = original.comment
                 for info in original.infolist():
-                    payload = result if info.filename == member else original.read(info)
+                    payload = changed[info.filename] if info.filename in changed else original.read(info)
                     out.writestr(copy.copy(info), payload)
             with zipfile.ZipFile(buf) as check:
                 if check.testzip() or check.namelist() != original.namelist():
                     raise ValueError(f"Archive failed verification for {name}")
                 for info in original.infolist():
-                    if info.filename != member and check.read(info.filename) != original.read(info):
+                    if check.read(info.filename) != changed.get(info.filename, original.read(info)):
                         raise ValueError(f"Unexpected change to {info.filename}")
                 if add_ids(name, check.read(member), groups) != (result, 0):
                     raise ValueError("Repeat application would change the archive.")
         with dest.open("xb") as handle:
             handle.write(buf.getvalue())
-        print(f"{name} added {added} material selectors")
+        add_preset(dest)
+        print(f"{name} added {added} material selectors. Updated {list(changed)}")
     if not found:
         raise FileNotFoundError("None of the supported local shader archives are present.")
 

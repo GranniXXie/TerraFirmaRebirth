@@ -1,4 +1,4 @@
-"""Compare the tested 1.1.0 client jars and locally adapted shaders with an instance.
+"""Compare a TFCR2 1.1.0 client or dedicated server to the corresponding inventory.
 
 This works offline. No JAR code is loaded. Additional shader packs are fine.
 This command verifies the binary inventory. Review world and configuration changes separately.
@@ -10,7 +10,7 @@ import hashlib
 import re
 from pathlib import Path
 
-LOCK = Path(__file__).resolve().parents[1] / "docs/codex/2026-12-25/client.sha256"
+INVENTORY = Path(__file__).resolve().parents[1] / "docs/codex"
 
 
 def digest(file: Path) -> str:
@@ -24,13 +24,19 @@ def digest(file: Path) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("instance", type=Path)
+    parser.add_argument("--server", action="store_true", help="use the dedicated server inventory")
+    parser.add_argument("--previous", action="store_true", help="check the earlier 2026-12-25 client")
     args = parser.parse_args()
+    if args.server and args.previous:
+        parser.error("The previous inventory is for clients only")
+    folder = INVENTORY / ("2026-12-25" if args.previous else "2026-12-26")
+    lock = folder / ("server.sha256" if args.server else "client.sha256")
     if not (args.instance / "mods").is_dir():
-        parser.error("Choose the client instance containing mods/")
+        parser.error("Choose an instance containing mods/")
     expected = {}
-    for line in LOCK.read_text(encoding="utf-8-sig").splitlines():
+    for line in lock.read_text(encoding="utf-8-sig").splitlines():
         row = re.fullmatch(r"([0-9a-f]{64})  (mods/[^/\\:]+\.jar|shaderpacks/[^/\\:]+\.zip)", line)
-        if not row or row[2] in expected:
+        if not row or row[2] in expected or (args.server and not row[2].startswith("mods/")):
             parser.error("Malformed or duplicate inventory entry")
         expected[row[2]] = row[1]
     if not expected:

@@ -1,0 +1,46 @@
+{
+  "name": "Caña artesanal",
+  "category": "tfc:tfcr",
+  "icon": "handson_tfc_fishing:rod",
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "handson_tfc_fishing:angler_journal": 3,
+    "handson_tfc_fishing:bone_hook": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Tres ramitas",
+      "text": "La primera caña viene con el Diario de pesca. La $(l:food/fishing)caña metálica$() se ceba de otra forma.",
+      "recipe": "handson_tfc_fishing:rod"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "El aparejo",
+      "text": "Combina hueso y pedernal. Agáchate y haz clic derecho con la caña para poner sedal, flotador y anzuelo. Lanza con semillas de trigo en la otra mano.",
+      "recipe": "handson_tfc_fishing:cork_float"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "La picada",
+      "text": "Pulsa $(k:key.use) al hundirse el flotador. Si el pez tira a la izquierda, mueve a la derecha. Si el sedal se vuelve rojo, afloja y vuelve a tirar.$(br2)Refuerza la caña con yute y luego con madera de fresno. Para aprovechar el cebo grande usa hierro forjado o mejor."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Dos diarios",
+      "text": "Guarda el aparejo en la cesta. Consulta tus récords en el Diario de pesca.$(br2)Pulsa $(k:key.tfcr_field_notes.open) y elige el pez del Diario de campo. Las marcas azules indican la estación. Se registra tu posición en la orilla.",
+      "item": "handson_tfc_fishing:tackle_basket"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Aguas dulces",
+      "text": "Busca salmón en ríos o lagos con una media de −8 a 12 °C y 250–500 mm de lluvia. La trucha de lago prefiere agua quieta.$(br2)La temporada alta va de mayo a octubre locales. Al cruzar el ecuador cambia seis meses. Comprueba también profundidad y cebo."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "En el mar",
+      "text": "Cuenta los bloques de agua bajo el flotador. El bacalao necesita al menos cinco y una media máxima de 18 °C. El pez globo necesita tres y 10 °C o más. El tropical, tres y 18 °C o más.$(br2)Un pez da hasta cuatro porciones. Planifica la vuelta antes de que se estropeen."
+    }
+  ]
+}

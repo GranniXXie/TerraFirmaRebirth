@@ -24,16 +24,23 @@ ServerEvents.recipes(event => {
         return event.custom(squeezer_json(result, input, energy))
     }
 
-    //生物柴油倍率20
-    const n = 20
-
+    // One press or fermenter batch per side. The catalyst stays in its own slot.
     refinery(
-        Fluid.of("immersiveengineering:biodiesel", 16*n),
-        fluidTag("#c:plantoil", 8),
-        fluidTag("#c:ethanol", 8),
-        "#c:dusts/saltpeter",
-        80*n
+        Fluid.of('immersiveengineering:biodiesel', 160),
+        fluidTag('#c:plantoil', 80),
+        fluidTag('#c:ethanol', 80),
+        '#c:dusts/saltpeter',
+        1600
     ).id('immersiveengineering:refinery/biodiesel')
+
+    // Independent agricultural upgrade. Keep IE's original potion recipe for old lines.
+    refinery(
+        Fluid.of('immersiveengineering:high_power_biodiesel', 1000),
+        fluidTag('#c:biodiesel', 900),
+        fluidTag('#c:ethanol', 100),
+        'immersiveengineering:dust_hop_graphite',
+        6400
+    ).id('kubejs:refinery/flight_biodiesel')
 
     //甘蔗乙醇恢复 3.4 的 200mB（1.21 上游统一砍成 80mB，此处对齐 3.4：甘蔗是高级乙醇作物）
     event.custom({

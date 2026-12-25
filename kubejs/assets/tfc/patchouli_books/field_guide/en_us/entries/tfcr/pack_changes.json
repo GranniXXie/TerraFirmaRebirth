@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Voxy starts at 128 chunks. To disable it, use the spyglass quest in Chapter 0.$(br2)Animal Harness replaces the old carts; no automatic conversion. Up to four adults per hitch, familiarity ≥30%. Bond with equines first. Driving tips follow later in this entry. Iron, copper and dyed handles and recoloring are available.",
+      "text": "Voxy starts at 64 chunks. Use the spyglass in Chapter 0 to switch distant terrain on or off.$(br2)Animal Harness replaces the old carts; no automatic conversion. Up to four adults per hitch, familiarity ≥30%. Bond with equines first. Driving tips follow later in this entry. Iron, copper and dyed handles and recoloring are available.",
       "title": "1.1.0release"
     },
     {
@@ -32,7 +32,7 @@
     {
       "type": "patchouli:text",
       "title": "World & Survival",
-      "text": "World curvature changes the horizon. A portal from the Nether limits your return coordinates to ±19500. If you live farther out, plan a route home before leaving.$(br2)Take a thermometer and mark camp. Use $(k:corpse.death_history) to check a previous death."
+      "text": "Cross the date line east or west to wrap around. The route gets shorter near the poles. Keep going after the crossing.$(br2)Mark camp. After a death press $(k:corpse.death_history) for the last location."
     },
     {
       "type": "patchouli:text",
@@ -98,7 +98,7 @@
       "type": "patchouli:text",
       "anchor": "distance",
       "title": "Longer views",
-      "text": "In Video Settings, open Voxy → Rendering. Set Render Distance to 192, up from 128. Repeat the same route. Try 256 only if travel stays smooth.$(br2)If new terrain stutters, return to 128 or switch off Voxy with the spyglass in chapter 0."
+      "text": "For a longer view, go to Video Settings → Voxy → Rendering. Raise Render Distance from 64 to 96. Turn the camera on the way out and back. Try 128 only if it stays smooth.$(br2)If new terrain stutters, return to 64 or repeat the route without shaders."
     },
     {
       "type": "patchouli:text",

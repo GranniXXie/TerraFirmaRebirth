@@ -22,6 +22,53 @@ def read(path: Path) -> str:
     return path.read_text(encoding="utf-8-sig")
 
 
+
+def book_layout(lang, s, graph, errors):
+    """Check the book per objective. An image count alone can hide swapped diagrams."""
+    row = re.compile(r'(?m)^\tquest\.([0-9A-F]+)\.quest_desc: (\[.*\]|\[\n(?:\t\t.*\n)*\t\])$')
+    image_line = re.compile(
+        r"\{image:kubejs:([a-z0-9_/.-]+\.png) width:([1-9]\d*) height:([1-9]\d*) align:(?:center|1)(?: fit:true)?\}"
+    )
+    result = {}
+    for n, line in enumerate(s.splitlines(), 1):
+        # A bare ampersand followed by a space renders FTB's entire line as "Invalid formatting!".
+        # URLs and &6, &r, etc. remain valid.
+        if re.search(r"(?<!\\)&\s", line):
+            errors.append(f"{lang} line {n} bare ampersand before a space")
+        if "invalid formatting!" in line.lower() or "\ufffd" in line:
+            errors.append(f"{lang} line {n} damaged text")
+    for qid, raw in row.findall(s):
+        parts = [json.loads(x) for x in re.findall(r'"(?:\\.|[^"\\])*"', raw) if x != '""']
+        if not any(line.strip() and not line.startswith("{image:") for line in parts):
+            errors.append(f"{lang} {qid} no instructions")
+        images = []
+        for line in parts:
+            if "{image:" not in line:
+                continue
+            hit = image_line.fullmatch(line)
+            if not hit or ".." in hit[1] or not hit[1].startswith("textures/"):
+                errors.append(f"{lang} {qid} invalid image directive {line[:100]}")
+                continue
+            images.append(line)
+            if lang != LANGS[0]:
+                continue
+            p = ASSETS / "kubejs" / hit[1]
+            if not p.is_file():
+                continue
+            with p.open("rb") as stream:
+                head = stream.read(24)
+            width = int.from_bytes(head[16:20], "big")
+            height = int.from_bytes(head[20:24], "big")
+            if head[:8] != b"\x89PNG\r\n\x1a\n" or width * height == 0:
+                errors.append(f"{lang} {qid} not a usable PNG {p.name}")
+            elif "/workshop/" in hit[1] and abs(width * int(hit[3]) / (height * int(hit[2])) - 1) > 0.03:
+                errors.append(f"{lang} {qid} distorted illustration {p.name}")
+        result[qid] = images
+    for qid in sorted(set(graph) ^ set(result)):
+        errors.append(f"{lang} {qid} no matching objective/description")
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--registry", type=Path)
@@ -89,6 +136,7 @@ def main() -> int:
         visit(node)
     refkeys = None
     refimages = None
+    first_layout = None
     for lang in LANGS:
         s = read(Q / f"lang/{lang}.snbt")
         keys = re.findall(r"(?m)^\t([a-zA-Z_]+\.\S+?): ", s)
@@ -98,6 +146,12 @@ def main() -> int:
             refkeys = set(keys)
         for missing in sorted((refkeys ^ set(keys)) | (required - set(keys))):
             errors.append(f"{lang} key mismatch {missing}")
+        layout = book_layout(lang, s, graph, errors)
+        if first_layout is None:
+            first_layout = layout
+        for qid, lines in first_layout.items():
+            if layout.get(qid) != lines:
+                errors.append(f"{lang} {qid} different images, order or display size")
         images = re.findall(r"{image:kubejs:([^ }\n]+)", s)
         if refimages is None:
             refimages = collections.Counter(images)
@@ -124,7 +178,7 @@ def main() -> int:
             errors.append(f"Missing tip translation in {lang}")
     print(f"{len(ids)} translated loading tips")
     print(f"{len(chapter_files)} chapters, {len(graph)} quest nodes, {len(counts)} unique IDs, "
-          f"{len(refkeys)} keys per locale, {len(refimages)} illustrations")
+          f"{len(refkeys)} keys per locale, {sum(map(len, first_layout.values()))} images ({len(refimages)} unique)")
     if errors:
         print(f"{len(errors)} findings")
         print("\n".join(sorted(set(errors))[:25]))

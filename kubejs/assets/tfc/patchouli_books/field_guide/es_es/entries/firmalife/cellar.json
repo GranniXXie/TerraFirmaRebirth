@@ -9,9 +9,67 @@
     },
     {
       "type": "patchouli:multiblock",
-      "multiblock_id": "firmalife:cellar",
-      "name": "Ejemplo de bodega",
-      "text": "Esquema antiguo. Omite la estación y tapa los huecos con bloques aislantes.",
+      "multiblock": {
+        "pattern": [
+          [
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO",
+            "_OOOOOOO"
+          ],
+          [
+            "_SSSSSSS",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_S_____S",
+            "_SSSSSSS"
+          ],
+          [
+            "_MMMMMMM",
+            "_M_____M",
+            "_M_____M",
+            "UU_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_MMMMMMM",
+            "_M____HM",
+            "_M_____M",
+            "DD_____M",
+            "_M_____M",
+            "_M_____M",
+            "_MMMMMMM"
+          ],
+          [
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "0RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR",
+            "_RRRRRRR"
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:rock/bricks/chalk",
+          "M": "tfc:mud_bricks/alfisol",
+          "R": "tfc:rock/bricks/basalt",
+          "S": "firmalife:sealed_bricks",
+          "O": "tfc:wood/planks/oak",
+          "U": "firmalife:sealed_brick_door[half=upper,facing=south]",
+          "D": "firmalife:sealed_brick_door[half=lower,facing=south]",
+          "H": "firmalife:wood/food_shelf/oak[facing=north]"
+        }
+      },
+      "name": "Entrada a la bodega",
+      "text": "Empieza en el umbral de ladrillos de creta. Las puertas van en fila. Interior de 5×5 y 3 de alto.",
       "enable_visualize": true
     },
     {
@@ -21,11 +79,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Consigue $(thing)cera$() mediante la $(l:firmalife/beekeeping)apicultura$(). Empieza con tablones, piedra o bloques enteros de adobe (0,55) y mejora con ladrillos sellados (0,75). El cristal y los bloques de metal solo dan 0,25.$(br2)El factor 4× de la puerta doble no se aplica a toda la sala. Aquí puedes $(l:firmalife/cheese#aging)madurar queso$()."
+      "text": "Consigue $(thing)cera$() mediante la $(l:firmalife/beekeeping)apicultura$(). Empieza con tablones, piedra o bloques enteros de adobe (0,55) y mejora con ladrillos sellados (0,75). El cristal y los bloques de metal solo dan 0,25.$(br2)Pon una puerta justo detrás de otra, sin hueco. Una al lado de la otra no da ventaja. Solo se cuadruplica la resistencia de la puerta. Aquí puedes $(l:firmalife/cheese#aging)madurar queso$()."
     },
     {
       "type": "patchouli:text",
       "text": "Coloca dentro $(l:firmalife/food_shelves)estantes$(), $(l:firmalife/hangers)colgadores$() o vasijas grandes. Mira la $(thing)temperatura efectiva$(): la conservación empieza a ≤ 16°C, pasa al nivel 2 a ≤ 8°C y al 3 a ≤ 0°C. Por encima de 16°C no hay bonificación.$(br2)Compruébalo desde dentro con $(thing)/flhc cellar info$() (permiso de nivel 2)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:blue_ice",
+      "text": "Pon $(thing)hielo azul$() en el suelo. Dos filas de cinco restan 3,2°C. Todo el suelo con al menos cuatro bloques resta 8°C. No cuentan paredes, capas extra ni invernaderos. La comida aún se estropea."
     }
   ],
   "read_by_default": true,

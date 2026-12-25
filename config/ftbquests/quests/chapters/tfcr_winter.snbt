@@ -1,0 +1,147 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfcr_winter"
+	group: "47652EC60BA7B927"
+	icon: { id: "tfcr_expeditions:field_log" }
+	id: "72AABA0000000000"
+	images: [ ]
+	order_index: 92
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "tfcr_expeditions:field_log" }
+			id: "72AABA0000000001"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/arrival"
+				criterion: ""
+				icon: { id: "tfcr_expeditions:field_log" }
+				id: "72AABA0000010001"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: -0.9d
+		}
+		{
+			dependencies: ["72AABA0000000001"]
+			icon: { id: "tfc:firestarter" }
+			id: "72AABA0000000002"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/kindle"
+				criterion: ""
+				icon: { id: "tfc:firestarter" }
+				id: "72AABA0000010002"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: -0.9d
+		}
+		{
+			dependencies: ["72AABA0000000002"]
+			icon: { id: "tfc:firepit" }
+			id: "72AABA0000000003"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/shelter"
+				criterion: ""
+				icon: { id: "tfc:firepit" }
+				id: "72AABA0000010003"
+				type: "advancement"
+			}]
+			x: 0.8999999999999999d
+			y: -0.9d
+		}
+		{
+			dependencies: ["72AABA0000000003"]
+			icon: { id: "minecraft:leather_chestplate" }
+			id: "72AABA0000000004"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/outfit"
+				criterion: ""
+				icon: { id: "minecraft:leather_chestplate" }
+				id: "72AABA0000010004"
+				type: "advancement"
+			}]
+			x: 2.5999999999999996d
+			y: -0.9d
+		}
+		{
+			dependencies: ["72AABA0000000004"]
+			icon: { id: "tfcr_fixes:travel_lunch" }
+			id: "72AABA0000000005"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/supplies"
+				criterion: ""
+				icon: { id: "tfcr_fixes:travel_lunch" }
+				id: "72AABA0000010005"
+				type: "advancement"
+			}]
+			x: 2.5999999999999996d
+			y: 0.9d
+		}
+		{
+			dependencies: ["72AABA0000000005"]
+			icon: { id: "tfc:thermometer" }
+			id: "72AABA0000000006"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/survey"
+				criterion: ""
+				icon: { id: "tfc:thermometer" }
+				id: "72AABA0000010006"
+				type: "advancement"
+			}]
+			x: 0.8999999999999999d
+			y: 0.9d
+		}
+		{
+			dependencies: ["72AABA0000000006"]
+			icon: { id: "minecraft:campfire" }
+			id: "72AABA0000000007"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/beacon"
+				criterion: ""
+				icon: { id: "minecraft:campfire" }
+				id: "72AABA0000010007"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: 0.9d
+		}
+		{
+			dependencies: ["72AABA0000000007"]
+			icon: { id: "minecraft:compass" }
+			id: "72AABA0000000008"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AABA0000020008"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "gear"
+			tasks: [{
+				advancement: "tfcr_expeditions:winter/return"
+				criterion: ""
+				icon: { id: "minecraft:compass" }
+				id: "72AABA0000010008"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 0.9d
+		}
+	]
+}

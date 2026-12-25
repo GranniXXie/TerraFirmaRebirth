@@ -109,6 +109,8 @@ ServerEvents.recipes(event => {
 
     //附属自带的 tfc_ie_addon:arcfurnace/steel 只认焦炭粉，重写为兼容石墨粉（对齐 3.4）
     event.remove({ id: 'tfc_ie_addon:arcfurnace/steel' })
+    event.remove({ id: 'immersiveengineering:arcfurnace/steel' })
+    // OEI 统一铁锭后，避免焦炭粉再匹配第二个产钢配方。
     arc_furnace(
         "tfc:metal/ingot/steel",
         "#c:ingots/wrought_iron",

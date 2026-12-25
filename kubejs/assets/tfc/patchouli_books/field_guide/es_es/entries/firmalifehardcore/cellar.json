@@ -10,7 +10,7 @@
     {
       "type": "patchouli:text",
       "title": "Resistencia térmica",
-      "text": "$(li)$(thing)Alta (0,75)$(): ladrillos sellados y variantes.$()$(br)$(li)$(thing)Media (0,55)$(): bloques enteros de adobe, tierra reforzada, piedra, tierra, tablones y troncos.$()$(br)$(li)$(thing)Baja (0,25)$(): cristal, paneles de cristal, bloques de metal y depósitos de riego.$()$(br2)Puertas: media. Pon dos seguidas, una justo detrás de otra. El factor $(thing)4×$() se aplica solo a las puertas."
+      "text": "$(li)$(thing)Alta (0,75)$(): ladrillos sellados y variantes.$()$(br)$(li)$(thing)Media (0,55)$(): bloques enteros de adobe, tierra reforzada, piedra, tierra, tablones y troncos.$()$(br)$(li)$(thing)Baja (0,25)$(): cristal, paneles de cristal, bloques de metal y depósitos de riego.$()$(br2)Las puertas son de nivel medio. $(l:firmalife/cellar)Dos en fila sin hueco$() dan ×4 a la puerta. En paralelo no hay ventaja."
     },
     {
       "type": "patchouli:text",
@@ -21,6 +21,11 @@
       "type": "patchouli:text",
       "title": "Construcción",
       "text": "$(li)Hasta 24 bloques en horizontal y 8 en vertical.$()$(br)$(li)Pon estantes, colgadores o vasijas grandes dentro. Guarda la comida y sella las vasijas allí.$()$(br)$(li)Observa los cambios de temperatura con la señal de redstone del $(thing)termómetro$().$()$(br2)Ver $(l:firmalife/cellar)recetas de construcción$() o $(l:firmalifehardcore/climate_station)comprobaciones$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:blue_ice",
+      "text": "Pon $(thing)hielo azul$() en el suelo. Dos filas de cinco restan 3,2°C. Todo el suelo con al menos cuatro bloques resta 8°C. No cuentan paredes, capas extra ni invernaderos. La comida aún se estropea."
     }
   ],
   "read_by_default": true,

@@ -1,0 +1,46 @@
+{
+  "name": "手作钓竿",
+  "category": "tfc:tfcr",
+  "icon": "handson_tfc_fishing:rod",
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "handson_tfc_fishing:angler_journal": 3,
+    "handson_tfc_fishing:bone_hook": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "三根树枝",
+      "text": "首次拿到手作钓竿会得到《垂钓笔记》。如果用的是$(l:food/fishing)金属钓鱼竿$()，挂饵方式不同。",
+      "recipe": "handson_tfc_fishing:rod"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "装钓组",
+      "text": "骨头加燧石做骨钩。拿竿潜行右击，装一根线、一个浮漂和一枚钩。副手放麦种，朝深水抛竿。",
+      "recipe": "handson_tfc_fishing:cork_float"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "等漂下沉",
+      "text": "浮漂完全没入水下，立刻按$(k:key.use)提竿。鱼向左挣就往右带。线变红，短暂松手，再继续提。$(br2)大鱼总是脱钩？先用黄麻纤维缠竿，再试白蜡木等木板。大饵要配熟铁或更好的钩才会生效。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "两本笔记",
+      "text": "渔具篮收线、漂、钩、饵。《垂钓笔记》看星级和纪录。$(br2)按 $(k:key.tfcr_field_notes.open) 翻野外图鉴，点鱼形按钮。蓝线标出亲手钓到鱼的季节。记录位置取自岸上的你。",
+      "item": "handson_tfc_fishing:tackle_basket"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "哪条河有鱼",
+      "text": "看年均温和年降雨量。以鲑鱼为例，河湖均可，年均温 −8 至 12 °C，降雨量 250 至 500 mm。湖鳟要找静水。$(br2)当地 5 至 10 月是淡水鱼旺季。南北半球相差半年。笔记里的地貌标记只作线索，水深、天气长期平均值和鱼饵也要合适。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "离岸几格",
+      "text": "从浮漂处向下数连续的水格。鳕鱼至少要五格海水，年均温不高于 18 °C。河豚至少三格，年均温至少 10 °C。热带鱼至少三格，年均温至少 18 °C。$(br2)鱼获再重，单条最多给四份。按季节换地方，避免背着一整包鲜鱼赶路。"
+    }
+  ]
+}

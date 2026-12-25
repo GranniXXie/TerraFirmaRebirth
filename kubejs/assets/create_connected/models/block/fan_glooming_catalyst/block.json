@@ -1,0 +1,7 @@
+{
+  "parent": "create_connected:block/fan_catalyst/with_fire",
+  "textures": {
+    "base": "minecraft:block/deepslate",
+    "fire": "minecraft:block/soul_fire_0"
+  }
+}

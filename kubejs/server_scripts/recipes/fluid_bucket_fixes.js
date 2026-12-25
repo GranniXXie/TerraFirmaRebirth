@@ -147,13 +147,13 @@ ServerEvents.recipes(event => {
         result: { count: 1, id: 'functionalstorage:water_generator_upgrade' }
     }).id('kubejs:crafting/water_generator_upgrade')
 
-    // ===== 11. 功能抽屉 滴液升级：岩浆桶不可得，改用玄武岩岩浆块（岩浆源意象）=====
+    // ===== 11. 功能抽屉 滴液升级，群峦用喷嘴和玄武岩岩浆块，保留旧滴水石入口=====
     event.remove({ id: 'functionalstorage:dripping_upgrade' })
     event.custom({
         type: 'tfc:advanced_shaped_crafting',
         pattern: ['IBI', 'IDI', 'IRI'],
         key: {
-            B: { item: 'minecraft:pointed_dripstone' },
+            B: [{ item: 'create:nozzle' }, { item: 'minecraft:pointed_dripstone' }],
             D: { item: 'minecraft:cauldron' },
             I: { tag: 'c:stones' },
             R: { item: 'tfc:rock/magma/basalt' }

@@ -43,6 +43,18 @@
       "type": "patchouli:text",
       "title": "新手小贴士",
       "text": "食物会腐败。少量采集，尽早密封进陶缸。出门看温度计，按天气更换衣物。$(br2)普通小船在这里不能新造。想过河，先学做$(l:firmacivport/canoe)独木舟$()。$(br2)看不清远山？查看$(l:tfcr/pack_changes#distance)远景设置$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "hints",
+      "title": "随行提示",
+      "text": "遇到冷、热、口渴等新情况，屏幕上方会出现一次提示。按 $(k:key.tfcr_field_notes.tips) 直达相关任务。$(br2)Shift 加同一个键打开提示列表，可重读或关闭。准星对准野外动植物，按 $(k:key.tfcr_field_notes.open) 记入图鉴。$(br2)$(l:tfcr/angler)手作钓竿$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "lunch",
+      "title": "留一顿给明天",
+      "text": "独立服务器会在你下线后继续计时。旅行饭盒最多保护四份新鲜口粮。放在快捷栏或主物品栏，检查绿色提示。$(br2)下线只暂停一盒。副手、箱子、背包内部和散装食物照常计时。重新登录后继续腐败。"
     }
   ]
 }

@@ -19,5 +19,22 @@
   "tooltip.tfcr.sputnik.brain": "飞船的控制中枢。",
   "tooltip.tfcr.sputnik.graph": "每刻执行一次 Lua 节点图，可读取传感器、",
   "tooltip.tfcr.sputnik.controls": "控制推进器、收发无线电数据等。",
-  "tooltip.tfcr.sputnik.editor": "右键打开节点编辑器。"
+  "tooltip.tfcr.sputnik.editor": "右键打开节点编辑器。",
+  "block.rocketnautics.rocket_thruster.summary": "持续供给_柴油、汽油或高功率生物燃油_。熔岩可以给喷气背包补充燃料，不能驱动这台发动机。",
+  "block.rocketnautics.booster_thruster.summary": "在喷口背面连续放_煤炭块_。点火前调好推力，断开点火信号也不会中断燃烧。",
+  "block.rocketnautics.rcs_thruster.funny": "想转个小弯，给个短脉冲就够了。",
+  "block.rocketnautics.rcs_thruster.summary": "用相邻_红石信号_或电脑控制。高空的推力上限更高，无需连接压缩气管。",
+  "block.rocketnautics.sputnik.summary": "空手右键打开_节点编辑器_。可以维持物理载具加载，也能通过电脑读取遥测数据。",
+  "item.rocketnautics.jetpack.tooltip.behaviour1": "在按键设置中查找_喷气背包_开关。飞行需要燃料。",
+  "item.rocketnautics.jetpack.tooltip.condition3": "用耐热容器加注熔岩",
+  "item.rocketnautics.jetpack.tooltip.behaviour3": "在物品栏中，拿起装有_熔岩_的耐热容器，右键点击喷气背包。",
+  "item.rocketnautics.copper_leg_thrusters.tooltip.behaviour1": "穿戴时带上_压缩空气_。在按键设置里查看惯性阻尼的开关。",
+  "item.rocketnautics.copper_leg_thrusters.tooltip.behaviour2": "潜水时留意气量。",
+  "item.rocketnautics.copper_leg_thrusters.tooltip.behaviour3": "记得留出返程需要的空气。",
+  "block.rocketnautics.titanium_ore.summary": "请在群峦岩层中找_钛矿_，生成条件见矿工指南。",
+  "block.rocketnautics.deepslate_titanium_ore.summary": "在本世界找钛请参照矿工指南里的矿种和岩层。",
+  "item.rocketnautics.raw_titanium.summary": "先查_钛锭_的电弧炉配方，核实原料。",
+  "item.rocketnautics.crushed_raw_titanium.summary": "在配方查看器中检查这种碎矿的用途。",
+  "gui.rocketnautics.inputs_count": "%s 个输入",
+  "tooltip.tfcr.space_summary": "按住 [%s] 查看概要"
 }

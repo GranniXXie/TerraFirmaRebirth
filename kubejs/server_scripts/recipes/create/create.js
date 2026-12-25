@@ -258,46 +258,48 @@ ServerEvents.recipes(event => {
 
     // ===== 全套矿脉钻探 =====
     // 3.2 的矿脉来自已停更的附属 TFC Ore Excavation（仅 1.20），1.21 没有对应附属，这里自建。
-    // vein(名称, 图标).placement(区块间隔, 最小间隔, 种子)；drilling([产出], 矿脉id, 每轮tick)
+    // COE 1.6.8 reads a flat JSON string. A raw Component object breaks its FLAT_CODEC.
+    // Keep translation keys on the wire and let each client choose its own language.
+    const veinLabel = id => Text.of(JSON.stringify({ translate: 'vein.tfcr.' + id }))
     // 产出为 正常品位+贫瘠品位 混合，模拟手工采矿；稀有矿加大间隔和耗时。
     const oreVeins = [
-        // id, 名称, 图标, [产出], 区块间隔, 最小间隔, 每轮tick
+        // id, 图标, [产出], 区块间隔, 最小间隔, 每轮tick
         // —— 燃料与工业矿物 ——
-        ['coal',         '煤矿脉',      'tfc:ore/bituminous_coal',       ['2x tfc:ore/bituminous_coal', '2x tfc:ore/lignite'],          192, 96,  400],
-        ['saltpeter',    '硝石矿脉',    'tfc:ore/saltpeter',             ['2x tfc:ore/saltpeter', '2x tfc:ore/sulfur'],                 256, 128, 500],
-        ['halite',       '盐矿脉',      'tfc:ore/halite',                ['2x tfc:ore/halite', '2x tfc:ore/gypsum'],                    256, 128, 400],
-        ['borax',        '硼砂矿脉',    'tfc:ore/borax',                 ['2x tfc:ore/borax', '2x tfc:ore/gypsum'],                     320, 160, 400],
-        ['graphite',     '石墨矿脉',    'tfc:ore/graphite',              ['2x tfc:ore/graphite', '2x tfc:ore/bituminous_coal'],         320, 160, 500],
-        ['cinnabar',     '朱砂矿脉',    'tfc:ore/cinnabar',              ['2x tfc:ore/cinnabar', '2x tfc:ore/cryolite'],                288, 144, 500],
-        ['lapis',        '青金石矿脉',  'tfc:ore/lapis_lazuli',          ['2x tfc:ore/lapis_lazuli', '2x tfc:ore/pyrite'],              320, 160, 500],
+        ['coal',         'tfc:ore/bituminous_coal',       ['2x tfc:ore/bituminous_coal', '2x tfc:ore/lignite'],          192, 96,  400],
+        ['saltpeter',    'tfc:ore/saltpeter',             ['2x tfc:ore/saltpeter', '2x tfc:ore/sulfur'],                 256, 128, 500],
+        ['halite',       'tfc:ore/halite',                ['2x tfc:ore/halite', '2x tfc:ore/gypsum'],                    256, 128, 400],
+        ['borax',        'tfc:ore/borax',                 ['2x tfc:ore/borax', '2x tfc:ore/gypsum'],                     320, 160, 400],
+        ['graphite',     'tfc:ore/graphite',              ['2x tfc:ore/graphite', '2x tfc:ore/bituminous_coal'],         320, 160, 500],
+        ['cinnabar',     'tfc:ore/cinnabar',              ['2x tfc:ore/cinnabar', '2x tfc:ore/cryolite'],                288, 144, 500],
+        ['lapis',        'tfc:ore/lapis_lazuli',          ['2x tfc:ore/lapis_lazuli', '2x tfc:ore/pyrite'],              320, 160, 500],
         // —— 铜系 ——
-        ['native_copper','自然铜矿脉',  'tfc:ore/normal_native_copper',  ['2x tfc:ore/normal_native_copper', '2x tfc:ore/poor_native_copper'], 224, 112, 400],
-        ['malachite',    '孔雀石矿脉',  'tfc:ore/normal_malachite',      ['2x tfc:ore/normal_malachite', '2x tfc:ore/poor_malachite'],  224, 112, 400],
-        ['tetrahedrite', '黝铜矿脉',    'tfc:ore/normal_tetrahedrite',   ['2x tfc:ore/normal_tetrahedrite', '2x tfc:ore/poor_tetrahedrite'], 256, 128, 450],
+        ['native_copper','tfc:ore/normal_native_copper',  ['2x tfc:ore/normal_native_copper', '2x tfc:ore/poor_native_copper'], 224, 112, 400],
+        ['malachite',    'tfc:ore/normal_malachite',      ['2x tfc:ore/normal_malachite', '2x tfc:ore/poor_malachite'],  224, 112, 400],
+        ['tetrahedrite', 'tfc:ore/normal_tetrahedrite',   ['2x tfc:ore/normal_tetrahedrite', '2x tfc:ore/poor_tetrahedrite'], 256, 128, 450],
         // —— 锡锌铋镍 ——
-        ['cassiterite',  '锡石矿脉',    'tfc:ore/normal_cassiterite',    ['2x tfc:ore/normal_cassiterite', '2x tfc:ore/poor_cassiterite'], 256, 128, 450],
-        ['sphalerite',   '闪锌矿脉',    'tfc:ore/normal_sphalerite',     ['2x tfc:ore/normal_sphalerite', '2x tfc:ore/poor_sphalerite'], 256, 128, 450],
-        ['bismuthinite', '辉铋矿脉',    'tfc:ore/normal_bismuthinite',   ['2x tfc:ore/normal_bismuthinite', '2x tfc:ore/poor_bismuthinite'], 288, 144, 500],
-        ['garnierite',   '镍矿脉',      'tfc:ore/normal_garnierite',     ['2x tfc:ore/normal_garnierite', '2x tfc:ore/poor_garnierite'], 288, 144, 500],
+        ['cassiterite',  'tfc:ore/normal_cassiterite',    ['2x tfc:ore/normal_cassiterite', '2x tfc:ore/poor_cassiterite'], 256, 128, 450],
+        ['sphalerite',   'tfc:ore/normal_sphalerite',     ['2x tfc:ore/normal_sphalerite', '2x tfc:ore/poor_sphalerite'], 256, 128, 450],
+        ['bismuthinite', 'tfc:ore/normal_bismuthinite',   ['2x tfc:ore/normal_bismuthinite', '2x tfc:ore/poor_bismuthinite'], 288, 144, 500],
+        ['garnierite',   'tfc:ore/normal_garnierite',     ['2x tfc:ore/normal_garnierite', '2x tfc:ore/poor_garnierite'], 288, 144, 500],
         // —— 铁系 ——
-        ['hematite',     '赤铁矿脉',    'tfc:ore/normal_hematite',       ['2x tfc:ore/normal_hematite', '2x tfc:ore/poor_hematite'],    224, 112, 400],
-        ['limonite',     '褐铁矿脉',    'tfc:ore/normal_limonite',       ['2x tfc:ore/normal_limonite', '2x tfc:ore/poor_limonite'],    224, 112, 400],
-        ['magnetite',    '磁铁矿脉',    'tfc:ore/normal_magnetite',      ['2x tfc:ore/normal_magnetite', '2x tfc:ore/poor_magnetite'],  256, 128, 450],
+        ['hematite',     'tfc:ore/normal_hematite',       ['2x tfc:ore/normal_hematite', '2x tfc:ore/poor_hematite'],    224, 112, 400],
+        ['limonite',     'tfc:ore/normal_limonite',       ['2x tfc:ore/normal_limonite', '2x tfc:ore/poor_limonite'],    224, 112, 400],
+        ['magnetite',    'tfc:ore/normal_magnetite',      ['2x tfc:ore/normal_magnetite', '2x tfc:ore/poor_magnetite'],  256, 128, 450],
         // —— 贵金属 ——
-        ['native_gold',  '自然金矿脉',  'tfc:ore/normal_native_gold',    ['2x tfc:ore/normal_native_gold', '2x tfc:ore/poor_native_gold'], 384, 192, 600],
-        ['native_silver','自然银矿脉',  'tfc:ore/normal_native_silver',  ['2x tfc:ore/normal_native_silver', '2x tfc:ore/poor_native_silver'], 320, 160, 550],
+        ['native_gold',  'tfc:ore/normal_native_gold',    ['2x tfc:ore/normal_native_gold', '2x tfc:ore/poor_native_gold'], 384, 192, 600],
+        ['native_silver','tfc:ore/normal_native_silver',  ['2x tfc:ore/normal_native_silver', '2x tfc:ore/poor_native_silver'], 320, 160, 550],
         // —— 宝石（七选一，看脸）——
-        ['gems',         '稀有宝石矿脉','tfc:ore/diamond',               ['tfc:ore/diamond', 'tfc:ore/emerald', 'tfc:ore/ruby', 'tfc:ore/sapphire', 'tfc:ore/topaz', 'tfc:ore/opal', 'tfc:ore/amethyst'], 448, 224, 800],
+        ['gems',         'tfc:ore/diamond',               ['tfc:ore/diamond', 'tfc:ore/emerald', 'tfc:ore/ruby', 'tfc:ore/sapphire', 'tfc:ore/topaz', 'tfc:ore/opal', 'tfc:ore/amethyst'], 448, 224, 800],
         // —— 附属模组 ——
-        ['chromite',     '铬铁矿脉',    'firmalife:ore/normal_chromite', ['2x firmalife:ore/normal_chromite', '2x firmalife:ore/poor_chromite'], 384, 192, 600],
-        ['bauxite',      '铝土矿脉',    'tfc_ie_addon:ore/normal_bauxite', ['2x tfc_ie_addon:ore/normal_bauxite', '2x tfc_ie_addon:ore/poor_bauxite'], 288, 144, 500],
-        ['galena',       '方铅矿脉',    'tfc_ie_addon:ore/normal_galena', ['2x tfc_ie_addon:ore/normal_galena', 'tfc:ore/normal_native_silver'], 288, 144, 500],
-        ['uraninite',    '晶质铀矿脉',  'tfc_ie_addon:ore/normal_uraninite', ['2x tfc_ie_addon:ore/normal_uraninite', '2x tfc_ie_addon:ore/poor_uraninite'], 448, 224, 800],
+        ['chromite',     'firmalife:ore/normal_chromite', ['2x firmalife:ore/normal_chromite', '2x firmalife:ore/poor_chromite'], 384, 192, 600],
+        ['bauxite',      'tfc_ie_addon:ore/normal_bauxite', ['2x tfc_ie_addon:ore/normal_bauxite', '2x tfc_ie_addon:ore/poor_bauxite'], 288, 144, 500],
+        ['galena',       'tfc_ie_addon:ore/normal_galena', ['2x tfc_ie_addon:ore/normal_galena', 'tfc:ore/normal_native_silver'], 288, 144, 500],
+        ['uraninite',    'tfc_ie_addon:ore/normal_uraninite', ['2x tfc_ie_addon:ore/normal_uraninite', '2x tfc_ie_addon:ore/poor_uraninite'], 448, 224, 800],
         // —— 航空学钛 ——
-        ['titanium',     '钛矿脉',      'rocketnautics:titanium_ore',    ['2x rocketnautics:titanium_ore'], 448, 224, 800],
+        ['titanium',     'rocketnautics:titanium_ore',    ['2x rocketnautics:titanium_ore'], 448, 224, 800],
     ]
-    oreVeins.forEach(([id, name, icon, outputs, spacing, sep, ticks], i) => {
-        vein(Text.of(name), icon)
+    oreVeins.forEach(([id, icon, outputs, spacing, sep, ticks], i) => {
+        vein(veinLabel(id), icon)
             .placement(spacing, sep, 64825185 + i * 7919)
             .id(`create:vein/${id}`)
         drilling(outputs.map(o => Item.of(o)), `create:vein/${id}`, ticks)
@@ -306,7 +308,7 @@ ServerEvents.recipes(event => {
 
     // —— 下界专属：远古残骸（下界合金除成就奖励外的唯一来源）——
     // 最稀有档位，只能在下界群系探到，防止主世界乱入
-    vein(Text.of('远古残骸矿脉'), 'minecraft:ancient_debris')
+    vein(veinLabel('ancient_debris'), 'minecraft:ancient_debris')
         .placement(512, 256, 64825185 + 26 * 7919)
         .biomeWhitelist('minecraft:is_nether')
         .id('create:vein/ancient_debris')
@@ -316,7 +318,7 @@ ServerEvents.recipes(event => {
     // —— 下界专属：石英（玩家反馈石英没有增产手段，只能手挖下界石英矿）——
     // 石英是玫瑰石英→电子管产业链的上游，需求量大，给到银矿级稀有度；
     // 远低于远古残骸（512/256/1000），避免和毕业材料抢定位
-    vein(Text.of('石英矿脉'), 'minecraft:quartz')
+    vein(veinLabel('quartz'), 'minecraft:quartz')
         .placement(320, 160, 64825185 + 27 * 7919)
         .biomeWhitelist('minecraft:is_nether')
         .id('create:vein/quartz')
@@ -466,8 +468,8 @@ ServerEvents.recipes(event => {
     //反向：9粒合1锭（对齐原版1:9比例，无增值）
     event.shapeless('tfc:metal/ingot/wrought_iron', ['9x minecraft:iron_nugget'])
         .id('kubejs:crafting/wrought_iron_from_iron_nuggets')
-    //黄铜粒双向转换（create黄铜压缩/分解配方因标签漏洞被封，这里补TFC安全版）
-    event.shapeless('9x create:brass_nugget', ['tfc:metal/ingot/brass'])
+    // 两种实物锭都能拆成 9 粒，反向只产群峦锭。只列这两种，防止其他标签成员混入。
+    event.shapeless('9x create:brass_nugget', [Ingredient.of(['tfc:metal/ingot/brass', 'create:brass_ingot'])])
         .id('kubejs:crafting/brass_nugget_from_tfc_brass')
     event.shapeless('tfc:metal/ingot/brass', ['9x create:brass_nugget'])
         .id('kubejs:crafting/brass_from_brass_nuggets')

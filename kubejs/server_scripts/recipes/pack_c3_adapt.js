@@ -22,7 +22,9 @@ ServerEvents.recipes(event => {
     swap([
         'create_avionics:radar_mk1',
         'aeronautics_camera:camera',
-        'aeronautics_camera:camera_linker'
+        'aeronautics_camera:camera_linker',
+        'create_connected:crafting/kinetics/brass_chute',
+        'create_connected:crafting/kinetics/empty_fan_catalyst'
     ], 'create:brass_ingot', '#c:ingots/brass')
     swap(['createpowertrain:copycat_physical_hose', 'synaxis:camera'], 'create:zinc_ingot', '#c:ingots/zinc')
     event.replaceInput({ id: 'create_avionics:hygrometer' }, 'minecraft:string', '#c:strings')

@@ -1,0 +1,20 @@
+{
+  "fluid": "#c:high_power_biodiesel",
+  "sound_pitch": 1.0,
+  "normal": {
+    "speed": 96,
+    "strength": 5120,
+    "burn_rate": 0.05
+  },
+  "modular": {
+    "speed": 96,
+    "strength": 7168,
+    "burn_rate": 0.05
+  },
+  "huge": {
+    "speed": 224,
+    "strength": 14336,
+    "burn_rate": 0.05
+  },
+  "burner_multiplier": 0.55
+}

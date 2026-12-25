@@ -893,5 +893,33 @@
 			x: -9.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["72AAB40007000002"]
+			id: "72AAB60005000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60005010001"
+				item: { count: 1, id: "handson_tfc_fishing:tackle_basket" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AAB40007000002"]
+			icon: { id: "tfc:food/cod" }
+			id: "72AAB60005000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60005010002"
+				advancement: "tfcr_field_notes:two_shores"
+				icon: { id: "tfc:food/cod" }
+				type: "advancement"
+			}]
+			x: -11.0d
+			y: 1.5d
+		}
 	]
 }

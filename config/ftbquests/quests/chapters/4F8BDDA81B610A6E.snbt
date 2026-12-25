@@ -98,19 +98,7 @@
 				{
 					id: "5D2E03F3790B1001"
 					icon: { id: "tfc:brick/granite" }
-					item: { components: { "ftbfiltersystem:filter": "or(item_tag(rnr:sett_road_items) item(rnr:brick_road) item(rnr:brick_road_slab) item(rnr:brick_road_stairs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-				{
-					id: "231920BF7ED9DCE8"
-					icon: { id: "rnr:flagstone/granite" }
-					item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:flagstone_road_items)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-				{
-					id: "6A8B851E088706C9"
-					icon: { id: "tfc:rock/loose/granite" }
-					item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:cobble_road_items)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(rnr:sett_road_items) item(rnr:brick_road) item(rnr:brick_road_slab) item(rnr:brick_road_stairs) item_tag(rnr:flagstone_road_items) item_tag(rnr:cobble_road_items))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]

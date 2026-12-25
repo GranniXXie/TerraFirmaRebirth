@@ -2,5 +2,22 @@
   "tooltip.tfcr.sputnik.brain": "The brain of your spacecraft.",
   "tooltip.tfcr.sputnik.graph": "Runs a Lua node graph every tick — read sensors,",
   "tooltip.tfcr.sputnik.controls": "control thrusters, send radio packets and more.",
-  "tooltip.tfcr.sputnik.editor": "Right-click to open the node editor."
+  "tooltip.tfcr.sputnik.editor": "Right-click to open the node editor.",
+  "block.rocketnautics.rocket_thruster.summary": "Supply _diesel, gasoline or high-power biofuel_. Lava fuels the jetpack, not this engine.",
+  "block.rocketnautics.booster_thruster.summary": "Stack _coal blocks_ without gaps behind the nozzle. Set thrust before ignition. Cutting the signal will not stop the burn.",
+  "block.rocketnautics.rcs_thruster.funny": "A short pulse is enough to start a turn.",
+  "block.rocketnautics.rcs_thruster.summary": "Control with adjacent _redstone_ or a computer. The thrust limit rises with altitude. No compressed-air line is required.",
+  "block.rocketnautics.sputnik.summary": "Right-click with an empty hand for the _node editor_. Can keep a physics craft loaded and send telemetry to a computer.",
+  "item.rocketnautics.jetpack.tooltip.behaviour1": "Check your controls for the _jetpack_ toggle. Flight requires fuel.",
+  "item.rocketnautics.jetpack.tooltip.condition3": "When refuelling with lava",
+  "item.rocketnautics.jetpack.tooltip.behaviour3": "In your inventory, pick up a heat-resistant _lava_ container and right-click the jetpack.",
+  "item.rocketnautics.copper_leg_thrusters.tooltip.behaviour1": "Wear with a _compressed-air_ supply. Check your controls for the inertial dampener key.",
+  "item.rocketnautics.copper_leg_thrusters.tooltip.behaviour2": "Watch your air supply while diving.",
+  "item.rocketnautics.copper_leg_thrusters.tooltip.behaviour3": "Reserve enough air for the return trip.",
+  "block.rocketnautics.titanium_ore.summary": "Look for _titanium_ in TFC rock types. See the mining chapter.",
+  "block.rocketnautics.deepslate_titanium_ore.summary": "Check the mining chapter for the ore and host rocks used in this world.",
+  "item.rocketnautics.raw_titanium.summary": "Check the arc furnace inputs for _titanium ingots_ in the recipe viewer.",
+  "item.rocketnautics.crushed_raw_titanium.summary": "Check the recipe viewer for uses of this crushed ore.",
+  "gui.rocketnautics.inputs_count": "%s inputs",
+  "tooltip.tfcr.space_summary": "Hold [%s] for a summary"
 }

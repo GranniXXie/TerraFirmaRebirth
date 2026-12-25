@@ -1,0 +1,54 @@
+{
+  "name": "Smoking",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/venison.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Leave three spaces between sturdy posts. Use three wool yarn on an inner face to form a horizontal line.$(br2)Set a bare firepit directly under the middle strand. Remove the pot or grill."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "PSSSP"
+          ],
+          [
+            "P   P"
+          ],
+          [
+            "P F P"
+          ],
+          [
+            "RR0RR"
+          ]
+        ],
+        "mapping": {
+          "P": "tfc:wood/log/oak",
+          "S": "firmalife:wool_string[axis=x]",
+          "F": "tfc:firepit[lit=true]",
+          "R": "tfc:rock/bricks/granite",
+          "0": "tfc:rock/bricks/granite"
+        }
+      },
+      "name": "Smoking",
+      "text": "One empty block above the fire, three spaces between posts.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Start with fresh raw meat or fish. Seal it in a barrel with 125 mB of brine per piece. Use the Brined food on the strand above the fire.$(br2)Salting alone will not prepare meat for smoking."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hang up to eight matching pieces per strand. Keep the firepit within six blocks directly below. Burn logs for eight in-game hours.$(br2)Cooling down, adding food or taking it resets the timer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use an empty hand to take one piece. Sneak to take the whole batch.$(br2)Smokeable cheeses can go straight on the line. Brine meat first."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 15
+}

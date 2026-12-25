@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "tfc_aeronautics:fluid/molten_andesite_alloy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "tfc_aeronautics:fluid/molten_andesite_alloy_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "tfc_aeronautics:fluid/molten_magmatite"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "tfc_aeronautics:fluid/molten_magmatite_flow"
+    }
+  ]
+}

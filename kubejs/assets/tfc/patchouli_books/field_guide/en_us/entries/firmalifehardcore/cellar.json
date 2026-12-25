@@ -10,7 +10,7 @@
     {
       "type": "patchouli:text",
       "title": "Thermal Resistance",
-      "text": "$(li)$(thing)High (0.75)$(): sealed bricks and variants.$()$(br)$(li)$(thing)Medium (0.55)$(): full mud brick blocks, reinforced soil, stone, cobble, dirt, grass, planks, logs.$()$(br)$(li)$(thing)Low (0.25)$(): glass, panes, metal blocks, irrigation tanks.$()$(br2)Doors count as medium. Place two in line, one directly behind the other. The $(thing)4×$() multiplier applies to the doors only."
+      "text": "$(li)$(thing)High (0.75)$(): sealed bricks and variants.$()$(br)$(li)$(thing)Medium (0.55)$(): full mud brick blocks, reinforced soil, stone, cobble, dirt, grass, planks, logs.$()$(br)$(li)$(thing)Low (0.25)$(): glass, panes, metal blocks, irrigation tanks.$()$(br2)Doors are medium. $(l:firmalife/cellar)One right behind another$() gives 4× door resistance. Side-by-side doors give no bonus."
     },
     {
       "type": "patchouli:text",
@@ -21,6 +21,11 @@
       "type": "patchouli:text",
       "title": "Building Tips",
       "text": "$(li)Size limits: horizontal span ≤ 24 blocks, vertical ≤ 8 blocks.$()$(br)$(li)Place food shelves, hangers or large vessels inside. Store food and seal vessels there.$()$(br)$(li)Watch a $(thing)thermometer$()'s redstone signal for temperature changes.$()$(br2)See $(l:firmalife/cellar)building recipes$() or $(l:firmalifehardcore/climate_station)room checks$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:blue_ice",
+      "text": "Use $(thing)blue ice$() for the cellar floor. Two rows out of five cool it by 3.2°C. A full floor of at least four cools it by 8°C. No bonus for walls, extra layers or greenhouses. Food still spoils."
     }
   ],
   "read_by_default": true,

@@ -43,6 +43,18 @@
       "type": "patchouli:text",
       "title": "Consejos para novatos",
       "text": "La comida se estropea. Recoge poca y guárdala en vasijas selladas. Mira el termómetro antes de salir.$(br2)Aquí no puedes fabricar botes sencillos. Para cruzar un río, talla una $(l:firmacivport/canoe)canoa$().$(br2)Consulta la $(l:tfcr/pack_changes#distance)distancia de visión$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "hints",
+      "title": "Consejos",
+      "text": "Al pasar frío, calor o sed por primera vez verás un aviso. Pulsa $(k:key.tfcr_field_notes.tips) para abrir la misión. Con Shift puedes ver o silenciar los avisos.$(br2)Apunta a una planta o animal y pulsa $(k:key.tfcr_field_notes.open) para anotarlo.$(br2)$(l:tfcr/angler)Caña artesanal$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "lunch",
+      "title": "Comida para mañana",
+      "text": "En un servidor dedicado guarda hasta cuatro raciones frescas en la fiambrera de la barra rápida o el inventario principal. Busca el aviso verde.$(br2)Solo se pausa una. En la otra mano, cofres o mochilas la comida sigue caducando."
     }
   ]
 }

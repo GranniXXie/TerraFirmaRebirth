@@ -1,0 +1,33 @@
+{
+  "name": "Pit kilns",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/gui/book/icons/pit_kiln.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dig a pit one block wide and one block deep outdoors. Use solid blocks on all four sides and the bottom. Leave the top clear.$(br2)Fire up to four small clay pieces together. Fire large ones separately."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gather eight straw, eight logs and a $(l:getting_started/firepit#firestarter)firestarter$().$(br2)Aim at the floor and press $(k:tfc.key.place_block) with an unfired piece. Move the cursor to place the others separately."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use all eight straw first, then all eight logs. Light the top. Wait until the fire goes out before collecting the pottery.$(br2)Firing takes $(cfg:pitKilnTicks) and reaches $(cfg:pitKilnTemperature)."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/pit_kiln_1.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_2.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_3.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_4.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_5.png"
+      ],
+      "text": "Follow the stages from raw clay to ignition.",
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

@@ -23,7 +23,7 @@
     {
       "type": "patchouli:text",
       "title": "Online Tips",
-      "text": "$(li)Clients carrying extra display-only mods (shaders, sounds) is normal and won't break joining$()$(br)$(li)Returning from the Nether beyond $(thing)±19,500$() clamps you to the border — don't build your base out there$()$(br)$(li)Beehives don't consume honey in winter on servers either — relax$()$(br)$(li)Suspect a bug? Reproduce it in singleplayer first, then report it with logs in the community$()"
+      "text": "Turn inland near Nether X ±5000 or Z ±2500. If the exit would miss the Overworld map, move toward the origin before trying a new portal.$(br2)Land on safe ground away from lava before dismounting."
     },
     {
       "type": "patchouli:text",

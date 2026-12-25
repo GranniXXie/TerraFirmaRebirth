@@ -43,6 +43,18 @@
       "type": "patchouli:text",
       "title": "Tips for New Players",
       "text": "Food spoils. Gather small batches and seal them in vessels. Check the thermometer before a trip.$(br2)Simple boats cannot be crafted here. Build a $(l:firmacivport/canoe)dugout canoe$() to cross a river.$(br2)See $(l:tfcr/pack_changes#distance)view distance$() for distant terrain."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "hints",
+      "title": "Trail tips",
+      "text": "A card appears the first time you get cold, hot or thirsty. Press $(k:key.tfcr_field_notes.tips) to open its quest.$(br2)Hold Shift with that key to browse or mute tips. Aim at wildlife or plants and press $(k:key.tfcr_field_notes.open) to take notes.$(br2)$(l:tfcr/angler)Fishing pole$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "lunch",
+      "title": "Food for tomorrow",
+      "text": "On a dedicated server keep up to four fresh portions in a travel lunchbox in your hotbar or main inventory. Look for the green hint.$(br2)Only one box pauses offline. Food in your offhand, a chest or a backpack keeps aging."
     }
   ]
 }

@@ -1,7 +1,7 @@
 #Server Settings
 [server]
 	#List of items that are not allowed to be put in backpacks - e.g. "minecraft:shulker_box"
-	disallowedItems = []
+	disallowedItems = ["create:cardboard_package_10x12", "create:cardboard_package_10x8", "create:cardboard_package_12x10", "create:cardboard_package_12x12", "create:rare_creeper_package", "create:rare_darcy_package", "create:rare_evan_package", "create:rare_jinx_package", "create:rare_kryppers_package", "create:rare_simi_package", "create:rare_starlotte_package", "create:rare_thunder_package", "create:rare_up_package", "create:rare_vector_package", "firmapost:parcel", "functionalstorage:acacia_1", "functionalstorage:acacia_2", "functionalstorage:acacia_4", "functionalstorage:armory_cabinet", "functionalstorage:birch_1", "functionalstorage:birch_2", "functionalstorage:birch_4", "functionalstorage:cherry_1", "functionalstorage:cherry_2", "functionalstorage:cherry_4", "functionalstorage:compacting_drawer", "functionalstorage:compacting_framed_drawer", "functionalstorage:crimson_1", "functionalstorage:crimson_2", "functionalstorage:crimson_4", "functionalstorage:dark_oak_1", "functionalstorage:dark_oak_2", "functionalstorage:dark_oak_4", "functionalstorage:ender_drawer", "functionalstorage:fluid_1", "functionalstorage:fluid_2", "functionalstorage:fluid_4", "functionalstorage:framed_1", "functionalstorage:framed_2", "functionalstorage:framed_4", "functionalstorage:framed_fluid_1", "functionalstorage:framed_fluid_2", "functionalstorage:framed_fluid_4", "functionalstorage:framed_simple_compacting_drawer", "functionalstorage:jungle_1", "functionalstorage:jungle_2", "functionalstorage:jungle_4", "functionalstorage:mangrove_1", "functionalstorage:mangrove_2", "functionalstorage:mangrove_4", "functionalstorage:oak_1", "functionalstorage:oak_2", "functionalstorage:oak_4", "functionalstorage:simple_compacting_drawer", "functionalstorage:spruce_1", "functionalstorage:spruce_2", "functionalstorage:spruce_4", "functionalstorage:warped_1", "functionalstorage:warped_2", "functionalstorage:warped_4"]
 	#Determines if container items (those that override canFitInsideContainerItems to false) are able to fit in backpacks
 	containerItemsDisallowed = false
 	#List of blocks that inventory interaction upgrades can't interact with - e.g. "minecraft:shulker_box"
@@ -446,7 +446,7 @@
 		# Default: 4000
 		# Range: 500 ~ 20000
 		capacityPerSlotRow = 4000
-		#Ratio that gets applied (multiplies) to inventory stack multiplier before this is applied to max energy of the battery and max in/out. Value lower than 1 makes stack multiplier affect the max energy less, higher makes it affect the max energy more. 0 turns off stack multiplier affecting battery upgrade
+		#Ratio that gets applied (multiplies) to inventory stack multiplier before this is applied to tank capacity. Value lower than 1 makes stack multiplier affect the capacity less, higher makes it affect the capacity more. 0 turns off stack multiplier affecting tank capacity
 		# Default: 1.0
 		# Range: 0.0 ~ 5.0
 		stackMultiplierRatio = 1.0
@@ -454,14 +454,10 @@
 		# Default: 20
 		# Range: 1 ~ 100
 		autoFillDrainContainerCooldown = 20
-		#How much FE can be transfered in / out per operation. This is a base transfer rate and same as max capacity gets multiplied by number of rows in storage and stack multiplier.
+		#How much mB can be transfered in / out per operation. This is a base transfer rate and same as max tank capacity gets multiplied by number of rows in storage and stack multiplier.
 		# Default: 20
 		# Range: 1 ~ 1000
 		maxInputOutput = 20
-		#Energy in FE the battery upgrade will have per row of storage slots
-		# Default: 10000
-		# Range: 500 ~ 50000
-		energyPerSlotRow = 10000
 
 	#Pump Upgrade Settings
 	[server.pumpUpgrade]
@@ -619,3 +615,18 @@
 		hostileOverrides = []
 		#Entity types or entity tags prefixed with # treated as passive by mob catcher slot cost and tier rules.
 		passiveOverrides = []
+
+	#Battery Upgrade Settings
+	[server.batteryUpgrade]
+		#Energy in FE the battery upgrade will have per row of storage slots
+		# Default: 10000
+		# Range: 500 ~ 50000
+		energyPerSlotRow = 10000
+		#Ratio that gets applied (multiplies) to inventory stack multiplier before this is applied to max energy of the battery and max in/out. Value lower than 1 makes stack multiplier affect the max energy less, higher makes it affect the max energy more. 0 turns off stack multiplier affecting battery upgrade
+		# Default: 1.0
+		# Range: 0.0 ~ 5.0
+		stackMultiplierRatio = 1.0
+		#How much FE can be transfered in / out per operation. This is a base transfer rate and same as max capacity gets multiplied by number of rows in storage and stack multiplier.
+		# Default: 20
+		# Range: 1 ~ 1000
+		maxInputOutput = 20

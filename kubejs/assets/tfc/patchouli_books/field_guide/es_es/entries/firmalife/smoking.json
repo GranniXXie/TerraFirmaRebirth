@@ -1,0 +1,54 @@
+{
+  "name": "Ahumado",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/venison.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Deja tres huecos entre postes sólidos. Usa tres hilos de lana en la cara interior de un poste.$(br2)Enciende una hoguera justo bajo el tramo central. Retira la olla y la parrilla."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "PSSSP"
+          ],
+          [
+            "P   P"
+          ],
+          [
+            "P F P"
+          ],
+          [
+            "RR0RR"
+          ]
+        ],
+        "mapping": {
+          "P": "tfc:wood/log/oak",
+          "S": "firmalife:wool_string[axis=x]",
+          "F": "tfc:firepit[lit=true]",
+          "R": "tfc:rock/bricks/granite",
+          "0": "tfc:rock/bricks/granite"
+        }
+      },
+      "name": "Ahumado",
+      "text": "Deja un hueco sobre el fuego y tres entre los postes.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sella carne o pescado crudo fresco con 125 mB de salmuera por porción en un barril. Usa el alimento «En salmuera» sobre el hilo justo encima del fuego.$(br2)La sal sola no basta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puedes colgar hasta ocho piezas iguales por tramo. La hoguera debe quedar como máximo seis bloques por debajo. Quema troncos durante ocho horas de juego. Si se enfría, añades o quitas piezas, la cuenta se reinicia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con la mano vacía retira una pieza. Agáchate para sacar toda la tanda.$(br2)Los quesos aptos para ahumar se pueden colgar sin salmuera."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 15
+}

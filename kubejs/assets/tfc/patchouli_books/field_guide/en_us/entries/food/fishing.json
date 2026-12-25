@@ -1,0 +1,69 @@
+{
+  "name": "Fishing",
+  "category": "tfc:food",
+  "icon": "tfc:metal/fishing_rod/copper",
+  "read_by_default": true,
+  "sortnum": 18,
+  "extra_recipe_mappings": {
+    "tag:c:tools/fishing_rod": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Two kinds of rod",
+      "text": "New to the shore? Three twigs make a $(l:tfcr/angler)Fishing Pole$(). It uses separate tackle and an Angler's Journal.$(br2)Your metal fishing rod still works. It has a built-in hook. Bait it near swimming fish.$(br2)For shellfish at depth, see $(l:food/fishing#trapping)traps$() and $(l:food/fishing#buoys)buoys$()."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/fish_hook/copper",
+      "text": "Forge a copper hook at an $(l:metalworking/anvils)anvil$(). It also fits the Fishing Pole."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Copper rod",
+      "text": "Start with small bait. A wrought iron rod or better can also take large bait.",
+      "recipe": "tfc:crafting/metal/fishing_rod/copper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bait a metal rod",
+      "text": "Open your inventory in survival. Pick up wheat seeds and right-click the copper rod in its slot. Check the bait in its tooltip.$(br2)Raw fish are large bait. Wrought iron, steel, black steel, red steel and blue steel rods accept them.$(br2)For off-hand bait on a Fishing Pole, see $(l:tfcr/angler)Angling$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bring it in",
+      "text": "Aim near swimming fish and press $(k:key.use) to cast. After a bite, use $(k:key.use) in short pulls. Watch the gauge above the hotbar. Pull too quickly and the fish can escape.$(br2)This is the metal rod. To log species and seasons automatically, use the Fishing Pole."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/fishing.png"
+      ],
+      "text": "The rod gauge takes the place of your XP bar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Lobster trap",
+      "text": "Set a trap for lobsters, crayfish, isopods or horseshoe crabs.",
+      "anchor": "trapping",
+      "recipe": "tfc:crafting/lobster_trap"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Check the trap",
+      "text": "Place the trap underwater near small aquatic animals. Use $(k:key.use) with raw cod.$(br2)One bait lasts up to three catches. The trap closes when full or out of bait. Use $(k:key.use) with an empty hand to collect everything before rebaiting."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Buoys",
+      "text": "A buoy marks your trap and lets you reach deeper water.",
+      "anchor": "buoys",
+      "recipe": "tfc:crafting/buoy/red"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Lower the trap",
+      "text": "Hold the trap and use $(k:key.use) on the buoy. Use rope on it to lower the trap one block per rope.$(br2)When you return, use the buoy with an empty hand to haul up the trap and recover the rope."
+    }
+  ]
+}

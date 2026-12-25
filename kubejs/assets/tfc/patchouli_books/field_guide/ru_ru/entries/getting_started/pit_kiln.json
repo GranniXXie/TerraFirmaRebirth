@@ -1,0 +1,33 @@
+{
+  "name": "Ямная печь",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/gui/book/icons/pit_kiln.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Выкопайте под открытым небом яму шириной и глубиной в один блок с твёрдыми стенками и дном. Оставьте верх открытым.$(br2)Вместится до четырёх мелких глиняных заготовок. Крупные обжигайте по одной."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Подготовьте восемь пучков соломы, восемь брёвен и $(l:getting_started/firepit#firestarter)огниво$().$(br2)Возьмите заготовку, наведите прицел на дно и нажмите $(k:tfc.key.place_block). Расставьте остальные рядом."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Уложите восемь пучков соломы, затем восемь брёвен. Подожгите сверху. Собирайте керамику, когда погаснет огонь.$(br2)Длительность обжига $(cfg:pitKilnTicks), температура до $(cfg:pitKilnTemperature)."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/pit_kiln_1.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_2.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_3.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_4.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_5.png"
+      ],
+      "text": "Этапы от укладки заготовок до розжига.",
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

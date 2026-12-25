@@ -348,5 +348,18 @@
 			x: 0.0d
 			y: -4.5d
 		}
+		{
+			dependencies: ["72AAB4000A000001"]
+			icon: { id: "tfc:food/blueberry" }
+			id: "72AAB60003000001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB60003010001"
+				type: "checkmark"
+			}]
+			x: -1.6d
+			y: -1.5d
+		}
 	]
 }

@@ -1,0 +1,15 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "tfcr:milling/magmatite"
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "count": 20,
+      "id": "tfc_aeronautics:powder/magmatite"
+    }
+  ]
+}

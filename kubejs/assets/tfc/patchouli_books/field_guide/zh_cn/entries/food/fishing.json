@@ -1,0 +1,69 @@
+{
+  "name": "钓鱼",
+  "category": "tfc:food",
+  "icon": "tfc:metal/fishing_rod/copper",
+  "read_by_default": true,
+  "sortnum": 18,
+  "extra_recipe_mappings": {
+    "tag:c:tools/fishing_rod": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "两种竿，两套钓法",
+      "text": "刚到岸边？三根树枝就能做$(l:tfcr/angler)手作钓竿$()。它有单独的钓组和垂钓笔记。$(br2)已有金属钓鱼竿也能继续用。它带钩，靠近水中活动的鱼，先装饵再下竿。$(br2)想在深水捕虾，见$(l:food/fishing#trapping)虾笼$()和$(l:food/fishing#buoys)浮标$()。"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/fish_hook/copper",
+      "text": "在$(l:metalworking/anvils)砧$()上打制铜钩。也可把它装到手作钓竿上。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "铜钓鱼竿",
+      "text": "铜竿可以挂小饵。使用熟铁或更好的竿才能挂大饵。",
+      "recipe": "tfc:crafting/metal/fishing_rod/copper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "给金属竿挂饵",
+      "text": "生存模式下打开物品栏，拿起麦种，右击物品栏里的铜钓鱼竿。悬停检查竿上是否已有鱼饵。$(br2)生鱼是大饵。熟铁、钢、黑钢、红钢、蓝钢钓鱼竿都能用。$(br2)手作钓竿的副手挂饵操作见$(l:tfcr/angler)垂钓入门$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "慢慢收线",
+      "text": "朝鱼群按$(k:key.use)抛竿。等鱼咬钩后，间歇按$(k:key.use)把它拉近。留意快捷栏上方的进度条，拉得太快容易脱钩。$(br2)这是群峦金属竿的操作。想把亲手钓到的鱼和季节记入图鉴，带上手作钓竿。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/fishing.png"
+      ],
+      "text": "金属竿收线时，力度条会取代经验条。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "水下虾笼",
+      "text": "水下的虾笼能诱捕龙虾、螯虾、等足类和鲎。",
+      "anchor": "trapping",
+      "recipe": "tfc:crafting/lobster_trap"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "检查虾笼",
+      "text": "把笼放在水下，拿生鳕鱼对笼按$(k:key.use)。选有小动物活动的地方。$(br2)一份饵最多诱捕三次。笼满或饵耗尽时会合上。空手按$(k:key.use)取出收获，清空后再补饵。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "海面浮标",
+      "text": "浮标留在水面。从这里下笼，回程也好找。",
+      "anchor": "buoys",
+      "recipe": "tfc:crafting/buoy/red"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "把笼沉下去",
+      "text": "手持虾笼，对浮标按$(k:key.use)把笼挂在下方。然后手持绳子按$(k:key.use)，每段绳下沉一格。$(br2)返航时空手对浮标按$(k:key.use)，拉回虾笼并收绳。"
+    }
+  ]
+}
