@@ -569,6 +569,8 @@
 	quest.1005BE3C28B3739A.quest_subtitle: "Nunca gotea"
 	quest.10177654911AEBF1.quest_desc: [
 		"Uno de los combustibles más potentes: alta temperatura de combustión con una duración decente. Se hace en el horno de coque a partir de dos tipos de carbón tras la Edad del Hierro."
+		"La forja de carbón de TFC admite coque de IE y bloques de coque. El bloque dura más. Mantén el flujo de aire con el fuelle para fundir metales de alto punto de fusión."
+		"Para obtener calor básico con el quemador de blaze de Create, usa trozos de hulla o lignito recién extraídos."
 	]
 	quest.102E427D31CED155.quest_desc: [
 		"Hora de mejorar el odre de cuero: el matraz de hierro contiene 2000 mB —más que un barril— y tiene cuatro veces la durabilidad."
@@ -838,6 +840,8 @@
 		"Las botas de anclaje de cobre te dan una leve gravedad sobre bloques: sube escaleras con normalidad en una estación ingrávida, y además sirven de botas de buceo."
 		"Juntas son más lentas que un jetpack pero mucho más baratas — mientras el titanio escasee, son tu primera entrada al cielo."
 		"Consejo: amortiguador activado para atraques de precisión, desactivado para viajar. Ponte las botas antes de cualquier paseo espacial, o un impulso descuidado te mandará a la deriva."
+		"&6Repara las botas&r　Coloca solo un yunque de hierro forjado de TFC en la cuadrícula para obtener un yunque de Minecraft. Abre la interfaz de reparación y pon las botas de anclaje de cobre dañadas a la izquierda y lingotes de cobre de TFC a la derecha. Las placas de cobre y los lingotes de hierro forjado no sirven."
+		"En la primera reparación, cada lingote recupera hasta 22 puntos de durabilidad. Para recuperar 23 hacen falta dos lingotes y para 90 hacen falta cinco. Comprueba el coste en niveles antes de retirar las botas. Las reparaciones anteriores pueden aumentarlo."
 	]
 	quest.19908A9AD562B70D.quest_subtitle: "Barato por algo"
 	quest.19908A9AD562B70D.title: "Equipo de movilidad de cobre"
@@ -1661,6 +1665,8 @@
 		"{image:kubejs:textures/quests/workshop/blasttop.png width:200 height:113 align:center fit:true}"
 		"Como alternativa, pon un bloque de ladrillos refractarios a cada uno de los cuatro lados del hueco central. Haz clic derecho en cada bloque con el aislamiento del alto horno para aislarlo. Deja el centro libre."
 		"Cada nivel añade capacidad para 4 unidades de mena, hasta un máximo de cinco niveles."
+		"&6Recupera el metal de un panel aislante&r　Prepara una forja de carbón y un fuelle. A la derecha pon una vasija de cerámica vacía con espacio para 600 mB. Añade coque y un panel. Acciona el fuelle hasta que el propio panel alcance los 1535°C para recuperar 600 mB de hierro fundido."
+		"En la prueba, el panel frío tardó unos 11 minutos de calentamiento continuo. La forja se calienta antes que el panel. Una hoguera no basta. Incluso con un bloque de coque sin fuelle solo alcanzamos 1250°C."
 	]
 	quest.3384CC87F75CE3D8.quest_subtitle: "Una prueba con un piso"
 	quest.33A7DF6877E1156F.quest_desc: [

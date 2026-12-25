@@ -569,6 +569,8 @@
 	quest.1005BE3C28B3739A.quest_subtitle: "Never leaks"
 	quest.10177654911AEBF1.quest_desc: [
 		"One of the strongest fuels: high burn temperature with decent burn time. Made in the coke oven from two kinds of coal after the Iron Age."
+		"The TFC charcoal forge accepts IE coal coke and blocks of coal coke. A block lasts longer. Keep pumping the bellows to melt metals with a high melting point."
+		"For normal heat in a Create blaze burner, use pieces of bituminous coal or lignite straight from the mine."
 	]
 	quest.102E427D31CED155.quest_desc: [
 		"Time to upgrade the leather waterskin: the iron flask holds 2000 mB — more than a barrel — and has four times the durability."
@@ -838,6 +840,8 @@
 		"Copper anchor boots give you faint gravity while standing on blocks — walk stairs normally inside a weightless station, and they double as diving boots."
 		"Together they're slower than a jetpack but far cheaper — while titanium is still scarce, these are your first ticket to the sky."
 		"Tip: damper on for precision docking, off for cruising. Put the anchor boots on before any spacewalk, or one careless push-off sends you drifting to nowhere."
+		"&6Repair the boots&r　Craft a TFC wrought iron anvil on its own into a vanilla anvil. Open the repair and naming screen. Put damaged Copper Anchor Boots on the left and TFC copper ingots on the right. Copper sheets and wrought iron ingots will not work."
+		"On the first repair each copper ingot restores up to 22 durability. Missing 23 costs two ingots and missing 90 costs five. Check the level cost before taking the boots. Previous repairs can raise the cost."
 	]
 	quest.19908A9AD562B70D.quest_subtitle: "Cheap for a reason"
 	quest.19908A9AD562B70D.title: "Copper Mobility Gear"
@@ -1661,6 +1665,8 @@
 		"{image:kubejs:textures/quests/workshop/blasttop.png width:200 height:113 align:center fit:true}"
 		"For the alternative chimney, place a fire brick block on each of the four sides of the central opening. Right-click each with Blast Furnace Insulation to make insulated fire bricks. Keep the center clear."
 		"Each layer adds room for 4 ore items, up to five layers."
+		"&6Recycle a spare insulation panel&r　Set up a charcoal forge and bellows. Put an empty small vessel with room for 600 mB on the right. Add coal coke and one panel. Keep pumping until the panel itself reaches 1535°C to recover 600 mB of cast iron."
+		"A cold panel took about 11 minutes of continuous heating in our test. The forge heats up first. A firepit falls short, and even a coke block without bellows peaked at 1250°C in our setup."
 	]
 	quest.3384CC87F75CE3D8.quest_subtitle: "Test a single chimney layer"
 	quest.33A7DF6877E1156F.quest_desc: [
