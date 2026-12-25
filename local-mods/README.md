@@ -1,18 +1,30 @@
-# Extra mod jars (not in the CurseForge manifest)
+# Additional dependencies · 1.1.0 development branch
 
-These jars ship inside the CurseForge release package (`overrides/mods/`)
-but are **not** resolvable from `manifest.json`, so a dev instance needs them
-dropped into `mods/` manually.
+Use the [current inventory](../docs/codex/2026-12-26/sources.json) for
+every file. The `shared` flag selects the common subset for the dedicated
+server. The manifest covers only CurseForge. Keep any renamed downloads
+under the exact target name in the inventory and verify SHA-256. A matching
+file does not grant permission to redistribute it.
 
-## 1.1.0 candidate · cities and boat progression
+Build these three projects from the [same revision](https://github.com/GranniXXie/tfcr-fixes/tree/f4cc1dd3c3253e63265f83c0e34943b0eab49d2e) and install them on both sides.
 
-Install both dependencies on the client and server. Do not stack multiple builds of the same mod.
+- TFCR Fixes 1.8.13 in the root project
+- TFCR Field Notes 1.0.0 in `field-notes`
+- TFCR Expeditions 1.0.0 in `expeditions`
 
-- Build [TFCR Fixes 1.8.12](https://github.com/GranniXXie/tfcr-fixes/commit/70dde65eb21bf8595c2dd0c2b625cec98f98f3a7) and replace any previous build. The tested binary is 125,996 bytes with SHA-256 `9bed481c09ff1e40f92b55e3759b0f858da946ec9549dc6d99b2cb245f03e6ed`. Its city selector uses TFC Real World 4.2.3. The 1.1 runtime uses NeoForge 21.1.268, Minecraft 1.21.1 and Java 21.
+Follow the build notes in that revision. Verify independently rebuilt jars
+before changing the recorded hashes. Use the pack scripts, quests and configs
+from the same pack commit. Remove the previous TFCR Fixes jar. This branch
+also removes World Border and Collective. Test removed content on a backup.
+
 - Install [Firma Civilization Unofficial Port 1.0.4](https://www.curseforge.com/minecraft/mc-mods/firma-civilization-unofficial-port/files/10458119) from project 1860146, file 10458119. SHA-256 `e0ee57c3e2c1b40647d27ccef1fb971806850d2cd320b0c24de541f469556ab1`. AlekiShips is embedded. The CurseForge entry is in the manifest.
 - Apply the matching KubeJS assets, data and scripts, FirmaCiv server config and FTB quest files. Keep an independent save backup before adding registry content. See the [test notes](../docs/codex/2026-12-25/arrival-and-progression.md).
 
-The [tested client inventory](../docs/codex/2026-12-25/client.sha256) lists the active jars and three adapted shaders. To check your copy, run `python tools/check_candidate.py "/path/to/client"` from the repository root. The client list includes client-only mods.
+## Earlier records
+
+The following sections document earlier builds and sourcing history. Use the
+current inventory above to select files. In particular, historical links to
+different versions do not replace the tested artifacts.
 
 ## Earlier 1.1 compatibility notes
 

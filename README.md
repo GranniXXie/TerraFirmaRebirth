@@ -4,45 +4,49 @@ A hardcore, progression-driven **TerraFirmaCraft** total-conversion modpack for
 **Minecraft 1.21.1 · NeoForge**, extended all the way from the stone age to
 **aeronautics and a crewed Moon landing**.
 
-> **TerraFirma Rebirth 2** is the 1.21.1 NeoForge branch, current release
-> **1.1.0release**. Back up worlds and team data before upgrading. Removed
-> vehicles do not migrate automatically. The earlier 1.0.0 release was the
-> direct, save-compatible successor of TFCR 4.1.24-hotfix2.
-> The 1.20.1 line continues separately as **TerraFirma Rebirth Classic**
-> (3.2-release / community DLC 3.4.2-release).
+> Development snapshot for **1.1.0** on Minecraft **1.21.1** with
+> **NeoForge 21.1.268** and Java 21. This branch is undergoing migration
+> tests. Back up worlds, players, teams and configuration before testing.
+> Removed vehicles do not migrate automatically.
 
-This repository contains the **development layer** of the pack — everything we
-actually write and maintain by hand:
+See [the testing index and player guide](docs/codex/2026-12-26/README.md)
+for changes, known limitations, and the release checklist.
+
+This repository tracks the pack development files.
 
 | Path | What it is |
 |---|---|
-| `kubejs/` | All KubeJS scripts: recipe overhauls, TFC/Create/Aeronautics integration, worldgen tweaks, item/block additions, EMI tweaks |
-| `kubejs/assets` + `kubejs/data` | Quest-book translations (zh_cn / en_us / ru_ru / ...), custom textures, datapack content |
+| `kubejs/` | All KubeJS scripts: recipe overhauls, TFC/Create/Aeronautics integration, worldgen tweaks, item/block additions, JEI integration |
+| `kubejs/assets` + `kubejs/data` | Quest-book translations (zh_cn / en_us / ru_ru / es_es), custom textures, datapack content |
 | `config/` | Mod configuration tuned for the pack (FTB Quests book lives in `config/ftbquests/quests/`) |
 | `global_packs/` | Required resource/data packs shipped with the instance |
-| `manifest.json` / `modlist.html` | Release metadata and mod list (not a full 1.1 lockfile) |
+| `manifest.json` / `modlist.html` | CurseForge subset and full development inventory |
 
 > ⚠️ **No mod jars are stored in this repo.** See
 > [Setting up a dev instance](#setting-up-a-dev-instance).
 
 ## Setting up a dev instance
 
-1. Install **Prism Launcher** (or CurseForge App).
-2. Import the matching 1.1 release or use a copy of the 1.1 development
-   instance. Do not reconstruct it from `manifest.json` alone: its file list
-   and loader data still reflect the earlier export.
-3. Clone this repo and copy everything into the instance's `.minecraft/`
-   folder, overwriting when asked:
+Use the current branch and an authorized set of local files. The
+manifest covers only the CurseForge subset. Match file versions and hashes
+against [the source register](docs/codex/2026-12-26/sources.json) and
+[the additional build notes](local-mods/README.md). Keep your existing
+installation intact. Prepare new, empty destinations with Python 3.11+
+from the repository root.
 
-   ```bash
-   git clone https://github.com/GranniXXie/TerraFirmaRebirth.git
-   # copy the *contents* of the repo into the instance root
-   ```
+```sh
+python tools/clean_candidate.py /path/to/input
+python tools/clean_candidate.py /path/to/input --out /new/client
+python tools/clean_candidate.py /path/to/input --out /new/server --server
+python tools/check_candidate.py /new/client
+python tools/check_candidate.py /new/server --server
+```
 
-4. Grab the extra jars listed in [`local-mods/README.md`](local-mods/README.md)
-   and drop them into `mods/`.
-5. Launch. `kubejs` errors are reported in-game and in
-   `logs/kubejs/`.
+Input directories contain `mods/` and, for the client, `shaderpacks/`.
+The tool copies the listed files and checks their hashes. Supply a loader
+installation separately. Keep personal options, operator lists, secrets,
+logs and worlds outside release files. Check the KubeJS and game logs
+after launch and test on a separate copy of the world.
 
 ## Contributing
 
@@ -58,7 +62,7 @@ balance feedback, and bug reports. Please read
 
 | Mod | Repository |
 |---|---|
-| tfcr-fixes (bugfix mixin mod) | https://github.com/GranniXXie/tfcr-fixes |
+| TFCR Fixes, Field Notes and Expeditions | https://github.com/GranniXXie/tfcr-fixes |
 | woodencog TFCR fork (TFC × Create compat) | https://github.com/GranniXXie/woodencog-TFCR |
 | electroenergetics TFCR build | https://github.com/GranniXXie/electroenergetics-TFCR |
 | TFCBetterBlastFurnace TFCR build | https://github.com/GranniXXie/tfcbetterbf-TFCR |
@@ -67,7 +71,7 @@ balance feedback, and bug reports. Please read
 | tfc-ability-fix | https://github.com/GranniXXie/tfc-ability-fix |
 | cosmo-return-clamp | https://github.com/GranniXXie/cosmo-return-clamp |
 
-Each repository has a GitHub Release with the ready-to-use jar.
+See [the tested source revision](https://github.com/GranniXXie/tfcr-fixes/tree/f4cc1dd3c3253e63265f83c0e34943b0eab49d2e) for the three TFCR projects. Some builds require local dependencies.
 
 ## License
 
