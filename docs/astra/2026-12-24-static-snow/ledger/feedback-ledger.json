@@ -701,9 +701,10 @@
         "../../../config/ftbquests/quests/lang/ru_ru.snbt",
         "RESULT-FB-02R.md#f023",
         "RESULT-QUEST-MANUAL-1_1.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/verification.md"
       ],
-      "resolution_or_next_step": "检测合成一项，任一有效材料就够。保留首项 ID 和原奖励。"
+      "resolution_or_next_step": "石头路用花岗岩砖和安山岩石子分别通过，整块安山岩砖不算。基础道路另用板岩砂砾填充料。路面施工见道路记录。EMI 里能否搜出每种方块尚未逐个确认。"
     },
     {
       "id": "F024",
@@ -3099,7 +3100,7 @@
         "F016"
       ],
       "code_status": "committed_static_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "bd74e1f6b1b0d6a3d4d67be2e8a1063b3e0a0a7e",
         "da9cda256f19601e149737fd42da78c58d527538",
@@ -3125,9 +3126,10 @@
         "context/feedback/1.1.0-feedback.md",
         "RESULT-FB-04.md#d11",
         "RESULT-QUEST-MANUAL-1_1.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/verification.md"
       ],
-      "resolution_or_next_step": "玻璃任务已按可交付的玻璃范围调整。吹制另见 F016。"
+      "resolution_or_next_step": "浇筑玻璃块接受普通玻璃和 16 种染色玻璃，橙色玻璃块提交成功，玻璃板被拒绝。保暖材料用羊毛布、山羊掉的「毛皮」分别交过，皮革不算。两轮均重启后读取进度。"
     },
     {
       "id": "D12",
