@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 163,
+  "count": 164,
   "items": [
     {
       "id": "F121",
@@ -292,16 +292,17 @@
       "priority_section": "P0 存档、丢物与官服（17）",
       "title": "物理化后传动破坏、胶失效或远离后结构消失（P339、P340、P346）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/transport.md"
       ],
-      "resolution_or_next_step": "三个区块的大艇重载与载人入轨保持结构和座位。高速传动拆解、两名真人异步卸载仍需独立回归。"
+      "resolution_or_next_step": "两名离线玩家跨界卸载、重启后反转再拆解，两侧各保留 24 段，强力胶与货物保存。已测这一种传动布置，仍需注意不同模组的传动方块和真实网络时延。"
     },
     {
       "id": "F010",
@@ -536,7 +537,7 @@
         "F101"
       ],
       "code_status": "no_change_by_design",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
@@ -546,9 +547,10 @@
         "../../../config/firmalife-server.toml",
         "../../../config/firmalifehardcore-server.toml",
         "RESULT-FB-02.md#f018",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/greenhouse.md"
       ],
-      "resolution_or_next_step": "泵站基础容量 500 mB，喷一次用 5 mB。短管、长管与断开分测，64 步通、65 步断，失败不耗水。补图说明泵压、温室和水源。"
+      "resolution_or_next_step": "双水箱、3.75 RPM、喷高 5 格，14 株都有水。开顶停喷，管道 64 步通、65 步断。已补拍动力、接口和喷头。"
     },
     {
       "id": "F019",
@@ -1362,7 +1364,7 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_partial_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "8809967127c6eefcac908b36f5d8a214ff70881b",
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
@@ -1370,9 +1372,10 @@
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-25/gameplay-checks.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/greenhouse.md"
       ],
-      "resolution_or_next_step": "养蜂任务扩充诱蜂、迁箱、保温与越冬。见蜂场实测，概率结果不作保证。"
+      "resolution_or_next_step": "同花同蜂对照，室外约 −7 °C，温室约 17 °C。保温巢脾、饥饿与回暖重置验证通过，野蜂诱捕仍按概率。"
     },
     {
       "id": "F056",
@@ -1744,7 +1747,8 @@
         "context/feedback/current-mod-jar-filenames.txt",
         "RESULT-FB-02.md#f104",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/preservation.md"
+        "../../codex/2026-12-27/preservation.md",
+        "../../codex/2026-12-27/smoking.md"
       ],
       "resolution_or_next_step": "新鲜肉、单独抹盐的肉均挂不上。先卤渍再挂线。木炭烤制和烟熏已分开。"
     },
@@ -3635,6 +3639,25 @@
         "../../codex/2026-12-27/book-kitchen.md"
       ],
       "resolution_or_next_step": "卤渍必须先用卤水，酸渍换醋。保留两条特性，密封浸醋另计。四语各 24 项通过。"
+    },
+    {
+      "id": "F135",
+      "source": "玩家反馈与层架实拍",
+      "priority_section": "P1 客户端提示与保鲜",
+      "title": "熏制倒计时归零变负数，再次显示六分四十秒",
+      "codex_evidence_status": "旧客户端复现，服务端同一批肉只完成一次。全程 8,000 刻及四语客户端提示复查。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F104",
+        "F134"
+      ],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [],
+      "evidence_links": [
+        "../../codex/2026-12-27/smoking.md"
+      ],
+      "resolution_or_next_step": "羊毛纱同步后刷新客户端配方。分别提示火源位置和温度。手册、任务统一写正上方 1 至 6 格。"
     }
   ]
 }

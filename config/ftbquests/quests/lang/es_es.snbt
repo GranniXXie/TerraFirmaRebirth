@@ -1525,10 +1525,15 @@
 	quest.2949C7D752F14BA5.quest_desc: [
 		"&6Sigue el tubo de derecha a izquierda.&r Pon la estación de bombeo justo encima de una fuente de agua dulce y conecta un eje en movimiento. Apila los depósitos de riego sobre la bomba. Lleva un tubo de cobre desde el lateral de un depósito hasta el aspersor. Quitamos las paredes y el eje para la foto. El aspersor necesita un invernadero que funcione."
 		"{image:kubejs:textures/quests/workshop/waterrow.png width:200 height:113 align:center fit:true}"
+		"&6En marcha&r El eje de la derecha mueve la bomba de abajo. Encima hay dos depósitos. El tubo de la izquierda entra por el puerto de la pared."
+		"{image:kubejs:textures/quests/atlas/kb_wet_supply.png width:200 height:113 align:center fit:true}"
 		"La bomba almacena 500 mB. Cada depósito apilado justo encima añade 500 mB, hasta un máximo de tres depósitos. A más revoluciones, antes se llena. Cada riego gasta 5 mB."
-		"&6¿Hay agua y no riega?&r Suma la Y de la bomba, los depósitos que cuentan y las RPM redondeadas hacia abajo. Esa es la Y máxima del aspersor. Una bomba en 90 con dos depósitos a 3,5 RPM llega a 95. Si se para, el agua almacenada aún llega a 92."
+		"&6¿Hay agua y no riega?&r Suma la Y de la bomba, los depósitos que cuentan y las RPM redondeadas hacia abajo. Esa es la Y máxima del aspersor. Una bomba en 90 con dos depósitos a 3,75 RPM llega a 95. Si se para, el agua almacenada aún llega a 92."
 		"Los tubos de cobre normal y oxidado no encajan entre sí. Atraviesa la pared por un puerto de invernadero o un depósito empotrado. La búsqueda por la red recorre hasta 64 pasos, incluidos los rodeos."
+		"&6Mira el techo desde dentro&r El tubo viene de la izquierda. Pon el aspersor al final del tramo horizontal, con la boquilla hacia abajo."
+		"{image:kubejs:textures/quests/atlas/kb_wet_up.png width:200 height:113 align:center fit:true}"
 		"Conecta el aspersor por arriba. Riega un cuadrado de 5×5 en cada uno de los seis niveles inferiores. Prueba con una jardinera grande que admita más agua. Cuando veas gotas, comprueba el nivel de agua en la jardinera. El aspersor de suelo se conecta por debajo y riega hacia arriba."
+		"{image:kubejs:textures/quests/atlas/kb_wet_aisle.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2949C7D752F14BA5.quest_subtitle: "Se acabó el regar a diario"
 	quest.2949C7D752F14BA5.title: "Riego automático"
@@ -1606,7 +1611,7 @@
 		"{image:kubejs:textures/quests/workshop/windline.png width:200 height:113 align:center fit:true}"
 		"&6Cocer moldes&r  De izquierda a derecha hay una fuente de energía, un ventilador, lava, barrotes de hierro, un bloque de aire y un depósito. Los barrotes contienen la lava. Cierra también la base y los lados con bloques no inflamables. El motor creativo solo se usa en la demostración. En supervivencia conecta tu propia fuente."
 		"Coloca el molde crudo en el depósito. En esta prueba a 128 RPM tardó unos 52 segundos en cocerse. Comprueba el nombre antes de recogerlo."
-		"&6Lavado&r  Cambia la lava por agua y consulta la receta de lavado con ventilador en JEI. El viento puede arrastrar objetos sueltos. Prueba la primera tanda en un depósito."
+		"&6Lavado&r Busca el mineral en EMI y comprueba si admite el lavado con ventilador. Cambia la lava por agua y pon el mineral en el depósito. Si lo tiras al suelo, el aire se lo lleva."
 	]
 	quest.2B6C10EBEFAC8A8E.title: "Procesado con ventilador"
 	quest.2B91688E20CE8A18.quest_desc: [
@@ -3063,7 +3068,7 @@
 		"Aquí usaremos moras. También valen las demás conservas selladas de TFC. Deja la tapa puesta hasta que se complete la misión."
 		"&6Prepara los frascos&r Forja un lingote de estaño en el yunque para conseguir 16 tapas. Combina cada frasco vacío con una tapa. Necesitarás dos. Más adelante puedes usar tapas de acero inoxidable."
 		"&6Olla de cerámica&r Vierte 100 mB de agua dulce. Coloca dos moras frescas en casillas distintas y añade una unidad de azúcar. Mantén la olla a 300°C unos 25 segundos. Recoge las dos raciones con frascos vacíos con tapa."
-		"&6En la cuba&r La cuba de acero inoxidable tiene sus propias recetas con agua azucarada. Comprueba la máquina en JEI antes de medir el líquido."
+		"&6¿Usas la cuba de acero inoxidable?&r Para un frasco pon una mora fresca y 500 mB de agua azucarada. Calienta a 300 °C durante unos 30 segundos. Las moras secas no sirven."
 		"&6Al abrirlos&r Recuperas la tapa de estaño en tres de cada cuatro casos. Las de acero inoxidable son reutilizables. Guarda algunas de repuesto para la próxima cosecha."
 	]
 	quest.52B6A3277A603A50.quest_subtitle: "Una olla de cerámica, dos frascos"
@@ -3180,7 +3185,10 @@
 		"&6Monta&r Deja tres huecos entre postes. Usa tres hilos de lana en la cara interior de un poste. Enciende una hoguera dos bloques por debajo del centro del hilo. Retira la olla y la parrilla."
 		"{image:kubejs:textures/quests/workshop/smoked.png width:200 height:113 align:center fit:true}"
 		"&6Cuelga&r Usa la carne en salmuera en el tramo central. Aquí hay ocho piezas iguales. Cada tramo busca el fuego hasta seis bloques justo debajo. No sirve si está a un lado."
+		"¿Te sobra carne? Pon varias hileras sobre una misma hoguera como en la foto. Cuenta la hoguera como cero. El sexto bloque es el tope."
+		"{image:kubejs:textures/quests/atlas/stack_six.png width:200 height:113 align:center fit:true}"
 		"&6Mantén el fuego&r Usa solo troncos. El ahumado tarda 8.000 ticks, unos 6 minutos y 40 segundos a velocidad normal. Si se enfría el fuego o cambias la cantidad de carne, la cuenta vuelve a empezar. Haz clic derecho con la mano vacía para sacar una pieza. Agáchate al hacerlo para retirar toda la tanda."
+		"&6Al llegar a cero&r Espera un par de segundos. Cuando veas «Ahumado», recoge la carne. Aunque siga ardiendo la hoguera, la misma carne no se ahúma dos veces."
 	]
 	quest.54A3AD0FC2415D1E.title: "Ahumar carne"
 	quest.54A6F21FD436B7A2.quest_desc: [
@@ -3957,6 +3965,8 @@
 		"Coloca la madera aserrada en forma de X y fabrica 3 marcos. Usa 2 de ellos, 6 piezas de madera aserrada y un bloque de paja para hacer la colmena de madera."
 		"{image:kubejs:textures/quests/atlas/ui_ka_hive_es_es.png width:200 height:113 align:center fit:true}"
 		"Reserva el tercero para que las abejas guarden miel. Abre la tapa con un clic derecho y repite con el marco en la mano para meterlo. ¿Aún no hay reina? La guía de apicultura te enseña a iniciar una colonia en una colmena de paja."
+		"Puse la colmena al final del pasillo del invernadero, junto a las flores. Deja libre la tapa y pon las macetas a los lados."
+		"{image:kubejs:textures/quests/atlas/kb_fc_apiary.png width:200 height:113 align:center fit:true}"
 	]
 	quest.6683F85B13BEC586.quest_subtitle: "Aliada de la granja"
 	quest.6683F85B13BEC586.title: "Colmena de madera"

@@ -223,7 +223,7 @@
 		"慢慢抽有红石就行，想提速再供电。工程师螺丝刀能反转开关。抽池子前留个心眼，泵可能用圆石填坑，潜行拿工程师锤右键泵顶可以切换。"
 		"想找台能吃水的机器试管路？沉浸工程的搅拌机正合适。照手册搭好，工程师锤敲中间的铁板金属。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_mixer_full.png width:200 height:113 align:center fit:true}"
-		"电口下方进水，背后喂一份盐，正面接成品。花 800 FE，125 mB 淡水就能变成等量盐水。别把回水管也接回淡水罐。"
+		"电口下方进水，背后喂一份盐，正面接成品。花 800 FE，125 mB 淡水就能变成等量咸水。别把回水管也接回淡水罐。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_mixer_pan.png width:200 height:113 align:center fit:true}"
 	]
 	quest.0405DAAE5B61A651.quest_desc: [
@@ -386,7 +386,7 @@
 		"{image:kubejs:textures/quests/kaolin.png width:119 height:57 align:center}"
 	]
 	quest.0881C669347BC338.title: "高岭土！"
-	quest.08C79C6017BF4193.quest_desc: ["做完上衣后，再收集 1 张山羊毛皮或 1 块羊毛布。普通生皮不算。用纺锤把羊毛纺成线，再用织布机把 16 根羊毛线织成 1 块羊毛布。"]
+	quest.08C79C6017BF4193.quest_desc: ["做完上衣后，再收集 1 张山羊毛皮或 1 块羊毛布。普通生皮不算。用纺锤把羊毛纺成线，再用织布机把 16 根羊毛纱织成 1 块羊毛布。"]
 	quest.08C79C6017BF4193.title: "保暖材料"
 	quest.08E78907ED01EFB3.quest_desc: [
 		"&6备立柱&r　蜂蜡周围摆 8 块木材，合成 8 块防腐木材。3 块防腐木材竖排做 1 根葡萄架立柱。任务要 1 根，搭下面这架用 4 根。"
@@ -1460,10 +1460,15 @@
 	quest.2949C7D752F14BA5.quest_desc: [
 		"&6从右往左接&r　水泵站放在淡水源正上方，用传动轴带动它。泵顶叠灌溉水箱，从水箱侧面接出铜制管道，末端装朝下的洒水器。图里拆了外墙和传动轴，好让你看清水路。实际用时，洒水器得在有效的温室里。"
 		"{image:kubejs:textures/quests/workshop/waterrow.png width:200 height:113 align:center fit:true}"
+		"&6接上动力再看&r　右边的轴带动最底下的水泵，上面两格都是水箱。左边的管子从墙上的接口进温室。"
+		"{image:kubejs:textures/quests/atlas/kb_wet_supply.png width:200 height:113 align:center fit:true}"
 		"泵里能存 500 mB。正上方连续叠的水箱每个加 500 mB，最多算 3 个。转得越快，补得越快。每喷一次花 5 mB 水。"
-		"&6有水还不喷？&r　把泵的 Y、计入容量的水箱数和转速的整数部分（RPM）加起来，至少要够到洒水器的 Y。比如泵在 90，两个水箱，转速 3.5，最高能喷到 95。停转后余水还能供到 92。"
+		"&6有水还不喷？&r　把泵的 Y、计入容量的水箱数和转速的整数部分（RPM）加起来，至少要够到洒水器的 Y。比如泵在 90，两个水箱，转速 3.75，最高能喷到 95。停转后余水还能供到 92。"
 		"铜制管道和氧化的铜制管道接不上。穿墙用温室接口或嵌墙的灌溉水箱。管路搜索最多走 64 步，绕路也算。"
+		"&6进去抬头看&r　管子从左边进来，洒水器就在横管末端，喷口朝下。"
+		"{image:kubejs:textures/quests/atlas/kb_wet_up.png width:200 height:113 align:center fit:true}"
 		"朝下的洒水器从上面接管，下方第 1 到第 6 层每层覆盖 5×5 格。拿个没浇满的大型种植盆试水，看到水滴再看盆里水量。想朝上喷就从下面接管，覆盖范围也翻到上面。"
+		"{image:kubejs:textures/quests/atlas/kb_wet_aisle.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2949C7D752F14BA5.quest_subtitle: "现在又不用天天浇水了"
 	quest.2949C7D752F14BA5.title: "自动灌溉"
@@ -1531,7 +1536,7 @@
 		"{image:kubejs:textures/quests/workshop/windline.png width:200 height:113 align:center fit:true}"
 		"&6烧模具&r　从左到右依次是动力、鼓风机、岩浆、铁栏杆、空一格、置物台。铁栏杆拦住岩浆，侧面和底部也要用不燃方块围住。图左的创造马达仅用于演示，生存里接你自己的动力。"
 		"把未烧制的模具放在置物台。用 128 转每分的风扇做这组试验，约 52 秒烧好。以成品名称为准再取走。"
-		"&6洗矿&r　把工作介质换成水就能进行水洗。先在 JEI 查对应的鼓风机配方。直接丢在地上的物品会被吹走，第一批建议用置物台。"
+		"&6洗矿&r　先在 EMI 里查这种矿能不能水洗。把岩浆换成水，再把矿放上置物台。直接扔地上？风一吹，矿就跑了。"
 	]
 	quest.2B6C10EBEFAC8A8E.title: "鼓风机加工"
 	quest.2B91688E20CE8A18.quest_desc: [
@@ -2928,7 +2933,7 @@
 		"这次拿黑莓做示范。其他口味的群峦密封果酱也能交，先别开盖。"
 		"&6先备罐&r　砧上一锭锡可打 16 个罐盖。把空罐和罐盖合成带盖空罐，先做 2 个。以后还能用不锈钢盖。"
 		"&6用陶锅&r　倒入 100 mB 淡水。分别放入 2 颗未腐坏的黑莓和 1 份糖。加热到 300°C，保持约 25 秒。拿带盖空罐逐份盛出，共 2 罐。"
-		"&6换大锅时&r　不锈钢大锅有自己的配方，用糖水做。别照搬陶锅的水量。打开 JEI 前先确认机器名称。"
+		"&6换不锈钢大锅呢？&r　配方也得换。试一罐就放 1 颗新鲜黑莓，倒 500 mB 糖水。加热到 300°C，约半分钟就能装罐。黑莓干用不了。"
 		"&6开罐&r　普通锡盖有四分之三的概率能收回，不锈钢盖可重复使用。留几个备用盖，下一批果子熟了就能装。"
 	]
 	quest.52B6A3277A603A50.quest_subtitle: "一口陶锅，两罐果酱"
@@ -3034,11 +3039,14 @@
 	quest.549EF07E17716D0C.quest_subtitle: "先按 Alt"
 	quest.549EF07E17716D0C.title: "保险丝"
 	quest.54A3AD0FC2415D1E.quest_desc: [
-		"&6备肉&r　先试新鲜生牛肉或生鲑鱼。每份加 125 mB 卤水，放进群峦大桶密封 3,600 刻，完成后找「卤渍」。只有「抹盐」的肉还挂不上。"
+		"&6备肉&r　先试新鲜生牛肉或生三文鱼。每份加 125 mB 卤水，放进群峦大桶密封 3,600 刻，完成后找「卤渍」。只有「抹盐」的肉还挂不上。"
 		"&6搭架&r　两根柱子中间空 3 格。拿 3 根羊毛纱右键柱子内侧，拉一条横线。在中间那段正下方 2 格生一堆篝火，取下锅和烤架。"
 		"{image:kubejs:textures/quests/workshop/smoked.png width:200 height:113 align:center fit:true}"
 		"&6挂在正中&r　用带「卤渍」的肉右键中间那段纱。图中挂了 8 份同种牛肉。每段线向下最多找 6 格，侧面的火够不着。先挂一份就能检查位置。"
+		"多备了几块肉？照图再拉几层纱，最底下那堆火就够了。把篝火算作第 0 格，最上面那根纱放在第 6 格。"
+		"{image:kubejs:textures/quests/atlas/stack_six.png width:200 height:113 align:center fit:true}"
 		"&6守火&r　只添原木，保持火热 8,000 刻，满速约 6 分 40 秒。火冷或中途添取肉都要重新计时。空手右键取一份，潜行空手右键取整批。"
+		"&6归零先别摘&r　等一两秒，看到「熏制的」再收。这时就算火还旺，肉也不会接着熏第二遍。"
 	]
 	quest.54A3AD0FC2415D1E.title: "挂肉烟熏"
 	quest.54A6F21FD436B7A2.quest_desc: [
@@ -3788,6 +3796,8 @@
 		"木材摆成 X，先做 3 张巢脾。用掉 2 张、6 块木材和一块茅草块做木制蜂箱。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_hive_zh_cn.png width:200 height:113 align:center fit:true}"
 		"剩下一张留给蜜蜂存蜜。右键打开蜂箱，再拿着巢脾右键放进去。蜂王还没来？翻到「养蜂指南」，从蜂篮开始养一群。"
+		"我把蜂箱摆在温室过道尽头，旁边栽了一圈花。箱盖上面留空，别拿它垫种植盆。"
+		"{image:kubejs:textures/quests/atlas/kb_fc_apiary.png width:200 height:113 align:center fit:true}"
 	]
 	quest.6683F85B13BEC586.quest_subtitle: "农业的好帮手"
 	quest.6683F85B13BEC586.title: "木制蜂箱"

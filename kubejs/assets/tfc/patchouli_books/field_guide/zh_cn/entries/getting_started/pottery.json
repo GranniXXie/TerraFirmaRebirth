@@ -69,7 +69,7 @@
     {
       "type": "patchouli:text",
       "anchor": "jug",
-      "text": "手持陶罐，对准淡水水源按$(item)$(k:key.use)$()装水。装好后长按同一个键饮用。$(br2)这只陶罐的容量为 $(thing)$(cfg:jugCapacity)$()。它是随身饮具，取一整桶果汁请用空木桶。",
+      "text": "手持陶罐，对准淡水水源按$(item)$(k:key.use)$()装水。装好后，站直对空长按同一个键饮用。潜行对空按一下会把整罐水倒掉。$(br2)这只陶罐的容量为 $(thing)$(cfg:jugCapacity)$()。它是随身饮具，取一整桶果汁请用空木桶。",
       "title": "陶罐"
     },
     {

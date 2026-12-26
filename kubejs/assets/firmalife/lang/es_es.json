@@ -106,5 +106,10 @@
   "block.firmalife.copper_pipe": "Tubo de cobre",
   "block.firmalife.oxidized_copper_pipe": "Tubo de cobre oxidado",
   "block.firmalife.large_planter": "Jardinera grande",
-  "item.firmalife.watering_can": "Regadera"
+  "item.firmalife.watering_can": "Regadera",
+  "block.firmalife.wool_string": "Hilo de lana",
+  "firmalife.tooltip.food_trait.smoked": "Ahumado",
+  "firmalife.tooltip.food_trait.rancid_smoked": "Mal ahumado",
+  "firmalife.jade.has_firepit": "Hay una hoguera debajo",
+  "firmalife.jade.no_firepit": "No hay hoguera debajo"
 }

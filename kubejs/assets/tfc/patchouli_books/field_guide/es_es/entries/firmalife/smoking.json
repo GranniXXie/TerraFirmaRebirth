@@ -42,11 +42,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Puedes colgar hasta ocho piezas iguales por tramo. La hoguera debe quedar como máximo seis bloques por debajo. Quema troncos durante ocho horas de juego. Si se enfría, añades o quitas piezas, la cuenta se reinicia."
+      "text": "Cada tramo admite ocho piezas iguales. Cuenta desde la hoguera hacia arriba. Coloca el hilo entre el primer bloque y el sexto, justo encima.$(br2)Usa troncos durante 8000 ticks. A 20 TPS son 6 min y 40 s."
     },
     {
       "type": "patchouli:text",
-      "text": "Con la mano vacía retira una pieza. Agáchate para sacar toda la tanda.$(br2)Los quesos aptos para ahumar se pueden colgar sin salmuera."
+      "text": "Al llegar a cero, espera hasta 2 s. ¿Dice «Ahumado»? Ya puedes recogerlo. Si se enfría el fuego o cambias la cantidad, vuelves a empezar.$(br2)Con la mano vacía saca una pieza. Agáchate para sacar todas. El queso apto no necesita salmuera."
     }
   ],
   "read_by_default": true,

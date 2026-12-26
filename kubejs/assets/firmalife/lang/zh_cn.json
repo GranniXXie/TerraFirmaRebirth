@@ -42,5 +42,10 @@
   "tfc.recipe.barrel.firmalife.barrel.feta": "山羊奶酪轮（咸水）",
   "block.firmalife.shosha_wheel": "牦牛奶酪轮（咸水）",
   "item.firmalife.food.shosha": "牦牛奶酪（咸水）",
-  "tfc.recipe.barrel.firmalife.barrel.shosha": "牦牛奶酪轮（咸水）"
+  "tfc.recipe.barrel.firmalife.barrel.shosha": "牦牛奶酪轮（咸水）",
+  "block.firmalife.wool_string": "羊毛纱",
+  "firmalife.tooltip.food_trait.smoked": "熏制的",
+  "firmalife.tooltip.food_trait.rancid_smoked": "熏坏的",
+  "firmalife.jade.has_firepit": "正下方有篝火",
+  "firmalife.jade.no_firepit": "正下方没找到篝火"
 }

@@ -12,5 +12,10 @@
   "block.firmalife.fluid.yeast_starter": "Закваска",
   "block.firmalife.fluid.whey": "Сыворотка",
   "item.firmalife.bucket.yeast_starter": "Ведро закваски",
-  "item.firmalife.bucket.whey": "Ведро сыворотки"
+  "item.firmalife.bucket.whey": "Ведро сыворотки",
+  "block.firmalife.wool_string": "Шерстяная нить",
+  "firmalife.tooltip.food_trait.smoked": "Копчёный",
+  "firmalife.tooltip.food_trait.rancid_smoked": "Испорчено при копчении",
+  "firmalife.jade.has_firepit": "Внизу есть костёр",
+  "firmalife.jade.no_firepit": "Под нитью нет костра"
 }

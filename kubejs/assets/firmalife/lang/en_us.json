@@ -1,3 +1,8 @@
 {
-  "tfc.recipe.barrel.firmalife.barrel_sealed.cheesecloth": "Making Cream (Cheesecloth Straining)"
+  "tfc.recipe.barrel.firmalife.barrel_sealed.cheesecloth": "Making Cream (Cheesecloth Straining)",
+  "block.firmalife.wool_string": "Wool Yarn",
+  "firmalife.tooltip.food_trait.smoked": "Smoked",
+  "firmalife.tooltip.food_trait.rancid_smoked": "Rancid Smoked",
+  "firmalife.jade.has_firepit": "Firepit below",
+  "firmalife.jade.no_firepit": "No firepit below"
 }

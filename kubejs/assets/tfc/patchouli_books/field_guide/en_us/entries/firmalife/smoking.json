@@ -42,11 +42,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Hang up to eight matching pieces per strand. Keep the firepit within six blocks directly below. Burn logs for eight in-game hours.$(br2)Cooling down, adding food or taking it resets the timer."
+      "text": "Each segment holds eight matching pieces. Count the firepit as zero. Hang yarn 1 to 6 blocks directly above it.$(br2)Burn logs for 8,000 ticks, about 6 minutes 40 seconds at 20 TPS."
     },
     {
       "type": "patchouli:text",
-      "text": "Use an empty hand to take one piece. Sneak to take the whole batch.$(br2)Smokeable cheeses can go straight on the line. Brine meat first."
+      "text": "At zero, allow up to two seconds for Smoked to appear. A cold fire, adding meat or taking any off resets the timer.$(br2)Use an empty hand to take one. Sneak to take the batch. Suitable cheese needs no brine."
     }
   ],
   "read_by_default": true,

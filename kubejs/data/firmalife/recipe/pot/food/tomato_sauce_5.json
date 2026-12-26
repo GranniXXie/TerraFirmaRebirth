@@ -1,0 +1,51 @@
+{
+  "ingredients": [
+    {
+      "children": [
+        {
+          "item": "tfc:food/tomato"
+        },
+        {
+          "type": "tfc:not_rotten"
+        }
+      ],
+      "type": "tfc:and"
+    },
+    {
+      "item": "tfc:powder/salt"
+    },
+    {
+      "children": [
+        {
+          "item": "tfc:food/garlic"
+        },
+        {
+          "type": "tfc:not_rotten"
+        }
+      ],
+      "type": "tfc:and"
+    }
+  ],
+  "fluid_ingredient": {
+    "fluid": "minecraft:water",
+    "amount": 100
+  },
+  "duration": 2000,
+  "temperature": 300.0,
+  "item_output": [
+    {
+      "id": "firmalife:food/tomato_sauce",
+      "count": 1
+    },
+    {
+      "id": "firmalife:food/tomato_sauce",
+      "count": 1
+    },
+    {
+      "id": "firmalife:food/tomato_sauce",
+      "count": 1
+    }
+  ],
+  "uses_all_fluid": false,
+  "type": "tfc:pot"
+}
