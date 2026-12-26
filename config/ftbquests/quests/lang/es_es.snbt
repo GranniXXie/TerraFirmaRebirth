@@ -5684,7 +5684,7 @@
 	quest.7B2E000000000051.title: "Ordenador de vuelo"
 	quest.7B2E000000000051.quest_subtitle: "Lee el estado antes de dar órdenes"
 	quest.7B2E000000000051.quest_desc: [
-		"Aunque el icono tenga borde dorado, la misión pide un ordenador normal. Pásalo al inventario y ponlo junto a un único propulsor de combustible líquido de una pieza. Deja el combustible desconectado."
+		"Recoge un ordenador normal y colócalo pegado a un único propulsor de combustible líquido de una pieza. Deja el combustible desconectado de momento."
 		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
 		"Escribe lua y pulsa Intro. Introduce cada línea por separado."
 		"print(textutils.serialize(peripheral.getNames()))"
@@ -5696,7 +5696,7 @@
 		"Espera a que se pare antes de probar el suministro de combustible. Prueba t.setThrust(100) para ajustar el empuje. El salto es de 50, así que 1 se redondea a cero. Sujeta la nave y pon un corte de combustible independiente antes de encender con t.setActive(true)."
 		"El soporte modular ignora ese interruptor y los impulsores sólidos encendidos no se pueden apagar. Lee el estado y prueba la parada antes de marcar la misión."
 	]
-	task.7B2E000000000151.title: "Cualquier computadora"
+	task.7B2E000000000151.title: "Ordenador normal"
 	task.7B2E000000000152.title: "Lee el empuje en vivo de un motor con una computadora"
 	quest.7B2E00000000004A.quest_desc: [
 		"CC:Sable incorpora cuatro API de aeronáutica en todos los ordenadores, sin periféricos: listas al encender. Lleva un ordenador a bordo de una aeronave fisicalizada y leerá su estado en tiempo real."
@@ -6611,4 +6611,6 @@
 	quest.1597FFAC1D8851E8.title: "Tambor de compostaje"
 	quest.1AB737C31EDC08D5.title: "Cigüeñal y varilla de acero"
 	quest.4C915E1A95A2EB1A.title: "Bomba y tubos de acero"
+	task.00007B2E10000006.title: "Cubo de madera con zumo de uva (1.000 mB)"
+	task.72AAB60005010002.title: "Pesca un pez de agua dulce y otro de mar"
 }

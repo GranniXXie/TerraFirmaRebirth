@@ -300,7 +300,8 @@
 		{
 			dependencies: ["398B6DAC78DC2CFE"]
 			icon: {
-				id: "tfc:blubber"
+				components: { "tfc:fluid": { amount: 1000, id: "tfc:tallow" } }
+				id: "tfc:wooden_bucket"
 			}
 			id: "483C8248CC9656DB"
 			quest_enhance_disable_scroll_paging: false

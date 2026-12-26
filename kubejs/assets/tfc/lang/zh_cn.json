@@ -648,5 +648,10 @@
   "block.tfc.drying_bricks.mollisol": "湿黑软土泥砖",
   "block.tfc.mud_bricks.mollisol": "黑软土泥砖块",
   "block.tfc.mud.entisol": "新成土泥巴",
-  "glass_operation.tfc.flatten": "压平"
+  "glass_operation.tfc.flatten": "压平",
+  "tfc.block_entity.firebox": "火箱",
+  "block.tfc.firebox": "火箱",
+  "tfc.tooltip.firebox.time_to_heat": "正在加热 %s 个方块，还需 %s",
+  "tfc.tooltip.firebox.heated": "已加热 %s 个方块",
+  "tfc.tooltip.firebox.no_heat": "上方没有可以加热的空间"
 }

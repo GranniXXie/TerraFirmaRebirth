@@ -70,7 +70,7 @@
 			icon: {
 				components: {
 					"tfc:food": {
-						creation_date: 5040000L
+						creation_date: -2L
 					}
 				}
 				id: "kaleidoscopetfctavern:grape_purple"
@@ -94,7 +94,7 @@
 			icon: {
 				components: {
 					"tfc:food": {
-						creation_date: 5040000L
+						creation_date: -2L
 					}
 				}
 				id: "kaleidoscopetfctavern:grape_red"
@@ -110,7 +110,7 @@
 				icon: {
 					components: {
 						"tfc:food": {
-							creation_date: 5040000L
+							creation_date: -2L
 						}
 					}
 					id: "kaleidoscopetfctavern:grape_purple"
@@ -150,14 +150,7 @@
 			tasks: [{
 				advancement: "tfcr:cellar/grape_juice"
 				criterion: ""
-				icon: {
-					components: {
-						"tfc:food": {
-							creation_date: 5040000L
-						}
-					}
-					id: "kaleidoscopetfctavern:grape_purple"
-				}
+				icon: { components: { "tfc:fluid": { amount: 1000, id: "kaleidoscopetfctavern:purple_grape_juice" } }, id: "tfc:wooden_bucket" }
 				id: "00007B2E10000006"
 				type: "advancement"
 			}]
@@ -215,7 +208,7 @@
 				icon: {
 					components: {
 						"tfc:food": {
-							creation_date: 5040000L
+							creation_date: -2L
 						}
 					}
 					id: "kaleidoscopetfctavern:purple_wine"
@@ -232,7 +225,7 @@
 			icon: {
 				components: {
 					"tfc:food": {
-						creation_date: 5040000L
+						creation_date: -2L
 					}
 				}
 				id: "kaleidoscopetfctavern:flower_purple_wine"

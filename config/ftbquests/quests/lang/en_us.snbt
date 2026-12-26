@@ -5684,7 +5684,7 @@
 	quest.7B2E000000000051.title: "Flight computer"
 	quest.7B2E000000000051.quest_subtitle: "Read the state before sending commands"
 	quest.7B2E000000000051.quest_desc: [
-		"The icon has a gold rim, but the quest wants a normal computer. Take it into your inventory, then place it against a single liquid rocket thruster. Leave the fuel disconnected for now."
+		"Pick up a normal computer and place it against a single liquid rocket thruster. Leave the fuel line disconnected for now."
 		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
 		"Type lua and press Enter. Enter each of these lines separately."
 		"print(textutils.serialize(peripheral.getNames()))"
@@ -5696,7 +5696,7 @@
 		"Wait for the single engine to stop before testing fuel flow. Try t.setThrust(100) to set thrust. It steps by 50, so a value of 1 rounds down to zero. Secure the craft and provide a separate fuel cutoff before using t.setActive(true) to ignite."
 		"The modular mount ignores this switch and a lit solid booster can't be shut off. Tick the quest once you've read the status and tested shutdown."
 	]
-	task.7B2E000000000151.title: "Any Computer"
+	task.7B2E000000000151.title: "Normal Computer"
 	task.7B2E000000000152.title: "Read a live thrust value from an engine with a computer"
 	quest.7B2E00000000004A.quest_desc: [
 		"CC:Sable builds four aeronautics APIs into every computer — no peripheral needed, ready on boot. Carry a computer aboard a physics-simulated airship and it reads the vessel's live state."
@@ -6611,4 +6611,6 @@
 	quest.1597FFAC1D8851E8.title: "Compost tumbler"
 	quest.1AB737C31EDC08D5.title: "Crankshaft and steel rod"
 	quest.4C915E1A95A2EB1A.title: "Steel pump and pipes"
+	task.00007B2E10000006.title: "Wooden bucket of grape juice (1,000 mB)"
+	task.72AAB60005010002.title: "Catch a freshwater fish and a saltwater fish"
 }

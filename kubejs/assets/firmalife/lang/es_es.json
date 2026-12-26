@@ -111,5 +111,6 @@
   "firmalife.tooltip.food_trait.smoked": "Ahumado",
   "firmalife.tooltip.food_trait.rancid_smoked": "Mal ahumado",
   "firmalife.jade.has_firepit": "Hay una hoguera debajo",
-  "firmalife.jade.no_firepit": "No hay hoguera debajo"
+  "firmalife.jade.no_firepit": "No hay hoguera debajo",
+  "item.firmalife.blue_mold": "Moho azul"
 }

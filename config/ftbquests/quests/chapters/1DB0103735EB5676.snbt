@@ -80,7 +80,7 @@
 			icon: {
 				components: {
 					"tfc:food": {
-						creation_date: -4L
+						creation_date: -2L
 					}
 				}
 				id: "firmalife:food/gouda"

@@ -17,5 +17,6 @@
   "firmalife.tooltip.food_trait.smoked": "Копчёный",
   "firmalife.tooltip.food_trait.rancid_smoked": "Испорчено при копчении",
   "firmalife.jade.has_firepit": "Внизу есть костёр",
-  "firmalife.jade.no_firepit": "Под нитью нет костра"
+  "firmalife.jade.no_firepit": "Под нитью нет костра",
+  "item.firmalife.blue_mold": "Голубая плесень"
 }

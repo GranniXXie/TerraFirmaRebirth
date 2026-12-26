@@ -459,12 +459,7 @@
 		}
 		{
 			dependencies: ["14B141E51322E51E"]
-			icon: {
-				components: {
-					"ftbquests:icon": "kubejs:textures/quests/kaolin.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
+			icon: { id: "tfc:plant/blood_lily" }
 			id: "1059656A3A30BD26"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

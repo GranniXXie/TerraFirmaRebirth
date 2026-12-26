@@ -4864,7 +4864,7 @@
 	quest.7B2E000000000049.quest_subtitle: "会动的电路，纯属好玩"
 	quest.7B2E000000000049.title: "红石路由与电子人偶"
 	quest.7B2E000000000051.quest_desc: [
-		"图标虽是金边的，这页收的是普通电脑。先把它拿进背包，再紧贴一台单体火箭发动机放好。暂时别接油。"
+		"先把普通计算机放进背包，再把它摆在单体火箭发动机旁边，两边贴紧。先别接油。"
 		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
 		"在电脑里输入 lua，回车。下面每行输完也按一次回车。"
 		"print(textutils.serialize(peripheral.getNames()))"
@@ -5448,7 +5448,7 @@
 	task.7B2E00000000014E.title: "红石路由方块"
 	task.7B2E00000000014F.title: "滚动屏"
 	task.7B2E000000000150.title: "电子人偶"
-	task.7B2E000000000151.title: "任意一台电脑"
+	task.7B2E000000000151.title: "普通计算机"
 	task.7B2E000000000152.title: "用电脑读取一次发动机的实时推力"
 	task.7BB82F7E0D41A852.title: "任意温室方块"
 	task.7BC5FC6F3DA1110F.title: "机械动力：航空学"
@@ -6376,4 +6376,6 @@
 	quest.1597FFAC1D8851E8.title: "堆肥滚筒"
 	quest.1AB737C31EDC08D5.title: "曲轴和钢棒"
 	quest.4C915E1A95A2EB1A.title: "钢泵和钢制管道"
+	task.00007B2E10000006.title: "木桶装满一种葡萄汁（1,000 mB）"
+	task.72AAB60005010002.title: "钓到一种淡水鱼和一种海鱼"
 }

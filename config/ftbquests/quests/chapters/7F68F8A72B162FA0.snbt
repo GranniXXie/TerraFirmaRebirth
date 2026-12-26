@@ -359,7 +359,7 @@
 		{
 			dependencies: ["58B6D43ABBD7C9FD"]
 			icon: {
-				id: "computercraft:computer_advanced"
+				id: "computercraft:computer_normal"
 			}
 			id: "7B2E000000000051"
 			quest_enhance_disable_scroll_paging: false
