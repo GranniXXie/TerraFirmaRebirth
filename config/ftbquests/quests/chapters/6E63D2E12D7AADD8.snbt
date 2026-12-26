@@ -98,6 +98,7 @@
 		}
 		{
 			dependencies: ["648DA94A24E63FD6"]
+			icon: { id: "tfc:rock/loose/andesite" }
 			id: "4AC4D0ABB02B7448"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -107,7 +108,8 @@
 			}]
 			tasks: [{
 				id: "673E5F8C3C0056EB"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "create:andesite_alloy" }
+				icon: { id: "tfc:rock/loose/andesite" }
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(tfc:stones/loose/igneous_extrusive) item(tfc_aeronautics:powder/magmatite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 2.0d

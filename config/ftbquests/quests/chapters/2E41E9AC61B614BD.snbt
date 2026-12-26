@@ -149,5 +149,21 @@
 			x: 3.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["67FD3D45D45E06CB"]
+			icon: { id: "tfc:metal/pickaxe/copper" }
+			id: "72AAB40006000003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				advancement: "tfcr_fixes:forge/first_repair"
+				criterion: ""
+				icon: { id: "tfc:metal/rod/copper" }
+				id: "72AAB40006010003"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
 	]
 }

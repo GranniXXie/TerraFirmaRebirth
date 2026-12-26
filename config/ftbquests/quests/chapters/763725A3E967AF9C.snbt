@@ -23,7 +23,7 @@
 			}]
 			tasks: [{
 				id: "19E2E653781E8BEA"
-				icon: { id: "tfc:metal/shears/wrought_iron" }
+				icon: { id: "tfc:metal/shears/copper" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/shear)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -122,7 +122,7 @@
 						creation_date: -2L
 					}
 				}
-				id: "tfc:food/barley"
+				id: "tfc:food/wheat_grain"
 			}
 			id: "14B2CA889CED1685"
 			quest_enhance_disable_scroll_paging: false

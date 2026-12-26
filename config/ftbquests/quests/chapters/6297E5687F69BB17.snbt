@@ -182,7 +182,7 @@
 			}]
 			tasks: [{
 				id: "5929E1A7ECBF76EC"
-				icon: { id: "minecraft:ender_chest" }
+				icon: { id: "tfc:wood/chest/oak" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:chests)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -360,7 +360,7 @@
 			}]
 			tasks: [{
 				id: "2A5B1FF41D5ADE11"
-				icon: { id: "tfc:powder/amethyst" }
+				icon: { id: "tfc:powder/pyrite" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:gem_powders)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
@@ -751,7 +751,7 @@
 		{
 			dependencies: ["27E7D972AE5F15B2"]
 			icon: {
-				id: "minecraft:glass_pane"
+				id: "tfc:silica_glass_bottle"
 			}
 			id: "0CF4459CAC90B58C"
 			quest_enhance_disable_scroll_paging: false
@@ -902,7 +902,7 @@
 		{
 			dependencies: ["182E9BA1C950EDD7"]
 			icon: {
-				id: "tfc:wood/barrel/white_cedar"
+				id: "kaleidoscope_tavern:pressing_tub"
 			}
 			id: "598D35828347926B"
 			quest_enhance_disable_scroll_paging: false

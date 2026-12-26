@@ -451,7 +451,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "38BB649F41548EA8"
-				item: { count: 1, id: "tfc:ore/graphite" }
+				item: { count: 1, id: "tfc:powder/graphite" }
 				type: "item"
 			}]
 			x: 9.0d

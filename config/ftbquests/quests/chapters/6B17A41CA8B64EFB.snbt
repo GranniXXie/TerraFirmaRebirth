@@ -96,7 +96,7 @@
 		{
 			dependencies: ["793F53C4B462F2C6"]
 			icon: {
-				id: "firmalife:tile_oven_hopper"
+				id: "firmalife:clay_oven_bottom"
 			}
 			id: "5897ED90F5479263"
 			quest_enhance_disable_scroll_paging: false
@@ -114,7 +114,7 @@
 		}
 		{
 			dependencies: ["02ED753941A99D46"]
-			icon: { id: "tfc:food/barley_flour" }
+			icon: { id: "firmalife:bucket/yeast_starter" }
 			id: "54DE12BD51525A1F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -197,7 +197,7 @@
 						creation_date: -2L
 					}
 				}
-				id: "tfc:jar/red_apple"
+				id: "tfc:jar/blackberry"
 			}
 			id: "52B6A3277A603A50"
 			quest_enhance_disable_scroll_paging: false
@@ -287,7 +287,7 @@
 		{
 			dependencies: ["02ED753941A99D46"]
 			hide_dependency_lines: false
-			icon: { id: "tfc:food/barley" }
+			icon: { id: "tfc:food/barley_flour" }
 			id: "3C5338C73A49C6E7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -406,7 +406,7 @@
 						creation_date: -2L
 					}
 				}
-				id: "tfc:food/fruit_salad"
+				id: "tfc:food/grain_salad"
 			}
 			id: "4459F03597D66E94"
 			quest_enhance_disable_scroll_paging: false

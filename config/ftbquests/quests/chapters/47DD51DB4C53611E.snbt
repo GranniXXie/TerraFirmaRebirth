@@ -204,7 +204,7 @@
 			dependencies: ["683B5321229074F6"]
 			hide_details_until_startable: false
 			icon: {
-				id: "minecraft:netherite_hoe"
+				id: "tfc:metal/hoe/copper"
 			}
 			id: "012786034E6351BF"
 			quest_enhance_disable_scroll_paging: false
@@ -223,7 +223,7 @@
 		{
 			dependencies: ["012786034E6351BF"]
 			icon: {
-				id: "minecraft:wheat_seeds"
+				id: "tfc:seeds/wheat"
 			}
 			id: "3F1BA95908C2732B"
 			quest_enhance_disable_scroll_paging: false
@@ -335,7 +335,7 @@
 		{
 			dependencies: ["3F1BA95908C2732B"]
 			icon: {
-				id: "create:tree_fertilizer"
+				id: "tfc:compost"
 			}
 			id: "617276B60F099919"
 			quest_enhance_disable_scroll_paging: false

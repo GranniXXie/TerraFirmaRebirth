@@ -464,9 +464,10 @@
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/firmalifehardcore/cellar.json",
         "RESULT-QUEST-MANUAL-1_1.md",
         "RESULT-QUEST-MANUAL-P0P1.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/book-kitchen.md"
       ],
-      "resolution_or_next_step": "泥砖整块按热阻 0.55 说明。任务补实景，手册改为可投影的前后双门。"
+      "resolution_or_next_step": "泥砖整块按热阻 0.55 说明。中文任务书已实开检查。地窖两扇门前后相邻，投影与侧剖图均保留。不同材料完整热阻对照另测。"
     },
     {
       "id": "F016",
@@ -579,7 +580,8 @@
         "RESULT-FB-02.md#f019",
         "RESULT-ENV-AUDIT.md#f019",
         "../../codex/2026-12-25/gameplay-checks.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/book-kitchen.md"
       ],
       "resolution_or_next_step": "实机新鲜蓝莓压汁后可用群峦木桶取出，酿酒还需新鲜浆果。"
     },
@@ -2620,7 +2622,8 @@
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/book-kitchen.md"
       ],
       "resolution_or_next_step": "本轮补充工序、皮革和养蜂说明。架子批量操作与倒计时后续评估。"
     },
@@ -2768,16 +2771,17 @@
       "priority_section": "P3 设计建议（14）",
       "title": "用金属锭或粒焊接修复工具（Q04）",
       "codex_evidence_status": "玩法建议",
-      "current_audit_status": "design_decision_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/book-kitchen.md"
       ],
-      "resolution_or_next_step": "锻接耐久回收需防止绕过材质阶段，未实现通用修补。"
+      "resolution_or_next_step": "锭、棒、粒同金属焊补，5% / 7% / 9% 触发半量修复。离线砧覆盖 279 件和 300 次重复，原双锭焊接仍通过。"
     },
     {
       "id": "F125",
@@ -3627,7 +3631,8 @@
       "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
-        "../../codex/2026-12-27/preservation.md"
+        "../../codex/2026-12-27/preservation.md",
+        "../../codex/2026-12-27/book-kitchen.md"
       ],
       "resolution_or_next_step": "卤渍必须先用卤水，酸渍换醋。保留两条特性，密封浸醋另计。四语各 24 项通过。"
     }
