@@ -78,9 +78,10 @@
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/flat.md"
       ],
-      "resolution_or_next_step": "修复连续进退群峦存档时的电网崩溃。该组世界连续重进 5 次。超平坦预设的旧报告仍需同一崩溃栈。"
+      "resolution_or_next_step": "离线超平坦存档生成 1 艘结构，正常退出、重开客户端、返回同一世界，结构标识、部件、箱中 7 个红石均保留。未复现稳定版玩家所报的重进失败。"
     },
     {
       "id": "F002",
@@ -440,7 +441,7 @@
         "F028",
         "F125"
       ],
-      "code_status": "committed_static_fix",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
       "commit_shas": [
         "339ae848681bee863ade62f392ef0ccd56bb6c6d",
@@ -466,9 +467,10 @@
         "RESULT-QUEST-MANUAL-1_1.md",
         "RESULT-QUEST-MANUAL-P0P1.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/book-kitchen.md"
+        "../../codex/2026-12-27/book-kitchen.md",
+        "../../codex/2026-12-27/cellar.md"
       ],
-      "resolution_or_next_step": "泥砖整块按热阻 0.55 说明。中文任务书已实开检查。地窖两扇门前后相邻，投影与侧剖图均保留。不同材料完整热阻对照另测。"
+      "resolution_or_next_step": "用过道和对开门分别检查，里外相邻、内侧密封门才有双门加成。四语任务书已按泥砖 0.55 标示。架上推进 2400 刻，取下时省了 1800 刻。"
     },
     {
       "id": "F016",
@@ -738,16 +740,17 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "腐败、收藏与食物堆叠（P274、P386）",
       "codex_evidence_status": "有线索",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/kitchen.md"
       ],
-      "resolution_or_next_step": "食物时间保护限定随身饭盒。收藏、合堆与腐败传播另查组件。"
+      "resolution_or_next_step": "自动合并不再叠加保质时间。两轮更新的苹果实测最多多出 288,000 刻，修正后为零。手动合并按最早到期计算。收藏过滤与其他仓储的特殊匹配仍留待复核。"
     },
     {
       "id": "F026",
@@ -765,9 +768,10 @@
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/ground-bags.md"
       ],
-      "resolution_or_next_step": "5 GiB 分别跑两轮九段。开 BSL 和 Voxy 时，空场 173 FPS，近看 12 个满包 175 FPS，未复现原来暴跌。已移除绝对化文字。实际升级组合和生产区另测。"
+      "resolution_or_next_step": "MakeUp 下空场、近看 12 个装满的包、走远再回来为 176.8 / 176.0 / 177.3 FPS。无光影 下空场、近看 12 个装满的包、走远再回来为 180.8 / 181.0 / 181.0 FPS。MakeUp 升级包 下空场、近看 12 个装满的包、走远再回来为 174.4 / 174.8 / 177.1 FPS。这三组未复现持续掉帧。装满带大量自定义数据的物品、连续自动分拣和多人基地仍待同场景对照。"
     },
     {
       "id": "F027",
@@ -775,7 +779,7 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "特定位置分配率飙升、长时间帧率持续下降（P382）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
@@ -784,9 +788,10 @@
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/profile.md"
       ],
-      "resolution_or_next_step": "修复反复进档的电网异常、脚本和世界引用滞留。已做首探、返程、连换世界和定点对照。仍需原场景长时记录和异机对照。"
+      "resolution_or_next_step": "同一小岛实测光照和地层的临时分配，也做了多次进档对照。另在定点长测中看到自动保存造成的长帧。未拿到反馈区块。"
     },
     {
       "id": "F028",
@@ -1127,16 +1132,17 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "餐食营养、返碗与相同原料的菜品匹配（P149、P233、P234、P386）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/kitchen.md"
       ],
-      "resolution_or_next_step": "填馅南瓜补通用熟肉标签，验证三种群峦熟肉与牛排、原料变质、手动与容器槽取餐。修复吞碗，单份、叠放和满背包均验证，已有返碗路径不重复发放。组合餐营养、同材料菜品冲突另计。"
+      "resolution_or_next_step": "汤锅动态菜保留实际陶碗，已取 8 碗。整锅腐坏的 10 组都能取回原料和水。菜肴的营养和同料选择仍按具体菜谱核对。"
     },
     {
       "id": "F044",
@@ -1303,7 +1309,7 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "进档后光影或 Voxy 每次需要重载（P286、B20）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_partial_fix",
       "runtime_status": "test_passed",
@@ -1315,9 +1321,10 @@
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-25/client-performance.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/wildfire.md"
       ],
-      "resolution_or_next_step": "修正光影输入和远景换季。5 GiB 堆开 BSL 与 Voxy，反复进档、四水池和水下分场检查。其他驱动仍需反馈。"
+      "resolution_or_next_step": "默认改为野火 MakeUp，Voxy 默认关闭。两种野火光影各自重新进档，Iris 与机械渲染均成功。其他显卡还需回访。"
     },
     {
       "id": "F053",
@@ -1325,16 +1332,17 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "抬升地形河道水面异常（P292）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/wildfire.md"
       ],
-      "resolution_or_next_step": "参考野火调整 BSL。5 GiB 堆、Iris 与 Voxy 同开，实拍四池和海面，淡水、盐水、河水、温泉及水下可见，正对太阳反光明显。还缺反馈者同场景及异机对照。"
+      "resolution_or_next_step": "野火两套光影均覆盖河水、咸水、淡水、温泉。河水各命中 272 个状态。原反馈的高处水面与显卡未能原样复现。"
     },
     {
       "id": "F054",
@@ -1782,16 +1790,17 @@
       "priority_section": "P1 进度与性能（63）",
       "title": "腐败食材经森罗料理后疑似恢复正常（B15）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/kitchen.md"
       ],
-      "resolution_or_next_step": "已核果盆、搅拌面团、甜味剂、大锅、填馅南瓜及番茄酱的部分腐坏输入。六种谷物共 18 组腐粉绕过已堵住。组合餐和其他加工设备另计。"
+      "resolution_or_next_step": "原有腐粉检查仍保留，汤锅和炒锅另复现了腐坏原料产生新鲜成品。补入开炒、烹饪中途、出锅前的检查，分别通过 22 项与 37 项。其他第三方设备不在此结论内。"
     },
     {
       "id": "F115",
@@ -1988,9 +1997,10 @@
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/stations.md"
       ],
-      "resolution_or_next_step": "需在多人地图复测改名前后的站点标记，避免删除个人标点。"
+      "resolution_or_next_step": "18 张实拍覆盖三档缩放。改站名后长标签变宽，图标本体仍为 28 × 28。组装载具和单独改名的结果不同，建议站留在地面。未复现旧档图标持续放大，保留现场复核。"
     },
     {
       "id": "F076",
@@ -2057,16 +2067,17 @@
       "codex_evidence_status": "待实测",
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/roads.md"
       ],
-      "resolution_or_next_step": "铜鹤嘴锄反复切模式验证。泥土、草地均可压低；已成型的石子路只在半砖或楼梯模式下改形。"
+      "resolution_or_next_step": "从有支撑的路基复测。先铺两层砂砾填充料，再用鹤嘴锄，速度系数由 1.15 升到 1.35。说明书已改，未复现原地无限压低。坡面和垫高道路另查。"
     },
     {
       "id": "F080",
@@ -2111,13 +2122,14 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/pours.md"
       ],
-      "resolution_or_next_step": "保留群系和高度对风力的影响。高空试飞不能直接推算地面动力。"
+      "resolution_or_next_step": "28 次风车读数与输出轴一致。相对周围 49 × 49 地表高 5、12、22 格时分别为 2.125、3、3 RPM，河流群系高 12 格时为 2.25 RPM。"
     },
     {
       "id": "F083",
@@ -2293,16 +2305,17 @@
       "codex_evidence_status": "待补证",
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/beneath.md"
       ],
-      "resolution_or_next_step": "在下界结构章节定位残页。具体箱表仍需按结构采样。"
+      "resolution_or_next_step": "黑石祭坛已认圆石系列。另修复 6 类箱子的残页与卷册来源。同一组种子对照，1,152 次开箱从零变为 241 箱有残页、166 箱有卷册。主世界地牢对照无两种物品。此处统计战利品表，未统计地图中实际遗迹的数量。"
     },
     {
       "id": "F092",
@@ -2327,9 +2340,9 @@
       "priority_section": "P2 一般问题（36）",
       "title": "Bliss 夜间地面密集星点挡视野（B01）",
       "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "committed_static_fix",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_passed",
       "commit_shas": [
         "8809967127c6eefcac908b36f5d8a214ff70881b"
@@ -2337,9 +2350,10 @@
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-25/client-performance.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/wildfire.md"
       ],
-      "resolution_or_next_step": "默认使用野火参照的 BSL 分支。旧 Bliss 需按独立配置核验夜景。"
+      "resolution_or_next_step": "发行预设移除 Bliss。已实拍替代光影的夜景。原 Bliss 自身的问题未改。"
     },
     {
       "id": "F105",
@@ -2939,12 +2953,12 @@
       "priority_section": "优先核对",
       "title": "**锻铁回熔与安山合金配方。** 玩家说锻铁锭熔成液态锻铁，坩埚安山合金路线期望铸铁，搅拌机路线可用锻铁粒。其提出两种方案，改回熔产物或让液态合金配方接受液态锻铁。同帖还提到黄铜溜槽对黄铜物品识别不一，英文原文指向不明确。",
       "codex_evidence_status": "",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F032",
         "F049"
       ],
-      "code_status": "no_change_by_design",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
@@ -2957,9 +2971,10 @@
         "../../../config/oei/common.json",
         "../../../kubejs/data/oei/replacements/tfc_unification.json",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/metals.md"
       ],
-      "resolution_or_next_step": "锻铁回熔与安山合金分开。板材互认不能代替加热测试。"
+      "resolution_or_next_step": "安山合金两种配比已实测，分别出 100 和 500 mB，锻铁回熔另列验证。"
     },
     {
       "id": "D06",
@@ -2967,10 +2982,10 @@
       "priority_section": "优先核对",
       "title": "**锭模有残液无法清空。** 两位玩家分别提到 2、14、84 mB。84 mB 的另一次报告还称无法重新熔化。存在截图占位。",
       "codex_evidence_status": "",
-      "current_audit_status": "evidence_insufficient",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "no_change_by_design",
-      "runtime_status": "test_queued",
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -2979,9 +2994,10 @@
         "../../../config/tfc_alloy_ext-server.toml",
         "../../../config/tfc-server.toml",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/pours.md"
       ],
-      "resolution_or_next_step": "记录模具内剩余 mB 与转移步长，保留不足一次转移量的样本。"
+      "resolution_or_next_step": "铜 2 和 14 mB 回流尾数与出料部分接收的损耗已修。304 组对照未见欠账。原报 84 mB 在足温时修前修后都能回流，原因未明。"
     },
     {
       "id": "D07",
@@ -2989,13 +3005,13 @@
       "priority_section": "优先核对",
       "title": "**洗矿溜槽处理脏矿时掉落物偶尔消失。** 其他玩家解释可能是掉落物超时，并说用漏斗收集后改善。这个解释仍需对照。",
       "codex_evidence_status": "",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F048",
         "F097"
       ],
-      "code_status": "no_repo_change_possible",
-      "runtime_status": "test_queued",
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -3005,9 +3021,10 @@
         "../../../config/tfc-server.toml",
         "../../../kubejs/server_scripts/cleaner_360.js",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/sluice.md"
       ],
-      "resolution_or_next_step": "脏矿溜槽要单独统计入口、尾矿和落地物。白沙测量不替代。"
+      "resolution_or_next_step": "11 条水道分别记账。43 份投入出 95 件。带漏斗的 79 件都入箱，普通箱子的 16 件留在水里。另实测地上四份净粉于第 6,000 刻自然过期。未取得原水道，不能据此认定反馈现场的病因。"
     },
     {
       "id": "D08",
@@ -3216,7 +3233,7 @@
         "F041"
       ],
       "code_status": "no_change_by_design",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -3226,9 +3243,10 @@
         "../../../config/tfc-server.toml",
         "../../../kubejs/server_scripts/recipes/tfc/tfcorewashing.js",
         "../../../kubejs/server_scripts/recipes/tfc/ore.js",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/pours.md"
       ],
-      "resolution_or_next_step": "压缩矿与普通矿比较单位矿量的耗时和产量，不只看单次处理。"
+      "resolution_or_next_step": "相同含铜量下，压缩矿在这组工况升温确实更慢。小缸每格粉料上限 16，改用一颗 5 mB 小矿粒配 19 份粉，实测出 100 mB 安山合金。未改压缩矿热容。"
     },
     {
       "id": "D17",
@@ -3236,11 +3254,11 @@
       "priority_section": "渲染、设计与模组建议",
       "title": "Bliss 特定场景呈现异常，且夜间很暗。9 月 12 日引用 9 月 11 日旧图，几位玩家在讨论换用 Complementary。",
       "codex_evidence_status": "",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F099"
       ],
-      "code_status": "no_change_by_design",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
@@ -3249,9 +3267,10 @@
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-04.md#d17",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/wildfire.md"
       ],
-      "resolution_or_next_step": "默认光影已换用 BSL，旧 Bliss 的具体场景需另测。"
+      "resolution_or_next_step": "现在用野火 MakeUp，另备 Unbound。两套均已验水面和夜景。旧 Bliss 的原图未复现。"
     },
     {
       "id": "D18",
@@ -3519,7 +3538,7 @@
       "priority_section": "P0 内存与资源生命周期（新增）",
       "title": "not_rotten 展开物品注册表占用约 700 MB，重连、重进及跨世界／维度时重复增长不回收",
       "codex_evidence_status": "",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
@@ -3534,9 +3553,10 @@
         "RESULT-MEMORY-NOT-ROTTEN.md",
         "tools/check-not-rotten.py",
         "evidence/memory-jar-ab-20261224.json",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/food-display.md"
       ],
-      "resolution_or_next_step": "修复电网与脚本退出清理。重进和分批缓存测试见客户端记录，原机器区多人长期运行仍待复查。"
+      "resolution_or_next_step": "已检查 EMI 食物显示样本。物品表内存与收藏搜索需在反馈环境中另测，不能用保质期显示推算内存。"
     },
     {
       "id": "F132",
@@ -3544,7 +3564,7 @@
       "priority_section": "P1 客户端性能（新增专项）",
       "title": "1.0.0 跑进机械动力机器密集区严重掉帧卡顿（sparkc Z5kGP8SMpI；抽屉渲染距离优化）",
       "codex_evidence_status": "",
-      "current_audit_status": "runtime_reproduction_required",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F026",
         "F027",
@@ -3562,9 +3582,10 @@
         "context/spark-1_0-create-fps/spark-evidence.json",
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-CREATE-FPS-SPARK.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/profile.md"
       ],
-      "resolution_or_next_step": "初探与返程分测，抽屉、星体和远景缓存分别约束。不能把全部慢帧都归于内存。"
+      "resolution_or_next_step": "视距 6、模拟 5，分离器方块缓存三轮总分配中位数 7063 降到 4217 MiB。机械密集区继续等待实际存档。"
     },
     {
       "id": "F133",
@@ -3588,7 +3609,7 @@
         "F075"
       ],
       "code_status": "committed_partial_fix",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "cea3884da7b9ae6512ee7bb932c106802db790bc",
         "293d0d696394c37fb7b687d6dd2093e95e53efda",
@@ -3617,9 +3638,10 @@
         "https://github.com/GranniXXie/tfcr-fixes/commit/47ab51868e2190bb73046a4d6fa8cdbfbdfd2e33",
         "../../../kubejs/server_scripts/recipes/pack_c3_adapt.js",
         "RESULT-PACK-MODS-C3-FINISH.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/driving.md"
       ],
-      "resolution_or_next_step": "保留 Create Animal Harness。驾驶姿态、手臂和缰绳单独处理。"
+      "resolution_or_next_step": "保留 Create Animal Harness。七个镜头中，单独套车不抬手，接手后四个角度都能看到手臂和缰绳，放手复位。任务改写接手和松手时机。"
     },
     {
       "id": "F134",
