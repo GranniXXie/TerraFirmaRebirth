@@ -70,11 +70,11 @@ ServerEvents.recipes(event => {
     .heated()
     .id('create:mixing/glue')
 
-    //砂浆制作（tag 成分需原生 JSON）
+    //砂浆每批消耗四份沙子。搅拌盆按条目计数，单项 tag 上的 count 会被忽略。
     event.custom({
         type: 'create:mixing',
         ingredients: [
-            {tag: 'c:sands', count: 4},
+            {tag: 'c:sands'}, {tag: 'c:sands'}, {tag: 'c:sands'}, {tag: 'c:sands'},
             {type: 'neoforge:single', fluid: 'tfc:limewater', amount: 400}
         ],
         results: [{id: 'tfc:mortar', count: 64}]
@@ -193,7 +193,8 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'create:mixing',
         ingredients: [
-            {tag: 'tfc:lumber', count: 8},
+            {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'},
+            {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'},
             {type: 'neoforge:single', fluid: 'immersiveengineering:creosote', amount: 1000}
         ],
         results: [{id: 'tfc_ie_addon:treated_wood_lumber', count: 8}]
@@ -556,51 +557,7 @@ ServerEvents.recipes(event => {
     compacting("immersiveengineering:coke", "9x immersiveengineering:coal_coke")
     .id('create:compacting/coke_block')
 
-    // 精密构件序列组装：副产物铁锭会被OEI换成锻铁锭（白捡金属），换成铁板废料
-    event.remove({ id: 'create:sequenced_assembly/precision_mechanism' })
-    event.custom({
-        "type": "create:sequenced_assembly",
-        "ingredient": { "tag": "c:plates/gold" },
-        "loops": 5,
-        "results": [
-            { "chance": 120.0, "id": "create:precision_mechanism" },
-            { "chance": 8.0, "id": "create:golden_sheet" },
-            { "chance": 8.0, "id": "create:andesite_alloy" },
-            { "chance": 5.0, "id": "create:cogwheel" },
-            { "chance": 3.0, "id": "minecraft:gold_nugget" },
-            { "chance": 2.0, "id": "create:shaft" },
-            { "chance": 2.0, "id": "create:crushed_raw_gold" },
-            { "id": "create:iron_sheet" },
-            { "id": "minecraft:clock" }
-        ],
-        "sequence": [
-            {
-                "type": "create:deploying",
-                "ingredients": [
-                    { "item": "create:incomplete_precision_mechanism" },
-                    { "item": "create:cogwheel" }
-                ],
-                "results": [{ "id": "create:incomplete_precision_mechanism" }]
-            },
-            {
-                "type": "create:deploying",
-                "ingredients": [
-                    { "item": "create:incomplete_precision_mechanism" },
-                    { "item": "create:large_cogwheel" }
-                ],
-                "results": [{ "id": "create:incomplete_precision_mechanism" }]
-            },
-            {
-                "type": "create:deploying",
-                "ingredients": [
-                    { "item": "create:incomplete_precision_mechanism" },
-                    { "tag": "c:nuggets/iron" }
-                ],
-                "results": [{ "id": "create:incomplete_precision_mechanism" }]
-            }
-        ],
-        "transitional_item": { "id": "create:incomplete_precision_mechanism" }
-    }).id('kubejs:sequenced_assembly/precision_mechanism')
+    // 精密构件只在 sequenced_scrap_tfc.js 注册。两份配方会给同一件半成品分配不同的序列 ID。
 
     event.custom({
         type: 'create:sequenced_assembly',

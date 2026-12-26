@@ -1,7 +1,7 @@
 ServerEvents.recipes(event => {
     // ============ 序列组装随机废料 TFC 化 ============
-    // 原版废料（铁粒/铁栏杆/铁头盔/铁锭/钟/金粒）在本包要么无来源要么无意义，
-    // 替换为同价值的群峦金属小件。主产物与其余产物、概率全部保持原样。
+    // 把不合用的原版废料换成包内通用的零件，
+    // 保留主产物和各项权重。
 
     // ---------- 引擎总成 ----------
     // 便携引擎已改为直接合成（aerospace.js），引擎总成不再有任何用途。
@@ -9,7 +9,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'simulated:sequenced_assembly/engine_assembly' })
 
     // ---------- 精密构件（金/黄铜主题废料） ----------
-    // 金粒→金杆，铁锭→锻铁锭，钟→黄铜杆
+    // 五轮只投入五粒铁。极少数失败品退锻铁杆（50 mB），避免整锭返还 100 mB。
     event.remove({ id: 'create:sequenced_assembly/precision_mechanism' })
     event.custom({
         "type": "create:sequenced_assembly",
@@ -23,7 +23,7 @@ ServerEvents.recipes(event => {
             { "chance": 3.0, "id": "tfc:metal/rod/gold" },
             { "chance": 2.0, "id": "create:shaft" },
             { "chance": 2.0, "id": "create:crushed_raw_gold" },
-            { "id": "tfc:metal/ingot/wrought_iron" },
+            { "id": "tfc:metal/rod/wrought_iron" },
             { "id": "tfc:metal/rod/brass" }
         ],
         "sequence": [
