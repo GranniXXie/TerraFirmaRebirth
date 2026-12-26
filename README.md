@@ -9,6 +9,11 @@ A hardcore, progression-driven **TerraFirmaCraft** total-conversion modpack for
 > tests. Back up worlds, players, teams and configuration before testing.
 > Removed vehicles do not migrate automatically.
 
+[Read the quest book](https://tfcr2-fieldbook.happylavender512.chatgpt.site/) · [图文任务书与反馈](docs/codex/2026-12-27/fieldbook.md)
+
+Open any quest to copy a direct link or report an issue on that page. The
+reader follows the 1.1.0 development build. In-game progress stays in the save.
+
 See [the testing index and player guide](docs/codex/2026-12-26/README.md)
 for changes, known limitations, and the release checklist.
 
