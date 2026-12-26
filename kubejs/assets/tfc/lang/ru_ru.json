@@ -12,5 +12,11 @@
   "item.tfc.spawn_egg.bactrian_camel": "Яйцо призыва двугорбого верблюда",
   "tfc.enum.command.sit.tooltip": "Питомец посидит на месте некоторое время.",
   "tfc.tooltip.animal.cannot_pluck": "До следующего ощипывания осталось %s.",
-  "tfc.tooltip.animal.low_familiarity": "%s пока ничего не даёт. Повысьте привязанность."
+  "tfc.tooltip.animal.low_familiarity": "%s пока ничего не даёт. Повысьте привязанность.",
+  "fluid.tfc.milk_vinegar": "Молоко с уксусом",
+  "fluid.tfc.curdled_milk": "Свернувшееся молоко",
+  "block.tfc.fluid.milk_vinegar": "Молоко с уксусом",
+  "block.tfc.fluid.curdled_milk": "Свернувшееся молоко",
+  "item.tfc.bucket.milk_vinegar": "Ведро молока с уксусом",
+  "item.tfc.bucket.curdled_milk": "Ведро свернувшегося молока"
 }

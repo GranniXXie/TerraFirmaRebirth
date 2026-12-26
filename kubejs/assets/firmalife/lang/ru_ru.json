@@ -1,0 +1,16 @@
+{
+  "tfc.recipe.barrel.firmalife.barrel_sealed.yeast_starter": "Закваска",
+  "tfc.recipe.barrel.firmalife.barrel_sealed.feed_yeast": "Подкормка закваски",
+  "tfc.recipe.barrel.firmalife.barrel_sealed.cheesecloth": "Отделение сливок",
+  "tfc.recipe.barrel.firmalife.barrel_sealed.soybean_oil": "Соевое масло",
+  "tfc.recipe.barrel.firmalife.barrel_sealed.food.mozzarella": "Моцарелла",
+  "tfc.recipe.barrel.firmalife.barrel_sealed.curdled_milk": "Свёртывание молока",
+  "tfc.recipe.barrel.firmalife.barrel_sealed.food.milk_curd": "Молочный сгусток",
+  "tfc.recipe.barrel.firmalife.barrel_sealed.blue_mold": "Голубая плесень",
+  "fluid.firmalife.yeast_starter": "Закваска",
+  "fluid.firmalife.whey": "Сыворотка",
+  "block.firmalife.fluid.yeast_starter": "Закваска",
+  "block.firmalife.fluid.whey": "Сыворотка",
+  "item.firmalife.bucket.yeast_starter": "Ведро закваски",
+  "item.firmalife.bucket.whey": "Ведро сыворотки"
+}

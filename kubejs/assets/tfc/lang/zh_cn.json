@@ -647,5 +647,6 @@
   "item.tfc.mud_brick.mollisol": "黑软土泥砖",
   "block.tfc.drying_bricks.mollisol": "湿黑软土泥砖",
   "block.tfc.mud_bricks.mollisol": "黑软土泥砖块",
-  "block.tfc.mud.entisol": "新成土泥巴"
+  "block.tfc.mud.entisol": "新成土泥巴",
+  "glass_operation.tfc.flatten": "压平"
 }

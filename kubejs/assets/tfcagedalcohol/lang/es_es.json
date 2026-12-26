@@ -1,3 +1,6 @@
 {
-  "item.tfcagedalcohol.bucket.aged_beer": "Cubo de cerveza añeja"
+  "item.tfcagedalcohol.bucket.aged_beer": "Cubo de cerveza envejecida",
+  "tfc.recipe.barrel.tfcagedalcohol.barrel.aged_beer": "Envejecimiento de cerveza",
+  "fluid.tfcagedalcohol.aged_beer": "Cerveza envejecida",
+  "block.tfcagedalcohol.fluid.aged_beer": "Cerveza envejecida"
 }
