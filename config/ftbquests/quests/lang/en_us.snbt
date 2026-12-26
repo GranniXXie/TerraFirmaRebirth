@@ -1523,12 +1523,12 @@
 		"{image:kubejs:textures/quests/atlas/jd_gear.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2949C7D752F14BA5.quest_desc: [
-		"&6Follow the pipe from right to left.&r The pumping station sits directly above a water source, with irrigation tanks stacked on top. Run copper pipe to a downward sprinkler. The walls and shaft are off for the photo. Connect mechanical power to the pump and put the sprinkler inside a working greenhouse."
+		"&6Follow the pipe from right to left.&r Put the pumping station directly above a fresh water source and attach a powered axle. Stack irrigation tanks on top. Run copper pipe from the side of a tank to a downward sprinkler. The walls and axle are off for the photo. The sprinkler needs a working greenhouse."
 		"{image:kubejs:textures/quests/workshop/waterrow.png width:200 height:113 align:center fit:true}"
 		"The pump holds 500 mB. Each tank stacked directly above adds 500 mB, up to three in a row. More speed refills it faster. Each spray uses 5 mB."
 		"&6Full tank, dry plants?&r Add the pump’s Y level, the number of tanks that count and the speed in RPM rounded down. That’s the highest Y a sprinkler can reach. A pump at 90 with two tanks and 3.5 RPM can reach 95. When it stops, stored water can still reach 92."
 		"Plain copper pipes won’t join oxidized ones. Cross a wall through a greenhouse port or a tank set into the wall. The search follows the pipe network for up to 64 steps, including detours."
-		"Connect a downward sprinkler from above. Look for droplets. It waters a 5×5 square on each of the first six levels below. Reverse both directions for an upward sprinkler."
+		"Feed the sprinkler from above. It waters a 5×5 square on each of the six levels below it. Try a Large Planter with room for more water. Watch for droplets, then check the planter’s water level. A floor sprinkler takes its pipe from below and sprays upward."
 	]
 	quest.2949C7D752F14BA5.quest_subtitle: "No more daily watering"
 	quest.2949C7D752F14BA5.title: "Automatic Irrigation"
@@ -5799,7 +5799,7 @@
 	quest.72AAB10000000002.quest_desc: [
 		"&6Make the bait&r Put 3 sugar across the top row, 3 yellow dye in the middle and 3 whole herbs along the bottom. The picture uses basil plants. Keep them whole. Right-click a queenless skep with the aromatic honeycomb. Wild honeycomb also works."
 		"{image:kubejs:textures/quests/atlas/ui_ka_bait_en_us.png width:200 height:113 align:center fit:true}"
-		"&6One more flower&r Count 5 blocks out from the skep along each axis. You need at least 31 flowers in that space. A two-block flower counts once. If your hoe shows 30, plant one more."
+		"&6One more flower&r Count 5 blocks out from the skep along each axis. You need at least 31 flowers in that space. A two-block flower counts once. If your hoe shows 30, plant one more. For a raised flower bed, put stone under the dirt first. If the dirt falls, the loose flowers no longer count."
 		"{image:kubejs:textures/quests/atlas/ka_baitbed.png width:200 height:113 align:center fit:true}"
 		"With bait, warmth and enough flowers there’s a 1 in 8 chance of attracting a queen each colony update day. Give it time. Don’t tear down the skep just because a few days went by."
 	]
@@ -5846,10 +5846,10 @@
 	quest.72AAB10000000008.title: "Winter stores"
 	quest.72AAB10000000008.quest_subtitle: "Wool and reserve food"
 	quest.72AAB10000000008.quest_desc: [
-		"Craft one insulating frame with an empty frame and TFC wool. It lowers the colony’s cold limit by 2°C. A second one just takes up another slot."
+		"Craft an Insulating Beehive Frame with an empty frame and TFC wool. It lowers the colony’s cold limit by 2°C. A second one just takes up another slot."
 		"With hardiness 2 the bees normally work above 3°C. One insulating frame lets them work above 1°C. Exactly 1°C is still too cold. Even in a greenhouse, check with a hoe and remember the flowers."
 		"{image:kubejs:textures/quests/workshop/green.png width:200 height:113 align:center fit:true}"
-		"When it’s too cold to work, the bees live off their stores. The consumption interval here is 12 colony update days. If food runs out you could lose the queen. Stock up with honeyed or sugared frames before winter and put empty ones back in spring."
+		"Put in honeyed or sugared frames before winter. You could lose the queen if food runs out. Each time the bees can work, the count resets. If the next 13 colony checks are too cold, the bees eat one frame of food. Put empty frames back in spring."
 	]
 	quest.72AAB10000000009.title: "No honey yet?"
 	quest.72AAB10000000009.quest_subtitle: "Inspect in order"

@@ -98,5 +98,13 @@
   "item.firmalife.bucket.cream": "Cubo de nata",
   "item.firmalife.bucket.whey": "Cubo de suero de leche",
   "block.firmalife.sealed_brick_door": "Puerta de ladrillos sellados",
-  "block.firmalife.sealed_bricks": "Ladrillos sellados"
+  "block.firmalife.sealed_bricks": "Ladrillos sellados",
+  "block.firmalife.pumping_station": "Estación de bombeo",
+  "block.firmalife.irrigation_tank": "Depósito de riego",
+  "block.firmalife.sprinkler": "Aspersor",
+  "block.firmalife.floor_sprinkler": "Aspersor de suelo",
+  "block.firmalife.copper_pipe": "Tubo de cobre",
+  "block.firmalife.oxidized_copper_pipe": "Tubo de cobre oxidado",
+  "block.firmalife.large_planter": "Jardinera grande",
+  "item.firmalife.watering_can": "Regadera"
 }

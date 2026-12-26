@@ -102,7 +102,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "In cold spells or without usable frames, bees eat a reserve every 12 daily checks. Starvation can kill the queen. Fill honeyed or sugared frames before winter, then swap them for empty ones.",
+      "text": "Stock honeyed or sugared frames before winter. The queen can starve.$(br2)Each time the bees can work, the count resets. If the next 13 checks are too cold, they eat one frame of food. Several checks can run at once.",
       "title": "Winter stores",
       "anchor": "winter"
     },
@@ -114,11 +114,11 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/insulating_beehive_frame",
-      "text": "Combine fresh raw honey with an empty frame to make a honeyed frame for winter feed."
+      "text": "Use an empty frame and TFC wool. One Insulating Beehive Frame lowers the cold limit by 2 °C. A second has no extra effect."
     },
     {
       "type": "patchouli:text",
-      "text": "Combine a frame with TFC wool. One insulating frame lowers the cold limit by 2 °C. More do not stack. A valid greenhouse can help. Check the hoe reading and keep flowers nearby."
+      "text": "Inside the greenhouse, check the hive with a hoe. Is it warmer than the cold limit? Are there flowers nearby?$(br2)For winter feed, combine an empty frame with fresh raw honey or sugar. Put empty frames back when it warms up."
     },
     {
       "type": "patchouli:text",

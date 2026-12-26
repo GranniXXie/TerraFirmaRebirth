@@ -56,7 +56,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/oxidized_copper_pipe",
-      "text": "氧化铜管和普通铜管功能相同，但两种管道不能直接相连。"
+      "text": "氧化的铜制管道和铜制管道功能相同，但两种管道不能直接相连。"
     },
     {
       "type": "patchouli:crafting",

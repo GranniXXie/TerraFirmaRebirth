@@ -1523,12 +1523,12 @@
 		"{image:kubejs:textures/quests/atlas/jd_gear.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2949C7D752F14BA5.quest_desc: [
-		"&6Sigue la tubería de derecha a izquierda.&r La estación de bombeo va justo encima de una fuente de agua, con los depósitos de riego apilados sobre ella. Lleva una tubería de cobre hasta el aspersor orientado hacia abajo. Quitamos las paredes y el eje para la foto. Conecta el eje a la bomba y monta el aspersor dentro de un invernadero que funcione."
+		"&6Sigue el tubo de derecha a izquierda.&r Pon la estación de bombeo justo encima de una fuente de agua dulce y conecta un eje en movimiento. Apila los depósitos de riego sobre la bomba. Lleva un tubo de cobre desde el lateral de un depósito hasta el aspersor. Quitamos las paredes y el eje para la foto. El aspersor necesita un invernadero que funcione."
 		"{image:kubejs:textures/quests/workshop/waterrow.png width:200 height:113 align:center fit:true}"
 		"La bomba almacena 500 mB. Cada depósito apilado justo encima añade 500 mB, hasta un máximo de tres depósitos. A más revoluciones, antes se llena. Cada riego gasta 5 mB."
 		"&6¿Hay agua y no riega?&r Suma la Y de la bomba, los depósitos que cuentan y las RPM redondeadas hacia abajo. Esa es la Y máxima del aspersor. Una bomba en 90 con dos depósitos a 3,5 RPM llega a 95. Si se para, el agua almacenada aún llega a 92."
-		"Las tuberías de cobre normal y oxidado no encajan entre sí. Atraviesa la pared por un puerto de invernadero o un depósito empotrado. La búsqueda por la red recorre hasta 64 pasos, incluidos los rodeos."
-		"Conecta por arriba el aspersor que apunta al suelo y fíjate en las gotas. Riega un cuadrado de 5×5 en cada uno de los seis niveles inferiores. Si apunta al cielo, invierte ambas direcciones."
+		"Los tubos de cobre normal y oxidado no encajan entre sí. Atraviesa la pared por un puerto de invernadero o un depósito empotrado. La búsqueda por la red recorre hasta 64 pasos, incluidos los rodeos."
+		"Conecta el aspersor por arriba. Riega un cuadrado de 5×5 en cada uno de los seis niveles inferiores. Prueba con una jardinera grande que admita más agua. Cuando veas gotas, comprueba el nivel de agua en la jardinera. El aspersor de suelo se conecta por debajo y riega hacia arriba."
 	]
 	quest.2949C7D752F14BA5.quest_subtitle: "Se acabó el regar a diario"
 	quest.2949C7D752F14BA5.title: "Riego automático"
@@ -5799,69 +5799,69 @@
 	quest.72AAB10000000002.quest_desc: [
 		"&6Prepara el cebo&r Pon 3 de azúcar en la fila de arriba, 3 tintes amarillos en la central y 3 plantas aromáticas enteras abajo. En la foto se usa albahaca sin quitarle las hojas. Haz clic derecho con el panal aromático en una colmena de paja sin reina. También sirve el panal silvestre."
 		"{image:kubejs:textures/quests/atlas/ui_ka_bait_es_es.png width:200 height:113 align:center fit:true}"
-		"&6Una flor más&r Cuenta 5 bloques desde la colmena en cada dirección de los tres ejes. Dentro de ese espacio necesitas al menos 31 flores válidas. Una flor de dos bloques solo cuenta una vez. Si la azada indica 30, planta otra."
+		"&6Una flor más&r Cuenta 5 bloques desde la colmena en cada dirección de los tres ejes. Dentro de ese espacio necesitas al menos 31 flores válidas. Una flor de dos bloques solo cuenta una vez. Si la azada indica 30, planta otra. Si elevas el parterre, pon piedra bajo la tierra. Si la tierra se derrumba, las flores que caigan ya no cuentan."
 		"{image:kubejs:textures/quests/atlas/ka_baitbed.png width:200 height:113 align:center fit:true}"
 		"Con cebo, calor y flores suficientes, cada actualización diaria de la colonia tiene 1 posibilidad entre 8 de atraer una reina. Dale unos días sin desmontar la colmena."
 	]
-	quest.72AAB10000000003.title: "Marcos vacíos"
+	quest.72AAB10000000003.title: "Cuadros vacíos"
 	quest.72AAB10000000003.quest_subtitle: "Empieza con tres"
 	quest.72AAB10000000003.quest_desc: [
-		"Coloca cinco piezas de madera aserrada en forma de X para hacer un marco vacío."
+		"Coloca cinco piezas de madera aserrada en forma de X para hacer un cuadro vacío."
 		"{image:kubejs:textures/quests/atlas/ui_ka_frame_es_es.png width:200 height:113 align:center fit:true}"
 		"Suelo hacer 6 de una vez. Dos se gastan al fabricar la colmena de madera y los otros 4 llenan todos los huecos. Si vas justo de madera, haz 3 para que te quede uno para la miel."
 	]
 	quest.72AAB10000000004.title: "Un hogar para la reina"
 	quest.72AAB10000000004.quest_subtitle: "Cuatro huecos en la colmena de madera"
 	quest.72AAB10000000004.quest_desc: [
-		"Fabrica la colmena de madera con 6 piezas de madera aserrada, 2 marcos y un bloque de paja. Ponla a 5 bloques o menos de la colmena de paja con reina. Deja aire sobre la tapa y separa los cuatro lados de las paredes."
+		"Fabrica la colmena de madera con 6 piezas de madera aserrada, 2 cuadros y un bloque de paja. Ponla a 5 bloques o menos de la colmena de paja con reina. Deja aire sobre la tapa y separa los cuatro lados de las paredes."
 		"{image:kubejs:textures/quests/atlas/ui_ka_hive_es_es.png width:200 height:113 align:center fit:true}"
-		"Ábrela con clic derecho. Haz clic derecho con un marco vacío para meterlo. Para cerrar la tapa, agáchate y haz clic derecho con la mano vacía."
+		"Ábrela con clic derecho. Haz clic derecho con un cuadro vacío para meterlo. Para cerrar la tapa, agáchate y haz clic derecho con la mano vacía."
 		"{image:kubejs:textures/quests/atlas/ka_transfer.png width:200 height:113 align:center fit:true}"
 		"Cuando haga calor, observa la mudanza. Comprueba con la azada que la reina ya está en la colmena de madera antes de retirar la de paja. Allí no quedará una segunda colonia."
 	]
-	quest.72AAB10000000005.title: "Primer marco lleno"
+	quest.72AAB10000000005.title: "Primer cuadro lleno"
 	quest.72AAB10000000005.quest_subtitle: "Flores, espacio y calor"
 	quest.72AAB10000000005.quest_desc: [
 		"Apunta a la colmena con la azada. Si ya hay reina y la temperatura supera su límite de frío, mira las flores. Necesitas al menos 10 en un espacio que se extiende 5 bloques desde la colmena en cada eje."
-		"Pon un marco vacío dentro. Un hueco libre por sí solo no les sirve a las abejas para guardar miel."
+		"Pon un cuadro vacío dentro. Un hueco libre por sí solo no les sirve a las abejas para guardar miel."
 		"{image:kubejs:textures/quests/atlas/ka_frames.png width:200 height:113 align:center fit:true}"
-		"De noche, abre la tapa y haz clic derecho de pie y con la mano vacía. Saca los marcos de uno en uno hasta encontrar uno lleno. Devuelve los demás, deja alimento para la colonia y añade un marco vacío. Si quieres una segunda colonia, espera para recoger la miel."
+		"De noche, abre la tapa y haz clic derecho de pie y con la mano vacía. Saca los cuadros de uno en uno hasta encontrar uno lleno. Devuelve los demás, deja alimento para la colonia y añade un cuadro vacío. Si quieres una segunda colonia, espera para recoger la miel."
 	]
 	quest.72AAB10000000006.title: "Primero la cera"
-	quest.72AAB10000000006.quest_subtitle: "Conserva el marco raspado"
+	quest.72AAB10000000006.quest_subtitle: "Conserva el cuadro raspado"
 	quest.72AAB10000000006.quest_desc: [
-		"En el inventario, coge un cuchillo con el cursor y haz clic derecho en el marco lleno. También puedes juntar el cuchillo y el marco en la cuadrícula de fabricación."
+		"En el inventario, coge un cuchillo con el cursor y haz clic derecho en el cuadro lleno. También puedes juntar el cuchillo y el cuadro en la cuadrícula de fabricación."
 		"{image:kubejs:textures/quests/workshop/bees.png width:200 height:113 align:center fit:true}"
-		"Recoge la cera y guarda el marco raspado. La miel sigue dentro. Ahora toca sacarla en la centrifugadora."
+		"Recoge la cera y guarda el cuadro raspado. La miel sigue dentro. Ahora toca sacarla en la centrífuga."
 	]
 	quest.72AAB10000000007.title: "Extrae la miel"
-	quest.72AAB10000000007.quest_subtitle: "Recupera el marco"
+	quest.72AAB10000000007.quest_subtitle: "Recupera el cuadro"
 	quest.72AAB10000000007.quest_desc: [
-		"¿Recuerdas la receta de la colmena de madera? Sustituye los marcos de arriba y abajo por mecanismos de latón. Deja la paja en el centro y la madera a los lados. Así se hace la centrifugadora."
+		"¿Recuerdas la receta de la colmena de madera? Sustituye los cuadros de arriba y abajo por mecanismos de latón. Deja la paja en el centro y la madera a los lados. Así se hace la centrífuga."
 		"{image:kubejs:textures/quests/atlas/ui_ka_centrifuge_es_es.png width:200 height:113 align:center fit:true}"
-		"Mete un marco raspado con clic derecho. Sin transmisión, basta con hacer clic derecho de pie y con la mano vacía. Más adelante puedes conectar un eje de TFC por arriba."
+		"Mete un cuadro raspado con clic derecho. Sin transmisión, basta con hacer clic derecho de pie y con la mano vacía. Más adelante puedes conectar un eje de TFC por arriba."
 		"{image:kubejs:textures/quests/atlas/ka_spin.png width:200 height:113 align:center fit:true}"
-		"Recoge la miel cruda delante de la máquina. Si la salida está bloqueada, mira encima. Saca el marco vacío y devuélvelo a la colmena. Para alimentar a las abejas, combina miel cruda fresca con un marco vacío."
+		"Recoge la miel cruda delante de la máquina. Si la salida está bloqueada, mira encima. Saca el cuadro vacío y devuélvelo a la colmena. Para alimentar a las abejas, combina miel cruda fresca con un cuadro vacío."
 	]
 	quest.72AAB10000000008.title: "Reservas de invierno"
 	quest.72AAB10000000008.quest_subtitle: "Lana y alimento"
 	quest.72AAB10000000008.quest_desc: [
-		"Combina un marco vacío con lana de TFC. Un marco aislante reduce el límite de frío en 2 °C. El segundo solo ocupa espacio."
-		"Con resistencia al frío de nivel 2, las abejas suelen trabajar por encima de 3 °C. Con un marco aislante les basta superar 1 °C. A 1 °C justo aún tienen frío. Incluso en un invernadero, consulta la azada y no olvides plantar flores."
+		"Combina un cuadro vacío con lana de TFC. Un cuadro aislante reduce el límite de frío en 2 °C. El segundo solo ocupa espacio."
+		"Con resistencia al frío de nivel 2, las abejas suelen trabajar por encima de 3 °C. Con un cuadro aislante les basta superar 1 °C. A 1 °C justo aún tienen frío. Incluso en un invernadero, consulta la azada y no olvides plantar flores."
 		"{image:kubejs:textures/quests/workshop/green.png width:200 height:113 align:center fit:true}"
-		"Si hace demasiado frío para trabajar, la colonia vive de sus reservas. Aquí consume una ración cada 12 actualizaciones diarias. Sin comida puedes perder la reina. Deja marcos con miel o azúcar antes del invierno y vuelve a poner marcos vacíos en primavera."
+		"Antes del invierno pon cuadros con miel o azúcar. Sin comida puedes perder la reina. Cada vez que las abejas pueden trabajar, la cuenta vuelve a cero. Si hace demasiado frío en los 13 controles siguientes, consumen una ración. En primavera pon cuadros vacíos."
 	]
 	quest.72AAB10000000009.title: "¿Aún no hay miel?"
 	quest.72AAB10000000009.quest_subtitle: "Revisión en orden"
 	quest.72AAB10000000009.quest_desc: [
-		"Comprueba con la azada que haya reina, suficiente calor y al menos 10 flores. Retira los bloques completos pegados a la tapa o los lados. Abre la colmena y comprueba que haya un marco vacío para la miel nueva. Incluso en buenas condiciones, las abejas no llenan un marco cada día."
+		"Comprueba con la azada que haya reina, suficiente calor y al menos 10 flores. Retira los bloques completos pegados a la tapa o los lados. Abre la colmena y comprueba que haya un cuadro vacío para la miel nueva. Incluso en buenas condiciones, las abejas no llenan un cuadro cada día."
 		"¿La azada indica parásitos? Sella un pan podrido con 100 mB de agua dulce en un barril de TFC durante 24.000 ticks. Obtendrás 4 de moho azul. Abre la colmena de madera y haz clic derecho con el moho."
 		"El moho no cura la varroa ni las enfermedades hereditarias. Separa las colonias enfermas de las sanas. Plantar más flores no cura una infección."
 	]
 	quest.72AAB1000000000A.title: "Una segunda colonia"
 	quest.72AAB1000000000A.quest_subtitle: "Deja espacio para dividirla"
 	quest.72AAB1000000000A.quest_desc: [
-		"Cuando llegue el calor, retira el aislante y deja los cuatro huecos para almacenar miel. Pon una colmena de madera sin reina a 5 bloques o menos de la primera. Añade marcos vacíos y deja espacio entre las colmenas."
+		"Cuando llegue el calor, retira el aislante y deja los cuatro huecos para almacenar miel. Pon una colmena de madera sin reina a 5 bloques o menos de la primera. Añade cuadros vacíos y deja espacio entre las colmenas."
 		"{image:kubejs:textures/quests/atlas/ka_split.png width:200 height:113 align:center fit:true}"
 		"Aunque ya haya cuatro reservas, la reina necesita edad suficiente para que salga un enjambre. Una fertilidad alta acorta la espera. Una enfermedad hereditaria impide que se divida la colonia."
 		"Cuando aparezcan partículas, deja las dos colmenas en su sitio. Comprueba la nueva con la azada. Espera a que tenga reina para volver a recoger miel de la primera."
