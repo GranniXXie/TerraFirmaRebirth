@@ -25,8 +25,8 @@
   "tips.tip24": "Skin your quarry first, then use a butcher knife. See the animal husbandry chapter for tools and steps.",
   "tips.tip25": "Leave food in the hive for winter. One insulating frame helps. Extra frames do not stack.",
   "tips.tip26": "To bottle Tavern wine, put a supported empty wine bottle directly under the tap.",
-  "tips.tip27": "Stuttering in new chunks? Use the spyglass toggle in chapter 0 to compare Voxy on and off.",
-  "tips.tip28": "For a longer view, try 192 instead of 128 in Voxy → Rendering → Render Distance. If stable, try 256.",
+  "tips.tip27": "Voxy starts off. To try distant terrain, click the spyglass in Chapter 0.",
+  "tips.tip28": "Start Voxy at 64 chunks. If it runs smoothly, try 96 under Rendering.",
   "tips.tip29": "TFC plated steel blocks fit steel storage block positions in the arc furnace. See the engineering chapter.",
   "tips.tip30": "Projection failed? Check the space between the screen and projector. The blueprint quests show an example."
 }

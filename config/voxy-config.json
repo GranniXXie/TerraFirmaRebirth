@@ -1,6 +1,6 @@
 {
-  "enabled": true,
-  "enable_rendering": true,
+  "enabled": false,
+  "enable_rendering": false,
   "ingest_enabled": true,
   "section_render_distance": 2.0,
   "service_threads": 1,

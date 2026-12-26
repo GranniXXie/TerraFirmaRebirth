@@ -173,10 +173,11 @@
 	]
 	quest.0319BFEDA67C819B.title: "Jabalina de piedra"
 	quest.03376277C54B5225.quest_desc: [
-		"El motor eléctrico convierte la electricidad de nuevo en estrés rotacional. Generador, cable y motor pueden parecer un bucle inútil, pero importan enormemente: la rotación ahora cruza montañas por un cable, sin pisos enteros de ejes y engranajes."
-		"La energía de una sola rueda hidráulica puede mover una máquina a cientos de bloques: ese es el valor de una red eléctrica."
+		"¿La rueda hidráulica está junto al río y el molino en lo alto? Antes de fabricar otra pila de ejes, pon el motor dentro del molino."
+		"{image:kubejs:textures/quests/atlas/ee_motor.png width:200 height:113 align:center fit:true}"
+		"Alinea su eje con la máquina. Deja el alternador al lado de la rueda y tiende los cables cuesta arriba. Comprueba la tensión que necesita el motor antes de arrancarlo."
 	]
-	quest.03376277C54B5225.quest_subtitle: "El camino de vuelta de la electricidad"
+	quest.03376277C54B5225.quest_subtitle: "Ahórrate unos cuantos ejes"
 	quest.03376277C54B5225.title: "Motor eléctrico"
 	quest.03436E35E643FAC3.quest_desc: [
 		"El rodamiento de molino ensambla automáticamente la estructura de velas frente a él. Cada 8 bloques de vela dan 1 RPM, con un tope de 128 velas (16 RPM). La lana, las velas y los marcos de vela cuentan."
@@ -277,12 +278,13 @@
 		"Comprueba el nombre del bronce negro y la aleación del crisol antes de verterla. Recoge un lingote de acero débil."
 	]
 	quest.075AE6BBAE11F698.quest_desc: [
-		"Empieza por alimentar un solo aparato. Lleva rotación al generador, páralo para cablear, revisa la tensión y la carga y arranca despacio."
-		"No toques conectores con corriente. Si hay sobrecarga, para el accionamiento y revisa cada cable y aparato. Estos cables no sustituyen a los de FE de Immersive Engineering."
-		"Mantén W para ver el tutorial. Vídeo de TrueAnnYpsT (en chino)"
+		"Empieza con una bombilla. Sigue los puntos amarillos desde la fuente, pasa por la bombilla y vuelve al punto de partida."
+		"{image:kubejs:textures/quests/atlas/ee_loop.png width:200 height:113 align:center fit:true}"
+		"Para el alternador y desconecta las baterías antes de mover un cable. Para alimentar una máquina de Immersive Engineering con FE, consulta la misión del convertidor."
+		"Pon el cursor sobre una pieza y mantén pulsada la tecla de Ponder. Abajo tienes un vídeo de TrueAnnYpsT en chino."
 		"{\"text\":\"Tutorial video (Bilibili)\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1ck3p6AEDY/\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.075AE6BBAE11F698.quest_subtitle: "De la chispa a la red"
+	quest.075AE6BBAE11F698.quest_subtitle: "Con una bombilla basta"
 	quest.075AE6BBAE11F698.title: "Ingeniería eléctrica"
 	quest.075F00263E56C723.quest_desc: [
 		"Recoge las nueve gemas en bruto antes de procesarlas. Busca amatista, diamante, esmeralda, lapislázuli, ópalo, pirita, rubí, zafiro y topacio. Es fácil olvidar la pirita."
@@ -725,9 +727,11 @@
 	]
 	quest.15D5737B671A7F2A.title: "Vagonetas"
 	quest.15E83F8A71435163.quest_desc: [
-		"Tu primer electrodoméstico empieza con una lámpara. Cablea una bombilla al circuito del generador, añade un interruptor — clic, la era eléctrica llega a tu base."
-		"Incluso apagadas, las bombillas impiden que aparezcan monstruos cerca — genial para proteger zonas contra apariciones."
-		"Si una bombilla se funde en el instante de encenderse, el voltaje es demasiado alto: construye primero un transformador para reducirlo, y un fusible también puede salvarte."
+		"Corta la corriente. Conecta un borne de la fuente al interruptor, el interruptor a la bombilla y el borne libre de la bombilla a la fuente."
+		"{image:kubejs:textures/quests/atlas/ee_switch_off.png width:200 height:113 align:center fit:true}"
+		"Cierra el interruptor. Los puntos amarillos dan la vuelta completa y la bombilla se enciende. Si sigue a oscuras, repasa el circuito, sobre todo el cable de vuelta."
+		"{image:kubejs:textures/quests/atlas/ee_switch_on.png width:200 height:113 align:center fit:true}"
+		"Esta bombilla impide que aparezcan criaturas cerca incluso apagada."
 	]
 	quest.15E83F8A71435163.quest_subtitle: "El momento Edison"
 	quest.15E83F8A71435163.title: "Encendiendo la bombilla"
@@ -792,11 +796,13 @@
 	quest.17DCD1E10495ABA7.quest_subtitle: "¿Por qué tu hierro no está maduro?"
 	quest.17DCD1E10495ABA7.title: "Hierro fundido"
 	quest.181DCB33CD39146A.quest_desc: [
-		"Las baterías se cargan a 24V — positivo con positivo, negativo con negativo — almacenando energía para descargarla cuando la generación se quede corta."
-		"Cablea baterías en serie y los voltajes se suman: diez baterías de 24V forman un banco de 240V, y el voltaje de carga debe subir en consecuencia."
-		"Las norias tienen estaciones secas, los molinos de viento días de calma — los bancos de baterías son la clave de una red estable."
+		"Carga una batería a 24 V, positivo con positivo y negativo con negativo. Desconecta el cargador y prueba a encender una bombilla solo con la batería."
+		"{image:kubejs:textures/quests/atlas/ee_battery.png width:200 height:113 align:center fit:true}"
+		"Para sumar las tensiones, une el positivo de cada batería al negativo de la siguiente. Deja un borne libre en cada extremo."
+		"{image:kubejs:textures/quests/atlas/ee_series.png width:200 height:113 align:center fit:true}"
+		"Las diez baterías de la imagen se cargan juntas a 240 V. No le metas esa tensión a una sola."
 	]
-	quest.181DCB33CD39146A.quest_subtitle: "Guarda energía por si hay cortes"
+	quest.181DCB33CD39146A.quest_subtitle: "Una a 24 V. ¿Y diez en serie?"
 	quest.181DCB33CD39146A.title: "Acumuladores"
 	quest.182E9BA1C950EDD7.quest_desc: [
 		"Como se dijo antes: muele objetos."
@@ -1096,9 +1102,9 @@
 	quest.2199434138EE8F2D.quest_subtitle: "Lava para la mochila y combustible para el cohete"
 	quest.2199434138EE8F2D.title: "Traje espacial"
 	quest.1DFA57F00DCEED01.quest_desc: [
-		"Desactiva los shaders y Voxy. Prueba con 6 chunks de renderizado, 5 de simulación y un límite de 60 FPS. Pon las luces dinámicas en Fastest o apágalas."
-		"Con 8 GB de RAM, asigna 4 GB a Java. Si hay pausas frecuentes y queda memoria disponible, prueba con 5 GB. Cambia el límite en el lanzador y reinicia."
-		"Recorre el mismo camino de ida y vuelta. Si la vuelta va fluida, activa Voxy a 64 chunks. Deja los shaders para el final. Anota los ajustes anteriores."
+		"¿Te da tirones cada dos pasos? Desactiva los shaders y deja Voxy apagado. Prueba con 6 chunks de renderizado, 5 de simulación y un límite de 60 FPS."
+		"Ve y vuelve por el mismo camino. Si solo pasa a la ida, quizá se esté cargando terreno nuevo. Si también pasa a la vuelta, párate y gira para comparar con la iluminación dinámica desactivada."
+		"Prueba con 5 GB para el juego en el lanzador. Si tu equipo tiene 8 GB en total, empieza con 4 GB y deja margen para el sistema."
 	]
 	quest.1DFA57F00DCEED01.quest_subtitle: "Prueba en terreno conocido"
 	quest.1DFA57F00DCEED01.title: "Poca memoria o gráfica integrada"
@@ -1330,8 +1336,9 @@
 	quest.29A4B21CB648052D.quest_subtitle: "Deja libre la unión del propulsor"
 	quest.29A4B21CB648052D.title: "Separación de etapas"
 	quest.29B14AB2FFDAE7FC.quest_desc: [
-		"Una vez que la catenaria (o el tercer raíl) está electrificada y el tren lleva pantógrafo (o zapata de contacto) y motores eléctricos, tu locomotora de vapor se jubila oficialmente."
-		"Tiende un tramo de vía electrificada y deja correr el tren — esta es la ceremonia de graduación del capítulo Ingeniería eléctrica."
+		"Antes de electrificar toda la línea, alimenta un tramo corto junto a la estación y haz un viaje de ida y vuelta con un solo vagón."
+		"{image:kubejs:textures/quests/atlas/ee_train.png width:200 height:113 align:center fit:true}"
+		"Revisa el pantógrafo si usas catenaria o la zapata si usas un tercer carril. ¿Se para siempre en el mismo sitio? Mira si allí se pierde el contacto con el hilo o el carril."
 	]
 	quest.29B14AB2FFDAE7FC.quest_subtitle: "Woo— traqueteo"
 	quest.29B14AB2FFDAE7FC.title: "Trenes eléctricos"
@@ -1526,11 +1533,13 @@
 	]
 	quest.3008DEA61A7B9C65.title: "Transmisión programada"
 	quest.3010455F84F0E7AA.quest_desc: [
-		"El contador de energía cuenta la potencia total que fluye: positivo al terminal de entrada, terminal de carga al aparato, retorno al terminal neutro — no confundas los tres."
-		"El frecuencímetro vigila la estabilidad de la frecuencia de la red. Cuando la velocidad del generador oscila, es el primero en decírtelo."
+		"¿Cuánta energía consume el molino en un día? Instala el contador en la rama que alimenta solo el molino."
+		"{image:kubejs:textures/quests/atlas/ee_meter.png width:200 height:113 align:center fit:true}"
+		"Lleva el positivo al borne de entrada, conecta el borne de carga al molino y el retorno al neutro. Resta la lectura de la mañana a la de la noche."
+		"Para comprobar si varían las revoluciones del alternador, fíjate en el frecuencímetro."
 	]
-	quest.3010455F84F0E7AA.quest_subtitle: "El salpicadero de la red"
-	quest.3010455F84F0E7AA.title: "Contadores de energía y frecuencia"
+	quest.3010455F84F0E7AA.quest_subtitle: "Toma dos lecturas"
+	quest.3010455F84F0E7AA.title: "Contador y frecuencímetro"
 	quest.308C74C2017D7D52.quest_desc: [
 		"El mundo se conecta de este a oeste, se estrecha hacia los polos y tiene límites al norte y al sur. Mantén el rumbo tras cruzar de un lado al otro. Si estás fuera del mapa, acércate al meridiano central."
 		"Las coordenadas del Nether cambian de escala al volver. Si la salida queda fuera del mapa, aléjate del borde y busca suelo seguro para otro portal. Mira dónde pisas y lleva protección contra el fuego."
@@ -1590,13 +1599,12 @@
 	]
 	quest.322DA724CB100A09.title: "Por tierra"
 	quest.3234CA6489B308BF.quest_desc: [
-		"Todo empieza con el cable. El cable de cobre es el vaso sanguíneo de la red y debe tenderse con un carrete: sujeta el carrete, haz clic derecho en un conector, luego en otro — un cable queda tendido. Para quitarlo, haz clic derecho con un carrete vacío."
-		""
-		"El cable aislado es más seguro y puede teñirse para marcar circuitos; el cable desnudo es más barato, pero tócalo y aprenderás lo que significa 'hormigueo'."
-		""
-		"Cada cable tiene una corriente máxima — sobrecárgalo y se quema. Para redes de alta potencia, usa cable más grueso, o haz como en la vida real: sube el voltaje, baja la corriente."
+		"Con el carrete de cobre en la mano, haz clic derecho en un borne y luego en el otro. Si te equivocas, recoge el cable con un carrete vacío."
+		"{image:kubejs:textures/quests/atlas/ee_wire.png width:200 height:113 align:center fit:true}"
+		"Yo tiño los dos cables aislados de colores distintos. Cuando tengas una docena colgando del techo, lo agradecerás."
+		"Si se quema el cable, busca primero un cortocircuito. Comprueba también cuánta corriente admite el cable y qué tienes conectado."
 	]
-	quest.3234CA6489B308BF.quest_subtitle: "Autopistas de la electricidad"
+	quest.3234CA6489B308BF.quest_subtitle: "Vuelve a enrollarlo"
 	quest.3234CA6489B308BF.title: "Cables y carretes"
 	quest.3270EADED45FCD0F.quest_desc: [
 		"Paso tres: mete trozos de mineral en el molino de mano y muélelos en polvo sucio. El molino acepta entrada por los lados y saca por abajo. Prueba tolvas de madera para automatizar."
@@ -1969,12 +1977,11 @@
 	]
 	quest.3BE6B2F8C725A33B.quest_subtitle: "Una tormenta de savia y serrín"
 	quest.3BE8BA6DBF8C0672.quest_desc: [
-		"El perfil inicial es TFCR-BSL v10.1.3. Mira los juncos desde la orilla, entra en el agua y mira hacia arriba. La luz cambia bajo la superficie."
-		"Si el agua desaparece o ves texturas desplazadas, compara la misma vista sin shaders. Prueba Voxy por separado. Adjunta ambas capturas, el nombre del shader y tu tarjeta gráfica."
-		"Para ganar FPS, desactiva los shaders o baja la calidad de las sombras."
+		"El paquete usa de entrada MakeUp, el shader ligero de Wildfire. ¿Ves las piedras del fondo del río? Sumérgete y mira hacia arriba."
+		"¿Falta un trozo de agua o parpadea al girar? Sin moverte, haz dos capturas, una con shaders y otra sin ellos. Indica el shader, la tarjeta gráfica y si tenías Voxy activo."
 	]
-	quest.3BE8BA6DBF8C0672.quest_subtitle: "Compara el mismo tramo de río"
-	quest.3BE8BA6DBF8C0672.title: "Mira la orilla"
+	quest.3BE8BA6DBF8C0672.quest_subtitle: "Desde la orilla y bajo el agua"
+	quest.3BE8BA6DBF8C0672.title: "¿Qué le pasa al agua?"
 	quest.3C11714A5B52041C.quest_desc: [
 		"Cuando la familiaridad del ganado llega al 30%, alimentar a dos animales de sexos distintos deja preñada a la hembra — o hace fecundados los huevos de las ponedoras."
 		""
@@ -2004,10 +2011,11 @@
 		"Según los ingredientes hay tres vinos posibles: uva pura = tinto o blanco; mezcla tinto-blanco = rosado; blanco más edulcorante = vino de postre. En cualquier caso, una partida de vino consume cuatro raciones de uva triturada como base."
 	]
 	quest.3C820C87C5A199E7.quest_desc: [
-		"La pica de tierra hace de la propia tierra parte del circuito. En vías electrificadas y montajes similares, el suelo puede servir de camino de retorno: terminal negativo a la pica, la corriente vuelve a casa por la tierra — ahorrando la mitad de tu cable."
-		"Recuerda su aspecto; lo necesitarás de nuevo en el paso de electrificación ferroviaria."
+		"Falta un trozo de cable a la derecha y la bombilla sigue encendida. Sigue los puntos amarillos. Entre las dos picas la corriente pasa por el suelo."
+		"{image:kubejs:textures/quests/atlas/ee_ground.png width:200 height:113 align:center fit:true}"
+		"Acuérdate de poner otra pica junto a la fuente. Así conectarás el negativo cuando montes la catenaria."
 	]
-	quest.3C820C87C5A199E7.quest_subtitle: "La tierra es la mejor conductora"
+	quest.3C820C87C5A199E7.quest_subtitle: "¿Y el cable que falta?"
 	quest.3C820C87C5A199E7.title: "Toma de tierra"
 	quest.3C85EA3C2F146C7D.quest_desc: [
 		"Las tuberías de cobre son el medio del transporte de fluidos; abre una ventana de inspección con una llave inglesa. Las tuberías por sí solas ni almacenan ni mueven fluido — necesitan la ayuda de una bomba."
@@ -2055,22 +2063,23 @@
 	quest.3DD999F93EBE72F0.quest_subtitle: "Un cubo para un aeródromo sin pozos"
 	quest.3DD999F93EBE72F0.title: "Biodiésel de alto cetanaje"
 	quest.3DFC64CF4AB70D66.quest_desc: [
-		"Las bombas eléctricas mueven agua, los calentadores de resistencia suministran calor — la red termina en estos aparatos que hacen trabajo real."
-		""
-		"Alimentado, el calentador de resistencia calienta continuamente la cubeta de Create: unos 150V dan calentamiento normal, unos 260V queman directo hasta blanco brillante — incluso recetas supercalentadas como la mezcla de aleación de titanio funcionan con pura electricidad. Se acabó el acarrear combustible."
-		"La ruta clásica sigue funcionando: un quemador de blaze alimentado con pasteles de blaze también alcanza el blanco brillante. Electricidad o blaze — tú eliges."
+		"La bomba eléctrica mueve agua. Para calentar la cubeta, coloca el calentador resistivo debajo y deja la batidora encima."
+		"{image:kubejs:textures/quests/atlas/ee_heater.png width:200 height:113 align:center fit:true}"
+		"Tarda un poco en calentarse. Mide la tensión entre los bornes del calentador. Prueba con 160 V para calentar o 270 V para sobrecalentar. Comprueba el nivel de calor antes de echar los ingredientes."
+		"Si aún estás montando la red, un quemador de blaze con un pastel de blaze también sirve para sobrecalentar."
 	]
-	quest.3DFC64CF4AB70D66.quest_subtitle: "La electricidad termina en productividad"
+	quest.3DFC64CF4AB70D66.quest_subtitle: "Deja que se caliente"
 	quest.3DFC64CF4AB70D66.title: "Aparatos eléctricos"
 	quest.3E20E2E7B5C1A827.quest_desc: [
 		"Finalmente, echa el polvo sucio en la esclusa para otro lavado y obtener polvo de mena limpio."
 	]
 	quest.3E20E2E7B5C1A827.title: "Segundo lavado"
 	quest.3EC674D6F7C27E47.quest_desc: [
-		"¿No quieres catenaria aérea? Tiende raíles alimentados junto a la vía como tercer raíl, y deja que el tren tome energía por zapatas de contacto — así lo hacen los metros."
-		"Ambos enfoques llegan a la misma meta; elige el que te guste. O ambos."
+		"¿No cabe el pantógrafo en el túnel? Tiende un tercer carril junto a la vía e instala una zapata de contacto en el tren."
+		"{image:kubejs:textures/quests/atlas/ee_third.png width:200 height:113 align:center fit:true}"
+		"Antes de seguir, mira el tren de frente. La zapata y el tercer carril tienen que quedar en el mismo lado."
 	]
-	quest.3EC674D6F7C27E47.quest_subtitle: "La solución del metro"
+	quest.3EC674D6F7C27E47.quest_subtitle: "Túneles bajos"
 	quest.3EC674D6F7C27E47.title: "Energía de tercer raíl"
 	quest.3EDEBC9A4690B413.quest_desc: [
 		"El árido se hace de arena, cal y grava: la materia prima de todo tipo de hormigón."
@@ -2114,12 +2123,12 @@
 		"La tubería de fluido inteligente filtra qué fluido puede pasar: su ranura de filtro acepta cubos llenos de fluido o filtros para controlar la admisión."
 	]
 	quest.4097F05E5EEADD26.quest_desc: [
-		"Voxy empieza con 64 chunks. Usa el catalejo del capítulo 0 para activar o desactivar el terreno lejano."
-		"En Ajustes de vídeo → Voxy → Rendering sube Render Distance de 64 a 96. Recorre el mismo tramo de ida y vuelta girando la cámara. Si va fluido, prueba con 128."
+		"Voxy viene desactivado. Si quieres ver más lejos, pulsa el catalejo del capítulo 0."
+		"¿Quieres ver más lejos? En Ajustes de vídeo, abre Voxy → Rendering → Render Distance. Sube de 64 a 96 chunks y date una vuelta antes de probar con 128."
 		"{image:kubejs:textures/quest/voxypic.png width:199 height:105 align:center fit:true}"
 	]
 	quest.4097F05E5EEADD26.quest_subtitle: "Terreno lejano con VOXY"
-	quest.4097F05E5EEADD26.title: "¡Información importante!"
+	quest.4097F05E5EEADD26.title: "¿Quieres ver más lejos?"
 	quest.40DF0E9B77C38D92.quest_desc: [
 		"TerraFirmaCraft tiene un sistema de energía rotacional integrado — incompatible con el de Create, y solo capaz de impulsar ciertos bloques de TFC. En este pack, lo usarás para el procesado de minerales inicial."
 		""
@@ -2242,10 +2251,11 @@
 	]
 	quest.4569D647280858BE.title: "Guía de exploración"
 	quest.457F36F33E087936.quest_desc: [
-		"El regulador de voltaje ajusta dinámicamente su salida: conecta la fuente de energía al terminal de entrada superior, tierra al terminal inferior y la carga al terminal de salida. Hace todo lo posible por mantener la salida en el voltaje fijado (hasta 300V)."
-		"La velocidad del generador fluctúa, y el voltaje también. Cualquier cosa sensible al voltaje merece un regulador delante."
+		"Localiza los tres bornes. La alimentación entra por arriba y el negativo va al borne de tierra inferior. Conecta la salida a la máquina y cierra el circuito de retorno."
+		"{image:kubejs:textures/quests/atlas/ee_regulator.png width:200 height:113 align:center fit:true}"
+		"El regulador del ejemplo intenta mantener 300 V. Mide de nuevo con la máquina en marcha, sobre todo si varía la velocidad del alternador."
 	]
-	quest.457F36F33E087936.quest_subtitle: "Salida firme como una roca"
+	quest.457F36F33E087936.quest_subtitle: "Tres bornes"
 	quest.457F36F33E087936.title: "Regulador de voltaje"
 	quest.45A01E8B81172528.quest_desc: [
 		"El taladro mecánico no ejecuta recetas — una vez alimentado, excava el bloque que tenga delante, salvo que sea irrompible."
@@ -2610,10 +2620,11 @@
 	quest.4E73C5BC16FA0E74.quest_subtitle: "Altitud alta, sobre y=80, roca intrusiva"
 	quest.4E73C5BC16FA0E74.title: "Casiterita"
 	quest.4EC0DE11FE000001.quest_desc: [
-		"Este capítulo mide la electricidad en vatios (W), mientras que Immersive Engineering usa FE. El convertidor de energía intercambia entre las dos redes en ambas direcciones: aproximadamente 24W equivalen a 1FE/t, con un tope por unidad de 100kW."
-		"¿Quieres alimentar la abundante generación de este capítulo al horno de arco de IE? ¿O rescatar la red con un generador diésel? Coloca un convertidor y cablea ambos lados."
+		"¿Quieres mover una máquina de Immersive Engineering con una rueda hidráulica? Acopla un alternador a la rueda, conéctalo al convertidor y alimenta la máquina desde el lado de FE. También puedes aprovechar los FE que te sobren en sentido inverso."
+		"{image:kubejs:textures/quests/atlas/ee_converter.png width:200 height:113 align:center fit:true}"
+		"Calcula unos 24 W por cada FE/t. Un convertidor admite hasta 100 kW. Si la máquina se para, mira cuánta potencia genera el alternador y cuánta pasa por el convertidor."
 	]
-	quest.4EC0DE11FE000001.quest_subtitle: "El puente entre dos redes"
+	quest.4EC0DE11FE000001.quest_subtitle: "Un cable para cada lado"
 	quest.4EC0DE11FE000001.title: "Convertidor de energía"
 	quest.4EF8B05F318CA79E.quest_desc: [
 		"Busca lignito a unos 8–20 bloques bajo el terreno cercano (Y -20…-8 respecto al suelo, no al mundo). Forma capas anchas y finas de tamaño horizontal 40 en esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza o toba."
@@ -2793,11 +2804,11 @@
 	]
 	quest.5497D68A7D7C8F81.title: "Cocer un molde"
 	quest.549EF07E17716D0C.quest_desc: [
-		"Los circuitos siempre tienen accidentes: cortos, sobrecargas, un desliz del cableado. Un fusible se funde cuando la corriente supera su valor, sacrificándose para salvar toda la red."
-		"Sujeta el fusible y Ctrl-desplázate para fijar su corriente de disparo; insértalo en un portafusibles en serie con el circuito y ya está activo."
-		"Hazlo costumbre: pon un fusible bien valorado en cada rama. Un fusible quemado es mejor que un generador quemado."
+		"Con el fusible en la mano principal, mantén &eAlt&r y gira la rueda para ajustar el amperaje. Mantén también &eCtrl&r para ir de 1 A en 1 A."
+		"{image:kubejs:textures/quests/atlas/ee_fuse.png width:200 height:113 align:center fit:true}"
+		"Intercala el portafusibles en la rama que quieres proteger y coloca el fusible. Si se funde al cerrar el interruptor, corta la corriente y busca un cortocircuito antes de subir el amperaje."
 	]
-	quest.549EF07E17716D0C.quest_subtitle: "El cinturón de seguridad de los circuitos"
+	quest.549EF07E17716D0C.quest_subtitle: "Primero, Alt"
 	quest.549EF07E17716D0C.title: "Fusible"
 	quest.54A3AD0FC2415D1E.quest_desc: [
 		"&6Prepara&r  Prueba con vacuno crudo o salmón fresco. Sella cada porción con 125 mB de salmuera en un barril. Busca «En salmuera». Solo con sal no funciona."
@@ -3392,10 +3403,11 @@
 		"Nota: las máquinas no pueden procesar metal caliente. Deja enfriar el metal caliente antes de mandarlo a la línea."
 	]
 	quest.632844FAC1275EE7.quest_desc: [
-		"Los postes de hormigón tienen terminales enlazados arriba y abajo; con soportes montados en poste, llevan los cables bien alto, cruzando montañas y edificios."
-		"Para transmisión de larga distancia recuerda las tres jugadas: sube el voltaje, eleva postes, conecta a tierra a lo largo de la línea. Mayor voltaje significa menos corriente para la misma potencia — y menos pérdida de línea."
+		"Monta los soportes en dos postes y tiende un solo tramo. Vuelve al camino y mira si queda altura para pasar con un carro cargado."
+		"{image:kubejs:textures/quests/atlas/ee_poles.png width:200 height:113 align:center fit:true}"
+		"Si el cable cuelga demasiado, sube los soportes ahora. Cuando acabes toda la línea tendrás un buen paseo de vuelta con el carrete vacío."
 	]
-	quest.632844FAC1275EE7.quest_subtitle: "La red cruza montañas"
+	quest.632844FAC1275EE7.quest_subtitle: "Prueba un tramo"
 	quest.632844FAC1275EE7.title: "Postes de servicio"
 	quest.633574148FBB5CBF.quest_desc: [
 		"Enciende el fermentador de IE. Una caña de azúcar de TFC aporta 200 mB de etanol. Una manzana roja o una patata da 80 mB. Llena un tanque de reserva antes de arrancar la refinería."
@@ -3408,11 +3420,11 @@
 	]
 	quest.63743588B8A5D119.title: "Parrilla"
 	quest.63B0A375259D2711.quest_desc: [
-		"Los cables no se enchufan directo en las máquinas — los conectores en ambos extremos sirven de terminales. Un conector normal toma un cable; el conector doble toma varios y es el centro del cableado."
-		"Un circuito debe cerrar un bucle: la corriente sale del polo positivo, pasa por la carga y vuelve al negativo. Un solo cable no lleva energía."
-		"Ponle nombre a un conector con una etiqueta y su nombre se muestra al apuntarlo — cuando algún día depures una red enorme, te lo agradecerás."
+		"Apunta a la punta del borne. En un conector doble es fácil pulsar el de al lado."
+		"{image:kubejs:textures/quests/atlas/ee_terminals.png width:200 height:113 align:center fit:true}"
+		"Pon una etiqueta en los conectores de ambos extremos. Si escribes «Molino», bastará con apuntar al borne para saber qué cable quitar."
 	]
-	quest.63B0A375259D2711.quest_subtitle: "Terminales"
+	quest.63B0A375259D2711.quest_subtitle: "Apunta al borne"
 	quest.63B0A375259D2711.title: "Conectores"
 	quest.63D803AB50F9247D.quest_desc: [
 		"Antes de cavar, prueba en la montaña. En granito o diorita hay depósitos pequeños de plata (Y 90–280, tamaño 10). En granito, diorita, gneis o esquisto en bruto los hay más grandes y ricos (Y -80…20, tamaño 25)."
@@ -3611,10 +3623,12 @@
 	quest.6A199E4C85A3D13F.quest_subtitle: "Convierte la altura en una señal"
 	quest.6A199E4C85A3D13F.title: "Sensores de vuelo"
 	quest.6A4F03F6CAE9D73E.quest_desc: [
-		"Nunca tires de una línea de alto voltaje a mano descubierta. El interruptor de AT maneja el encendido/apagado normal: coloca un conector a un bloque de distancia mirando al interruptor y funciona, controlado manualmente o por redstone."
-		"El disyuntor de SF6 corta de forma segura la corriente pesada durante fallos: entrada arriba, salida abajo, cerrado por defecto — aplica una señal de redstone para dispararlo abierto."
+		"Coloca el seccionador de alta tensión y fíjate en el sentido en que baja la cuchilla. Deja un bloque libre en esa dirección y coloca el conector. Puedes accionarlo a mano o con redstone."
+		"{image:kubejs:textures/quests/atlas/ee_hv.png width:200 height:113 align:center fit:true}"
+		"Este es el interruptor de SF₆. La entrada va arriba y la salida abajo. Normalmente deja pasar la corriente y se abre al recibir señal de redstone."
+		"{image:kubejs:textures/quests/atlas/ee_breaker.png width:200 height:113 align:center fit:true}"
 	]
-	quest.6A4F03F6CAE9D73E.quest_subtitle: "Tirando del interruptor"
+	quest.6A4F03F6CAE9D73E.quest_subtitle: "Deja un bloque de hueco"
 	quest.6A4F03F6CAE9D73E.title: "Interruptor AT y disyuntor"
 	quest.6A64F6EBAE7BFD8B.quest_desc: [
 		"Bombear fluidos a larga distancia con la bomba de fluidos necesita tuberías de fluido: las tuberías en sí no tienen límite de distancia."
@@ -4121,11 +4135,13 @@
 	quest.791B4E8780BEA31C.quest_subtitle: "Elige un combustible. El motor modular también necesita agua."
 	quest.791B4E8780BEA31C.title: "Combustible y oxidante"
 	quest.7932CF2B21C63A6A.quest_desc: [
-		"El alternador convierte la rotación de Create en electricidad. Estructura simple: un rotor, imanes de estator a su alrededor, y escobillas para sacar la corriente. Aliméntalo con rotación y genera."
-		"El voltaje sube con la velocidad — una unidad pelada emite fácilmente más de cien voltios, lo que quemaría una bombilla al instante. A continuación probaremos con la carga más simple; los transformadores llegan en breve."
-		"Mantén W para el tutorial de Ponder — hay una demo de construcción completa dentro."
+		"Alinea el rotor con el eje y coloca los estatores alrededor. Deja libre el extremo para las escobillas."
+		"{image:kubejs:textures/quests/atlas/ee_rotor.png width:200 height:113 align:center fit:true}"
+		"Saca los cables de las escobillas y deja sitio para un voltímetro. Haz girar el eje despacio y mira la lectura."
+		"{image:kubejs:textures/quests/atlas/ee_alternator.png width:200 height:113 align:center fit:true}"
+		"A más revoluciones, más tensión. Mídela antes de conectar la bombilla o puede que solo la veas encendida una vez."
 	]
-	quest.7932CF2B21C63A6A.quest_subtitle: "Un rotor gira dentro de un estator"
+	quest.7932CF2B21C63A6A.quest_subtitle: "Deja sitio para las escobillas"
 	quest.7932CF2B21C63A6A.title: "Alternador"
 	quest.79336C37B1AB604C.quest_desc: [
 		"En este modpack, distintos momentos y entornos hacen distintas temperaturas del aire. Tú toleras cierto rango; más allá, el calor o el frío se acumulan, causando al final efectos de estado y daño."
@@ -4237,10 +4253,13 @@
 	quest.7B0CE0C43D0C5FA7.quest_subtitle: "Esencialmente una granja de hierro"
 	quest.7B0CE0C43D0C5FA7.title: "Generador de adoquín"
 	quest.7B2F1F1B385A6B97.quest_desc: [
-		"Los circuitos se diagnostican por medición: el amperímetro va en serie para leer corriente, el voltímetro en paralelo entre dos puntos para leer voltaje. Cablea mal y obtendrás lecturas malas — o un medidor quemado."
-		"Si no te resignas a cortar cables, craftea una pinza amperimétrica: engánchala a un cable para leer el tamaño y dirección de la corriente."
+		"Para medir la corriente que pasa por la bombilla, corta la alimentación y quita un cable. Intercala el amperímetro en serie en ese hueco. Los puntos amarillos pasan por el aparato."
+		"{image:kubejs:textures/quests/atlas/ee_amp.png width:200 height:113 align:center fit:true}"
+		"Para medir la tensión entre dos puntos, lleva un cable de cada uno al voltímetro. Fíjate en la rama que cruza el circuito por el centro. El recorrido original sigue intacto."
+		"{image:kubejs:textures/quests/atlas/ee_volt.png width:200 height:113 align:center fit:true}"
+		"Si tienes una pinza amperimétrica, abraza un solo cable para ver la intensidad y el sentido de la corriente sin desmontarlo."
 	]
-	quest.7B2F1F1B385A6B97.quest_subtitle: "Formación básica de electricista"
+	quest.7B2F1F1B385A6B97.quest_subtitle: "¿En serie o en paralelo?"
 	quest.7B2F1F1B385A6B97.title: "Amperímetro y voltímetro"
 	quest.7B339888D26E793E.quest_desc: [
 		"Forja hierro forjado en el martillo de ingeniero y los alicates de ingeniero — las herramientas básicas de Immersive Engineering."
@@ -4263,10 +4282,11 @@
 		"La guadaña hace daño cortante y, sobre todo, sustituye al cuchillo para romper plantas: limpia un área de 3x3x3 de plantas de un golpe, perdiendo durabilidad al mismo ritmo."
 	]
 	quest.7BE07429076DD5A5.quest_desc: [
-		"Ahora el evento principal. Los soportes de catenaria se autoacoplan a postes de servicio adyacentes, tendiendo la catenaria sobre los raíles. Electrifica la catenaria (positivo al cable, negativo a una varilla de tierra, unos 2500V), luego equipa tu tren con un pantógrafo y un motor eléctrico —"
-		"Uuu — ¡el tren electrificado parte! El pantógrafo puede teñirse, los trenes motorizados cambian su sonido, y colocar ciertos bloques cerca cambia el estilo del sonido."
+		"Empieza en una recta. Coloca el soporte de la catenaria junto al poste con el brazo sobre la vía. Mira a lo largo de los raíles y alinea el hilo de contacto con el pantógrafo del techo."
+		"{image:kubejs:textures/quests/atlas/ee_overhead.png width:200 height:113 align:center fit:true}"
+		"Conecta el positivo a la catenaria y el negativo a una pica de tierra. El ejemplo de Ponder usa 2500 V. El tren también necesita un motor eléctrico."
 	]
-	quest.7BE07429076DD5A5.quest_subtitle: "Electrificación ferroviaria"
+	quest.7BE07429076DD5A5.quest_subtitle: "Mira a lo largo de la vía"
 	quest.7BE07429076DD5A5.title: "Catenaria y pantógrafo"
 	quest.7BE7CAB908F1EB40.quest_desc: [
 		"De izquierda a derecha se ven una mezcladora sobre una cubeta, una prensa sobre otra y un surtidor sobre una plataforma. Deja un bloque de aire en cada pareja. Se han omitido tuberías y transmisiones."
@@ -4399,9 +4419,10 @@
 	quest.7F5295A9A2EBF122.quest_subtitle: "Ven a aprender a fundir aleaciones"
 	quest.7F5295A9A2EBF122.title: "Capítulo 3 — Metas del capítulo"
 	quest.7F53EF08F17732CE.quest_desc: [
-		"Sube la tensión antes de una línea larga y bájala al llegar. Con la misma potencia circulará menos corriente y se perderá menos energía en forma de calor."
+		"¿Se calienta el cable al arrancar una máquina lejana? Sube la tensión junto al alternador y bájala al llegar a la máquina. Así circula menos corriente para la misma potencia."
+		"{image:kubejs:textures/quests/atlas/ee_turns.png width:200 height:113 align:center fit:true}"
+		"Compara las bobinas del núcleo. Con la mitad de espiras en la salida obtendrás la mitad de tensión. Cada lado tiene su propio circuito."
 		"{image:kubejs:textures/quests/workshop/windings.png width:200 height:113 align:center fit:true}"
-		"Fabrica el núcleo y el transformador. La relación entre las vueltas de las bobinas determina la relación de tensiones. Mantén pulsada la tecla de Ponder sobre el objeto para ver las conexiones."
 		"&6Prepara el aceite&r  Mezcla 250 mB de aceite vegetal y 250 mB de agua en una cubeta caliente. Obtendrás 125 mB de aceite de transformador. Ocho tandas consumen 2000 mB de cada líquido."
 		"&6Llena un cubo&r  Pon el cubo de madera con 1000 mB de aceite de transformador en el centro de la cuadrícula. Con medio cubo o con agua no funciona. Recoge el transformador y el cubo vacío."
 	]
@@ -5140,15 +5161,15 @@
 		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
 	]
 	task.6A11B11000000051.title: "He comprobado el despliegue y la orientación"
-	quest.6A11B10000000C01.title: "Voxy: rendimiento y terreno lejano"
+	quest.6A11B10000000C01.title: "Terreno lejano"
 	task.6A11B11000000C01.title: "Leído (la casilla no cambia el estado de Voxy)"
 	quest.6A11B10000000C01.quest_desc: [
-		"Voxy empieza con 64 chunks. Usa el catalejo del capítulo 0 para activar o desactivar el terreno lejano."
-		"¿Solo tienes 8 GB de RAM en el equipo? Desactiva los shaders y Voxy. Asigna 4 GB a Java y deja espacio para el sistema y los gráficos. Prueba un efecto cada vez."
+		"Voxy viene desactivado. El enlace verde lo activa y el rojo lo desactiva. Solo cambia lo que ves tú. No hace falta ser operador."
+		"¿Le has asignado 5 GB al juego? De momento déjalo apagado para que el terreno bajo tus pies se cargue a tiempo."
 		"{\"text\":\"[Activar Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 		"{\"text\":\"[Desactivar Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
-		"En Ajustes de vídeo → Voxy → Rendering sube Render Distance de 64 a 96. Recorre el mismo tramo de ida y vuelta girando la cámara. Si va fluido, prueba con 128."
-		"Si los enlaces no responden, ve a Ajustes de vídeo → Voxy → General, cambia Enable Voxy y aplica. El terreno recién explorado tarda en aparecer a lo lejos."
+		"¿Quieres ver más lejos? En Ajustes de vídeo, abre Voxy → Rendering → Render Distance. Sube de 64 a 96 chunks y date una vuelta antes de probar con 128."
+		"¿No aparece el terreno lejano? Revisa tanto el interruptor general como el de renderizado en Voxy. Explora la zona para que quede registrada."
 	]
 	quest.5F3C3C090807C218.title: "Piel para el kayak"
 	quest.5F3C3C090807C218.quest_subtitle: "Impermeabiliza una piel grande"
@@ -5664,47 +5685,6 @@
 	quest.534302DF25F41154.quest_subtitle: "Dos lavados con un mismo mineral"
 	quest.346251D17EE4D23C.quest_subtitle: "4 polvos contienen 20 mB de metal"
 	quest.55949E9ACBE9E133.quest_subtitle: "4 gránulos contienen 80 mB de metal"
-	chapter.72AAB90000000000.title: "Gran expedición a Yakutsk"
-	quest.72AAB90000000001.title: "Carta del norte"
-	quest.72AAB90000000001.quest_subtitle: "¿Cuidarás el fuego esta noche en el valle?"
-	quest.72AAB90000000001.quest_desc: [
-		"Al registro de la estación le falta una noche de invierno. Combina dos hojas de papel, una fibra de yute y un carbón vegetal. En supervivencia en el mundo normal, usa el diario para leerlo. Agáchate al usarlo para inscribirte."
-		"{image:kubejs:textures/quests/workshop/kit.png width:200 height:113 align:center fit:true}"
-		"Viste al menos dos piezas de cuero, piel de cabra o camaleón. Lleva termómetro, encendedor o herramienta para el fuego y cuatro raciones frescas que sacien. También cuentan las de la fiambrera en el inventario principal o la barra rápida."
-		"Registra la salida a pie a 2000 bloques o más de Yakutsk. Si naciste allí, establece primero un puesto lejano. Volverás a este punto a entregar el informe."
-	]
-	quest.72AAB90000000002.title: "A orillas del Lena"
-	quest.72AAB90000000002.quest_subtitle: "Busca tierra firme cerca de la marca"
-	quest.72AAB90000000002.quest_desc: [
-		"Puedes navegar, conducir o volar. Las coordenadas del diario proceden del mapa de este mundo. La marca indica el centro de la zona de estudio. Puede que te toque construir el primer refugio."
-		"Lleva el diario en el inventario. Baja del vehículo y pisa tierra seca a 224 bloques o menos del centro. Busca un claro y reúne leña y materiales de construcción."
-	]
-	quest.72AAB90000000003.title: "Tinta bajo cero"
-	quest.72AAB90000000003.quest_subtitle: "Mide al aire libre de 20:00 a 05:00"
-	quest.72AAB90000000003.quest_desc: [
-		"El gráfico muestra medias mensuales de un mundo de prueba. La línea dorada marca −10 °C. Viaja en invierno para tener más noches frías. Consulta la temperatura local en el diario."
-		"{image:kubejs:textures/quests/workshop/yakutsk.png width:200 height:113 align:center fit:true}"
-		"Lleva diario y termómetro en el inventario. Pisa tierra firme al aire libre en la zona de estudio. La lectura se anotará sola a −10 °C o menos."
-	]
-	quest.72AAB90000000004.title: "Brasas hasta el alba"
-	quest.72AAB90000000004.quest_subtitle: "Dos prendas de abrigo y 60 segundos junto al fuego"
-	quest.72AAB90000000004.quest_desc: [
-		"A la izquierda ves la planta, a la derecha el corte. Eres el punto turquesa. En la zona de estudio cubre tu posición y las contiguas con un techo a 2–5 bloques de tus pies. Levanta paredes sólidas de dos bloques de alto a cuatro bloques o menos en tres lados como mínimo."
-		"{image:kubejs:textures/quests/workshop/camp.png width:200 height:113 align:center fit:true}"
-		"De noche, con dos prendas de abrigo y el diario, quédate 60 segundos seguidos a tres bloques o menos de una hoguera encendida de TFC y a la vista. También sirve con olla o parrilla."
-		"Salir, perder el fuego o llegar al alba solo reinicia la guardia. Puedes repetirla la noche siguiente sin volver a medir."
-	]
-	quest.72AAB90000000005.title: "La primera luz"
-	quest.72AAB90000000005.quest_subtitle: "Sal después de las 06:00"
-	quest.72AAB90000000005.quest_desc: [
-		"Entre las 06:00 y las 18:00 sal con el diario y pisa tierra al aire libre en la estación. Guarda las provisiones y deja algo de leña para quien venga después."
-	]
-	quest.72AAB90000000006.title: "Trae el invierno a casa"
-	quest.72AAB90000000006.quest_subtitle: "Entrega el informe cerca del punto de partida"
-	quest.72AAB90000000006.quest_desc: [
-		"Vuelve a 96 bloques o menos del punto de partida. En tierra firme, agáchate y usa el diario. Abre la última página cuando quieras repasar la temperatura y los días de viaje."
-		"El registro va contigo en este mundo. Si pierdes el diario, fabrica otro. Quien tome prestado el tuyo verá su propia ruta."
-	]
 	quest.073A1A75F3452258.quest_subtitle: "Una tanda de cinco lingotes"
 	quest.144A45B3C280CA58.quest_subtitle: "Lleva un cubo de madera lleno de salmuera"
 	quest.0D2A81C985754D33.quest_subtitle: "Lleva un cubo de madera lleno de vinagre"

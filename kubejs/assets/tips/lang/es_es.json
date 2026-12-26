@@ -25,8 +25,8 @@
   "tips.tip24": "Desuella la presa antes de usar el cuchillo de carnicero. Consulta el capítulo de ganadería.",
   "tips.tip25": "Deja comida en la colmena para el invierno. Basta un marco aislante, el efecto no se acumula.",
   "tips.tip26": "Para embotellar vino, coloca una botella vacía sobre un soporte justo debajo del grifo.",
-  "tips.tip27": "¿Tirones en zonas nuevas? Compara el rendimiento con y sin Voxy usando el catalejo del capítulo 0.",
-  "tips.tip28": "En Voxy → Rendering → Render Distance, pasa de 128 a 192. Si va bien, prueba 256.",
+  "tips.tip27": "Voxy viene desactivado. Si quieres ver más lejos, pulsa el catalejo del capítulo 0.",
+  "tips.tip28": "Empieza con 64 chunks en Voxy. Si va fluido, prueba con 96 en Rendering.",
   "tips.tip29": "En el horno de arco puedes usar bloques revestidos de acero de TFC en los huecos de bloques de acero.",
   "tips.tip30": "¿Falla la proyección? Revisa el espacio entre la pantalla y el proyector. Las misiones de planos incluyen un ejemplo."
 }

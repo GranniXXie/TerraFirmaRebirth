@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Voxy empieza con 64 chunks. Usa el catalejo del capítulo 0 para activar o desactivar el terreno lejano.$(br2)Animal Harness sustituye a los carros anteriores sin conversión automática. Hasta cuatro adultos por enganche, familiaridad ≥30 %. Doma primero a los équidos. Se permiten asas de hierro, cobre, teñidas y cambios de color.",
+      "text": "Voxy viene desactivado. Si quieres ver más lejos, pulsa el catalejo del capítulo 0.$(br2)Animal Harness sustituye a los carros anteriores sin conversión automática. Hasta cuatro adultos por enganche, familiaridad ≥30 %. Doma primero a los équidos. Se permiten asas de hierro, cobre, teñidas y cambios de color.",
       "title": "1.1.0release"
     },
     {
@@ -98,7 +98,7 @@
       "type": "patchouli:text",
       "anchor": "distance",
       "title": "Ver más lejos",
-      "text": "En Ajustes de vídeo → Voxy → Rendering sube Render Distance de 64 a 96. Recorre el mismo tramo de ida y vuelta girando la cámara. Si va fluido, prueba con 128.$(br2)Si da tirones, vuelve a 64 o repite la ruta sin shaders."
+      "text": "¿Quieres ver más lejos? En Ajustes de vídeo, abre Voxy → Rendering → Render Distance. Sube de 64 a 96 chunks y date una vuelta antes de probar con 128.$(br2)Si da tirones, vuelve a 64 o repite la ruta sin shaders."
     },
     {
       "type": "patchouli:text",

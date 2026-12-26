@@ -160,10 +160,11 @@
 	quest.0319BFEDA67C819B.quest_desc: ["这是一个可选任务，在你没完成上一章的任务时可以完成该任务以解锁后续。"]
 	quest.0319BFEDA67C819B.title: "石标枪"
 	quest.03376277C54B5225.quest_desc: [
-		"电动马达把电能重新转化为旋转应力。发电机变电、马达变回旋转，看似脱裤子放屁，实则意义重大：旋转力从此可以借着导线翻山越岭，不再需要满地的传动杆和齿轮。"
-		"一台水车发的电，可以送到几百格外驱动另一台机器——这就是电网的价值。"
+		"水车在河边，磨坊在山上。要是你已经开始数得做多少根传动杆了，试试把马达直接装在磨坊里。"
+		"{image:kubejs:textures/quests/atlas/ee_motor.png width:200 height:113 align:center fit:true}"
+		"让马达的轴对准要带动的机器。水车留在河边带发电机，中间只拉电线。开机前先看看马达需要的电压。"
 	]
-	quest.03376277C54B5225.quest_subtitle: "电的回头路"
+	quest.03376277C54B5225.quest_subtitle: "少铺一山坡的轴"
 	quest.03376277C54B5225.title: "电动马达"
 	quest.03436E35E643FAC3.quest_desc: [
 		"风车轴承会自动组装前方的风帆结构，每 8 个风帆方块提供 1 RPM，128 个帆（16 RPM）封顶。羊毛、风帆和风帆框架都算数。"
@@ -250,12 +251,13 @@
 		"取料时看清黑青铜的名字。浇铸前核对坩埚内的合金，任务要拿到脆钢锭。"
 	]
 	quest.075AE6BBAE11F698.quest_desc: [
-		"第一个目标是让一台用电器稳定工作。先把旋转动力送到发电机，停机接线，检查电压和负载，再低速启动。"
-		"别徒手碰带电接头。过载时先切断动力，再逐段检查导线和设备。不要把这套线直接当沉浸工程的 FE 线用。"
-		"按住 W 查看思索动画。视频示范：TrueAnnYpsT（中文）"
+		"第一次接电，先让一盏灯亮起来。用手指沿着图里的黄点走一圈，看看电从哪儿出来，经过哪盏灯，最后又回到了哪儿。"
+		"{image:kubejs:textures/quests/atlas/ee_loop.png width:200 height:113 align:center fit:true}"
+		"接线前停掉发电机，蓄电池也得断开。沉浸工程的机器吃 FE，想给它们供电，翻到本章的「电力转换器」。"
+		"鼠标放在物品上，按住思索键看接法。下面还有 TrueAnnYpsT 录的中文演示。"
 		"{\"text\":\"打开网页\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1ck3p6AEDY\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.075AE6BBAE11F698.quest_subtitle: "从火花到电网"
+	quest.075AE6BBAE11F698.quest_subtitle: "先点一盏灯"
 	quest.075AE6BBAE11F698.title: "电力工学"
 	quest.075F00263E56C723.quest_desc: [
 		"把九种原矿各拿进背包一次，再去切割。核对紫水晶、钻石、绿宝石、青金石、蛋白石、黄铁矿、红宝石、蓝宝石和黄玉。很容易漏掉黄铁矿。"
@@ -640,9 +642,11 @@
 	]
 	quest.15D5737B671A7F2A.title: "矿车"
 	quest.15E83F8A71435163.quest_desc: [
-		"第一个用电器，就从一盏灯开始。把灯泡接入发电机两端的回路，再配上断路开关控制通断——啪，电气时代降临你的基地。"
-		"灯泡即使不亮，也能阻止怪物在附近生成，是基地防刷怪的利器。"
-		"如果灯泡一闪就坏，说明电压太高了：等做出变压器把电压降下来再点亮它，保险丝也能帮你兜底。"
+		"先断电。电源的一头接开关，开关接灯泡，灯泡空着的那头再接回电源。"
+		"{image:kubejs:textures/quests/atlas/ee_switch_off.png width:200 height:113 align:center fit:true}"
+		"合闸。图里黄点绕了一整圈，灯也亮了。要是你的灯没反应，就顺着这圈线找，尤其看看最后那根回线接了没有。"
+		"{image:kubejs:textures/quests/atlas/ee_switch_on.png width:200 height:113 align:center fit:true}"
+		"顺便一提，这个灯泡就算没亮，也能阻止附近刷怪。"
 	]
 	quest.15E83F8A71435163.quest_subtitle: "爱迪生时刻"
 	quest.15E83F8A71435163.title: "点亮灯泡"
@@ -699,11 +703,13 @@
 	quest.17DCD1E10495ABA7.quest_subtitle: "你这铁怎么不保熟啊"
 	quest.17DCD1E10495ABA7.title: "铸铁"
 	quest.181DCB33CD39146A.quest_desc: [
-		"蓄电池用24V电压充电，正接正、负接负，就能把电存起来，在发电不足时放电补充。"
-		"把多个蓄电池串联，电压会叠加：十个24V蓄电池串联就是240V电池组，充电电压也要相应提高。"
-		"水车有枯水期，风车有无风日，电池组是稳定电网的关键。"
+		"一块蓄电池用 24 V 充电。正极接正极，负极接负极。充好后撤掉充电线，单独接盏灯试试。"
+		"{image:kubejs:textures/quests/atlas/ee_battery.png width:200 height:113 align:center fit:true}"
+		"想把电压叠起来，就把这块的正极接到下一块的负极，首尾各留一个接线头。"
+		"{image:kubejs:textures/quests/atlas/ee_series.png width:200 height:113 align:center fit:true}"
+		"图里串了十块，整排一起充得用 240 V。别把这个数照搬到单块电池上。"
 	]
-	quest.181DCB33CD39146A.quest_subtitle: "存电防拉闸"
+	quest.181DCB33CD39146A.quest_subtitle: "一块 24 V，一排呢？"
 	quest.181DCB33CD39146A.title: "蓄电池"
 	quest.182E9BA1C950EDD7.quest_desc: ["与先前所说的一样，用于磨碎物品。"]
 	quest.182E9BA1C950EDD7.title: "手推磨"
@@ -975,9 +981,9 @@
 	quest.2199434138EE8F2D.quest_subtitle: "喷气背包用熔岩，火箭另备燃油"
 	quest.2199434138EE8F2D.title: "航天服"
 	quest.1DFA57F00DCEED01.quest_desc: [
-		"先关光影和 Voxy，渲染距离设 6，模拟距离设 5，帧率上限试 60。动态光源用 Fastest 或关闭。"
-		"电脑只有 8 GB 内存时，先给 Java 分 4 GB。系统仍有余量、游戏频繁停顿时再试 5 GB。内存上限要在启动器里改，重启后才生效。"
-		"沿同一路线往返。返程平稳后先开 Voxy，保留 64 区块。最后再考虑光影。改设置前记下原值。"
+		"走几步就一卡？先关光影，Voxy 也先别开。把渲染距离调到 6，模拟距离调到 5，帧率上限试试 60。"
+		"沿同一条路走个来回。只有去程卡，多半跟加载新地形有关。连回程也卡的，站住转一圈，看看关掉动态光源有没有好转。"
+		"启动器里分给游戏 5 GB 就从这里试起。整台电脑只有 8 GB 内存的话，先试 4 GB，给系统留点地方。"
 	]
 	quest.1DFA57F00DCEED01.quest_subtitle: "试跑一段去过的路"
 	quest.1DFA57F00DCEED01.title: "低内存与集显"
@@ -1181,8 +1187,9 @@
 	quest.29A4B21CB648052D.quest_subtitle: "给助推器留一条断开线"
 	quest.29A4B21CB648052D.title: "火箭分级"
 	quest.29B14AB2FFDAE7FC.quest_desc: [
-		"接触网（或第三轨）通电、列车装好受电弓（或接触靴）与电动马达之后，你的蒸汽机车就正式退役了。"
-		"架设一段电气化铁路，让列车跑起来吧——这是电力工学章的毕业典礼。"
+		"先别把整条干线都改了。车站外铺一小段供电轨道，开辆短车来回试一趟。"
+		"{image:kubejs:textures/quests/atlas/ee_train.png width:200 height:113 align:center fit:true}"
+		"头顶走线就检查受电弓，旁边铺第三轨就检查接触靴。车每次都在同一个地方趴窝？停在那儿看看，取电的部件还碰得到线或轨吗？"
 	]
 	quest.29B14AB2FFDAE7FC.quest_subtitle: "呜——哐当哐当"
 	quest.29B14AB2FFDAE7FC.title: "电力列车"
@@ -1357,11 +1364,13 @@
 	quest.3008DEA61A7B9C65.quest_desc: ["可编程齿轮箱常用于精准控制动态结构，右键可以对其变成以控制其传动逻辑。输入红石信号即可使其按预设好的程序运行一遍。"]
 	quest.3008DEA61A7B9C65.title: "编程传动"
 	quest.3010455F84F0E7AA.quest_desc: [
-		"能量表统计流过的总电能：正极接进线端子，负载端子接用电器，回路接零端子——三个端子别接错。"
-		"频率表监视电网频率是否稳定。发电机转速波动时，它会第一个告诉你。"
+		"想知道磨坊干了一天活用了多少电？把电能表装在磨坊那条支路上。"
+		"{image:kubejs:textures/quests/atlas/ee_meter.png width:200 height:113 align:center fit:true}"
+		"电源正极接「进线端子」，从「负载端子」拉线去磨坊，回线接「零端子」。开工前后各读一次表，两次读数相减就行。"
+		"频率表看的是频率。想查发电机转速稳不稳，再看这块表。"
 	]
-	quest.3010455F84F0E7AA.quest_subtitle: "电网的仪表盘"
-	quest.3010455F84F0E7AA.title: "能量表与频率表"
+	quest.3010455F84F0E7AA.quest_subtitle: "给磨坊抄回表"
+	quest.3010455F84F0E7AA.title: "电能表与频率表"
 	quest.308C74C2017D7D52.quest_desc: [
 		"主世界东西相连，南北有极限，地图越靠近两极越窄。穿过东西边缘后继续沿原方向前进。若提示回到地图内侧，请向经度中心靠拢。"
 		"下界按坐标比例对应主世界。返回点可能落在地图外，遇到提示时先远离边缘，另找安全地面建门。过门前带好耐火装备，检查脚下。"
@@ -1417,13 +1426,12 @@
 	]
 	quest.322DA724CB100A09.title: "走陆路"
 	quest.3234CA6489B308BF.quest_desc: [
-		"一切从导线开始。铜导线是电网的血管，必须配合线轴铺设：手持线轴右击一个接线端子，再右击另一个，一条电线就拉好了。想拆线，用空线轴右击即可回收。"
-		""
-		"绝缘导线更安全，还能染色区分线路；裸导线便宜，但碰一下你就知道什么叫酥麻。"
-		""
-		"注意每根导线都有最大电流上限，过载会直接烧断。大功率电网请换更粗的导线，或者像现实中一样：提高电压、降低电流。"
+		"拿着绕好铜线的线轴，右键第一个接线端子，再去点另一个。拉错了？拿空线轴点那根线，铜线还能收回来。"
+		"{image:kubejs:textures/quests/atlas/ee_wire.png width:200 height:113 align:center fit:true}"
+		"我喜欢把来回两根绝缘线染成不同颜色。头一盏灯用不上，等你屋里挂了十几根线就知道好处了。"
+		"导线能过多大电流要看规格。老是烧断就先查短路，再看这条线上挂了多少东西。"
 	]
-	quest.3234CA6489B308BF.quest_subtitle: "电的公路"
+	quest.3234CA6489B308BF.quest_subtitle: "拉错了就卷回来"
 	quest.3234CA6489B308BF.title: "导线与线轴"
 	quest.3270EADED45FCD0F.quest_desc: [
 		"第三步，把矿物粗块放进手推磨磨成肮脏矿粉。手推磨的侧面可以输入物品，底面可以输出。你可以尝试用木漏斗实现自动输入输出。"
@@ -1760,12 +1768,11 @@
 	]
 	quest.3BE6B2F8C725A33B.quest_subtitle: "腥风血雨"
 	quest.3BE8BA6DBF8C0672.quest_desc: [
-		"本版默认使用 TFCR-BSL v10.1.3。先在河边看看水草，再下水抬头看水面。水下和岸上的明暗会有变化。"
-		"贴图错位或水面消失？在视频设置里关光影，回原地对比。再单独关 Voxy。反馈时附上同一视角的两张图、光影全名和显卡型号。"
-		"平时吃紧就关闭光影。喜欢光影可以试着先调低阴影质量。"
+		"默认用的是野火的 MakeUp 轻量光影。河底的石头看得清吗？走到水边，再潜下去抬头看一眼。"
+		"水面缺了一块，或者一转头就闪？站在原地关掉光影，拍张前后对照图。反馈时带上光影名、显卡型号和 Voxy 开关状态。"
 	]
-	quest.3BE8BA6DBF8C0672.quest_subtitle: "先对比同一段水岸"
-	quest.3BE8BA6DBF8C0672.title: "看清河面"
+	quest.3BE8BA6DBF8C0672.quest_subtitle: "从岸上看，再潜下去"
+	quest.3BE8BA6DBF8C0672.title: "河面怎么了？"
 	quest.3C11714A5B52041C.quest_desc: [
 		"牲畜的好感度到了30%后，给两种性别不同的动物喂食就能使雌性动物怀孕或者使卵生动物下出的蛋受精。"
 		""
@@ -1793,10 +1800,11 @@
 		"你可以酿三种酒，取决于添加的材料。纯葡萄=红或白、红白混合=玫瑰红、白加甜味剂=甜酒。无论如何，一份酒都会消耗四份作为主料的碎葡萄。"
 	]
 	quest.3C820C87C5A199E7.quest_desc: [
-		"接地棒把大地变成电路的一部分。在电气化铁路等场景里，可以用大地充当回路：电源负极接接地棒，电流从大地回家，省下一半的导线。"
-		"先记住它的样子，走到铁路电气化那一步时，你还需要它。"
+		"图里右边少了一截电线，灯怎么还亮着？沿黄点看，两根接地棒之间的那段路，电流从地下走了。"
+		"{image:kubejs:textures/quests/atlas/ee_ground.png width:200 height:113 align:center fit:true}"
+		"照着接时别漏掉电源那头的接地棒。以后架接触网，电源负极也这么接。"
 	]
-	quest.3C820C87C5A199E7.quest_subtitle: "大地是最好的导体"
+	quest.3C820C87C5A199E7.quest_subtitle: "少了一截线？"
 	quest.3C820C87C5A199E7.title: "接地"
 	quest.3C85EA3C2F146C7D.quest_desc: [
 		"铜管道是流体传输的介质，可以用扳手开启观察窗，其本身不储存也不能传输流体，需要泵的帮助。"
@@ -1840,20 +1848,21 @@
 	quest.3DD999F93EBE72F0.quest_subtitle: "给不靠油井的机场备一桶"
 	quest.3DD999F93EBE72F0.title: "高十六烷值生物柴油"
 	quest.3DFC64CF4AB70D66.quest_desc: [
-		"电动泵抽水，电阻加热器供热——电网的终点，是这些实打实干活的用电设备。"
-		""
-		"电阻加热器通电就能给机械动力的工作盆持续供热：电压约150V达到普通加热，约260V直接烧到炽白，钛合金搅拌这类超级加热配方也能纯电搞定，从此告别燃料搬运。"
-		"经典路线依然有效：烈焰人燃烧室喂烈焰蛋糕同样可以炽白。电力与烈焰，随你挑。"
+		"电动泵用来抽水。要给工作盆加热，换成电加热器，放在盆底下，搅拌器还在盆上方。"
+		"{image:kubejs:textures/quests/atlas/ee_heater.png width:200 height:113 align:center fit:true}"
+		"加热器要预热。先量它两端的电压，普通加热可以从 160 V 试起，需要炽白就试 270 V。看工作盆认没认出热源，再往里倒料。"
+		"要是还没架好电网，给烈焰人燃烧室喂烈焰蛋糕也能烧到炽白。"
 	]
-	quest.3DFC64CF4AB70D66.quest_subtitle: "电的尽头是生产力"
+	quest.3DFC64CF4AB70D66.quest_subtitle: "先热锅，再下料"
 	quest.3DFC64CF4AB70D66.title: "用电设备"
 	quest.3E20E2E7B5C1A827.quest_desc: ["最后，将肮脏矿粉丢进洗矿槽清洗一遍即可获得矿粉。"]
 	quest.3E20E2E7B5C1A827.title: "第二次水洗"
 	quest.3EC674D6F7C27E47.quest_desc: [
-		"不想在头顶架接触网？也可以把带电的铁轨铺在轨道旁当第三轨，让列车通过接触靴取电——地铁就是这么做的。"
-		"两种方案殊途同归，选你喜欢的就行。当然，也可以全都要。"
+		"隧道矮，车顶塞不下受电弓？把第三轨铺在行车轨旁边，给车装上接触靴，从侧面取电。"
+		"{image:kubejs:textures/quests/atlas/ee_third.png width:200 height:113 align:center fit:true}"
+		"铺下一段之前，从车头方向看一眼。接触靴和第三轨得在同一边，两边都装好了却隔着条轨道，那就尴尬了。"
 	]
-	quest.3EC674D6F7C27E47.quest_subtitle: "地铁方案"
+	quest.3EC674D6F7C27E47.quest_subtitle: "隧道里给车顶省点地方"
 	quest.3EC674D6F7C27E47.title: "第三轨供电"
 	quest.3EDEBC9A4690B413.quest_desc: ["集料由沙子、石灰和砂砾制成，这是所有种类混凝土的原材料。"]
 	quest.3EE9FAE53AF76B68.quest_desc: [
@@ -1889,12 +1898,12 @@
 	quest.4073B1CE55962375.title: "桨和羊毛布"
 	quest.408992F05F89C9EC.quest_desc: ["智能流体管道能筛选能通过它的流体，其带有一个过滤槽，可以向其中放入装有流体的桶或过滤器以控制流体的流入。"]
 	quest.4097F05E5EEADD26.quest_desc: [
-		"远景默认开启，距离为 64 区块。任务书第 0 章的望远镜可以单独开关 Voxy。"
-		"想看更远？在视频设置里打开 Voxy → Rendering，把 Render Distance 从 64 调到 96。沿原路往返，转动视角。平稳再试 128。卡顿就退一档。"
+		"装好包，远景默认是关的。想试试 Voxy，点第 0 章的望远镜。"
+		"开了 Voxy 还想看远些？进视频设置，找到 Voxy → Rendering → Render Distance。先从 64 调到 96，走一圈再决定要不要调到 128。"
 		"{image:kubejs:textures/quest/voxypic.png width:199 height:105 align:center fit:true}"
 	]
 	quest.4097F05E5EEADD26.quest_subtitle: "VOXY 远景渲染"
-	quest.4097F05E5EEADD26.title: "重要信息！"
+	quest.4097F05E5EEADD26.title: "想看更远？"
 	quest.40DF0E9B77C38D92.quest_desc: [
 		"群峦传说内置了一套机械动力系统，这套系统和机械动力的并不兼容，且只能用来驱动群峦传说的一些方块。在本整合包中，你将使用它来辅助进行前期的矿物处理工序。"
 		""
@@ -2019,10 +2028,11 @@
 	quest.4569D647280858BE.quest_desc: ["群峦传说是一个跑图需求很高的模组，很多资源必须要跑图才能获得，比如矿物、作物，还有高岭土。但是动辄成百上千格的跑图会耗费大量的时间，因此你需要学会如何更加快速、方便地跑图。"]
 	quest.4569D647280858BE.title: "探险指南"
 	quest.457F36F33E087936.quest_desc: [
-		"稳压器可以动态调节输出电压：电源接顶部输入端子，负极接底部接地端子，负载接输出端子，它会尽力把输出稳定在设定电压（最高300V）。"
-		"发电机的转速会波动，电压也跟着波动。对电压敏感的设备前面，值得放一台稳压器。"
+		"看好稳压器上的三个接线头。上面接电源，底部的接地端子接负极。再从输出端接到用电器，别忘了把回路接完。"
+		"{image:kubejs:textures/quests/atlas/ee_regulator.png width:200 height:113 align:center fit:true}"
+		"图里这台会尽量把输出维持在 300 V 左右。接上用电器再量一次，尤其是发电机转速不稳的时候。"
 	]
-	quest.457F36F33E087936.quest_subtitle: "输出稳如老狗"
+	quest.457F36F33E087936.quest_subtitle: "先分清三个端子"
 	quest.457F36F33E087936.title: "稳压器"
 	quest.45A01E8B81172528.quest_desc: [
 		"动力钻头不执行配方，它接入动力后会挖掘它正面所对的任何方块，除非其无法破坏。"
@@ -2359,10 +2369,11 @@
 	quest.4E73C5BC16FA0E74.quest_subtitle: "高海拔，y=80以上，侵入岩"
 	quest.4E73C5BC16FA0E74.title: "锡石"
 	quest.4EC0DE11FE000001.quest_desc: [
-		"本章的电力单位是瓦特（W），而沉浸工程用的是FE。电力转换器在两种电网之间双向换电：大约24W折合1FE/t，单台转换功率上限100kW。"
-		"想把本章充沛的发电量喂给沉浸工程的电弧炉？或者反过来用柴油发电机给电网救急？放下一台转换器，两边各自接线即可。"
+		"想用水车带沉浸工程的机器？水车先带发电机，发电机接转换器，再从转换器的 FE 端给机器送电。反过来，家里有富余的 FE 也能换回这边的电。"
+		"{image:kubejs:textures/quests/atlas/ee_converter.png width:200 height:113 align:center fit:true}"
+		"换算时，24 W 约合 1 FE/t。单台转换器上限 100 kW。大机器带不动，看看发电量，再看有没有卡在转换器这儿。"
 	]
-	quest.4EC0DE11FE000001.quest_subtitle: "两套电网的桥梁"
+	quest.4EC0DE11FE000001.quest_subtitle: "两头各用各的线"
 	quest.4EC0DE11FE000001.title: "电力转换器"
 	quest.4EF8B05F318CA79E.quest_desc: [
 		"找褐煤要从附近的地面往下估约 8～20 格（相对 Y=-20～-8），不是挖到负坐标。它在页岩、黏土岩、石灰岩、砾岩、白云岩、硅质岩、白垩岩、凝灰岩中形成横向规模 40 的薄煤层。"
@@ -2515,11 +2526,11 @@
 	]
 	quest.5497D68A7D7C8F81.title: "烧制铸模"
 	quest.549EF07E17716D0C.quest_desc: [
-		"电路总会出意外：短路、过载、手滑接错线。保险丝会在电流超过设定值时熔断，牺牲自己保住整网设备。"
-		"手持保险丝按住Ctrl滚动滚轮可以设定熔断电流，装进保险丝座串入电路即生效。"
-		"养成习惯：每条支路都装一个合适规格的保险丝。烧保险丝，总比烧发电机便宜。"
+		"把保险丝拿在主手，按住 &eAlt&r 滚动滚轮来调电流。数值跳得太快，就再按住 &eCtrl&r，一次调 1 A。"
+		"{image:kubejs:textures/quests/atlas/ee_fuse.png width:200 height:113 align:center fit:true}"
+		"把保险丝座串在你想保护的那条线上，再装保险丝。刚合闸就烧了，先断电找短路。别急着把额定电流一路拧到顶。"
 	]
-	quest.549EF07E17716D0C.quest_subtitle: "电路的安全带"
+	quest.549EF07E17716D0C.quest_subtitle: "先按 Alt"
 	quest.549EF07E17716D0C.title: "保险丝"
 	quest.54A3AD0FC2415D1E.quest_desc: [
 		"&6备肉&r　先试新鲜生牛肉或生鲑鱼。每份加 125 mB 卤水，放进大桶密封，完成后找「卤水卤制」。只有「抹盐」仍然挂不上。"
@@ -3057,10 +3068,11 @@
 		"注意：机器无法处理带温度的金属，热金属请先冷却后再送上产线。"
 	]
 	quest.632844FAC1275EE7.quest_desc: [
-		"混凝土电线杆顶部和底部有互相联通的接线端子，配合杆上支架，可以把导线架上高空，跨越山川与建筑。"
-		"长距离输电请记住三板斧：升压、架杆、沿线接地。电压越高，同样功率下电流越小，线路损耗越低。"
+		"先立两根杆子，装好支架，只试拉这一跨。站到路上往回看，留给车和人的高度够不够？"
+		"{image:kubejs:textures/quests/atlas/ee_poles.png width:200 height:113 align:center fit:true}"
+		"线太低就趁现在往上挪。整条路都架完了再改，你还得带着空线轴跑个来回。"
 	]
-	quest.632844FAC1275EE7.quest_subtitle: "电网翻山越岭"
+	quest.632844FAC1275EE7.quest_subtitle: "先试一跨"
 	quest.632844FAC1275EE7.title: "电线杆"
 	quest.633574148FBB5CBF.quest_desc: [
 		"沉浸工程的发酵机接电后，喂一根群峦甘蔗可得 200 mB 乙醇。一个红苹果或马铃薯能出 80 mB。收集满一小罐再开炼油厂。"
@@ -3073,11 +3085,11 @@
 	]
 	quest.63743588B8A5D119.title: "烤架"
 	quest.63B0A375259D2711.quest_desc: [
-		"导线不能直接插在机器上，两端要靠连接器当接线端子。普通连接器接一根导线，双连接器可以接入多根，是布线的枢纽。"
-		"电路必须形成回路：电流从正极出发，经过用电器，再回到负极。只接一根线是不会有电的。"
-		"用命名牌给连接器命名后，准星指向它就能显示名字，日后排查大电网故障时你会感谢自己的。"
+		"准星瞄着小小的接线头。碰到双连接器，先看清你点的是哪一头，挪一下鼠标就可能点到隔壁。"
+		"{image:kubejs:textures/quests/atlas/ee_terminals.png width:200 height:113 align:center fit:true}"
+		"长线两头都可以用命名牌做记号。写上「磨坊」再接出去，以后仰头一看就知道拔哪根了。"
 	]
-	quest.63B0A375259D2711.quest_subtitle: "接线端子"
+	quest.63B0A375259D2711.quest_subtitle: "认准接线头"
 	quest.63B0A375259D2711.title: "连接器"
 	quest.63D803AB50F9247D.quest_desc: [
 		"找银不必一开始就往深处挖。山地 Y=90～280 的花岗岩、闪长岩里有小矿簇（规模 10）；深层 Y=-80～20 的花岗岩、闪长岩、片麻岩、片岩里还有更大、更富的矿簇（规模 25）。"
@@ -3260,10 +3272,12 @@
 	quest.6A199E4C85A3D13F.quest_subtitle: "用高度设定红石信号"
 	quest.6A199E4C85A3D13F.title: "飞行传感器"
 	quest.6A4F03F6CAE9D73E.quest_desc: [
-		"高压线路不能直接上手拔线。高压开关用于正常通断：把一个连接器对着开关方向隔一格放置即可工作，支持手动和红石控制。"
-		"六氟化硫断路器负责在故障时安全切断大电流：输入接顶端，输出接底端，默认接通，通入红石信号即断开。"
+		"放好高压开关，看清闸刀倒向哪边。朝那头空一格，再放连接器。合闸时正好搭上。手动和红石都能控制。"
+		"{image:kubejs:textures/quests/atlas/ee_hv.png width:200 height:113 align:center fit:true}"
+		"下面这台是六氟化硫断路器。上面接进线，下面接出线。它平时通电，收到红石信号才断开。"
+		"{image:kubejs:textures/quests/atlas/ee_breaker.png width:200 height:113 align:center fit:true}"
 	]
-	quest.6A4F03F6CAE9D73E.quest_subtitle: "拉闸限电"
+	quest.6A4F03F6CAE9D73E.quest_subtitle: "开关前面空一格"
 	quest.6A4F03F6CAE9D73E.title: "高压开关与断路器"
 	quest.6A64F6EBAE7BFD8B.quest_desc: ["使用流体泵长距离运输流体需要流体管道的协助，该管道没有运输距离的限制。"]
 	quest.6A6AEEC2EE72BF27.quest_desc: [
@@ -3715,11 +3729,13 @@
 	quest.791B4E8780BEA31C.quest_subtitle: "三种燃料任选一种，模块化发动机另接清水"
 	quest.791B4E8780BEA31C.title: "燃料与氧化剂"
 	quest.7932CF2B21C63A6A.quest_desc: [
-		"发电机把机械动力的旋转力转化为电能，结构很简单：一根转子，周围摆上定子磁铁，再装上电刷引出电流。通入旋转，它就开始发电。"
-		"发电电压随转速升高，裸机输出动辄一百多伏，直接接灯泡会瞬间烧掉。下一步我们先用最简单的负载试试水，变压器稍后就来。"
-		"按住W查看思索教程，里面有完整的搭建演示。"
+		"沿着传动轴放转子，定子围着转子装。别把正面也糊住了，电刷还得装在轴端。"
+		"{image:kubejs:textures/quests/atlas/ee_rotor.png width:200 height:113 align:center fit:true}"
+		"从电刷把线引出来，留个位置接电压表。先慢慢转，看看表针往哪儿走，再决定要不要升速。"
+		"{image:kubejs:textures/quests/atlas/ee_alternator.png width:200 height:113 align:center fit:true}"
+		"发电机转得越快，电压就越高。先量再接灯，省得刚做好的灯泡只亮一回。"
 	]
-	quest.7932CF2B21C63A6A.quest_subtitle: "转子在定子里转"
+	quest.7932CF2B21C63A6A.quest_subtitle: "给电刷留个位置"
 	quest.7932CF2B21C63A6A.title: "交流发电机"
 	quest.79336C37B1AB604C.quest_desc: [
 		"在本整合包中，不同的时间环境造就了不同的气温。玩家对气温具有一定的耐受区间，超过这个区间就会开始积攒炎热值或寒冷值，积累到一定量之后会导致异常状态以及扣血。"
@@ -4067,10 +4083,13 @@
 	quest.7B2E000000000051.quest_subtitle: "先读状态，再给指令"
 	quest.7B2E000000000051.title: "飞控计算机"
 	quest.7B2F1F1B385A6B97.quest_desc: [
-		"排查电路靠测量：电流表串联进电路测电流，电压表并联在两点之间测电压。接错了不仅读数不对，还可能烧表。"
-		"下不了手拆线的话，也可以做一把钳形表，夹住导线就能读出电流大小和方向。"
+		"想看有多大电流通过灯泡，先断电，把一根线拆开，电流表串进缺口。黄点必须穿过表才能往下走。"
+		"{image:kubejs:textures/quests/atlas/ee_amp.png width:200 height:113 align:center fit:true}"
+		"想测哪两点之间的电压，就从那两处各引一根线到电压表。看图里横着接的那条支路，原来一圈线都还在。"
+		"{image:kubejs:textures/quests/atlas/ee_volt.png width:200 height:113 align:center fit:true}"
+		"手里有钳形表的话，夹住一根线就能看电流大小和方向，省得拆线。"
 	]
-	quest.7B2F1F1B385A6B97.quest_subtitle: "电工的基本功"
+	quest.7B2F1F1B385A6B97.quest_subtitle: "一块串着接，一块并着接"
 	quest.7B2F1F1B385A6B97.title: "电流表与电压表"
 	quest.7B339888D26E793E.quest_desc: [
 		"使用锻铁即可锻造，工程师锤和工程师剪线钳，它们是沉浸工程的基本工具。"
@@ -4091,10 +4110,11 @@
 	quest.7B91F6170388E9D8.title: "铝土矿"
 	quest.7BC7AB9444785C70.quest_desc: ["镰刀造成斩击伤害，最重要的功能是替代刀在破坏植物上的功能。它可以一次性破坏3x3x3范围的植物，也会按照同样的效率损失耐久。"]
 	quest.7BE07429076DD5A5.quest_desc: [
-		"重头戏来了。接触网支架会自动附着在旁边的电线杆上，把接触网架到铁轨上方；给接触网通上电（正极接接触网，负极接接地棒，大约2500V），再给列车装上受电弓和电动马达——"
-		"呜——电气化列车，出发！受电弓可以染色，列车通电后音效也会变化，在旁边放特定的方块还能切换音效风格。"
+		"从直轨开始。把接触网支架放在柱子旁，让横臂伸到轨道上方。沿着轨道看过去，接触线要对着车顶的受电弓。"
+		"{image:kubejs:textures/quests/atlas/ee_overhead.png width:200 height:113 align:center fit:true}"
+		"电源正极接网，负极接地棒。思索里的示范用的是 2,500 V。车上还得有电动马达，光装个弓可跑不起来。"
 	]
-	quest.7BE07429076DD5A5.quest_subtitle: "铁路电气化"
+	quest.7BE07429076DD5A5.quest_subtitle: "从轨道这一头看过去"
 	quest.7BE07429076DD5A5.title: "接触网与受电弓"
 	quest.7BE7CAB908F1EB40.quest_desc: [
 		"看图从左到右。搅拌器配工作盆，冲压机配工作盆，注液器配置物台。三组上下都隔一格空气。示例省略了传动和管道。"
@@ -4225,9 +4245,10 @@
 	quest.7F5295A9A2EBF122.quest_subtitle: "来学习冶炼合金吧"
 	quest.7F5295A9A2EBF122.title: "第三章-章节目标"
 	quest.7F53EF08F17732CE.quest_desc: [
-		"远距离输电时，在发电端升压，到了用电端再降压。同样的功率下，电流小了，导线发热就少。"
+		"远处的机器一开，这头的线就发烫？在发电机这边升压，到了机器旁再降回来。送同样的功率，线上通过的电流就小了。"
+		"{image:kubejs:textures/quests/atlas/ee_turns.png width:200 height:113 align:center fit:true}"
+		"看铁芯两侧的线圈。输出侧的匝数是输入侧的一半，电压也就跟着减半。两边各接各的回路。"
 		"{image:kubejs:textures/quests/workshop/windings.png width:200 height:113 align:center fit:true}"
-		"分别准备一个变压器铁芯和一台变压器。铁芯两侧的线圈匝数比决定电压比。装配前可以对着物品按住思索键看接法。"
 		"&6先制油&r　在加热的工作盆里搅拌 250 mB 植物油和 250 mB 水，得到 125 mB 变压器油。做 8 次，每种液体共用 2,000 mB。"
 		"&6再装桶&r　用空木桶盛满 1,000 mB 变压器油，放在合成格正中。半桶不够，水也不行。取出变压器，记得拿回空木桶。"
 	]
@@ -4691,15 +4712,15 @@
 		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
 	]
 	task.6A11B11000000051.title: "已试投放并检查姿态"
-	quest.6A11B10000000C01.title: "Voxy 性能与远景 · 一键开关"
+	quest.6A11B10000000C01.title: "远景开关"
 	task.6A11B11000000C01.title: "我已阅读（勾选不切换 Voxy）"
 	quest.6A11B10000000C01.quest_desc: [
-		"远景默认开启，距离为 64 区块。任务书第 0 章的望远镜可以单独开关 Voxy。"
-		"整机只有 8 GB 内存？先关光影和 Voxy。把 Java 堆上限设为 4 GB，给系统和显卡留空间。稳定后一次只恢复一项。"
+		"远景默认关闭。点下面的绿字就能开，点红字关掉。只影响你自己的画面，联机也不用找服主要权限。"
+		"只给游戏分了 5 GB 内存？先别开。出门探路时，脚底下的区块得先跟得上你。"
 		"{\"text\":\"[点击开启 Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 		"{\"text\":\"[点击关闭 Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
-		"想看更远？在视频设置里打开 Voxy → Rendering，把 Render Distance 从 64 调到 96。沿原路往返，转动视角。平稳再试 128。卡顿就退一档。"
-		"按钮没有回应时，打开视频设置 → Voxy → General，切换 Enable Voxy 并应用。新走过的区域要等一会儿才会出现在远景里。"
+		"开了 Voxy 还想看远些？进视频设置，找到 Voxy → Rendering → Render Distance。先从 64 调到 96，走一圈再决定要不要调到 128。"
+		"看不见远景时，去视频设置里检查 Voxy 的总开关和渲染开关。第一次来这里？四处走走，远景得先记住你去过的地方。"
 	]
 	quest.5F3C3C090807C218.title: "皮艇的防水层"
 	quest.5F3C3C090807C218.quest_subtitle: "把大张预制皮革浸油"
@@ -5215,47 +5236,6 @@
 	quest.534302DF25F41154.quest_subtitle: "拿一种矿石走完两次水洗"
 	quest.346251D17EE4D23C.quest_subtitle: "4 份净粉，20 mB 金属"
 	quest.55949E9ACBE9E133.quest_subtitle: "4 个矿块，80 mB 金属"
-	chapter.72AAB90000000000.title: "史诗远征 · 雅库茨克"
-	quest.72AAB90000000001.title: "一封北方来信"
-	quest.72AAB90000000001.quest_subtitle: "你愿意替河谷守一夜火吗？"
-	quest.72AAB90000000001.quest_desc: [
-		"河谷的气象站缺了一页冬夜记录。用两张纸、一束黄麻纤维和一块木炭装订远征手记。主世界生存模式下，右键翻阅，潜行使用才会登记。"
-		"{image:kubejs:textures/quests/workshop/kit.png width:200 height:113 align:center fit:true}"
-		"穿上至少两件皮革、山羊毛或变色龙护甲。带温度计、取火器或打火石，再带四份能充饥的新鲜食物。旅行饭盒放在主物品栏或快捷栏里也算。"
-		"在距雅库茨克至少 2,000 格的地面登记。当地出生的队员先去远方建个补给站。记好起点，你要回来交卷。"
-	]
-	quest.72AAB90000000002.title: "勒拿河畔"
-	quest.72AAB90000000002.quest_subtitle: "沿着手记里的坐标，在河谷找片干地"
-	quest.72AAB90000000002.quest_desc: [
-		"可以驾船、乘车或搭飞艇赶路。手记上的坐标是测站中心，取自本世界地图。这里未必有现成的建筑。"
-		"把手记留在物品栏里，距中心 224 格内下车上岸。选一片能看见天空的地面，附近提前备好柴火和盖屋材料。"
-	]
-	quest.72AAB90000000003.title: "零下十度的墨迹"
-	quest.72AAB90000000003.quest_subtitle: "20 时起，次日 5 时前，露天测温"
-	quest.72AAB90000000003.quest_desc: [
-		"图中是测试世界站点的逐月均温。金线标出 −10 °C。冬季到访更容易遇到合适的夜晚，实际气温以手记为准。"
-		"{image:kubejs:textures/quests/workshop/yakutsk.png width:200 height:113 align:center fit:true}"
-		"把温度计和手记留在随身物品栏。站在站区内露天地面上，气温达到 −10 °C 或更低会自动记下读数。别在屋里等着盖章。"
-	]
-	quest.72AAB90000000004.title: "火种不眠"
-	quest.72AAB90000000004.quest_subtitle: "穿两件保暖衣，在屋里守火 60 秒"
-	quest.72AAB90000000004.quest_desc: [
-		"左图是俯视，右图是剖面。青点是你。在站区搭个有顶的窝棚，屋顶在脚下往上 2 至 5 格，盖住头顶和周围。至少三面有两格高的实墙，每面离你最多 4 格。"
-		"{image:kubejs:textures/quests/workshop/camp.png width:200 height:113 align:center fit:true}"
-		"夜里穿好保暖衣，站在离明火 3 格内、看得见火的地方。点燃群峦火坑，架锅或烤架也行。手记随身带着，坚持 60 秒。"
-		"离开、熄火或天亮只会重计这一段。今晚来不及就再住一晚，测温记录还在。"
-	]
-	quest.72AAB90000000005.title: "雪线上的晨光"
-	quest.72AAB90000000005.quest_subtitle: "等到 6 时，再出门"
-	quest.72AAB90000000005.quest_desc: [
-		"日出后走出棚子，带着手记在站区内露天站定。6 时起至 18 时前都算。临走收好干粮，给下一位旅人留些柴。"
-	]
-	quest.72AAB90000000006.title: "把冬天带回家"
-	quest.72AAB90000000006.quest_subtitle: "在出发点附近交还观测记录"
-	quest.72AAB90000000006.quest_desc: [
-		"回到最初登记位置的 96 格内，双脚落地，潜行使用远征手记。此后随时翻阅末页，回顾这趟路的气温和用时。"
-		"观测记录跟着本世界的你。掉了手记，重新装订一本就能续写。把手记递给朋友，他看见的是自己的路。"
-	]
 	quest.073A1A75F3452258.quest_subtitle: "先配五锭，记住 3∶1∶1"
 	quest.144A45B3C280CA58.quest_subtitle: "交任务要一满木桶卤水"
 	quest.0D2A81C985754D33.quest_subtitle: "交任务要一满木桶醋"

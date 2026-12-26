@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "远景默认开启，距离为 64 区块。任务书第 0 章的望远镜可以单独开关 Voxy。$(br2)畜力车改用 Animal Harness，旧车不自动转换。每环最多 4 头成年牲畜，熟悉度至少 30%，马属先认主。驾驶方法见本条末尾。$(br2)铁、铜、染色把手与改色配方均开放。",
+      "text": "装好包，远景默认是关的。想试试 Voxy，点第 0 章的望远镜。$(br2)畜力车改用 Animal Harness，旧车不自动转换。每环最多 4 头成年牲畜，熟悉度至少 30%，马属先认主。驾驶方法见本条末尾。$(br2)铁、铜、染色把手与改色配方均开放。",
       "title": "1.1.0release"
     },
     {
@@ -98,7 +98,7 @@
       "type": "patchouli:text",
       "anchor": "distance",
       "title": "调高远景",
-      "text": "想看更远？在视频设置里打开 Voxy → Rendering，把 Render Distance 从 64 调到 96。沿原路往返，转动视角。平稳再试 128。卡顿就退一档。$(br2)在新地形连续掉帧？回到 64，或先关光影再比较同一段路。"
+      "text": "开了 Voxy 还想看远些？进视频设置，找到 Voxy → Rendering → Render Distance。先从 64 调到 96，走一圈再决定要不要调到 128。$(br2)在新地形连续掉帧？回到 64，或先关光影再比较同一段路。"
     },
     {
       "type": "patchouli:text",

@@ -173,10 +173,11 @@
 	]
 	quest.0319BFEDA67C819B.title: "Stone Javelin"
 	quest.03376277C54B5225.quest_desc: [
-		"The electric motor turns electricity back into rotational stress. Generator to wire to motor may sound like a pointless loop, but it matters enormously: rotation can now cross mountains through a wire, with no floors full of shafts and gears."
-		"Power from a single water wheel can drive a machine hundreds of blocks away — that is the value of a grid."
+		"Water wheel down by the river, mill up on the hill? Before you count out another stack of shafts, put the motor in the mill."
+		"{image:kubejs:textures/quests/atlas/ee_motor.png width:200 height:113 align:center fit:true}"
+		"Line up its shaft with the machine. Leave the wheel and alternator by the river, check the voltage the motor needs and run wires up the slope."
 	]
-	quest.03376277C54B5225.quest_subtitle: "The road back for electricity"
+	quest.03376277C54B5225.quest_subtitle: "Save a hillside of shafts"
 	quest.03376277C54B5225.title: "Electric Motor"
 	quest.03436E35E643FAC3.quest_desc: [
 		"The windmill bearing automatically assembles the sail structure in front of it. Every 8 sail blocks give 1 RPM, capping at 128 sails (16 RPM). Wool, sails and sail frames all count."
@@ -277,12 +278,13 @@
 		"Check the black bronze label and the resulting alloy in the crucible before pouring. Carry a weak steel ingot for this task."
 	]
 	quest.075AE6BBAE11F698.quest_desc: [
-		"First, run one load reliably. Bring rotation to a generator, stop it to wire the circuit, check voltage and load, then start slowly."
-		"Never touch live connectors. If overloaded, stop the drive and check each cable and device. This wiring is not interchangeable with Immersive Engineering FE cables."
-		"Hold W for Ponder. Video: TrueAnnYpsT (Chinese)"
+		"Start with one lamp. Trace the yellow dots from the source, through the lamp and all the way back."
+		"{image:kubejs:textures/quests/atlas/ee_loop.png width:200 height:113 align:center fit:true}"
+		"Stop the alternator and disconnect any batteries before you move a wire. For an Immersive Engineering machine that takes FE, see the converter quest in this chapter."
+		"Hover over a part and hold the Ponder key to see it in action. The video below is by TrueAnnYpsT, in Chinese."
 		"{\"text\":\"Tutorial video (Bilibili)\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1ck3p6AEDY/\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.075AE6BBAE11F698.quest_subtitle: "From spark to grid"
+	quest.075AE6BBAE11F698.quest_subtitle: "One lamp will do"
 	quest.075AE6BBAE11F698.title: "Electrical Engineering"
 	quest.075F00263E56C723.quest_desc: [
 		"Pick up all nine raw gems before processing them. Look for amethyst, diamond, emerald, lapis lazuli, opal, pyrite, ruby, sapphire and topaz. Pyrite is easy to overlook."
@@ -725,9 +727,11 @@
 	]
 	quest.15D5737B671A7F2A.title: "Minecarts"
 	quest.15E83F8A71435163.quest_desc: [
-		"Your first appliance starts with a lamp. Wire a bulb into the generator's circuit, add a breaker switch — snap, the electrical age arrives at your base."
-		"Even unlit, bulbs stop monsters from spawning nearby — great for spawn-proofing."
-		"If a bulb burns out the instant it lights, the voltage is too high: build a transformer to step it down first, and a fuse can save you too."
+		"With the power off, wire one terminal of the source to the switch, the switch to the bulb, and the other side of the bulb back to the source."
+		"{image:kubejs:textures/quests/atlas/ee_switch_off.png width:200 height:113 align:center fit:true}"
+		"Close the switch. The yellow dots now go all the way round and the bulb lights up. Still dark? Follow the loop and check that last return wire."
+		"{image:kubejs:textures/quests/atlas/ee_switch_on.png width:200 height:113 align:center fit:true}"
+		"This bulb keeps mobs from spawning nearby even when it’s off."
 	]
 	quest.15E83F8A71435163.quest_subtitle: "The Edison moment"
 	quest.15E83F8A71435163.title: "Lighting the Bulb"
@@ -792,11 +796,13 @@
 	quest.17DCD1E10495ABA7.quest_subtitle: "Why isn't your iron ripe?"
 	quest.17DCD1E10495ABA7.title: "Cast Iron"
 	quest.181DCB33CD39146A.quest_desc: [
-		"Batteries charge at 24V — positive to positive, negative to negative — storing power to discharge when generation falls short."
-		"Wire batteries in series and voltages add: ten 24V batteries make a 240V bank, and the charging voltage must rise accordingly."
-		"Water wheels have dry seasons, windmills have calm days — battery banks are the key to a stable grid."
+		"Charge one battery at 24 V, positive to positive and negative to negative. Disconnect the charger and try running a lamp from the battery alone."
+		"{image:kubejs:textures/quests/atlas/ee_battery.png width:200 height:113 align:center fit:true}"
+		"To add up the voltages, connect the positive of each battery to the negative of the next. Leave one terminal free at either end."
+		"{image:kubejs:textures/quests/atlas/ee_series.png width:200 height:113 align:center fit:true}"
+		"The ten batteries here need 240 V to charge as a string. Keep that setting well away from a single battery."
 	]
-	quest.181DCB33CD39146A.quest_subtitle: "Store power against outages"
+	quest.181DCB33CD39146A.quest_subtitle: "24 V each. And ten in a row?"
 	quest.181DCB33CD39146A.title: "Accumulators"
 	quest.182E9BA1C950EDD7.quest_desc: [
 		"As said before — it grinds items."
@@ -1096,9 +1102,9 @@
 	quest.2199434138EE8F2D.quest_subtitle: "Lava for the jetpack, fuel for the rocket"
 	quest.2199434138EE8F2D.title: "Space suit"
 	quest.1DFA57F00DCEED01.quest_desc: [
-		"Start without shaders or Voxy. Try render distance 6, simulation distance 5 and a 60 FPS cap. Set dynamic lights to Fastest or Off."
-		"With 8 GB of system RAM start with 4 GB for Java. If the game keeps pausing and the system has room, try 5 GB. Change the heap in the launcher and restart."
-		"Walk out and back. If the return is smooth, enable Voxy at 64 chunks. Try shaders last. Note each old setting."
+		"Stuttering every few steps? Turn shaders off and leave Voxy off. Try a render distance of 6, simulation distance of 5 and a 60 FPS cap."
+		"Walk out and back the same way. Hitches only on the way out often mean new terrain is loading. If the return trip stutters too, stand still, turn around and compare with dynamic lights off."
+		"Try allocating 5 GB in the launcher. If the whole computer has 8 GB, start with 4 GB so the system has some room."
 	]
 	quest.1DFA57F00DCEED01.quest_subtitle: "Try a familiar path"
 	quest.1DFA57F00DCEED01.title: "Low memory and integrated graphics"
@@ -1330,8 +1336,9 @@
 	quest.29A4B21CB648052D.quest_subtitle: "Give each booster a clean break"
 	quest.29A4B21CB648052D.title: "Rocket staging"
 	quest.29B14AB2FFDAE7FC.quest_desc: [
-		"Once the catenary (or third rail) is powered and the train is fitted with a pantograph (or contact shoe) and electric motors, your steam locomotive officially retires."
-		"Lay a stretch of electrified railway and let the train run — this is the graduation ceremony of the Electrical Engineering chapter."
+		"Before rewiring the whole route, power a short section outside the station. Run a single car out and back."
+		"{image:kubejs:textures/quests/atlas/ee_train.png width:200 height:113 align:center fit:true}"
+		"Check the pantograph for an overhead line or the contact shoe for a third rail. If the car always stops in the same spot, look right there. Is the pickup still touching the wire or rail?"
 	]
 	quest.29B14AB2FFDAE7FC.quest_subtitle: "Woo— clackety-clack"
 	quest.29B14AB2FFDAE7FC.title: "Electric Trains"
@@ -1526,11 +1533,13 @@
 	]
 	quest.3008DEA61A7B9C65.title: "Programmed Transmission"
 	quest.3010455F84F0E7AA.quest_desc: [
-		"The energy meter counts total power flowing through: positive to the input terminal, load terminal to the appliance, return to the neutral terminal — don't mix up the three."
-		"The frequency meter watches grid frequency stability. When generator speed wobbles, it's the first to tell you."
+		"How much energy does your mill use in a day? Fit the energy meter on the branch that powers just the mill."
+		"{image:kubejs:textures/quests/atlas/ee_meter.png width:200 height:113 align:center fit:true}"
+		"Take positive to the line terminal, run a wire from the load terminal to the mill and connect the return to neutral. Subtract the morning reading from the evening one."
+		"For changes in the alternator’s speed, watch the frequency meter instead."
 	]
-	quest.3010455F84F0E7AA.quest_subtitle: "The grid's dashboard"
-	quest.3010455F84F0E7AA.title: "Energy and Frequency Meters"
+	quest.3010455F84F0E7AA.quest_subtitle: "Read the meter twice"
+	quest.3010455F84F0E7AA.title: "Energy and frequency meters"
 	quest.308C74C2017D7D52.quest_desc: [
 		"The Overworld wraps east to west, stops at the poles and narrows at high latitudes. After crossing the east or west seam, keep your heading. If warned that you are outside the map, move towards the central meridian."
 		"Nether coordinates scale back to the Overworld. If a return portal points off the map, move inland and find safe ground for a new one. Check your footing and take fire protection."
@@ -1590,13 +1599,12 @@
 	]
 	quest.322DA724CB100A09.title: "By Land"
 	quest.3234CA6489B308BF.quest_desc: [
-		"It all starts with wire. Copper wire is the grid's blood vessel and must be laid with a spool: hold the spool, right-click one connector, then another — a wire is strung. To remove it, right-click with an empty spool."
-		""
-		"Insulated wire is safer and can be dyed to mark circuits; bare wire is cheaper, but touch it and you'll learn what 'tingly' means."
-		""
-		"Every wire has a max current — overload it and it burns out. For high-power grids, use thicker wire, or do as in real life: raise the voltage, lower the current."
+		"With a spool of copper wire, right-click one terminal and then the other. Misclicked? Use an empty spool on the wire to reel it back in."
+		"{image:kubejs:textures/quests/atlas/ee_wire.png width:200 height:113 align:center fit:true}"
+		"I dye the two insulated leads different colours. It pays off the first time you have to trace a wire across a crowded ceiling."
+		"If a wire keeps burning out, check for a short. Then compare the load on that branch with the wire’s current rating."
 	]
-	quest.3234CA6489B308BF.quest_subtitle: "Highways for electricity"
+	quest.3234CA6489B308BF.quest_subtitle: "Reel it back in"
 	quest.3234CA6489B308BF.title: "Wires and Spools"
 	quest.3270EADED45FCD0F.quest_desc: [
 		"Step three: put ore chunks into the quern and grind them into dirty dust. The quern takes input from its sides and outputs below. Try wooden funnels for automation."
@@ -1969,12 +1977,11 @@
 	]
 	quest.3BE6B2F8C725A33B.quest_subtitle: "A storm of sap and sawdust"
 	quest.3BE8BA6DBF8C0672.quest_desc: [
-		"The default is TFCR-BSL v10.1.3. Check the reeds from shore. Wade in and look up through the surface. Brightness changes under water."
-		"For gaps or misplaced textures, switch shaders off and compare from the same spot. Test Voxy separately. Include both views, the shader name and GPU in your report."
-		"For more frames, turn shaders off or lower shadow quality."
+		"You start with the lightweight MakeUp shader from Wildfire. Can you see the stones on the riverbed? Step into the water and look up at the surface."
+		"Missing water or flickering when you turn? Stay put and take a screenshot with shaders on and another with them off. Include your shader name, graphics card and whether Voxy was on."
 	]
-	quest.3BE8BA6DBF8C0672.quest_subtitle: "Compare the same stretch of water"
-	quest.3BE8BA6DBF8C0672.title: "Read the river"
+	quest.3BE8BA6DBF8C0672.quest_subtitle: "Look from both sides of the surface"
+	quest.3BE8BA6DBF8C0672.title: "Trouble with water?"
 	quest.3C11714A5B52041C.quest_desc: [
 		"Once livestock familiarity reaches 30%, feeding two animals of different sexes makes the female pregnant — or makes egg-layers' eggs fertilized."
 		""
@@ -2004,10 +2011,11 @@
 		"Three wines are possible depending on ingredients: pure grape = red or white; red-white mix = rosé; white plus sweetener = dessert wine. In any case, one batch of wine consumes four servings of crushed grapes as the base."
 	]
 	quest.3C820C87C5A199E7.quest_desc: [
-		"The grounding rod makes the earth itself part of the circuit. In electrified railways and similar setups, the ground can serve as the return path: negative terminal to the rod, current comes home through the earth — saving half your wire."
-		"Remember what it looks like; you'll need it again at the railway electrification step."
+		"See the gap in the wiring on the right? The lamp still lights. Follow the yellow dots between the two ground rods and you’ll see where the current goes."
+		"{image:kubejs:textures/quests/atlas/ee_ground.png width:200 height:113 align:center fit:true}"
+		"Remember the rod back at the source. You’ll use the same connection on the negative side of an overhead railway supply."
 	]
-	quest.3C820C87C5A199E7.quest_subtitle: "The earth is the best conductor"
+	quest.3C820C87C5A199E7.quest_subtitle: "Where’s the rest of the wire?"
 	quest.3C820C87C5A199E7.title: "Grounding"
 	quest.3C85EA3C2F146C7D.quest_desc: [
 		"Copper pipes are the medium of fluid transport; open a viewing window with a wrench. Pipes themselves neither store nor move fluid — they need a pump's help."
@@ -2055,22 +2063,23 @@
 	quest.3DD999F93EBE72F0.quest_subtitle: "A bucket for an airfield without oil wells"
 	quest.3DD999F93EBE72F0.title: "High-Cetane Biodiesel"
 	quest.3DFC64CF4AB70D66.quest_desc: [
-		"Electric pumps move water, resistance heaters supply heat — the grid ends at these appliances that do real work."
-		""
-		"Powered, the resistance heater continuously heats Create's basin: about 150V gives normal heating, about 260V burns straight to brilliant white — even superheated recipes like titanium-alloy mixing run on pure electricity. No more hauling fuel."
-		"The classic route still works: a blaze burner fed blaze cakes also reaches brilliant white. Electricity or blaze — your pick."
+		"Use the electric pump to move water. For a hot basin, put the resistive heater underneath and keep the mixer above."
+		"{image:kubejs:textures/quests/atlas/ee_heater.png width:200 height:113 align:center fit:true}"
+		"Give it time to warm up. Measure the voltage across the heater. Try 160 V for heated recipes or 270 V for superheated ones. Check the heat level before pouring in the ingredients."
+		"Still wiring the workshop? A blaze burner fed a blaze cake can also reach superheat."
 	]
-	quest.3DFC64CF4AB70D66.quest_subtitle: "Electricity ends in productivity"
+	quest.3DFC64CF4AB70D66.quest_subtitle: "Let it warm up"
 	quest.3DFC64CF4AB70D66.title: "Electric Appliances"
 	quest.3E20E2E7B5C1A827.quest_desc: [
 		"Finally, toss the dirty dust into the sluice for another wash to get clean ore dust."
 	]
 	quest.3E20E2E7B5C1A827.title: "Second Washing"
 	quest.3EC674D6F7C27E47.quest_desc: [
-		"Don't want catenary overhead? Lay powered rails beside the track as a third rail, and let the train draw power through contact shoes — that's how subways do it."
-		"Both approaches reach the same goal; pick whichever you like. Or both."
+		"No headroom for a pantograph in the tunnel? Lay a third rail alongside the running rails and fit a contact shoe to the train."
+		"{image:kubejs:textures/quests/atlas/ee_third.png width:200 height:113 align:center fit:true}"
+		"Look along the track from the front before you lay the next section. The shoe and the live rail need to be on the same side."
 	]
-	quest.3EC674D6F7C27E47.quest_subtitle: "The subway solution"
+	quest.3EC674D6F7C27E47.quest_subtitle: "Low tunnel clearance"
 	quest.3EC674D6F7C27E47.title: "Third-Rail Power"
 	quest.3EDEBC9A4690B413.quest_desc: [
 		"Aggregate is made from sand, lime and gravel — the raw material of every kind of concrete."
@@ -2114,12 +2123,12 @@
 		"The smart fluid pipe filters what fluid may pass: its filter slot accepts fluid-filled buckets or filters to control intake."
 	]
 	quest.4097F05E5EEADD26.quest_desc: [
-		"Voxy starts at 64 chunks. Use the spyglass in Chapter 0 to switch distant terrain on or off."
-		"For a longer view, go to Video Settings → Voxy → Rendering. Raise Render Distance from 64 to 96. Turn the camera on the way out and back. Try 128 only if it stays smooth."
+		"Voxy starts off. To try distant terrain, click the spyglass in Chapter 0."
+		"Want to see farther? In Video Settings, open Voxy → Rendering → Render Distance. Try 96 chunks instead of 64. Take a walk before trying 128."
 		"{image:kubejs:textures/quest/voxypic.png width:199 height:105 align:center fit:true}"
 	]
 	quest.4097F05E5EEADD26.quest_subtitle: "VOXY Distant Terrain"
-	quest.4097F05E5EEADD26.title: "Important Info!"
+	quest.4097F05E5EEADD26.title: "See farther"
 	quest.40DF0E9B77C38D92.quest_desc: [
 		"TerraFirmaCraft has a built-in rotational power system — incompatible with Create's, and only able to drive certain TFC blocks. In this pack, you'll use it for early-game ore processing."
 		""
@@ -2242,10 +2251,11 @@
 	]
 	quest.4569D647280858BE.title: "Exploration Guide"
 	quest.457F36F33E087936.quest_desc: [
-		"The voltage regulator dynamically adjusts its output: connect the power source to the top input terminal, ground to the bottom terminal, and the load to the output terminal. It does its best to hold the output at the set voltage (up to 300V)."
-		"Generator speed fluctuates, and so does voltage. Anything voltage-sensitive deserves a regulator in front of it."
+		"Find the three terminals. Supply goes to the top, negative to the ground terminal at the bottom. Run the output to the load and finish the return path."
+		"{image:kubejs:textures/quests/atlas/ee_regulator.png width:200 height:113 align:center fit:true}"
+		"The regulator here aims for 300 V. Measure again with the machine running, especially if your alternator keeps changing speed."
 	]
-	quest.457F36F33E087936.quest_subtitle: "Rock-steady output"
+	quest.457F36F33E087936.quest_subtitle: "Three terminals"
 	quest.457F36F33E087936.title: "Voltage Regulator"
 	quest.45A01E8B81172528.quest_desc: [
 		"The mechanical drill runs no recipes — once powered, it mines whatever block is in front of it, unless that block is unbreakable."
@@ -2610,10 +2620,11 @@
 	quest.4E73C5BC16FA0E74.quest_subtitle: "High altitude, above y=80, intrusive rock"
 	quest.4E73C5BC16FA0E74.title: "Cassiterite"
 	quest.4EC0DE11FE000001.quest_desc: [
-		"This chapter measures electricity in watts (W), while Immersive Engineering uses FE. The power converter exchanges between the two grids in both directions: roughly 24W equals 1FE/t, with a per-unit cap of 100kW."
-		"Want to feed this chapter's abundant generation into IE's arc furnace? Or rescue the grid with a diesel generator instead? Place a converter and wire up both sides."
+		"Want to run an Immersive Engineering machine off your water wheel? Drive an alternator, wire it to the converter and take FE from the other side. Spare FE can go the other way, too."
+		"{image:kubejs:textures/quests/atlas/ee_converter.png width:200 height:113 align:center fit:true}"
+		"Allow 24 W per FE/t. One converter handles up to 100 kW. If a big machine stalls, check both the generator output and the converter limit."
 	]
-	quest.4EC0DE11FE000001.quest_subtitle: "The bridge between two grids"
+	quest.4EC0DE11FE000001.quest_subtitle: "Two kinds of cable"
 	quest.4EC0DE11FE000001.title: "Power Converter"
 	quest.4EF8B05F318CA79E.quest_desc: [
 		"Estimate 8–20 blocks below the nearby ground for lignite (Y -20 to -8 relative to the terrain, not world coordinates). It forms broad, thin seams of horizontal size 40 in shale, claystone, limestone, conglomerate, dolomite, chert, chalk, or tuff."
@@ -2793,11 +2804,11 @@
 	]
 	quest.5497D68A7D7C8F81.title: "Fire a mold"
 	quest.549EF07E17716D0C.quest_desc: [
-		"Circuits always have accidents: shorts, overloads, a slip of the wiring. A fuse blows when current exceeds its rating, sacrificing itself to save the whole network."
-		"Hold the fuse and Ctrl-scroll to set its trip current; slot it into a fuse holder in series with the circuit and it's live."
-		"Make it a habit: put a properly rated fuse on every branch. A burnt fuse beats a burnt generator."
+		"Hold the fuse in your main hand and scroll with &eAlt&r held down to set its current rating. For 1 A steps, hold &eCtrl&r as well."
+		"{image:kubejs:textures/quests/atlas/ee_fuse.png width:200 height:113 align:center fit:true}"
+		"Wire the holder in series on the branch you want to protect, then fit the fuse. If it blows as soon as you close the switch, disconnect the power and check for a short before raising the rating."
 	]
-	quest.549EF07E17716D0C.quest_subtitle: "The seatbelt of circuits"
+	quest.549EF07E17716D0C.quest_subtitle: "Hold Alt first"
 	quest.549EF07E17716D0C.title: "Fuse"
 	quest.54A3AD0FC2415D1E.quest_desc: [
 		"&6Prepare&r  Try fresh raw beef or salmon. Seal each portion with 125 mB of brine in a barrel. Look for Brined. Salted alone will not work."
@@ -3392,10 +3403,11 @@
 		"Note: machines cannot process heated metal. Let hot metal cool before sending it down the line."
 	]
 	quest.632844FAC1275EE7.quest_desc: [
-		"Concrete utility poles have linked terminals at top and bottom; with pole-mounted brackets, they carry wires high into the air, across mountains and buildings."
-		"For long-distance transmission remember the three moves: step up the voltage, raise poles, ground along the line. Higher voltage means less current for the same power — and less line loss."
+		"Put up two poles, fit the mounts and string one span. Walk down the road and look back. Will a loaded vehicle fit underneath?"
+		"{image:kubejs:textures/quests/atlas/ee_poles.png width:200 height:113 align:center fit:true}"
+		"If the wire hangs too low, raise it now. It’s a long walk back with an empty spool once you’ve wired the whole road."
 	]
-	quest.632844FAC1275EE7.quest_subtitle: "The grid crosses mountains"
+	quest.632844FAC1275EE7.quest_subtitle: "Try one span first"
 	quest.632844FAC1275EE7.title: "Utility Poles"
 	quest.633574148FBB5CBF.quest_desc: [
 		"Power the IE fermenter. One TFC sugarcane yields 200 mB of ethanol. A red apple or potato yields 80 mB. Fill a small buffer tank before you start refining."
@@ -3408,11 +3420,11 @@
 	]
 	quest.63743588B8A5D119.title: "Grill"
 	quest.63B0A375259D2711.quest_desc: [
-		"Wires can't plug straight into machines — connectors at both ends serve as terminals. A normal connector takes one wire; the double connector takes several and is the hub of wiring."
-		"A circuit must close a loop: current leaves the positive pole, passes through the load, and returns to the negative. A single wire carries no power."
-		"Name a connector with a name tag and its name shows when you point at it — when you're debugging a huge grid someday, you'll thank yourself."
+		"Aim at the tip of the terminal. On a double connector the two contact points sit close enough to click the wrong one."
+		"{image:kubejs:textures/quests/atlas/ee_terminals.png width:200 height:113 align:center fit:true}"
+		"Use a name tag on the connectors at both ends of a long run. Label them “Mill” and you can tell which line to unplug just by looking at the terminal."
 	]
-	quest.63B0A375259D2711.quest_subtitle: "Terminals"
+	quest.63B0A375259D2711.quest_subtitle: "Aim for the terminal"
 	quest.63B0A375259D2711.title: "Connectors"
 	quest.63D803AB50F9247D.quest_desc: [
 		"Try the mountains before digging deep. Small silver clusters (size 10) form in granite or diorite at Y 90–280. Larger, richer clusters (size 25) form in granite, diorite, gneiss, or schist at Y -80 to 20."
@@ -3611,10 +3623,12 @@
 	quest.6A199E4C85A3D13F.quest_subtitle: "Turn height into a redstone signal"
 	quest.6A199E4C85A3D13F.title: "Flight sensors"
 	quest.6A4F03F6CAE9D73E.quest_desc: [
-		"Never yank a high-voltage line barehanded. The HV switch handles normal on/off: place a connector one block away facing the switch and it works, controlled manually or by redstone."
-		"The SF6 circuit breaker safely cuts heavy current during faults: input at the top, output at the bottom, closed by default — apply a redstone signal to trip it open."
+		"Place the high-voltage switch and check which way the blade swings. Leave one empty block in that direction, then place the connector. Try it by hand or with redstone."
+		"{image:kubejs:textures/quests/atlas/ee_hv.png width:200 height:113 align:center fit:true}"
+		"This is the SF₆ breaker. Feed power into the top and take it out at the bottom. It normally conducts. A redstone signal opens it."
+		"{image:kubejs:textures/quests/atlas/ee_breaker.png width:200 height:113 align:center fit:true}"
 	]
-	quest.6A4F03F6CAE9D73E.quest_subtitle: "Pulling the breaker"
+	quest.6A4F03F6CAE9D73E.quest_subtitle: "Leave a one-block gap"
 	quest.6A4F03F6CAE9D73E.title: "HV Switch and Circuit Breaker"
 	quest.6A64F6EBAE7BFD8B.quest_desc: [
 		"Pumping fluids long distance with the fluid pump needs fluid pipes — the pipes themselves have no distance limit."
@@ -4121,11 +4135,13 @@
 	quest.791B4E8780BEA31C.quest_subtitle: "Choose one of three fuels. Add water for a modular engine."
 	quest.791B4E8780BEA31C.title: "Fuel and oxidizer"
 	quest.7932CF2B21C63A6A.quest_desc: [
-		"The alternator turns Create's rotation into electricity. Simple structure: a rotor, stator magnets around it, and brushes to draw out the current. Feed it rotation and it generates."
-		"Voltage rises with speed — a bare unit easily outputs over a hundred volts, which would burn out a light bulb instantly. Next we'll test with the simplest load; transformers come shortly."
-		"Hold W for the Ponder tutorial — a full build demo is inside."
+		"Line the rotor up with the shaft. Fit the stators around it and leave the end of the shaft clear for the brushes."
+		"{image:kubejs:textures/quests/atlas/ee_rotor.png width:200 height:113 align:center fit:true}"
+		"Run the leads from the brushes. Leave room for a voltmeter and turn the shaft slowly while you check the reading."
+		"{image:kubejs:textures/quests/atlas/ee_alternator.png width:200 height:113 align:center fit:true}"
+		"More speed means more voltage. Measure it before you connect a brand new bulb. One flash makes for a very short test."
 	]
-	quest.7932CF2B21C63A6A.quest_subtitle: "A rotor spins inside a stator"
+	quest.7932CF2B21C63A6A.quest_subtitle: "Leave room for the brushes"
 	quest.7932CF2B21C63A6A.title: "Alternator"
 	quest.79336C37B1AB604C.quest_desc: [
 		"In this modpack, different times and environments make different air temperatures. You tolerate a certain range; beyond it, heat or cold builds up, eventually causing status effects and damage."
@@ -4237,10 +4253,13 @@
 	quest.7B0CE0C43D0C5FA7.quest_subtitle: "Essentially an iron farm"
 	quest.7B0CE0C43D0C5FA7.title: "Cobble Generator"
 	quest.7B2F1F1B385A6B97.quest_desc: [
-		"Circuits are diagnosed by measurement: the ammeter goes in series to read current, the voltmeter in parallel across two points to read voltage. Wire them wrong and you'll get bad readings — or a burnt meter."
-		"If you can't bring yourself to cut wires, craft a clamp meter instead: clip it onto a wire to read current size and direction."
+		"To measure current through the bulb, turn off the supply and remove one wire. Put the ammeter in that gap, in series. The yellow dots have to go through the meter."
+		"{image:kubejs:textures/quests/atlas/ee_amp.png width:200 height:113 align:center fit:true}"
+		"To measure voltage between two points, run a lead from each one to the voltmeter. Look at the branch across the middle. The original loop stays intact."
+		"{image:kubejs:textures/quests/atlas/ee_volt.png width:200 height:113 align:center fit:true}"
+		"A clamp meter on a single wire shows current and direction without taking the line apart."
 	]
-	quest.7B2F1F1B385A6B97.quest_subtitle: "An electrician's basic training"
+	quest.7B2F1F1B385A6B97.quest_subtitle: "Series or parallel?"
 	quest.7B2F1F1B385A6B97.title: "Ammeter and Voltmeter"
 	quest.7B339888D26E793E.quest_desc: [
 		"Forge wrought iron into the engineer's hammer and engineer's wire cutters — Immersive Engineering's basic tools."
@@ -4263,10 +4282,11 @@
 		"The scythe deals slashing damage, and above all replaces the knife for breaking plants: it clears a 3x3x3 area of plants in one swing, losing durability at the same rate."
 	]
 	quest.7BE07429076DD5A5.quest_desc: [
-		"Now the main event. Catenary brackets auto-attach to adjacent utility poles, stringing the catenary above the rails. Electrify the catenary (positive to the wire, negative to a ground rod, about 2500V), then fit your train with a pantograph and an electric motor —"
-		"Wooo — the electrified train departs! The pantograph can be dyed, powered trains change their sound, and placing certain blocks nearby switches the sound style."
+		"Start on a straight. Put the catenary holder beside a pole with its arm over the track. Sight down the rails and line up the contact wire with the pantograph on the roof."
+		"{image:kubejs:textures/quests/atlas/ee_overhead.png width:200 height:113 align:center fit:true}"
+		"Wire positive to the overhead line and negative to a ground rod. The Ponder scene uses 2,500 V. You’ll also need an electric motor on the train."
 	]
-	quest.7BE07429076DD5A5.quest_subtitle: "Railway electrification"
+	quest.7BE07429076DD5A5.quest_subtitle: "Sight down the rails"
 	quest.7BE07429076DD5A5.title: "Catenary and Pantograph"
 	quest.7BE7CAB908F1EB40.quest_desc: [
 		"From left to right, the mixer and press each sit over a basin. The spout sits above a depot. All three pairs have a one-block gap. Drives and pipes are omitted here."
@@ -4399,9 +4419,10 @@
 	quest.7F5295A9A2EBF122.quest_subtitle: "Come learn alloy smelting"
 	quest.7F5295A9A2EBF122.title: "Chapter 3 — Chapter Goals"
 	quest.7F53EF08F17732CE.quest_desc: [
-		"Raise the voltage before a long transmission line and lower it at the far end. The same power travels with less current and less heat loss."
+		"Does the line heat up when you start a distant machine? Step up the voltage at the alternator and step it down again at the machine. The same power now travels at a lower current."
+		"{image:kubejs:textures/quests/atlas/ee_turns.png width:200 height:113 align:center fit:true}"
+		"Compare the two coils on the core. Half as many turns on the output side gives you half the voltage. Each side has its own circuit."
 		"{image:kubejs:textures/quests/workshop/windings.png width:200 height:113 align:center fit:true}"
-		"Make both a transformer core and a transformer. The ratio of turns on the two coils determines the voltage ratio. Hold the Ponder key over the item to see how to connect it."
 		"&6Make the oil&r  Mix 250 mB of plant oil with 250 mB of water in a heated basin for 125 mB of transformer oil. Eight batches use 2,000 mB of each input."
 		"&6Fill a bucket&r  Put a wooden bucket containing 1,000 mB of transformer oil in the centre of the crafting grid. A half measure or water will fail. Take the transformer and collect the empty bucket."
 	]
@@ -5140,15 +5161,15 @@
 		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
 	]
 	task.6A11B11000000051.title: "I deployed and checked orientation"
-	quest.6A11B10000000C01.title: "Voxy: performance and distant terrain"
+	quest.6A11B10000000C01.title: "Distant terrain"
 	task.6A11B11000000C01.title: "Read (this box does not toggle Voxy)"
 	quest.6A11B10000000C01.quest_desc: [
-		"Voxy starts at 64 chunks. Use the spyglass in Chapter 0 to switch distant terrain on or off."
-		"Only 8 GB of system RAM? Start with shaders and Voxy off and a 4 GB Java heap. Leave room for the OS and graphics. Restore one feature at a time."
+		"Voxy is off by default. Click the green link to turn it on or the red one to turn it off. Only your view changes. You don’t need operator permissions."
+		"Playing with 5 GB allocated? Leave it off for now. Give the game room to load the ground under your feet."
 		"{\"text\":\"[Enable Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 		"{\"text\":\"[Disable Voxy]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrvoxy off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
-		"For a longer view, go to Video Settings → Voxy → Rendering. Raise Render Distance from 64 to 96. Turn the camera on the way out and back. Try 128 only if it stays smooth."
-		"If the buttons do nothing, open Video Settings → Voxy → General. Toggle Enable Voxy and apply. New terrain takes time to appear in the distance."
+		"Want to see farther? In Video Settings, open Voxy → Rendering → Render Distance. Try 96 chunks instead of 64. Take a walk before trying 128."
+		"No distant terrain yet? Check both the main switch and rendering in the Voxy menu. Walk around a little so it can record the area."
 	]
 	quest.5F3C3C090807C218.title: "Waterproof a kayak hide"
 	quest.5F3C3C090807C218.quest_subtitle: "Soak a large prepared hide"
@@ -5664,47 +5685,6 @@
 	quest.534302DF25F41154.quest_subtitle: "Follow one ore through two washes"
 	quest.346251D17EE4D23C.quest_subtitle: "4 powders hold 20 mB of metal"
 	quest.55949E9ACBE9E133.quest_subtitle: "4 pellets hold 80 mB of metal"
-	chapter.72AAB90000000000.title: "Epic journey · Yakutsk"
-	quest.72AAB90000000001.title: "A letter from the north"
-	quest.72AAB90000000001.quest_subtitle: "Will you keep a fire in the valley tonight?"
-	quest.72AAB90000000001.quest_desc: [
-		"One page is missing from the station ledger. Bind two sheets of paper, one jute fibre and a lump of charcoal into an expedition log. Use it to read. Sneak and use it to sign up in Overworld survival."
-		"{image:kubejs:textures/quests/workshop/kit.png width:200 height:113 align:center fit:true}"
-		"Wear at least two pieces of leather, goat fur or chameleon armour. Pack a thermometer, a firestarter or striker and four fresh, filling portions. A lunchbox in your hotbar or main inventory counts."
-		"Set out on foot at least 2,000 blocks from Yakutsk. Born there? Establish a supply post farther out. Remember where you signed up. Your report must come back here."
-	]
-	quest.72AAB90000000002.title: "On the Lena"
-	quest.72AAB90000000002.quest_subtitle: "Find dry ground near the marker"
-	quest.72AAB90000000002.quest_desc: [
-		"Sail, drive or fly. Your log gets its coordinates from this world's map. The marker is the centre of a survey area. You may have to build the first shelter there."
-		"Keep the log in your inventory. Dismount and stand on dry ground within 224 blocks of the marker. Find a patch of open sky and gather firewood and building supplies nearby."
-	]
-	quest.72AAB90000000003.title: "Ink below zero"
-	quest.72AAB90000000003.quest_subtitle: "Take a reading outside from 20:00 until 05:00"
-	quest.72AAB90000000003.quest_desc: [
-		"These are monthly means at a test site. The gold line marks −10 °C. Winter gives you the best odds. Your log shows the actual outdoor temperature."
-		"{image:kubejs:textures/quests/workshop/yakutsk.png width:200 height:113 align:center fit:true}"
-		"Keep the log and thermometer in your inventory. Stand on dry ground under open sky in the survey area. The reading is recorded automatically at −10 °C or below."
-	]
-	quest.72AAB90000000004.title: "Embers till dawn"
-	quest.72AAB90000000004.quest_subtitle: "Wear two warm pieces and tend the fire for 60 seconds"
-	quest.72AAB90000000004.quest_desc: [
-		"Plan on the left, section on the right. You are the teal dot. In the survey area put a roof 2–5 blocks above your feet over you and your neighbours. Build solid walls two blocks high on at least three sides, each within four blocks."
-		"{image:kubejs:textures/quests/workshop/camp.png width:200 height:113 align:center fit:true}"
-		"At night stay within three blocks of a visible, lit TFC firepit. A pot or grill on it works too. Wear two warm pieces and carry the log for 60 uninterrupted seconds."
-		"Leaving, losing the fire or running out of night resets only this watch. You can take the next one without repeating the reading."
-	]
-	quest.72AAB90000000005.title: "First light"
-	quest.72AAB90000000005.quest_subtitle: "Step outside after 06:00"
-	quest.72AAB90000000005.quest_desc: [
-		"Carry your log out of the shelter and stand under open sky at the station from 06:00 until 18:00. Pack the rest of your food and leave a little wood for the next crew."
-	]
-	quest.72AAB90000000006.title: "Bring winter home"
-	quest.72AAB90000000006.quest_subtitle: "File your report near your departure point"
-	quest.72AAB90000000006.quest_desc: [
-		"Return to within 96 blocks of your departure point. Stand on the ground, sneak and use the log. Reopen the last page whenever you like to see the temperature and days away."
-		"Your observations stay with you in this world. Bind a replacement log if you lose it. A friend borrowing your copy sees their own journey."
-	]
 	quest.073A1A75F3452258.quest_subtitle: "A five-ingot batch"
 	quest.144A45B3C280CA58.quest_subtitle: "Carry a full wooden bucket of brine"
 	quest.0D2A81C985754D33.quest_subtitle: "Carry a full wooden bucket of vinegar"
