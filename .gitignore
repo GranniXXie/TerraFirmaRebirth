@@ -45,3 +45,10 @@ config/*.bak
 # Python validation tools
 __pycache__/
 *.pyc
+
+# Schematic checker runtime files
+/config/CSC/backup/
+/config/CSC/Log/
+/config/CSC/Data/
+/config/CSC/config_old*.toml
+/config/CSC/*.log

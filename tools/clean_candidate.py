@@ -17,6 +17,19 @@ ROOT = Path(__file__).resolve().parents[1]
 LOCKS = ROOT / "docs/codex/2026-12-26"
 
 
+def safe_checker(path: Path) -> None:
+    """Allow just the pack's local rules. CSC also creates private runtime files here."""
+    import tomllib
+    text = path.read_text(encoding="utf-8-sig")
+    config = tomllib.loads(text)
+    rules = config.get("core", {})
+    if (re.search(r"(?i)uuid|token|endpoint|https?://|password|[a-f0-9]{28}", text)
+            or config.get("online", {}).get("report") is not False
+            or rules.get("Enable") is not True or rules.get("WhiteListModEnable") is not True
+            or not rules.get("WhiteListModList") or not rules.get("BanBlock")):
+        raise ValueError("CSC needs local validation rules without identifiers or sample uploads")
+
+
 def read_set(path: Path) -> dict[str, str]:
     out = {}
     seen = set()
@@ -102,11 +115,13 @@ def plan(origin: Path, server: bool) -> list[tuple[Path, str, str]]:
         if not name.startswith(("config/", "defaultconfigs/", "global_packs/required_resources/",
                                 "kubejs/", "tools/presets/")):
             raise ValueError(f"Unexpected path {name}")
-        if re.search(r"(?i)(?:\.bak|\.db|\.jar|\.log|\.disabled)$|login_need|fingerprint|username-cache|player-volumes|/CSC/|/debug\.js", name):
+        if re.search(r"(?i)(?:\.bak|\.db|\.jar|\.log|\.disabled)$|login_need|fingerprint|username-cache|player-volumes|/CSC/(?!config[.]toml$)|/debug\.js", name):
             raise ValueError(f"Private, backup or debug entry {name}")
         source = ROOT / name
         if not source.resolve().is_relative_to(ROOT) or not source.is_file() or setting_digest(source) != expected:
             raise ValueError(f"Missing or changed pack file {name}")
+        if name == "config/CSC/config.toml":
+            safe_checker(source)
         target = name.replace("tools/presets/", "shaderpacks/", 1) if name.startswith("tools/presets/") else name
         todo.append((source, target, expected))
     if len({n.casefold() for _, n, _ in todo}) != len(todo):
