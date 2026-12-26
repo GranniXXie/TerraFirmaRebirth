@@ -26,5 +26,20 @@
   "item.handson_tfc_fishing.tackle_basket": "Корзина для снастей",
   "item.handson_tfc_fishing.tackle_basket.empty": "Пуста. Место для крючков, наживки, лесок и поплавков.",
   "item.handson_tfc_fishing.tackle_basket.line": "%s × %s",
-  "item.handson_tfc_fishing.tackle_basket.more": "И ещё %s"
+  "item.handson_tfc_fishing.tackle_basket.more": "И ещё %s",
+  "jei.handson_tfc_fishing.rod": "Удерживая %s, нажмите ПКМ с удилищем. Привяжите нить, поставьте пробковый поплавок и крючок. Семена пшеницы из второй руки попадут на пустой крючок при забросе. В окне оснастки или на верстаке добавьте джутовое волокно или сразу одну доску из ясеня, ореха, ивы или каштана. Для крупной наживки нужен крючок из кованого железа или лучше.",
+  "tooltip.handson_tfc_fishing.rod.material.seasoned": "ясеневую, ореховую, ивовую или каштановую доску",
+  "journal.handson_tfc_fishing.first_rod.parts": "Леска, поплавок и крючок",
+  "journal.handson_tfc_fishing.build.ready": "Насадите наживку и забросьте",
+  "tooltip.handson_tfc_fishing.rod.fit": "Установите леску, поплавок и крючок (%s + ПКМ)",
+  "message.handson_tfc_fishing.lava_hook": "Крючки не выдерживают лаву. Ищите воду.",
+  "hint.handson_tfc_fishing.too_strong": "Рыба слишком сильная. Попробуйте обмотанное или выдержанное удилище.",
+  "subtitles.handson_tfc_fishing.fishing.drag": "Леска проскальзывает",
+  "stat.handson_tfc_fishing.retrieve.desc": "Как быстро подтягивается леска при подъёме удилища",
+  "journal.handson_tfc_fishing.tip.small": "Пробковый поплавок покажет слабую поклёвку",
+  "journal.handson_tfc_fishing.tip.big": "Поможет выдержанное удилище",
+  "journal.handson_tfc_fishing.chapter.bait": "Крючок и наживка",
+  "journal.handson_tfc_fishing.build.open": "С удилищем в руке %s + ПКМ",
+  "journal.handson_tfc_fishing.build.place": "Перетащите деталь на её силуэт",
+  "journal.handson_tfc_fishing.build.turn": "Тяните для поворота, масштаб — колёсиком"
 }

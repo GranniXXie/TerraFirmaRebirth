@@ -21,5 +21,9 @@
   "journal.handson_tfc_fishing.place.tfc.food.spotted_gudgeon": "Rivers, lakes · 6…24 °C · Rain 0…250 mm · Peak May–Oct",
   "journal.handson_tfc_fishing.place.tfc.food.tilapia": "Rivers, lakes · 10…32 °C · Rain 0…300 mm · Peak May–Oct",
   "journal.handson_tfc_fishing.place.tfc.food.tropical_fish": "Sea · ≥18 °C · Depth ≥3",
-  "message.handson_tfc_fishing.water_empty": "No bite. Check your bait, water depth, climate and season."
+  "message.handson_tfc_fishing.water_empty": "No bite. Check your bait, water depth, climate and season.",
+  "jei.handson_tfc_fishing.rod": "Hold %s and right-click with the pole. Tie on string or yarn, then fit a Cork Float and hook. Wheat seeds in your off hand bait a bare hook on cast. Bind the pole with one Jute Fiber or upgrade directly with one piece of ash, hickory, willow or chestnut lumber. Use the rigging view or a crafting table. For large bait fit a wrought iron hook or better.",
+  "tooltip.handson_tfc_fishing.rod.material.seasoned": "ash, hickory, willow or chestnut lumber",
+  "journal.handson_tfc_fishing.first_rod.parts": "Line, float and hook",
+  "journal.handson_tfc_fishing.build.ready": "Bait the hook and cast"
 }

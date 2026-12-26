@@ -18,18 +18,18 @@
     {
       "type": "patchouli:crafting",
       "title": "El aparejo",
-      "text": "Combina hueso y pedernal. Agáchate y haz clic derecho con la caña para poner sedal, flotador y anzuelo. Lanza con semillas de trigo en la otra mano.",
+      "text": "Hueso y pedernal dan dos anzuelos. Agáchate y haz clic derecho. Pon sedal, flotador y anzuelo. Lleva semillas de trigo en la otra mano. Ponte de pie, pulsa el botón derecho y suelta.",
       "recipe": "handson_tfc_fishing:cork_float"
     },
     {
       "type": "patchouli:text",
       "title": "La picada",
-      "text": "Pulsa $(k:key.use) al hundirse el flotador. Si el pez tira a la izquierda, mueve a la derecha. Si el sedal se vuelve rojo, afloja y vuelve a tirar.$(br2)Refuerza la caña con yute y luego con madera de fresno. Para aprovechar el cebo grande usa hierro forjado o mejor."
+      "text": "Pulsa $(k:key.use) al hundirse el flotador. Si tira a la izquierda, mueve a la derecha. Afloja en rojo y tira de nuevo.$(br2)Combina la caña con fibra de yute o directamente con madera de sauce. Para cebo grande usa un anzuelo de hierro forjado o mejor."
     },
     {
       "type": "patchouli:spotlight",
       "title": "Dos diarios",
-      "text": "Guarda el aparejo en la cesta. Consulta tus récords en el Diario de pesca.$(br2)Pulsa $(k:key.tfcr_field_notes.open) y elige el pez del Diario de campo. Las marcas azules indican la estación. Se registra tu posición en la orilla.",
+      "text": "Guarda el aparejo en la cesta. Tus récords están en el Diario de pesca.$(br2)Pulsa $(k:key.tfcr_field_notes.open) y elige el pez del Diario de campo. En azul verás las estaciones de captura. Apunta las coordenadas.",
       "item": "handson_tfc_fishing:tackle_basket"
     },
     {

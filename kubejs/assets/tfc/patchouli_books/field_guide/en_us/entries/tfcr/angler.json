@@ -18,18 +18,18 @@
     {
       "type": "patchouli:crafting",
       "title": "Rig the pole",
-      "text": "Make hooks from bone and flint. Sneak and right-click with the pole to fit line, float and hook. Cast over deep water with wheat seeds in your off hand.",
+      "text": "Bone and flint make two hooks. Sneak and right-click with the pole. Fit line, float and hook. Put wheat seeds in your off hand. Stand up, hold right-click and release to cast.",
       "recipe": "handson_tfc_fishing:cork_float"
     },
     {
       "type": "patchouli:text",
       "title": "Watch the float",
-      "text": "Use $(k:key.use) as the float goes under. If the fish runs left, sweep right. Ease off when the line turns red and lift again.$(br2)For larger fish, bind the pole with jute and upgrade with ash lumber. To get the effect of large bait, use a wrought iron hook or better."
+      "text": "Press $(k:key.use) as the float dips. If the fish runs left, sweep right. Ease off on red, then pull again.$(br2)Craft the pole with one Jute Fiber to bind it, or go straight to a seasoned pole with Willow Lumber. For large bait use a wrought iron hook or better."
     },
     {
       "type": "patchouli:spotlight",
       "title": "Two journals",
-      "text": "Store tackle in the basket. The Angler's Journal tracks stars and records.$(br2)Press $(k:key.tfcr_field_notes.open) to browse Field Notes. Select the fish. Blue marks show catch seasons. The location is yours on shore.",
+      "text": "Keep tackle in the basket. The Angler’s Journal tracks stars and records.$(br2)Fish in survival in the Overworld. Open Field Notes with $(k:key.tfcr_field_notes.open). Select the fish icon. Blue lines show when you caught it. Jot down coordinates yourself.",
       "item": "handson_tfc_fishing:tackle_basket"
     },
     {
