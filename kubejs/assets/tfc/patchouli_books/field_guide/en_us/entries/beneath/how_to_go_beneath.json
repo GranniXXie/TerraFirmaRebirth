@@ -1,0 +1,20 @@
+{
+  "name": "Opening the portal",
+  "category": "tfc:beneath",
+  "icon": "minecraft:flint_and_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Far from home, arrange seven $(thing)gold plated blocks$() in a U. Separate piles of gold ingots also work. A pile counts once.$(br2)Lead a TFC pig, goat or sheep inside. Get a TFC scythe ready and read on before you swing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Send companions away. Set a distant respawn point. Kill the animal with the scythe in your main hand.$(br2)A power 10 blast at $(thing)your feet$() can start fires. Expect blindness, nausea, lightning and up to eight zoglins."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "No portal? Check five blocks each way from the animal’s feet, from two below to three above. Seven spaces in that box must hold offerings.$(br2)To trade goods, use $(l:beneath/ancient_altar)ancient altars$(). Keep the livestock."
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Ancient altars",
+  "category": "tfc:beneath",
+  "icon": "beneath:lost_page",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Look for $(thing)lost pages$() in fortress, bastion and ruined portal chests. One page is enough to try a trade.$(br2)Build two altars. Reserve the left one for the page and the other for the payment. Bring two cut amethysts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/ancient_altar",
+      "text": "Press $(item)$(k:key.use)$() to place a stack. Use an empty hand to take it back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each altar needs six blackstone, one gold ingot and two black sand.$(br2)Four blackstone pebbles in a 2×2 square make a block. Have soot and cobblestone instead? Use the first recipe overleaf."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_from_soot",
+      "recipe2": "beneath:crafting/polished_blackstone_bricks_from_soot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Reveal the page.$()$(br2)Place an unread page and press $(item)$(k:key.use)$() on the altar with a cut amethyst. This costs one gem. After the particles fade, take the page back. Hold it and press $(item)$(k:key.use)$() in the air.$(br2)A cut diamond works too. A cut ruby won’t."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check the $(thing)cost$(), $(thing)reward$() and $(thing)punishment$(). All three are fixed when you reveal the page. Two pages asking for the same thing can pay differently.$(br2)One we found took 64 cursecoal for 16 bituminous coal and a silverfish infestation."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put the page back on the left. Set the other altars at the same height within five blocks along each horizontal axis.$(br2)Spread the $(thing)payment$() over those altars, one stack per altar. Surplus stays. Trying to pay too little hurts you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Press $(item)$(k:key.use)$() on the page altar with a second cut amethyst. Collect the items above it.$(br2)In the Overworld the $(thing)reward$() is halved and rounded down, with a minimum of one. Our trade gives eight coal there and sixteen in the Nether."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The punishment can be hidden. Keep an escape route.$(br2)$(thing)Greed$() takes the page and payment and gives nothing. $(thing)Blessing$() doubles the reward. $(thing)Withering$() brings wither skeletons and the Wither effect. Try it far from home."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "What should you keep? See the $(l:beneath/list_of_sacrifices)list of trades$(). Read your own page for the exact quantities."
+    }
+  ],
+  "read_by_default": true
+}

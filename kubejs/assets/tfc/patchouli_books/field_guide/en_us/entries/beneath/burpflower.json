@@ -1,0 +1,20 @@
+{
+  "name": "Burpflowers",
+  "category": "tfc:beneath",
+  "icon": "beneath:burpflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stand where you plan to put the bricks. Plant a $(thing)burpflower$() on flat netherrack. It faces you.$(br2)Go behind it and use $(thing)sulfur$() on the ground directly beside the flower. Leave the space in front for your material."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set a full block of nether bricks in front. Wait for a yellow bloom, then a burp. Red joints mean it worked.$(br2)Replace the finished block. Each successful burp has a 2% chance to use up the sulfur. If the flower stays dark, check behind it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nether bricks become $(thing)hellbricks$(). Charcoal becomes a $(l:beneath/ores_and_minerals#cursecoal)cursecoal pile$() of equal height.$(br2)Soul farmland under the target takes priority. The flower adds five points of $(thing)Decay$() up to 20%. For bricks or coal, use plain ground."
+    }
+  ],
+  "read_by_default": true
+}

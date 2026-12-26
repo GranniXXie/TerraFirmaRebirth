@@ -1,0 +1,80 @@
+{
+  "name": "下界建材与硫磺",
+  "category": "tfc:beneath",
+  "icon": "beneath:soul_clay",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:soul_clay"
+        }
+      },
+      "name": "灵魂黏土块",
+      "text": "在灵魂沙峡谷找。挖一块能得 1 至 4 个普通黏土球。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:sulfur"
+        }
+      },
+      "name": "硫磺",
+      "text": "用铜铲。锻铁和各色钢制工具敲一下就会爆炸。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:warped_thatch"
+        }
+      },
+      "name": "下界干草块",
+      "text": "采绯红或诡异菌索能得对应干草。同色四把摆成 2×2。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_aqueduct",
+      "text": "用黑石引水桥给下界锻炉送熔岩。四个角都得有熔岩。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/hellbricks",
+      "text": "造一座下界锻炉要 21 块。用饱嗝花处理下界砖块也能做。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_brick",
+      "text": "先凿出单块黑石砖。三块配两份砂浆能做一个引水桥。"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Cómo abrir el portal",
+  "category": "tfc:beneath",
+  "icon": "minecraft:flint_and_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lejos de casa, forma una U con siete $(thing)bloques revestidos de oro$(). También sirven pilas separadas de lingotes de oro. Cada pila cuenta una vez.$(br2)Haz entrar un cerdo, una cabra o una oveja de TFC. Prepara una guadaña de TFC y sigue leyendo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Aleja al grupo y fija un punto de reaparición distante. Mata al animal con la guadaña en la mano principal.$(br2)La explosión de potencia 10 $(thing)a tus pies$() puede causar incendios. Habrá ceguera, náuseas, un rayo y hasta ocho zoglins."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "¿No hay portal? Cuenta cinco bloques a cada lado desde las patas del animal, dos hacia abajo y tres hacia arriba. Ocupa siete casillas con ofrendas.$(br2)Para intercambios usa $(l:beneath/ancient_altar)altares antiguos$(). No hace falta otro animal."
+    }
+  ],
+  "read_by_default": true
+}

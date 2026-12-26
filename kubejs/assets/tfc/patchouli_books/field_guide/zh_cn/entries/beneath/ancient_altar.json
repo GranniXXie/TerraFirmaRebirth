@@ -1,0 +1,50 @@
+{
+  "name": "远古祭坛",
+  "category": "tfc:beneath",
+  "icon": "beneath:lost_page",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在下界要塞、堡垒遗迹和废弃传送门的箱子里找$(thing)失落残页$()。带一张回去就能试试交换。$(br2)先做两座祭坛。左边那座放残页，另一座留给祭品。备好两颗切制紫水晶。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/ancient_altar",
+      "text": "对祭坛按$(item)$(k:key.use)$()放一叠物品。空手再按就能取回。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每座祭坛要六块黑石，另备一根金锭和两块黑沙。$(br2)四颗黑石石子摆成 2×2 能拼一块黑石。手头有烟灰和圆石？下一页第一张配方也能用。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_from_soot",
+      "recipe2": "beneath:crafting/polished_blackstone_bricks_from_soot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)揭开残页$()$(br2)放好没解开的残页，拿切制紫水晶对祭坛按$(item)$(k:key.use)$()。这会消耗一颗。等光效结束，空手取回残页，拿在手里对空按$(item)$(k:key.use)$()。$(br2)切制钻石也能用，切制红宝石不行。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先看$(thing)消耗$()、$(thing)奖励$()和$(thing)惩罚$()。三项在解开时定下。这两张残页即使要同样的东西，也可能给不同数量的奖励。$(br2)我们试到的一张要 64 块诅咒煤，换 16 块烟煤，还会招来蠹虫。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把残页放回左边。其他祭坛和它放在同一高度，前后、左右都别超过五格。$(br2)把$(thing)消耗$()一栏的材料摆上其他祭坛。需要两叠就放两座。多出的材料会留下，数量不够却强行启动会受伤。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "拿第二颗切制紫水晶对放着残页的祭坛按$(item)$(k:key.use)$()，随后捡起祭坛上方的物品。$(br2)主世界的$(thing)奖励$()减半，向下取整，最少一个。前面这笔交换在主世界只有八块烟煤。在下界才拿得到十六块。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "惩罚有时会遮住。先给自己留条退路。$(br2)$(thing)贪婪$()吞掉残页和祭品，拿不到奖励。$(thing)祝福$()让奖励翻倍。遇到$(thing)凋零$()要提防凋灵骷髅和凋零效果。别在家里冒险。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "想知道该留哪些材料？翻到$(l:beneath/list_of_sacrifices)残页交换表$()。具体交几份、能换几份，仍以自己手里的残页为准。"
+    }
+  ],
+  "read_by_default": true
+}

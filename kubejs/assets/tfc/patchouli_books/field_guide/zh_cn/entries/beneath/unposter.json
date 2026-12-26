@@ -1,0 +1,16 @@
+{
+  "name": "施肥桶",
+  "category": "tfc:beneath",
+  "icon": "beneath:unposter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在第一朵蘑菇旁放下$(thing)施肥桶$()，留出几格能长菇的空地。$(br2)拿另一朵蘑菇、下界疣或恶魂之泪右键桶。它会逐渐消耗原料，让附近长出同种蘑菇。别把母菇也收走。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/unposter"
+    }
+  ],
+  "read_by_default": true
+}

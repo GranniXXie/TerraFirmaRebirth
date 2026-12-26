@@ -1,0 +1,50 @@
+{
+  "name": "The hellforge",
+  "category": "tfc:beneath",
+  "icon": "beneath:cursecoal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gather 21 hellbricks, 63 $(l:beneath/ores_and_minerals#cursecoal)cursecoal$() and four blackstone aqueducts plus channels to bring in lava.$(br2)Lay a 3×3 base of hellbricks. Above it, build a 5×5 rim with three hellbricks per side and aqueducts at the corners."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "ZXXXZ",
+            "XYYYX",
+            "XY0YX",
+            "XYYYX",
+            "ZXXXZ"
+          ],
+          [
+            "     ",
+            " XXX ",
+            " XXX ",
+            " XXX ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "Z": "beneath:blackstone_aqueduct[fluid=lava]",
+          "Y": "beneath:hellforge_side",
+          "0": "beneath:hellforge",
+          "X": "beneath:hellbricks"
+        }
+      },
+      "name": "Hellforge",
+      "text": "The model shows a finished forge. Before lighting, fill the nine inner spaces with coal.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check all four corners for lava. Build at least seven layers of $(l:beneath/ores_and_minerals#cursecoal)cursecoal$() on $(thing)each$() inner square. Leave the top clear.$(br2)Use a firestarter on the center pile. No luck? Count each pile, check the lava and inspect the base."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Add fuel as soon as the forge forms. Fuel and materials share 18 slots. Four more hold vessels. The lava gauge shows temperature.$(br2)If the fire goes out, add charcoal or cursecoal and use the firestarter again."
+    }
+  ],
+  "read_by_default": true
+}

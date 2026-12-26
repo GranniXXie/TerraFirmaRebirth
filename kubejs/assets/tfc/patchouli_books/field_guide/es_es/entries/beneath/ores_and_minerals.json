@@ -1,0 +1,112 @@
+{
+  "name": "Minerales del Nether",
+  "category": "tfc:beneath",
+  "icon": "beneath:ore/normal_nether_gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Usa el pico de prospector en la netherrack. Marca el hallazgo y toma más muestras.$(br2)La netherrack aguanta. Revisa los soportes bajo piedra negra, basalto y ladrillos de fortaleza. Los adoquines pueden deslizarse."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "nether_gold",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/normal_nether_gold"
+        }
+      },
+      "name": "Oro del Nether",
+      "text": "Busca oro y pirita en netherrack a Y=64–127. Hay oro profundo a Y=1–32.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "cursecoal",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/nether_cursecoal"
+        }
+      },
+      "name": "Carbón maldito",
+      "text": "Búscalo en netherrack a Y=80–127. Guarda 63 para la $(l:beneath/hellforge)forja infernal$().",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "sylvite",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/blackstone_sylvite"
+        }
+      },
+      "name": "Silvita en piedra negra",
+      "text": "Busca en piedra negra entre Y=1 y 127.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "quartz",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "minecraft:nether_quartz_ore"
+        }
+      },
+      "name": "Cuarzo del Nether",
+      "text": "Busca vetas blancas en la netherrack a Y=1–127.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "slimed_netherrack",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/slimed_netherrack"
+        }
+      },
+      "name": "Netherrack viscosa",
+      "text": "Busca manchas verdes a Y=35–120. Reserva la baba en bruto para páginas perdidas.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,21 @@
+{
+  "name": "下界饮水",
+  "category": "tfc:beneath",
+  "icon": "beneath:juicer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "把淡水装进木桶再封口，到了下界照样能用，倒在地上就蒸发了。$(br2)打算沿途采蘑菇？做只$(thing)取水袋$()，边走边补水。别把它跟用来降温的水袋弄混。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/juicer",
+      "text": "拿空袋对空右键，把蘑菇放进去。每朵出 50 mB 水，五朵就满了。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "绯红菌、诡异菌和水果也能挤水。最多一次装 250 mB。$(br2)关掉界面，拿着袋子按住右键就能喝。有水时打不开装料格，想多挤几朵，别急着关界面。"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Bloques y azufre",
+  "category": "tfc:beneath",
+  "icon": "beneath:soul_clay",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:soul_clay"
+        }
+      },
+      "name": "Arcilla de almas",
+      "text": "En valles de arena de almas. Da de 1 a 4 bolas de arcilla.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:sulfur"
+        }
+      },
+      "name": "Azufre",
+      "text": "Usa una pala de cobre. El hierro forjado y el acero lo detonan.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:warped_thatch"
+        }
+      },
+      "name": "Paja del Nether",
+      "text": "Recoge paja de las raíces. Pon cuatro del mismo tipo en 2×2.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_aqueduct",
+      "text": "Conduce lava a la forja. Debe llegar a las cuatro esquinas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/hellbricks",
+      "text": "Guarda 21 para la forja. La flor eructante también los hace con ladrillos del Nether."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_brick",
+      "text": "Talla ladrillos con el cincel. Tres ladrillos y dos porciones de mortero hacen un acueducto."
+    }
+  ],
+  "read_by_default": true
+}

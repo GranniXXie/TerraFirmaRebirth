@@ -1,0 +1,46 @@
+{
+  "name": "Tomes and enchanting",
+  "category": "tfc:beneath",
+  "icon": "beneath:tome",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Look for a blank $(thing)tome$() in fortress, bastion and ruined portal chests.$(br2)Want to enchant a new pickaxe? Set up three ancient altars at the same height within five blocks of one another."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "beneath:tome",
+      "link_recipes": false,
+      "text": "A blank tome has no enchantment. Once inscribed, it glints. Hover over it to see the enchantment and level."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place a blank tome on an $(l:beneath/ancient_altar)ancient altar$(). Put the unenchanted pick on another.$(br2)Hold a cut amethyst and press $(item)$(k:key.use)$() on the tome. Success costs one gem and fixes one enchantment and level. To try again, find another tome."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "One pick narrows the choice to enchantments it can use. With two tools nearby, only enchantments shared by both are possible.$(br2)No valid enchantment? Remove the second tool and retry. Without a tool, you can roll an unrelated enchantment."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When the particles fade, take the tome with an empty hand. Read its $(thing)offering$() and quantity.$(br2)You pay that amount on every use. The next page lists four possible groups. Bring only the item named on your tome."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)One offering per use$()$(br2)16–36 cursecoal, raw slime, cursed hide or bones.$(br)3–10 blaze powder, magma cream, quartz, ender pearls or sulfur.$(br)8–13 ghast tears, crying obsidian or blaze rods.$(br)1 wither skull, nether star or red or blue steel ingot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A tome lasts $(thing)one to five uses$(). A successful enchantment spends one use. The tome disappears after its last use.$(br2)Its punishment applies each time too. If it summons enemies, work away from home."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Leave the pick on its altar. Put the tome back beside it and its offering on the third altar.$(br2)For several tomes, add altars for all the tomes and offerings first. With another cut amethyst, press $(item)$(k:key.use)$() on the $(thing)pick’s altar$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "All paid, compatible enchantments that fit the pick apply in one pass. Conflicting or unpaid tomes are skipped.$(br2)Once the pick is enchanted, you can’t add another tome this way. Check every offering before you start."
+    }
+  ],
+  "read_by_default": true
+}

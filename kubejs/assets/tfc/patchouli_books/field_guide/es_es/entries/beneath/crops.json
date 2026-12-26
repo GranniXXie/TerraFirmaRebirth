@@ -1,0 +1,53 @@
+{
+  "name": "Cultivos del Nether",
+  "category": "tfc:beneath",
+  "icon": "beneath:gleamflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Labra $(thing)tierra de almas$() en el Nether, siembra y procura que la luz llegue al nivel 12.$(br2)Con la azada verás muerte, destrucción, putrefacción, tristeza y llama. Al agotarse, cada nutriente desaparece de la lista."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada cultivo repone un nutriente y consume los otros cuatro. Tras las raíces carmesí, planta chile fantasma para aprovechar la putrefacción.$(br2)Cosecha los cinco al madurar. Si esperas demasiado, vuelven a ser brotes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Por aplicación$()$(br2)El azufre da 20% de putrefacción y 10% de llama.$(br)La pólvora da 60% de destrucción, 40% de muerte y 10% de llama.$(br)La lágrima de ghast da 30% de tristeza.$(br)El polvo de blaze da 20% de llama."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada nutriente puro de cofre aporta un 10% de su tipo. Mezcla uno de cada para obtener $(thing)fertilizante agónico$(). Aporta un 10% de cada uno.$(br2)Busca semillas de chile fantasma y flor luminosa en fortalezas y bastiones."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Recoge raíces silvestres sin tijeras para obtener semillas. La verruga de fortaleza también las da.$(br2)Las raíces carmesí aportan putrefacción, las distorsionadas, destrucción y la verruga, muerte. Ambas raíces dan semillas al cosecharlas."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:gleamflower"
+        }
+      },
+      "name": "Flor luminosa",
+      "text": "Aporta llama. Planta las flores cosechadas para iluminar el camino.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "beneath:ghost_pepper",
+      "link_recipes": false,
+      "text": "El chile fantasma es una hortaliza comestible. Aporta tristeza al crecer. Alterna con otro cultivo para aprovecharla."
+    }
+  ],
+  "read_by_default": true
+}

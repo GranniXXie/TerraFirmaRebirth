@@ -1,0 +1,53 @@
+{
+  "name": "Soul farmland",
+  "category": "tfc:beneath",
+  "icon": "beneath:gleamflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hoe $(thing)soul soil$() in the Nether. Plant seeds in the soul farmland and give them light level 12 or higher.$(br2)Inspect it with a hoe to see Death, Destruction, Decay, Sorrow and Flame. A nutrient disappears from the list when empty."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each crop restores one nutrient and uses the other four. Plant ghost peppers after crimson roots to use the extra Decay.$(br2)Harvest all five kinds when ripe. A crop left too long can revert to a seedling."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Per application$()$(br2)Sulfur adds 20% Decay and 10% Flame.$(br)Gunpowder adds 60% Destruction, 40% Death and 10% Flame.$(br)A ghast tear adds 30% Sorrow.$(br)Blaze powder adds 20% Flame."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A pure nutrient from a chest adds 10% of its kind. Combine one of each into $(thing)agonizing fertilizer$() to add 10% of all five at once.$(br2)Check fortress and bastion chests for ghost pepper and gleamflower seeds too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gather wild roots without shears for a chance at seeds. Fortress wart also drops seeds.$(br2)Crimson roots restore Decay, warped roots restore Destruction and nether wart restores Death. Both root crops yield roots and seeds."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:gleamflower"
+        }
+      },
+      "name": "Gleamflower",
+      "text": "Restores Flame. Plant a harvested flower to light the path.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "beneath:ghost_pepper",
+      "link_recipes": false,
+      "text": "Ghost peppers are edible vegetables. They restore Sorrow as they grow. Follow them with a different crop to use it."
+    }
+  ],
+  "read_by_default": true
+}

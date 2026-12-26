@@ -1,0 +1,80 @@
+{
+  "name": "Блоки и сера",
+  "category": "tfc:beneath",
+  "icon": "beneath:soul_clay",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:soul_clay"
+        }
+      },
+      "name": "Глина душ",
+      "text": "В долинах песка душ каждый блок даёт от одного до четырёх комков глины.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:sulfur"
+        }
+      },
+      "name": "Сера",
+      "text": "Копайте медной лопатой. Кованое железо и любая сталь грозят взрывом.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:warped_thatch"
+        }
+      },
+      "name": "Солома Незера",
+      "text": "С корней соберите солому. Четыре пучка одного вида сложите 2×2.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_aqueduct",
+      "text": "Подведите лаву к горну. Она нужна во всех четырёх углах."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/hellbricks",
+      "text": "Для горна нужен 21 блок. Икотник тоже делает их из незерских кирпичей."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_brick",
+      "text": "Вытешите кирпичи долотом. На акведук уйдут три кирпича и две порции раствора."
+    }
+  ],
+  "read_by_default": true
+}

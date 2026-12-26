@@ -1,0 +1,24 @@
+{
+  "name": "残页交换表",
+  "category": "tfc:beneath",
+  "icon": "tfc:gem/diamond",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:beneath/ancient_altar)远古祭坛$()上揭开残页，再查下面的清单。左边是要交的材料，右边是可能拿到的东西。$(br2)同一种材料能换不同物品，先看残页上的奖励再搬货。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)富集矿石$()$(br)粗粘液 → 富集绿镍矿$(br)大块金子 → 富集原生金$(br)裂纹石子 → 富集锡石$(br)诅咒兽皮 → 富集闪锌矿$(br2)$(thing)其他矿产$()$(br)诅咒煤 → 烟煤$(br)诅咒煤 → 硫磺"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)材料$()$(br2)诅咒兽皮 → 大块兽皮$(br)圆石 → 黑石$(br)绯红干草 → 干草$(br)诡异干草 → 堆肥$(br)下界岩 → 黑石砖"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)宝石$()$(br2)粗粘液 → 切制钻石$(br)腐肉 → 切制红宝石$(br2)粗粘液一次可能要交 200 至 500 份，腐肉要 96 至 160 份。按残页写的数目多备几座祭坛。"
+    }
+  ],
+  "read_by_default": true
+}

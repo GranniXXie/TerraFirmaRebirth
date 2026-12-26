@@ -1,0 +1,112 @@
+{
+  "name": "下界矿物",
+  "category": "tfc:beneath",
+  "icon": "beneath:ore/normal_nether_gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "勘矿镐在下界一样管用。先在下界岩上探测，记下有反应的位置，换几个方向再测。$(br2)下界岩本身不会像原岩那样塌方。碰上黑石、玄武岩和要塞的下界砖块就停下来查查支撑。下界岩圆石也会滑落。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "nether_gold",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/normal_nether_gold"
+        }
+      },
+      "name": "下界金",
+      "text": "下界岩里 Y=64 至 127 可找金矿和黄铁矿。深层金脉在 Y=1 至 32。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "cursecoal",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/nether_cursecoal"
+        }
+      },
+      "name": "诅咒煤",
+      "text": "去 Y=80 至 127 的下界岩里找。点燃$(l:beneath/hellforge)下界锻炉$()要 63 块。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "sylvite",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/blackstone_sylvite"
+        }
+      },
+      "name": "黑石钾石盐",
+      "text": "在黑石中探测，Y=1 至 127 都有机会。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "quartz",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "minecraft:nether_quartz_ore"
+        }
+      },
+      "name": "下界石英",
+      "text": "下界岩上的白色条纹是石英，Y=1 至 127 可见。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "slimed_netherrack",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/slimed_netherrack"
+        }
+      },
+      "name": "覆粘液下界岩",
+      "text": "在 Y=35 至 120 找带绿色斑块的下界岩。粗粘液留给失落残页。",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true
+}

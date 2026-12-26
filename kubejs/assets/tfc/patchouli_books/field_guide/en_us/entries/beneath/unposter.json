@@ -1,0 +1,16 @@
+{
+  "name": "The unposter",
+  "category": "tfc:beneath",
+  "icon": "beneath:unposter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Set an $(thing)unposter$() beside your first mushroom. Leave several suitable spaces free.$(br2)Use a second mushroom, nether wart or a ghast tear on the bin. It spends its contents to spread nearby mushrooms. Leave the first one in place."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/unposter"
+    }
+  ],
+  "read_by_default": true
+}

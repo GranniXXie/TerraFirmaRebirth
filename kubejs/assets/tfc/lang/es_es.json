@@ -182,5 +182,18 @@
   "item.tfc.bucket.olive_oil_water": "Cubo de aceite de oliva con agua",
   "item.tfc.bucket.red_dye": "Cubo de tinte rojo",
   "item.tfc.bucket.milk_vinegar": "Cubo de leche con vinagre",
-  "item.tfc.bucket.curdled_milk": "Cubo de leche cuajada"
+  "item.tfc.bucket.curdled_milk": "Cubo de leche cuajada",
+  "item.tfc.flint_and_pyrite": "Pedernal con pirita",
+  "item.tfc.silica_glass_bottle": "Botella de vidrio",
+  "block.tfc.thermometer": "Termómetro",
+  "config.jade.plugin_tfc.thermometer": "Termómetro",
+  "tfc.tooltip.thermometer_ambient_mode": "Mide la temperatura ambiente",
+  "tfc.tooltip.thermometer_device_mode": "Mide la temperatura del dispositivo",
+  "block.tfc.metal.block.gold": "Bloque revestido de oro",
+  "item.tfc.soot": "Hollín",
+  "item.tfc.gem.amethyst": "Amatista tallada",
+  "item.tfc.gem.diamond": "Diamante tallado",
+  "item.tfc.gem.ruby": "Rubí tallado",
+  "item.tfc.gem.lapis_lazuli": "Lapislázuli tallado",
+  "item.tfc.gem.emerald": "Esmeralda tallada"
 }

@@ -1,0 +1,16 @@
+{
+  "name": "下界初行",
+  "category": "tfc:beneath",
+  "icon": "beneath:warped_thatch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "第一次穿过门，先记下坐标。给传送门砌道不怕火的围墙，留出回家的路。$(br2)看见下界岩上亮黄的东西了吗？那是硫磺。先换铜铲，别用铁器去试。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "第一次别走太远。趁着水袋还凉，饮水充足，早点回家。$(br2)路上留意朝一边探头的$(thing)饱嗝花$()。带一株回去，就能把木炭堆变成下界锻炉要用的诅咒煤堆。"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,20 @@
+{
+  "name": "饱嗝花",
+  "category": "tfc:beneath",
+  "icon": "beneath:burpflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "站在打算放砖的那一头，在平坦的下界岩上栽一株$(thing)饱嗝花$()。花会朝向你。$(br2)绕到花背后，拿$(thing)硫磺$()对紧挨着的地面右键，铺成黄色的一撮。花前的那一格留给待转化的材料。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "挨着花的正面放一整块下界砖块。等花头变黄，再等一声饱嗝。砖缝发红就成功了。$(br2)取走成品，补上新砖。每次起作用后有 2% 的机会耗掉背后那撮硫磺。花一直不变黄时先检查背后。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "下界砖块变成$(thing)狱岩砖$()，木炭堆变成同样层数的$(l:beneath/ores_and_minerals#cursecoal)诅咒煤堆$()。$(br2)前面一格下面若是灵魂耕地，花会优先补$(thing)腐烂$()养分，每次补 5 个百分点，最多补到 20%。制砖和制煤请换到普通地面。"
+    }
+  ],
+  "read_by_default": true
+}

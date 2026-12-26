@@ -1,0 +1,50 @@
+{
+  "name": "Адский горн",
+  "category": "tfc:beneath",
+  "icon": "beneath:cursecoal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Нужны 21 блок адских кирпичей, 63 куска $(l:beneath/ores_and_minerals#cursecoal)проклятого угля$(), 4 акведука из чернита и каналы для лавы.$(br2)Основание из кирпичей 3×3. Ярусом выше рамка 5×5 по три блока на сторону и акведуки в углах."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "ZXXXZ",
+            "XYYYX",
+            "XY0YX",
+            "XYYYX",
+            "ZXXXZ"
+          ],
+          [
+            "     ",
+            " XXX ",
+            " XXX ",
+            " XXX ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "Z": "beneath:blackstone_aqueduct[fluid=lava]",
+          "Y": "beneath:hellforge_side",
+          "0": "beneath:hellforge",
+          "X": "beneath:hellbricks"
+        }
+      },
+      "name": "Адский горн",
+      "text": "Так выглядит готовый горн. Для розжига нужны девять куч угля.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Проверьте лаву в четырёх углах. В $(thing)каждой$() внутренней куче нужно семь слоёв $(l:beneath/ores_and_minerals#cursecoal)проклятого угля$() или больше. Сверху оставьте воздух.$(br2)Зажгите центр огнивом. Не вышло? Проверьте кучи, лаву и основание."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Сразу добавьте топливо. Для него и сырья есть 18 общих ячеек. Ещё четыре для сосудов. Шкала лавы показывает температуру.$(br2)Если огонь погас, добавьте древесный или проклятый уголь и снова разожгите горн."
+    }
+  ],
+  "read_by_default": true
+}

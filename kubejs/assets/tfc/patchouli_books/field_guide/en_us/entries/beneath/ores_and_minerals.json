@@ -1,0 +1,112 @@
+{
+  "name": "Nether ores",
+  "category": "tfc:beneath",
+  "icon": "beneath:ore/normal_nether_gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use your prospector’s pick on netherrack. Mark a positive reading and sample in several directions.$(br2)Netherrack itself holds up. Check supports under blackstone, basalt or fortress bricks. Loose cobblerack can slide."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "nether_gold",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/normal_nether_gold"
+        }
+      },
+      "name": "Nether gold",
+      "text": "Try netherrack at Y=64–127 for gold and pyrite. Deep gold occurs at Y=1–32.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "cursecoal",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/nether_cursecoal"
+        }
+      },
+      "name": "Cursecoal",
+      "text": "Look in netherrack at Y=80–127. Save 63 pieces to start your $(l:beneath/hellforge)hellforge$().",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "sylvite",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/blackstone_sylvite"
+        }
+      },
+      "name": "Blackstone sylvite",
+      "text": "Prospect blackstone at Y=1–127.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "quartz",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "minecraft:nether_quartz_ore"
+        }
+      },
+      "name": "Nether quartz",
+      "text": "Look for white streaks in netherrack at Y=1–127.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "slimed_netherrack",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/slimed_netherrack"
+        }
+      },
+      "name": "Slimed netherrack",
+      "text": "Look for green patches at Y=35–120. Keep raw slime for lost pages.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Agua potable",
+  "category": "tfc:beneath",
+  "icon": "beneath:juicer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sella el agua dulce en un barril. En el Nether se conserva, pero se evapora al verterla en el suelo.$(br2)Recoge setas por el camino. El $(thing)exprimidor$() te dará agua para beber. Lleva también una cantimplora fría para refrescarte."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/juicer",
+      "text": "Haz clic derecho al aire con el exprimidor vacío. Cinco setas de 50 mB cada una lo llenan."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "También sirven los hongos carmesíes y distorsionados y la fruta. Caben 250 mB.$(br2)Cierra la ventana y mantén pulsado el botón de uso para beber. Mientras quede agua, no podrás abrir la casilla. Mete todo de una vez."
+    }
+  ],
+  "read_by_default": true
+}

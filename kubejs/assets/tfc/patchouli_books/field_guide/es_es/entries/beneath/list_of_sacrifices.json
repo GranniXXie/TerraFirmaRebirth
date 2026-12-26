@@ -1,0 +1,24 @@
+{
+  "name": "Intercambios",
+  "category": "tfc:beneath",
+  "icon": "tfc:gem/diamond",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Revela la página en un $(l:beneath/ancient_altar)altar antiguo$(). A la izquierda verás el coste y a la derecha la posible recompensa.$(br2)Un mismo material puede dar varias recompensas. Consulta la página antes de traer la carga."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Menas ricas$()$(br)Baba en bruto → garnierita$(br)Trozo de oro → oro nativo$(br)Fragmento de netherrack → casiterita$(br)Piel maldita → esfalerita$(br2)$(thing)Carbón maldito$()$(br)Da carbón bituminoso o azufre."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Materiales$()$(br2)Piel maldita → piel sin procesar grande$(br)Adoquines → piedra negra$(br)Paja carmesí → paja$(br)Paja distorsionada → compost$(br)Netherrack → ladrillo de piedra negra"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Gemas$()$(br2)Baba en bruto → diamante tallado$(br)Carne podrida → rubí tallado$(br2)Se piden 200–500 unidades de baba o 96–160 de carne podrida. Prepara altares para todas las pilas."
+    }
+  ],
+  "read_by_default": true
+}

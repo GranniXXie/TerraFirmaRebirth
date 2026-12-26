@@ -1,0 +1,16 @@
+{
+  "name": "Грибной компостер",
+  "category": "tfc:beneath",
+  "icon": "beneath:unposter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Поставьте $(thing)грибной компостер$() возле гриба. Оставьте место для новых.$(br2)Правой кнопкой добавьте другой гриб, незерский нарост или слезу гаста. Рядом вырастут новые грибы. Первый не трогайте."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/unposter"
+    }
+  ],
+  "read_by_default": true
+}

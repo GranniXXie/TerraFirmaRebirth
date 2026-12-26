@@ -1,0 +1,46 @@
+{
+  "name": "Tomos y encantamientos",
+  "category": "tfc:beneath",
+  "icon": "beneath:tome",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Busca un $(thing)tomo$() en blanco en cofres de fortalezas, bastiones y portales en ruinas.$(br2)¿Quieres encantar un pico nuevo? Coloca tres altares antiguos a la misma altura, a cinco bloques o menos unos de otros."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "beneath:tome",
+      "link_recipes": false,
+      "text": "El tomo en blanco no tiene encantamiento. Una vez inscrito, brilla. Pasa el cursor para ver el encantamiento y su nivel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon el tomo en blanco en un $(l:beneath/ancient_altar)altar antiguo$() y el pico sin encantar en otro.$(br2)Con una amatista tallada, pulsa $(item)$(k:key.use)$() sobre el tomo. Al acertar, se gasta la gema y se fijan el encantamiento y su nivel. Para repetir necesitas otro tomo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un pico limita las opciones a encantamientos válidos para él. Con dos objetos solo sirven los comunes a ambos.$(br2)¿No hay ninguno? Retira el segundo objeto y vuelve a probar. Sin objetos puede salir algo inútil para el pico."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cuando desaparezcan las partículas, recoge el tomo con la mano vacía y lee la $(thing)ofrenda$() y la cantidad.$(br2)Pagarás lo mismo cada vez. La página siguiente muestra cuatro grupos posibles. Lleva solo el objeto que indica el tomo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "16–36 de carbón maldito, baba, piel maldita o huesos.$(br)3–10 de polvo de blaze, crema de magma, cuarzo, perlas de ender o azufre.$(br)8–13 lágrimas de ghast, obsidiana llorosa o varas de blaze.$(br)1 calavera de esqueleto del Wither, estrella del Nether o lingote de acero rojo o azul."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada tomo tiene $(thing)entre uno y cinco usos$(). Cada encantamiento exitoso gasta uno. El tomo desaparece tras el último.$(br2)El castigo se repite con cada uso. Si aparecen enemigos, trabaja lejos de casa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Deja el pico en su altar, devuelve el tomo al de al lado y pon la ofrenda en el tercero.$(br2)Para varios tomos, añade altares para todos y sus ofrendas. Con otra amatista tallada, pulsa $(item)$(k:key.use)$() en el $(thing)altar del pico$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se aplican de una vez los encantamientos válidos, compatibles y pagados. Se omiten los incompatibles o sin pago.$(br2)Una vez encantado el pico, no podrás añadir otro tomo de esta forma. Comprueba las ofrendas antes de empezar."
+    }
+  ],
+  "read_by_default": true
+}

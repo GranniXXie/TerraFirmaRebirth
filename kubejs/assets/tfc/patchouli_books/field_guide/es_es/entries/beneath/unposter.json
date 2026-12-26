@@ -1,0 +1,16 @@
+{
+  "name": "Compostador de setas",
+  "category": "tfc:beneath",
+  "icon": "beneath:unposter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pon un $(thing)compostador de setas$() junto a la primera seta. Deja sitio para que salgan más.$(br2)Añade otra seta, una verruga del Nether o una lágrima de ghast con el botón derecho. El contenido se gasta al propagarse las setas. Conserva la primera."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/unposter"
+    }
+  ],
+  "read_by_default": true
+}

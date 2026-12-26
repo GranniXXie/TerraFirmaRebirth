@@ -1,0 +1,50 @@
+{
+  "name": "下界锻炉",
+  "category": "tfc:beneath",
+  "icon": "beneath:cursecoal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "备好 21 块狱岩砖、63 块$(l:beneath/ores_and_minerals#cursecoal)诅咒煤$()和 4 个黑石引水桥，另备引熔岩的通道。$(br2)底层用九块砖铺满 3×3。第二层在外围摆 5×5 的框，每边中间三格放砖，四角各放一个引水桥。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "ZXXXZ",
+            "XYYYX",
+            "XY0YX",
+            "XYYYX",
+            "ZXXXZ"
+          ],
+          [
+            "     ",
+            " XXX ",
+            " XXX ",
+            " XXX ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "Z": "beneath:blackstone_aqueduct[fluid=lava]",
+          "Y": "beneath:hellforge_side",
+          "0": "beneath:hellforge",
+          "X": "beneath:hellbricks"
+        }
+      },
+      "name": "下界锻炉",
+      "text": "图中是成炉后的样子。点火前，中间九格都要堆煤。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先看四角有没有熔岩。中间九格$(thing)每格$()至少堆七层$(l:beneath/ores_and_minerals#cursecoal)诅咒煤$()，上方留空。$(br2)拿起火器对准最中间那一堆点火。点不着？逐堆数一次，查查四角有没有断流，别漏了底层的砖。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一成炉就添燃料。能放原料的 18 格也放燃料，还有 4 格放容器。界面里的熔岩柱表示炉温。$(br2)火灭了，放进木炭或诅咒煤，拿起火器再点。"
+    }
+  ],
+  "read_by_default": true
+}

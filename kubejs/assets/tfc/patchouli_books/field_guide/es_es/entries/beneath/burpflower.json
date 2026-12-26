@@ -1,0 +1,20 @@
+{
+  "name": "Flor eructante",
+  "category": "tfc:beneath",
+  "icon": "beneath:burpflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ponte donde irán los ladrillos y planta una $(thing)flor eructante$() en netherrack llana. Mirará hacia ti.$(br2)Ponte detrás y usa $(thing)azufre$() en el suelo junto a la flor. Reserva la casilla delantera para el material."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca delante un bloque de ladrillos del Nether. Espera a que la flor amarillee y eructe. Cuando las juntas se enrojezcan, cambia el bloque por otro.$(br2)Cada éxito tiene un 2% de probabilidad de gastar el azufre. Revisa la parte trasera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los ladrillos del Nether se vuelven $(thing)infernales$(). La pila de carbón vegetal pasa a ser de $(l:beneath/ores_and_minerals#cursecoal)carbón maldito$() sin perder altura.$(br2)La tierra de almas labrada debajo tiene prioridad. Gana cinco puntos de $(thing)putrefacción$() hasta el 20%."
+    }
+  ],
+  "read_by_default": true
+}

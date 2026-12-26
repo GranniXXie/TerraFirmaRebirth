@@ -1,0 +1,16 @@
+{
+  "name": "A first trip to the Nether",
+  "category": "tfc:beneath",
+  "icon": "beneath:warped_thatch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mark the portal coordinates as soon as you cross. Shelter it behind a fireproof wall and leave a way back.$(br2)See yellow patches on the netherrack? That’s sulfur. Switch to a copper shovel before you touch it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep your first trip short. Turn back while the waterskin is still cool and you still have water to drink.$(br2)Watch for a $(thing)burpflower$() leaning to one side. Take one home to turn charcoal into cursecoal for your forge."
+    }
+  ],
+  "read_by_default": true
+}

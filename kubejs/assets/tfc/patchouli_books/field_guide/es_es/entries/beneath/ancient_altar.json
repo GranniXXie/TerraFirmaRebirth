@@ -1,0 +1,50 @@
+{
+  "name": "Altares antiguos",
+  "category": "tfc:beneath",
+  "icon": "beneath:lost_page",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Busca $(thing)páginas perdidas$() en cofres de fortalezas, bastiones y portales en ruinas.$(br2)Prepara dos altares y dos amatistas talladas. El altar izquierdo será para la página y el derecho para el pago."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/ancient_altar",
+      "text": "Pulsa $(item)$(k:key.use)$() para colocar una pila. Retírala con la mano vacía."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada altar lleva seis bloques de piedra negra, un lingote de oro y dos bloques de arena negra.$(br2)Junta cuatro guijarros de piedra negra en un cuadro de 2×2. Si tienes hollín y adoquines, usa la primera receta de la página siguiente."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_from_soot",
+      "recipe2": "beneath:crafting/polished_blackstone_bricks_from_soot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Revela la página.$()$(br2)Pon la página y pulsa $(item)$(k:key.use)$() en el altar con una amatista tallada. Se gasta una gema. Al desaparecer las partículas, recupera la página. Con ella en la mano pulsa $(item)$(k:key.use)$() al aire.$(br2)El diamante tallado sirve. El rubí tallado no."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lee el $(thing)coste$(), la $(thing)recompensa$() y el $(thing)castigo$(). Se fijan al revelar la página. Dos páginas con el mismo coste pueden dar recompensas distintas.$(br2)La nuestra pedía 64 carbones malditos por 16 bituminosos y una plaga de lepismas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Devuelve la página a la izquierda. Pon los demás altares a la misma altura, a cinco bloques o menos en cada eje horizontal.$(br2)Reparte el $(thing)pago$() entre ellos, una pila por altar. El sobrante se queda. Si falta algo, sufrirás daño."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pulsa $(item)$(k:key.use)$() en el altar de la página con otra amatista tallada. Recoge los objetos encima del altar.$(br2)En la superficie la $(thing)recompensa$() se reduce a la mitad. Se redondea hacia abajo, con un mínimo de uno. Recibiríamos ocho carbones en vez de dieciséis."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El castigo puede estar oculto. Deja una salida.$(br2)La $(thing)codicia$() consume la página y el pago sin recompensa. La $(thing)bendición$() duplica la recompensa. La $(thing)descomposición$() trae esqueletos del Wither y su efecto. Hazlo lejos de casa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "¿Qué conviene guardar? Consulta la $(l:beneath/list_of_sacrifices)lista de intercambios$(). Las cantidades exactas figuran en tu página."
+    }
+  ],
+  "read_by_default": true
+}

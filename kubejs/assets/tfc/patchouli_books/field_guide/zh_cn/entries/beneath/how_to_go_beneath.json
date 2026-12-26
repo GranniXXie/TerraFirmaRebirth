@@ -1,0 +1,20 @@
+{
+  "name": "献祭开门",
+  "category": "tfc:beneath",
+  "icon": "minecraft:flint_and_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在远离家园的空地上，拿七块$(thing)镀金块$()摆个留口的方框。分开放置的金锭堆也行，一堆只算一个位置。$(br2)把群峦的猪、山羊或绵羊引到中央。备好群峦镰刀，先看下一页再动手。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "让同伴退远，远处设好重生点。主手拿镰刀击杀动物。$(br2)威力 10 的爆炸以$(thing)你脚下$()为中心，还会起火。你会短暂失明、反胃。动物旁有雷击，最多出现八只僵尸疣猪兽。等安全了再回来找门。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "找不到门？从动物脚下往四方各数五格，再查下两格到上三格。祭品得在这块范围内占七个位置。$(br2)要交换物资，读$(l:beneath/ancient_altar)远古祭坛$()，不用再杀牲畜。"
+    }
+  ],
+  "read_by_default": true
+}

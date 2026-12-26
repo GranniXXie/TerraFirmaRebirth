@@ -1,0 +1,50 @@
+{
+  "name": "Forja infernal",
+  "category": "tfc:beneath",
+  "icon": "beneath:cursecoal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Reúne 21 bloques de ladrillos infernales, 63 de $(l:beneath/ores_and_minerals#cursecoal)carbón maldito$(), 4 acueductos de piedra negra y canales para lava.$(br2)Haz una base de 3×3. Encima, un borde de 5×5 con tres bloques por lado y acueductos en las esquinas."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "ZXXXZ",
+            "XYYYX",
+            "XY0YX",
+            "XYYYX",
+            "ZXXXZ"
+          ],
+          [
+            "     ",
+            " XXX ",
+            " XXX ",
+            " XXX ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "Z": "beneath:blackstone_aqueduct[fluid=lava]",
+          "Y": "beneath:hellforge_side",
+          "0": "beneath:hellforge",
+          "X": "beneath:hellbricks"
+        }
+      },
+      "name": "Forja infernal",
+      "text": "Así queda la forja. Para encenderla necesitas nueve pilas de carbón.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Comprueba la lava en las cuatro esquinas. Apila siete capas de $(l:beneath/ores_and_minerals#cursecoal)carbón maldito$() o más en $(thing)cada$() casilla interior. Deja aire encima.$(br2)Enciende el centro. Si falla, revisa cada pila, la lava y la base."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Añade combustible enseguida. Comparte 18 huecos con los materiales. Otros cuatro son para vasijas. La barra de lava marca la temperatura.$(br2)Si se apaga, añade carbón vegetal o maldito y vuelve a encenderla."
+    }
+  ],
+  "read_by_default": true
+}

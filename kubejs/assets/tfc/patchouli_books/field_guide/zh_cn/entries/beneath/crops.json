@@ -1,0 +1,53 @@
+{
+  "name": "灵魂耕地与作物",
+  "category": "tfc:beneath",
+  "icon": "beneath:gleamflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在下界用锄头锄$(thing)灵魂土$()，就有了灵魂耕地。把种子种下，给作物至少 12 级的光照。$(br2)拿锄头对着地看，能读出死亡、毁灭、腐烂、悲伤、火焰五种养分。耗光的那一项会暂时消失。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每种作物补一种养分，消耗另外四种。收完绯红根，试种一茬鬼魂椒，正好用掉刚补的腐烂。$(br2)五种作物成熟后都可以收，别一直留在地里。过了收获期，植株会退回幼苗。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)每份肥料能补多少？$()$(br2)硫磺补 20% 腐烂、10% 火焰。$(br)火药补 60% 毁灭、40% 死亡、10% 火焰。$(br)恶魂之泪补 30% 悲伤。$(br)烈焰粉补 20% 火焰。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "宝箱里还会有纯净的养分，每份补对应的一项 10%。五种各取一份合成$(thing)痛苦的养料$()，一次把五种各补 10%。$(br2)鬼魂椒和微光花种子可以在要塞和堡垒的箱子里找。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "采野生的绯红、诡异菌索有机会得到种子，别用剪刀。要塞的下界疣也会掉种子。$(br2)种绯红根补腐烂，种诡异根补毁灭，种下界疣补死亡。两种根成熟后收获对应菌索，再留种。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:gleamflower"
+        }
+      },
+      "name": "微光花",
+      "text": "生长时补火焰。收下微光花，可以拿去照亮小路。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "beneath:ghost_pepper",
+      "link_recipes": false,
+      "text": "鬼魂椒能当蔬菜吃。它生长时补悲伤，下一茬换种别的作物就能用上。"
+    }
+  ],
+  "read_by_default": true
+}

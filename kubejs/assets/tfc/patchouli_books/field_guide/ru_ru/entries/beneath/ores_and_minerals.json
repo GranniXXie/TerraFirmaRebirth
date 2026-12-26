@@ -1,0 +1,112 @@
+{
+  "name": "Руды Незера",
+  "category": "tfc:beneath",
+  "icon": "beneath:ore/normal_nether_gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Проверьте незерак геологическим молотком. Отметьте находку и возьмите пробы в разных направлениях.$(br2)Незерак сам не обвалится. Под чернитом, базальтом и кирпичами крепости проверьте опоры. Незераковый булыжник осыпается."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "nether_gold",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/normal_nether_gold"
+        }
+      },
+      "name": "Золото Незера",
+      "text": "Золото и пирит ищите на Y=64–127. Ещё золото есть на Y=1–32.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "cursecoal",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/nether_cursecoal"
+        }
+      },
+      "name": "Проклятый уголь",
+      "text": "Ищите в незераке на Y=80–127. Для $(l:beneath/hellforge)адского горна$() нужно 63 куска.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "sylvite",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/blackstone_sylvite"
+        }
+      },
+      "name": "Сильвин в черните",
+      "text": "Проверяйте чернит на Y=1–127.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "quartz",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "minecraft:nether_quartz_ore"
+        }
+      },
+      "name": "Кварц Незера",
+      "text": "Ищите белые жилки в незераке на Y=1–127.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "slimed_netherrack",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/slimed_netherrack"
+        }
+      },
+      "name": "Слизистый незерак",
+      "text": "Ищите зелёные пятна на Y=35–120. Сырую слизь оставьте для утраченных страниц.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true
+}

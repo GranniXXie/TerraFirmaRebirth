@@ -1,0 +1,6 @@
+{
+  "beneath.punishment": "The ritual brought you... %s",
+  "beneath.enum.punishment.withering": "Withering! Watch for wither skeletons.",
+  "beneath.enum.punishment.greed": "Greed! The page and payment are lost. No reward.",
+  "beneath.sacrifice.error": "The nearby altars do not hold enough material."
+}

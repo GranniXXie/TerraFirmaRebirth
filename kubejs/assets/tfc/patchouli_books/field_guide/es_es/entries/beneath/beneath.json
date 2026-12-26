@@ -1,0 +1,16 @@
+{
+  "name": "Primer viaje al Nether",
+  "category": "tfc:beneath",
+  "icon": "beneath:warped_thatch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Anota las coordenadas del portal al cruzar. Rodéalo con un muro que no arda y deja un paso para volver.$(br2)¿Ves manchas amarillas en la netherrack? Es azufre. Cambia a una pala de cobre antes de tocarlo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Haz una primera visita breve. Da la vuelta mientras la cantimplora siga fría y te quede agua para beber.$(br2)Busca una $(thing)flor eructante$() inclinada hacia un lado. En casa convertirá el carbón vegetal en carbón maldito para la forja."
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Drinking water",
+  "category": "tfc:beneath",
+  "icon": "beneath:juicer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seal fresh water in a barrel. It keeps in the Nether but evaporates if poured out.$(br2)If you’re picking mushrooms along the way, make a $(thing)juicer$() for drinking. Keep a separate cold waterskin for cooling."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/juicer",
+      "text": "Right-click the air with an empty juicer. Insert mushrooms. Each gives 50 mB. Five fill it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Crimson and warped fungi and fruit work too. Capacity is 250 mB.$(br2)Close the menu and hold use to drink. With water inside, you drink instead of opening the slot. Finish loading before you close the menu."
+    }
+  ],
+  "read_by_default": true
+}

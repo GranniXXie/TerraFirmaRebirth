@@ -1,0 +1,24 @@
+{
+  "name": "Lost page trades",
+  "category": "tfc:beneath",
+  "icon": "tfc:gem/diamond",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Reveal a page at an $(l:beneath/ancient_altar)ancient altar$(). The left side of each line is the cost. The right side is a possible reward.$(br2)One material can lead to several rewards. Check the page before hauling supplies."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Rich ores$()$(br)Raw slime → garnierite$(br)Gold chunk → native gold$(br)Crackrack rock → cassiterite$(br)Cursed hide → sphalerite$(br2)$(thing)Other minerals$()$(br)Cursecoal → bituminous coal$(br)Cursecoal → sulfur"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Materials$()$(br2)Cursed hide → large raw hide$(br)Cobblestone → blackstone$(br)Crimson straw → straw$(br)Warped straw → compost$(br)Netherrack → blackstone brick"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Gems$()$(br2)Raw slime → cut diamond$(br)Rotten flesh → cut ruby$(br2)Allow for 200–500 raw slime or 96–160 rotten flesh. Check the page and build enough altars to hold every stack."
+    }
+  ],
+  "read_by_default": true
+}
