@@ -75,6 +75,18 @@
           "type": "minecraft:item",
           "name": "beneath:pure_decay",
           "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beneath:lost_page"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beneath:lost_page"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beneath:tome"
         }
       ]
     },
@@ -179,6 +191,14 @@
             }
           ],
           "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beneath:lost_page"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beneath:tome"
         }
       ]
     }
