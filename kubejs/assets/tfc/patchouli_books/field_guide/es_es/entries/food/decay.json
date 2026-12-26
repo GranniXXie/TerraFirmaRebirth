@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "La fecha indica cuándo se echará a perder la comida. Entre paréntesis verás cuánto tiempo queda.$(br2)Empieza con comida fresca. Ni la sal, ni el fuego, ni el vinagre recuperan la comida podrida."
+      "text": "La fecha de caducidad y el tiempo restante aparecen al señalar la comida. Ni la sal, ni el calor ni el vinagre salvan la comida podrida.$(br2)En tu inventario, apunta a una pila parcial y pulsa $(thing)$(k:tfc.key.stack_food)$(). Lo podrido queda aparte. Se usa la fecha más próxima. Al fabricar, sepáralo tú."
     },
     {
       "type": "patchouli:text",

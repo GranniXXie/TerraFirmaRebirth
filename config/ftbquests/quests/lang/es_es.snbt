@@ -2362,7 +2362,9 @@
 	quest.3DFC64CF4AB70D66.quest_subtitle: "Deja que se caliente"
 	quest.3DFC64CF4AB70D66.title: "Aparatos eléctricos"
 	quest.3E20E2E7B5C1A827.quest_desc: [
-		"Pasa el polvo sucio por el mismo canal para obtener polvo limpio. Recoge antes los trozos de la primera tanda para que no se mezclen."
+		"Muele el trozo de cobre lavado en el molino manual para obtener polvo sucio. Recoge los trozos que queden y echa el polvo al mismo canal. Saldrán polvo de cobre nativo y arena roja. Recoge el polvo para completar la misión."
+		"&6Fíjate en el nombre&r A veces sale un montoncito de polvo extra, Dirty Pile Copper. El canal no lo admite. Junta cuatro en la cuadrícula de fabricación y lava el polvo sucio resultante."
+		"El polvo de casiterita también sirve. Al lavar polvo sucio de cinabrio o criolita obtienes redstone, y con el de azufre obtienes azufre. Ni la redstone ni el azufre cuentan para esta misión."
 	]
 	quest.3E20E2E7B5C1A827.title: "Segundo lavado"
 	quest.3EC674D6F7C27E47.quest_desc: [
@@ -2479,7 +2481,8 @@
 		"{image:kubejs:textures/quests/atlas/rinse_line.png width:200 height:113 align:center fit:true}"
 		"Justo después, un bloque más abajo, coloca la cabecera del canal de lavado mirando aguas abajo. El canal ocupa dos bloques. Deja la salida otro bloque más abajo, justo después del extremo bajo."
 		"{image:kubejs:textures/quests/atlas/rinse_mouth.png width:200 height:113 align:center fit:true}"
-		"Cuando salga agua por abajo, tira un trozo de mena con roca en la parte alta. Recoge el resultado abajo al cabo de unos cinco segundos. ¿No corre el agua? Vuelve a contar desde el origen."
+		"Cuando salga agua por abajo, tira un trozo de cobre con roca en la parte alta. Recoge el trozo lavado y la piedra en la salida. Con carga continua se lava una pieza cada cinco segundos aproximadamente. Si tiraste una pila, mira si queda material arriba. ¿No sale agua? Cuenta desde el origen y despeja la salida."
+		"&6Recoge la producción&r Deja libre el bloque de salida para el agua. Justo debajo de ese bloque de agua, coloca una tolva con la boca de descarga hacia un cofre. El cofre solo no recoge nada. Si no tienes tolva o ambos están llenos, recoge lo que flota antes de que desaparezca."
 	]
 	quest.4302389524B381E8.quest_subtitle: "Cuenta el origen como uno"
 	quest.4302389524B381E8.title: "Esclusa"
@@ -2823,6 +2826,8 @@
 	quest.4B92A8A1B66D3449.quest_subtitle: "CaCO3"
 	quest.4B9C11A6C3097BD9.quest_desc: [
 		"Al volver a casa, revisa la carne y la fruta. Cómete hoy lo que esté a punto de echarse a perder. Trilla las espigas antes de guardarlas. El grano aguantará mientras te ocupas de la fruta."
+		"&6¿Las manzanas ocupan varias casillas?&r Busca «Apilar alimentos» en los controles. Abre tu inventario, apunta a una pila incompleta y pulsa esa tecla. Las podridas quedan aparte. La pila conserva la fecha de caducidad más próxima."
+		"Guarda aparte las nuevas si las quieres para más tarde. También puedes poner una manzana en cada casilla de fabricación. Retira antes las podridas o se echarán a perder todas."
 		"¿Solo tienes una vasija grande? Guarda la comida y séllala. Cuando reúnas agua salada y vinagre podrás encurtir la carne. Aprovecha el buen tiempo para secar la fruta al sol."
 		"&6Mira las etiquetas&r Del mar sacas agua salada. Mezcla nueve partes de agua salada con una de vinagre para preparar salmuera. Primero sella la comida en salmuera y después en vinagre para encurtirla. Añadir sal directamente a la carne da carne salada."
 	]
@@ -3086,7 +3091,7 @@
 	quest.53072FE9D8040846.quest_subtitle: "Claro como el cristal"
 	quest.534302DF25F41154.quest_desc: [
 		"¿Por qué lavar dos veces? El primer lavado separa la roca. Al moler queda al descubierto el barro que quitarás en el segundo lavado."
-		"Prueba con una mena. Martillo → canal de lavado → molino manual → otra vez el canal. El polvo limpio ya se puede fundir."
+		"Prueba con una mena de cobre nativo de calidad normal. Martillo → canal de lavado → molino manual → otra vez el canal. El polvo de cobre nativo resultante se puede fundir para obtener cobre."
 		"{image:kubejs:textures/quests/atlas/rinse_job.png width:200 height:113 align:center fit:true}"
 		"Si te falta sitio, comprime el polvo en gránulos y briquetas. Ahorras espacio y conservas la misma cantidad de metal."
 	]
@@ -5464,7 +5469,10 @@
 	quest.44379162B8287336.title: "Un enganche al frente"
 	quest.0E74A7D143728B96.quest_desc: [
 		"Selecciona el bastidor, los ejes y el enganche con superpegamento o pegamento de miel. Mantén pulsado el botón derecho y tira de la palanca del ensamblador físico. Monta el carro antes de traer los animales."
-		"Trae una rienda por animal y otra de repuesto. Acércalos justo delante del enganche y haz clic derecho en el aro para sujetarlos uno a uno. Con la rienda de repuesto en la mano principal, haz clic derecho hacia el tiro desde cerca y sube al carro."
+		"Trae una rienda por animal y otra para ti. Acerca los animales a la parte delantera del enganche. Haz clic derecho en el aro para engancharlos de uno en uno."
+		"{image:kubejs:textures/quests/atlas/cart_turn.png width:200 height:113 align:center fit:true}"
+		"Con la rienda de repuesto en la mano principal, acércate, haz clic derecho hacia el tiro y sube al carro. Cuando veas dos líneas finas entre tus manos y el arnés, ya tienes las riendas."
+		"{image:kubejs:textures/quests/atlas/cart_coast.png width:200 height:113 align:center fit:true}"
 		"Por defecto W avanza, S retrocede, A y D giran y la barra espaciadora frena. Mantén la tecla de agacharte para caminar. Cambia de objeto o aléjate para soltar las riendas."
 		"Si vuelcas, baja, agáchate y haz clic derecho con la mano vacía en cualquier bloque del carro para enderezarlo. Da una vuelta, frena y marca la casilla."
 	]

@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The date in the tooltip tells you when the food spoils. For a quicker check, read the time left in parentheses.$(br2)Start with fresh food. Salt, cooking and vinegar will not rescue a rotten meal."
+      "text": "The tooltip shows the expiry date and time left. Salt, heat and vinegar won’t rescue spoiled food.$(br2)Open your inventory. Hover over a partial stack and press $(thing)$(k:tfc.key.stack_food)$(). This skips spoiled food and keeps the earliest expiry. In the crafting grid, remove rotten food yourself first."
     },
     {
       "type": "patchouli:text",

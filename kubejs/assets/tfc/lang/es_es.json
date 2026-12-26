@@ -195,5 +195,6 @@
   "item.tfc.gem.diamond": "Diamante tallado",
   "item.tfc.gem.ruby": "Rubí tallado",
   "item.tfc.gem.lapis_lazuli": "Lapislázuli tallado",
-  "item.tfc.gem.emerald": "Esmeralda tallada"
+  "item.tfc.gem.emerald": "Esmeralda tallada",
+  "tfc.key.stack_food": "Apilar alimentos"
 }

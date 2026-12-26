@@ -1,5 +1,7 @@
 {
   "item.tfc_ie_addon.treated_wood_lumber": "Pieza de madera tratada",
   "item.tfc_ie_addon.mold_sheet": "Molde para láminas",
-  "tfc.recipe.barrel.tfc_ie_addon.barrel.treated_wood_lumber": "Madera tratada"
+  "tfc.recipe.barrel.tfc_ie_addon.barrel.treated_wood_lumber": "Madera tratada",
+  "block.tfc_ie_addon.ore.small_galena": "Galena pequeña",
+  "item.tfc_ie_addon.ore.small_galena": "Galena pequeña"
 }

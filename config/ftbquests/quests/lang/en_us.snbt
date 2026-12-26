@@ -2362,7 +2362,9 @@
 	quest.3DFC64CF4AB70D66.quest_subtitle: "Let it warm up"
 	quest.3DFC64CF4AB70D66.title: "Electric Appliances"
 	quest.3E20E2E7B5C1A827.quest_desc: [
-		"Run the dirty dust through the same sluice again to get clean powder. Pick up the last few chunks first so you don’t mix the batches."
+		"Grind a washed copper chunk in the quern to get Dirty Dust Copper. Collect the remaining chunks, then drop the dust onto the same sluice. This time you get Native Copper Powder and red sand. Pick up the powder for the quest."
+		"&6Check the name&r Copper sometimes yields Dirty Pile Copper as a bonus. The sluice won’t accept these piles. Craft four together to get one Dirty Dust Copper, then wash it."
+		"Cassiterite Powder also counts. Washing dirty cinnabar or cryolite dust gives redstone, and dirty sulfur dust gives sulfur. Neither redstone nor sulfur completes this quest."
 	]
 	quest.3E20E2E7B5C1A827.title: "Second Washing"
 	quest.3EC674D6F7C27E47.quest_desc: [
@@ -2479,7 +2481,8 @@
 		"{image:kubejs:textures/quests/atlas/rinse_line.png width:200 height:113 align:center fit:true}"
 		"Put the high end of the sluice just beyond that film and one block lower, facing downstream. The sluice takes up two blocks. Leave the next space another block down for the outlet."
 		"{image:kubejs:textures/quests/atlas/rinse_mouth.png width:200 height:113 align:center fit:true}"
-		"Once water appears at the outlet, drop one rocky chunk on the high end. Look for the result at the bottom after about five seconds. No flow? Count again, including the source."
+		"Once the outlet fills, drop a rocky copper chunk onto the high end. Pick up the washed chunk and loose rock downstream. A steady run processes one piece about every five seconds. If you dropped a stack, check the high end for a queue. No water? Count from the source again and clear the outlet."
+		"&6Catch the drops&r Leave the outlet block free for water. Put a hopper directly underneath that water, with its spout pointing into a chest. A chest alone won’t collect anything. If you lack a hopper or both containers are full, pick up the floating drops before they despawn."
 	]
 	quest.4302389524B381E8.quest_subtitle: "Count the source as one"
 	quest.4302389524B381E8.title: "Sluice"
@@ -2823,6 +2826,8 @@
 	quest.4B92A8A1B66D3449.quest_subtitle: "CaCO3"
 	quest.4B9C11A6C3097BD9.quest_desc: [
 		"Check the meat and fruit when you get home. Eat what’s close to spoiling today. Thresh the grain and store it. It will keep while you deal with the fruit."
+		"&6Apples taking up too many slots?&r Different batches can stack separately. Look up Stack Food in Controls. Open your inventory, hover over a partial stack and press that key. It skips rotten apples and keeps the earliest expiry."
+		"Save the newest apples for later by keeping them separate. You can also combine apples in the crafting grid, one per slot. Remove rotten ones first or the whole batch will spoil."
 		"Only have a large vessel? Put the food inside and seal it. Save the meat for pickling when you have salt water and vinegar. On a clear day lay the fruit out to dry."
 		"&6Check the labels&r The sea gives salt water. Mix nine parts salt water with one part vinegar for brine. Food sealed in brine becomes Brined. Seal it again in vinegar for Pickled. Salt applied directly to meat gives Salted."
 	]
@@ -3086,7 +3091,7 @@
 	quest.53072FE9D8040846.quest_subtitle: "Crystal clear"
 	quest.534302DF25F41154.quest_desc: [
 		"Why wash it twice? The first wash separates the rock. Grinding exposes the dirt you’ll wash away the second time."
-		"Try one piece of ore. Hammer → sluice → quern → sluice again. The clean powder at the end is ready to melt."
+		"Try a piece of normal native copper ore. Hammer → sluice → quern → sluice again. You can melt the resulting Native Copper Powder into copper."
 		"{image:kubejs:textures/quests/atlas/rinse_job.png width:200 height:113 align:center fit:true}"
 		"Press it into pellets and briquettes when storage gets tight. That saves space without adding any metal."
 	]
@@ -5464,7 +5469,10 @@
 	quest.44379162B8287336.title: "A hitch up front"
 	quest.0E74A7D143728B96.quest_desc: [
 		"Select the light frame, axles and hitch with Super Glue or Honey Glue. Hold right-click and pull the Physics Assembler lever to assemble the cart."
-		"Lead each animal close to the front of the hitch and right-click the hitch. Bring a lead per animal and keep a spare in your main hand. Right-click toward the team from nearby, then step aboard."
+		"Bring one lead per animal and one for yourself. Lead each animal close to the front of the hitch and right-click the ring to harness it."
+		"{image:kubejs:textures/quests/atlas/cart_turn.png width:200 height:113 align:center fit:true}"
+		"Keep the spare lead in your main hand. Stand close, right-click towards the team, then step aboard. Look for the two thin lines running from your hands to the harness. You’re holding the reins."
+		"{image:kubejs:textures/quests/atlas/cart_coast.png width:200 height:113 align:center fit:true}"
 		"By default, W drives forward, S reverses, A and D steer, and Space brakes. Hold sneak to move on foot. Switch items or walk away to let go."
 		"If you tip over, get off and sneak-right-click any cart block with an empty hand to right it. Tick the box once you've driven a lap and stopped."
 	]
