@@ -232,5 +232,6 @@
   "block.tfc.firebox": "Fogón",
   "tfc.tooltip.firebox.time_to_heat": "Calentando %s bloques en %s",
   "tfc.tooltip.firebox.heated": "Bloques calentados: %s",
-  "tfc.tooltip.firebox.no_heat": "No hay espacio para calentar encima del fogón"
+  "tfc.tooltip.firebox.no_heat": "No hay espacio para calentar encima del fogón",
+  "tfc.jade.time_left": "Tiempo restante: %s"
 }

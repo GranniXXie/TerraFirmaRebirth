@@ -112,5 +112,11 @@
   "firmalife.tooltip.food_trait.rancid_smoked": "Mal ahumado",
   "firmalife.jade.has_firepit": "Hay una hoguera debajo",
   "firmalife.jade.no_firepit": "No hay hoguera debajo",
-  "item.firmalife.blue_mold": "Moho azul"
+  "item.firmalife.blue_mold": "Moho azul",
+  "block.firmalife.drying_mat": "Esterilla de secado",
+  "block.firmalife.solar_drier": "Secador solar",
+  "firmalife.block_entity.drying_mat": "Esterilla de secado",
+  "firmalife.block_entity.solar_drier": "Secador solar",
+  "config.jade.plugin_firmalife.drying_mat": "Esterilla de secado",
+  "config.jade.plugin_firmalife.solar_drier": "Secador solar"
 }
