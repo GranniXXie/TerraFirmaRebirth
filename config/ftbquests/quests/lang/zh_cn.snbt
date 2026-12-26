@@ -90,6 +90,7 @@
 	quest.00EBCE85242695EF.title: "冷汗"
 	quest.012786034E6351BF.quest_desc: [
 		"收来的第一把种子，先别一股脑儿全撒了。我一般在家门口锄几块地，拿锄头看一眼水分和气温，再对照种子上的要求。"
+		"{image:kubejs:textures/quests/atlas/farm_sow.png width:200 height:113 align:center fit:true}"
 		"先种一小块，余下的种子收好。作物开始长了，再沿着水边扩地，留一畦轮作。缺木头就在旁边育树苗，找果子时带上刀和斧头。"
 		"等你开始琢磨怎么把西红柿留到冬天，再来看看温室和「食品保存」。"
 	]
@@ -240,7 +241,9 @@
 	quest.0405DAAE5B61A651.title: "其他的攻略"
 	quest.0436DD294285DBC9.quest_desc: [
 		"任务先看你有没有剪刀。做铜剪刀就行，把两片没装柄的铜刀刃加热到能焊接的温度，放上砧，加助焊剂焊在一起。"
-		"拿新鲜谷粒喂羊，亲密度超过 15%，等毛长齐，手持剪刀右键剪。没剪下来先看看上次是什么时候剪的，绵羊要等 168,000 刻才长回来。"
+		"{image:kubejs:textures/quests/atlas/barn_wool.png width:200 height:113 align:center fit:true}"
+		"拿新鲜谷粒喂羊，亲密度达到 15%，等毛长齐，手持剪刀右键剪。没剪下来先看看上次是什么时候剪的，绵羊要等 168,000 刻才长回来。"
+		"{image:kubejs:textures/quests/atlas/barn_shorn.png width:200 height:113 align:center fit:true}"
 		"有小羊的话从小喂，亲密度超过 99% 时一次能剪两份羊毛。"
 	]
 	quest.0436DD294285DBC9.quest_subtitle: "羊没说它有意见"
@@ -522,6 +525,7 @@
 	quest.0BD0439BCE9C2B81.quest_desc: [
 		"&6想养狗&r　野狼吃新鲜肉。变成狗以后，还是喂肉，生的熟的都行，连腐烂的也肯吃。拿谷粒或蔬菜哄它就白跑一趟了。"
 		"&6想养猫&r　豹猫吃新鲜生鱼。变成猫以后，改喂谷粒、熟肉、乳制品或熟鱼，别喂腐烂的。"
+		"{image:kubejs:textures/quests/atlas/barn_wild.png width:200 height:113 align:center fit:true}"
 		"&6分两段喂&r　先喂野生的，每次成功加 10 个百分点，两顿要隔 24,000 刻以上。等它变成狗或猫，再由想当主人的玩家亲手喂到亲密度超过 15%。空手潜行右键，能打开宠物命令就认主了。"
 	]
 	quest.0BD0439BCE9C2B81.quest_subtitle: "人类最好的伙伴是？"
@@ -1029,6 +1033,7 @@
 	quest.1B29C064B62C5CCE.title: "河边用水车，山上架风车"
 	quest.1B4770643123E26F.quest_desc: [
 		"&6先弄匹马&r　马、驴、骡子都吃谷粒和水果，只要新鲜的。亲密度喂到超过 15%，找成年的，空手右键骑上去认主。要自己驾驭，给它装鞍。"
+		"{image:kubejs:textures/quests/atlas/barn_rides.png width:200 height:113 align:center fit:true}"
 		"&6剪一张鞍&r　拿皮革打开裁剪界面，上下两排各只留正中一格，中间三排全留。驴和骡子还能驮木箱或群峦大桶。"
 		"马和驴能生骡子，骡子自己不能生。想穿沙漠，还可以试试单峰骆驼和双峰骆驼。两种都吃新鲜谷粒和水果，双峰的还能剪毛。"
 	]
@@ -1047,6 +1052,7 @@
 	]
 	quest.1BFBC2F00C7974E8.quest_desc: [
 		"摘完苹果，空手打几块红苹果树叶。每块有一半机会掉一片「果树叶子」。想收叶子做垫子，就把剪刀和带精准采集的工具先收起来。"
+		"{image:kubejs:textures/quests/atlas/farm_branch.png width:200 height:113 align:center fit:true}"
 		"拿 3 片果树叶子横着摆一排，做一张干燥垫。想要树苗就得换斧头去砍侧枝了。"
 	]
 	quest.1C1BC469151DF73C.quest_desc: [
@@ -1064,6 +1070,7 @@
 	quest.1C1BC469151DF73C.title: "水车"
 	quest.1CCF818F5DA33242.quest_desc: [
 		"打开物品栏，用鼠标拿起小刀，右键点「充满的巢脾」。不习惯这样点，也可以把两样一起放进合成栏。"
+		"{image:kubejs:textures/quests/atlas/farm_knife.png width:200 height:113 align:center fit:true}"
 		"收好蜂蜡，再找找「刮过的巢脾」。蜂王还在蜂箱里，蜂蜜还在巢脾里。想吃蜜，拿去离心。"
 	]
 	quest.1CCF818F5DA33242.quest_subtitle: "留着刮过的巢脾"
@@ -1071,8 +1078,10 @@
 	quest.1CFD2728D3CFCDA4.title: "高岭土"
 	quest.1D31CA89AF9F2910.quest_desc: [
 		"&6这棵树能在家门口活吗？&r　先看当地年平均气温，再看根部水分。红苹果树要 −11.8 到 11.6°C，水分 16% 到 75%。下雨能补水，根边有淡水也能补，地太湿照样不行。"
+		"{image:kubejs:textures/quests/atlas/farm_apple_flowering.png width:200 height:113 align:center fit:true}"
 		"&6到了日子还没长&r　果树苗要等到生长月份才检查。到时候温度或水分不合适，小苗会变成枯灌木。想换个地方，趁早动手。"
 		"结了果，空手右键摘树叶上的果子，枝条留到下一季。要木头另种一片林子，果树不出原木。"
+		"{image:kubejs:textures/quests/atlas/farm_ripe.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1D31CA89AF9F2910.title: "果树栽培"
 	quest.1D8A3B061E9F7EA8.quest_desc: [
@@ -1125,6 +1134,7 @@
 	quest.1E66BAB348387E16.quest_desc: [
 		"&c这包肥先放远点。&r往普通堆肥桶里掺骨头、骨粉或生肉会把整桶弄坏。空手潜行右键清出来，捡起腐烂的堆肥。拿它右键作物，作物当场就死。"
 		"真想拿它留种，挑一株已经长熟的小麦。让它枯死，再打掉，能得 1–3 粒种子。未熟就弄死可就白等了。"
+		"{image:kubejs:textures/quests/atlas/farm_spoiled.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1E988359FD5A5E6A.quest_desc: [
 		"&6先领工具&r　勾选任务，再领取工程师护目镜和扳手。戴上护目镜，对着工作中的水车或风车轴承看。停转时，先检查哪些机器吃掉了应力。"
@@ -1552,7 +1562,9 @@
 	quest.2BB6A4E867BC5097.title: "桌布"
 	quest.2BD6562746D0B990.quest_desc: [
 		"鸡、鸭和鹌鹑都吃谷粒、水果、蔬菜、种子和面包。鸡和鹌鹑能吃腐烂的，鸭子可要新鲜的。"
-		"&6有母鸡就能吃鸡蛋&r　成年母禽亲密度超过 15%，有空巢箱能走到，就能下蛋。两枚蛋之间鹌鹑至少隔 28,000 刻，鸡 30,000 刻，鸭 32,000 刻。到点了还得等它自己进窝。"
+		"{image:kubejs:textures/quests/atlas/barn_eggs.png width:200 height:113 align:center fit:true}"
+		"&6有母鸡就能吃鸡蛋&r　成年母禽亲密度达到 15%，有空巢箱能走到，就能下蛋。两枚蛋之间鹌鹑至少隔 28,000 刻，鸡 30,000 刻，鸭 32,000 刻。到点了还得等它自己进窝。"
+		"{image:kubejs:textures/quests/atlas/barn_nest.png width:200 height:113 align:center fit:true}"
 		"&6要小鸡才找公鸡&r　让公母都达到繁殖条件，配对后下一枚蛋就能孵。打开巢箱，把要吃的和要留种的分开。"
 	]
 	quest.2BD6562746D0B990.title: "禽类"
@@ -1855,6 +1867,8 @@
 	quest.33E80491FC2DC2C8.title: "石锄"
 	quest.33F3478160739D5C.quest_desc: [
 		"&6这块田收什么？&r　小麦、玉米适合磨粉。黄麻泡水取纤维，纸莎草留着造纸。西瓜和南瓜能补水果。"
+		"看图认一认。左边结穗的是玉米，右边一排细长的秆子是黄麻。"
+		"{image:kubejs:textures/quests/atlas/farm_plants.png width:200 height:113 align:center fit:true}"
 		"花生、小扁豆、大豆适合轮作。木薯、萝卜可以换换口味，油菜能榨油。苜蓿留给冷地，适温 −32 到 8°C，水分至少 40%。"
 		"&a野生艾草&r　试着找平均气温 0–35°C、地下水 110–460 的地方，避开最密的林子。带回家种要看当地气温 0–30°C、水分 25%–75%。"
 		"&a找茶树&r　野生乌龙茶树和绿茶树的范围稍有不同，平均气温 −8 到 35°C、地下水 160–420。看见一丛艾草，再往周围林地里走走。"
@@ -1958,8 +1972,12 @@
 	quest.35EB4D21853E71CD.title: "浮空水晶"
 	quest.35EDA0570B25B5B7.quest_desc: [
 		"&6先交任务&r　背包里备好 1 个温室专用方块、1 块玻璃和 1 个种植盆。拿铜温室墙、橙色染色玻璃块和四槽种植盆就行。普通玻璃块也算，玻璃板不行。水培种植盆也能交。"
+		"图里这间占 7×7 格。四个角起到 3 格高，门前留条过道。我沿墙放了两排盆，每排 4 个。"
+		"{image:kubejs:textures/quests/atlas/farm_build.png width:200 height:113 align:center fit:true}"
 		"&6再验收温室&r　任务亮了，房子还得自己检查。四周封好，水平跨度最多 24 格，高度最多 8 格。屋顶至少一半是合格又见天的玻璃。防腐木、铜、铁、不锈钢可以混搭，省下造气象站的工夫。"
+		"{image:kubejs:textures/quests/atlas/farm_green.png width:200 height:113 align:center fit:true}"
 		"找处有天光的地方放盆，手持锄头看温室状态。盆和洒水器都能接收温室状态，空房在复查后可能就没了记录。保温材料怎么选，翻看「地窖」。"
+		"{image:kubejs:textures/quests/atlas/farm_inside.png width:200 height:113 align:center fit:true}"
 	]
 	quest.35EDA0570B25B5B7.title: "温室搭建"
 	quest.35F4AC7FB65C9134.quest_desc: [
@@ -2138,7 +2156,8 @@
 	quest.3BE8BA6DBF8C0672.quest_subtitle: "从岸上看，再潜下去"
 	quest.3BE8BA6DBF8C0672.title: "河面怎么了？"
 	quest.3C11714A5B52041C.quest_desc: [
-		"&6想收奶还是想添小牛？&r　挤奶、剪毛和下蛋，先把亲密度喂到超过 15%。要繁殖，公母都得成年，亲密度都到 30% 以上。"
+		"&6想收奶还是想添小牛？&r　挤奶、剪毛和下蛋，先把亲密度喂到 15%。要繁殖，公母都得成年，亲密度都到 30% 以上。"
+		"{image:kubejs:textures/quests/atlas/barn_pair.png width:200 height:113 align:center fit:true}"
 		"两只放在一起，饿了都喂饱，等它们自己配对。要是用槽喂，记得允许繁殖。母畜怀孕后，潜行靠近能看到提示。禽类配对后下的下一枚蛋会受精。"
 		"反复繁殖、挤奶、剪毛和下蛋都会让牲口变老。毛色发灰、看不出神采的时候，该让下一代接班了。趁幼崽还小就开始喂。"
 	]
@@ -2254,6 +2273,7 @@
 	quest.3F1BA95908C2732B.quest_desc: [
 		"&6先挑播种的日子&r　看种子要的温度和水分。小麦能在 −7 到 22°C、水分 15%–85% 的地里长。西红柿要 2 到 31°C、水分 20%–85%。同一畦地，换个季节，合适的种子就变了。"
 		"&6站到田里看&r　地图上的年平均气温能帮你找地方，作物生长看的是当地当时的温度。白天拿锄头对准作物，再看夜里和换季后的读数。别让树荫挡了光。"
+		"{image:kubejs:textures/quests/atlas/farm_tomato.png width:200 height:113 align:center fit:true}"
 		"&6多留种&r　野外找到种子记得带回来。想扩大麦田，也能特意留几株成熟小麦等它们枯死，打掉后捡种子。想吃的那批可得趁熟收。"
 	]
 	quest.3F1BA95908C2732B.title: "农作物"
@@ -2320,7 +2340,9 @@
 		"{image:kubejs:textures/quests/atlas/jd_up.png width:200 height:113 align:center fit:true}"
 	]
 	quest.425D15D6FDA4B24F.quest_desc: [
-		"先拿三块木材摆个 V，做一只空木桶。找一头成年母牛，拿小麦粒喂到亲密度超过 15%，手持空木桶右键挤奶，一次 1,000 mB。"
+		"先拿三块木材摆个 V，做一只空木桶。找一头成年母牛，喂小麦粒，亲密度到 15%，手持空木桶右键挤奶，一次 1,000 mB。"
+		"图里能挤奶的是中间那头。左边的小牛还没长大，右边那头是公牛。"
+		"{image:kubejs:textures/quests/atlas/barn_mother.png width:200 height:113 align:center fit:true}"
 		"没挤到？看看提示，公牛、幼崽、老牛都不行。刚挤过的母牛得再等 24,000 刻，怀孕与否倒不用操心。"
 		"要补乳制品营养，拿陶罐装奶喝。想做奶酪，就给下一桶也留个位置。挤到第一桶就能勾选这页了。"
 	]
@@ -2615,6 +2637,7 @@
 	]
 	quest.49E9A981425AB2FC.quest_desc: [
 		"想留种，斧头先别急着掏。砍倒整棵树的时候，一起消失的叶子可指望不上。趁树还站着，先打叶子，把掉下来的树苗捡好。"
+		"{image:kubejs:textures/quests/atlas/farm_canopy.png width:200 height:113 align:center fit:true}"
 		"树冠太大？带把镰刀，对准叶子收割，一次能扫到周围 3×3×3 格。偶尔整棵都没掉树苗，再找一棵试试。苹果树那类要另外找侧枝。"
 	]
 	quest.49E9A981425AB2FC.title: "树苗的获取"
@@ -2626,6 +2649,7 @@
 	quest.4A3E47C3873C7F23.title: "平滑岩石"
 	quest.4A494F83E795394C.quest_desc: [
 		"&6谁穿着羊毛衫？&r　绵羊、羊驼、麝牛，别漏了双峰骆驼。这几种都吃新鲜谷粒，羊驼和双峰骆驼也吃水果，腐烂的都不收。"
+		"{image:kubejs:textures/quests/atlas/barn_coats.png width:200 height:113 align:center fit:true}"
 		"都是剪出群峦羊毛，等下一茬的时间差得可不少。麝牛等 96,000 刻，羊驼 120,000 刻，绵羊 168,000 刻，双峰骆驼 201,600 刻。"
 		"刚起步攒不够一块羊毛布？轮着剪几只，在「手工艺指南」里接着学纺线。"
 	]
@@ -2951,6 +2975,7 @@
 	quest.53EBC57A2404CC13.quest_desc: ["集料和染料密封即可得到对应颜色的混凝土粉末，之后就可以使其接触水变成混凝土了。"]
 	quest.540385BF2750046C.quest_desc: [
 		"把蜂箱挪到田边，往上下、东西、南北各数 5 格。这个范围里的耕地才有机会沾光。"
+		"{image:kubejs:textures/quests/atlas/farm_bee.png width:200 height:113 align:center fit:true}"
 		"作物亲和力至少 1 级，检查到一格耕地时才有 1/10 的机会，随机挑氮、磷、钾里的一种补一点。等级越高，能补到的上限越高。满级也只能补到 50%。"
 		"一块田缺氮，等蜜蜂挑中氮可得花点时间。我还是会轮种大豆，急着用的地直接施肥。"
 	]
@@ -3360,6 +3385,7 @@
 	]
 	quest.5CA2336EA00F02B0.quest_desc: [
 		"空手潜行右键自己的宠物。「跟着我」适合赶路，想让它参战得选「跟我打猎」。狗能对付怪物和偷粮的小家伙。猫会抓小鱼、一些鸟和老鼠，可别指望它去扑熊。"
+		"{image:kubejs:textures/quests/atlas/barn_sit.png width:200 height:113 align:center fit:true}"
 		"&6把窝安在家里&r　站到想让它认作家的位置，点「我们到家了」，再让它「休息」。它会在家附近活动。只想让它等一会儿，选「坐下」，它可不会永远坐着。"
 		"我家猫还帮着看粮仓。鸡舍离远点，鸡鸭和鹌鹑也在它能抓的名单上。"
 	]
@@ -3492,6 +3518,8 @@
 	quest.5ED9F15870E8BD9F.title: "机械动力"
 	quest.5EDC59121C7C0BE5.quest_desc: [
 		"成熟的堆肥拿在手上，右键耕地。普通土上 1 份补 20 点氮和 20 点钾。看到磷那条纹丝不动？再换骨粉，每份补 10 点磷。"
+		"图里右边那桶能下地。左边这一桶已经坏了，别往苗上撒。"
+		"{image:kubejs:textures/quests/atlas/farm_feed.png width:200 height:113 align:center fit:true}"
 		"手头只有一份，打算做种植盆，就先别撒。大号种植盆中间也要用一份堆肥。"
 	]
 	quest.5EDC9490C9358F90.quest_desc: [
@@ -3581,6 +3609,8 @@
 	quest.617276B60F099919.quest_desc: [
 		"&6锄头上的三项&r　N 是氮，P 是磷，K 是钾。轮作先看上一季吃掉了哪一项。"
 		"&6拿小麦接大豆试试&r　小麦耗氮，能回补磷和钾。大豆正好相反，耗磷钾、回补氮。花生和小扁豆也能补氮。"
+		"左边种的是小麦，右边是大豆。收完以后，两边换个位置。"
+		"{image:kubejs:textures/quests/atlas/farm_rotate.png width:200 height:113 align:center fit:true}"
 		"&6水稻是个例外&r　它和西红柿、马铃薯一样，三项都要。别指望种一季水稻能把磷钾补回来。冷天能种苜蓿的地方，三项都能补，收了还能喂牲口。"
 		"&6缺哪项补哪项&r　堆肥补氮钾，骨粉补磷，草木灰补磷钾。黑软土耕地施肥效果多两成，氧化土少两成。临下种时拿锄头看看，满了就省一把肥。"
 	]
@@ -4102,7 +4132,10 @@
 	quest.70858B757E28F524.title: "飞行员的浪漫"
 	quest.7089417845BA2E11.quest_desc: [
 		"要肉蛋奶和羊毛，先给牲口备口粮。我通常先划块麦田，收来的小麦配小刀脱粒，留一箱小麦粒。牛、羊和鸡都吃。有的牲口不挑食，有的碰都不碰烂粮，分开存。"
+		"{image:kubejs:textures/quests/atlas/barn_grain.png width:200 height:113 align:center fit:true}"
+		"小麦粒拿对了，它怎么还扭头就走？刚喂过的，睡一觉也未必饿了。得从上次喂食算起，等过 24,000 刻。"
 		"带回家先养一公一母，能稳定喂饱了再扩圈。别把一大群牲口挤在同一个地方，自己卡，联机还得大家陪你卡。"
+		"{image:kubejs:textures/quests/atlas/barn_pen.png width:200 height:113 align:center fit:true}"
 		"野外也有几位邻居。草原上的野牛和驼鹿一样会撞人，海边的豹斑海豹能掉鲸脂。至于偷粮的活儿，寒地有旅鼠，沙漠有跳鼠，热带有猫鼬，老鼠倒是有帮手了。"
 	]
 	quest.7089417845BA2E11.quest_subtitle: "我喜欢猪。狗崇拜人类。猫鄙视人类。猪对我们一视同仁。——温斯顿·丘吉尔"
@@ -4213,6 +4246,7 @@
 	]
 	quest.743AA1D336A9629C.quest_desc: [
 		"出门前先围个圈。拿橡木试试，连续两排都摆成「橡木木板、橡木木材、橡木木板」，一次得 8 个栅栏。任务收木栅栏，别只带个栅栏门。"
+		"{image:kubejs:textures/quests/atlas/barn_gate.png width:200 height:113 align:center fit:true}"
 		"圈里别紧挨栅栏堆一圈土，牲口踩上去可就出去了。要养鸡鸭，门口留个缓冲间，再加个顶。"
 		"拿小麦粒引牛羊，走几步回头看看。要是它们老掉队，拿 5 根黄麻纤维做拴绳。工作台右上角铺 2×2，剩的一根放左下角。"
 		"走到牲口 5 格以内，按住潜行看着它。心形或百分数是你和它的亲密度。"
@@ -4469,6 +4503,7 @@
 	quest.795D9C428C6E5193.quest_desc: ["石墨在其他地方还会用到，同样需要尽量多的收集，至少需要一背包的量。"]
 	quest.79677EAC27182F25.quest_desc: [
 		"&6挑蜂王，看你缺什么&r　拿锄头看蜂群。春天开工晚就挑耐寒性高的，想多收蜜看生产力，急着分蜂看生育力，怕挨蛰就留意冷静度。"
+		"{image:kubejs:textures/quests/atlas/farm_queen.png width:200 height:113 align:center fit:true}"
 		"蜂箱摆在田边，作物亲和力能帮忙补肥。自然亲和力能让周围长出些草木，感染抗性则关系到蜂群会不会得病。"
 		"分蜂时，后代会继承部分性状。突变性高也有可能带来遗传病。我通常给老蜂群留个位置，等新蜂王站稳脚跟再挑。"
 	]
@@ -4914,6 +4949,7 @@
 	quest.7D5E480E38E98AD5.title: "红石磁铁"
 	quest.7D9E434665E86F03.quest_desc: [
 		"一把小麦粒能喂奶牛、山羊和牦牛。山羊还吃水果、蔬菜。腐烂的饲料奶牛和山羊肯吃，牦牛只吃新鲜的。"
+		"{image:kubejs:textures/quests/atlas/barn_milk.png width:200 height:113 align:center fit:true}"
 		"挤完一桶，牦牛等 23,500 刻，奶牛等 24,000 刻，山羊等 72,000 刻。轮换着挤，别光守着一头。"
 		"&6三种奶分开放&r　牛奶、山羊奶、牦牛奶各有各的凝乳。想试山羊奶酪，就凑两木桶同样的山羊奶，倒进群峦大桶，加一份凝乳酶，密封 4,000 刻。"
 	]
@@ -4978,6 +5014,7 @@
 	quest.7E8A3623D862BC62.title: "骨制品"
 	quest.7EDA53565EA26940.quest_desc: [
 		"森林会慢慢往外长，可赶不上咱们吃木头的速度。家附近就剩几棵树的话，先收一把树苗，沿着回家的路种一排。"
+		"{image:kubejs:textures/quests/atlas/farm_grow.png width:200 height:113 align:center fit:true}"
 		"树苗长大要等些日子。选亮度至少 9 的地方，给树干和树冠留出空位。隔几天去看看，没长起来的先查头顶有没有东西挡着。"
 	]
 	quest.7EDA53565EA26940.title: "树木"
@@ -5720,6 +5757,7 @@
 	quest.72AAB40008000001.quest_desc: [
 		"&6做把长修枝剪&r　工作台上排两头各放一把小刀，中间格放黄铜机件，右边紧挨着放一块木板，底排两头再各放一块木板。"
 		"&6入秋再来&r　北半球 9 到 11 月，南半球 3 到 5 月，拿长修枝剪右键橡树、栗树、山核桃或棕榈的树叶。黑橡木、槲树、耐寒栗木和矮山核桃也行。松树和白雪松就别试了。"
+		"{image:kubejs:textures/quests/atlas/farm_nuts.png width:200 height:113 align:center fit:true}"
 		"每次有 30% 的机会打下果子，失手后等 20 刻，成功后等 70 刻再剪。橡果、栗子和山核桃可以烤。"
 		"&6喝椰子汁&r　新鲜椰子配一块石子或一把凿子，做成开口椰子。对着敞口的群峦大桶潜行右键，留足 250 mB 空间，收下椰肉和桶里的椰子汁。"
 	]
@@ -5735,6 +5773,7 @@
 	quest.72AAB4000A000001.quest_subtitle: "在主世界观察一只活着的动物"
 	quest.72AAB4000A000001.quest_desc: [
 		"先从群峦的鹿开始。隔着一段距离瞄准它，按默认句号键（.）记录。前面有墙或距离超过 26 格就先换个位置，别为了靠近猛兽冒险。记下第一条动物记录后手动勾选。"
+		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"牛、鹿和野猪在群峦的野外就能见着。天气暖和的地方，还能找找犀牛、河马、巨蜥和蛇。瞄准动物，看顶部提示里的模组名。"
 		"&6去打猎前磨好两把刀&r　用两个铜锭分开锻造。铜剥皮刀刃最后三步依次是牵拉、牵拉、击打。铜屠宰刀刃是牵拉、弯曲、击打。各在刀刃正下方放一根木棍装柄。背包留几个空格再出门。"
 	]
@@ -5742,12 +5781,14 @@
 	quest.72AAB4000A000002.quest_subtitle: "等猎物倒地"
 	quest.72AAB4000A000002.quest_desc: [
 		"猎物倒下，先等约 5 秒，让倒地动作做完。留下能处理的尸体，就主手拿剥皮刀右键 3 次。等皮毛变化，捡起整张皮。"
+		"{image:kubejs:textures/quests/atlas/barn_game2.png width:200 height:113 align:center fit:true}"
 		"&4别拿别的耐久工具试刀。&r 剥到一半才换回剥皮刀，也可能只剩碎皮。拿好整张皮，翻到「手工艺指南」的制皮流程。马、驴、骡子、牦牛和麝牛走直接掉落，别站在原地等。"
 	]
 	quest.72AAB4000A000003.title: "四次分割"
 	quest.72AAB4000A000003.quest_subtitle: "换上屠宰刀"
 	quest.72AAB4000A000003.quest_desc: [
 		"整张皮已经取下来了？主手换屠宰刀。每个分割位置右键 2 次，共 4 轮、8 次。最后一轮结束尸体消失，捡起肉、骨和副产物。"
+		"{image:kubejs:textures/quests/atlas/barn_hide0.png width:200 height:113 align:center fit:true}"
 		"普通耐久工具的预期肉量只有三成，少量肉可能取不到。犀牛和河马的肉也会腐败，尽早加热保存。"
 	]
 	quest.72AAB4000B000001.title: "写信回家"
@@ -6102,7 +6143,7 @@
 	]
 	quest.0B94A6058F1333A5.quest_subtitle: "先看年龄，再看亲密度"
 	quest.0B94A6058F1333A5.quest_desc: [
-		"带一只空木桶去找成年母牛、母山羊或母牦牛。持续喂它爱吃的食物，等亲密度超过 15% 后，拿木桶右键挤奶。每次收 1,000 mB。"
+		"带一只空木桶去找成年母牛、母山羊或母牦牛。持续喂它爱吃的食物，等亲密度达到 15% 后，拿木桶右键挤奶。每次收 1,000 mB。"
 		"{image:kubejs:textures/quests/workshop/dairy.png width:200 height:113 align:center fit:true}"
 		"没接到奶？先看它是不是刚挤过。山羊要等 72,000 刻，奶牛 24,000 刻，牦牛 23,500 刻。换一头试试，把不同的奶分开存。"
 		"想做奶酪就先收两桶同种奶，留一块凝乳酶和两块奶酪布。准备好后勾选本页。"

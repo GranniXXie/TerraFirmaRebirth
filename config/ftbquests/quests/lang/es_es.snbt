@@ -91,6 +91,7 @@
 	quest.00EBCE85242695EF.title: "Cold Sweat"
 	quest.012786034E6351BF.quest_desc: [
 		"Cuando traigo a casa las primeras semillas, labro unos bloques junto a la puerta. Con la azada en la mano compruebo si la humedad y la temperatura se ajustan a lo que pide la semilla."
+		"{image:kubejs:textures/quests/atlas/farm_sow.png width:200 height:113 align:center fit:true}"
 		"Empieza con una parcela pequeña y guarda semillas de reserva. Cuando broten, alarga los surcos junto al agua y deja uno para rotar los cultivos. Planta árboles cerca para tener madera. Si sales a por fruta, llévate cuchillo y hacha."
 		"Cuando te preguntes cómo conservar los tomates hasta el invierno, echa un vistazo a los invernaderos y al capítulo de conservación de alimentos."
 	]
@@ -243,7 +244,9 @@
 	quest.0405DAAE5B61A651.title: "Otras guías"
 	quest.0436DD294285DBC9.quest_desc: [
 		"La misión comprueba que tengas tijeras. Sirven las de cobre. Calienta dos hojas de cuchillo de cobre sin mango hasta la temperatura de soldadura y suéldalas en el yunque con fundente."
-		"Dale grano fresco a la oveja hasta superar el 15% de familiaridad. Cuando tenga lana, haz clic derecho con las tijeras. Si ya la has esquilado, tardará 168 000 ticks en volver a tener lana."
+		"{image:kubejs:textures/quests/atlas/barn_wool.png width:200 height:113 align:center fit:true}"
+		"Dale grano fresco a la oveja hasta llegar al 15% de familiaridad. Cuando tenga lana, haz clic derecho con las tijeras. Si ya la has esquilado, tardará 168 000 ticks en volver a tener lana."
+		"{image:kubejs:textures/quests/atlas/barn_shorn.png width:200 height:113 align:center fit:true}"
 		"Cría a un cordero desde pequeño. Por encima del 99% de familiaridad obtendrás dos unidades de lana por esquila."
 	]
 	quest.0436DD294285DBC9.quest_subtitle: "La oveja no tiene objeciones"
@@ -535,6 +538,7 @@
 	quest.0BD0439BCE9C2B81.quest_desc: [
 		"&6¿Quieres un perro?&r Dale carne fresca a un lobo salvaje. Cuando se convierta en perro, sigue dándole carne. Le vale cruda, cocinada e incluso podrida. Puedes dejar en casa el grano y las verduras."
 		"&6¿Quieres un gato?&r El ocelote come pescado crudo fresco. Cuando se convierta en gato, cambia a grano, carne cocinada, lácteos o pescado cocinado. Evita los alimentos podridos."
+		"{image:kubejs:textures/quests/atlas/barn_wild.png width:200 height:113 align:center fit:true}"
 		"&6Son dos etapas.&r Cada comida del animal salvaje suma 10 puntos porcentuales. Deja pasar más de 24 000 ticks entre comidas. Cuando ya sea un perro o un gato, quien quiera ser su dueño debe darle de comer a mano hasta superar el 15% de familiaridad. Agáchate y haz clic derecho con la mano vacía. Si se abre el menú de órdenes, ya te reconoce."
 	]
 	quest.0BD0439BCE9C2B81.quest_subtitle: "¿El mejor amigo del hombre es...?"
@@ -1076,6 +1080,7 @@
 	quest.1B29C064B62C5CCE.title: "Ruedas hidráulicas y molinos de viento"
 	quest.1B4770643123E26F.quest_desc: [
 		"&6Empieza con un caballo.&r Caballos, burros y mulas comen grano y fruta frescos. Supera el 15% de familiaridad y haz clic derecho con la mano vacía en un adulto para montarlo y hacerte su dueño. Equípale una silla de montar para dirigirlo."
+		"{image:kubejs:textures/quests/atlas/barn_rides.png width:200 height:113 align:center fit:true}"
 		"&6Recorta la silla en cuero.&r Conserva solo la casilla central de las filas superior e inferior. Deja enteras las tres filas del medio. Burros y mulas también pueden llevar un cofre de madera o un barril de TFC."
 		"Del cruce de caballo y burro nace una mula. Las mulas son estériles. Para viajar por el desierto prueba un dromedario o un camello bactriano. Los dos comen grano y fruta frescos. También puedes esquilar al de dos jorobas."
 	]
@@ -1094,6 +1099,7 @@
 	]
 	quest.1BFBC2F00C7974E8.quest_desc: [
 		"Después de recoger las manzanas, rompe a mano unos bloques de hojas de manzano rojo. Cada uno tiene un 50% de probabilidad de soltar una hoja de frutal. Guarda las tijeras y las herramientas con Toque de seda."
+		"{image:kubejs:textures/quests/atlas/farm_branch.png width:200 height:113 align:center fit:true}"
 		"Coloca 3 hojas de frutal en fila para hacer una esterilla de secado. Si buscas retoños, coge un hacha y busca el codo de una rama."
 	]
 	quest.1C1BC469151DF73C.quest_desc: [
@@ -1111,6 +1117,7 @@
 	quest.1C1BC469151DF73C.title: "Noria"
 	quest.1CCF818F5DA33242.quest_desc: [
 		"En el inventario, coge un cuchillo con el cursor y haz clic derecho sobre un marco lleno. También puedes poner ambos en la cuadrícula de fabricación."
+		"{image:kubejs:textures/quests/atlas/farm_knife.png width:200 height:113 align:center fit:true}"
 		"Recoge la cera y busca el marco raspado. La reina sigue en la colmena y la miel sigue en el marco. Ponlo en la centrifugadora para sacar la miel."
 	]
 	quest.1CCF818F5DA33242.quest_subtitle: "Conserva el marco raspado"
@@ -1120,8 +1127,10 @@
 	quest.1CFD2728D3CFCDA4.title: "Caolín"
 	quest.1D31CA89AF9F2910.quest_desc: [
 		"&6¿Sobrevivirá este árbol en casa?&r Mira la temperatura media anual y la humedad en las raíces. El manzano rojo necesita de −11,8 a 11,6°C y del 16% al 75% de humedad. Tanto la lluvia como el agua dulce cercana aportan humedad. El exceso también perjudica."
+		"{image:kubejs:textures/quests/atlas/farm_apple_flowering.png width:200 height:113 align:center fit:true}"
 		"&6¿Sigue sin crecer?&r Cuando el retoño ya tiene edad suficiente, comprueba las condiciones en los meses de crecimiento. Si falla la temperatura o la humedad, puede convertirse en un arbusto muerto. Si elegiste mal el sitio, trasplántalo a tiempo."
 		"Recoge los frutos con un clic derecho y la mano vacía sobre las hojas. Deja las ramas para la temporada siguiente. Planta otros árboles para leña, pues los frutales no dan troncos."
+		"{image:kubejs:textures/quests/atlas/farm_ripe.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1D31CA89AF9F2910.title: "Cultivo de frutales"
 	quest.1D8A3B061E9F7EA8.quest_desc: [
@@ -1174,6 +1183,7 @@
 	quest.1E66BAB348387E16.quest_desc: [
 		"&cGuárdalo lejos del bueno.&r Los huesos, el polvo de hueso o la carne cruda estropean el contenido del compostador normal. Agáchate, haz clic derecho con la mano vacía y recoge el compost podrido. Un clic derecho con él sobre un cultivo mata la planta al instante."
 		"¿Quieres aprovecharlo para sacar semillas? Elige una planta de trigo madura. Deja que muera con el compost y rómpela para obtener de 1 a 3 semillas. Si te adelantas, habrás perdido la cosecha."
+		"{image:kubejs:textures/quests/atlas/farm_spoiled.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1E988359FD5A5E6A.quest_desc: [
 		"&6Recoge tus herramientas&r　Marca la misión y recoge las gafas de ingeniería y la llave. Ponte las gafas y mira una rueda hidráulica o un cojinete de molino en marcha. Si se detiene, comprueba el esfuerzo que consumen las máquinas."
@@ -1627,7 +1637,9 @@
 	quest.2BB6A4E867BC5097.title: "Mantel"
 	quest.2BD6562746D0B990.quest_desc: [
 		"Gallinas, patos y codornices comen grano, fruta, verdura, semillas y pan. Las gallinas y codornices aceptan comida podrida. Los patos la quieren fresca."
-		"&6La gallina pone huevos sola.&r Una hembra adulta necesita más de un 15% de familiaridad y un ponedero accesible con espacio libre. Entre puestas pasan al menos 28 000 ticks en las codornices, 30 000 en las gallinas y 32 000 en las patas. Aún tendrán que ir al ponedero."
+		"{image:kubejs:textures/quests/atlas/barn_eggs.png width:200 height:113 align:center fit:true}"
+		"&6La gallina pone huevos sola.&r Una hembra adulta necesita al menos un 15% de familiaridad y un ponedero accesible con espacio libre. Entre puestas pasan al menos 28 000 ticks en las codornices, 30 000 en las gallinas y 32 000 en las patas. Aún tendrán que ir al ponedero."
+		"{image:kubejs:textures/quests/atlas/barn_nest.png width:200 height:113 align:center fit:true}"
 		"&6Para tener pollitos, busca un gallo.&r Prepara a los dos para criar. El primer huevo tras el apareamiento puede eclosionar. Abre el ponedero y separa el desayuno de mañana de la próxima generación."
 	]
 	quest.2BD6562746D0B990.title: "Aves de corral"
@@ -1942,6 +1954,8 @@
 	quest.33E80491FC2DC2C8.title: "Azada de piedra"
 	quest.33F3478160739D5C.quest_desc: [
 		"&6¿Qué siembro?&r El trigo y el maíz dan harina. Remoja el yute para sacar fibra y guarda el papiro para hacer papel. El melón y la calabaza cuentan como fruta."
+		"A la izquierda crece maíz. Los tallos altos de la derecha son de yute. Guárdalos para sacar fibra."
+		"{image:kubejs:textures/quests/atlas/farm_plants.png width:200 height:113 align:center fit:true}"
 		"Los cacahuetes, las lentejas y la soja van bien para rotar cultivos. Prueba la yuca y los nabos para variar, y la colza para sacar aceite. Reserva la alfalfa para zonas frías, de −32 a 8 °C y al menos un 40 % de humedad."
 		"&aArtemisa silvestre&r Busca fuera del bosque más denso, con una temperatura media de 0–35 °C y agua subterránea de 110–460. Para cultivarla en casa necesita 0–30 °C y un 25–75 % de humedad."
 		"&aArbustos de té&r El té oolong y el té verde silvestres aparecen con una media de −8 a 35 °C y agua subterránea de 160–420. Si encuentras artemisa, explora también la arboleda cercana."
@@ -2051,8 +2065,12 @@
 	quest.35EB4D21853E71CD.title: "Levitita"
 	quest.35EDA0570B25B5B7.quest_desc: [
 		"&6Para la misión&r lleva un bloque de construcción de invernadero, un bloque de vidrio y una jardinera. Prueba con una pared de cobre para invernadero, vidrio naranja y una jardinera de cuatro huecos. También valen el vidrio normal y la jardinera hidropónica. Los paneles de vidrio no cuentan."
+		"El invernadero de la imagen ocupa 7×7 bloques. Levanta las cuatro esquinas hasta tres bloques de altura. Deja un pasillo desde la puerta y pon cuatro jardineras a cada lado."
+		"{image:kubejs:textures/quests/atlas/farm_build.png width:200 height:113 align:center fit:true}"
 		"&6Para cultivar&r tendrás que comprobar el recinto. Ciérralo bien, con un máximo de 24 bloques de ancho y 8 de alto. Al menos la mitad del techo debe ser de vidrio válido a cielo abierto. Puedes mezclar madera tratada, cobre, hierro y acero inoxidable. Prescinde de la estación climática."
+		"{image:kubejs:textures/quests/atlas/farm_green.png width:200 height:113 align:center fit:true}"
 		"Pon la jardinera donde reciba luz del cielo y examínala con la azada. Tanto las jardineras como los aspersores reciben el estado del invernadero. Una sala vacía puede dejar de figurar en la siguiente revisión. Para elegir el aislamiento, consulta la entrada sobre la bodega."
+		"{image:kubejs:textures/quests/atlas/farm_inside.png width:200 height:113 align:center fit:true}"
 	]
 	quest.35EDA0570B25B5B7.title: "Construyendo un invernadero"
 	quest.35F4AC7FB65C9134.quest_desc: [
@@ -2245,7 +2263,8 @@
 	quest.3BE8BA6DBF8C0672.quest_subtitle: "Desde la orilla y bajo el agua"
 	quest.3BE8BA6DBF8C0672.title: "¿Qué le pasa al agua?"
 	quest.3C11714A5B52041C.quest_desc: [
-		"&6¿Leche o terneros?&r Para ordeñar, esquilar o conseguir huevos, sube la familiaridad por encima del 15%. Para criar necesitas un macho y una hembra adultos con al menos un 30% de familiaridad cada uno."
+		"&6¿Leche o terneros?&r Para ordeñar, esquilar o conseguir huevos, sube la familiaridad al 15%. Para criar necesitas un macho y una hembra adultos con al menos un 30% de familiaridad cada uno."
+		"{image:kubejs:textures/quests/atlas/barn_pair.png width:200 height:113 align:center fit:true}"
 		"Tenlos cerca, alimenta a ambos cuando tengan hambre y deja que se apareen. Si usas un comedero, activa la reproducción. Agáchate cerca para comprobar si una hembra está gestando. En las aves, el siguiente huevo tras el apareamiento estará fecundado."
 		"La reproducción, el ordeño, la esquila y la puesta envejecen a los animales. Cuando se les apague la mirada y pierdan color, será hora del relevo. Alimenta a las crías desde pequeñas."
 	]
@@ -2367,6 +2386,7 @@
 	quest.3F1BA95908C2732B.quest_desc: [
 		"&6Cuándo sembrar&r Lee los intervalos de temperatura y humedad de las semillas. El trigo crece entre −7 y 22 °C con un 15–85 % de humedad. El tomate necesita entre 2 y 31 °C y un 20–85 %. En la misma parcela puede convenirte otro cultivo al cambiar de estación."
 		"&6Compruébalo en el campo&r La media anual del mapa ayuda a elegir una región. Para crecer cuenta la temperatura que hace en ese momento junto a la planta. Apunta al cultivo con la azada de día, de noche y al cambiar la estación. Evita la sombra densa."
+		"{image:kubejs:textures/quests/atlas/farm_tomato.png width:200 height:113 align:center fit:true}"
 		"&6Guarda semillas&r Recoge semillas silvestres. Para ampliar el trigal, deja secar algunas plantas maduras y rómpelas para recoger semillas. Cosecha a tiempo el trigo que quieras comer."
 	]
 	quest.3F1BA95908C2732B.title: "Cultivos"
@@ -2435,7 +2455,9 @@
 		"{image:kubejs:textures/quests/atlas/jd_up.png width:200 height:113 align:center fit:true}"
 	]
 	quest.425D15D6FDA4B24F.quest_desc: [
-		"Coloca tres piezas de madera aserrada en V para hacer un cubo de madera. Alimenta a una vaca adulta con grano de trigo hasta superar el 15% de familiaridad. Haz clic derecho con el cubo vacío para ordeñar 1000 mB de leche."
+		"Coloca tres piezas de madera aserrada en V para hacer un cubo de madera. Alimenta a una vaca adulta con grano de trigo hasta llegar al 15% de familiaridad. Haz clic derecho con el cubo vacío para ordeñar 1000 mB de leche."
+		"Ordeña a la vaca del centro. A la izquierda hay un ternero y a la derecha un toro."
+		"{image:kubejs:textures/quests/atlas/barn_mother.png width:200 height:113 align:center fit:true}"
 		"¿No sale leche? Lee el aviso. Los toros, las crías y las vacas viejas no dan leche. Después de ordeñar espera 24 000 ticks. No hace falta que la vaca esté preñada."
 		"Bebe leche de una jarra de cerámica para mejorar la nutrición de lácteos. Si quieres hacer queso, deja sitio para otro cubo. Marca la misión tras tu primer ordeño."
 	]
@@ -2730,6 +2752,7 @@
 	]
 	quest.49E9A981425AB2FC.quest_desc: [
 		"Deja el hacha en el cinturón un momento. Las hojas que desaparecen al talar el árbol entero no te darán retoños. Rompe primero las hojas con el árbol aún en pie y recoge lo que caiga."
+		"{image:kubejs:textures/quests/atlas/farm_canopy.png width:200 height:113 align:center fit:true}"
 		"¿La copa es enorme? Apunta a las hojas con una guadaña para cortar una zona de 3×3×3 de una pasada. A veces un árbol entero no suelta ni un retoño. Prueba con otro. En frutales como el manzano, busca las ramas laterales."
 	]
 	quest.49E9A981425AB2FC.title: "Conseguir retoños"
@@ -2743,6 +2766,7 @@
 	quest.4A3E47C3873C7F23.title: "Roca lisa"
 	quest.4A494F83E795394C.quest_desc: [
 		"&6¿Quién lleva jersey?&r Ovejas, alpacas, bueyes almizcleros y hasta camellos bactrianos. Todos aceptan grano fresco. Las alpacas y los camellos bactrianos también comen fruta. Ninguno acepta comida podrida."
+		"{image:kubejs:textures/quests/atlas/barn_coats.png width:200 height:113 align:center fit:true}"
 		"Todos dan lana de TFC. El buey almizclero tarda 96 000 ticks en recuperarla, la alpaca 120 000, la oveja 168 000 y el camello bactriano 201 600."
 		"¿Falta lana para tu primera tela? Esquila varios animales por turnos y consulta el hilado en la guía de artesanía."
 	]
@@ -3090,6 +3114,7 @@
 	]
 	quest.540385BF2750046C.quest_desc: [
 		"Pon una colmena junto al campo. Cuenta 5 bloques en cada sentido, también arriba y abajo. Las parcelas dentro de ese espacio pueden beneficiarse."
+		"{image:kubejs:textures/quests/atlas/farm_bee.png width:200 height:113 align:center fit:true}"
 		"Con al menos 1 nivel de afinidad agrícola, cada vez que se comprueba un bloque de cultivo hay 1 posibilidad entre 10 de añadir un poco de nitrógeno, fósforo o potasio al azar. Al subir la afinidad aumenta el límite, hasta un 50% como máximo."
 		"Si la parcela necesita nitrógeno, esperar a que las abejas lo elijan puede llevar tiempo. Yo sigo rotando con soja o añado abono si tengo prisa."
 	]
@@ -3522,6 +3547,7 @@
 	]
 	quest.5CA2336EA00F02B0.quest_desc: [
 		"Agáchate y haz clic derecho en tu mascota con la mano vacía. Para viajar elige que te siga. Para que intervenga en combate, pídele que vaya de caza contigo. Los perros pueden atacar monstruos y plagas de la despensa. Los gatos cazan peces pequeños, algunas aves y ratas. No cuentes con ellos para enfrentarte a un oso."
+		"{image:kubejs:textures/quests/atlas/barn_sit.png width:200 height:113 align:center fit:true}"
 		"&6Fija su hogar.&r Colócate donde quieras establecerlo, dale la orden de que ya estáis en casa y luego la de descansar. Tu mascota paseará por los alrededores. Puedes pedirle que se siente si vas a tardar poco. No se quedará ahí para siempre."
 		"Mi gato vigila el granero. Yo dejo el gallinero algo apartado, porque entre las aves que puede atacar están las gallinas, los patos y las codornices."
 	]
@@ -3649,6 +3675,8 @@
 	quest.5ED9F15870E8BD9F.title: "Create"
 	quest.5EDC59121C7C0BE5.quest_desc: [
 		"Haz clic derecho en la tierra labrada con compost maduro. En suelo normal una ración añade 20 puntos de nitrógeno y 20 de potasio. ¿No se ha movido la barra de fósforo? El polvo de hueso aporta 10 puntos de fósforo."
+		"Usa el compost de la derecha. El de la izquierda se ha podrido y matará los brotes."
+		"{image:kubejs:textures/quests/atlas/farm_feed.png width:200 height:113 align:center fit:true}"
 		"Si solo te queda una ración de compost, guárdala para la jardinera grande. Va entre los ladrillos de la fila superior."
 	]
 	quest.5EDC9490C9358F90.quest_desc: [
@@ -3742,6 +3770,8 @@
 	quest.617276B60F099919.quest_desc: [
 		"&6Tres lecturas de la azada&r N es nitrógeno, P fósforo y K potasio. Elige el siguiente cultivo según lo que haya gastado el anterior."
 		"&6Prueba con soja después del trigo&r El trigo consume nitrógeno y devuelve fósforo y potasio. La soja gasta estos dos y repone el nitrógeno. El cacahuete y las lentejas también reponen nitrógeno."
+		"A la izquierda hay trigo y a la derecha soja. Cambia cada cultivo de lado tras la cosecha."
+		"{image:kubejs:textures/quests/atlas/farm_rotate.png width:200 height:113 align:center fit:true}"
 		"&6El arroz es la excepción&r Gasta los tres nutrientes, como los tomates y las patatas. Una cosecha de arroz no te devolverá el fósforo y el potasio. Donde haga suficiente frío, la alfalfa repone los tres y da forraje."
 		"&6Repón lo que falte&r El compost aporta N y K, el polvo de hueso aporta P y la ceniza de madera aporta P y K. Los fertilizantes rinden un 20 % más en el molisol y un 20 % menos en el oxisol. Comprueba las barras con la azada antes de gastar más."
 	]
@@ -4279,7 +4309,10 @@
 	quest.70858B757E28F524.title: "El romance de un piloto"
 	quest.7089417845BA2E11.quest_desc: [
 		"Para tener carne, huevos, leche y lana, empieza por el forraje. Yo siembro trigo, lo trillo con un cuchillo en la cuadrícula de fabricación y guardo un cofre de grano. Lo comen vacas, ovejas y gallinas. A algunos animales no les gusta el grano podrido, así que guárdalo aparte."
+		"{image:kubejs:textures/quests/atlas/barn_grain.png width:200 height:113 align:center fit:true}"
+		"¿Tienes el grano correcto y el animal se aparta? Dormir una noche puede no bastar. Deben pasar más de 24.000 ticks desde la última comida."
 		"Empieza con un macho y una hembra. Amplía el corral cuando puedas alimentarlos bien. Si amontonas demasiados animales, todo el servidor compartirá tus tirones."
+		"{image:kubejs:textures/quests/atlas/barn_pen.png width:200 height:113 align:center fit:true}"
 		"En las llanuras, los bisontes embisten como los alces. Las focas leopardo de la costa pueden soltar grasa. Y las ratas tienen ayuda para saquear tu despensa. En las zonas frías hay lemmings, en el desierto jerbos y en los trópicos mangostas."
 	]
 	quest.7089417845BA2E11.quest_subtitle: "Me gustan los cerdos. Los perros nos admiran. Los gatos nos desprecian. Los cerdos nos tratan como iguales. — Winston Churchill"
@@ -4392,6 +4425,7 @@
 	]
 	quest.743AA1D336A9629C.quest_desc: [
 		"Haz primero el corral. Para obtener 8 vallas de roble, llena dos filas iguales con un bloque de tablones de roble a cada lado y una pieza de madera aserrada de roble en el centro. La misión pide una valla de madera. Con la puerta sola no basta."
+		"{image:kubejs:textures/quests/atlas/barn_gate.png width:200 height:113 align:center fit:true}"
 		"Nivela el terreno junto a la valla para que los animales no usen un bloque de tierra como escalón. Para las aves suelo poner techo y dos puertas con espacio entre ellas."
 		"Atrae a vacas y ovejas con grano de trigo. Mira atrás cada pocos pasos. Si se despistan, fabrica una rienda con 5 fibras de yute. Llena el cuadrado de 2×2 de arriba a la derecha y pon la última fibra abajo a la izquierda."
 		"Acércate a menos de 5 bloques y mira al animal mientras te agachas. El corazón o el porcentaje indica su familiaridad."
@@ -4665,6 +4699,7 @@
 	]
 	quest.79677EAC27182F25.quest_desc: [
 		"&6¿Qué buscas en una reina?&r Examina la colonia con la azada. Si la primavera tarda en llegar, prioriza la resistencia al frío. Para la miel importa la productividad, para enjambrar antes, la fertilidad. Si temes las picaduras, fíjate en la calma."
+		"{image:kubejs:textures/quests/atlas/farm_queen.png width:200 height:113 align:center fit:true}"
 		"Junto a los cultivos, la afinidad agrícola ayuda a reponer nutrientes. La restauración natural favorece la vegetación cercana y la resistencia a las infecciones protege a la colonia."
 		"Al dividirse la colonia, la nueva reina hereda parte de los rasgos. Una tasa de mutación alta también puede traer enfermedades genéticas. Yo conservo la colonia original hasta ver cómo le va a la nueva reina."
 	]
@@ -4844,6 +4879,7 @@
 	quest.7D5E480E38E98AD5.title: "Imán de redstone"
 	quest.7D9E434665E86F03.quest_desc: [
 		"El grano de trigo sirve para vacas, cabras y yaks. Las cabras también comen fruta y verdura. Las vacas y las cabras aceptan comida podrida, pero los yaks solo quieren grano fresco."
+		"{image:kubejs:textures/quests/atlas/barn_milk.png width:200 height:113 align:center fit:true}"
 		"Entre ordeños espera 23 500 ticks para una hembra de yak, 24 000 para una vaca y 72 000 para una cabra. Ve turnándolas."
 		"&6Separa los tres tipos de leche.&r La leche de vaca, la de cabra y la de yak dan cuajadas distintas. Para hacer queso de cabra, vierte dos cubos de madera de leche de cabra en un barril de TFC, añade una porción de cuajo y séllalo durante 4000 ticks."
 	]
@@ -4910,6 +4946,7 @@
 	quest.7E8A3623D862BC62.title: "Trabajo de hueso"
 	quest.7EDA53565EA26940.quest_desc: [
 		"El bosque se extiende poco a poco, pero mi reserva de leña mengua mucho más deprisa. Si quedan pocos árboles cerca de casa, recoge unos retoños y planta una hilera junto al camino de vuelta."
+		"{image:kubejs:textures/quests/atlas/farm_grow.png width:200 height:113 align:center fit:true}"
 		"Necesitan unos días, un nivel de luz de 9 como mínimo y espacio para el tronco y la copa. Si alguno se queda atrás, mira si hay algo encima que le impida crecer."
 	]
 	quest.7EDA53565EA26940.title: "Árboles"
@@ -5955,6 +5992,7 @@
 	quest.72AAB40008000001.quest_desc: [
 		"&6Fabrica unas tijeras de podar largas.&r Pon un cuchillo en cada esquina superior, mecanismos de latón en el centro, un bloque de tablones a su derecha y otro en cada esquina inferior."
 		"&6Vuelve en otoño.&r En el hemisferio norte es de septiembre a noviembre y en el sur de marzo a mayo. Haz clic derecho en hojas de roble, castaño, nogal americano o palmera. También sirven el roble negro, el encino, el castaño resistente al frío y el nogal americano arbustivo. El pino y el cedro blanco quedan fuera."
+		"{image:kubejs:textures/quests/atlas/farm_nuts.png width:200 height:113 align:center fit:true}"
 		"Cada intento tiene un 30% de probabilidad de éxito. Espera 20 ticks tras un fallo y 70 tras un acierto. Puedes tostar las bellotas, las castañas y las nueces."
 		"&6Para sacar zumo de coco&r, combina un coco fresco con una piedra suelta o un cincel. Agáchate y haz clic derecho con el coco abierto en un barril de TFC sin sellar. Deja espacio para 250 mB de zumo y recoge la pulpa."
 	]
@@ -5970,6 +6008,7 @@
 	quest.72AAB4000A000001.quest_subtitle: "Observa un animal vivo en el mundo principal"
 	quest.72AAB4000A000001.quest_desc: [
 		"Empieza con un ciervo de TFC. Apunta y pulsa la tecla de punto (.) para registrarlo. Si hay un muro o está a más de 26 bloques, cambia de posición. Mantén la distancia con los depredadores. Marca tras tu primera observación."
+		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"En la fauna de TFC encontrarás vacas, ciervos y jabalíes. En lugares cálidos busca también rinocerontes, hipopótamos, varanos y serpientes. Apunta al animal para ver el nombre del mod en la descripción."
 		"&6Prepara dos cuchillos.&r Forja cada hoja con un lingote de cobre. Termina la de desollar con dos estirados y un golpe. Para la de carnicero, termina estirando, doblando y golpeando. Pon un palo justo debajo de cada hoja en la cuadrícula para añadir el mango. Deja varios huecos libres en el inventario."
 	]
@@ -5977,12 +6016,14 @@
 	quest.72AAB4000A000002.quest_subtitle: "Espera a que caiga"
 	quest.72AAB4000A000002.quest_desc: [
 		"Deja que el animal termine de caer. A velocidad normal tarda unos 5 segundos. Si queda un cuerpo que puedas procesar, empuña el cuchillo de desollar en la mano principal y haz clic derecho 3 veces. Fíjate en el cambio de piel y recógela."
+		"{image:kubejs:textures/quests/atlas/barn_game2.png width:200 height:113 align:center fit:true}"
 		"&4Usa el cuchillo de desollar desde el principio.&r Si empiezas con otra herramienta con durabilidad, puede que solo consigas retales aunque cambies de cuchillo a mitad de tarea. Consulta el curtido en la guía de artesanía. Caballos, burros, mulas, yaks y bueyes almizcleros sueltan el botín directamente."
 	]
 	quest.72AAB4000A000003.title: "Cuatro cortes"
 	quest.72AAB4000A000003.quest_subtitle: "Cambia al cuchillo de carnicero"
 	quest.72AAB4000A000003.quest_desc: [
 		"Tras retirar la piel, empuña el cuchillo de carnicero. Haz dos clics derechos en cada uno de los cuatro cortes, ocho en total. Tras el último desaparece el cuerpo. Recoge la carne, los huesos y los demás recursos."
+		"{image:kubejs:textures/quests/atlas/barn_hide0.png width:200 height:113 align:center fit:true}"
 		"Con la herramienta equivocada obtendrás de media un 30 % de la carne. Los cortes pequeños pueden perderse. La carne de rinoceronte e hipopótamo también se estropea. Cocínala o consérvala pronto."
 	]
 	quest.72AAB4000B000001.title: "Cartas a casa"
@@ -6337,7 +6378,7 @@
 	]
 	quest.0B94A6058F1333A5.quest_subtitle: "Edad y familiaridad"
 	quest.0B94A6058F1333A5.quest_desc: [
-		"Busca una vaca, cabra o hembra de yak adulta. Dale su alimento favorito hasta superar el 15 % de familiaridad. Haz clic derecho con un cubo de madera vacío. Cada ordeño da 1 000 mB."
+		"Busca una vaca, cabra o hembra de yak adulta. Dale su alimento favorito hasta llegar al 15 % de familiaridad. Haz clic derecho con un cubo de madera vacío. Cada ordeño da 1 000 mB."
 		"{image:kubejs:textures/quests/workshop/dairy.png width:200 height:113 align:center fit:true}"
 		"¿El cubo sigue vacío? Comprueba si la han ordeñado hace poco. Las cabras tardan 72 000 ticks, las vacas 24 000 y las hembras de yak 23 500. Prueba con otra y guarda cada tipo de leche por separado."
 		"Para preparar queso, reserva dos cubos de la misma leche, una porción de cuajo y dos paños de quesería. Marca la tarea cuando lo tengas todo."

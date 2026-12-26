@@ -91,6 +91,7 @@
 	quest.00EBCE85242695EF.title: "Cold Sweat"
 	quest.012786034E6351BF.quest_desc: [
 		"When I bring my first seeds home, I hoe a few blocks by the door. With the hoe in hand, I check the moisture and temperature against the seed’s requirements."
+		"{image:kubejs:textures/quests/atlas/farm_sow.png width:200 height:113 align:center fit:true}"
 		"Try a small patch and keep some seed in reserve. Once it starts growing, extend the rows along the water and leave a bed for crop rotation. Start a woodlot nearby. Take a knife and an axe when you go looking for fruit."
 		"When you start wondering how to keep tomatoes through winter, have a look at greenhouses and the food preservation chapter."
 	]
@@ -243,7 +244,9 @@
 	quest.0405DAAE5B61A651.title: "Other Guides"
 	quest.0436DD294285DBC9.quest_desc: [
 		"The task checks for shears. Copper works. Heat two bare copper knife blades to welding temperature, place them on the anvil and weld them together with flux."
-		"Feed the sheep fresh grain to bring familiarity above 15%. When the fleece is ready, right-click with shears. Just sheared it? A sheep needs 168,000 ticks to regrow its wool."
+		"{image:kubejs:textures/quests/atlas/barn_wool.png width:200 height:113 align:center fit:true}"
+		"Feed the sheep fresh grain to reach 15% familiarity. When the fleece is ready, right-click with shears. Just sheared it? A sheep needs 168,000 ticks to regrow its wool."
+		"{image:kubejs:textures/quests/atlas/barn_shorn.png width:200 height:113 align:center fit:true}"
 		"Raise a lamb by hand. Above 99% familiarity, one shearing gives two wool."
 	]
 	quest.0436DD294285DBC9.quest_subtitle: "The sheep has no objection"
@@ -535,6 +538,7 @@
 	quest.0BD0439BCE9C2B81.quest_desc: [
 		"&6Want a dog?&r Offer a wild wolf fresh meat. Once it becomes a dog, stick with meat. Raw, cooked and even rotten meat work. Leave the grain and vegetables at home."
 		"&6Want a cat?&r Feed an ocelot fresh raw fish. Once it turns into a cat, switch to grain, cooked meat, dairy or cooked fish. Keep spoiled food out of the bowl."
+		"{image:kubejs:textures/quests/atlas/barn_wild.png width:200 height:113 align:center fit:true}"
 		"&6Feed in two stages.&r Each successful feeding of the wild animal adds 10 percentage points. Leave over 24,000 ticks between meals. Once it changes into a dog or cat, the intended owner should feed it by hand until familiarity exceeds 15%. Sneak and right-click with an empty hand. If the command screen opens, you’re its owner."
 	]
 	quest.0BD0439BCE9C2B81.quest_subtitle: "Man's best friend is...?"
@@ -1076,6 +1080,7 @@
 	quest.1B29C064B62C5CCE.title: "Water wheels and windmills"
 	quest.1B4770643123E26F.quest_desc: [
 		"&6Start with a horse.&r Horses, donkeys and mules take fresh grain and fruit. Raise familiarity above 15%, then right-click an adult with an empty hand to mount and claim it. Equip a saddle to steer."
+		"{image:kubejs:textures/quests/atlas/barn_rides.png width:200 height:113 align:center fit:true}"
 		"&6Cut a saddle from leather.&r In the leatherworking grid keep just the center cell in the top and bottom rows. Keep all three middle rows intact. Donkeys and mules can also carry a wooden chest or TFC barrel."
 		"A horse and donkey can produce a mule. Mules are sterile. For desert journeys, try a dromedary or Bactrian camel. Both eat fresh grain and fruit. You can shear the two-humped one, too."
 	]
@@ -1094,6 +1099,7 @@
 	]
 	quest.1BFBC2F00C7974E8.quest_desc: [
 		"After picking the apples, break a few blocks of red apple leaves by hand. Each has a 50% chance of dropping a fruit leaf. Put away the shears and Silk Touch tools for this job."
+		"{image:kubejs:textures/quests/atlas/farm_branch.png width:200 height:113 align:center fit:true}"
 		"Lay 3 fruit leaves in a row for a drying mat. For saplings, switch to an axe and look for a bend in a branch."
 	]
 	quest.1C1BC469151DF73C.quest_desc: [
@@ -1111,6 +1117,7 @@
 	quest.1C1BC469151DF73C.title: "Water Wheel"
 	quest.1CCF818F5DA33242.quest_desc: [
 		"Pick up a knife with the cursor in your inventory and right-click a filled frame. You can also put the two together in the crafting grid."
+		"{image:kubejs:textures/quests/atlas/farm_knife.png width:200 height:113 align:center fit:true}"
 		"Collect the wax and look for the scraped frame. The queen is still in the hive, and the honey is still in the frame. Take it to a centrifuge to get the honey out."
 	]
 	quest.1CCF818F5DA33242.quest_subtitle: "Keep the scraped frame"
@@ -1120,8 +1127,10 @@
 	quest.1CFD2728D3CFCDA4.title: "Kaolin"
 	quest.1D31CA89AF9F2910.quest_desc: [
 		"&6Will this tree survive at home?&r Check the local annual average temperature and moisture at the roots. Red apple trees need −11.8 to 11.6°C and 16% to 75% hydration. Rain and nearby fresh water both help. Too much water can be a problem too."
+		"{image:kubejs:textures/quests/atlas/farm_apple_flowering.png width:200 height:113 align:center fit:true}"
 		"&6Still a sapling?&r Once it’s old enough, the sapling checks conditions during its growing season. If either reading is out of range it can turn into a dead bush. Move it early if you picked a bad spot."
 		"Right-click fruiting leaves with an empty hand and keep the branches for next year. Grow a separate stand for timber. Fruit trees don’t give logs."
+		"{image:kubejs:textures/quests/atlas/farm_ripe.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1D31CA89AF9F2910.title: "Growing fruit trees"
 	quest.1D8A3B061E9F7EA8.quest_desc: [
@@ -1174,6 +1183,7 @@
 	quest.1E66BAB348387E16.quest_desc: [
 		"&cKeep this away from the good stuff.&r Bones, bone meal or raw meat spoil a regular composter. Sneak and right-click empty-handed to clear it, then pick up the rotten compost. Right-clicking a crop with it kills the plant on the spot."
 		"Want to use it for seed? Choose one fully grown wheat plant. Kill it, then break the dead crop for 1–3 seeds. Don’t waste a season doing that before it ripens."
+		"{image:kubejs:textures/quests/atlas/farm_spoiled.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1E988359FD5A5E6A.quest_desc: [
 		"&6Claim your tools&r　Tick the quest, then claim the Engineer's Goggles and wrench. Wear the goggles and look at a running water wheel or windmill bearing. If it stalls, check which machines are drawing stress."
@@ -1627,7 +1637,9 @@
 	quest.2BB6A4E867BC5097.title: "Table Cloth"
 	quest.2BD6562746D0B990.quest_desc: [
 		"Chickens, ducks and quail all eat grain, fruit, vegetables, seeds and bread. Chickens and quail accept rotten food. Ducks want it fresh."
-		"&6A hen can lay on her own.&r Adult females need familiarity above 15% and a nest box they can reach with space for an egg. Allow at least 28,000 ticks between eggs for quail, 30,000 for chickens and 32,000 for ducks. The bird still has to find its seat."
+		"{image:kubejs:textures/quests/atlas/barn_eggs.png width:200 height:113 align:center fit:true}"
+		"&6A hen can lay on her own.&r Adult females need at least 15% familiarity and a nest box they can reach with space for an egg. Allow at least 28,000 ticks between eggs for quail, 30,000 for chickens and 32,000 for ducks. The bird still has to find its seat."
+		"{image:kubejs:textures/quests/atlas/barn_nest.png width:200 height:113 align:center fit:true}"
 		"&6For chicks, add a rooster.&r Get both birds ready to breed. The first egg after mating can hatch. Open the nest box and sort tomorrow’s breakfast from the next generation."
 	]
 	quest.2BD6562746D0B990.title: "Poultry"
@@ -1942,6 +1954,8 @@
 	quest.33E80491FC2DC2C8.title: "Stone Hoe"
 	quest.33F3478160739D5C.quest_desc: [
 		"&6What to plant?&r Grow wheat and maize for flour. Soak jute for fiber and save papyrus for paper. Melons and pumpkins contribute fruit."
+		"On the left is maize. The tall stalks on the right are jute. Save those for fibre."
+		"{image:kubejs:textures/quests/atlas/farm_plants.png width:200 height:113 align:center fit:true}"
 		"Peanuts, lentils and soybeans are good for rotation. Try cassava and turnips for variety, and canola for oil. Save alfalfa for cold ground, −32 to 8°C with at least 40% moisture."
 		"&aWild mugwort&r Look outside the densest woods, at mean temperatures of 0–35°C and groundwater of 110–460. At home it grows at 0–30°C and 25–75% moisture."
 		"&aTea bushes&r Wild oolong and green tea grow in a slightly different range, with a mean of −8 to 35°C and groundwater of 160–420. When you spot mugwort, take a look around the nearby woods too."
@@ -2051,8 +2065,12 @@
 	quest.35EB4D21853E71CD.title: "Levitite"
 	quest.35EDA0570B25B5B7.quest_desc: [
 		"&6For the quest&r, carry one greenhouse building block, one glass block and one planter. A copper greenhouse wall, orange stained glass and a quad planter work. You can also use plain glass blocks or a hydroponic planter. Panes won’t count."
+		"This greenhouse has a 7×7 footprint. Build the four corners three blocks high and leave an aisle from the door. I put four planters against each side wall."
+		"{image:kubejs:textures/quests/atlas/farm_build.png width:200 height:113 align:center fit:true}"
 		"&6For your crops&r, check the actual room too. Seal it on all sides, up to 24 blocks across and 8 high. At least half the roof needs qualifying glass open to the sky. Mix treated wood, copper, iron and stainless steel as you like. Skip the Climate Station."
+		"{image:kubejs:textures/quests/atlas/farm_green.png width:200 height:113 align:center fit:true}"
 		"Place a planter where it gets skylight and inspect it with a hoe. Both planters and sprinklers can register a greenhouse. An empty room may drop off the list on the next check. See the cellar entry for insulation."
+		"{image:kubejs:textures/quests/atlas/farm_inside.png width:200 height:113 align:center fit:true}"
 	]
 	quest.35EDA0570B25B5B7.title: "Building a Greenhouse"
 	quest.35F4AC7FB65C9134.quest_desc: [
@@ -2245,7 +2263,8 @@
 	quest.3BE8BA6DBF8C0672.quest_subtitle: "Look from both sides of the surface"
 	quest.3BE8BA6DBF8C0672.title: "Trouble with water?"
 	quest.3C11714A5B52041C.quest_desc: [
-		"&6Milk or calves?&r Raise familiarity above 15% for milking, shearing and eggs. For breeding, both the male and the female must be adults with at least 30% familiarity."
+		"&6Milk or calves?&r Raise familiarity to 15% for milking, shearing and eggs. For breeding, both the male and the female must be adults with at least 30% familiarity."
+		"{image:kubejs:textures/quests/atlas/barn_pair.png width:200 height:113 align:center fit:true}"
 		"Keep them close, feed both when hungry and let them pair up. If you use a trough, enable breeding. Sneak nearby to check for pregnancy in mammals. A bird’s next egg after mating will be fertilized."
 		"Breeding, milking, shearing and laying eggs all age the animals. When their coats fade and their eyes go dull, it’s time for the next generation. Feed the young while they’re still small."
 	]
@@ -2367,6 +2386,7 @@
 	quest.3F1BA95908C2732B.quest_desc: [
 		"&6Pick a planting date&r Read the seed’s temperature and moisture ranges. Wheat grows at −7 to 22°C and 15–85% moisture. Tomatoes need 2 to 31°C and 20–85%. A bed that suits one crop in spring may suit a different one in summer."
 		"&6Check in the field&r The map’s yearly average helps you pick a region. Crops experience the temperature where they’re planted at the time. Inspect them with a hoe by day, again at night and when the season turns. Keep the bed out of deep shade."
+		"{image:kubejs:textures/quests/atlas/farm_tomato.png width:200 height:113 align:center fit:true}"
 		"&6Save seed&r Bring home wild seeds. To expand a wheat field, let a few mature plants die and break them for seed. Harvest the wheat you want to eat while it’s ripe."
 	]
 	quest.3F1BA95908C2732B.title: "Crops"
@@ -2435,7 +2455,9 @@
 		"{image:kubejs:textures/quests/atlas/jd_up.png width:200 height:113 align:center fit:true}"
 	]
 	quest.425D15D6FDA4B24F.quest_desc: [
-		"Arrange three pieces of lumber in a V for a wooden bucket. Feed an adult cow wheat grain until familiarity exceeds 15%. Right-click her with the empty bucket to collect 1,000 mB of milk."
+		"Arrange three pieces of lumber in a V for a wooden bucket. Feed an adult cow wheat grain until familiarity reaches 15%. Right-click her with the empty bucket to collect 1,000 mB of milk."
+		"Try the cow in the middle. On the left is a calf. On the right is a bull."
+		"{image:kubejs:textures/quests/atlas/barn_mother.png width:200 height:113 align:center fit:true}"
 		"No milk? Read the message. Bulls, calves and elderly cows can’t be milked. Allow 24,000 ticks after the previous milking. Pregnancy isn’t required."
 		"Drink milk from a ceramic jug to boost dairy nutrition. If you’re planning on cheese, make room for the next bucket too. Tick this page after your first milking."
 	]
@@ -2730,6 +2752,7 @@
 	]
 	quest.49E9A981425AB2FC.quest_desc: [
 		"Leave the axe in your belt for a moment. When you fell a whole tree, the leaves that vanish with it won’t help you replant. Break leaves while the tree is still standing and pick up any saplings."
+		"{image:kubejs:textures/quests/atlas/farm_canopy.png width:200 height:113 align:center fit:true}"
 		"Big canopy? Take a scythe. Aim at the leaves to cut through a 3×3×3 area in one swing. Sometimes a whole tree gives no saplings. Try another. For fruit trees like apples, look for side branches instead."
 	]
 	quest.49E9A981425AB2FC.title: "Getting Saplings"
@@ -2743,6 +2766,7 @@
 	quest.4A3E47C3873C7F23.title: "Smooth Rock"
 	quest.4A494F83E795394C.quest_desc: [
 		"&6Who’s wearing a sweater?&r Sheep, alpacas, musk oxen and even Bactrian camels. All four take fresh grain. Alpacas and Bactrian camels also take fruit. None will eat spoiled feed."
+		"{image:kubejs:textures/quests/atlas/barn_coats.png width:200 height:113 align:center fit:true}"
 		"All four give TFC wool. Regrowth takes 96,000 ticks for musk oxen, 120,000 for alpacas, 168,000 for sheep and 201,600 for Bactrian camels."
 		"Short of wool for your first cloth? Shear several animals in turn, then see the crafts chapter for spinning."
 	]
@@ -3090,6 +3114,7 @@
 	]
 	quest.540385BF2750046C.quest_desc: [
 		"Set a hive by your field. Count 5 blocks up and down, east and west, north and south. Farmland inside that box can benefit."
+		"{image:kubejs:textures/quests/atlas/farm_bee.png width:200 height:113 align:center fit:true}"
 		"With at least 1 level of crop affinity, each check of a farmland block has a 1 in 10 chance to pick nitrogen, phosphorus or potassium at random and add a little. Higher affinity raises the cap, up to 50% at most."
 		"If a bed needs nitrogen now, waiting for bees to pick it can take a while. I still rotate in soybeans or add fertilizer when I’m in a hurry."
 	]
@@ -3522,6 +3547,7 @@
 	]
 	quest.5CA2336EA00F02B0.quest_desc: [
 		"Sneak and right-click your pet with an empty hand. Choose Follow Me to travel or Hunt With Me to have it join a fight. Dogs can take on monsters and pantry pests. Cats can catch small fish, some birds and rats. Don’t count on a cat to take on a bear."
+		"{image:kubejs:textures/quests/atlas/barn_sit.png width:200 height:113 align:center fit:true}"
 		"&6Set a home.&r Stand where you want home to be, choose We’re Home, then Relax. Your pet will wander nearby. Sit works for a short wait. It won’t last forever."
 		"My cat helps guard the grain store. I keep the coop a little way off. Chickens, ducks and quail are all on the list of birds a cat can attack."
 	]
@@ -3649,6 +3675,8 @@
 	quest.5ED9F15870E8BD9F.title: "Create"
 	quest.5EDC59121C7C0BE5.quest_desc: [
 		"Right-click farmland with finished compost. On ordinary soil one portion adds 20 points each of nitrogen and potassium. Phosphorus bar hasn’t moved? Bone meal adds 10 points of phosphorus."
+		"Use the bin on the right. The compost on the left has spoiled and will kill your seedlings."
+		"{image:kubejs:textures/quests/atlas/farm_feed.png width:200 height:113 align:center fit:true}"
 		"Only got one compost? Save it if you’re crafting a large planter. It goes between the bricks in the top row."
 	]
 	quest.5EDC9490C9358F90.quest_desc: [
@@ -3742,6 +3770,8 @@
 	quest.617276B60F099919.quest_desc: [
 		"&6Three readings on the hoe&r N is nitrogen, P phosphorus, K potassium. Plan the next crop around what the last one used."
 		"&6Try wheat followed by soybeans&r Wheat uses nitrogen and restores phosphorus and potassium. Soybeans use those two and restore nitrogen. Peanuts and lentils restore nitrogen too."
+		"Wheat grows on the left and soybeans on the right. After harvest, swap sides."
+		"{image:kubejs:textures/quests/atlas/farm_rotate.png width:200 height:113 align:center fit:true}"
 		"&6Rice is different&r Like tomatoes and potatoes, it uses all three. Don’t count on a rice crop to restore P and K. Where it’s cold enough, alfalfa restores all three and gives you fodder."
 		"&6Feed what’s missing&r Compost adds N and K, bone meal adds P, wood ash adds P and K. Fertilizer is 20% more effective on mollisol farmland and 20% less on oxisol. Check with the hoe before spending more on a full bar."
 	]
@@ -4279,7 +4309,10 @@
 	quest.70858B757E28F524.title: "A Pilot's Romance"
 	quest.7089417845BA2E11.quest_desc: [
 		"If you want meat, eggs, milk and wool, start with feed. I plant a patch of wheat, thresh it with a knife in the crafting grid and save a chest of grain. Cows, sheep and chickens all eat it. Some turn up their noses at rotten grain, so keep it separate."
+		"{image:kubejs:textures/quests/atlas/barn_grain.png width:200 height:113 align:center fit:true}"
+		"Got the right grain but the animal turns away? Sleeping through the night may not be enough. Allow just over 24,000 ticks since its last meal."
 		"Start with one male and one female. Expand once you can keep them fed. Cram too many animals into one pen and you’ll make everyone on the server share your lag."
+		"{image:kubejs:textures/quests/atlas/barn_pen.png width:200 height:113 align:center fit:true}"
 		"Out on the plains, bison can charge like moose. Leopard seals along the coast can drop blubber. And the rats have help raiding your pantry. Look out for lemmings in the cold, jerboas in the desert and mongooses in the tropics."
 	]
 	quest.7089417845BA2E11.quest_subtitle: "I like pigs. Dogs look up to us. Cats look down on us. Pigs treat us as equals. — Winston Churchill"
@@ -4392,6 +4425,7 @@
 	]
 	quest.743AA1D336A9629C.quest_desc: [
 		"Build the pen first. For 8 oak fences, make two rows of oak planks, oak lumber and oak planks, in that order. The task wants a wooden fence. A fence gate alone won’t do."
+		"{image:kubejs:textures/quests/atlas/barn_gate.png width:200 height:113 align:center fit:true}"
 		"Keep the ground level along the fence so animals can’t use a dirt block as a step. For birds, I like a roof and a second gate with space between the two."
 		"Lead cows or sheep with wheat grain. Look back every few steps. If they keep wandering off, craft a lead with 5 jute fibers. Fill the top-right 2×2 square and put the last fiber in the bottom-left corner."
 		"Sneak and look at an animal from less than 5 blocks away. The heart or percentage shows familiarity."
@@ -4665,6 +4699,7 @@
 	]
 	quest.79677EAC27182F25.quest_desc: [
 		"&6What do you need from a queen?&r Inspect the colony with a hoe. Look for hardiness if your spring starts late, production for honey, fertility for earlier swarms and calmness for fewer stings."
+		"{image:kubejs:textures/quests/atlas/farm_queen.png width:200 height:113 align:center fit:true}"
 		"Beside a field, crop affinity helps replenish nutrients. Nature restoration can bring plants back nearby. Disease resistance helps keep the colony healthy."
 		"New queens inherit some traits when a colony splits. High mutation can also bring genetic disease. I keep the old colony around until I’ve seen how the new queen does."
 	]
@@ -4844,6 +4879,7 @@
 	quest.7D5E480E38E98AD5.title: "Redstone Magnet"
 	quest.7D9E434665E86F03.quest_desc: [
 		"Wheat grain works for cows, goats and yaks. Goats also eat fruit and vegetables. Cows and goats accept rotten feed, but yaks insist on fresh grain."
+		"{image:kubejs:textures/quests/atlas/barn_milk.png width:200 height:113 align:center fit:true}"
 		"Between milkings, allow 23,500 ticks for a yak, 24,000 for a cow and 72,000 for a goat. Rotate through the herd."
 		"&6Keep the three milks separate.&r Cow, goat and yak milk each make their own curds. To try goat cheese, pour two wooden buckets of goat milk into a TFC barrel, add one rennet and seal it for 4,000 ticks."
 	]
@@ -4910,6 +4946,7 @@
 	quest.7E8A3623D862BC62.title: "Bone Work"
 	quest.7EDA53565EA26940.quest_desc: [
 		"Forests spread slowly. My woodpile disappears much faster. If you’re down to a few trees near home, gather some saplings and plant a row along the path back."
+		"{image:kubejs:textures/quests/atlas/farm_grow.png width:200 height:113 align:center fit:true}"
 		"Give them a few days, light level 9 or more, and room for both trunk and canopy. If one lags behind, check for blocks overhead."
 	]
 	quest.7EDA53565EA26940.title: "Trees"
@@ -5955,6 +5992,7 @@
 	quest.72AAB40008000001.quest_desc: [
 		"&6Craft long secateurs.&r Put a knife in each top corner of the grid. Place brass mechanisms in the center, a plank block to their right and one plank block in each bottom corner."
 		"&6Come back in autumn.&r That’s September through November in the northern hemisphere, March through May in the south. Right-click oak, chestnut, hickory or palm leaves. Black oak, live oak, hardy chestnut and scrub hickory also work. Skip pine and white cedar."
+		"{image:kubejs:textures/quests/atlas/farm_nuts.png width:200 height:113 align:center fit:true}"
 		"Each try has a 30% chance to knock down a nut. Wait 20 ticks after a miss or 70 after a hit. Roast acorns, chestnuts and hickory nuts."
 		"&6For coconut juice&r, craft a fresh coconut with a loose stone or a chisel. Sneak and right-click an open TFC barrel with the opened coconut. Leave room for 250 mB of juice and keep the coconut meat."
 	]
@@ -5970,6 +6008,7 @@
 	quest.72AAB4000A000001.quest_subtitle: "Observe a living animal in the Overworld"
 	quest.72AAB4000A000001.quest_desc: [
 		"Start with a TFC deer. Aim at it and press period (.) to record. If a wall blocks your view or it is over 26 blocks away, try another angle. Keep your distance from predators. Tick after your first animal entry."
+		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"Look for TFC cows, deer and boars. In warmer places, keep an eye out for rhinos, hippos, monitor lizards and snakes too. Aim at an animal to check the mod name in the tooltip."
 		"&6Pack two knives.&r Forge a separate copper ingot for each blade. Finish the skinning knife blade with Draw, Draw, Hit. For the butcher knife blade use Draw, Bend, Hit. Craft each with a stick directly below it for a handle. Leave a few inventory slots free."
 	]
@@ -5977,12 +6016,14 @@
 	quest.72AAB4000A000002.quest_subtitle: "Wait for the animal to fall"
 	quest.72AAB4000A000002.quest_desc: [
 		"Give the animal about 5 seconds to finish falling. If it leaves a carcass, hold the skinning knife in your main hand and right-click the body 3 times. Watch for the change in the hide and pick it up."
+		"{image:kubejs:textures/quests/atlas/barn_game2.png width:200 height:113 align:center fit:true}"
 		"&4Start with the skinning knife.&r Even switching back halfway can leave you with scraps if you used another damageable tool first. See the crafts chapter for tanning. Horses, donkeys, mules, yaks and musk oxen drop loot directly here."
 	]
 	quest.72AAB4000A000003.title: "Four cuts"
 	quest.72AAB4000A000003.quest_subtitle: "Switch to the butcher knife"
 	quest.72AAB4000A000003.quest_desc: [
 		"Once the hide is off, switch to the butcher knife in your main hand. Right-click twice at each of four cuts, eight clicks total. The carcass disappears after the last cut. Pick up the meat, bones and other drops."
+		"{image:kubejs:textures/quests/atlas/barn_hide0.png width:200 height:113 align:center fit:true}"
 		"An unsuitable tool yields about 30% of the meat on average and can lose small cuts entirely. Rhino and hippo meat spoils too. Cook or preserve it promptly."
 	]
 	quest.72AAB4000B000001.title: "Letters home"
@@ -6337,7 +6378,7 @@
 	]
 	quest.0B94A6058F1333A5.quest_subtitle: "Age and familiarity"
 	quest.0B94A6058F1333A5.quest_desc: [
-		"Find an adult female cow, goat or yak. Feed her until familiarity rises above 15%, then right-click with an empty wooden bucket. Each milking yields 1,000 mB."
+		"Find an adult female cow, goat or yak. Feed her until familiarity reaches 15%, then right-click with an empty wooden bucket. Each milking yields 1,000 mB."
 		"{image:kubejs:textures/quests/workshop/dairy.png width:200 height:113 align:center fit:true}"
 		"Bucket still empty? Check whether she was milked recently. Goats need 72,000 ticks, cows 24,000 and yaks 23,500. Try another animal. Keep the three milks separate."
 		"For your first cheese, set aside two pails of the same milk, one rennet and two cheesecloths. Tick this page when ready."
