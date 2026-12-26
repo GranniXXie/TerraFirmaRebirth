@@ -440,9 +440,9 @@ ServerEvents.recipes(event => {
     //纺织模组已移除：textile:cotton_string 配方删除
 
     //安山合金
-    //入门路线恢复手搓：锻铁锭拆粒+安山岩石子+石英（锻铁时代门槛保留，坩埚浇筑仍是零金属消耗的替代路线）。
-    //锌粒手搓仍禁用（锌熔点低可坩埚早熔，防止铜器时代直接跳过坩埚进机械动力）；
-    //搅拌配方（铁粒/锌粒两种）无门槛，造出搅拌器后即可批量生产。
+    // TFC Aeronautics 0.2.0 在重载末尾会清理 Create 的原配方 ID。
+    // 手搓版单列，四个铁粒配四块松散安山岩和一颗石英。浇铸仍需 2% 到 5% 的铸铁。
+    event.remove({id: 'create:crafting/materials/andesite_alloy'})
     event.shaped("2x create:andesite_alloy", [
         'aba',
         'bcb',
@@ -451,7 +451,7 @@ ServerEvents.recipes(event => {
         a:"minecraft:iron_nugget",
         b:"tfc:rock/loose/andesite",
         c:"minecraft:quartz"
-    }).id('create:crafting/materials/andesite_alloy')
+    }).id('tfcr:crafting/andesite_alloy')
 
     event.remove({id: 'create:crafting/materials/andesite_alloy_from_zinc'})
 
