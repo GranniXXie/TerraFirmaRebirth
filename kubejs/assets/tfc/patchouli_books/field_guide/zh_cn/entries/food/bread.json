@@ -30,7 +30,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/food/barley_dough",
-      "text": "新鲜面粉、100 mB 酵种和甜味剂做四份发酵面团。"
+      "text": "100 mB 酵种配新鲜面粉和糖或生蜂蜜，能做 4 份面团。先留好酵种，合成后拿回的是空木桶。"
     },
     {
       "type": "tfc:heat_recipe",

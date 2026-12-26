@@ -1,0 +1,101 @@
+{
+  "name": "Lámparas",
+  "category": "tfc:mechanics",
+  "icon": "tfc:metal/lamp/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un cubo de aceite de oliva, de colza o de sebo, pulsa $(item)$(k:key.use)$() en la lámpara y enciéndela. Conserva el combustible al romperla y responde a la redstone. Una flecha en una lámpara encendida puede provocar un incendio."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:metal/chain/copper[axis=y]",
+          "Y": "tfc:metal/lamp/copper[hanging=true,lit=true]"
+        }
+      },
+      "name": "Lámparas",
+      "text": "Una lámpara encendida cuelga de la cadena.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/lamp/bronze",
+      "text": "Forja el cuerpo en el $(l:metalworking/anvils)yunque$() y combínalo con el $(l:crafting/glassworking_applications#lamp_glass)cristal de lámpara$()."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "anchor": "olives",
+      "recipe": "tfc:quern/olive_paste",
+      "text": "Para preparar aceite de oliva, muele aceitunas frescas hasta obtener $(thing)pasta de aceitunas$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jute_net",
+      "text": "También te hará falta una red de yute."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cuece 5 porciones de pasta de aceitunas con 1000 mB de agua dulce en una $(l:food/pot)olla$(). Obtendrás 1000 mB de agua con aceite.$(br2)Viértela en un $(l:crafting/barrels)barril$(). Cada red de yute filtra 250 mB y da 50 mB de aceite al instante. Con 4 redes sacas 200 mB de aceite. Las redes se ensucian."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tallow",
+      "text": "Para hacer $(thing)sebo$(), pon 5 trozos de grasa y 1000 mB de agua dulce en una $(l:food/pot)olla$(). Cuece a 600°C o más para obtener 1000 mB de sebo.$(br2)A igual volumen, el aceite de oliva dura el triple. El sebo también sirve para hacer $(l:core_mechanics/lighting#candles)velas$()."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "name": "Lámparas de lava",
+      "text": "La lava arde sin fin en lámparas de $(l:metalworking/steel#blue_steel)acero azul$() o $(l:metalworking/steel#red_steel)rojo$().",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/blue_steel[lit=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/red_steel[lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/chain/black_steel",
+      "text": "Forja una $(thing)cadena$() en el $(l:metalworking/anvils)yunque$() para colgar la lámpara."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:lamps": 1
+  }
+}

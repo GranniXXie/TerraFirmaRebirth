@@ -1,0 +1,101 @@
+{
+  "name": "Лампы",
+  "category": "tfc:mechanics",
+  "icon": "tfc:metal/lamp/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Взяв ведро оливкового или канолового масла либо жира, нажмите $(item)$(k:key.use)$() на лампе. Зажгите её огнивом. При снятии топливо останется внутри. Лампа реагирует на красный камень. Попадание стрелы может вызвать пожар."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:metal/chain/copper[axis=y]",
+          "Y": "tfc:metal/lamp/copper[hanging=true,lit=true]"
+        }
+      },
+      "name": "Лампы",
+      "text": "Зажжённая лампа, висящая на цепи.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/lamp/bronze",
+      "text": "Лампы куются на $(l:metalworking/anvils)наковальне$() и объединяются со $(l:crafting/glassworking_applications#lamp_glass)стеклом для лампы$()."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "anchor": "olives",
+      "recipe": "tfc:quern/olive_paste",
+      "text": "Одним из видов топлива для ламп является $(thing)оливковое масло$(). Первым шагом в его производстве является изготовление оливковой пасты."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jute_net",
+      "text": "Вам также понадобится сеть из джута."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Сварите в $(l:food/pot)горшке$() 5 порций оливковой пасты с 1000 мБ пресной воды. Получится 1000 мБ воды с маслом.$(br2)Перелейте в $(l:crafting/barrels)бочку$(). На 250 мБ смеси нужна джутовая сетка. Сразу получите 50 мБ масла. На весь горшок уйдут 4 сетки. Получите 200 мБ масла и 4 грязные сетки."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tallow",
+      "text": "Чтобы вытопить $(thing)жир$(), положите 5 кусков сала и 1000 мБ пресной воды в $(l:food/pot)горшок$(). Варите при 600°C или выше. Получится 1000 мБ жира.$(br2)Такой же объём оливкового масла горит втрое дольше. Из жира ещё делают $(l:core_mechanics/lighting#candles)свечи$()."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "name": "Лампы на лаве",
+      "text": "В лампе из $(l:metalworking/steel#blue_steel)синей$() или $(l:metalworking/steel#red_steel)красной стали$() лава горит вечно.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/blue_steel[lit=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/red_steel[lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/chain/black_steel",
+      "text": "$(thing)Цепи$() — отличный способ повесить ваши лампы, их можно ковать на $(l:metalworking/anvils)наковальне$()."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:lamps": 1
+  }
+}

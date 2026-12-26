@@ -71,7 +71,7 @@
       },
       "name": "挖空船身",
       "enable_visualize": false,
-      "text": "每节再斧削 6 次，在中段内侧点火。"
+      "text": "每节再用斧子削 6 次。看见木槽后，用打火石点中段。"
     },
     {
       "type": "patchouli:text",

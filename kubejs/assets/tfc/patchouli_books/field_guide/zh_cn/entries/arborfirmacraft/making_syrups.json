@@ -1,0 +1,17 @@
+{
+  "name": "制作糖浆",
+  "category": "tfc:arborfirmacraft",
+  "icon": "afc:maple_sugar",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "往陶锅里倒 1000 mB 枫树汁或桦树汁，挑一种就行。锅里还缺点什么？往原料格放一根$(thing)木棍$()。$(br2)加热到 100°C，煮足 1500 刻，直接收 50 mB 对应的$(thing)糖浆$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "只差一份糖做派？同一种树汁煮两锅，攒够 100 mB 糖浆，装进容器放上合成格就能做一份糖。$(br2)想装满一桶糖浆，不管选哪种树汁，都得备 20 桶。多架几口锅一起煮能省点时间。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

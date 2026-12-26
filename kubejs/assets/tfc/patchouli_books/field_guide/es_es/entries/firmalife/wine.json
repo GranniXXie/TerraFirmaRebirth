@@ -72,20 +72,20 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/wood/stomping_barrel/acacia",
-      "text": "Pisa las uvas en este barril para aplastarlas. También puedes usar el molino de mano."
+      "text": "Para una botella, usa 4 porciones de uvas frescas del mismo color. Aplástalas en el barril de pisado o en el molino de mano."
     },
     {
       "type": "patchouli:text",
-      "text": "Usa $(item)$(k:key.use)$() con uvas frescas en el barril de pisado. Salta sobre él 16 veces y pulsa $(item)$(k:key.use)$() con la mano vacía para sacar las uvas aplastadas.$(br2)Séllalas con agua en un barril durante cinco días para que $(thing)fermenten$()."
+      "text": "Pulsa $(item)$(k:key.use)$() con las uvas sobre el barril de pisado. Salta hasta verlas aplastadas. En un barril nuevo hay que caer dentro 17 veces. Sácalas con $(item)$(k:key.use)$() y la mano vacía.$(br2)En un barril de TFC usa 100 mB de agua dulce por porción recién aplastada, 400 mB para 4. Sella 5 días para $(thing)fermentar$()."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/wood/barrel_press/acacia",
-      "text": "El prensado es el último paso del procesado de la uva."
+      "text": "Usa uvas aplastadas y fermentadas. Descarta las podridas. Pon 4, 8, 12 o 16 porciones a la izquierda. Cada 4 dan una botella. El resto se pierde."
     },
     {
       "type": "patchouli:text",
-      "text": "A la izquierda caben 16 uvas. Necesitas 4 por botella. Las cuatro ranuras centrales son para ingredientes opcionales. Usa solo uvas tintas o blancas para hacer tinto o blanco. Para un rosado, mezcla alguna tinta con las blancas. Para vino dulce añade azúcar al blanco. La mezcla de tiraje (levadura y edulcorante en un barril) da vino espumoso."
+      "text": "Deja las 4 ranuras centrales vacías o prueba una opción con uva blanca.$(br)Rosado con una porción de tinta fermentada.$(br)Dulce con 1 azúcar en cada una de 2 ranuras.$(br)Espumoso con mezcla de tiraje (azúcar y 100 mB de masa madre en barril).$(br)Agáchate y haz clic derecho con la mano vacía."
     },
     {
       "type": "tfc:glassworking_recipe",

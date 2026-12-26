@@ -1,0 +1,30 @@
+{
+  "name": "Хлеб",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/barley_bread.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для $(thing)закваски$() положите в бочку TFC один свежий $(l:firmalife/drying)сухофрукт$() и налейте 100 мВ пресной воды. Запечатайте на 72 000 тактов. На целое ведро возьмите 10 одинаковых сухофруктов и 1 000 мВ воды.$(br2)Оставьте 100 мВ закваски, добавьте порцию свежей муки и запечатайте на 12 000 тактов. Прибавится 600 мВ, всего получится 700 мВ."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "Мука, 100 мВ закваски и подсластитель дают 4 порции $(thing)теста$(). Деревянное ведро вернётся пустым. Выпекайте $(thing)хлеб$() при 200 °C."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_slice",
+      "title": "Нарезанный хлеб",
+      "text": "После выпечки вы можете использовать $(thing)нож$(), чтобы разрезать хлеб на $(thing)ломтики$(). Затем их можно использовать либо для $(l:tfc:mechanics/sandwiches)приготовления бутербродов$(), либо запечь в $(thing)тосты$(), которые можно намазать $(thing)маслом$() или вареньем."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/toast_with_butter",
+      "recipe2": "firmalife:crafting/food/toast_with_jam",
+      "title": "Тосты"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 18
+}

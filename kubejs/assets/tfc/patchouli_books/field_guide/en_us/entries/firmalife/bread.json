@@ -1,0 +1,30 @@
+{
+  "name": "Bread",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/barley_bread.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "For $(thing)yeast starter$(), seal one unspoiled $(l:firmalife/drying)dried fruit$() with 100 mB of fresh water in a TFC barrel for 72,000 ticks. For a full bucket, use ten of the same dried fruit and 1,000 mB of water.$(br2)Feed 100 mB of starter with one fresh flour. Seal for 12,000 ticks. The extra 600 mB brings the total to 700 mB."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "Fresh flour, 100 mB of starter and a sweetener make four portions of $(thing)dough$(). Your wooden bucket comes back empty. Bake at 200°C for $(thing)bread$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_slice",
+      "title": "Sliced Bread",
+      "text": "Once baked, you can use a $(thing)knife$() to cut bread into $(thing)slices$(). These can then either be used for $(l:tfc:mechanics/sandwiches)sandwich making$(), or cooked into $(thing)toast$() which can be spread with $(thing)butter$() or preserves."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/toast_with_butter",
+      "recipe2": "firmalife:crafting/food/toast_with_jam",
+      "title": "Toast"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 18
+}

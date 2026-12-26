@@ -1,0 +1,104 @@
+{
+  "name": "Queso",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/gouda.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La leche que elijas decide qué queso saldrá. Prueba con leche de $(l:food/animal_husbandry#cow)vaca$(), de $(l:food/animal_husbandry#goat)cabra$() o de $(l:food/animal_husbandry#yak)yak$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Consigue $(thing)cuajo$() de un rumiante, como la $(l:food/animal_husbandry#cow)vaca$(), la $(l:food/animal_husbandry#sheep)oveja$(), la $(l:food/animal_husbandry#goat)cabra$(), el $(l:food/animal_husbandry#yak)yak$() o el $(l:food/animal_husbandry#musk_ox)buey almizclero$(). Sella una porción con 2000 mB de leche en un $(l:crafting/barrels)barril$() durante 4000 ticks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "cheesecloth",
+      "recipe": "firmalife:crafting/cheesecloth",
+      "text": "Por cada 1000 mB de leche cuajada, sella una gasa en el barril. Obtendrás una porción de $(thing)cuajada$() y suero. La gasa se consume."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheddar_wheel",
+      "text": "Para el queso seco usa 3 porciones de cuajada y 6 de sal. La de vaca da cheddar, la de cabra da chèvre y la de yak da rajya metok."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/chevre_wheel",
+      "recipe2": "firmalife:crafting/rajya_metok_wheel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para una rueda de queso húmedo, sella 3 porciones de cuajada fresca del mismo tipo con 750 mB de $(thing)agua salada$() en un barril durante 16000 ticks. La salmuera no sirve.$(br2)La cuajada de vaca da gouda, la de cabra da feta y la de yak da shosha."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aging",
+      "text": "Deja la rueda entera en la $(l:firmalife/cellar)bodega$(). Se cura tras $(flcfg:cheeseAgedDays) y se vuelve añeja tras $(flcfg:cheeseVintageDays).$(br2)Pulsa $(item)$(k:key.use)$() con un cuchillo para cortar una porción. Si rompes la rueda, pierdes la maduración."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Gouda fresco, curado y añejo.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=fresh]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=aged]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=vintage]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al sacar la cuajada queda suero. Sella 1000 mB de suero en un barril con una gasa para hacer $(thing)ricotta$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para la $(thing)mozzarella$() no hace falta cuajo. Vierte 900 mB de leche en el barril y añade 100 mB de vinagre. Cuando veas 1000 mB de $(thing)leche con vinagre$(), añade una gasa y sella el barril."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para cultivar $(thing)moho azul$(), sella un pan podrido con 100 mB de agua dulce en el barril. Al cabo de un día tendrás 4 porciones."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/blue_wheel",
+      "text": "Combina cuajada de vaca, sal y moho azul como en la receta. También puedes pulsar $(item)$(k:key.use)$() con el moho en una rueda de queso fresco."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Tartas",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/cooked_pie.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Fruta o calabaza? Las dos tartas se hornean en el mismo molde, pero cada una lleva una masa distinta. Para la de fruta, abre un tarro de mermelada. Para la de calabaza, prepara harina especiada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer $(thing)mantequilla$(), sella 1000 mB de leche con una $(l:firmalife/cheese#cheesecloth)gasa$() en un barril. Obtendrás 1000 mB de nata y recuperarás la gasa.$(br2)Vierte la nata en un $(l:firmalife/mixing_bowl)cuenco de mezcla$(), añade una porción de sal y remueve."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para ambas masas usa 1000 mB de agua dulce y una porción de azúcar o miel cruda en el cuenco.$(br2)Para la $(thing)de fruta$(), añade mantequilla y harina.$(br2)Para la $(thing)de calabaza$(), añade un huevo crudo, 2 trozos de calabaza y harina especiada. Mezcla, combina con un molde y lleva al $(l:firmalife/ovens)horno$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/allspice",
+      "text": "Busca $(l:firmalife/herbs_and_spices)pimienta de Jamaica$() en zonas cálidas y húmedas. Córtala con un cuchillo y combina la especia con harina para obtener $(thing)harina especiada$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/raw_pumpkin_pie",
+      "text": "Usa el mismo $(thing)molde$() para la tarta de calabaza. En un yunque de cobre o superior, una lámina de hierro fundido da 4 moldes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/filled_pie",
+      "text": "Combina la $(thing)masa$() con un tarro abierto de mermelada y un molde. Mete la tarta rellena en el horno."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 27
+}

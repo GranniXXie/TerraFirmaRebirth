@@ -45,8 +45,8 @@
           "2": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_left]",
           "3": "firmacivport:watercraft_frame_angled[facing=north,shape=straight]",
           "4": "firmacivport:watercraft_frame_angled[facing=south,shape=straight]",
-          "5": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_right]",
-          "6": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_left]",
+          "5": "firmacivport:watercraft_frame_angled[facing=north,shape=outer_left]",
+          "6": "firmacivport:watercraft_frame_angled[facing=south,shape=outer_right]",
           "7": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_left]",
           "8": "firmacivport:watercraft_frame_angled[facing=east,shape=straight]",
           "9": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]",
@@ -56,7 +56,7 @@
       },
       "name": "Каркас шлюпа",
       "enable_visualize": true,
-      "text": "Сверьте нос и корму со схемой."
+      "text": "В третьем ряду от носа две средние рамы должны смотреть на разные борта."
     },
     {
       "type": "patchouli:multiblock",
@@ -86,8 +86,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=3]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=3]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=3]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=3]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=3]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=3]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=3]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=3]",
@@ -97,7 +97,7 @@
       },
       "name": "Обшивка",
       "enable_visualize": true,
-      "text": "Вставьте по четыре доски твёрдой породы, например дуба."
+      "text": "На каждую из 24 рам уходит 4 блока дубовых досок. На один корпус нужно 96 блоков."
     },
     {
       "type": "patchouli:multiblock",
@@ -127,8 +127,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=7]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
@@ -138,7 +138,7 @@
       },
       "name": "Медные болты",
       "enable_visualize": true,
-      "text": "С молотом во второй руке установите по четыре медных болта."
+      "text": "Молот возьмите во вторую руку. На каждую раму установите 4 медных болта, всего 96."
     },
     {
       "type": "patchouli:multiblock",
@@ -168,8 +168,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=7]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
@@ -181,7 +181,7 @@
       },
       "name": "Утки для канатов",
       "enable_visualize": true,
-      "text": "Поставьте стальные кнехты. Дальше следуйте подсказкам синего молотка."
+      "text": "Все 4 утки направьте наружу. Синий молоток подскажет, куда ставить следующую деталь."
     },
     {
       "type": "patchouli:crafting",
@@ -191,7 +191,7 @@
     {
       "type": "patchouli:crafting",
       "recipe2": "firmacivport:crafting/rope_coil",
-      "text": "Приготовьте канат и якорь."
+      "text": "После якоря закрепите 8 мотков верёвки. На последнем сборка шлюпа закончится."
     },
     {
       "type": "tfc:anvil_recipe",

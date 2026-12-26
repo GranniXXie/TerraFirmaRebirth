@@ -71,7 +71,7 @@
       },
       "name": "Vaciado del casco",
       "enable_visualize": false,
-      "text": "Usa el hacha 6 veces en cada uno. Enciende el central."
+      "text": "Da 6 golpes de hacha a cada tramo. Cuando veas el hueco, prende fuego al tramo central."
     },
     {
       "type": "patchouli:text",

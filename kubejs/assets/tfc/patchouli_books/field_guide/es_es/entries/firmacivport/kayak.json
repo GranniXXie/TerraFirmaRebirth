@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "El kayak sirve para viajes en solitario por agua y tierra. Rómpelo en la orilla para llevarlo. Usa su propia pala doble."
+      "text": "Si se acaba el río, rompe el kayak en la orilla y llévalo a cuestas. Usa la pala doble de kayak.$(br2)Necesitas dos pieles impermeables grandes. Reserva dos pieles grandes preparadas antes de curtirlas."
     },
     {
       "type": "patchouli:image",
@@ -22,7 +22,7 @@
       "type": "tfc:sealed_barrel_recipe",
       "anchor": "soaking",
       "recipe": "firmacivport:barrel/large_waterproof_hide_olive",
-      "text": "Impermeabiliza una piel grande preparada con 100 mB de aceite de oliva o sebo."
+      "text": "Sella una piel grande preparada en un barril con 100 mB de sebo o 200 mB de aceite de oliva durante 8000 ticks.$(br2)También puedes combinar cada piel con 8 trozos de cera de abeja."
     }
   ],
   "read_by_default": true,

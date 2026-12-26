@@ -1,0 +1,104 @@
+{
+  "name": "奶酪",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/gouda.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在群峦生活模组中制作$(thing)奶酪$()比在原版群峦中稍复杂一些。新增了两种奶：$(thing)牦牛奶$()和$(thing)山羊奶$()。它们分别通过挤取$(l:mechanics/animal_husbandry#yak)牦牛$()和$(l:mechanics/animal_husbandry#goat)山羊$()获得。挤取$(l:mechanics/animal_husbandry#cow)奶牛$()获得的仍是原来的奶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "和通常一样，奶首先要$(thing)凝固$()。要使奶凝固，你需要$(thing)凝乳酶$()。凝乳酶来自$(thing)反刍$()动物的胃。这包括$(l:mechanics/animal_husbandry#yak)牦牛$()、$(l:mechanics/animal_husbandry#cow)奶牛$()、$(l:mechanics/animal_husbandry#sheep)绵羊$()、$(l:mechanics/animal_husbandry#goat)山羊$()和$(l:mechanics/animal_husbandry#musk_ox)麝牛$()。要使奶凝固，需将其与凝乳酶一起在$(l:mechanics/barrels)大桶$()中密封4小时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "cheesecloth",
+      "recipe": "firmalife:crafting/cheesecloth",
+      "text": "凝固后的奶和$(thing)奶酪布$()一起密封在大桶中就可以制成$(thing)凝乳$()。奶酪布是不能重复使用的。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheddar_wheel",
+      "text": "做盐制奶酪轮，拿同种新鲜凝乳 3 份，摆在中间一排，上下两排各放 3 份盐。用哪种奶的凝乳，就做出哪种盐制奶酪。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/chevre_wheel",
+      "recipe2": "firmalife:crafting/rajya_metok_wheel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "往大桶里倒 750 mB $(thing)咸水$()，放 3 份同种新鲜凝乳，密封 16000 刻。一次出一个奶酪轮。$(br2)想做「牛奶酪轮（咸水）」就用牛奶凝乳。换成山羊奶或牦牛奶凝乳，也能做出对应的奶酪轮。这里直接用咸水，别往桶里加醋。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aging",
+      "text": "奶酪轮是方块，应放置起来以利于保存。为了提高其品质和保质期，奶酪轮应在$(l:firmalife/cellar)地窖$()中进行$(thing)熟化$()。为了从奶酪轮上获得可食用的奶酪，应手持$(thing)刀$()点击$(item)$(k:key.use)$()将其切片。如果直接破坏奶酪块，将丢失熟成效果！"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "牛奶酪轮（咸水）从新鲜到熟成，再到陈年。",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=fresh]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=aged]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=vintage]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "制作凝乳后，桶中会留下$(thing)乳清$()。将乳清与$(thing)奶酪布$()一起密封，即可制成$(thing)里科塔奶酪$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "做$(thing)马苏里拉奶酪$()可以省下凝乳酶。往大桶里先倒 900 mB 奶，再加 100 mB 醋。等桶里显示 1000 mB $(thing)醋奶$()，放一块奶酪布，密封即可。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)蓝纹奶酪$()需要$(thing)蓝霉$()。将$(thing)腐烂的面包$()与水一起密封在大桶中培养，每次可获得四个蓝霉。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/blue_wheel",
+      "text": "将$(thing)牛奶凝乳$()与$(thing)盐$()和$(thing)蓝霉$()合成即可制成$(thing)蓝纹奶酪$()，也可以手持蓝霉对任意新鲜的奶酪轮点击$(item)$(k:key.use)$()。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

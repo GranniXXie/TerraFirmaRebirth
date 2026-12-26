@@ -1,0 +1,36 @@
+{
+  "name": "Pie",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/cooked_pie.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Firmalife allows the creation of a variety of delectable baked goods. This chapter will give you all you need to start eating delicious and creative meals for breakfast, lunch, and dinner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For $(thing)butter$(), seal 1000 mB of milk in a barrel with a $(l:firmalife/cheese#cheesecloth)cheesecloth$(). You get 1000 mB of cream and the cloth back.$(br2)Pour the cream into a $(l:firmalife/mixing_bowl)mixing bowl$() and stir in one salt."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Start either dough with 1000 mB of fresh water and one sweetener, such as sugar or raw honey, in the mixing bowl.$(br2)For $(thing)pie dough$(), add one butter and one flour.$(br2)For $(thing)pumpkin pie dough$(), add a raw egg, 2 pumpkin chunks and spiced flour. Mix, craft with a pie pan and bake in an $(l:firmalife/ovens)oven$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/allspice",
+      "text": "Look for $(l:firmalife/herbs_and_spices)pimento$() in warm, moderately wet areas. Cut it with a knife to get allspice. Craft that with flour for $(thing)spiced flour$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/raw_pumpkin_pie",
+      "text": "Pumpkin pie uses the same $(thing)pie pan$(). Forge one cast iron sheet into 4 pans on a copper anvil or better."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/filled_pie",
+      "text": "For a fruit pie, craft $(thing)pie dough$() with an open jar of preserves and a pie pan. Bake the filled pie in the oven."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 27
+}

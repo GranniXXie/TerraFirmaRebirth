@@ -33,5 +33,14 @@
   "tfc.recipe.barrel.firmalife.barrel_sealed.ferment_white_grapes": "发酵白葡萄",
   "tfc.recipe.barrel.firmalife.barrel_sealed.food.mozzarella": "马苏里拉奶酪",
   "tfc.recipe.barrel.firmalife.barrel_sealed.food.ricotta": "里科塔奶酪",
-  "tfc.recipe.barrel.firmalife.barrel_sealed.cheesecloth": "制作奶油（奶酪布过滤）"
+  "tfc.recipe.barrel.firmalife.barrel_sealed.cheesecloth": "制作奶油（奶酪布过滤）",
+  "block.firmalife.gouda_wheel": "牛奶酪轮（咸水）",
+  "item.firmalife.food.gouda": "牛奶酪（咸水）",
+  "tfc.recipe.barrel.firmalife.barrel.gouda": "牛奶酪轮（咸水）",
+  "block.firmalife.feta_wheel": "山羊奶酪轮（咸水）",
+  "item.firmalife.food.feta": "山羊奶酪（咸水）",
+  "tfc.recipe.barrel.firmalife.barrel.feta": "山羊奶酪轮（咸水）",
+  "block.firmalife.shosha_wheel": "牦牛奶酪轮（咸水）",
+  "item.firmalife.food.shosha": "牦牛奶酪（咸水）",
+  "tfc.recipe.barrel.firmalife.barrel.shosha": "牦牛奶酪轮（咸水）"
 }

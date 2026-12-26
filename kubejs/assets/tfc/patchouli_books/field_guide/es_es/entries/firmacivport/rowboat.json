@@ -43,7 +43,7 @@
       },
       "name": "Armazón del bote",
       "enable_visualize": true,
-      "text": "Orienta los armazones inclinados hacia dentro. Revisa las esquinas."
+      "text": "Usa 6 cuadernas inclinadas. Pon las dos centrales espalda con espalda y orienta cada extremo hacia fuera."
     },
     {
       "type": "patchouli:multiblock",
@@ -71,7 +71,7 @@
       },
       "name": "Tablas del casco",
       "enable_visualize": true,
-      "text": "Pon cuatro tablones iguales de madera dura por armazón, por ejemplo de nogal americano."
+      "text": "Cada cuaderna lleva 4 bloques de tablones de roble. Prepara 24. Guarda la madera aserrada."
     },
     {
       "type": "patchouli:multiblock",
@@ -129,7 +129,7 @@
       },
       "name": "Chumaceras",
       "enable_visualize": true,
-      "text": "Monta las chumaceras de hierro forjado en el centro."
+      "text": "Pon un tolete en cada cuaderna central, hacia fuera. Al colocar el segundo se bota el barco."
     },
     {
       "type": "patchouli:crafting",

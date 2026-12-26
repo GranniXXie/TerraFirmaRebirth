@@ -1,0 +1,30 @@
+{
+  "name": "Pan",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/barley_bread.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para la $(thing)masa madre$(), sella una $(l:firmalife/drying)fruta seca$() en buen estado con 100 mB de agua dulce en un barril de TFC durante 72.000 ticks. Para llenar un cubo, usa 10 frutas secas iguales y 1.000 mB de agua.$(br2)Añade una porción de harina fresca a 100 mB de masa madre. Sella durante 12.000 ticks. Ganarás 600 mB y tendrás 700 mB en total."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "Harina fresca, 100 mB de masa madre y un endulzante dan cuatro porciones de $(thing)masa$(). El cubo de madera vuelve vacío. Hornea a 200 °C para hacer $(thing)pan$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_slice",
+      "title": "Rebanadas de pan",
+      "text": "Corta el pan con un cuchillo. Usa las rebanadas en $(l:tfc:mechanics/sandwiches)bocadillos$() o tuéstalas para untarlas con mantequilla o mermelada."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/toast_with_butter",
+      "recipe2": "firmalife:crafting/food/toast_with_jam",
+      "title": "Tostadas"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 18
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Lamps",
+  "category": "tfc:mechanics",
+  "icon": "tfc:metal/lamp/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hold a bucket of olive oil, canola oil or tallow. Press $(item)$(k:key.use)$() on the lamp, then light it with a firestarter. Lamps keep their fuel when broken and react to redstone. An arrow hitting a lit lamp can start a fire."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:metal/chain/copper[axis=y]",
+          "Y": "tfc:metal/lamp/copper[hanging=true,lit=true]"
+        }
+      },
+      "name": "Lamps",
+      "text": "A lit lamp hanging from a chain.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/lamp/bronze",
+      "text": "Lamps are smithed in the $(l:metalworking/anvils)Anvil$() and crafted with $(l:crafting/glassworking_applications#lamp_glass)Lamp Glass$() to be completed."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "anchor": "olives",
+      "recipe": "tfc:quern/olive_paste",
+      "text": "One lamp fuel is $(thing)Olive Oil$(). The first step in its production is to make olive paste."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jute_net",
+      "text": "You will also need a jute net."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Boil 5 olive paste with 1000 mB of fresh water in a $(l:food/pot)pot$() for 1000 mB of olive oil water.$(br2)Pour it into a $(l:crafting/barrels)barrel$(). Each 250 mB takes one jute net and gives 50 mB of oil immediately. For the whole pot, use 4 nets to get 200 mB of oil and 4 dirty nets."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tallow",
+      "text": "For $(thing)tallow$(), put 5 pieces of blubber and 1000 mB of fresh water in a $(l:food/pot)pot$(). Cook at 600°C or hotter to get 1000 mB of tallow.$(br2)The same amount of olive oil lasts three times as long. Tallow also makes $(l:core_mechanics/lighting#candles)candles$()."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "name": "Lava Lamps",
+      "text": "Lava burns forever in a $(l:metalworking/steel#blue_steel)blue steel$() or $(l:metalworking/steel#red_steel)red steel$() lamp.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/blue_steel[lit=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/red_steel[lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/chain/black_steel",
+      "text": "$(thing)Chains$() are a great way to hang your lamps, and can be smithed in an $(l:metalworking/anvils)Anvil$()."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:lamps": 1
+  }
+}

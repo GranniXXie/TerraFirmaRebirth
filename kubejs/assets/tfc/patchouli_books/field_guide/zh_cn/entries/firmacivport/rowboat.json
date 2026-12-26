@@ -43,7 +43,7 @@
       },
       "name": "划艇船架",
       "enable_visualize": true,
-      "text": "斜船架朝内。注意四角的朝向。"
+      "text": "6 个斜船架。中间两个背靠背，头尾各一对朝外。"
     },
     {
       "type": "patchouli:multiblock",
@@ -71,7 +71,7 @@
       },
       "name": "铺设木板",
       "enable_visualize": true,
-      "text": "每格加四块同种硬木木板，例如山核桃木。"
+      "text": "6 格各包 4 块橡木木板。备齐 24 块，别拿成木材。"
     },
     {
       "type": "patchouli:multiblock",
@@ -129,7 +129,7 @@
       },
       "name": "安装桨架",
       "enable_visualize": true,
-      "text": "在中间装锻铁桨架。"
+      "text": "中间两个船架上各装一个桨架，朝两舷外侧。第二个装好，船就下水了。"
     },
     {
       "type": "patchouli:crafting",

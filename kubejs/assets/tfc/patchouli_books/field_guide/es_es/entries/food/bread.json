@@ -30,7 +30,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/food/barley_dough",
-      "text": "Harina fresca, 100 mB de fermento y un endulzante dan cuatro masas."
+      "text": "Con harina fresca, 100 mB de masa madre y un endulzante salen cuatro masas. Hasta un cubo de madera lleno vuelve vacío."
     },
     {
       "type": "tfc:heat_recipe",

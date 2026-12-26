@@ -45,8 +45,8 @@
           "2": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_left]",
           "3": "firmacivport:watercraft_frame_angled[facing=north,shape=straight]",
           "4": "firmacivport:watercraft_frame_angled[facing=south,shape=straight]",
-          "5": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_right]",
-          "6": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_left]",
+          "5": "firmacivport:watercraft_frame_angled[facing=north,shape=outer_left]",
+          "6": "firmacivport:watercraft_frame_angled[facing=south,shape=outer_right]",
           "7": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_left]",
           "8": "firmacivport:watercraft_frame_angled[facing=east,shape=straight]",
           "9": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]",
@@ -56,7 +56,7 @@
       },
       "name": "Sloop frames",
       "enable_visualize": true,
-      "text": "Match the preview and check bow and stern."
+      "text": "Count three rows from the bow. Face the two inner frames out towards opposite sides."
     },
     {
       "type": "patchouli:multiblock",
@@ -86,8 +86,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=3]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=3]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=3]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=3]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=3]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=3]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=3]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=3]",
@@ -97,7 +97,7 @@
       },
       "name": "Fit the planks",
       "enable_visualize": true,
-      "text": "Add four hardwood planks per frame, such as oak."
+      "text": "Each of the 24 frames takes four oak plank blocks. Set aside 96 for the hull alone."
     },
     {
       "type": "patchouli:multiblock",
@@ -127,8 +127,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=7]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
@@ -138,7 +138,7 @@
       },
       "name": "Copper bolts",
       "enable_visualize": true,
-      "text": "Hold a hammer off hand. Fit four copper bolts per frame."
+      "text": "Keep a hammer in your off hand. Fit four copper bolts per frame, 96 in all."
     },
     {
       "type": "patchouli:multiblock",
@@ -168,8 +168,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=7]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
@@ -181,7 +181,7 @@
       },
       "name": "Fit the cleats",
       "enable_visualize": true,
-      "text": "Install steel cleats. Follow the blue hammer prompts to finish fitting out."
+      "text": "Face all four cleats outwards. Follow the blue hammer to fit the rest of the ship."
     },
     {
       "type": "patchouli:crafting",
@@ -191,7 +191,7 @@
     {
       "type": "patchouli:crafting",
       "recipe2": "firmacivport:crafting/rope_coil",
-      "text": "Prepare rope and an anchor."
+      "text": "After the anchor, fit eight coils of rope. The last one completes the sloop."
     },
     {
       "type": "tfc:anvil_recipe",

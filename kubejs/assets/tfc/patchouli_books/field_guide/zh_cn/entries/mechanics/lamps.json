@@ -1,0 +1,101 @@
+{
+  "name": "灯",
+  "category": "tfc:mechanics",
+  "icon": "tfc:metal/lamp/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "拿着燃料桶，对灯按$(item)$(k:key.use)$()加油，再用起火器点亮。橄榄油、菜籽油和蜡脂都能用。$(br2)拆灯搬家，里面的燃料会跟着走。灯也能响应红石信号。点着的灯挨上一箭，附近可能起火。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:metal/chain/copper[axis=y]",
+          "Y": "tfc:metal/lamp/copper[hanging=true,lit=true]"
+        }
+      },
+      "name": "灯",
+      "text": "一盏点亮的灯悬挂在链子上。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/lamp/bronze",
+      "text": "制作工序：第一步先在$(l:mechanics/anvils)砧$()上锻造未完成的灯，之后将其与$(l:mechanics/glassworking_applications#lamp_glass)灯罩$()合成。"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "anchor": "olives",
+      "recipe": "tfc:quern/olive_paste",
+      "text": "$(thing)橄榄油$()就可以作为灯的燃料。要获得橄榄油，首先要制作橄榄糊。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jute_net",
+      "text": "你得做一张黄麻网。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:food/pot)陶锅$()里放 5 份橄榄糊，倒入 1000 mB 淡水，煮出 1000 mB 毛橄榄油。$(br2)把毛橄榄油倒进$(l:crafting/barrels)大桶$()。每 250 mB 配一张黄麻网，马上滤出 50 mB 橄榄油。一锅备 4 张网，能滤出 200 mB。用过的网会变脏。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tallow",
+      "text": "想用$(thing)蜡脂$()点灯？往$(l:food/pot)陶锅$()里倒 1000 mB 淡水，加 5 份鲸脂，烧到 600°C。煮好能舀出 1000 mB 蜡脂。$(br2)同样多的橄榄油能亮三倍久。蜡脂还可以做$(l:core_mechanics/lighting#candles)蜡烛$()。"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "name": "熔岩灯",
+      "text": "给$(l:metalworking/steel#blue_steel)蓝钢$()灯或$(l:metalworking/steel#red_steel)红钢$()灯装上熔岩，点亮就能一直烧。",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/blue_steel[lit=true]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:metal/lamp/red_steel[lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/chain/black_steel",
+      "text": "$(thing)链子$()可以用来挂灯，在$(l:mechanics/anvils)砧$()上就能锻造。"
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:lamps": 1
+  }
+}

@@ -71,7 +71,7 @@
       },
       "name": "Hollow the hull",
       "enable_visualize": false,
-      "text": "Use the axe 6 times on each, then light the middle."
+      "text": "Chop each section six times. Once you can see the hollow, light the middle section."
     },
     {
       "type": "patchouli:text",

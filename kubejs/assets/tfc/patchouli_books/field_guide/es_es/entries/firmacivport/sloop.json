@@ -45,8 +45,8 @@
           "2": "firmacivport:watercraft_frame_angled[facing=west,shape=inner_left]",
           "3": "firmacivport:watercraft_frame_angled[facing=north,shape=straight]",
           "4": "firmacivport:watercraft_frame_angled[facing=south,shape=straight]",
-          "5": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_right]",
-          "6": "firmacivport:watercraft_frame_angled[facing=west,shape=outer_left]",
+          "5": "firmacivport:watercraft_frame_angled[facing=north,shape=outer_left]",
+          "6": "firmacivport:watercraft_frame_angled[facing=south,shape=outer_right]",
           "7": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_left]",
           "8": "firmacivport:watercraft_frame_angled[facing=east,shape=straight]",
           "9": "firmacivport:watercraft_frame_angled[facing=east,shape=inner_right]",
@@ -56,7 +56,7 @@
       },
       "name": "Armazón de balandra",
       "enable_visualize": true,
-      "text": "Sigue el esquema y revisa proa y popa."
+      "text": "Cuenta tres filas desde la proa. Orienta las dos cuadernas interiores hacia lados opuestos."
     },
     {
       "type": "patchouli:multiblock",
@@ -86,8 +86,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=3]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=3]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=3]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=3]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=3]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=3]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=3]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=3]",
@@ -97,7 +97,7 @@
       },
       "name": "Tablas del casco",
       "enable_visualize": true,
-      "text": "Coloca cuatro tablones de madera dura por armazón, por ejemplo de roble."
+      "text": "Coloca 4 bloques de tablones de roble en cada una de las 24 cuadernas. Son 96 solo para el casco."
     },
     {
       "type": "patchouli:multiblock",
@@ -127,8 +127,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=7]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
@@ -138,7 +138,7 @@
       },
       "name": "Pernos de cobre",
       "enable_visualize": true,
-      "text": "Con el martillo en la otra mano, pon cuatro pernos de cobre en cada armazón."
+      "text": "Lleva el martillo en la mano secundaria. Instala 4 pernos de cobre por cuaderna, 96 en total."
     },
     {
       "type": "patchouli:multiblock",
@@ -168,8 +168,8 @@
           "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
           "3": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
           "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_right,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=outer_left,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=outer_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=outer_right,frame_processed=7]",
           "7": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
           "8": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=straight,frame_processed=7]",
           "9": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
@@ -181,7 +181,7 @@
       },
       "name": "Cornamusas",
       "enable_visualize": true,
-      "text": "Instala las cornamusas de acero. Sigue los avisos del martillo azul."
+      "text": "Orienta las 4 cornamusas hacia fuera. Sigue el martillo azul para colocar las demás piezas."
     },
     {
       "type": "patchouli:crafting",
@@ -191,7 +191,7 @@
     {
       "type": "patchouli:crafting",
       "recipe2": "firmacivport:crafting/rope_coil",
-      "text": "Prepara cuerda y ancla."
+      "text": "Tras colocar el ancla, añade 8 rollos de cuerda. Con el último se termina la balandra."
     },
     {
       "type": "tfc:anvil_recipe",

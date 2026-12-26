@@ -1,0 +1,36 @@
+{
+  "name": "Пирог",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/cooked_pie.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Firmalife позволяет создавать разнообразную восхитительную выпечку. Эта глава даст вам все необходимое, чтобы начать есть вкусные и оригинальные блюда на завтрак, обед и ужин."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы получить $(thing)сливочное масло$(), запечатайте в бочке 1000 мБ молока с $(l:firmalife/cheese#cheesecloth)марлей$(). Получится 1000 мБ сливок. Марлю можно забрать.$(br2)Перелейте сливки в $(l:firmalife/mixing_bowl)миску для смешивания$(), добавьте порцию соли и перемешайте."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В миске смешайте 1000 мБ пресной воды с порцией сахара или сырого мёда.$(br2)Для $(thing)фруктового пирога$() добавьте масло и муку.$(br2)Для $(thing)тыквенного$() — сырое яйцо, 2 куска тыквы и муку со специями. Замесите тесто, соедините с формой и испеките в $(l:firmalife/ovens)печи$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/allspice",
+      "text": "В тёплых краях ищите $(l:firmalife/herbs_and_spices)пименту$(). Нарежьте её ножом. Смешайте душистый перец с мукой, чтобы получить $(thing)муку со специями$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/raw_pumpkin_pie",
+      "text": "Для тыквенного пирога подойдёт та же $(thing)форма$(). Из одного листа чугуна на медной наковальне или лучше получаются 4 формы."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/filled_pie",
+      "text": "Соедините $(thing)тесто$(), открытую банку варенья и форму для пирога в сетке крафта. Испеките пирог с начинкой в печи."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 27
+}

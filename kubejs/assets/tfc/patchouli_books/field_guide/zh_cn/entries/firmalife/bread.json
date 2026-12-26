@@ -1,0 +1,30 @@
+{
+  "name": "面包",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/barley_bread.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "做$(thing)酵种$()，先把 1 份没坏的$(l:firmalife/drying)晒干水果$()和 100 mB 淡水放进群峦大桶，密封 72,000 刻。想舀满一个木桶，用 10 份同种果干配 1,000 mB 淡水。$(br2)留 100 mB 酵种，加 1 份新鲜面粉，密封 12,000 刻。新长出 600 mB，算上原来的，一共 700 mB。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_dough",
+      "text": "100 mB 酵种、新鲜面粉和糖或生蜂蜜合成 4 份$(thing)面团$()。先留好酵种，合成后拿回的是空木桶。加热到 200°C 就能吃上$(thing)面包$()了。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/barley_slice",
+      "title": "面包片",
+      "text": "面包烤好后，可以用$(thing)刀$()将其切成$(thing)面包片$()。这些面包片可用于$(l:tfc:mechanics/sandwiches)制作三明治$()，或者烤成$(thing)吐司$()，然后涂抹上$(thing)黄油$()或果酱。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/toast_with_butter",
+      "recipe2": "firmalife:crafting/food/toast_with_jam",
+      "title": "吐司"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 18
+}

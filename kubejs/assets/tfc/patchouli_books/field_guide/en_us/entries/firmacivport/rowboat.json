@@ -43,7 +43,7 @@
       },
       "name": "Rowboat frames",
       "enable_visualize": true,
-      "text": "Face angled scaffolding inward. Check the corners."
+      "text": "Use six angled frames. Set the middle pair back to back. Point each end pair outwards."
     },
     {
       "type": "patchouli:multiblock",
@@ -71,7 +71,7 @@
       },
       "name": "Fit the planks",
       "enable_visualize": true,
-      "text": "Fit four matching hardwood planks per frame, such as hickory."
+      "text": "Fit four oak plank blocks per frame, 24 in all. Save the lumber for later."
     },
     {
       "type": "patchouli:multiblock",
@@ -129,7 +129,7 @@
       },
       "name": "Oarlocks",
       "enable_visualize": true,
-      "text": "Fit wrought iron oarlocks at the middle."
+      "text": "Mount an oarlock on each middle frame, facing out. The boat launches when you fit the second one."
     },
     {
       "type": "patchouli:crafting",

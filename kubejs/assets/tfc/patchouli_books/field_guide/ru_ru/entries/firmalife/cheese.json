@@ -1,0 +1,104 @@
+{
+  "name": "Сыр",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/gouda.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Изготовление $(thing)сыра$() в Firmalife немного сложнее, чем в ванильном TFC. Есть два новых вида молока: $(thing)молоко яка$() и $(thing)козье молоко$(). Их получают, доя $(l:mechanics/animal_husbandry#yak)яка$() и $(l:mechanics/animal_husbandry#goat)козу$() соответственно. Дойка $(l:mechanics/animal_husbandry#cow)коровы$() по-прежнему дает старый вид молока."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как обычно, молоко сначала должно быть $(thing)свернуто$(). Для свертывания молока вам нужен $(thing)сычуг$(). Сычуг получают из желудка $(thing)жвачных$() животных. К ним относятся $(l:mechanics/animal_husbandry#yak)яки$(), $(l:mechanics/animal_husbandry#cow)коровы$(), $(l:mechanics/animal_husbandry#sheep)овцы$(), $(l:mechanics/animal_husbandry#goat)козы$() и $(l:mechanics/animal_husbandry#musk_ox)мускусные быки$(). Для свертывания молока запечатайте его в $(l:mechanics/barrels)бочке$() с сычугом на 4 часа."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "cheesecloth",
+      "recipe": "firmalife:crafting/cheesecloth",
+      "text": "Свернувшееся молоко (простокваша) должна быть преобразована в $(thing)творог$(), запечатав его в бочке с $(thing)марлей$(). Марля не многоразовая."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/cheddar_wheel",
+      "text": "Вы готовы сделать $(thing)твердый сыр$(), если хотите. Вы можете сделать $(thing)Райя-Меток$() из $(thing)творога яка$(), $(thing)Шевр$() из $(thing)козьего творога$() и $(thing)Чеддер$() из $(thing)коровьего творога$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/chevre_wheel",
+      "recipe2": "firmalife:crafting/rajya_metok_wheel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На одну головку мягкого сыра возьмите 3 свежих сгустка одного вида и 750 мБ $(thing)солёной воды$(). Запечатайте бочку на 16000 тактов. Рассол не подойдёт.$(br2)Из коровьего молока получится гауда, из козьего — фета, а из молока яка — шоша."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aging",
+      "text": "Оставьте целую головку сыра в $(l:firmalife/cellar)погребе$(). Через $(flcfg:cheeseAgedDays) сыр станет выдержанным, а через $(flcfg:cheeseVintageDays) — винтажным.$(br2)Чтобы отрезать ломтик, возьмите нож и нажмите $(item)$(k:key.use)$(). Если сломать головку, выдержка пропадёт."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Стадии созревания головки Гауды: $(thing)свежий$(), $(thing)выдержанный$() и $(thing)винтажный$().",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=fresh]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=aged]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "firmalife:gouda_wheel[age=vintage]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "После отделения сгустка остаётся сыворотка. Для $(thing)рикотты$() запечатайте 1000 мБ сыворотки в бочке с марлей."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для $(thing)моцареллы$() сычуг не понадобится. Налейте в бочку 900 мБ молока и добавьте 100 мБ уксуса. Когда получите 1000 мБ $(thing)молока с уксусом$(), положите марлю и запечатайте бочку."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для $(thing)голубой плесени$() запечатайте в бочке гнилой хлеб и 100 мБ пресной воды. Через сутки получите 4 порции плесени."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/blue_wheel",
+      "text": "Соедините молочный сгусток, соль и голубую плесень по рецепту. Или возьмите плесень и нажмите $(item)$(k:key.use)$() на головке свежего сыра."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

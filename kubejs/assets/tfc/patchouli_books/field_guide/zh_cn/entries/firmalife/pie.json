@@ -1,0 +1,36 @@
+{
+  "name": "水果派和南瓜派",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/cooked_pie.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "家里有果酱，还是刚摘了南瓜？两种派都能用水果派烤盘，搅面团时才要分开备料。做水果派先备一罐果酱，做南瓜派就去找甜椒做香料面粉。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先做$(thing)黄油$()。把 1000 mB 奶和一块$(l:firmalife/cheese#cheesecloth)奶酪布$()放进大桶，密封后得到 1000 mB 奶油。奶酪布还能取回来。$(br2)把奶油倒进$(l:firmalife/mixing_bowl)搅拌碗$()，加一份盐，搅出黄油。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "做哪种面团都先往搅拌碗里倒 1000 mB 淡水，加一份糖或原蜜。$(br2)做$(thing)水果派面团$()，再加黄油和面粉各一份。$(br2)做$(thing)南瓜派面团$()，再放一个生蛋、两个南瓜块和一份香料面粉。搅好后取出，和水果派烤盘合成生南瓜派，送进$(l:firmalife/ovens)烤炉$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/allspice",
+      "text": "在温暖、有些湿润的地方找群峦生活的$(l:firmalife/herbs_and_spices)甜椒$()。拿刀处理得多香果，再配一份面粉合成$(thing)香料面粉$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/raw_pumpkin_pie",
+      "text": "做南瓜派也用$(thing)水果派烤盘$()。在铜砧或更好的砧上，用一张铸铁薄板能打出 4 个。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/filled_pie",
+      "text": "做水果派，把$(thing)水果派面团$()、一罐开封的果酱和水果派烤盘放到合成格。取出已填充的水果派，放进烤炉。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 26
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Буррито и Тако",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/burrito.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для $(thing)тортильи$() сварите порцию $(thing)кукурузного зерна$() в горшке со 100 мВ $(thing)известковой воды$() при 300 °C за 3 000 тактов. Запечатайте обработанную кукурузу в бочке со 100 мВ пресной воды на 1 000 тактов.$(br2)Смелите $(thing)никстамаль$() в $(thing)ручной мельнице$(). Получите 4 порции $(thing)муки для масы$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Разложите муку по четырём ячейкам и добавьте кувшин пресной воды, ровно 100 мВ. Получите 8 порций $(thing)масы$(). Подойдёт и деревянное ведро, но даже полное вернётся пустым.$(br2)Нагрейте масу до 200 °C, чтобы получить мягкую $(thing)тортилью$(). Для $(thing)оболочки тако$() запекайте её в печи при 400 °C ещё 1 000 тактов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/tortilla_chips",
+      "recipe2": "firmalife:crafting/food/nachos"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/salsa",
+      "text": "Помидор, кинза, соль и нож позволят вам получить $(thing)Сальсу$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/burrito",
+      "text": "Для $(thing)буррито$() заверните в мягкую тортилью готовое мясо, $(l:firmalife/pizza#shredded_cheese)тёртый сыр$(), овощ и сальсу. $(l:firmalife/pizza#tomato_sauce)Томатный соус$() оставьте для пиццы."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/taco",
+      "text": "$(thing)Тако$() готовится из тех же ингредиентов, за исключением $(thing)Оболочки тако$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 30
+}

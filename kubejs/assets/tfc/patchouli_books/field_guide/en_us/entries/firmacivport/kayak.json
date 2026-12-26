@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Use a kayak for solo trips with portages. Break it on shore to carry it. Pack the double paddle made for kayaks."
+      "text": "When the river ends, break your kayak on shore and carry it to the next stretch of water. Bring a $(thing)Kayak Paddle$().$(br2)You need two large waterproof hides. Set aside two large prepared hides before tanning."
     },
     {
       "type": "patchouli:image",
@@ -22,7 +22,7 @@
       "type": "tfc:sealed_barrel_recipe",
       "anchor": "soaking",
       "recipe": "firmacivport:barrel/large_waterproof_hide_olive",
-      "text": "Use 100 mB of olive oil or tallow per large prepared hide."
+      "text": "Seal one large prepared hide in a barrel with 100 mB of tallow or 200 mB of olive oil for 8000 ticks.$(br2)You can also craft it with 8 beeswax per hide."
     }
   ],
   "read_by_default": true,

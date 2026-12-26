@@ -72,20 +72,20 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/wood/stomping_barrel/acacia",
-      "text": "The stomping barrel is used to smash grapes. A quern may also be used."
+      "text": "Start with 4 fresh grapes of one colour for one bottle. Crush them in a stomping barrel or a quern. Both give you smashed grapes."
     },
     {
       "type": "patchouli:text",
-      "text": "To use a stomping barrel, $(item)$(k:key.use)$() with fresh grapes. Then, jump up and down on the barrel 16 times. $(item)$(k:key.use)$() with an empty hand to retrieve the items.$(br2)Then, seal the grapes in a barrel of water for 5 days to $(thing)ferment$() them."
+      "text": "Press $(item)$(k:key.use)$() with grapes to fill the stomping barrel. Jump until they look crushed, 17 landings in a new barrel. Press $(item)$(k:key.use)$() empty-handed to take them out.$(br2)In a TFC barrel, add 100 mB of fresh water per fresh smashed grape, 400 mB for 4. Seal for 5 days to $(thing)ferment$()."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/wood/barrel_press/acacia",
-      "text": "The barrel press is the last step in grape processing."
+      "text": "Use only fermented, unspoiled smashed grapes. Put 4, 8, 12 or 16 in the far left slot. Four fill a bottle. Any remainder goes to waste."
     },
     {
       "type": "patchouli:text",
-      "text": "The leftmost slot can contain up to 16 grapes. Four grape items are needed for a bottle of wine. The four central slots are for mixing the grapes with other ingredients, but this is optional. Using only red or white grapes yields red or white wine. Adding at least one red grape to white wine makes Rose. Adding sugar to white wine makes dessert wine. Adding tirage mixture (yeast and sweetener in a barrel) makes sparkling wine."
+      "text": "Leave 4 middle slots empty for plain wine. With white, try one mix.$(br)Rosé takes 1 fermented smashed red grape.$(br)Dessert wine takes 1 sugar in each of 2 slots.$(br)Sparkling takes tirage mixture (1 sugar and 100 mB yeast starter in a barrel).$(br)Sneak and right-click the press empty-handed."
     },
     {
       "type": "tfc:glassworking_recipe",

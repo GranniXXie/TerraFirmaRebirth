@@ -1,0 +1,17 @@
+{
+  "name": "Making Syrups",
+  "category": "tfc:arborfirmacraft",
+  "icon": "afc:maple_sugar",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pour 1000 mB of maple or birch sap into a pot. Use just one kind. Put a $(thing)stick$() in an ingredient slot.$(br2)Keep the pot at 100°C or hotter for 1500 ticks. One boil gives 50 mB of $(thing)syrup$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Need sugar for a pie? Boil two batches of the same sap. Put a container with 100 mB of syrup in the crafting grid for one sugar.$(br2)A bucket of either syrup takes 20 buckets of that sap. Set several pots going at once to save time."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

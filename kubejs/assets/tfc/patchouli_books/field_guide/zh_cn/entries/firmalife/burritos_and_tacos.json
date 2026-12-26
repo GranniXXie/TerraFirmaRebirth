@@ -1,0 +1,37 @@
+{
+  "name": "墨西哥卷饼与墨西哥煎饼",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/burrito.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "要做$(thing)墨西哥玉米饼$()，先别磨玉米。把 1 份$(thing)玉米粒$()和 100 mB $(thing)石灰水$()放进陶锅，300°C 煮 3,000 刻，取出腌玉米。$(br2)放进群峦大桶，加 100 mB 淡水，密封 1,000 刻，得到$(thing)碱化玉米$()。在$(thing)手推磨$()里磨一份，出 4 份$(thing)玛萨面粉$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把 4 份玛萨面粉分放在 4 格，加一只装满淡水的陶罐，正好 100 mB，合成 8 份$(thing)玛萨面团$()。木桶也能用，装满了也只还空桶。$(br2)加热到 200°C，得到软的$(thing)墨西哥玉米饼$()。再放到烤炉上层，400°C 烤 1,000 刻，就成了$(thing)墨西哥煎饼壳$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/tortilla_chips",
+      "recipe2": "firmalife:crafting/food/nachos"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/salsa",
+      "text": "将番茄、香菜、盐与刀组合即可制成$(thing)莎莎酱$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/burrito",
+      "text": "做$(thing)墨西哥卷饼$()，软玉米饼配熟肉、$(l:firmalife/pizza#shredded_cheese)奶酪碎$()、蔬菜和莎莎酱。$(l:firmalife/pizza#tomato_sauce)番茄酱$()留给披萨。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/taco",
+      "text": "$(thing)墨西哥煎饼$()原料与之相同，但需使用$(thing)墨西哥煎饼壳$()作为基底。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 30
+}

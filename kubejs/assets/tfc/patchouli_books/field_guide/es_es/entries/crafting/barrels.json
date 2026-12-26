@@ -1,0 +1,115 @@
+{
+  "name": "Barriles",
+  "category": "tfc:crafting",
+  "icon": "tfc:wood/barrel/palm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)barril$() guarda objetos en el centro y líquidos a la izquierda. Pon un cubo o una jarra en la ranura superior izquierda. Si está lleno, vierte su contenido. Si está vacío, extrae líquido. También puedes pulsar $(item)$(k:key.use)$() en el barril con un cubo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/barrel/oak",
+      "text": "Usa 7 piezas de madera del mismo tipo."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/barrel.png"
+      ],
+      "text": "El inventario del barril.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pulsa el botón gris de la derecha para $(thing)sellar$() el barril o abrirlo. También puedes mantener $(item)$(k:key.sneak)$() y pulsar $(item)$(k:key.use)$() con la mano vacía.$(br2)Una vez sellado, puedes romperlo y llevarte el contenido. Algunas recetas solo avanzan con el barril sellado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Usa un barril vacío sobre un líquido para llenarlo.$()$(li)Déjalo abierto bajo la lluvia para recoger agua.$()$(li)Los carámbanos que se derriten encima también aportan agua.$()$(li)Al sellarlo se expulsan los objetos que no estén en la ranura central.$()",
+      "title": "Consejos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Busca la receta antes de llenar el barril. Mide el líquido y cuenta los objetos. Si la receta indica un tiempo de espera, $(thing)sella$() el barril y deja que termine.",
+      "title": "Recetas"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Respeta las proporciones para no perder materiales. En las recetas instantáneas necesitas suficientes objetos para procesar todo el líquido. Si no pasa nada, prueba con menos líquido o añade más objetos."
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "anchor": "limewater",
+      "recipe": "tfc:barrel/limewater",
+      "text": "Por cada 500 mB de agua dulce añade una porción de $(l:metalworking/flux)fundente$(). El $(bold)agua de cal$() resultante sirve para $(l:crafting/leather_making)trabajar las pieles$() y hacer mortero."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "tannin",
+      "recipe": "tfc:barrel/tannin",
+      "text": "Sella un tronco con 1000 mB de agua dulce para obtener $(bold)tanino$(). Prueba con roble, abedul, castaño, abeto de Douglas, nogal americano, arce o secuoya."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Echa 900 mB de $(thing)agua salada$() en el barril. Pon un recipiente con 100 mB de vinagre arriba a la izquierda. Obtendrás 1000 mB de $(thing)salmuera$().$(br2)Para la $(thing)leche con vinagre$(), usa 900 mB de leche y 100 mB de vinagre. Añade un cubo de vinagre por cada nueve de leche o agua salada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para enfriar un objeto $(l:core_mechanics/heating)caliente$(), ponlo en un barril con agua dulce, aceite de oliva o agua salada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para $(l:mechanics/dye)teñir$() alfombras, velas o $(l:mechanics/advanced_building_materials#plaster)yeso$(), séllalos en un barril con tinte. La $(l:mechanics/dye#lye)lejía$() sirve para quitar el color."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sella fruta fresca con alcohol para obtener $(thing)vinagre$(). Consulta cómo usarlo para $(l:food/decay#vinegar)conservar alimentos$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/barrel_rack",
+      "text": "Si quieres apilar barriles tumbados, pulsa $(item)$(k:key.use)$() con un soporte en el de abajo antes de colocar el siguiente."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:wood/barrel/kapok[facing=north,rack=false,sealed=true]",
+          "Y": "tfc:wood/barrel/kapok[facing=north,rack=true,sealed=false]"
+        }
+      },
+      "name": "Barriles tumbados",
+      "text": "Si el grifo está horizontal, el barril está sellado.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un barril tumbado y abierto vierte su contenido en el recipiente abierto bajo el grifo. Deja libre el bloque delante del grifo para que caiga el líquido."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/barrel_drip.png"
+      ],
+      "text": "El líquido cae por el grifo.",
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "tag:tfc:barrels": 0
+  }
+}

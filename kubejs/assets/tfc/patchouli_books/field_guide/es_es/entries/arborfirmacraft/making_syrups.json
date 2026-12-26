@@ -1,0 +1,17 @@
+{
+  "name": "Cómo hacer sirope",
+  "category": "tfc:arborfirmacraft",
+  "icon": "afc:maple_sugar",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vierte 1000 mB de savia de arce o de abedul en una olla. Pon un $(thing)palo$() en una ranura de ingredientes.$(br2)Cuece a 100°C o más durante 1500 ticks. De una cocción salen 50 mB de $(thing)sirope$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "¿Te falta azúcar para una tarta? Cuece dos tandas de la misma savia. Pon un recipiente con 100 mB de sirope en la cuadrícula de fabricación para obtener una ración de azúcar.$(br2)Para llenar un cubo de sirope hacen falta 20 cubos de esa savia. Usa varias ollas a la vez."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

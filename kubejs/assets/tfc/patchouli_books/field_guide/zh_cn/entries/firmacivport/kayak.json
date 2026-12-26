@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "单人水陆交替旅行可以选皮艇。上岸拆下就能携带。用专用双头桨，独木舟桨不能替代。"
+      "text": "河道断了？上岸拆下皮艇，走一段再下水。一个人出门，记得带$(thing)皮艇双头桨$()。$(br2)做一艘要两张$(thing)大块防水皮$()。先留两张大块预制皮革，别急着鞣。"
     },
     {
       "type": "patchouli:image",
@@ -22,7 +22,7 @@
       "type": "tfc:sealed_barrel_recipe",
       "anchor": "soaking",
       "recipe": "firmacivport:barrel/large_waterproof_hide_olive",
-      "text": "大张预制皮革用橄榄油或动物油防水，每张 100 mB。"
+      "text": "一张大块预制皮革配 100 mB 蜡脂或 200 mB 橄榄油，在大桶里密封 8000 刻。$(br2)养了蜂？一张大块预制皮革配 8 份蜂蜡也能直接合成。"
     }
   ],
   "read_by_default": true,

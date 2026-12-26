@@ -30,7 +30,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/food/barley_dough",
-      "text": "Fresh flour, 100 mB of starter and sweetener make four portions of dough."
+      "text": "Fresh flour, 100 mB of starter and a sweetener make four portions of dough. Even a full wooden bucket comes back empty."
     },
     {
       "type": "tfc:heat_recipe",

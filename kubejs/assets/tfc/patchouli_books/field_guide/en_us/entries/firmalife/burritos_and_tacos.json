@@ -1,0 +1,37 @@
+{
+  "name": "Burritos and Tacos",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/burrito.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "For $(thing)corn tortillas$(), keep the $(thing)maize grain$() whole. Cook one portion with 100 mB of $(thing)limewater$() in a pot at 300°C for 3,000 ticks. Seal the cured maize with 100 mB of fresh water in a barrel for 1,000 ticks.$(br2)Grind the $(thing)nixtamal$() in a $(thing)quern$() for four portions of $(thing)masa flour$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put four portions of masa flour in separate crafting slots with a ceramic jug of fresh water, exactly 100 mB. Take eight portions of $(thing)masa$(). A wooden bucket works too, but even a full one comes back empty.$(br2)Heat the masa to 200°C for a soft $(thing)corn tortilla$(). Bake it in the oven at 400°C for 1,000 ticks for a $(thing)taco shell$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/tortilla_chips",
+      "recipe2": "firmalife:crafting/food/nachos"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/salsa",
+      "text": "A tomato, cilantro, salt, and a knife will yield you $(thing)Salsa$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/burrito",
+      "text": "Wrap cooked meat, $(l:firmalife/pizza#shredded_cheese)shredded cheese$(), a vegetable and salsa in a soft corn tortilla for a $(thing)burrito$(). Save the $(l:firmalife/pizza#tomato_sauce)tomato sauce$() for pizza."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/taco",
+      "text": "The $(thing)Taco$() is made from the same ingredients, except with a $(thing)Taco Shell$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 30
+}
