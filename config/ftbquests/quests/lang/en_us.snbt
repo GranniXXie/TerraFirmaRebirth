@@ -4866,9 +4866,12 @@
 	quest.7C09A11E0000ED01.quest_subtitle: "Titanium in gabbro too"
 	quest.7C09A11E0000ED01.title: "Titanium Ore"
 	quest.7C0FA3B0CBA1DA56.quest_desc: [
-		"Put drying mats in the sun early on a clear day. Right-click each mat with a piece of fresh fruit."
+		"On a clear day, right-click a drying mat with a fresh apple."
 		"{image:kubejs:textures/quests/atlas/store_mat.png width:200 height:113 align:center fit:true}"
-		"Give the fruit 12,000 ticks, about 10 minutes at normal speed. Rain resets the timer. If the wet weather won’t let up, brine and pickle the fruit while it’s fresh."
+		"One mat takes one piece of fruit. It needs 10 minutes at 20 TPS. Rain resets the timer on an exposed mat."
+		"Got some &6stainless steel&r? Try a glass-covered solar drier. The same apple takes 50 seconds in dry weather."
+		"{image:kubejs:textures/quests/atlas/ui_solar_apple_en_us.png width:200 height:113 align:center fit:true}"
+		"Rain caught this apple with 41 seconds left. Leave it under the glass. The timer resumes when the rain stops. Look at the drier to check the time."
 	]
 	quest.7C0FA3B0CBA1DA56.title: "Fruit"
 	quest.7D0409D7EA05406D.quest_desc: [

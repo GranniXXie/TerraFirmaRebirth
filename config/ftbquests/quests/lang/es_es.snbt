@@ -4866,9 +4866,12 @@
 	quest.7C09A11E0000ED01.quest_subtitle: "También hay titanio en el gabro"
 	quest.7C09A11E0000ED01.title: "Mena de titanio"
 	quest.7C0FA3B0CBA1DA56.quest_desc: [
-		"Saca las esterillas al sol a primera hora de un día despejado. Haz clic derecho en cada una con una pieza de fruta fresca."
+		"En un día despejado, haz clic derecho en la esterilla de secado con una manzana fresca."
 		"{image:kubejs:textures/quests/atlas/store_mat.png width:200 height:113 align:center fit:true}"
-		"Tardan 12.000 ticks en secarse, unos 10 minutos a velocidad normal. La lluvia reinicia el contador. Si no para de llover, pasa la fruta fresca por salmuera y luego encúrtela."
+		"Cabe una fruta por esterilla. A 20 TPS tarda 10 minutos en secarse. Si la lluvia moja la esterilla, la cuenta vuelve a empezar."
+		"Cuando tengas &6acero inoxidable&r, prueba el secador solar con tapa de cristal. La misma manzana tarda 50 segundos si no llueve."
+		"{image:kubejs:textures/quests/atlas/ui_solar_apple_es_es.png width:200 height:113 align:center fit:true}"
+		"Aquí empezó a llover cuando faltaban 41 segundos. Deja la manzana bajo la tapa. La cuenta seguirá en cuanto deje de llover. Apunta al secador para ver cuánto falta."
 	]
 	quest.7C0FA3B0CBA1DA56.title: "Fruta"
 	quest.7D0409D7EA05406D.quest_desc: [

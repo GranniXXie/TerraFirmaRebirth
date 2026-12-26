@@ -4933,9 +4933,12 @@
 	quest.7C09A11E0000ED01.quest_subtitle: "辉长岩里也有钛"
 	quest.7C09A11E0000ED01.title: "钛矿"
 	quest.7C0FA3B0CBA1DA56.quest_desc: [
-		"挑个晴天，早上就把干燥垫摆到太阳底下。手拿新鲜水果右键放上去，一张垫子铺一份。"
+		"挑个晴天，手里拿一个新鲜苹果，右键放到干燥垫上。"
 		"{image:kubejs:textures/quests/atlas/store_mat.png width:200 height:113 align:center fit:true}"
-		"晒够 12,000 刻就能收，满速约 10 分钟。淋了雨要从头来，别舍不得给果子挑个晴天。雨季等不及的话，新鲜水果也能先用卤水做成「卤渍」，再换醋做成「酸渍」。"
+		"一张垫子晒一份，满速得等 10 分钟。露天的垫子一淋雨就得从头来。"
+		"&6有了不锈钢&r，试试带玻璃罩的太阳能干燥器。同一个苹果，晴天 50 秒就能晒好。"
+		"{image:kubejs:textures/quests/atlas/ui_solar_apple_zh_cn.png width:200 height:113 align:center fit:true}"
+		"图里还差 41 秒就下雨了。玻璃罩能保住这段进度，雨停了接着晒。对准它就能看剩余时间，别把苹果摘下来。"
 	]
 	quest.7C0FA3B0CBA1DA56.title: "水果"
 	quest.7D0409D7EA05406D.quest_desc: [
