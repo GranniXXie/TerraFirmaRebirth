@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Bring a saw, axe and fire starter. Line up three stripped pine logs end to end on one horizontal axis near water."
+      "text": "Use pine or kapok. Lay three logs of the same wood end to end by the water. Strip them with a stone axe. Have a copper saw ready."
     },
     {
       "type": "patchouli:image",
@@ -71,7 +71,7 @@
       },
       "name": "Hollow the hull",
       "enable_visualize": false,
-      "text": "Chop each section six times. Once you can see the hollow, light the middle section."
+      "text": "Chop each section 6 times. Hold right-click on the middle with a Firestarter. Try again until all three smoke. Flint and steel works too."
     },
     {
       "type": "patchouli:text",

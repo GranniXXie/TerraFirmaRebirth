@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Lleva sierra, hacha y encendedor. Junto al agua coloca tres troncos de pino pelados, alineados horizontalmente de extremo a extremo."
+      "text": "Usa tres troncos de pino o tres de kapok. Túmbalos en fila junto al agua, con los extremos en contacto. Pélalos con el hacha de piedra y prepara una sierra de cobre."
     },
     {
       "type": "patchouli:image",
@@ -71,7 +71,7 @@
       },
       "name": "Vaciado del casco",
       "enable_visualize": false,
-      "text": "Da 6 golpes de hacha a cada tramo. Cuando veas el hueco, prende fuego al tramo central."
+      "text": "Da 6 golpes de hacha en cada tramo. Con el iniciador de fuego, mantén pulsado el botón derecho en el centro. Repite hasta que los tres echen humo. También sirve el mechero."
     },
     {
       "type": "patchouli:text",
