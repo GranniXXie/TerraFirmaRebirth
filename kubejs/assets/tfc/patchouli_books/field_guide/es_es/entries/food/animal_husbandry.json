@@ -1,0 +1,320 @@
+{
+  "name": "Ganadería",
+  "category": "tfc:food",
+  "icon": "minecraft:textures/item/egg.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Antes de buscar $(thing)ganado$(), cerca un corral. Lleva en la mano su alimento favorito para que te siga. Las fichas de cada especie indican dónde buscarla y qué comida llevar.$(br2)Para criar necesitas un macho y una hembra. A veces es fácil distinguirlos. Fíjate en los colmillos del cerdo macho."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Empieza de joven$()$(br2)Las crías aún no pueden reproducirse ni dar leche. Aprovecha para darles de comer a mano. Cada especie tarda un tiempo distinto en madurar.$(br2)El apareamiento, los partos, la esquila, el ordeño y la puesta de huevos envejecen al animal. Cría la siguiente generación a tiempo."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/old_cow.png"
+      ],
+      "text": "El pelaje ha perdido color y los ojos se ven grises. Este toro ya es viejo y no puede reproducirse.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Familiaridad$()$(br2)Con la comida adecuada en la mano, apunta al animal hambriento y pulsa $(item)$(k:key.use)$(). Una comida suele sumar 6 puntos porcentuales. Deben pasar más de 24 000 ticks para que vuelva a tener hambre.$(br2)¿Dudas del alimento? Ofréceselo a otro animal de la misma especie que aún no haya comido."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/unfamiliarized_pig.png"
+      ],
+      "text": "Acércate a menos de 5 bloques. Mantén $(item)$(k:key.sneak)$() y mira al animal. El corazón o el porcentaje indica la $(thing)familiaridad$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/no_familiarity_decay_pig.png"
+      ],
+      "text": "Al principio, la familiaridad baja si no come. Al llegar al 30% aparece un borde blanco y ya no bajará.",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/familiarity_limit_pig.png"
+      ],
+      "text": "El borde rojo marca el límite de los adultos, normalmente un 35%. Alimenta a las crías para llegar al 100%.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mammals",
+      "text": "$(thing)Mamíferos$()$(br2)Para criar $(l:food/animal_husbandry#pig)lechones$(), junta un macho y una hembra adultos. Cuando ambos alcancen al menos un 30% de familiaridad, dales de comer en cuanto tengan hambre. Activa la cría si usas un comedero.$(br2)La gestación de la cerda dura 19 días. La de otras especies varía."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "wooly_animals",
+      "text": "$(thing)Lana$()$(br2)Las $(l:food/animal_husbandry#sheep)ovejas$(), las $(l:food/animal_husbandry#alpaca)alpacas$(), los $(l:food/animal_husbandry#musk_ox)bueyes almizcleros$() y los $(l:food/animal_husbandry#bactrian_camel)camellos bactrianos$() son $(l:food/animal_husbandry#mammals)mamíferos$() que puedes esquilar. Supera el 15% de familiaridad y espera a que el adulto tenga todo el pelo antes de usar las tijeras.$(br2)Por encima del 99%, una oveja da dos unidades de lana."
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/shears/bronze",
+      "text": "$(l:metalworking/anvils#welding)Suelda$() dos hojas de cuchillo del mismo metal sin mango. Las tijeras heredan la menor bonificación de forja."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dairy_animals",
+      "text": "$(thing)Leche$()$(br2)Busca una $(l:food/animal_husbandry#cow)vaca$(), una $(l:food/animal_husbandry#goat)cabra$() o una hembra de $(l:food/animal_husbandry#yak)yak$() adulta con más del 15% de familiaridad. Con un cubo de madera vacío, pulsa $(item)$(k:key.use)$() para ordeñar 1000 mB de leche. No hace falta que esté preñada.$(br2)Entre ordeños, una cabra necesita 72 000 ticks, mucho más que una vaca."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oviparous_animals",
+      "recipe": "tfc:crafting/nest_box",
+      "title": "Ponedero",
+      "text": "$(l:food/animal_husbandry#chicken)Gallinas$(), $(l:food/animal_husbandry#duck)patos$() y $(l:food/animal_husbandry#quail)codornices$() ponen huevos. Los $(l:food/animal_husbandry#mammals)mamíferos$() no. Las adultas necesitan más del 15% de familiaridad y sitio en un ponedero accesible."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_egg",
+      "text": "El primer huevo tras el cruce es fértil. Lee su descripción y déjalo en el ponedero 8 días. Cuece los demás."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Equinos$()$(br2)Puedes montar estos $(l:food/animal_husbandry#mammals)mamíferos$() cuando sean adultos y superen el 15% de familiaridad. Ponles una silla para dirigirlos.$(br2)Los potros heredan velocidad, salto, salud, tamaño y marcas. Cruza un caballo y un burro para obtener una mula. Las mulas no pueden criar."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "horses",
+      "recipe": "tfc:knapping/saddle",
+      "text": "Recorta una pieza de cuero. En las filas de arriba y abajo deja solo el centro. Conserva las tres filas intermedias."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ensilla tu $(l:food/animal_husbandry#horses)caballo$(), $(l:food/animal_husbandry#donkey)burro$() o $(l:food/animal_husbandry#mule)mula$(). Burros y mulas también cargan cofres de madera o barriles de TFC.$(br2)Con un cubo vacío en la mano, mantén $(item)$(k:key.sneak)$() y pulsa $(item)$(k:key.use)$() para sacar líquido del barril. Haz lo mismo con la mano vacía para quitar el barril."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pig",
+      "text": "$(l:food/animal_husbandry#mammals)Mamíferos$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:-10) a $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 200$(br2)Busca en zonas boscosas. Lleva grano u hortalizas. Aceptan hasta comida podrida.$(br2)Gestación de 19 días. Nacen 1–10 crías y maduran en 80 días.",
+      "title": "Cerdos"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pig{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Los colmillos delatan al macho. Deja sitio para hasta diez lechones."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rabbit",
+      "text": "$(l:food/animal_husbandry#mammals)Mamíferos$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≥ $(cfg:temperature:-16)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 15$(br2)Dales grano u hortalizas, incluso en mal estado. Guarda los frescos para comer.$(br2)Gestación de 19 días. Nacen 1–6 crías y maduran en 30 días.",
+      "title": "Conejos"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rabbit{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "Los conejos crecen en solo 30 días. Empieza a darles de comer pronto."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cow",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Ganado lechero$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:-10) a $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 250$(br2)Busca terrenos húmedos. Las vacas aceptan incluso grano podrido. Los yaks son más exigentes.$(br2)Gestación de 58 días. Nacen 1–2 crías y maduran en 192 días.",
+      "title": "Vacas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cow{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Entre ordeños pasan 24 000 ticks. Acuérdate de traer un cubo de madera vacío."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "goat",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Ganado lechero$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:-12) a $(cfg:temperature:25)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≤ 300$(br2)Comen grano, fruta u hortalizas, incluso podridos. Si el suelo está muy húmedo, busca un lugar más seco.$(br2)Gestación de 32 días. Nacen 1–2 crías y maduran en 96 días.",
+      "title": "Cabras"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:goat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Entre ordeños de una cabra pasan 72 000 ticks. En ese tiempo puedes ordeñar varias veces a una vaca."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "yak",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Ganado lechero$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≤ $(cfg:temperature:-11)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 100$(br2)Busca en regiones frías y lleva grano en buen estado. Reserva el podrido para las vacas.$(br2)La gestación dura 64 días. Nace una cría y madura en 180 días.",
+      "title": "Yaks"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:yak{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Deja pasar 23 500 ticks antes de volver a ordeñar a una hembra de yak."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "alpaca",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Animales de lana$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:-8) a $(cfg:temperature:20)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 250$(br2)Atrae a las alpacas con grano o fruta. Revisa la fecha. No comen nada en mal estado.$(br2)Gestación de 36 días. Nacen 1–2 crías y maduran en 98 días.",
+      "title": "Alpacas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:alpaca{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "El vellón de una alpaca vuelve a crecer en 120 000 ticks."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "sheep",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Animales de lana$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:0) a $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() 70 a 300$(br2)Usa grano fresco. Los corderos maduran antes que las alpacas. Empieza a alimentarlos pronto.$(br2)Gestación de 32 días. Nacen 1–2 crías y maduran en 56 días.",
+      "title": "Ovejas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sheep{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "La lana tarda 168 000 ticks en volver a crecer. Con varias ovejas tendrás lana para el telar."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "musk_ox",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Animales de lana$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:-25) a $(cfg:temperature:0)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 100$(br2)Lleva grano fresco a las tierras frías. Busca su pelaje espeso y prepara unas tijeras.$(br2)La gestación dura 64 días. Nace una cría y madura en 168 días.",
+      "title": "Bueyes almizcleros"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "El pelo del buey almizclero vuelve a crecer en solo 96 000 ticks."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "bactrian_camel",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Animales de lana$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≤ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≤ 100$(br2)Busca en desiertos fríos y lleva grano o fruta en buen estado. Avanza deprisa sobre arena y nieve.$(br2)La gestación dura 24 días. Nace una cría y madura en 80 días.",
+      "title": "Camellos bactrianos"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bactrian_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Fíjate en las dos jorobas. Puedes esquilarlo cada 201 600 ticks."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "chicken",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Aves de corral$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≥ $(cfg:temperature:14)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 225$(br2)Busca bosques cálidos y húmedos. Llévate grano, fruta, verduras, semillas o pan, aunque estén en mal estado.$(br2)Incubación de 8 días. Tras nacer, la cría madura en 24 días.",
+      "title": "Gallinas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:chicken{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Entre huevos pasan al menos 30 000 ticks. Deja los fecundados en el ponedero si quieres pollitos."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "duck",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Aves de corral$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:-25) a $(cfg:temperature:30)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 100$(br2)Busca terrenos abiertos. Dales grano, fruta, verduras, semillas o pan. Reserva la comida en buen estado para los patos.$(br2)Incubación de 8 días. Tras nacer, la cría madura en 32 días.",
+      "title": "Patos"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:duck{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Entre huevos pasan al menos 32 000 ticks. Si el ponedero está lleno, deja un hueco."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "quail",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Aves de corral$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() $(cfg:temperature:-15) a $(cfg:temperature:10)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 200$(br2)Busca sitios más fríos que para las gallinas. Comen grano, fruta, verduras, semillas y pan, incluso en mal estado.$(br2)Incubación de 8 días. Tras nacer, la cría madura en 22 días.",
+      "title": "Codornices"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:quail{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Entre huevos pasan al menos 28 000 ticks. Las codornices maduran rápido y empiezan a poner pronto."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "donkey",
+      "text": "$(l:food/animal_husbandry#horses)Equinos$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() 130 a 400$(br2)Busca en terrenos abiertos. Lleva grano o fruta en buen estado, una silla y un cofre de madera.$(br2)La gestación dura 19 días. Nace una cría y madura en 80 días.",
+      "title": "Burros"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:donkey{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "En una ruta seca, tu compañero de orejas largas puede cargar un barril de agua."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mule",
+      "text": "$(l:food/animal_husbandry#horses)Equinos$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() 130 a 400$(br2)Busca caballos y burros en campo abierto y dales fruta o grano fresco. Crúzalos para obtener una mula.$(br2)Madura en 80 días.",
+      "title": "Mulas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:mule{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Sirve de montura y carga equipaje, pero es estéril. Para tener otra mula, conserva el caballo y el burro."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "horse",
+      "text": "$(l:food/animal_husbandry#horses)Equinos$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() 130 a 400$(br2)Busca en terreno abierto. Acércate con grano o fruta en buen estado y lleva una silla para volver a caballo.$(br2)La gestación dura 19 días. Nace una cría y madura en 80 días.",
+      "title": "Caballos"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horse{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "¿Buscas un caballo veloz? Prueba a montar a los padres y elige una pareja rápida."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dromedary_camel",
+      "text": "$(l:food/animal_husbandry#mammals)Mamíferos$()$(br)$(l:core_mechanics/climate#temperature)Media anual$() ≥ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≤ 100$(br2)Busca sitios cálidos y secos. Lleva grano o fruta en buen estado. Es una buena montura para cruzar la arena.$(br2)La gestación dura 19 días. Nace una cría y madura en 80 días.",
+      "title": "Dromedarios"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dromedary_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Tiene una sola joroba. Para conseguir lana, busca un camello de dos jorobas."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "frog",
+      "text": "$(l:core_mechanics/climate#temperature)Media anual$() ≥ $(cfg:temperature:-13)$(br)$(l:core_mechanics/climate#rainfall)Agua subterránea$() ≥ 150$(br2)Dales pescado crudo fresco u ojos de araña. Cada comida suma 10 puntos porcentuales de familiaridad. Sube a ambas ranas a más del 30% y aliméntalas cuando tengan hambre.",
+      "title": "Ranas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:frog{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "Deja agua dulce junto a la orilla. Las ranas desovan en la superficie y al cabo de un tiempo salen los renacuajos."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

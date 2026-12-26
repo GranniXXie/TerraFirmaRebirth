@@ -1,0 +1,81 @@
+{
+  "name": "玻璃加工",
+  "category": "tfc:crafting",
+  "icon": "tfc:silica_glass_bottle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "窗子还没开好，沙子倒先挑上了？沙子的颜色决定$(thing)玻璃配料$()的种类。$(br2)白沙 → 二氧化硅$(br)黄、红、粉红沙 → 赤铁矿$(br)绿沙、棕沙 → 橄榄石$(br)黑沙 → 火山岩$(br2)头一回吹玻璃，捡白沙就好。空罐、透镜都能用上。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/silica_glass_batch",
+      "text": "一份沙子、一份$(l:crafting/glassworking#lime)生石灰$()，再加一份$(l:crafting/glassworking#potash)苏打灰或硝石粉$()，能配出四份玻璃料。"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "anchor": "lime",
+      "recipe": "tfc:heating/powder/lime",
+      "text": "把$(thing)助焊剂$()烧到 840 ℃，就能得到$(thing)生石灰$()。配玻璃料得先烧过，别直接拿助焊剂去合成。"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "anchor": "potash",
+      "recipe": "tfc:heating/powder/soda_ash_from_seaweed",
+      "text": "住在海边就烧海藻取$(thing)苏打灰$()。离海太远，手里有$(thing)硝石粉$()也能用。两样挑一样就够。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "主手拿装了料的热吹管。副手拿什么，决定这一步怎么做。$(br2)副手空着 → $(l:crafting/glassworking#blowpipe)吹或拉伸$()$(br)$(l:crafting/glassworking#paddle)玻璃压板$() → 压平$(br)$(l:crafting/glassworking#jacks)夹钳$() → 挤压$(br)羊毛布 → 翻转$(br)$(l:crafting/glassworking#saw)宝石锯$() → 锯割",
+      "title": "左右手怎么拿"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "blowpipe",
+      "recipe": "tfc:knapping/ceramic/unfired_blowpipe",
+      "text": "用黏土照图捏出吹管，再入窑烧成$(thing)陶瓷吹管$()。它有可能会碎，多烧一根备用。"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/blowpipe",
+      "text": "常做玻璃的话，拿一根黄铜棒上砧，打成$(thing)金属吹管$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "paddle",
+      "recipe": "tfc:crafting/paddle",
+      "text": "窗玻璃刚倒上浇筑台，拿$(thing)玻璃压板$()点它一下。吹灯罩时也用得上这块板，那一步要换到副手。"
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "anchor": "jacks",
+      "recipe": "tfc:welding/jacks",
+      "text": "把两根黄铜棒焊在一起，做出$(thing)夹钳$()。做空罐时，吹完第一口就要用它挤压。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "saw",
+      "recipe": "tfc:crafting/gem_saw",
+      "text": "要从吹管上把成品锯下来，副手拿$(thing)宝石锯$()。要收冷却的玻璃，换到主手再挖。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把吹管和一份玻璃配料放进合成格，把装好料的吹管加热到$(4)淡红色$()以上。找个空处，副手留空。$(br2)平视，按住$(k:key.use)，这是$(thing)吹$()。$(br2)低头几乎直视脚下，再按住$(k:key.use)，这回才是$(thing)拉伸$()。只低一点头就又吹了一口。",
+      "title": "吹和拉伸"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用二氧化硅玻璃配料试一回。每换一步，松开再按住$(k:key.use)。$(br2)$(bold)空罐$()$(br)吹 → 夹钳挤压 → 羊毛布翻转 → 宝石锯锯割。$(br2)$(bold)透镜$()$(br)吹 → 拉伸 → 羊毛布翻转 → 宝石锯锯割。$(br2)肚里那点热用完了？连料带吹管一起拿回去加热。",
+      "title": "试做两件小东西"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "tfc:powder/lime": 2,
+    "tfc:powder/soda_ash": 3,
+    "tfc:paddle": 7,
+    "tfc:jacks": 8,
+    "tfc:gem_saw": 9
+  }
+}

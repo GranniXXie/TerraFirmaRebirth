@@ -2,5 +2,5 @@
   "block.aeronautics_camera.camera": "Cámara de vigilancia",
   "item.aeronautics_camera.camera_terminal": "Terminal de cámaras",
   "item.aeronautics_camera.camera_linker": "Vinculador de cámaras",
-  "block.aeronautics_camera.monitor": "Monitor"
+  "block.aeronautics_camera.monitor": "Monitor de cámaras"
 }

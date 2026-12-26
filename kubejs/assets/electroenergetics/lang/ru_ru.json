@@ -1,0 +1,5 @@
+{
+  "block.electroenergetics.redstone_potentiometer": "Редстоуновый потенциометр",
+  "block.electroenergetics.redstone_variac": "Редстоуновый автотрансформатор",
+  "block.electroenergetics.variac": "Регулируемый автотрансформатор"
+}

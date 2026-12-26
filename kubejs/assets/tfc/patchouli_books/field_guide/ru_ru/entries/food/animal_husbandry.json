@@ -1,0 +1,320 @@
+{
+  "name": "Животноводство",
+  "category": "tfc:food",
+  "icon": "minecraft:textures/item/egg.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Прежде чем идти за $(thing)скотом$(), огородите загон. Возьмите в руку любимую еду животного и ведите его за собой. На страницах о каждом виде указано, где его искать и чем кормить.$(br2)Для разведения нужны самец и самка. Иногда их легко различить. У хряка, например, есть клыки."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Начинайте смолоду$()$(br2)Детёныши ещё не размножаются и не дают молока. Это хорошее время, чтобы кормить их с руки. У каждого вида свой срок взросления.$(br2)Спаривание, роды, стрижка, дойка и кладка яиц приближают старость. Вырастите смену, пока родители ещё могут размножаться."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/old_cow.png"
+      ],
+      "text": "Шерсть выцвела, глаза посерели. Этот бык уже стар и не может дать потомство.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Привязанность$()$(br2)Возьмите подходящий корм, наведите прицел на голодное животное и нажмите $(item)$(k:key.use)$(). Одна порция обычно даёт 6 процентных пунктов. До следующего кормления должно пройти больше 24 000 тактов.$(br2)Сомневаетесь в корме? Предложите его другому голодному животному того же вида."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/unfamiliarized_pig.png"
+      ],
+      "text": "Подойдите ближе чем на 5 блоков. Удерживая $(item)$(k:key.sneak)$(), посмотрите на животное. Сердце или процент покажет $(thing)привязанность$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/no_familiarity_decay_pig.png"
+      ],
+      "text": "Без корма привязанность падает. При 30% появляется белая кайма. Теперь привязанность сохранится и без еды.",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/familiarity_limit_pig.png"
+      ],
+      "text": "Красная кайма означает предел для взрослого животного, обычно 35%. До 100% можно довести детёныша.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mammals",
+      "text": "$(thing)Млекопитающие$()$(br2)Хотите $(l:food/animal_husbandry#pig)поросят$()? Поселите вместе взрослых хряка и свинью. Доведите привязанность обоих до 30% и покормите их, когда проголодаются. В кормушке разрешите размножение.$(br2)Свинья вынашивает поросят 19 дней. У других животных сроки свои."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "wooly_animals",
+      "text": "$(thing)Шерсть$()$(br2)$(l:food/animal_husbandry#sheep)Овцы$(), $(l:food/animal_husbandry#alpaca)альпаки$(), $(l:food/animal_husbandry#musk_ox)овцебыки$() и $(l:food/animal_husbandry#bactrian_camel)двугорбые верблюды$() — $(l:food/animal_husbandry#mammals)млекопитающие$(), которых можно стричь. Доведите привязанность выше 15%. Когда животное повзрослеет и обрастёт шерстью, возьмите ножницы.$(br2)При привязанности выше 99% овца даёт две порции шерсти."
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/shears/bronze",
+      "text": "$(l:metalworking/anvils#welding)Сварите$() два одинаковых лезвия без рукояток. Ножницам достанется меньший бонус ковки."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dairy_animals",
+      "text": "$(thing)Молоко$()$(br2)Выберите взрослую $(l:food/animal_husbandry#cow)корову$(), $(l:food/animal_husbandry#goat)козу$() или самку $(l:food/animal_husbandry#yak)яка$() с привязанностью выше 15%. Возьмите пустое деревянное ведро и нажмите $(item)$(k:key.use)$(), чтобы надоить 1 000 мВ молока. Беременность не нужна.$(br2)До следующей дойки козе нужно 72 000 тактов, гораздо больше, чем корове."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oviparous_animals",
+      "recipe": "tfc:crafting/nest_box",
+      "title": "Гнездо",
+      "text": "$(l:food/animal_husbandry#chicken)Куры$(), $(l:food/animal_husbandry#duck)утки$() и $(l:food/animal_husbandry#quail)перепела$(), в отличие от $(l:food/animal_husbandry#mammals)зверей$(), несут яйца. Взрослой самке нужны привязанность выше 15% и доступ к гнезду со свободной ячейкой."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_egg",
+      "text": "После спаривания следующее яйцо оплодотворено. Проверьте подсказку и оставьте его в гнезде на 8 дней. Остальные можно сварить."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Лошади, ослы и мулы$()$(br2)На этих $(l:food/animal_husbandry#mammals)млекопитающих$() можно ездить, когда они повзрослеют и привязанность превысит 15%. Для управления нужно седло.$(br2)Жеребята наследуют скорость, высоту прыжка, здоровье, размер и масть. От лошади и осла рождается мул. Мулы не размножаются."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "horses",
+      "recipe": "tfc:knapping/saddle",
+      "text": "Вырежьте седло из кожи. В верхнем и нижнем рядах оставьте по одной клетке в центре, а три средних ряда не трогайте."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Наденьте седло на $(l:food/animal_husbandry#horses)лошадь$(), $(l:food/animal_husbandry#donkey)осла$() или $(l:food/animal_husbandry#mule)мула$(). На осла и мула можно навьючить сундук или бочку TFC.$(br2)Возьмите пустое ведро. Удерживая $(item)$(k:key.sneak)$(), нажмите $(item)$(k:key.use)$(), чтобы набрать жидкость из бочки. Повторите с пустой рукой, чтобы снять бочку."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pig",
+      "text": "$(l:food/animal_husbandry#mammals)Млекопитающие$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:-10) … $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 200$(br2)Ищите в лесу. Возьмите зерно или овощи. Свиньи съедят и испорченную еду.$(br2)Беременность — 19 дн.$(br)В помёте — 1–10.$(br)До взросления — 80 дн.",
+      "title": "Свиньи"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pig{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Самца узнаете по клыкам. Оставьте место в загоне для десяти поросят."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rabbit",
+      "text": "$(l:food/animal_husbandry#mammals)Млекопитающие$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≥ $(cfg:temperature:-16)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 15$(br2)Подойдут зерно и овощи, даже испорченные. Свежие оставьте себе на обед.$(br2)Беременность — 19 дн.$(br)В помёте — 1–6.$(br)До взросления — 30 дн.",
+      "title": "Кролики"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rabbit{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "Крольчата вырастают всего за 30 дней. Начинайте кормить их пораньше."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cow",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Молочный скот$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:-10) … $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 250$(br2)Ищите на влажной земле. Коровы съедят и испорченное зерно. Яки привередливее.$(br2)Беременность — 58 дн.$(br)В помёте — 1–2.$(br)До взросления — 192 дн.",
+      "title": "Коровы"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cow{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Между дойками проходит 24 000 тактов. Не забудьте пустое деревянное ведро."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "goat",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Молочный скот$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:-12) … $(cfg:temperature:25)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≤ 300$(br2)Подойдут зерно, фрукты и овощи, даже гнилые. Если земля слишком влажная, ищите суше.$(br2)Беременность — 32 дн.$(br)В помёте — 1–2.$(br)До взросления — 96 дн.",
+      "title": "Козы"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:goat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Между дойками козы проходит 72 000 тактов. Корову за это время можно подоить несколько раз."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "yak",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Молочный скот$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≤ $(cfg:temperature:-11)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 100$(br2)Ищите в холодных краях. Возьмите свежее зерно, а испорченное оставьте коровам.$(br2)Беременность — 64 дн.$(br)В помёте — 1.$(br)До взросления — 180 дн.",
+      "title": "Яки"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:yak{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "До следующей дойки самки яка должно пройти 23 500 тактов."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "alpaca",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Шерстные животные$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:-8) … $(cfg:temperature:20)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 250$(br2)Альпаку можно приманить зерном или фруктами. Проверьте срок годности, испорченные не подойдут.$(br2)Беременность — 36 дн.$(br)В помёте — 1–2.$(br)До взросления — 98 дн.",
+      "title": "Альпаки"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:alpaca{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Шерсть альпаки отрастает за 120 000 тактов."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "sheep",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Шерстные животные$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:0) … $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() 70 … 300$(br2)Нужно свежее зерно. Ягнята взрослеют быстрее альпак, начинайте кормить их пораньше.$(br2)Беременность — 32 дн.$(br)В помёте — 1–2.$(br)До взросления — 56 дн.",
+      "title": "Овцы"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sheep{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Шерсть отрастает за 168 000 тактов. Чтобы станок не простаивал, заведите несколько овец."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "musk_ox",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Шерстные животные$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:-25) … $(cfg:temperature:0)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 100$(br2)В холодные края возьмите свежее зерно. За густой шерстью овцебыка идите с ножницами.$(br2)Беременность — 64 дн.$(br)В помёте — 1.$(br)До взросления — 168 дн.",
+      "title": "Овцебыки"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Шерсть овцебыка отрастает всего за 96 000 тактов."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "bactrian_camel",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Шерстные животные$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≤ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≤ 100$(br2)Ищите в холодной пустыне. Возьмите свежее зерно или фрукты. Быстро идёт под седлом по песку и снегу.$(br2)Беременность — 24 дн.$(br)В помёте — 1.$(br)До взросления — 80 дн.",
+      "title": "Двугорбые верблюды"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bactrian_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Сосчитайте горбы. У двугорбого шерсть отрастает за 201 600 тактов."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "chicken",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Домашняя птица$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≥ $(cfg:temperature:14)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 225$(br2)Ищите в тёплом влажном лесу. Подойдут зерно, фрукты, овощи, семена и хлеб, даже испорченные.$(br2)Инкубация длится 8 дней. Птенец взрослеет за 24 дн.",
+      "title": "Куры"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:chicken{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Между яйцами проходит от 30 000 тактов. Хотите цыплят — оставьте оплодотворённое яйцо в гнезде."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "duck",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Домашняя птица$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:-25) … $(cfg:temperature:30)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 100$(br2)Ищите на открытой местности. Подойдут зерно, фрукты, овощи, семена и хлеб. Уткам нужен свежий корм.$(br2)Инкубация длится 8 дней. Птенец взрослеет за 32 дн.",
+      "title": "Утки"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:duck{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Между яйцами проходит от 32 000 тактов. Освободите место в гнезде, если оно занято."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "quail",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Домашняя птица$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() $(cfg:temperature:-15) … $(cfg:temperature:10)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 200$(br2)Ищите в более прохладных местах, чем кур. Подойдут зерно, фрукты, овощи, семена и хлеб, даже испорченные.$(br2)Инкубация длится 8 дней. Птенец взрослеет за 22 дн.",
+      "title": "Перепела"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:quail{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Между яйцами проходит от 28 000 тактов. Перепела быстро взрослеют и рано начинают нестись."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "donkey",
+      "text": "$(l:food/animal_husbandry#horses)Лошадиные$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() 130 … 400$(br2)Ищите на открытой местности. Возьмите свежее зерно или фрукты, седло и деревянный сундук.$(br2)Беременность — 19 дн.$(br)В помёте — 1.$(br)До взросления — 80 дн.",
+      "title": "Ослы"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:donkey{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Этот ушастый помощник может везти и бочку с водой, если в пути негде будет напиться."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mule",
+      "text": "$(l:food/animal_husbandry#horses)Лошадиные$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() 130 … 400$(br2)Найдите на открытой местности лошадь и осла. Накормите свежим зерном или фруктами. У этой пары родится мул.$(br2)Взрослеет за 80 дней.",
+      "title": "Мулы"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:mule{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Мул возит всадника и поклажу, но бесплоден. Для второго мула вновь понадобятся лошадь и осёл."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "horse",
+      "text": "$(l:food/animal_husbandry#horses)Лошадиные$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() 130 … 400$(br2)Ищите на равнине. Подойдите со свежим зерном или фруктами. Возьмите седло, чтобы вернуться верхом.$(br2)Беременность — 19 дн.$(br)В помёте — 1.$(br)До взросления — 80 дн.",
+      "title": "Лошади"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horse{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Хотите резвого жеребёнка? Прокатитесь на родителях и подберите быструю пару."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dromedary_camel",
+      "text": "$(l:food/animal_husbandry#mammals)Млекопитающие$()$(br)$(l:core_mechanics/climate#temperature)Темп. за год$() ≥ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≤ 100$(br2)Ищите в тёплых сухих местах. Возьмите свежее зерно или фрукты. Дромедар хорош для поездок по пескам.$(br2)Беременность — 19 дн.$(br)В помёте — 1.$(br)До взросления — 80 дн.",
+      "title": "Дромедары"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dromedary_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Горб один. За шерстью идите к двугорбому верблюду."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "frog",
+      "text": "$(l:core_mechanics/climate#temperature)Темп. за год$() ≥ $(cfg:temperature:-13)$(br)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() ≥ 150$(br2)Дайте свежую сырую рыбу или паучий глаз. Кормление даёт 10 процентных пунктов привязанности. Поднимите её выше 30% у обеих лягушек и покормите их, когда проголодаются.",
+      "title": "Лягушки"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:frog{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "Оставьте у берега пресную воду. Лягушки отложат икру на поверхности, а из неё выведутся головастики."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

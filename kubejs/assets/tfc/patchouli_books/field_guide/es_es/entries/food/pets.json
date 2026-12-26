@@ -1,0 +1,53 @@
+{
+  "name": "Mascotas",
+  "category": "tfc:food",
+  "icon": "minecraft:lead",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Al igual que el $(l:food/animal_husbandry)ganado$(), las $(thing)mascotas$() te conocen al darles de comer. Alimenta a un lobo u ocelote hasta que se convierta en perro o gato. Después dale de comer a mano para que te reconozca.$(br2)Puede acompañarte, ayudarte a cazar o vigilar tu despensa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)¿Quién será el dueño?$() Cada comida del lobo o del ocelote suma 10 puntos porcentuales de familiaridad. Deja pasar más de 24 000 ticks entre comidas.$(br2)Cuando sea perro o gato, su futuro dueño deberá alimentarlo hasta superar el 15%. Solo él podrá darle órdenes. Usa $(l:mechanics/dye)tinte$() para cambiar el color del collar."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dog{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "text": "Trae carne. El grano no atraerá a este perro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)perros$() comen carne cruda o cocinada, incluso podrida. Los lobos salvajes solo aceptan carne en buen estado. Reserva unos trozos frescos antes de salir.$(br2)Un perro de caza puede atacar monstruos, ratas, lemmings, jerbos y mangostas."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "text": "Pescado crudo para el ocelote, cocinado para el gato."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)gatos$() comen grano, carne cocinada, lácteos y pescado cocinado en buen estado. A los ocelotes salvajes dales pescado crudo fresco.$(br2)Un gato puede cazar ratas en casa, peces pequeños y algunas aves en la caza. Gallinas, patos y codornices también son presas. Ten cuidado en el gallinero."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Dar órdenes$()$(br2)Deja la mano principal vacía. Mantén $(item)$(k:key.sneak)$() y pulsa $(item)$(k:key.use)$() mientras miras a tu mascota. Se abrirá el menú de órdenes.$(br2)Para viajar, pídele que te siga. Para mostrarle su nuevo hogar, colócate primero donde quieras que se quede."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Descansar$()$(br2)Da esta orden al llegar a casa. Tu mascota paseará por los alrededores y buscará dónde dormir cuando se canse.$(br2)Si está lejos de casa, puede vagar sin rumbo. No des por hecho que encontrará sola el camino de vuelta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Ya estamos en casa$()$(br2)Tu mascota recuerda el lugar donde estás. Pídele que descanse para que pasee cerca. Si te mudas, indícale el nuevo hogar.$(br2)$(thing)Sentarse$()$(br2)Esperará un rato en el sitio. Cuando se aburra, se levantará."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Cazar conmigo$()$(br2)Tu mascota te sigue y puede intervenir si atacas o te atacan. Elige presas a las que pueda enfrentarse. Un gato no se lanzará contra un oso.$(br2)$(thing)Seguirme$()$(br2)Te acompaña sin entrar en combate. Es lo que elijo para llevar a casa a un nuevo compañero."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

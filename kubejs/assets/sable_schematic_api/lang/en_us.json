@@ -22,7 +22,7 @@
   "gui.sable_schematic_api.physics_manager.load_state.stored": "stored",
   "gui.sable_schematic_api.physics_manager.field.uuid": "UUID",
   "modmenu.nameTranslation.sable_schematic_api": "Sable Photomancy",
-  "item.sable_schematic_api.camera": "Camera",
+  "item.sable_schematic_api.camera": "Sable Camera",
   "item.sable_schematic_api.honey_welder": "Honey Welder",
   "item.sable_schematic_api.physics_manager": "Physics Structure Manager",
   "block.sable_schematic_api.film_printer": "Film Printer",

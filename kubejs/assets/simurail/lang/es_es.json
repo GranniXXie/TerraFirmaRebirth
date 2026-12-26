@@ -1,3 +1,16 @@
 {
-  "block.simurail.physics_bogey": "Bogie físico"
+  "block.simurail.physics_bogey": "Bogie físico",
+  "block.simurail.automatic_coupler": "Enganche automático",
+  "block.simurail.brass_borehead_bearing": "Rodamiento de latón para cabezal perforador",
+  "item.simurail.connector": "Conector de bogie",
+  "block.simurail.copycat_panel_automatic_coupler": "Enganche automático de panel mimético",
+  "block.simurail.copycat_panel_gangway_frame": "Marco de paso de panel mimético",
+  "block.simurail.gangway_frame": "Marco de paso entre vagones",
+  "item.simurail.inverted_physics_bogey": "Bogie físico invertido",
+  "item.simurail.inverted_unpowered_physics_bogey": "Bogie físico invertido sin tracción",
+  "block.simurail.physics_roller": "Apisonadora física",
+  "block.simurail.probe_reader": "Lector de sonda de bogie",
+  "block.simurail.remote_controller": "Mando a distancia de bogie",
+  "block.simurail.track_switch": "Cambio de agujas",
+  "block.simurail.unpowered_physics_bogey": "Bogie físico sin tracción"
 }

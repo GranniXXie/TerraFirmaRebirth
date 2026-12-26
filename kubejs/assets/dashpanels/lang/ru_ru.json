@@ -1,0 +1,10 @@
+{
+  "item.dashpanels.joystick": "Джойстик панели",
+  "block.dashpanels.ceiling_control_panel": "Потолочная панель управления",
+  "item.dashpanels.key": "Ключ",
+  "item.dashpanels.key_switch": "Замок с ключом",
+  "item.dashpanels.paint_brush": "Кисть",
+  "item.dashpanels.push_button": "Кнопка панели",
+  "block.dashpanels.wall_control_panel": "Настенная панель управления",
+  "item.dashpanels.wrench": "Ключ для панелей"
+}

@@ -36,5 +36,6 @@
   "item.rocketnautics.raw_titanium.summary": "先查_钛锭_的电弧炉配方，核实原料。",
   "item.rocketnautics.crushed_raw_titanium.summary": "在配方查看器中检查这种碎矿的用途。",
   "gui.rocketnautics.inputs_count": "%s 个输入",
-  "tooltip.tfcr.space_summary": "按住 [%s] 查看概要"
+  "tooltip.tfcr.space_summary": "按住 [%s] 查看概要",
+  "block.rocketnautics.titanium_alloy_block": "钛合金块"
 }

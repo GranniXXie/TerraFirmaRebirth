@@ -1,0 +1,411 @@
+{
+  "name": "玻璃制品",
+  "category": "tfc:crafting",
+  "icon": "minecraft:glass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "同一份热玻璃，浇到$(thing)平面$()上再压开，做出来是玻璃板。想要整块玻璃，就浇进$(thing)凹槽$()里。$(br2)两种都用$(thing)镀黄铜方块$()。第一次试，先给吹管装上一份$(l:crafting/glassworking)玻璃配料$()，加热到淡红色以上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "做大窗户之前，先试一小块，等冷却了再看颜色。$(br2)想$(l:crafting/glassworking_applications#coloring)染色$()，要在浇出去之前往玻璃料里加粉。有些颜色还挑沙子，往后翻几页就能查到。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把几块$(thing)镀黄铜方块$()紧挨着铺平，顶上留空。先铺个 2 × 2 试试，单次最多摊开 16 格。$(br2)拿装了热料的吹管，对着台面按$(k:key.use)。马上把$(l:crafting/glassworking#paddle)玻璃压板$()换到主手，对着刚倒下去的玻璃再点一下。",
+      "title": "浇筑台做玻璃板"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/glass_panes_1.png",
+        "tfc:textures/gui/book/tutorial/glass_panes_2.png",
+        "tfc:textures/gui/book/tutorial/glass_panes_3.png"
+      ],
+      "text": "红光退了，拿$(l:crafting/glassworking#saw)宝石锯$()收玻璃板。",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先放一块$(thing)镀黄铜方块$()当底。再往上一层，围着正中那一格，东南西北各放一块。四个角可以空着。$(br2)拿装了热料的吹管对准凹槽的底面，按$(k:key.use)。做整块玻璃不用压板。",
+      "title": "浇筑盆做玻璃块"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/glass_block_1.png",
+        "tfc:textures/gui/book/tutorial/glass_block_2.png",
+        "tfc:textures/gui/book/tutorial/glass_block_3.png"
+      ],
+      "text": "等中间那块玻璃冷却，换$(l:crafting/glassworking#saw)宝石锯$()把它收走。底座下次还能用。",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "coloring",
+      "text": "把$(l:mechanics/bowls)碗$()放在地上，手里拿着粉末，对碗按$(k:key.use)。$(br2)换成装有热玻璃料的吹管，点碗蘸粉。需要两种粉，就照配方的顺序各蘸一次。最后再去浇筑。",
+      "title": "玻璃染色"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对照后两页查颜色。列出的粉末相同，用不同的玻璃配料做出来也可能不一样。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)$(7)白色$()：二氧化硅或赤铁矿玻璃 + $(thing)苏打灰$()$(li)$(bold)$(0)黑色$()：任意玻璃 + $(thing)石墨粉$()$(li)$(bold)$(8)灰色$()：任意 + $(thing)石墨粉$() + $(thing)苏打灰$()$(li)$(bold)$(7)淡灰色$()：任意 + $(thing)石墨粉$() + 2x $(thing)苏打灰$()$(li)$(bold)$(5)紫色$()：任意 + $(thing)铁粉$() + $(thing)铜粉$()$(li)$(bold)$(#964b00)棕色$()：任意 + $(thing)镍粉$()$(li)$(bold)$(3)青色$()：非火山质玻璃 + $(thing)铜粉$() + $(thing)蓝宝石粉$()$(li)$(bold)$(2)绿色$()：二氧化硅或赤铁矿玻璃 + $(thing)铁粉$()",
+      "title": "染料颜色"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)$(a)黄绿色$()：二氧化硅或赤铁矿玻璃 + $(thing)铁粉$() + $(thing)苏打灰$()$(li)$(bold)$(b)淡蓝色$()：二氧化硅玻璃 + $(thing)青金石粉$()$(li)$(bold)$(1)蓝色$()：二氧化硅玻璃 + $(thing)铜粉$()$(li)$(bold)$(4)红色$()：二氧化硅或赤铁矿玻璃 + $(thing)锡粉$()$(li)$(bold)$(6)黄色$()：二氧化硅或赤铁矿玻璃 + $(thing)银粉$()$(li)$(bold)$(#ef8e38)橙色$()：二氧化硅玻璃 + $(thing)黄铁矿粉$()$(li)$(bold)$(5)品红色$()：二氧化硅或赤铁矿玻璃 + $(thing)红宝石粉$()$(li)$(bold)$(d)粉红色$()：二氧化硅玻璃 + $(thing)金粉$()$(li)$(bold)$(0)遮光$()：非二氧化硅玻璃 + $(thing)紫水晶粉$()"
+    },
+    {
+      "type": "tfc:table_small",
+      "strings": [
+        {
+          "text": ""
+        },
+        {
+          "text": "透明"
+        },
+        {
+          "text": "遮光"
+        },
+        {
+          "fill": "0xff42f2"
+        },
+        {
+          "fill": "0x8af3ff"
+        },
+        {
+          "fill": "0x526cff"
+        },
+        {
+          "fill": "0xe3e3e3"
+        },
+        {
+          "fill": "0xe69407"
+        },
+        {
+          "fill": "0xc738c9"
+        },
+        {
+          "fill": "0xffe81c"
+        },
+        {
+          "fill": "0x48ff1f"
+        },
+        {
+          "fill": "0xe01414"
+        },
+        {
+          "fill": "0x0c9400"
+        },
+        {
+          "fill": "0x188a9e"
+        },
+        {
+          "fill": "0x7d4f00"
+        },
+        {
+          "fill": "0x6e059c"
+        },
+        {
+          "fill": "0x7d7d7d"
+        },
+        {
+          "fill": "0xbdbdbd"
+        },
+        {
+          "fill": "0x000000"
+        },
+        {
+          "text": "二氧化硅"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "赤铁质"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "橄榄石"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "火山岩"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        }
+      ],
+      "text": "C 代表透明，T 代表遮光。空格表示这份玻璃配料做不出这种颜色。",
+      "title": "玻璃颜色可用性",
+      "legend": [
+        {
+          "text": "可以制作",
+          "color": "0x3eb340"
+        },
+        {
+          "text": "无法制作",
+          "color": "0xb33e3e"
+        },
+        {
+          "text": "默认颜色",
+          "color": "0x3d42a8"
+        }
+      ],
+      "columns": 18,
+      "first_column_width": 35,
+      "column_width": 10,
+      "row_height": 10,
+      "left_buffer": 5,
+      "top_buffer": 15,
+      "draw_background": true
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "lamp_glass",
+      "recipe": "tfc:glassworking/lamp_glass",
+      "text": "$(thing)灯罩$()是制作$(l:mechanics/lamps)灯$()的必要部件。"
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "jar",
+      "recipe": "tfc:glassworking/empty_jar",
+      "text": "做$(l:food/jarring)空罐$()要用二氧化硅或赤铁矿玻璃配料。吹、挤压、翻转、锯割，顺序别颠倒。"
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "glass_bottle",
+      "recipe": "tfc:glassworking/silica_glass_bottle",
+      "text": "同样是玻璃瓶，能用多久还得看你选了哪一种玻璃配料。"
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "recipe": "tfc:glassworking/lens",
+      "text": "$(thing)透镜$()用于制作望远镜、指南针和阳光探测器。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "tag:tfc:glass_batches": 1,
+    "tag:c:glass_panes": 2,
+    "tag:c:glass_blocks": 4
+  }
+}

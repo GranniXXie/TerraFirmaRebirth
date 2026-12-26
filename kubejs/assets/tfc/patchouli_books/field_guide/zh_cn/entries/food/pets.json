@@ -1,0 +1,53 @@
+{
+  "name": "宠物",
+  "category": "tfc:food",
+  "icon": "minecraft:lead",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "和$(l:food/animal_husbandry)牲畜$()一样，$(thing)宠物$()也要喂熟。先把野狼或豹猫喂到愿意留下，等它变成狗或猫，再亲手喂到认主。$(br2)养熟以后，可以让它陪你赶路、帮忙打猎，或在家里看着粮仓。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)谁来当主人？$() 野狼和豹猫每次吃饱增加 10 个百分点的亲密度。两顿间要隔 24,000 刻以上。$(br2)等它变成狗或猫，想当主人的玩家再亲手喂到亲密度超过 15%。宠物只听主人的指令。拿$(l:mechanics/dye)染料$()点它，还能给项圈换颜色。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dog{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "text": "带点肉来，它可不吃麦子。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)狗$()吃肉，生的熟的都行，腐坏的也愿意吃。还没驯服的狼只收新鲜肉，出门前留几块好的。$(br2)让狗跟你打猎，它能对付怪物，也会帮你对付老鼠、旅鼠、跳鼠和猫鼬。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "text": "豹猫爱吃生鱼，家猫吃熟鱼。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)猫$()吃谷粒、熟肉、乳制品和熟鱼，食物得没坏。野外的豹猫要用没坏的生鱼喂。$(br2)猫在家能抓老鼠，打猎时也能抓小鱼和一些鸟。鸡、鸭、鹌鹑也在它能攻击的名单里，留神别在鸡舍里动手。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)给宠物下令$()$(br2)主手留空，按住 $(item)$(k:key.sneak)$()，看着自己的宠物按 $(item)$(k:key.use)$()，打开命令面板。$(br2)准备出门，点「跟着我」。要把新家告诉它，先站到你想让它活动的地方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)休息$()$(br2)回到家，下令休息。宠物会在家附近闲逛，累了就找地方睡。$(br2)要是离家太远，它也会四处走动。别指望它能从远处一路自己认回家。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)我们到家了$()$(br2)把你站的位置记作家。想让宠物在这一带活动，再点「休息」。搬家时记得重新告诉它。$(br2)$(thing)坐下$()$(br2)让它原地等一会儿。等得无聊，它也会自己站起来。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)跟我打猎$()$(br2)宠物会跟着你。你动手或者挨了打，它会挑自己能对付的目标帮忙。别指望猫去扑熊。$(br2)$(thing)跟着我$()$(br2)只让宠物赶路。带刚养熟的伙伴回家，我一般选这个。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

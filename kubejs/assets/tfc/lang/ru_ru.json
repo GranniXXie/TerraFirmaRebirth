@@ -1,0 +1,16 @@
+{
+  "tfc.tooltip.food_trait.wood_grilled": "Жарено на дровах",
+  "tfc.recipe.barrel.tfc.barrel.brined": "Засолка в рассоле",
+  "tfc.recipe.barrel.tfc.barrel.preserved_in_vinegar": "Хранение в уксусе",
+  "tfc.recipe.barrel.tfc.barrel.vinegar": "Приготовление уксуса",
+  "config.jade.plugin_tfc.nest_box": "Гнездо",
+  "tfc.block_entity.nest_box": "Гнездо",
+  "block.tfc.nest_box": "Гнездо",
+  "entity.tfc.dromedary_camel": "Дромедар",
+  "entity.tfc.bactrian_camel": "Двугорбый верблюд",
+  "item.tfc.spawn_egg.dromedary_camel": "Яйцо призыва дромедара",
+  "item.tfc.spawn_egg.bactrian_camel": "Яйцо призыва двугорбого верблюда",
+  "tfc.enum.command.sit.tooltip": "Питомец посидит на месте некоторое время.",
+  "tfc.tooltip.animal.cannot_pluck": "До следующего ощипывания осталось %s.",
+  "tfc.tooltip.animal.low_familiarity": "%s пока ничего не даёт. Повысьте привязанность."
+}

@@ -1,5 +1,10 @@
 {
   "electroenergetics.gui.goggles.current_generation": "当前发电功率：",
   "electroenergetics.nodes.carry_in": "进位输入",
-  "electroenergetics.nodes.carry_out": "进位输出"
+  "electroenergetics.nodes.carry_out": "进位输出",
+  "item.electroenergetics.commutator": "换向器",
+  "block.electroenergetics.tri_polar_energy_meter": "三极电能表",
+  "item.electroenergetics.clamp_meter": "钳形表",
+  "item.electroenergetics.electrum_wire": "琥珀金导线",
+  "item.electroenergetics.electrum_wire_spool": "琥珀金线轴"
 }

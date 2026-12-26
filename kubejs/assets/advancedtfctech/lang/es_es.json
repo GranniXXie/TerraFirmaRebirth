@@ -1,0 +1,13 @@
+{
+  "block.advancedtfctech.fleshing_machine": "Descarnadora",
+  "block.advancedtfctech.thresher": "Trilladora",
+  "block.advancedtfctech.grist_mill": "Molino de grano",
+  "block.advancedtfctech.power_loom": "Telar mecánico",
+  "block.advancedtfctech.beamhouse": "Taller de curtido",
+  "item.advancedtfctech.fleshing_blades": "Cuchillas de descarnadora",
+  "item.advancedtfctech.pirn": "Canilla",
+  "item.advancedtfctech.fiber_winded_pirn": "Canilla con fibra de yute",
+  "item.advancedtfctech.silk_winded_pirn": "Canilla con hilo de seda",
+  "item.advancedtfctech.wool_winded_pirn": "Canilla con hilo de lana",
+  "item.advancedtfctech.pineapple_winded_pirn": "Canilla con fibra de piña"
+}

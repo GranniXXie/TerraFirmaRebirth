@@ -1,0 +1,113 @@
+{
+  "name": "Preservation",
+  "category": "tfc:food",
+  "icon": "tfc:ceramic/large_vessel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Point at your provisions. Three days to the coast and the meat goes off tomorrow? Eat it tonight and take something that will last.$(br2)After a good potato harvest, try keeping half in a vessel and $(l:food/decay#vinegar)pickling$() the rest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The date in the tooltip tells you when the food spoils. For a quicker check, read the time left in parentheses.$(br2)Start with fresh food. Salt, cooking and vinegar will not rescue a rotten meal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pack a $(l:getting_started/pottery#vessel)vessel$() for the road. It holds four stacks. A $(thing)large vessel$() holds nine.$(br2)Food in a small vessel keeps longer as soon as it goes in. Seal the large one for the same effect.",
+      "title": "Vessels",
+      "anchor": "small_vessels"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ceramic/large_vessel[sealed=true]"
+        }
+      },
+      "name": "",
+      "text": "See the lid? That’s when food inside gets the Preserved trait. Take it out and the bonus goes away.",
+      "enable_visualize": false,
+      "anchor": "large_vessels"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fit a $(l:food/grill)grill$() over a firepit and put some fresh mutton on it. When it cooks, check the tooltip for $(thing)Wood Grilled$().$(br2)A forge can cook the same cut, but the meat from the grill will last longer on the road.",
+      "title": "Cooking"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_mutton",
+      "text": "$(thing)Wood Grilled$() slows spoilage. A $(l:metalworking/charcoal_forge)forge$() gives $(thing)Charcoal Grilled$(), which speeds it up.$(br2)To $(l:firmalife/smoking)smoke meat$(), brine it first and hang it above a fire."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft salt with fresh raw meat. It stays $(thing)Salted$() after cooking.$(br2)Trying to hang meat over a fire? Rubbing it with salt will not do. The string takes $(l:food/decay#brining)brined meat$().",
+      "title": "Salting",
+      "anchor": "salting"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/salt",
+      "text": "Fit a handstone on a $(l:crafting/quern)quern$(). Grind one $(l:the_world/ores_and_minerals#halite)halite$() into four salt."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:groundcover/salt_lick"
+        }
+      },
+      "name": "Salt lick",
+      "text": "You may spot salt licks on the forest floor. Check which form of salt your recipe needs.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Seal one fresh fruit and 250 mB of alcohol in a $(l:crafting/barrels)barrel$(). This yields 250 mB of vinegar.$(br2)Try eight fresh potatoes. Set aside 1000 mB of vinegar for pickling and another 100 mB for the brine. Or mix nine full buckets of salt water with one of vinegar.",
+      "title": "Making vinegar",
+      "anchor": "vinegar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pour 900 mB of $(thing)Salt Water$() into a barrel. Mix in 100 mB of vinegar to get 1000 mB of $(thing)Brine$().$(br2)Seal the eight potatoes in it. Each uses 125 mB. Take them out when they say $(thing)Brined$(). They still spoil at the usual rate.",
+      "title": "1. Brining",
+      "anchor": "brining"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Seal those eight brined potatoes in 1000 mB of $(thing)vinegar$(). Each uses 125 mB.$(br2)You should see $(thing)Pickled$() alongside Brined. Now they keep longer.$(br2)Fresh potatoes in straight vinegar? Even a full barrel won’t skip the first step.",
+      "title": "2. Pickling",
+      "anchor": "pickling"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For a winter supply, seal those eight pickled potatoes in another 1000 mB of vinegar. Allow at least 125 mB per potato.$(br2)They gain $(thing)Preserved in Vinegar$() while sealed. Open the barrel and only Brined and Pickled remain.",
+      "title": "Storing in vinegar",
+      "anchor": "vinegar_storage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Food left in an ordinary chest attracts rats. If your dinner disappears, check around the chest.$(br2)Store your harvest in a $(l:food/decay#large_vessels)sealed large vessel$(). Remember to seal it again after taking your share.",
+      "title": "Missing food?",
+      "anchor": "pests"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

@@ -62,7 +62,7 @@
     {
       "type": "patchouli:text",
       "title": "农业与食品保存",
-      "text": "地窖与$(l:firmalifehardcore/greenhouse)温室$()自动检测，无需气候站。先封好房间，再用温度计确认。$(br2)少量食物先密封进陶缸。收成多了再用盐渍、烟熏和地窖延长保存时间。做饭前检查每样食材是否新鲜。"
+      "text": "地窖与$(l:firmalifehardcore/greenhouse)温室$()自动检测，无需气候站。先封好房间，再用温度计确认。$(br2)少量食物先密封进陶缸。收成多了再用酸渍、烟熏和地窖延长保存时间。做饭前检查每样食材是否新鲜。"
     },
     {
       "type": "patchouli:text",

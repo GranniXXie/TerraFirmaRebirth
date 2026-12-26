@@ -1,0 +1,320 @@
+{
+  "name": "畜牧业",
+  "category": "tfc:food",
+  "icon": "minecraft:textures/item/egg.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "想养$(thing)牲畜$()，先围好地方，再拿它爱吃的东西把它引回来。翻到后面的动物图鉴，可以查到在哪儿找、带什么饲料。$(br2)想添幼崽，记得带一公一母。有些一眼就能分出来，像公猪嘴边就有一对獠牙。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)从小养起$()$(br2)幼崽还小，不能繁殖，也挤不出奶，正是多喂几顿的好时候。过了各自的生长期，才算成年。$(br2)配种、产仔、剪毛、挤奶和下蛋都会催老。留意毛色和眼睛，趁亲畜还能繁殖，先留好下一代。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/old_cow.png"
+      ],
+      "text": "看这头公牛，毛色淡了，眼睛也发灰。它已经老了，不能再配种。",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)亲密度$()$(br2)拿适合的饲料，对饥饿的牲畜按 $(item)$(k:key.use)$()。喂一顿通常增加 6 个百分点。刚喂过就收起饲料，它还得再过 24,000 刻才会饿。$(br2)想分清是吃饱了还是拿错了饲料？换一只还没吃过的同类试试。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/unfamiliarized_pig.png"
+      ],
+      "text": "走到离它不到 5 格的地方，按住 $(item)$(k:key.sneak)$() 看着它。心形或百分数表示$(thing)亲密度$()。",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/no_familiarity_decay_pig.png"
+      ],
+      "text": "亲密度低时，断粮会让它慢慢生疏。看到白边了吗？到了 30%，亲密度就不会再掉。",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/familiarity_limit_pig.png"
+      ],
+      "text": "红边表示成年后已经喂到上限，通常是 35%。想养到 100%，趁它还小就开始喂。",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mammals",
+      "text": "$(thing)哺乳动物$()$(br2)想养一窝$(l:food/animal_husbandry#pig)小猪$()，先找一公一母两只成年猪。两只的亲密度都到 30% 后，把它们养在一起，等饿了都喂饱。用喂食槽时记得打开「允许繁殖」。$(br2)母猪怀上后，过 19 天就会产仔。别的牲畜要等多久，翻到它的图鉴就能查到。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "wooly_animals",
+      "text": "$(thing)产毛动物$()$(br2)$(l:food/animal_husbandry#sheep)绵羊$()、$(l:food/animal_husbandry#alpaca)羊驼$()、$(l:food/animal_husbandry#musk_ox)麝牛$()和$(l:food/animal_husbandry#bactrian_camel)双峰驼$()都是能剪毛的$(l:food/animal_husbandry#mammals)哺乳动物$()。先把亲密度喂到超过 15%，等它成年、毛也长齐，再用剪刀剪。$(br2)从小养的绵羊亲密度超过 99%，一次能剪两份羊毛。"
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/shears/bronze",
+      "text": "在砧上$(l:metalworking/anvils#welding)焊接$()两片同材质的刀刃。别先装柄。剪刀会继承两者中较低的锻造加成。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dairy_animals",
+      "text": "$(thing)产奶动物$()$(br2)找一头成年的母$(l:food/animal_husbandry#cow)牛$()、母$(l:food/animal_husbandry#goat)山羊$()或母$(l:food/animal_husbandry#yak)牦牛$()。亲密度超过 15%，拿空木桶对它按 $(item)$(k:key.use)$()，就能挤到 1,000 mB 奶。不用先让它怀孕。$(br2)刚挤完还得等一阵子。山羊要等 72,000 刻，比奶牛慢得多。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oviparous_animals",
+      "recipe": "tfc:crafting/nest_box",
+      "title": "巢箱",
+      "text": "$(l:food/animal_husbandry#chicken)鸡$()、$(l:food/animal_husbandry#duck)鸭$()和$(l:food/animal_husbandry#quail)鹌鹑$()下蛋，跟$(l:food/animal_husbandry#mammals)哺乳动物$()不同。母禽成年、亲密度超过 15%，还要能走到有空位的巢箱。"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_egg",
+      "text": "配对后下的下一枚蛋会受精。想孵小鸡，看蛋的提示，把它留在巢箱里 8 天。其余的蛋可以煮来吃。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)马、驴和骡子$()$(br2)这些$(l:food/animal_husbandry#mammals)哺乳动物$()成年、亲密度超过 15% 后就能骑。想自己掌握方向，还得备一副鞍。$(br2)马驹会继承双亲的速度、跳跃能力、生命值、体型和花纹等特征。马和驴配对，生下来的就是骡子。骡子自己不能繁殖。"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "horses",
+      "recipe": "tfc:knapping/saddle",
+      "text": "裁一张皮革做鞍。首尾两行只留正中一格，中间三行全部保留。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "给$(l:food/animal_husbandry#horses)马$()、$(l:food/animal_husbandry#donkey)驴$()和$(l:food/animal_husbandry#mule)骡子$()备好鞍。要搬家，驴和骡子还能驮木箱或群峦大桶。$(br2)想从驮着的大桶里打水？拿空木桶，按住 $(item)$(k:key.sneak)$() 再按 $(item)$(k:key.use)$()。主手留空做同样的动作，能卸下整只大桶。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pig",
+      "text": "$(l:food/animal_husbandry#mammals)哺乳动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:-10) 至 $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 200$(br2)到林子里找。带上小麦粒或菜就行，连腐烂的食物也肯吃。$(br2)怀孕 19 天，每胎 1–10 只。幼崽 80 天成年。",
+      "title": "猪"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pig{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "公猪嘴边长獠牙。配种前先把猪圈扩一扩，一窝可能有十只。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rabbit",
+      "text": "$(l:food/animal_husbandry#mammals)哺乳动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≥ $(cfg:temperature:-16)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 15$(br2)带谷粒或蔬菜。兔子也吃腐烂的，小心别把给自己备的午饭喂光了。$(br2)怀孕 19 天，每胎 1–6 只。幼崽 30 天成年。",
+      "title": "兔子"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rabbit{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "小兔子只要 30 天就能长大。盯着点，想养熟就从小喂。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cow",
+      "text": "$(l:food/animal_husbandry#dairy_animals)产奶动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:-10) 至 $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 250$(br2)带谷粒去水分足的地方找。牛能吃腐烂的谷粒，牦牛就挑剔得多。$(br2)怀孕 58 天，每胎 1–2 只。幼崽 192 天成年。",
+      "title": "牛"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cow{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "母牛挤过奶要等 24,000 刻，下一次记得带空木桶。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "goat",
+      "text": "$(l:food/animal_husbandry#dairy_animals)产奶动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:-12) 至 $(cfg:temperature:25)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≤ 300$(br2)带谷粒、水果或蔬菜，腐烂的也行。太湿了找不到山羊，往干一点的地方走。$(br2)怀孕 32 天，每胎 1–2 只。幼崽 96 天成年。",
+      "title": "山羊"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:goat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "母山羊两次挤奶要隔 72,000 刻，够你去牛圈收上几趟了。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "yak",
+      "text": "$(l:food/animal_husbandry#dairy_animals)产奶动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≤ $(cfg:temperature:-11)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 100$(br2)到寒冷地带找，带没坏的谷粒。给奶牛吃的旧粮别带错了。$(br2)怀孕 64 天，每胎 1 只。幼崽 180 天成年。",
+      "title": "牦牛"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:yak{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "母牦牛挤过奶，等 23,500 刻就能再挤。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "alpaca",
+      "text": "$(l:food/animal_husbandry#wooly_animals)产毛动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:-8) 至 $(cfg:temperature:20)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 250$(br2)谷粒和水果都能引羊驼跟你走。出发前看看保质期，坏了的它不吃。$(br2)怀孕 36 天，每胎 1–2 只。幼崽 98 天成年。",
+      "title": "羊驼"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:alpaca{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "羊驼剪完毛，再过 120,000 刻就长齐了。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "sheep",
+      "text": "$(l:food/animal_husbandry#wooly_animals)产毛动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:0) 至 $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)地下水$() 70 至 300$(br2)新鲜的谷粒就行。小羊比羊驼长得快，趁早喂，等成年了好剪毛。$(br2)怀孕 32 天，每胎 1–2 只。幼崽 56 天成年。",
+      "title": "绵羊"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sheep{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "剪一次等 168,000 刻。要织一批布，养上几只轮着剪更省心。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "musk_ox",
+      "text": "$(l:food/animal_husbandry#wooly_animals)产毛动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:-25) 至 $(cfg:temperature:0)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 100$(br2)去寒冷地带时揣一把新鲜谷粒。麝牛也长角，要收的是毛，带上剪刀。$(br2)怀孕 64 天，每胎 1 只。幼崽 168 天成年。",
+      "title": "麝牛"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "麝牛长毛快，剪过 96,000 刻就能再剪。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "bactrian_camel",
+      "text": "$(l:food/animal_husbandry#wooly_animals)产毛动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≤ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≤ 100$(br2)到寒冷干燥的地方找。拿没坏的谷粒或水果引回来。双峰驼能骑，在沙地和雪地上跑得快。$(br2)怀孕 24 天，每胎 1 只。幼崽 80 天成年。",
+      "title": "双峰驼"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bactrian_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "认准两个驼峰。这种能剪毛，剪完要等 201,600 刻。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "chicken",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)家禽$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≥ $(cfg:temperature:14)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 225$(br2)去温暖湿润的林子。谷粒、水果、蔬菜、种子和面包都能喂，坏了也行。$(br2)受精蛋孵化要 8 天，雏鸟再过 24 天成年。",
+      "title": "鸡"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:chicken{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "两枚蛋至少隔 30,000 刻。想留种，把有孵化提示的那枚留在巢箱里。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "duck",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)家禽$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:-25) 至 $(cfg:temperature:30)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 100$(br2)往林子外面找。谷粒、水果、蔬菜、种子、面包都能喂。鸡鸭混养时，记得给鸭子留新鲜的。$(br2)受精蛋孵化要 8 天，雏鸟再过 32 天成年。",
+      "title": "鸭"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:duck{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "鸭蛋至少隔 32,000 刻才有一枚。巢箱满了，要先腾个位置。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "quail",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)家禽$()$(br)$(l:core_mechanics/climate#temperature)年均温$() $(cfg:temperature:-15) 至 $(cfg:temperature:10)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 200$(br2)往比鸡舍那边冷的地方找。谷粒、水果、蔬菜、种子和面包都能喂，坏了也能吃。$(br2)受精蛋孵化要 8 天，雏鸟再过 22 天成年。",
+      "title": "鹌鹑"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:quail{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "两枚蛋至少隔 28,000 刻。想早点收第一窝，鹌鹑长得快。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "donkey",
+      "text": "$(l:food/animal_husbandry#horses)马属动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)地下水$() 130 至 400$(br2)去开阔地带找，带没坏的谷粒或水果。要搬家，备好鞍和木箱。$(br2)怀孕 19 天，每胎 1 只。幼崽 80 天成年。",
+      "title": "驴"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:donkey{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "长耳朵的好帮手。路上缺水，也能换成让它驮大桶。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mule",
+      "text": "$(l:food/animal_husbandry#horses)马属动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)地下水$() 130 至 400$(br2)在开阔地找马和驴，拿没坏的谷粒或水果喂。让它们配对，就能得到骡子。$(br2)出生 80 天后成年。",
+      "title": "骡子"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:mule{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "能驮货，能骑，不能繁殖。想再养一头，还得去找马和驴。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "horse",
+      "text": "$(l:food/animal_husbandry#horses)马属动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)地下水$() 130 至 400$(br2)平地上容易看见马群。拿没坏的谷粒或水果靠近，想骑回去就先带好鞍。$(br2)怀孕 19 天，每胎 1 只。幼崽 80 天成年。",
+      "title": "马"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horse{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "打算养一匹快马？先骑骑它的双亲，挑跑得快的配对。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dromedary_camel",
+      "text": "$(l:food/animal_husbandry#mammals)哺乳动物$()$(br)$(l:core_mechanics/climate#temperature)年均温$() ≥ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≤ 100$(br2)去温暖干燥的地方，备上新鲜谷粒或水果。单峰驼可以骑，适合过沙地。$(br2)怀孕 19 天，每胎 1 只。幼崽 80 天成年。",
+      "title": "单峰驼"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dromedary_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "只有一个驼峰。要剪毛得去找双峰驼。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "frog",
+      "text": "$(l:core_mechanics/climate#temperature)年均温$() ≥ $(cfg:temperature:-13)$(br)$(l:core_mechanics/climate#rainfall)地下水$() ≥ 150$(br2)喂新鲜生鱼或蜘蛛眼。一顿增加 10 个百分点的亲密度。把两只都喂到超过 30%，等饿了再把两只一起喂饱。",
+      "title": "青蛙"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:frog{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "在岸边留一片淡水。青蛙把卵产在水面上，过阵子就会有蝌蚪。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

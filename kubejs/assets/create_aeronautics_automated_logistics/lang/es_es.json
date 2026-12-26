@@ -2,5 +2,9 @@
   "item.create_aeronautics_automated_logistics.airship_station": "Estación de dirigibles",
   "block.create_aeronautics_automated_logistics.airship_station": "Estación de dirigibles",
   "item.create_aeronautics_automated_logistics.logistics_terminal": "Terminal logística",
-  "block.create_aeronautics_automated_logistics.logistics_terminal": "Terminal logística"
+  "block.create_aeronautics_automated_logistics.logistics_terminal": "Terminal logística",
+  "block.create_aeronautics_automated_logistics.ship_transponder": "Transpondedor de vehículo",
+  "item.create_aeronautics_automated_logistics.ship_transponder": "Transpondedor de vehículo",
+  "block.create_aeronautics_automated_logistics.train_station": "Estación de Simurail",
+  "item.create_aeronautics_automated_logistics.train_station": "Estación de Simurail"
 }

@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(br)  1. $(l:getting_started/building_materials#thatch)干草块$()$(br)  2. $(l:getting_started/building_materials#mud_bricks)壤泥砖$()$(br)  3. $(l:getting_started/building_materials#wattle_and_daub)板条与涂料$()$(br)  4. $(l:getting_started/building_materials#clay_and_peat)黏土块和泥炭$()$(br)",
+      "text": "$(br)  1. $(l:getting_started/building_materials#thatch)干草块$()$(br)  2. $(l:getting_started/building_materials#mud_bricks)泥砖$()$(br)  3. $(l:getting_started/building_materials#wattle_and_daub)板条与涂料$()$(br)  4. $(l:getting_started/building_materials#clay_and_peat)黏土块和泥炭$()$(br)",
       "title": "材料目录"
     },
     {
@@ -27,12 +27,12 @@
       "type": "patchouli:crafting",
       "anchor": "mud_bricks",
       "recipe": "tfc:crafting/drying_bricks/entisol",
-      "title": "壤泥砖",
-      "text": "$(thing)壤泥$()可以在河流与湖泊底部的淤泥层、或是低洼沼泽环境中成片找到。也可以手持装有淡水的容器（如陶壶或密封大桶）右键泥土块来制作。掺入一些$(thing)干草$()，就能合成$(thing)湿壤泥砖$()。"
+      "title": "晒泥砖",
+      "text": "在河底、湖底和沼泽找$(thing)泥巴$()。不同土质叫法不同，像淋溶土泥巴。用一份泥巴拌一份干草，做出四块湿泥砖。"
     },
     {
       "type": "tfc:multimultiblock",
-      "text": "它们可以放在干燥的地方，一天后它们会硬化成$(thing)壤泥砖$()。",
+      "text": "趁天晴把湿泥砖摆到地上，留一天晒干。以淋溶土为例，收起来叫$(thing)淋溶土泥砖$()。",
       "multiblocks": [
         {
           "pattern": [
@@ -73,8 +73,8 @@
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/mud_bricks/entisol",
-      "title": " ",
-      "text": "这些干燥后的壤泥砖可以做成$(thing)壤泥砖块$()。它们也可以做成$(thing)楼梯$()、$(thing)台阶$()、或$(thing)墙$()。"
+      "title": "把砖砌成块",
+      "text": "把四块同种的干砖摆成两行两列，得到能盖房的$(thing)泥砖块$()。还可以把整块加工成台阶、楼梯或墙。"
     },
     {
       "type": "patchouli:multiblock",
@@ -104,7 +104,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "tfc:crafting/wattle",
-      "text": "要将$(thing)板条$()加固成实心方块，必须先用木棍$(thing)编织$()加固。"
+      "text": "用两根原木做六块板条。放好以后，拿四根木棍，对准同一块按$(k:key.use)把空隙编起来。"
     },
     {
       "type": "patchouli:crafting",
@@ -137,7 +137,7 @@
       "images": [
         "tfc:textures/gui/book/tutorial/wattle_add_daub.png"
       ],
-      "text": "对准$(thing)编织加固过的板条$()使用$(thing)涂料$()就能将其转变为实心方块。",
+      "text": "空隙编好了，再拿$(thing)涂料$()点板条，这时才会变成实心的墙。最后还能拿染料上色。",
       "border": true
     },
     {

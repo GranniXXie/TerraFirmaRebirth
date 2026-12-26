@@ -74,5 +74,6 @@
   "item.firmalife.insulating_beehive_frame": "Cuadro aislante",
   "item.firmalife.scraped_beehive_frame": "Cuadro raspado",
   "item.firmalife.sugared_beehive_frame": "Cuadro con azúcar",
-  "item.firmalife.wild_honeycomb": "Panal silvestre"
+  "item.firmalife.wild_honeycomb": "Panal silvestre",
+  "block.firmalife.compost_tumbler": "Compostador giratorio"
 }

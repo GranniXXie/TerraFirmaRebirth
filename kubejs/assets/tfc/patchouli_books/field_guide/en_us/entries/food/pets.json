@@ -1,0 +1,53 @@
+{
+  "name": "Pets",
+  "category": "tfc:food",
+  "icon": "minecraft:lead",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Like $(l:food/animal_husbandry)livestock$(), $(thing)pets$() get to know you through feeding. First feed a wild wolf or ocelot until it becomes a dog or cat. Then feed your new companion by hand to become its owner.$(br2)Pets can travel with you, help hunt or guard your pantry."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Who gets to be the owner?$() Feeding a wolf or ocelot adds 10 percentage points of familiarity. Allow over 24,000 ticks between meals.$(br2)Once it becomes a dog or cat, the intended owner should feed it past 15% familiarity. It takes commands only from its owner. Use $(l:mechanics/dye)dye$() on it to recolor the collar."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dog{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "text": "Bring meat. Grain won’t tempt this one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Dogs$() eat meat, raw or cooked, even when rotten. Wild wolves only take unspoiled meat. Pack a few fresh cuts before you set out.$(br2)A hunting dog can fight monsters and help with rats, lemmings, jerboas and mongooses."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "text": "Raw fish for the ocelot, cooked fish for the cat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Cats$() eat grain, cooked meat, dairy and cooked fish. Keep spoiled food out of their bowls. For wild ocelots, bring fresh raw fish.$(br2)A cat can catch rats at home, and small fish and some birds on a hunt. Chickens, ducks and quail are all fair game. Mind where you start a fight."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Giving orders$()$(br2)Empty your main hand, hold $(item)$(k:key.sneak)$() and press $(item)$(k:key.use)$() while looking at your pet. That opens the command screen.$(br2)Choose Follow Me to head out. To show it a new home, first stand where you want it to stay."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Relax$()$(br2)Use this when you get home. Your pet will wander around the property and find a place to sleep when it gets tired.$(br2)Far from home, it may simply wander. Don’t rely on it to find the whole way back alone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)We’re Home$()$(br2)Your pet remembers the spot where you’re standing. Choose Relax to let it roam nearby. Set a new home when you move.$(br2)$(thing)Sit$()$(br2)Have it wait in place for a while. Eventually it will get bored and stand up."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Hunt With Me$()$(br2)Your pet follows you and may join in when you attack or are attacked. It picks targets it can fight. A cat won’t tackle a bear.$(br2)$(thing)Follow Me$()$(br2)For a walk without joining the fight. This is my choice when I first bring a new companion home."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

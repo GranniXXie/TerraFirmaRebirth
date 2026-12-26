@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 162,
+  "count": 163,
   "items": [
     {
       "id": "F121",
@@ -1741,9 +1741,10 @@
         "../../../config/firmalife-server.toml",
         "context/feedback/current-mod-jar-filenames.txt",
         "RESULT-FB-02.md#f104",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/preservation.md"
       ],
-      "resolution_or_next_step": "新鲜肉、单独盐渍肉均挂不上，卤制后能挂。任务补图并更正顺序和容量。"
+      "resolution_or_next_step": "新鲜肉、单独抹盐的肉均挂不上。先卤渍再挂线。木炭烤制和烟熏已分开。"
     },
     {
       "id": "F111",
@@ -3610,6 +3611,24 @@
         "../../codex/2026-12-26/feedback-review.md"
       ],
       "resolution_or_next_step": "保留 Create Animal Harness。驾驶姿态、手臂和缰绳单独处理。"
+    },
+    {
+      "id": "F134",
+      "source": "玩家反馈与五张对照图",
+      "priority_section": "P1 手册与食物保鲜",
+      "title": "卤水和盐水混译，卤渍与酸渍步骤、烤制和烟熏表述冲突",
+      "codex_evidence_status": "复查旧中文资源、客户端大桶及物品特性并逐语打开手册。未复现旧中文烹饪页整页英文。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F104"
+      ],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [],
+      "evidence_links": [
+        "../../codex/2026-12-27/preservation.md"
+      ],
+      "resolution_or_next_step": "卤渍必须先用卤水，酸渍换醋。保留两条特性，密封浸醋另计。四语各 24 项通过。"
     }
   ]
 }

@@ -1,0 +1,320 @@
+{
+  "name": "Animal Husbandry",
+  "category": "tfc:food",
+  "icon": "minecraft:textures/item/egg.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fence off a pen before going out for $(thing)livestock$(). Hold a favorite food to lead an animal home. The species pages ahead tell you where to look and what to bring.$(br2)Planning to breed them? Bring a male and a female. Some are easy to tell apart. Look for tusks on a male pig."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Start them young$()$(br2)Young animals can’t breed or give milk yet. Those first days are a good time to feed them by hand. Each species takes a different time to mature.$(br2)Mating, giving birth, shearing, milking and laying eggs all age an animal. Raise the next generation while the parents can still breed."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/old_cow.png"
+      ],
+      "text": "See the pale coat and grey eyes? This bull is old and can no longer breed.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Familiarity$()$(br2)Hold the right food and press $(item)$(k:key.use)$() on a hungry animal. A meal usually adds 6 percentage points. Put the food away for now. More than 24,000 ticks must pass before it is hungry again.$(br2)Unsure about the food? Try it on another animal of the same species that hasn’t eaten yet."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/unfamiliarized_pig.png"
+      ],
+      "text": "Get within 5 blocks. Hold $(item)$(k:key.sneak)$() and look at the animal. The heart or percentage shows its $(thing)familiarity$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/no_familiarity_decay_pig.png"
+      ],
+      "text": "Skip a meal early on and familiarity starts to slip. The white outline marks 30% or more. From then on it holds steady.",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/familiarity_limit_pig.png"
+      ],
+      "text": "A red outline marks the adult feeding limit, usually 35%. Feed the young while they’re growing to reach 100%.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mammals",
+      "text": "$(thing)Mammals$()$(br2)For a litter of $(l:food/animal_husbandry#pig)piglets$(), keep an adult male and female together. Raise both to at least 30% familiarity and feed both when hungry. If you use a trough, enable breeding.$(br2)After mating, the sow carries her young for 19 days. Other species have their own gestation times."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "wooly_animals",
+      "text": "$(thing)Wool$()$(br2)$(l:food/animal_husbandry#sheep)Sheep$(), $(l:food/animal_husbandry#alpaca)alpacas$(), $(l:food/animal_husbandry#musk_ox)musk oxen$() and $(l:food/animal_husbandry#bactrian_camel)Bactrian camels$() are $(l:food/animal_husbandry#mammals)mammals$() you can shear. Raise familiarity past 15%. Wait until the animal is an adult with a full coat, then use shears.$(br2)A sheep raised past 99% familiarity yields two pieces of wool."
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/shears/bronze",
+      "text": "$(l:metalworking/anvils#welding)Weld$() two matching knife blades before adding handles. The shears inherit the lower forging bonus."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dairy_animals",
+      "text": "$(thing)Milk$()$(br2)Look for an adult female $(l:food/animal_husbandry#cow)cow$(), $(l:food/animal_husbandry#goat)goat$() or $(l:food/animal_husbandry#yak)yak$() with over 15% familiarity. Hold an empty wooden bucket and press $(item)$(k:key.use)$() on her for 1,000 mB of milk. She doesn’t have to be pregnant.$(br2)Give her time between milkings. A goat needs 72,000 ticks, much longer than a cow."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oviparous_animals",
+      "recipe": "tfc:crafting/nest_box",
+      "title": "Nest Box",
+      "text": "$(l:food/animal_husbandry#chicken)Chickens$(), $(l:food/animal_husbandry#duck)ducks$() and $(l:food/animal_husbandry#quail)quail$() lay eggs, unlike $(l:food/animal_husbandry#mammals)mammals$(). Adult hens need over 15% familiarity and a clear path to a free nest slot."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_egg",
+      "text": "The next egg after mating is fertile. Check its tooltip and leave it in the nest for 8 days to hatch. Boil the rest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Equines$()$(br2)You can ride these $(l:food/animal_husbandry#mammals)mammals$() once they are adults with over 15% familiarity. Fit a saddle to steer.$(br2)Foals inherit traits such as speed, jump height, health, size and markings. Cross a horse with a donkey to get a mule. Mules can’t breed."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "horses",
+      "recipe": "tfc:knapping/saddle",
+      "text": "Cut a saddle from one leather. Keep only the center square in the top and bottom rows. Leave the three middle rows intact."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Saddle your $(l:food/animal_husbandry#horses)horse$(), $(l:food/animal_husbandry#donkey)donkey$() or $(l:food/animal_husbandry#mule)mule$(). Donkeys and mules also carry wooden chests or TFC barrels.$(br2)To draw liquid from a pack barrel, hold an empty bucket, hold $(item)$(k:key.sneak)$() and press $(item)$(k:key.use)$(). Do the same with an empty hand to take off the barrel."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pig",
+      "text": "$(l:food/animal_husbandry#mammals)Mammals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:-10) to $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 200$(br2)Look in wooded areas. Bring grain or vegetables. Pigs even accept rotten food.$(br2)Gestation takes 19 days. Each litter has 1–10 young. They mature in 80 days.",
+      "title": "Pigs"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pig{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Tusks mark a male. Leave room in the pen for up to ten piglets."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rabbit",
+      "text": "$(l:food/animal_husbandry#mammals)Mammals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≥ $(cfg:temperature:-16)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 15$(br2)Offer grain or vegetables, even if spoiled. Save the fresh ones for your own lunch.$(br2)Gestation takes 19 days. Each litter has 1–6 young. They mature in 30 days.",
+      "title": "Rabbits"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rabbit{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "The young grow up in just 30 days. Start feeding them early."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cow",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Dairy animals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:-10) to $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 250$(br2)Bring grain and look for moist ground. Cattle eat spoiled grain too. Yaks are pickier.$(br2)Gestation takes 58 days. Each litter has 1–2 young. They mature in 192 days.",
+      "title": "Cattle"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cow{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Wait 24,000 ticks between milkings. Bring an empty wooden bucket next time."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "goat",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Dairy animals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:-12) to $(cfg:temperature:25)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≤ 300$(br2)Grain, fruit or vegetables work, even when rotten. If the soil is too wet, try drier ground.$(br2)Gestation takes 32 days. Each litter has 1–2 young. They mature in 96 days.",
+      "title": "Goats"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:goat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Goats need 72,000 ticks between milkings. You can milk a cow several times in that stretch."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "yak",
+      "text": "$(l:food/animal_husbandry#dairy_animals)Dairy animals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≤ $(cfg:temperature:-11)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 100$(br2)Search cold country with unspoiled grain. Leave spoiled grain for your cattle.$(br2)One calf after 64 days of gestation. It matures in 180 days.",
+      "title": "Yaks"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:yak{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Wait 23,500 ticks before milking a yak again."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "alpaca",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Wool animals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:-8) to $(cfg:temperature:20)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 250$(br2)Lead an alpaca with grain or fruit. Check the dates first. It refuses spoiled food.$(br2)Gestation takes 36 days. Each litter has 1–2 young. They mature in 98 days.",
+      "title": "Alpacas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:alpaca{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "An alpaca’s fleece grows back in 120,000 ticks."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "sheep",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Wool animals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:0) to $(cfg:temperature:35)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() 70 to 300$(br2)Use fresh grain. Lambs mature sooner than alpacas, so start feeding them early.$(br2)Gestation takes 32 days. Each litter has 1–2 young. They mature in 56 days.",
+      "title": "Sheep"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sheep{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Wool takes 168,000 ticks to grow back. Keep a small flock to supply your loom."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "musk_ox",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Wool animals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:-25) to $(cfg:temperature:0)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 100$(br2)Pack fresh grain for a cold trip. These shaggy animals give wool. Bring shears.$(br2)One calf after 64 days of gestation. It matures in 168 days.",
+      "title": "Musk Oxen"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Musk oxen regrow their coats in just 96,000 ticks."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "bactrian_camel",
+      "text": "$(l:food/animal_husbandry#wooly_animals)Wool animals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≤ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≤ 100$(br2)Look in cold deserts and bring fresh grain or fruit. Ride one to move quickly on sand and snow.$(br2)One calf after 24 days of gestation. It matures in 80 days.",
+      "title": "Bactrian Camels"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bactrian_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Count two humps. Shear this camel once every 201,600 ticks."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "chicken",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Poultry$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≥ $(cfg:temperature:14)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 225$(br2)Look in warm, damp woods. Offer grain, fruit, vegetables, seeds or bread, even if spoiled.$(br2)Fertile eggs hatch in 8 days. Chicks mature in 24 days.",
+      "title": "Chickens"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:chicken{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Allow at least 30,000 ticks per egg. Leave fertile eggs in the nest if you want chicks."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "duck",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Poultry$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:-25) to $(cfg:temperature:30)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 100$(br2)Try open ground. Offer grain, fruit, vegetables, seeds or bread. Keep unspoiled food for the ducks.$(br2)Fertile eggs hatch in 8 days. Chicks mature in 32 days.",
+      "title": "Ducks"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:duck{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Allow at least 32,000 ticks per egg. Make room in the nest if it’s full."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "quail",
+      "text": "$(l:food/animal_husbandry#oviparous_animals)Poultry$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() $(cfg:temperature:-15) to $(cfg:temperature:10)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 200$(br2)Search cooler ground than you would for chickens. Bring grain, fruit, vegetables, seeds or bread. Spoiled food works too.$(br2)Fertile eggs hatch in 8 days. Chicks mature in 22 days.",
+      "title": "Quail"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:quail{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.7,
+      "name": " ",
+      "text": "Allow at least 28,000 ticks per egg. Quail mature quickly if you want eggs early."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "donkey",
+      "text": "$(l:food/animal_husbandry#horses)Equines$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() 130 to 400$(br2)Look in open country. Bring fresh grain or fruit, a saddle and a wooden chest for the trip home.$(br2)One foal after 19 days of gestation. It matures in 80 days.",
+      "title": "Donkeys"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:donkey{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "A long-eared pack animal. On a dry route, let it carry a barrel of water."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mule",
+      "text": "$(l:food/animal_husbandry#horses)Equines$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() 130 to 400$(br2)Find horses and donkeys in open country and feed them fresh grain or fruit. Breed one of each to get a mule.$(br2)Matures in 80 days.",
+      "title": "Mules"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:mule{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "A mule can carry you and your gear. Mules are sterile, so keep the horse and donkey around."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "horse",
+      "text": "$(l:food/animal_husbandry#horses)Equines$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≥ $(cfg:temperature:-15)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() 130 to 400$(br2)Search open ground. Approach with fresh grain or fruit. Pack a saddle if you plan to ride home.$(br2)One foal after 19 days of gestation. It matures in 80 days.",
+      "title": "Horses"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horse{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.6,
+      "name": " ",
+      "text": "Want a fast horse? Ride both parents first and choose a swift pair."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "dromedary_camel",
+      "text": "$(l:food/animal_husbandry#mammals)Mammals$()$(br)$(l:core_mechanics/climate#temperature)Annual mean$() ≥ $(cfg:temperature:-5)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≤ 100$(br2)Look in warm, dry country and pack fresh grain or fruit. A dromedary makes a good desert mount.$(br2)One calf after 19 days of gestation. It matures in 80 days.",
+      "title": "Dromedaries"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dromedary_camel{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.75,
+      "name": " ",
+      "text": "Just one hump. For wool, look for a Bactrian camel instead."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "frog",
+      "text": "$(l:core_mechanics/climate#temperature)Annual mean$() ≥ $(cfg:temperature:-13)$(br)$(l:core_mechanics/climate#rainfall)Groundwater$() ≥ 150$(br2)Offer fresh raw fish or spider eyes. Each meal adds 10 percentage points of familiarity. Get both frogs past 30% and feed both when hungry.",
+      "title": "Frogs"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:frog{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
+      "scale": 0.8,
+      "name": " ",
+      "text": "Leave fresh water by the bank. Frogs lay spawn on the surface and tadpoles hatch there."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

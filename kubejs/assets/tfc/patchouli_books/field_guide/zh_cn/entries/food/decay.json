@@ -1,0 +1,113 @@
+{
+  "name": "食物保鲜",
+  "category": "tfc:food",
+  "icon": "tfc:ceramic/large_vessel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "出门前，指着食物看一眼$(thing)保质期$()。要跑三天，包里那块肉明早就坏？今晚先吃肉，带些耐放的出门。$(br2)同样是马铃薯，一筐可以装缸，另一筐不妨试试$(l:food/decay#vinegar)酸渍$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "保质期后面写的是到期的年月日。嫌算日子麻烦，直接看括号里还剩几天。$(br2)保鲜能让新鲜食物坏得慢一些。已经腐烂的，抹盐、煮熟或泡醋都救不回来。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "赶路用$(l:getting_started/pottery#vessel)小缸$()，一个能装四组。家里收了几垄菜，放进$(thing)大缸$()，能装九组。$(br2)小缸装进去就行。大缸装完记得$(thing)密封$()，敞着口可不算。",
+      "title": "大小缸怎么选",
+      "anchor": "small_vessels"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ceramic/large_vessel[sealed=true]"
+        }
+      },
+      "name": "",
+      "text": "大缸盖上了盖子，里面的食物才有「储存」效果。取出来就没了。",
+      "enable_visualize": false,
+      "anchor": "large_vessels"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "架好$(l:food/grill)烤架$()，把一块新鲜生羊肉放上去。熟了取下来，看看有没有$(thing)原木烤制$()。$(br2)想把肉带出门，烤架比木炭炉合适。两边都能把肉烤熟，放得住的时间可不一样。",
+      "title": "烹饪"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_mutton",
+      "text": "同一块熟肉，$(thing)原木烤制$()能放得久些。用$(l:metalworking/charcoal_forge)木炭炉$()烤会得到$(thing)木炭烤制$()，反倒坏得快。$(br2)想$(l:firmalife/smoking)烟熏$()，得先卤渍，再挂到篝火上方的线上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把盐和一块新鲜生肉放进合成格，就能给肉$(thing)抹盐$()。肉烤熟了，抹盐的效果还在。$(br2)挂肉时线没反应？抹盐和$(l:food/decay#brining)卤渍$()分两路。线要的是泡过卤水的肉。",
+      "title": "抹盐",
+      "anchor": "salting"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/salt",
+      "text": "给$(l:crafting/quern)手推磨$()装上磨盘，放一份$(l:the_world/ores_and_minerals#halite)石盐$()，磨出四份盐。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:groundcover/salt_lick"
+        }
+      },
+      "name": "舔盐",
+      "text": "林地里有时能捡到这样的盐块。看清合成格里要的是哪一种。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "拿一颗新鲜水果和 250 mB 酒，在$(l:crafting/barrels)大桶$()里密封。等酿好，得到 250 mB 醋。$(br2)接下来拿八颗新鲜马铃薯试试。先留出 1000 mB 醋，另外用 100 mB 醋来配卤水。按整桶配也行，九桶咸水兑一桶醋。",
+      "title": "先酿一桶醋",
+      "anchor": "vinegar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "往大桶里倒 900 mB $(thing)咸水$()，再兑 100 mB 醋，桶里就有了 1000 mB $(thing)卤水$()。$(br2)放进八颗新鲜马铃薯，密封。每颗用 125 mB 卤水。等土豆带上$(thing)卤渍$()再取出来。只做到这一步，还没延长保质期。",
+      "title": "第一桶，卤渍",
+      "anchor": "brining"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把八颗卤渍过的马铃薯放进 1000 mB $(thing)醋$()里，再次密封。每颗用 125 mB 醋。$(br2)做好以后，「卤渍」还在，下面多了一行$(thing)酸渍$()。这时才更耐放。$(br2)一开始就拿新鲜马铃薯泡醋？醋再多也做不出酸渍。",
+      "title": "第二桶，酸渍",
+      "anchor": "pickling"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "准备过冬的话，给这八颗酸渍马铃薯另备 1000 mB 醋，放进大桶密封。$(br2)每颗至少要有 125 mB 醋。密封期间多一层$(thing)浸醋保存$()。一开桶，这层效果就没了，卤渍和酸渍还在。",
+      "title": "浸醋保存",
+      "anchor": "vinegar_storage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "食物放在普通箱子里会招老鼠。发现少了吃的，先看看箱子附近。$(br2)家里收成多，用$(l:food/decay#large_vessels)密封的大缸$()存放。取完菜，顺手把盖子盖回去。",
+      "title": "谁动了我的粮食",
+      "anchor": "pests"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

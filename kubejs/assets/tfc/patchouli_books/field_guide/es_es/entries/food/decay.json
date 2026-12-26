@@ -1,0 +1,113 @@
+{
+  "name": "Conservación",
+  "category": "tfc:food",
+  "icon": "tfc:ceramic/large_vessel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pasa el cursor sobre las provisiones. ¿Te quedan tres días de viaje y la carne se estropea mañana? Cénala hoy y lleva algo que dure más.$(br2)Guarda parte de la cosecha de patatas en un recipiente y prueba a $(l:food/decay#vinegar)escabechar$() el resto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La fecha indica cuándo se echará a perder la comida. Entre paréntesis verás cuánto tiempo queda.$(br2)Empieza con comida fresca. Ni la sal, ni el fuego, ni el vinagre recuperan la comida podrida."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lleva un $(l:getting_started/pottery#vessel)recipiente$() de viaje. Caben cuatro pilas. En casa, el $(thing)recipiente grande$() guarda nueve.$(br2)En el pequeño, la comida dura más en cuanto la guardas. Tienes que sellar el grande para conseguir lo mismo.",
+      "title": "Recipientes",
+      "anchor": "small_vessels"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ceramic/large_vessel[sealed=true]"
+        }
+      },
+      "name": "",
+      "text": "Al poner la tapa, la comida adquiere el rasgo «Conservado». Al sacarla pierde ese efecto.",
+      "enable_visualize": false,
+      "anchor": "large_vessels"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon una $(l:food/grill)parrilla$() sobre la hoguera y asa un trozo de cordero fresco. Al recogerlo, busca $(thing)«Asado a la leña»$().$(br2)Puedes cocinar el mismo corte en la forja. Para un viaje te conviene más el de la parrilla, que aguanta más.",
+      "title": "Cocina"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_mutton",
+      "text": "$(thing)Asado a la leña$() retrasa el deterioro. La $(l:metalworking/charcoal_forge)forja$() da $(thing)«Asado al carbón»$() y la carne dura menos.$(br2)Para $(l:firmalife/smoking)ahumar$(), pasa la carne por salmuera y cuélgala sobre el fuego."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Combina sal y carne cruda fresca en la cuadrícula. El rasgo $(thing)«Salado»$() se mantiene al cocinarla.$(br2)¿No se engancha en el hilo sobre el fuego? La sal sola no basta. Pasa la carne por $(l:food/decay#brining)salmuera$().",
+      "title": "Salado",
+      "anchor": "salting"
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/salt",
+      "text": "Muele $(l:the_world/ores_and_minerals#halite)halita$() en el $(l:crafting/quern)molino de mano$() para obtener cuatro porciones de sal."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:groundcover/salt_lick"
+        }
+      },
+      "name": "Piedra de sal",
+      "text": "A veces verás estas piedras en el suelo del bosque. Comprueba qué tipo de sal pide la receta.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sella una fruta fresca y 250 mB de una bebida alcohólica en un $(l:crafting/barrels)barril$(). Obtendrás 250 mB de vinagre.$(br2)Para ocho patatas frescas, reserva 1000 mB de vinagre para el escabeche y 100 mB para la salmuera. A mayor escala, usa nueve cubos de agua salada por uno de vinagre.",
+      "title": "Hacer vinagre",
+      "anchor": "vinegar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Vierte 900 mB de $(thing)agua salada$() en un barril y añade 100 mB de vinagre. Obtendrás 1000 mB de $(thing)salmuera$().$(br2)Sella las ocho patatas dentro. Cada una usa 125 mB. Espera a que ponga $(thing)«En salmuera»$(). Todavía duran lo mismo.",
+      "title": "1. Salmuera",
+      "anchor": "brining"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sella esas ocho patatas en 1000 mB de $(thing)vinagre$(). Cada una consume 125 mB.$(br2)Ahora verás tanto «En salmuera» como $(thing)«En escabeche»$(). Ya duran más.$(br2)Si pones patatas frescas en vinagre sin pasarlas por la salmuera, no funcionará.",
+      "title": "2. Escabeche",
+      "anchor": "pickling"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sella las ocho patatas en escabeche con otros 1000 mB de vinagre. Hace falta un mínimo de 125 mB por patata.$(br2)Mientras el barril esté sellado verás $(thing)«Conservado en vinagre»$(). Al abrirlo se pierde solo ese efecto. Se mantienen los otros dos.",
+      "title": "Reserva de invierno",
+      "anchor": "vinegar_storage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los alimentos guardados en cofres normales atraen a las ratas. Si desaparece la cena, mira alrededor del cofre.$(br2)Guarda la cosecha en un $(l:food/decay#large_vessels)recipiente grande$(). Vuelve a sellarlo cada vez que saques algo.",
+      "title": "¿Falta comida?",
+      "anchor": "pests"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}
