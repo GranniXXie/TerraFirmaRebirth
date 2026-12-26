@@ -68,5 +68,13 @@
   "vein.tfcr.uraninite": "晶质铀矿脉",
   "vein.tfcr.titanium": "钛矿脉",
   "vein.tfcr.ancient_debris": "远古残骸矿脉",
-  "vein.tfcr.quartz": "石英矿脉"
+  "vein.tfcr.quartz": "石英矿脉",
+  "message.kubejs.join.welcome": "欢迎来到群峦重生 2！",
+  "message.kubejs.join.first": "开局有 20 分钟温度保护。先翻任务书找水和食物，别忘了看一眼温度计。",
+  "message.kubejs.join.guide": "想知道 1.1.0 改了什么？打开群峦手册，搜「整合包改动总览」。",
+  "message.kubejs.join.code": "开发支持 · %s",
+  "message.kubejs.join.feedback": "改进建议 · %s",
+  "message.kubejs.join.testers": "参与测试 · %s",
+  "message.kubejs.join.thanks": "特别鸣谢 · %s",
+  "tooltip.tfcr.cut_sheet": "普通薄板完全冷却后，用剪线钳剪成两块工业板。"
 }

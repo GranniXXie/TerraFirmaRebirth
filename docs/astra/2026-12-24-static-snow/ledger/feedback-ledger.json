@@ -423,9 +423,10 @@
         "RESULT-QUEST-MANUAL-1_1.md",
         "RESULT-QUEST-MANUAL-P0P1.md",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/es_es/entries/metalworking/steel.json",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/metals.md"
       ],
-      "resolution_or_next_step": "四语手册均指纹银。两端配比各成 1000 mB 脆蓝钢。只把纹银换成纯银或将占比推至 9.9% 和 15.1% 均得未知合金。"
+      "resolution_or_next_step": "四语手册均指纹银。两端配比各成 1000 mB 脆蓝钢。只把纹银换成纯银或将占比推至 9.9% 和 15.1% 均得未知合金。 四黑钢、二钢、一铋铜和一纹银实测熔出 800 mB 脆蓝钢，取出 100 mB 注入锭模。纯银对照炉仍为未知合金。"
     },
     {
       "id": "F015",
@@ -1251,9 +1252,10 @@
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/metals.md"
       ],
-      "resolution_or_next_step": "铁棒、锻铁棒与钢棒经统一和轨道炮实射复核。金料不按原版九倍推算，群峦金块按 100 mB，粗金加热 20 mB。"
+      "resolution_or_next_step": "铁棒、锻铁棒与钢棒经统一和轨道炮实射复核。金料不按原版九倍推算，群峦金块按 100 mB，粗金加热 20 mB。 复测剪线钳剪切七种群峦薄板，每张得两块工业板，钳子损耗一点。金板用于护目镜、扳手和棕色工具箱均成功。"
     },
     {
       "id": "F050",

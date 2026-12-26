@@ -68,5 +68,13 @@
   "vein.tfcr.uraninite": "Uraninite vein",
   "vein.tfcr.titanium": "Titanium vein",
   "vein.tfcr.ancient_debris": "Ancient debris vein",
-  "vein.tfcr.quartz": "Nether quartz vein"
+  "vein.tfcr.quartz": "Nether quartz vein",
+  "message.kubejs.join.welcome": "Welcome to TerraFirma Rebirth 2!",
+  "message.kubejs.join.first": "You have 20 minutes of protection from heat and cold. Check the quest book for water and food, and keep an eye on your thermometer.",
+  "message.kubejs.join.guide": "For 1.1.0, look up “What the Pack Changes” in the Field Guide.",
+  "message.kubejs.join.code": "Code · %s",
+  "message.kubejs.join.feedback": "Feedback · %s",
+  "message.kubejs.join.testers": "Testing · %s",
+  "message.kubejs.join.thanks": "Special thanks · %s",
+  "tooltip.tfcr.cut_sheet": "Cut a cold, standard-grade sheet into two plates with wire cutters."
 }

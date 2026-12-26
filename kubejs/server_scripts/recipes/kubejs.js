@@ -56,20 +56,7 @@ ServerEvents.recipes(event => {
         "beneath:food/portobello", "minecraft:spider_eye", "#tfc:foods/sweeteners"
     ]).id('kubejs:fermented_spider_eye')
 
-    //黄铜板剪切配方
-    shapeless('2x create:brass_sheet', [
-        'tfc:metal/sheet/brass',
-        'immersiveengineering:wirecutter'
-    ]).damageIngredient({item: 'immersiveengineering:wirecutter'}, 1)
-    .id('kubejs:brass_sheet')
-
-    //铜板剪切配方（对齐黄铜）：原版铜锭不可得，create:copper_sheet 的压板路线断了，
-    //群峦铜板+剪线钳剪出铜板——Create 发射器/无线红石链的前置材料
-    shapeless('2x create:copper_sheet', [
-        'tfc:metal/sheet/copper',
-        'immersiveengineering:wirecutter'
-    ]).damageIngredient({item: 'immersiveengineering:wirecutter'}, 1)
-    .id('kubejs:copper_sheet')
+    // 各种金属薄板的剪切配方统一放在 sheet_cutting.js。
 
     // 锻造台已全面禁用（remove.js 移除 minecraft:smithing 全类型），原下界合金锻造配方（蓝钢套+下界合金锭）随之失效。
     // 现以等量无序合成恢复下界合金套获取：蓝钢甲 + 下界合金锭 → 下界合金甲（成本与原配方一致，1+1→1 无翻倍风险）。
