@@ -55,13 +55,13 @@
 		"Si el artilugio lleva un contenedor, los botines de los bloques que rompa el brazo se transferirán a él."
 	]
 	quest.0079DF1195F93142.quest_desc: [
-		"¿Te falta fundente para soldar? Busca bórax en piedra arcillosa, caliza o esquisto crudo (Y 40–100). Forma capas delgadas de tamaño horizontal 23. No confundas la piedra arcillosa con la arcilla común."
-		""
-		"No hay fragmentos en la superficie. Usa el pico del buscador en varios puntos de la pared y marca hasta los rastros. Prueba a ambos lados a la misma altura en vez de abrir un pozo vertical."
-		""
-		"Una pieza de bórax da 6 unidades de fundente en el molino de mano. Úsalas en el yunque para soldar lingotes dobles."
+		"¿Te falta piedra para el fundente? Busca bórax. Fíjate en el nombre, la piedra arcillosa sirve y la arcilla corriente no."
+		"&6Y 40 … 100&r  piedra arcillosa, caliza, lutita (shale)"
+		"{image:kubejs:textures/quests/atlas/sample_borax.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · piedra arcillosa    Derecha · mineral&r"
+		"Sigue la capa fina hacia los lados. El molino manual da 6 de fundente por pieza. Alcanza para seis soldaduras o reparaciones."
 	]
-	quest.0079DF1195F93142.quest_subtitle: "Pizarra, caliza, lutita y similares, cerca de la superficie"
+	quest.0079DF1195F93142.quest_subtitle: "Seis de fundente por pieza"
 	quest.0079DF1195F93142.title: "Bórax"
 	quest.008E955FDCA4F0CB.quest_desc: [
 		"Combina en la mesa de trabajo 4 porciones de polvo de caolinita, 4 de polvo de grafito y 1 bola de arcilla para obtener 1 de arcilla refractaria. Otra receta: polvo de caolinita en las cuatro esquinas, la bola de arcilla en el centro y polvo de coque en los otros 4 huecos."
@@ -104,14 +104,14 @@
 	]
 	quest.01439887E8F1802C.title: "Maquinaria inteligente"
 	quest.014E3312B13E7457.quest_desc: [
-		"También hay hierro en las rocas sedimentarias. Busca magnetita en esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza o toba. Los depósitos son de tamaño 20 tanto cerca de la superficie (Y 10–90) como en las montañas (Y 90–250)."
-		""
-		"Marca los lugares donde veas «Pequeña Magnetita» en el suelo: el desnivel hasta la mena suele ser inferior a 35 bloques. Empieza entre las marcas y prueba en varias direcciones con el pico del buscador. Si no detectas nada, cambia de bloque."
-		""
-		"Carga el bajo horno con magnetita y carbón vegetal y forja el hierro que obtengas."
+		"¿Solo hay lutita y caliza cerca de casa? Busca magnetita y limonita donde aflore la roca."
+		"&6Y 10 … 250&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, caliza, lutita (shale), toba"
+		"{image:kubejs:textures/quests/atlas/sample_magnetite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · lutita (shale), mineral pobre, normal y rico&r"
+		"Ten un yunque junto al horno para poder trabajar la esponja de hierro antes de que se enfríe."
 		"{\"text\":\"Ver misión: Guía del bajo horno\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A894FCB5BD3AFC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.014E3312B13E7457.quest_subtitle: "Roca sedimentaria, cerca de la superficie"
+	quest.014E3312B13E7457.quest_subtitle: "Hierro en roca sedimentaria"
 	quest.014E3312B13E7457.title: "Magnetita"
 	quest.01528A1A4E1B74CC.quest_desc: [
 		"Estos dos filtros se insertan en los dispositivos con ranura de filtro para ampliar sus opciones. Ambos se rellenan arrastrando objetos directamente desde JEI."
@@ -134,7 +134,9 @@
 	]
 	quest.01FFB92709ABF783.title: "Bienvenido a Immersive Engineering"
 	quest.02079461CB4F1A98.quest_desc: [
-		"Con suficiente vinagre puedes sellar comida en él: cada pieza de comida necesita 125 mB de vinagre. Sellada así, la comida dura diez veces más; el vinagre no se consume, pero el barril queda ocupado."
+		"Comprueba que la comida ya está encurtida antes de preparar otro barril con vinagre. Cada pieza necesita 125 mB. Un cubo de 1.000 mB cubre 8 piezas."
+		"{image:kubejs:textures/quests/atlas/store_barrels.png width:200 height:113 align:center fit:true}"
+		"Sella el barril como el de la izquierda. La comida se estropea diez veces más despacio mientras siga sellado. Al abrirlo pierdes esa protección, pero conservas el vinagre. Aparta la cena antes de cerrar."
 	]
 	quest.02079461CB4F1A98.title: "Sellado con vinagre"
 	quest.0209E651F7F5A346.quest_desc: [
@@ -192,7 +194,9 @@
 		"Mira el rodamiento con las gafas de ingeniero para leer cada multiplicador actual. Un molino a toda vela, en lo alto, en un bioma óptimo y un día ventoso produce más de diez mil su de estrés gratis."
 	]
 	quest.03840B3A92A037A3.quest_desc: [
-		"Una vez desbloqueado Create, la piedra de moler puede sustituir al molino de mano, y conectada a energía funciona de forma totalmente automática. Materiales sencillos: un engranaje, una carcasa de andesita y una piedra, todo fabricable en cuanto tengas aleación de andesita. Sin zinc, sin cuarzo."
+		"Engrana una rueda dentada pequeña con los dientes que rodean la parte superior del molino."
+		"{image:kubejs:textures/quests/atlas/ore_mill.png width:200 height:113 align:center fit:true}"
+		"Echa por arriba los trozos ya lavados. Haz clic derecho con la mano vacía para sacar el polvo sucio. Falta lavarlo una vez más."
 	]
 	quest.03B7D89DD6AC9237.quest_desc: [
 		"La bomba de fluidos mueve fluidos activamente. Configura primero su entrada y salida con el martillo de ingeniero; alimentada con una señal de redstone, bombea fluido del lado de entrada al de salida. Dale electricidad y funcionará aún más rápido."
@@ -341,14 +345,15 @@
 		"También puedes cultivar uvas en un invernadero usando jardineras de celosía."
 	]
 	quest.08F44649495B615A.quest_desc: [
-		"Para conseguir níquel, da prioridad al gabro. La garnierita forma depósitos de tamaño 18 en granito, diorita o gabro (Y -80…0), pero solo en el gabro aparecen además depósitos ricos de tamaño 30."
-		""
-		"Si la veta normal está cerca de la superficie, puedes ver «Pequeña Garnierita» en el suelo. Las vetas ricas solo dejan pistas bajo tierra: sondea las paredes de las cuevas con el pico del buscador y sigue la capa por encima de la roca madre."
-		""
-		"Reserva el níquel para hacer acero débil con acero y bronce negro."
+		"De estas tres rocas yo empezaría por el gabro. Además de las vetas normales puede contener otras más grandes y ricas en níquel."
+		"&6Y -80 … 0&r  diorita, gabro, granito"
+		"&6Y -80 … 0&r  gabro"
+		"{image:kubejs:textures/quests/atlas/sample_garnierite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · granito, mineral pobre, normal y rico&r"
+		"Para el acero débil prueba con 1 parte de níquel, 1 de bronce negro y 3 de acero por cantidad de metal. No confundas el bronce negro con el acero negro."
 		"{\"text\":\"Ver misión: Lingote de níquel\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"19D7E7F1F554DB6E/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.08F44649495B615A.quest_subtitle: "Bajo y=0 en roca ígnea intrusiva, sobre todo gabro"
+	quest.08F44649495B615A.quest_subtitle: "Empieza por el gabro"
 	quest.08F44649495B615A.title: "Garnierita"
 	quest.093E2CBCB7707870.quest_desc: [
 		"El separador de fluidos mueve los objetos insertados o soltados un bloque en la dirección de entrada y luego los expulsa (los objetos soltados en vertical van al norte por defecto)."
@@ -396,14 +401,14 @@
 	quest.0A4C81319EA728EC.quest_subtitle: "Elige combustible y prueba en tierra"
 	quest.0A4C81319EA728EC.title: "Motor portátil"
 	quest.0A5B42FDCB46B18B.quest_desc: [
-		"¿Vas a hacer un crisol? Busca grafito en gneis, mármol, cuarcita o esquisto en bruto (Y -30…60). Forma depósitos de tamaño 20 con roca intercalada entre los bloques de mineral."
-		""
-		"No deja fragmentos en la superficie: usa el pico del buscador en las paredes de las cuevas. Si solo detectas metales, haz clic derecho en una roca con el prospector de minerales (Mineral Prospector): solo busca minerales no metálicos en un cubo de 45×45×45."
-		""
-		"Muele el grafito en el molino de mano y combina el polvo con caolinita en polvo y una bola de arcilla para hacer arcilla refractaria."
+		"De vuelta con el caolín, asómate a las cuevas del camino. El grafito no deja fragmentos en la superficie. Toma muestras en las paredes."
+		"&6Y -30 … 60&r  gneis, mármol, cuarcita, esquisto (schist)"
+		"{image:kubejs:textures/quests/atlas/sample_graphite.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · gneis    Derecha · mineral&r"
+		"Una pieza entera da 4 de polvo de grafito en el molino manual. Añade polvo de caolinita y bolas de arcilla para preparar la arcilla refractaria del crisol."
 		"{\"text\":\"Ver misión: Templado mil veces\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"008E955FDCA4F0CB/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.0A5B42FDCB46B18B.quest_subtitle: "Bajo y=60 (en la práctica ~0): esquisto, mármol, cuarcita, filita"
+	quest.0A5B42FDCB46B18B.quest_subtitle: "Para la arcilla refractaria"
 	quest.0A5B42FDCB46B18B.title: "Grafito"
 	quest.0ABF6F581A681D48.quest_desc: [
 		"Si necesitas un árbol desesperadamente, prueba el fertilizante de árboles: hace crecer un retoño al instante."
@@ -444,14 +449,14 @@
 	quest.0B92663BAE48B51B.title: "Estrés --> Rotación TFC"
 	quest.0B94A6058F1333A5.title: "El primer ordeño"
 	quest.0BC70390C3F82272.quest_desc: [
-		"Sigue la orilla de un río o un lago. Bajo el lecho, en Y 40–60, el ópalo forma discos pequeños (tamaño horizontal 8) en rocas sedimentarias (esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza y toba) o volcánicas (riolita, basalto, andesita y dacita)."
-		""
-		"No deja fragmentos en la superficie. Toma muestras muy próximas entre sí con el pico del buscador en las rocas de la orilla. Acércate al hallazgo desde tierra firme para no perforar el lecho."
-		""
-		"Puedes tallar el ópalo o molerlo y combinar el polvo con una varilla de latón para hacer una sierra de gemas."
+		"El ópalo aparece en pequeños depósitos bajo ríos y lagos. Comprueba la roca desde la orilla. Leer en el fondo del lago suele acabar mal."
+		"&6Y 40 … 60&r  andesita, basalto, tiza, sílex, piedra arcillosa, conglomerado, dacita, dolomita, caliza, riolita, lutita (shale), toba"
+		"{image:kubejs:textures/quests/atlas/sample_opal.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · lutita (shale)    Derecha · mineral&r"
+		"Cuando veas motas de colores, sigue la capa. Puedes tallar la gema con papel de lija o molerla y añadir una varilla de latón para hacer la sierra."
 		"{\"text\":\"Ver misión: Talla de gemas\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5F0253B6892FD526/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.0BC70390C3F82272.quest_subtitle: "Sobre y=40, roca sedimentaria y extrusiva bajo los lechos fluviales"
+	quest.0BC70390C3F82272.quest_subtitle: "Empieza en la orilla"
 	quest.0BC70390C3F82272.title: "Ópalo"
 	quest.0BD0439BCE9C2B81.quest_desc: [
 		"Las mascotas son de dos tipos: perros y gatos, descendientes de lobos y ocelotes. Debes alimentar a sus ancestros salvajes hasta domesticarlos, y seguir alimentándolos hasta el 15% de familiaridad para que te acepten como dueño."
@@ -503,9 +508,11 @@
 		"Llevada en cualquier mano, proyecta un aura de 9x9 que puede bajar la temperatura de las entidades hasta un grado por debajo del límite de sobrecalentamiento."
 	]
 	quest.0E65B41C92E17572.quest_desc: [
-		"El molino de mano muele objetos. Fabrica la base del molino y la piedra de mano, luego coloca la piedra sobre la base. La piedra de mano tiene durabilidad y hay que rehacerla cuando se rompe."
-		""
-		"Coloca un objeto con receta de molino en el centro de la piedra de mano y haz clic derecho para moler. Los productos se apilan sobre la base; recógelos con clic derecho y la mano vacía. La base almacena hasta 64 objetos."
+		"Coloca la base y haz clic derecho en ella con la piedra de moler. Cuando veas la manivela, ya puedes cargar el molino."
+		"{image:kubejs:textures/quests/atlas/mill_stone.png width:200 height:113 align:center fit:true}"
+		"Pon el ingrediente en el centro y acciona la manivela con la mano vacía. Espera a que termine de girar. Para recoger el producto, baja un poco la mira y haz clic derecho en el borde de la base con la mano vacía."
+		"{image:kubejs:textures/quests/atlas/mill_fill.png width:200 height:113 align:center fit:true}"
+		"La piedra se gasta. Si solo queda la base, pon una nueva."
 	]
 	quest.0E65B41C92E17572.quest_subtitle: "Y la cosa grande y cansadora"
 	quest.0E65B41C92E17572.title: "La cosita cansadora"
@@ -610,7 +617,12 @@
 	]
 	quest.119CEDE0A8B2E7F2.title: "Hielo, hielo compacto y hielo azul"
 	quest.11FCBEA058E78F53.quest_desc: [
-		"Un horno de barro añade la etiqueta «horneado» a la comida cocinada en él, dando una mejor bonificación de conservación que una hoguera."
+		"Pon la parte superior del horno sobre la base con las dos bocas hacia ti. Levanta la chimenea por detrás hasta que sobresalga del tejado."
+		"{image:kubejs:textures/quests/atlas/store_oven_back.png width:200 height:113 align:center fit:true}"
+		"Usa los mismos ladrillos que para la forja. Aísla los lados, la parte de atrás, el techo y la base. Deja libre el frente. La masa va arriba y los troncos abajo."
+		"{image:kubejs:textures/quests/atlas/store_oven.png width:200 height:113 align:center fit:true}"
+		"Primero hay que cocer la arcilla del horno. Enciende los troncos y mantén la temperatura por encima de 600 °C durante 2.000 ticks. Cuando se convierta en ladrillo, prueba con masa de trigo."
+		"Por bien que huela, no lo saques con las manos. Usa la pala de panadero y haz clic derecho en la parte superior."
 	]
 	quest.11FCBEA058E78F53.title: "Horno"
 	quest.1226BC6DFC7C7CF5.quest_desc: [
@@ -667,13 +679,13 @@
 	]
 	quest.149844B06EC2B2F0.title: "Verduras"
 	quest.1499D994BE32EB6D.quest_desc: [
-		"¿Necesitas sal para conservar carne? Busca halita en esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza o toba. Forma capas planas de tamaño horizontal 35, a unos 12–45 bloques bajo el terreno cercano (Y -45…-12 respecto al suelo, no al mundo)."
-		""
-		"No deja fragmentos en la superficie. Sondea las paredes de las cuevas a distintas alturas con el pico del buscador y sigue el estrato de sal adaptándote al relieve."
-		""
-		"Muele la halita en el molino de mano y usa la sal para curar la carne antes de que se estropee."
+		"Cuenta desde la superficie, como harías con el carbón. La veta bajo una colina puede quedar mucho más alta que la del valle."
+		"&6A unos 12–45 bloques de profundidad&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, caliza, lutita (shale), toba"
+		"{image:kubejs:textures/quests/atlas/sample_halite.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · lutita (shale)    Derecha · mineral&r"
+		"El molino manual da 4 de sal por pieza. Sala la carne mientras esté fresca. La que se ha podrido ya no tiene arreglo."
 	]
-	quest.1499D994BE32EB6D.quest_subtitle: "Roca sedimentaria cerca de la superficie"
+	quest.1499D994BE32EB6D.quest_subtitle: "Sal para la carne"
 	quest.1499D994BE32EB6D.title: "Sal gema"
 	quest.14A11CD892C4F1F3.quest_desc: [
 		"La azuela es una herramienta para pavimentar caminos y techar con más eficiencia: los tejados hechos con ella cuestan menos material, y sus caminos dan un impulso de velocidad."
@@ -743,14 +755,15 @@
 	]
 	quest.1658AD7F89A9C484.title: "Guía del constructor"
 	quest.16AC8D3CB8FA3933.quest_desc: [
-		"Hay dos formas de buscar bismutinita. En esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza o toba forma depósitos de tamaño 20 cerca de la superficie (Y 40–100) y en las montañas (Y 100–220). Para encontrar depósitos mayores (tamaño 40), busca en granito, diorita o gabro a más profundidad (Y -80…20)."
-		""
-		"En el primer caso, busca «Bismutonita pequeña» en la superficie; en el segundo, bajo tierra. Toma muestras con el pico del buscador en dos líneas que se crucen y marca dónde detectas más bismutinita."
-		""
-		"Para hacer bronce de bismuto necesitarás cobre y zinc además del bismuto que obtengas aquí."
+		"¿Tienes cobre y cinc pero nada de estaño? Busca bismutinita en las rocas sedimentarias. A mayor profundidad cambia a roca intrusiva."
+		"&6Y 40 … 220&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, caliza, lutita (shale), toba"
+		"&6Y -80 … 20&r  diorita, gabro, granito"
+		"{image:kubejs:textures/quests/atlas/sample_bismuthinite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · lutita (shale), mineral pobre, normal y rico&r"
+		"Una mezcla que da un lingote de bronce de bismuto lleva 60 unidades de cobre, 25 de cinc y 15 de bismuto. Multiplica las tres cantidades por igual si no te cuadran los trozos."
 		"{\"text\":\"Ver misión: Metales para aleación\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.16AC8D3CB8FA3933.quest_subtitle: "Roca sedimentaria en superficie, roca intrusiva bajo tierra — más cuanto más profundo"
+	quest.16AC8D3CB8FA3933.quest_subtitle: "Bronce sin estaño"
 	quest.16AC8D3CB8FA3933.title: "Bismutinita"
 	quest.16C867DD567F1FBB.quest_desc: [
 		"Un fuelle puede automatizarse con una manivela, aunque ya podías hacerlo con un desplegador."
@@ -864,13 +877,13 @@
 	]
 	quest.1A3E6BE202975FF2.title: "Labrando la tierra"
 	quest.1A4ACE662911DA36.quest_desc: [
-		"Busca salitre en Y 40–100 en capas de esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza o toba. Forma depósitos planos de tamaño horizontal 35: conviene seguir la capa en lugar de cavar más hondo."
-		""
-		"No deja fragmentos en la superficie. Usa el pico del buscador cada pocos bloques en un acantilado o en una cueva. Si solo detectas rastros, prueba a ambos lados: quizá estés en el borde del depósito."
-		""
-		"Muele el salitre en el molino de mano. El polvo puede sustituir a la ceniza de sosa en la mezcla para vidrio."
+		"El salitre forma capas finas. Si detectas trazas, prueba a izquierda y derecha a la misma altura. Al bajar puedes atravesar la capa de golpe."
+		"&6Y 40 … 100&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, caliza, lutita (shale), toba"
+		"{image:kubejs:textures/quests/atlas/sample_saltpeter.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · lutita (shale)    Derecha · mineral&r"
+		"Cada pieza da 4 de salitre en polvo en el molino manual. Si te falta carbonato de sodio, mira la alternativa con salitre en la receta del vidrio."
 	]
-	quest.1A4ACE662911DA36.quest_subtitle: "Roca sedimentaria cerca de la superficie"
+	quest.1A4ACE662911DA36.quest_subtitle: "Sigue la capa"
 	quest.1A4ACE662911DA36.title: "Salitre"
 	quest.1A55D63A9A97B3C0.quest_desc: [
 		"Mezcla 1000 mB de agua dulce con dos porciones de cal o de fundente en un barril abierto. Llena un cubo de madera con agua de cal. Devuélvela al barril, añade una piel cruda y séllalo."
@@ -878,14 +891,14 @@
 	quest.1A55D63A9A97B3C0.quest_subtitle: "Un cubo lleno"
 	quest.1A55D63A9A97B3C0.title: "Agua de cal"
 	quest.1A8A48BED6032904.quest_desc: [
-		"Busca malaquita en mármol, caliza, tiza o dolomita. Los depósitos superficiales (Y 40–100) y de montaña (Y 40–300) son de tamaño 20. En Y -30…70 también se forman otros más grandes y densos (tamaño 30)."
-		""
-		"Si encuentras «Pequeña Malaquita» en el suelo, usa el pico del buscador a ambos lados del hallazgo sin salir de la misma capa de roca. Si no detectas nada, prueba más abajo en la ladera, donde aflore esa misma roca."
-		""
-		"Funde la malaquita para obtener cobre y reserva una parte para hacer bronce con estaño."
+		"¿Una mancha verde en la caliza? Acércate. Si es malaquita, ya tienes de dónde sacar tu primer cobre."
+		"&6Y -30 … 300&r  tiza, dolomita, caliza, mármol"
+		"{image:kubejs:textures/quests/atlas/sample_malachite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · mármol, mineral pobre, normal y rico&r"
+		"Abajo suelen aparecer vetas mayores. Si ya tienes casiterita, reserva algo de cobre para el bronce."
 		"{\"text\":\"Ver misión: Fundición de metales\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3A42F619D5B43142/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.1A8A48BED6032904.quest_subtitle: "Mármol, caliza, filita, creta, dolomita — a cualquier altura, más cuanto más profundo"
+	quest.1A8A48BED6032904.quest_subtitle: "Verde por fuera, cobre por dentro"
 	quest.1A8A48BED6032904.title: "Malaquita"
 	quest.1AA27925AD62B190.quest_desc: [
 		"La roca ígnea extrusiva se forma al enfriarse la lava en la superficie, normalmente en la parte superior de las capas de roca de una zona o en el fondo marino. Existen cuatro tipos: riolita, basalto, andesita, dacita."
@@ -1009,13 +1022,14 @@
 	quest.1DD8C59B7FC94A8A.quest_subtitle: "Hora de regar cada día"
 	quest.1DD8C59B7FC94A8A.title: "Jardineras"
 	quest.1DFE9CB59336AF65.quest_desc: [
-		"En este pack los depósitos pequeños de cromita (tamaño 9) aparecen en riolita, basalto, andesita o dacita (Y 40–130) y los mayores (tamaño 18) en granito, diorita o gabro (Y -80…20). Ambos tipos también aparecen en cuarcita, pizarra, filita, esquisto en bruto, gneis o mármol."
-		""
-		"Busca trozos de cromita («Small Chromite») en la superficie para las vetas someras y bajo tierra para las profundas. La mena está dispersa: prueba en varios puntos con el pico del buscador aunque solo detectes rastros."
-		""
-		"Combina el cromo con níquel y acero para obtener acero inoxidable."
+		"Las vetas superficiales de cromita son pequeñas. Si el pico detecta trazas, prueba unos bloques a cada lado. Para sacar más, baja a la otra franja."
+		"&6Y 40 … 130&r  andesita, basalto, dacita, gneis, mármol, filita, cuarcita, riolita, esquisto (schist), pizarra"
+		"&6Y -80 … 20&r  diorita, gabro, gneis, granito, mármol, filita, cuarcita, esquisto (schist), pizarra"
+		"{image:kubejs:textures/quests/atlas/sample_chromite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · riolita, mineral pobre, normal y rico&r"
+		"Una mezcla para un lingote de acero inoxidable lleva 65 unidades de acero, 22 de cromo y 13 de níquel."
 	]
-	quest.1DFE9CB59336AF65.quest_subtitle: "Roca metamórfica e intrusiva más profunda"
+	quest.1DFE9CB59336AF65.quest_subtitle: "Cromo para el acero inoxidable"
 	quest.1DFE9CB59336AF65.title: "Cromita"
 	quest.1DFF940337685C7D.quest_desc: [
 		"Si te acaloras, quítate la ropa gruesa y entra en aguas poco profundas cerca de la orilla. Sal cuando baje la temperatura y descansa a la sombra. En regiones frías prepara primero fuego y refugio seco."
@@ -1033,13 +1047,14 @@
 	]
 	quest.1E988359FD5A5E6A.title: "Equipo de ingeniería"
 	quest.1E9D624342B76DEE.quest_desc: [
-		"Para obtener zinc, busca esfalerita en riolita, basalto, andesita o dacita. Tanto cerca de la superficie (Y 40–100) como en las montañas (Y 100–220) forma depósitos de tamaño 20. A mayor profundidad (Y -80…20), busca depósitos más grandes (tamaño 40) en granito, diorita o gabro."
-		""
-		"Encontrar «Esfalerita pequeña» en la superficie es una pista de los dos primeros tipos. Las vetas profundas solo dejan rastros bajo tierra: usa el pico del buscador en las paredes de las cuevas y fíjate en los cambios de roca."
-		""
-		"El zinc de la esfalerita sirve para hacer latón con cobre o bronce de bismuto con cobre y bismuto."
+		"La esfalerita cambia de roca con la profundidad. Si recoges un trocito en la superficie, examina esa capa antes de atravesarla."
+		"&6Y 40 … 220&r  andesita, basalto, dacita, riolita"
+		"&6Y -80 … 20&r  diorita, gabro, granito"
+		"{image:kubejs:textures/quests/atlas/sample_sphalerite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · riolita, mineral pobre, normal y rico&r"
+		"Con 9 partes de cobre y 1 de cinc por cantidad de metal sacas latón. Si encuentras bismuto también podrás hacer bronce de bismuto."
 	]
-	quest.1E9D624342B76DEE.quest_subtitle: "Roca extrusiva en superficie, roca intrusiva profunda — más en profundidad"
+	quest.1E9D624342B76DEE.quest_subtitle: "Cinc para latón"
 	quest.1E9D624342B76DEE.title: "Esfalerita"
 	quest.1F390509695E4AA4.quest_desc: [
 		"Prepara un cofre de semillas. Recoge los 29 tipos de semillas de TFC que pide este avance. Comprueba los dos colores de pimiento. Recoger solo el fruto no cuenta."
@@ -1222,7 +1237,7 @@
 	]
 	quest.26D1B97DFE73847E.quest_subtitle: "El brazo listo"
 	quest.26DEEFF8A5942B26.quest_desc: [
-		"Los granos honestamente necesitan poco procesamiento: solo recuerda combinar las espigas con un cuchillo para obtener grano. El grano crudo se almacena mucho tiempo tal cual."
+		"Combina las espigas con un cuchillo en la cuadrícula de fabricación y guarda el grano. Muele solo lo que vayas a usar para el próximo pan."
 	]
 	quest.26DEEFF8A5942B26.title: "Cereales"
 	quest.26E91EAA9E4DB9EF.quest_desc: [
@@ -1508,9 +1523,9 @@
 		"El banco de trabajo de ingeniero se diferencia de una mesa de trabajo solo en tener algo de almacenamiento."
 	]
 	quest.2F4813E06F69E1A2.quest_desc: [
-		"La comida guardada en recipientes gana un bonus de almacenamiento que duplica su vida útil — ojo: el recipiente grande debe estar sellado."
-		""
-		"No pongas comida en bloques de almacenamiento normales como cofres."
+		"Mientras preparas la bodega, cuece un par de vasijas. Lleva algo de comer en la pequeña. Deja la grande en casa y séllala después de llenarla."
+		"{image:kubejs:textures/quests/atlas/store_lids.png width:200 height:113 align:center fit:true}"
+		"La de la derecha sigue abierta. En la vasija sellada de la izquierda la comida se estropea a la mitad de velocidad. Deja el cofre para las piedras."
 	]
 	quest.2F4813E06F69E1A2.title: "Recipientes grandes y pequeños"
 	quest.2F5F3B7D868CD534.quest_desc: [
@@ -1556,13 +1571,13 @@
 		"Se pueden colocar filtros en el telégrafo de existencias para categorizar el listado del gestor y facilitar la navegación."
 	]
 	quest.3148DC2DBA3849AE.quest_desc: [
-		"Para encontrar diamantes, busca chimeneas de kimberlita en gabro (Y -64…100). Son estrechas y pueden inclinarse. Su radio de referencia es de 5 bloques y se extienden hasta 60 bloques por encima y por debajo del centro, con huecos entre las menas."
-		""
-		"No dejan fragmentos en la superficie. Cuando el pico del buscador detecte kimberlita, prueba más arriba y más abajo en la pared y un poco a cada lado para seguir la inclinación."
-		""
-		"Usa papel de lija para tallar un diamante según la receta de JEI o muele la kimberlita para obtener polvo de diamante."
+		"Empieza por el gabro. La kimberlita lo atraviesa en chimeneas estrechas e inclinadas. Cuando encuentres una pieza, prueba también por encima y por debajo."
+		"&6Y -64 … 100&r  gabro"
+		"{image:kubejs:textures/quests/atlas/sample_diamond.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · gabro    Derecha · mineral&r"
+		"Combínala con papel de lija para obtener un diamante. El molino manual da polvo para la sierra de gemas."
 	]
-	quest.3148DC2DBA3849AE.quest_subtitle: "Solo en 'vetas', solo en gabro"
+	quest.3148DC2DBA3849AE.quest_subtitle: "Solo en gabro"
 	quest.3148DC2DBA3849AE.title: "Kimberlita"
 	quest.314A4FFC942A2557.quest_desc: [
 		"Justo cuando el horno de fosa termina de arder, su contenido está a &eblanco brillante****&f y el cobre de tu recipiente está fundido. Déjalo enfriar a &6naranja****&f y el cobre se solidifica — tendrías que recalentarlo."
@@ -1607,9 +1622,10 @@
 	quest.3234CA6489B308BF.quest_subtitle: "Vuelve a enrollarlo"
 	quest.3234CA6489B308BF.title: "Cables y carretes"
 	quest.3270EADED45FCD0F.quest_desc: [
-		"Paso tres: mete trozos de mineral en el molino de mano y muélelos en polvo sucio. El molino acepta entrada por los lados y saca por abajo. Prueba tolvas de madera para automatizar."
-		""
-		"En la etapa del cobre ya puedes usar energía de Create-en-TFC — es decir, automatizar el molino. Completar esta misión desbloquea ese capítulo secundario."
+		"Después del primer lavado, muele los trozos en el molino manual. El polvo aún está sucio, así que espera antes de echarlo al crisol."
+		"{image:kubejs:textures/quests/atlas/mill_io.png width:200 height:113 align:center fit:true}"
+		"La tolva lateral apunta al molino y la de abajo, al cofre. Solo mueven objetos. Para girar la piedra usa la manivela o conecta un eje por arriba."
+		"Con este paso se abre el capítulo de energía mecánica de TFC."
 	]
 	quest.3270EADED45FCD0F.title: "Molienda primera"
 	quest.32778D39E6113B91.quest_desc: [
@@ -1625,13 +1641,14 @@
 		"Ver el capítulo 'Estrés y transmisión' para la aplicación."
 	]
 	quest.32CCA4DFDD85BD46.quest_desc: [
-		"Prueba primero en la toba (Raw Tuff) en Y 40–200: estos depósitos de azufre no necesitan lava. El otro tipo aparece cerca de la lava en Y -64…-45, en granito, diorita, gabro, cuarcita, pizarra, filita, esquisto en bruto, gneis o mármol. Ambos son planos y de tamaño horizontal 18."
-		""
-		"No hay fragmentos en la superficie. Sondea la toba con el pico del buscador. Cerca de la lava, toma muestras de las paredes desde terreno firme y no caves bajo tus pies."
-		""
-		"El molino de Create acepta mena de azufre. Para usar el molino de mano, rompe primero la mena con un martillo, muele los trozos y lava el polvo sucio. Consulta el polvo de azufre en JEI."
+		"Antes de acercarte a la lava busca azufre en la toba. Ambos depósitos son planos. Sigue la capa cuando encuentres una pieza."
+		"&6Y 40 … 200&r  toba"
+		"&6Y -64 … -45 cerca de la lava&r  diorita, gabro, gneis, granito, mármol, filita, cuarcita, esquisto (schist), pizarra"
+		"{image:kubejs:textures/quests/atlas/sample_sulfur.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · granito    Derecha · mineral&r"
+		"El molino de Create da 4 de azufre en polvo por pieza entera. Si usas el manual, rompe y lava la mena antes de molerla. Lava también el polvo."
 	]
-	quest.32CCA4DFDD85BD46.quest_subtitle: "Roca metamórfica o intrusiva cerca de lava"
+	quest.32CCA4DFDD85BD46.quest_subtitle: "Prueba primero en la toba"
 	quest.32CCA4DFDD85BD46.title: "Azufre"
 	quest.32DDD057F12B1AC5.quest_desc: [
 		"&6Recoge el arrabio&r  Pon un crisol justo debajo del alto horno y una forja de carbón vegetal debajo del crisol. Mantén el arrabio fundido. Viértelo en un molde de lingote y sácalo cuando solidifique."
@@ -1654,14 +1671,14 @@
 	]
 	quest.3334A1823AF502AF.title: "Herramientas incluidas"
 	quest.334C1658B421E704.quest_desc: [
-		"Si no encuentras cobre nativo, busca tetraedrita en rocas metamórficas: cuarcita, pizarra, filita, esquisto en bruto, gneis o mármol. Los depósitos son más grandes en Y -30…70 (tamaño 30) que en las montañas, en Y 90–270 (tamaño 20)."
-		""
-		"Busca «Pequeño Tetraedrito» en la superficie. Haz clic derecho en la roca con el pico del buscador: la lectura indica cuánta mena hay en un cubo de 25×25×25 bloques, no en qué dirección está. Compara varias muestras."
-		""
-		"La tetraedrita también da cobre, así que puedes empezar a fundir sin cobre nativo."
+		"Esas motas grises dan cobre. Si vives sobre roca metamórfica, busca tetraedrita antes de irte lejos a por cobre nativo."
+		"&6Y 90 … 270  /  Y -30 … 70&r  gneis, mármol, filita, cuarcita, esquisto (schist), pizarra"
+		"{image:kubejs:textures/quests/atlas/sample_tetrahedrite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · cuarcita, mineral pobre, normal y rico&r"
+		"Las vetas más bajas suelen ser mayores. Fíjate también en la roca que asoma en las laderas."
 		"{\"text\":\"Ver misión: Fundición de metales\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3A42F619D5B43142/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.334C1658B421E704.quest_subtitle: "Roca metamórfica a cualquier altura — más cuanto más profundo"
+	quest.334C1658B421E704.quest_subtitle: "Otra fuente de cobre"
 	quest.334C1658B421E704.title: "Tetraedrita"
 	quest.3384B5B44F4B831F.quest_desc: [
 		"Para hacer vino, las uvas deben primero pisarse en la cubeta de pisado. Mete uvas y salta sobre ellas 16 veces para obtener uvas machacadas, luego séllalas en un barril 5 días para fermentar."
@@ -1924,11 +1941,10 @@
 	]
 	quest.3A42F619D5B43142.title: "Fundición de metales"
 	quest.3A55B82F4CB9279F.quest_desc: [
-		"Como todos saben, la comida cruda puede cocinarse al fuego, y la comida cocinada dura más."
-		""
-		"También puedes procesar ingredientes en platos — sopa, guisos y similares. Algunos de estos pasos reinician la vida útil de la comida."
+		"Al volver de caza, asa lo que vayas a cenar. Deja crudos los trozos que piensas ahumar. Todavía tienen que pasar por la salmuera."
+		"Antes de salir mira cuánto dura cada comida. Los platos cocinados también caducan. Deja a mano el que haya que comer primero."
 	]
-	quest.3A55B82F4CB9279F.quest_subtitle: "Come siempre la comida cocinada"
+	quest.3A55B82F4CB9279F.quest_subtitle: "Reserva carne para ahumar"
 	quest.3A55B82F4CB9279F.title: "Cocina"
 	quest.3A6ECF3BC2695612.quest_desc: [
 		"El aceite de oliva crudo debe filtrarse a través de una red de yute: la red se ensucia después."
@@ -2071,7 +2087,7 @@
 	quest.3DFC64CF4AB70D66.quest_subtitle: "Deja que se caliente"
 	quest.3DFC64CF4AB70D66.title: "Aparatos eléctricos"
 	quest.3E20E2E7B5C1A827.quest_desc: [
-		"Finalmente, echa el polvo sucio en la esclusa para otro lavado y obtener polvo de mena limpio."
+		"Pasa el polvo sucio por el mismo canal para obtener polvo limpio. Recoge antes los trozos de la primera tanda para que no se mezclen."
 	]
 	quest.3E20E2E7B5C1A827.title: "Segundo lavado"
 	quest.3EC674D6F7C27E47.quest_desc: [
@@ -2169,11 +2185,13 @@
 	quest.426E11D4D6257FD2.quest_subtitle: "Se siente genial bajo los pies"
 	quest.426E11D4D6257FD2.title: "Caminos de piedra"
 	quest.4302389524B381E8.quest_desc: [
-		"La esclusa se usa para el procesado de minerales. Colócala como se muestra abajo — si el agua fluye por la esclusa, el montaje es correcto."
-		"{image:kubejs:textures/quests/sluice.png width:145 height:60 align:1}"
-		"Arroja objetos en el extremo superior de la esclusa para empezar a lavar; los productos aparecen en el extremo inferior."
+		"Deja correr el agua en línea recta sobre terreno llano. Cuenta el bloque de origen como el primero. En el octavo solo quedará una lámina de agua."
+		"{image:kubejs:textures/quests/atlas/rinse_line.png width:200 height:113 align:center fit:true}"
+		"Justo después, un bloque más abajo, coloca la cabecera del canal de lavado mirando aguas abajo. El canal ocupa dos bloques. Deja la salida otro bloque más abajo, justo después del extremo bajo."
+		"{image:kubejs:textures/quests/atlas/rinse_mouth.png width:200 height:113 align:center fit:true}"
+		"Cuando salga agua por abajo, tira un trozo de mena con roca en la parte alta. Recoge el resultado abajo al cabo de unos cinco segundos. ¿No corre el agua? Vuelve a contar desde el origen."
 	]
-	quest.4302389524B381E8.quest_subtitle: "Donde empieza la molienda"
+	quest.4302389524B381E8.quest_subtitle: "Cuenta el origen como uno"
 	quest.4302389524B381E8.title: "Esclusa"
 	quest.434F32943A1F60DD.quest_desc: [
 		"El barril de pólvora es el sustituto de la TNT: mete pólvora dentro para hacerlo explosivo; cuanta más pólvora, más fuerte la explosión. Solo un barril de pólvora sellado puede encenderse."
@@ -2300,21 +2318,21 @@
 	quest.4621165AE02945E7.quest_subtitle: "Conócete para sobrevivir mejor"
 	quest.4621165AE02945E7.title: "Conociendo el mundo: conócete a ti mismo"
 	quest.4644474B31278A94.quest_desc: [
-		"La limonita aparece en las mismas rocas sedimentarias que la magnetita: esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza y toba. Busca depósitos de tamaño 20 cerca de la superficie (Y 10–90) o en las montañas (Y 90–250)."
-		""
-		"Si encuentras «Limonita pequeña» en el suelo, prueba en varios puntos del afloramiento con el pico del buscador. Solo indica una mena por lectura: detectar magnetita no descarta que también haya limonita."
-		""
-		"Ambas sirven para el bajo horno. Lleva carbón vegetal: el horno vacío no acepta la mena sola."
+		"La limonita aparece en los mismos tipos de roca que la magnetita. Si las muestras son de distinto color, comprueba los nombres. Puede que tengas las dos."
+		"&6Y 10 … 250&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, caliza, lutita (shale), toba"
+		"{image:kubejs:textures/quests/atlas/sample_limonite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · lutita (shale), mineral pobre, normal y rico&r"
+		"Ambas sirven para hacer hierro con carbón vegetal. La pirita, aunque tenga brillo metálico, no da hierro."
 		"{\"text\":\"Ver misión: Guía del bajo horno\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A894FCB5BD3AFC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.4644474B31278A94.quest_subtitle: "Roca sedimentaria, cerca de la superficie"
+	quest.4644474B31278A94.quest_subtitle: "En las mismas rocas que la magnetita"
 	quest.4644474B31278A94.title: "Limonita"
 	quest.469CA7D075645A48.quest_desc: [
 		"La cerámica solo se endurece al calor &eAmarillo-Blanco****&f, así que una forja de carbón no puede cocerla. Un horno de fosa arde 8 horas; los productos pueden retirarse cuando termina."
 	]
 	quest.469CA7D075645A48.title: "Cocción en horno de fosa"
 	quest.46C06C69F3E01563.quest_desc: [
-		"Paso dos: echa los trozos de mena rocosos en la esclusa para lavarlos en trozos de mena limpios."
+		"¿Aún queda roca en los trozos? Tíralos en la parte alta del canal. Recoge los trozos lavados en la parte baja y llévalos al molino."
 	]
 	quest.46C06C69F3E01563.title: "Primer lavado"
 	quest.46DF54D6E0F92F32.quest_desc: [
@@ -2333,14 +2351,14 @@
 	]
 	quest.47893AFAA75E6084.title: "Mejora de mochila"
 	quest.478AAC782ABD463B.quest_desc: [
-		"La pechblenda también se conoce como uraninita. Busca depósitos profundos de tamaño 25 en Y -80…20, en rocas metamórficas (cuarcita, pizarra, filita, esquisto en bruto, gneis y mármol) o volcánicas (riolita, basalto, andesita y dacita)."
-		""
-		"Los trozos de uraninita («Small Uraninite») solo aparecen bajo tierra. Toma muestras en las paredes de las cuevas con el pico del buscador y, si llegas a la roca madre, sigue en horizontal."
-		""
-		"Es una fuente de uranio para Immersive Engineering. Consulta los usos de la mena en JEI."
+		"No encontrarás trocitos de uraninita en la superficie. Baja a una cueva profunda con el pico del buscador."
+		"&6Y -80 … 20&r  andesita, basalto, dacita, gneis, mármol, filita, cuarcita, riolita, esquisto (schist), pizarra"
+		"{image:kubejs:textures/quests/atlas/sample_uraninite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · cuarcita, mineral pobre, normal y rico&r"
+		"Si al llegar a la roca madre solo hay trazas, prueba a los lados. El extremo inferior del intervalo de generación puede quedar fuera de tu alcance."
 		"{\"text\":\"Ver misión: Metales exclusivos de IE\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3F56FC7D615285CF/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.478AAC782ABD463B.quest_subtitle: "Roca extrusiva y metamórfica bajo y=75"
+	quest.478AAC782ABD463B.quest_subtitle: "Uranio bajo tierra"
 	quest.478AAC782ABD463B.title: "Pechblenda"
 	quest.47AF6FB29788705A.quest_desc: [
 		"Solo usable en hogueras. Baja temperatura de combustión, duración decente, pero la comida cocinada con él se estropea más rápido. Útil cuando necesitas procesar objetos en masa sobre una hoguera."
@@ -2356,14 +2374,14 @@
 	quest.47D557DEACB82596.quest_subtitle: "Si no te cambias a ti mismo, cambia el entorno"
 	quest.47D557DEACB82596.title: "Cambia el entorno"
 	quest.4826595E2F983E4D.quest_desc: [
-		"Busca esmeraldas en granito, diorita o gabro (Y -64…100). Las vetas tienen forma de chimenea estrecha, con un radio de referencia de 5 bloques. Pueden inclinarse y extenderse hasta 60 bloques por encima y por debajo del centro."
-		""
-		"No dejan fragmentos en la superficie. Atraviesa la capa con el pico del buscador, marca el punto donde detectes esmeralda y prueba más arriba y más abajo. Si pierdes el rastro, desplázate unos bloques a un lado."
-		""
-		"Puedes tallar las esmeraldas o molerlas y combinar el polvo con una varilla de latón para hacer una sierra de gemas."
+		"Las vetas de esmeralda son largas y estrechas. Si la señal se debilita al bajar, vuelve a la última pieza y prueba a los lados."
+		"&6Y -64 … 100&r  diorita, gabro, granito"
+		"{image:kubejs:textures/quests/atlas/sample_emerald.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · granito    Derecha · mineral&r"
+		"Talla la gema con papel de lija. Si solo quieres polvo para una sierra, usa lapislázuli o pirita y guarda tu primera esmeralda."
 		"{\"text\":\"Ver misión: Talla de gemas\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5F0253B6892FD526/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.4826595E2F983E4D.quest_subtitle: "Roca intrusiva, vetas largas y finas"
+	quest.4826595E2F983E4D.quest_subtitle: "Sigue la inclinación"
 	quest.4826595E2F983E4D.title: "Esmeralda"
 	quest.483C8248CC9656DB.quest_desc: [
 		"Llena una olla con 1000 mB de agua dulce. Pon grasa en cada una de las cinco ranuras y mantén la olla a 600 °C hasta terminar. Recoge 1000 mB de sebo en un cubo de madera."
@@ -2495,9 +2513,8 @@
 	]
 	quest.4B92A8A1B66D3449.quest_subtitle: "CaCO3"
 	quest.4B9C11A6C3097BD9.quest_desc: [
-		"Antes de que montes una conservación de alimentos sistemática, la comida no dura mucho. Incluso la carne asada en hoguera sellada en un recipiente grande dura solo unos dos meses y medio; la fruta se conserva menos de un mes incluso en recipiente. Comer comida podrida de todos modos te da efectos negativos."
-		""
-		"Para conservar la comida más tiempo, hay tres enfoques: elegir ingredientes más duraderos, mejorar tu procesado y mejorar tu almacenamiento."
+		"Al volver a casa, revisa la carne y la fruta. Cómete hoy lo que esté a punto de echarse a perder. Trilla las espigas antes de guardarlas. El grano aguantará mientras te ocupas de la fruta."
+		"¿Solo tienes una vasija grande? Guarda la comida y séllala. Cuando reúnas agua salada y vinagre podrás encurtir la carne. Aprovecha el buen tiempo para secar la fruta al sol."
 	]
 	quest.4B9C11A6C3097BD9.quest_subtitle: "No querrás comer comida podrida todo el día, ¿verdad?"
 	quest.4B9C11A6C3097BD9.title: "Conservación de alimentos"
@@ -2550,14 +2567,14 @@
 	quest.4C42A21E7B59CC9F.quest_subtitle: "¿Dónde estoy? ¿Por qué no puedo golpear árboles? ¿Por qué mi barra de salud es tan larga?? ¿Qué son esas barras azul y verde de la derecha?? ¿Por qué el suelo está cubierto de piedras y palos??"
 	quest.4C42A21E7B59CC9F.title: "Llegada a TerraFirma"
 	quest.4C79708B45817652.quest_desc: [
-		"Busca lapislázuli en caliza o mármol (Y -20…80), incluso por debajo de Y 0. Los depósitos son grandes (tamaño 30) pero dispersos, así que al principio quizá solo veas un par de motas azules."
-		""
-		"No deja fragmentos en la superficie. Usa el pico del buscador a ambos lados del hallazgo y luego a otra altura: entre las zonas con mineral puede haber varios bloques de roca sin mena."
-		""
-		"Muele el lapislázuli en el molino de mano para hacer tinte azul o una sierra de gemas."
+		"El lapislázuli aparece disperso. Si el pico sigue detectándolo después de sacar un par de trozos, sigue la capa a ambos lados."
+		"&6Y -20 … 80&r  caliza, mármol"
+		"{image:kubejs:textures/quests/atlas/sample_lapis_lazuli.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · caliza    Derecha · mineral&r"
+		"Para la sierra de gemas muele el lapislázuli y combina el polvo con una varilla de latón. Para tallar la gema usa papel de lija."
 		"{\"text\":\"Ver misión: Talla de gemas\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5F0253B6892FD526/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.4C79708B45817652.quest_subtitle: "Caliza y mármol a y=20~80"
+	quest.4C79708B45817652.quest_subtitle: "Manchas azules en roca clara"
 	quest.4C79708B45817652.title: "Lapislázuli"
 	quest.4C915E1A95A2EB1A.quest_desc: [
 		"Las tuberías de acero y la bomba de acero pueden mover bloques de fuente de fluido. Conecta un cigüeñal al extremo estrecho de la bomba con varillas de acero — si ves bloques de madera dentro de la bomba moviéndose con las varillas, está funcionando. Tiende tuberías de acero desde el fondo de la bomba hasta una fuente de agua; el extremo de la tubería debe estar en el agua, a no más de 16 bloques de la bomba."
@@ -2573,13 +2590,13 @@
 	quest.4D00107C01892548.quest_subtitle: "¿Qué yace bajo tus pies?"
 	quest.4D00107C01892548.title: "Bajo TerraFirma"
 	quest.4D4464605DAA18DC.quest_desc: [
-		"El carbón bituminoso suele estar más profundo que el lignito, a unos 12–35 bloques bajo el terreno cercano (Y -35…-12 respecto al suelo). Forma capas finas de gran extensión (tamaño horizontal 50) en esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza o toba."
-		""
-		"No deja fragmentos en la superficie y puede quedar fuera del alcance del pico del buscador. Prueba desde una cueva en la misma roca y sigue la capa cuando encuentres carbón."
-		""
-		"En la fragua da más calor que el lignito, pero no sustituye al carbón vegetal en el bajo horno."
+		"Busca una franja oscura en el acantilado. Si la cima está en Y 90, revisa la pared a Y 55–78 antes de abrir un pozo."
+		"&6A unos 12–35 bloques de profundidad&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, caliza, lutita (shale), toba"
+		"{image:kubejs:textures/quests/atlas/sample_bituminous_coal.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · lutita (shale)    Derecha · mineral&r"
+		"La hulla da más calor en la fragua que el lignito. Para reducir hierro sigue haciendo falta carbón vegetal."
 	]
-	quest.4D4464605DAA18DC.quest_subtitle: "Roca sedimentaria cerca de la superficie"
+	quest.4D4464605DAA18DC.quest_subtitle: "Algo más abajo que el lignito"
 	quest.4D4464605DAA18DC.title: "Carbón bituminoso"
 	quest.4D519734EF3819FC.quest_desc: [
 		"B significa cubo y mB, milicubo. 1 B = 1000 mB. Mide 1 B llenando un cubo de madera."
@@ -2610,14 +2627,14 @@
 	quest.4E1DA53A0BC4CEF5.quest_subtitle: "¿Ves esos champiñones? Dales una paliza."
 	quest.4E1DA53A0BC4CEF5.title: "Preparación: agua"
 	quest.4E73C5BC16FA0E74.quest_desc: [
-		"¿Te falta estaño para el bronce? Sube a la montaña y busca afloramientos de granito, diorita o gabro. La casiterita forma depósitos de tamaño 15 en Y 80–300."
-		""
-		"Busca «Casiterita pequeña» en la ladera: el desnivel hasta la veta suele ser inferior a 35 bloques. Toma muestras con el pico del buscador sin cambiar de altura y luego prueba por encima y por debajo de la mejor lectura."
-		""
-		"Funde la casiterita para obtener estaño. Calcula la proporción de cobre y estaño por volumen de metal, no por número de trozos de mena."
+		"¿Toda la tarde buscando estaño en el granito de la costa? La roca es buena, pero hay que subir."
+		"&6Y 80 … 300&r  diorita, gabro, granito"
+		"{image:kubejs:textures/quests/atlas/sample_cassiterite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · granito, mineral pobre, normal y rico&r"
+		"Para tu primer bronce, mezcla 90 unidades de cobre y 10 de estaño. Mira el metal que rinde cada trozo. Una mena rica da más que una pobre."
 		"{\"text\":\"Ver misión: Metales para aleación\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.4E73C5BC16FA0E74.quest_subtitle: "Altitud alta, sobre y=80, roca intrusiva"
+	quest.4E73C5BC16FA0E74.quest_subtitle: "Estaño en la ladera"
 	quest.4E73C5BC16FA0E74.title: "Casiterita"
 	quest.4EC0DE11FE000001.quest_desc: [
 		"¿Quieres mover una máquina de Immersive Engineering con una rueda hidráulica? Acopla un alternador a la rueda, conéctalo al convertidor y alimenta la máquina desde el lado de FE. También puedes aprovechar los FE que te sobren en sentido inverso."
@@ -2627,13 +2644,13 @@
 	quest.4EC0DE11FE000001.quest_subtitle: "Un cable para cada lado"
 	quest.4EC0DE11FE000001.title: "Convertidor de energía"
 	quest.4EF8B05F318CA79E.quest_desc: [
-		"Busca lignito a unos 8–20 bloques bajo el terreno cercano (Y -20…-8 respecto al suelo, no al mundo). Forma capas anchas y finas de tamaño horizontal 40 en esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza o toba."
-		""
-		"No deja fragmentos en la superficie. Sondea acantilados o paredes de cuevas con el pico del buscador y sigue la capa hacia los lados. Si se interrumpe en una pendiente, prueba un poco más arriba y más abajo."
-		""
-		"Usa el lignito en la fragua y guarda el carbón vegetal para el bajo horno."
+		"Si el suelo está en Y 80, prueba primero en Y 60–72. Vuelve a calcular cuando cambie el relieve."
+		"&6A unos 8–20 bloques de profundidad&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, caliza, lutita (shale), toba"
+		"{image:kubejs:textures/quests/atlas/sample_lignite.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · lutita (shale)    Derecha · mineral&r"
+		"El lignito forma capas delgadas. Sigue la veta de lado y usa el lignito en la fragua. Guarda el carbón vegetal para reducir hierro."
 	]
-	quest.4EF8B05F318CA79E.quest_subtitle: "Roca sedimentaria cerca de la superficie"
+	quest.4EF8B05F318CA79E.quest_subtitle: "Cuenta desde la superficie"
 	quest.4EF8B05F318CA79E.title: "Lignito"
 	quest.4F69388DB45DEB39.quest_desc: [
 		"Los bloques de adobe se construyen con ladrillos de barro: combina barro con paja en ladrillos de barro húmedos y déjalos en el suelo a secar un día. Ojo: la lluvia detiene el secado."
@@ -2741,9 +2758,10 @@
 	]
 	quest.53072FE9D8040846.quest_subtitle: "Claro como el cristal"
 	quest.534302DF25F41154.quest_desc: [
-		"Tritura el mineral con un martillo. Lava los trozos con roca, muele los trozos limpios y vuelve a lavar el polvo sucio. Separa cada fase en un cofre."
-		"Comprueba el mineral y su calidad. Antes de automatizar, compara el metal que rinde un lote en bruto con el que obtienes tras el lavado."
-		"Compacta el polvo limpio en gránulos y después en briquetas. Juntar cuatro en uno ahorra espacio y conserva la cantidad de metal. Más adelante usa lotes de cinco en el horno de arco."
+		"¿Por qué lavar dos veces? El primer lavado separa la roca. Al moler queda al descubierto el barro que quitarás en el segundo lavado."
+		"Prueba con una mena. Martillo → canal de lavado → molino manual → otra vez el canal. El polvo limpio ya se puede fundir."
+		"{image:kubejs:textures/quests/atlas/rinse_job.png width:200 height:113 align:center fit:true}"
+		"Si te falta sitio, comprime el polvo en gránulos y briquetas. Ahorras espacio y conservas la misma cantidad de metal."
 	]
 	quest.534302DF25F41154.title: "Procesado de minerales"
 	quest.536B325277444A5F.quest_desc: [
@@ -2753,14 +2771,15 @@
 	]
 	quest.536B325277444A5F.title: "Barril"
 	quest.5375F4D5C6207816.quest_desc: [
-		"El oro nativo forma depósitos de tamaño 15 en riolita, basalto, andesita, dacita, granito, diorita o gabro (Y 0–70). Para encontrar depósitos más grandes y ricos (tamaño 40), sigue las capas de granito, diorita o gabro en Y -80…20, por encima de la roca madre."
-		""
-		"A veces se ve «Oro nativo pequeño» en la superficie, pero las vetas ricas solo dejan pepitas bajo tierra. Las motas doradas pueden ser pirita: comprueba el nombre con el pico del buscador antes de excavar."
-		""
-		"Reserva parte del oro para hacer bronce negro con cobre y plata."
+		"¿Has visto oro en roca ígnea? Explora alrededor. Las vetas grandes se encuentran más abajo en granito, diorita y gabro."
+		"&6Y 0 … 70&r  andesita, basalto, dacita, diorita, gabro, granito, riolita"
+		"&6Y -80 … 20&r  diorita, gabro, granito"
+		"{image:kubejs:textures/quests/atlas/sample_native_gold.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · riolita, mineral pobre, normal y rico&r"
+		"Cuando tengas plata, prueba el bronce negro. Mide 3 partes de cobre, 1 de oro y 1 de plata según el metal que rinden."
 		"{\"text\":\"Ver misión: Metales para aleación\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.5375F4D5C6207816.quest_subtitle: "Roca extrusiva e intrusiva, -64~60, más en profundidad"
+	quest.5375F4D5C6207816.quest_subtitle: "Reserva para el bronce negro"
 	quest.5375F4D5C6207816.title: "Oro nativo"
 	quest.53EBC57A2404CC13.quest_desc: [
 		"Sella árido con tinte para obtener polvo de hormigón de ese color, y luego deja que toque agua para convertirse en hormigón."
@@ -2873,13 +2892,13 @@
 		"Si el artilugio tiene almacenamiento, los objetos se transfieren a él."
 	]
 	quest.5635F6BCFB5B4838.quest_desc: [
-		"Busca amatista bajo el lecho de ríos y lagos en Y 40–60. Forma discos pequeños (tamaño horizontal 8) en rocas sedimentarias (esquisto crudo, piedra arcillosa, caliza, conglomerado, dolomita, sílex, tiza y toba) y metamórficas (cuarcita, pizarra, filita, esquisto en bruto, gneis y mármol)."
-		""
-		"No deja fragmentos en la superficie: sondea los afloramientos de la orilla con el pico del buscador. Si ya estás bajo tierra, en Y -48…30 también pueden aparecer geodas. Revisa la cuarcita del interior."
-		""
-		"Puedes tallar la amatista o molerla y consultar en JEI la receta de cristal tintado en el horno de arco."
+		"Si ves cuarcita en la orilla, revisa la roca que hay debajo. A veces apenas asoman unas vetas violetas."
+		"&6Y 40 … 60&r  tiza, sílex, piedra arcillosa, conglomerado, dolomita, gneis, caliza, mármol, filita, cuarcita, esquisto (schist), lutita (shale), pizarra, toba"
+		"{image:kubejs:textures/quests/atlas/sample_amethyst.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · lutita (shale)    Derecha · mineral&r"
+		"Haz las primeras pruebas desde tierra y vigila el aire al sumergirte. Sigue la capa fina hacia los lados."
 	]
-	quest.5635F6BCFB5B4838.quest_subtitle: "Sobre y=40, roca sedimentaria y metamórfica bajo cauces de ríos"
+	quest.5635F6BCFB5B4838.quest_subtitle: "Bajo ríos y lagos"
 	quest.5635F6BCFB5B4838.title: "Amatista"
 	quest.566687685C6612A2.quest_desc: [
 		"Empieza al aire libre con cinco bloques de roca de TFC. Pon uno en el fondo. Un nivel más arriba coloca uno en cada punto cardinal. Deja el centro vacío. Las esquinas son opcionales."
@@ -2983,13 +3002,14 @@
 	]
 	quest.58CA9F3CFFBF9F48.quest_subtitle: "Hora de aprender a planificar con antelación"
 	quest.58FC62BF4D2DF3B1.quest_desc: [
-		"No hace falta abrir un pozo profundo para encontrar cinabrio. En cuarcita, filita, gneis o esquisto en bruto se forman depósitos tanto bajo tierra (Y -70…10, tamaño 18) como en alta montaña (Y 120–280, tamaño 14)."
-		""
-		"No deja fragmentos en la superficie. Prueba primero en afloramientos altos con el pico del buscador. Si las montañas no son lo bastante altas, sondea esas mismas rocas en cuevas, por encima de la roca madre."
-		""
-		"Muele el cinabrio en el molino de mano para obtener polvo de redstone. Si solo ves granito o diorita, busca criolita."
+		"Busca motas rojas en las cumbres de cuarcita. Hay un gran hueco entre las dos franjas de cinabrio. Prueba en una cueva para la inferior."
+		"&6Y 120 … 280  /  Y -70 … 10&r  gneis, filita, cuarcita, esquisto (schist)"
+		"{image:kubejs:textures/quests/atlas/sample_cinnabar.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · cuarcita    Derecha · mineral&r"
+		"El molino de Create de la foto da 4 de polvo de redstone por pieza entera. Con el molino manual, rompe la mena con el martillo y lava los trozos. Muélelos y lava otra vez el polvo sucio."
+		"{image:kubejs:textures/quests/atlas/ore_mill.png width:200 height:113 align:center fit:true}"
 	]
-	quest.58FC62BF4D2DF3B1.quest_subtitle: "Cuarcita, granito, esquisto, gneis en las profundidades"
+	quest.58FC62BF4D2DF3B1.quest_subtitle: "Redstone en cumbres y cuevas"
 	quest.58FC62BF4D2DF3B1.title: "Cinabrio"
 	quest.5979F68E21EE3E30.quest_desc: [
 		"Para Create, los tutoriales de texto plano a veces se quedan cortos: necesitas unos ilustrados y animados. Create incluye un sistema de tutorial integrado: pasa el cursor sobre cualquier objeto que diga «Mantén W para Ponder» y mantén W para entrar en la guía interactiva oficial."
@@ -3171,15 +3191,16 @@
 	quest.5D2476EFA33AE63A.quest_subtitle: "Un paso de la puerta exterior a la interior"
 	quest.5D2476EFA33AE63A.title: "Bodega"
 	quest.5D6BE2A315BFBD2A.quest_desc: [
-		"Los peligros de derrumbe incluyen pero no se limitan a: destruir minerales, enterrar túneles y aplastarte de plano. Prevenir los derrumbes importa. En la versión actual, puedes saber si la roca a la que apuntas se derrumbará."
-		""
-		"El método más simple es pavimentar la capa superior del túnel con bloques antigravedad — caro, pero fiable."
-		""
-		"Otro son las vigas de soporte. Ojo: solo las vigas horizontales soportan algo, en un área de 9x5x9 centrada en la viga."
-		""
-		"Combinar ambos es lo más seguro: simplemente coloca bloques antigravedad sobre las vigas de soporte."
+		"¿Caen piedras? Vuelve a la parte apuntalada. Un derrumbe puede destruir la mena y aplastarte."
+		"Pon un soporte de madera en suelo firme. Deja 3 bloques libres y coloca el segundo poste."
+		"{image:kubejs:textures/quests/atlas/support1.png width:200 height:113 align:center fit:true}"
+		"Todavía no piques. Une los extremos superiores con una viga horizontal."
+		"{image:kubejs:textures/quests/atlas/support2.png width:200 height:113 align:center fit:true}"
+		"Cada tramo de &6viga horizontal&r sostiene 4 bloques hacia cada lado y 2 por arriba y por abajo. Los postes solos no sujetan el techo."
+		"{image:kubejs:textures/quests/atlas/support3.png width:200 height:113 align:center fit:true}"
+		"Monta el siguiente marco desde la zona apuntalada antes de seguir excavando. Refuerza las partes sueltas del techo con bloques estables."
 	]
-	quest.5D6BE2A315BFBD2A.quest_subtitle: "Cuando te encuentres en un agujero, deja de cavar. — Will Rogers"
+	quest.5D6BE2A315BFBD2A.quest_subtitle: "Une los postes con una viga"
 	quest.5D6BE2A315BFBD2A.title: "&cFundamentos de minería"
 	quest.5D95BC05FB558E94.quest_desc: [
 		"Instala el Sputnik. Comprueba el combustible, el aire y el interruptor de corte. Las filas representan un globo, un rotor y un propulsor encendido. Cada fila toma como 100 % su propia fuerza en Y 64."
@@ -3200,14 +3221,14 @@
 	quest.5DFBD6CE29081618.quest_subtitle: "El bronce es el espejo de la forma; el vino, del corazón. — Esquilo"
 	quest.5DFBD6CE29081618.title: "Aleaciones de cobre"
 	quest.5E2ABBBF1C21DBB3.quest_desc: [
-		"Descarta las rocas sedimentarias para buscar galena. En rocas metamórficas (cuarcita, pizarra, filita, esquisto en bruto, gneis y mármol) e ígneas (riolita, basalto, andesita, dacita, granito, diorita y gabro) encontrarás depósitos pequeños en Y 32–75 (tamaño 15) y otros mayores en Y -80…20 (tamaño 25)."
-		""
-		"Las vetas poco profundas pueden dejar trozos de galena («Small Galena») en la superficie; para las demás, búscalos en cuevas. Usa el pico del buscador en varios puntos de la misma capa: el trozo no marca el centro de la veta."
-		""
-		"La galena da plomo. Cuando tengas un horno de arco, consulta sus recetas en JEI."
+		"¿Sigues en lutita? Reserva el pico para rocas ígneas y metamórficas. Allí encontrarás la galena que da plomo."
+		"&6Y 32 … 75  /  Y -80 … 20&r  andesita, basalto, dacita, diorita, gabro, gneis, granito, mármol, filita, cuarcita, riolita, esquisto (schist), pizarra"
+		"{image:kubejs:textures/quests/atlas/sample_galena.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · cuarcita, mineral pobre, normal y rico&r"
+		"Las vetas someras pueden dejar trocitos en la superficie. Las profundas suelen ser mayores."
 		"{\"text\":\"Ver misión: Metales exclusivos de IE\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3F56FC7D615285CF/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.5E2ABBBF1C21DBB3.quest_subtitle: "Roca intrusiva, extrusiva o metamórfica bajo y=75"
+	quest.5E2ABBBF1C21DBB3.quest_subtitle: "Dos franjas para el plomo"
 	quest.5E2ABBBF1C21DBB3.title: "Galena"
 	quest.5E2EF32B142A1F00.quest_desc: [
 		"Orienta la prensa hacia abajo. Deja un bloque de aire debajo y coloca una plataforma, una cinta o una cubeta dos bloques por debajo de la prensa."
@@ -3284,13 +3305,13 @@
 		"Si no aparece ceniza, revisa el carbón, la compuerta y el tipo de metal que produce el mineral antes de añadir más."
 	]
 	quest.5F30596BED8AEA3E.quest_desc: [
-		"Si a tus cultivos les falta potasio, busca silvita en esquisto crudo, piedra arcillosa o sílex (Y 40–100). Los depósitos son planos, de tamaño horizontal 35. Comprueba la roca: sirve el esquisto crudo, no la pizarra."
-		""
-		"No deja fragmentos en la superficie. Recorre el afloramiento con el pico del buscador. Cuando detectes silvita, no halita, prueba a ambos lados a la misma altura."
-		""
-		"Muele la silvita en el molino de mano y usa el polvo como abono rico en potasio."
+		"Si al campo le falta potasio, busca silvita. Comprueba el nombre de la roca. La lutita sirve, la pizarra no."
+		"&6Y 40 … 100&r  sílex, piedra arcillosa, lutita (shale)"
+		"{image:kubejs:textures/quests/atlas/sample_sylvite.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · lutita (shale)    Derecha · mineral&r"
+		"Sigue la capa fina hacia los lados. Una pieza en el molino manual da 4 de polvo."
 	]
-	quest.5F30596BED8AEA3E.quest_subtitle: "Lutita, pizarra y pedernal cerca de la superficie"
+	quest.5F30596BED8AEA3E.quest_subtitle: "Potasio para tus cultivos"
 	quest.5F30596BED8AEA3E.title: "Silvita"
 	quest.5F3C3C090807C218.quest_desc: [
 		"Sella una piel grande preparada con 100 mB de sebo. También hay una receta con aceite de oliva. Busca el kayak y su pala específica."
@@ -3300,17 +3321,12 @@
 	]
 	quest.6050BE2843485525.quest_subtitle: "No craftees bloques de latón por error"
 	quest.6072E13DC350724C.quest_desc: [
-		"Los minerales de TerraFirmaCraft caen en cuatro grandes clases: menas metálicas, minerales no metálicos, carbón y gemas."
-		""
-		"Las menas metálicas pueden procesarse y fundirse en lingotes; el objeto muestra en qué metal se convierte."
-		""
-		"Los minerales no metálicos suelen molerse a polvo para procesarse — el yeso es la excepción, se trabaja directamente en ladrillos."
-		""
-		"El carbón solo viene en dos tipos: bituminoso y lignito. El lignito arde como el carbón vegetal; el bituminoso un poco mejor."
-		""
-		"Las gemas suelen tallarse para decoración, o molerse en polvo para sierras de gemas, encantar y hacer vidrio. La pirita es una gema, no una mena de hierro."
+		"De izquierda a derecha hay una piedra, cobre nativo pequeño y un trozo de malaquita. Los dos últimos dan cobre."
+		"{image:kubejs:textures/quests/atlas/ore_loose.png width:200 height:113 align:center fit:true}"
+		"Busca el metal y su rendimiento en la descripción. Para los polvos, mira qué molino pide la receta. El carbón sirve de combustible y las gemas se pueden tallar o moler."
+		"Aquí la pirita cuenta como gema y su polvo sirve para la sierra. Para sacar hierro busca hematita, magnetita o limonita."
 	]
-	quest.6072E13DC350724C.quest_subtitle: "Por si no leíste el libro"
+	quest.6072E13DC350724C.quest_subtitle: "Antes de fundir"
 	quest.6072E13DC350724C.title: "Los minerales de TerraFirmaCraft"
 	quest.6095779F2D508420.quest_desc: [
 		"Completar esta misión desbloquea el Capítulo 2 directamente, o termina primero las misiones de abajo."
@@ -3398,9 +3414,11 @@
 	quest.623782A2AD073C26.quest_subtitle: "Un tallo fresco"
 	quest.623782A2AD073C26.title: "Cosecha de caña"
 	quest.623B724AD16ACB18.quest_desc: [
-		"Una vez desbloqueado Create, la prensa mecánica reemplaza al martillo vía «ensamblaje secuenciado» — las rocas de andesita que aparecen a mitad de receta son intermedios; sigue prensándolas."
-		""
-		"Nota: las máquinas no pueden procesar metal caliente. Deja enfriar el metal caliente antes de mandarlo a la línea."
+		"Deja un bloque de aire entre la prensa y el depósito. Dale potencia y coloca un trozo de cobre nativo de calidad normal en el depósito."
+		"{image:kubejs:textures/quests/atlas/ore_press.png width:200 height:113 align:center fit:true}"
+		"Con un golpe salen 5 trozos de mineral con roca. Ya puedes lavarlos. No hace falta otra pasada."
+		"{image:kubejs:textures/quests/atlas/ore_done.png width:200 height:113 align:center fit:true}"
+		"Deja que se enfríe el metal recién sacado de la fragua antes de meterlo en la línea."
 	]
 	quest.632844FAC1275EE7.quest_desc: [
 		"Monta los soportes en dos postes y tiende un solo tramo. Vuelve al camino y mira si queda altura para pasar con un carro cargado."
@@ -3415,8 +3433,8 @@
 	]
 	quest.633574148FBB5CBF.title: "Etanol industrial"
 	quest.63743588B8A5D119.quest_desc: [
-		"Empieza con troncos. Asa dos porciones de la misma tanda con combustibles distintos y compara sus propiedades y duración."
-		"El multiplicador de deterioro es 0,8 con leña y 1,25 con carbón vegetal. Cuanto menor sea, más durará la comida."
+		"Haz clic derecho en una hoguera con la parrilla para asar hasta cinco porciones a la vez. Para la comida del viaje usa troncos. Guarda el carbón vegetal para la forja."
+		"La carne asada con leña se estropea a un ritmo de 0,8 veces el normal. Con carbón vegetal sube a 1,25. Mira la descripción de la carne asada para saber qué combustible usaste."
 	]
 	quest.63743588B8A5D119.title: "Parrilla"
 	quest.63B0A375259D2711.quest_desc: [
@@ -3427,14 +3445,15 @@
 	quest.63B0A375259D2711.quest_subtitle: "Apunta al borne"
 	quest.63B0A375259D2711.title: "Conectores"
 	quest.63D803AB50F9247D.quest_desc: [
-		"Antes de cavar, prueba en la montaña. En granito o diorita hay depósitos pequeños de plata (Y 90–280, tamaño 10). En granito, diorita, gneis o esquisto en bruto los hay más grandes y ricos (Y -80…20, tamaño 25)."
-		""
-		"Busca «Plata nativa pequeña» en las laderas. Las vetas profundas solo dejan pepitas bajo tierra: sondea las paredes de las cuevas con el pico del buscador y sigue la capa en horizontal si llegas a la roca madre."
-		""
-		"Con plata y cobre puedes hacer plata esterlina. Para el bronce negro también necesitarás oro."
+		"También hay plata en la montaña. En cuevas profundas, comprueba además el gneis y el esquisto."
+		"&6Y 90 … 280&r  diorita, granito"
+		"&6Y -80 … 20&r  diorita, gneis, granito, esquisto (schist)"
+		"{image:kubejs:textures/quests/atlas/sample_native_silver.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · granito, mineral pobre, normal y rico&r"
+		"Para el acero azul débil hace falta plata esterlina. Prepara antes 7 partes de plata y 3 de cobre por cantidad de metal. La plata pura no sirve para ese paso."
 		"{\"text\":\"Ver misión: Metales para aleación\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.63D803AB50F9247D.quest_subtitle: "Granito, gneis, esquisto, bajo y=20"
+	quest.63D803AB50F9247D.quest_subtitle: "Plata en las alturas"
 	quest.63D803AB50F9247D.title: "Plata nativa"
 	quest.644DD2F6BCFBDA31.quest_desc: [
 		"Un carbón obtenible en el Nether. Arde como el carbón vegetal; su uso principal es construir la forja del Nether."
@@ -3510,7 +3529,9 @@
 	]
 	quest.66A9DD15750C952E.title: "Energía y transmisión"
 	quest.66E91517B379FE16.quest_desc: [
-		"La tolva mejora el embudo de madera: ahora cinco ranuras de almacenamiento, y dos objetos por segundo."
+		"Los objetos salen por la boquilla. Para que entren en un cofre, agáchate y coloca la tolva contra él."
+		"{image:kubejs:textures/quests/atlas/hopper_neck.png width:200 height:113 align:center fit:true}"
+		"Antes de conectar la máquina, echa una piedrecita en el cofre de arriba. Si no llega al de abajo, abre las tolvas una por una. Una señal de redstone puede bloquearlas."
 	]
 	quest.66E91517B379FE16.title: "Tolva"
 	quest.673484CC693D61F0.quest_desc: [
@@ -3649,13 +3670,13 @@
 	]
 	quest.6ACB2CD1D0982CA2.quest_subtitle: "Prueba con un solo tronco"
 	quest.6B327EF0395DA47B.quest_desc: [
-		"¿Necesitas redstone y solo encuentras granito o diorita? En ambas rocas se forman depósitos bastante densos de criolita en Y -70…-10 (tamaño 18)."
-		""
-		"No deja fragmentos en la superficie. Baja a una cueva donde afloren esas rocas y toma muestras con el pico del buscador cada pocos bloques. Si las lecturas bajan, vuelve al punto con más criolita en vez de seguir hasta la roca madre."
-		""
-		"El molino de mano convierte la criolita directamente en polvo de redstone, sin necesidad de cinabrio."
+		"Si todo es granito, busca criolita en profundidad. Sirve para obtener redstone igual que el cinabrio."
+		"&6Y -70 … -10&r  diorita, granito"
+		"{image:kubejs:textures/quests/atlas/sample_cryolite.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · granito    Derecha · mineral&r"
+		"Una pieza entera da 4 de redstone en el molino de Create. También puedes partirla en 7 trozos con roca, lavarlos, molerlos en el molino manual y volver a lavar el polvo."
 	]
-	quest.6B327EF0395DA47B.quest_subtitle: "Granito y diorita en las profundidades"
+	quest.6B327EF0395DA47B.quest_subtitle: "Redstone en el granito"
 	quest.6B327EF0395DA47B.title: "Criolita"
 	quest.6B370BF364CDDA3E.quest_desc: [
 		"La caja de engranajes programable secuencia la rotación en el tiempo: controla con precisión cuánto se mueve o cuánto gira un artilugio."
@@ -3820,14 +3841,14 @@
 	]
 	quest.70B1AC12C3B73185.quest_subtitle: "Interioridades interesantes"
 	quest.70DFA9BB33B8B524.quest_desc: [
-		"Busca afloramientos de riolita, basalto, andesita o dacita. El cobre nativo forma depósitos del mismo tamaño (20) cerca de la superficie (Y 40–100) y en las montañas (Y 100–300)."
-		""
-		"Marca los puntos donde recojas «Cobre Nativo Pequeño»: el desnivel hasta la veta suele ser inferior a 35 bloques, pero puede estar a un lado. Haz clic derecho en varias rocas con el pico del buscador y compara las muestras de cobre."
-		""
-		"¿Aún no tienes pico? Lleva las pepitas a casa y funde tu primer cobre en una vasija pequeña en el horno de pozo."
+		"Guarda hasta el último trocito de cobre. Puedes cocerlos en una vasija pequeña en el horno de pozo sin haber hecho un pico."
+		"&6Y 40 … 300&r  andesita, basalto, dacita, riolita"
+		"{image:kubejs:textures/quests/atlas/sample_native_copper.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · riolita, mineral pobre, normal y rico&r"
+		"Si recoges varios en la misma ladera, márcala y vuelve con un pico del buscador. Prueba también en la pared de la montaña."
 		"{\"text\":\"Ver misión: Fundición de metales\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3A42F619D5B43142/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.70DFA9BB33B8B524.quest_subtitle: "Roca extrusiva sobre y=40"
+	quest.70DFA9BB33B8B524.quest_subtitle: "Cobre para tu primer pico"
 	quest.70DFA9BB33B8B524.title: "Cobre nativo"
 	quest.711B685C4DC7E982.quest_desc: [
 		"El telar teje hilo en tela: hilo de lana, seda de araña, hilo de algodón, hilo de piña, fibra de lino y fibra de yute pueden tejerse. El hilo de lana se teje en tela de lana, que se teje más en lana; la tela de piña es en realidad una variante del cuero."
@@ -3869,11 +3890,9 @@
 	quest.71DE0C4DC2E26005.quest_subtitle: "Entrega garantizada"
 	quest.71DE0C4DC2E26005.title: "Correo exprés"
 	quest.72843FF131D446B7.quest_desc: [
-		"El pico de prospector se cubrió brevemente en el Capítulo 3 — en resumen, encuentras el centro de una veta por el límite entre lecturas «grande» y «enorme»."
-		""
-		"Un método más tosco: si aparecen pepitas de mena en la superficie, una veta correspondiente yace seguro debajo."
-		""
-		"Más adelante en esta línea de misiones conocerás tres herramientas extra de prospección. Caras, pero bien usadas encuentran vetas mucho más rápido."
+		"Desde el trozo de mena sigue una línea recta. Haz clic derecho en la roca con el pico del buscador cada pocos bloques. Si detecta más, sigue avanzando."
+		"Cuando baje la lectura, vuelve al punto más fuerte, gira 90 grados y repite. Prueba a cavar donde ambas pasadas dieron lecturas altas."
+		"El pico puede pasar por alto una veta. Prueba en otro bloque antes de irte. Antes de abrir un túnel, lee los consejos de minería de la Edad del Cobre."
 	]
 	quest.72843FF131D446B7.title: "Prospección"
 	quest.7346528C14F14C00.quest_desc: [
@@ -3901,15 +3920,11 @@
 		"Una bomba mueve fluido hasta 16 bloques; la velocidad escala con la velocidad de rotación."
 	]
 	quest.73D9CB8C59B7F6A6.quest_desc: [
-		"Minar requiere conocimiento — como mínimo, en qué capas de roca se genera tu mena."
-		""
-		"Requiere paciencia — a veces la caza de menas dura horas."
-		""
-		"Requiere suerte — con mala suerte, horas no rinden nada."
-		""
-		"Y si de verdad no lo aguantas más, requiere asistencia — instala un mod de rayos X, si no estás en el servidor de otro."
-		""
-		"De cualquier forma, aquí van algunos consejos. Buena suerte."
+		"Antes de gastar el pico entero buscando estaño en el valle, echa un vistazo a la montaña."
+		"Abre la página de la mena que necesitas. Fíjate en la roca y la altura. Compara las piedras del suelo con la roca que asoma en el acantilado."
+		"{image:kubejs:textures/quests/atlas/intrusive.png width:200 height:113 align:center fit:true}"
+		"Para la casiterita busca granito, diorita o gabro, en ese orden en la foto. Explora la ladera a partir de Y 80."
+		"He colocado las muestras juntas para que puedas compararlas. El color de fondo cambia según la roca."
 	]
 	quest.73D9CB8C59B7F6A6.title: "Guía del minero"
 	quest.7433FA5BE0DC68F5.quest_desc: [
@@ -3942,7 +3957,9 @@
 	]
 	quest.7499A6AE4621A389.title: "Herrería automatizada"
 	quest.7501D3AEC6E52B13.quest_desc: [
-		"Una vez desbloqueado Create, el ventilador sustituye a la esclusa para el lavado de menas: solo echa la materia prima sobre una corriente de aire que haya pasado por agua."
+		"Haz que el ventilador sople a través del agua hacia el depósito. Acércate al depósito y fíjate si llegan gotitas de agua."
+		"{image:kubejs:textures/quests/atlas/ore_splash.png width:200 height:113 align:center fit:true}"
+		"Deja los trozos de mineral con roca sobre el depósito y espera a que se laven. Si el ventilador aspira el aire, invierte el giro."
 	]
 	quest.75045CB20541CA03.quest_desc: [
 		"El embudo de latón mejora el embudo de andesita: una pila entera por salida, cantidades de entrada/salida libremente ajustables y filtrado de objetos."
@@ -4000,14 +4017,14 @@
 		"Una cesta tiene una cara abierta, arriba por defecto, orientada según cómo la coloques. Aspira automáticamente drops a un bloque de esa cara."
 	]
 	quest.75A03C25A18922C3.quest_desc: [
-		"El caolín no depende de una roca concreta. Busca mesetas o tierras altas con una temperatura media de al menos 18 °C y un nivel de agua subterránea de al menos 300. Los depósitos son planos (tamaño horizontal 18) y el intervalo Y -7…1 se mide respecto al suelo, no al mundo."
-		""
-		"Busca el lirio de sangre y levanta el césped de alrededor con una pala para encontrar arcilla de caolín roja, rosa o blanca."
-		""
-		"Lleva bastante: solo una parte se convierte en polvo de caolinita al calentarla. Guarda también grafito en polvo para hacer arcilla refractaria."
+		"Lleva una pala a tierras altas cálidas y húmedas. Busca una temperatura media anual de al menos 18°C y aguas subterráneas de 300 o más. Párate si ves un lirio de sangre como este."
+		"{image:kubejs:textures/quests/atlas/sample_flower.png width:200 height:113 align:center fit:true}"
+		"Levanta el césped junto a las flores y comprueba los bloques de alrededor. Los tres colores de abajo son arcilla de caolín."
+		"{image:kubejs:textures/quests/atlas/sample_kaolin.png width:200 height:113 align:center fit:true}"
+		"Solo parte de la arcilla da polvo de caolinita al cocerla. Lleva de sobra para hacer arcilla refractaria con grafito."
 		"{\"text\":\"Ver misión: Templado mil veces\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"008E955FDCA4F0CB/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.75A03C25A18922C3.quest_subtitle: "Tierras altas tropicales, superficie, sobre 18°C, más de 300mm de lluvia"
+	quest.75A03C25A18922C3.quest_subtitle: "Busca el lirio de sangre"
 	quest.75A03C25A18922C3.title: "Caolinita"
 	quest.75A6E4F55999EF2B.quest_desc: [
 		"&6A mano&r  Combina una ración de harina de cereal en buen estado con un cubo de madera con agua dulce. Gastas 100 mB y obtienes una masa. Caliéntala a 200°C. Recoge el pan plano ya cocido para completar la tarea."
@@ -4096,7 +4113,7 @@
 		"Los marcos de tejado se hacen de madero y palos, y también vienen en formas de losa y escalera."
 	]
 	quest.7825FFB55A09E054.quest_desc: [
-		"Paso uno: rompe la mena en trozos de mena rocosos con un martillo."
+		"Combina un martillo y una mena normal de cobre nativo en la cuadrícula. Saldrán cinco trozos de cobre con roca. Con esa tanda ya puedes probar el canal."
 	]
 	quest.7825FFB55A09E054.quest_subtitle: "Lavado de menas, paso uno"
 	quest.7825FFB55A09E054.title: "Hora del martillo"
@@ -4302,15 +4319,18 @@
 	quest.7BF9BE06D63A303D.quest_subtitle: "El 80% que no era ignífugo se ha ido"
 	quest.7BF9BE06D63A303D.title: "Absolutamente ignífugo"
 	quest.7C09A11E0000ED01.quest_desc: [
-		"El titanio es el metal clave de Create: Aeronautics — sin cohetes sin él. Sus vetas son muy raras, generándose en diabasa, basalto, diorita y granito en y=-60 a 30."
-		""
-		"Los indicadores superficiales de titanio también son raros. La forma fiable es localizar la veta con una varilla de prospección, luego montar un taladro mineral y dejar que Create lo bombee seco por ti."
+		"Para picar a mano busca bloques como el de la foto. Pueden aparecer en estas cuatro rocas."
+		"&6Y -60 … 30&r  basalto, diorita, gabro, granito"
+		"{image:kubejs:textures/quests/atlas/sample_titanium.png width:200 height:113 align:center fit:true}"
+		"&7Izquierda · gabro    Derecha · mineral&r"
+		"La perforadora de Create necesita un yacimiento aparte. Compruébalo con la vara de prospección antes de montar nada. Un bloque de mena a tus pies no garantiza un yacimiento. Sobre una veta apta, instala la broca y dale giro. Obtendrás 2 menas por ciclo."
 	]
-	quest.7C09A11E0000ED01.quest_subtitle: "Vetas raras en diabasa, basalto, diorita y granito"
+	quest.7C09A11E0000ED01.quest_subtitle: "También hay titanio en el gabro"
 	quest.7C09A11E0000ED01.title: "Mena de titanio"
 	quest.7C0FA3B0CBA1DA56.quest_desc: [
-		"Coloca una esterilla de secado al aire libre por la mañana y usa fruta fresca sobre ella. La lluvia reinicia el secado, así que vigila el tiempo."
-		"Recoge la fruta seca para guardarla. También puedes encurtir la fruta fresca directamente. Séllala primero en salmuera y después en vinagre. El secado es opcional."
+		"Saca las esterillas al sol a primera hora de un día despejado. Haz clic derecho en cada una con una pieza de fruta fresca."
+		"{image:kubejs:textures/quests/atlas/store_mat.png width:200 height:113 align:center fit:true}"
+		"La fruta tarda 12 horas de juego en secarse. Si llueve, la cuenta vuelve a empezar. Durante las lluvias puedes pasar la fruta fresca por salmuera y luego encurtirla sin secarla antes."
 	]
 	quest.7C0FA3B0CBA1DA56.title: "Fruta"
 	quest.7D0409D7EA05406D.quest_desc: [
@@ -4342,14 +4362,14 @@
 	quest.7DBE6817E1F6E30F.quest_subtitle: "La suavidad vence a la dureza"
 	quest.7DBE6817E1F6E30F.title: "Resorte"
 	quest.7E07F5E0C5A3983A.quest_desc: [
-		"¿Buscas hierro? Si ves rocas volcánicas como riolita, basalto, andesita o dacita, busca hematita cerca de la superficie (Y 10–90) o en las montañas (Y 90–250). Ambos depósitos son de tamaño 20."
-		""
-		"Si ves «Hematita pequeña» en el suelo, recorre la ladera a la misma altura y usa el pico del buscador cada pocos bloques. Vuelve al punto con la mayor muestra y prueba cuesta arriba y cuesta abajo."
-		""
-		"Lleva hematita y carbón vegetal al bajo horno. Para obtener hierro forjado no basta con verter metal en un molde."
+		"Recorre una pared de basalto y comprueba las manchas rojizas, tanto al pie como más arriba."
+		"&6Y 10 … 250&r  andesita, basalto, dacita, riolita"
+		"{image:kubejs:textures/quests/atlas/sample_hematite.png width:200 height:113 align:center fit:true}"
+		"&7De izquierda a derecha · riolita, mineral pobre, normal y rico&r"
+		"Echa la mena y el carbón vegetal juntos en la forja de reducción. Si echas solo la mena, te puedes pasar la noche esperando."
 		"{\"text\":\"Ver misión: Guía del bajo horno\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A894FCB5BD3AFC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
-	quest.7E07F5E0C5A3983A.quest_subtitle: "Roca extrusiva, cerca de la superficie"
+	quest.7E07F5E0C5A3983A.quest_subtitle: "Hierro en roca volcánica"
 	quest.7E07F5E0C5A3983A.title: "Hematites"
 	quest.7E16777BC2F51A44.quest_desc: [
 		"Coloca 27 ladrillos de horno de coque en un cubo 3x3x3 y haz clic derecho en el centro de cualquier cara con el martillo de ingeniero — ese es el horno de coque. Convierte troncos en carbón vegetal con 250 mB de creosota, o carbón bituminoso y lignito en coque con 500 mB de creosota."
@@ -4912,11 +4932,11 @@
 	quest.436FA5779CCC1FE4.quest_subtitle: "Cocción por lotes, hasta 128 piezas"
 	quest.436FA5779CCC1FE4.title: "El horno y el fogón"
 	quest.5E1A2B3C4D5E6F70.quest_desc: [
-		"Los ladrillos de adobe son el material de pared más barato para una bodega: haz clic derecho en tierra con un cántaro o barril de agua fresca para obtener barro, mézclalo con paja para fabricar ladrillos de adobe húmedos y déjalos endurecer al aire un día (la lluvia impide el secado)."
-		""
-		"Cuatro ladrillos forman un bloque de adobe: aislamiento comparable al de la piedra, y toda la cadena no requiere herramientas de metal. Puedes acumular todas las paredes de tu bodega antes de tu primer pico de cobre."
-		""
-		"Para producir en masa, los ladrillos húmedos se secan en el ahumadero, o con un ventilador de Create soplando sobre fuego para secar un stack entero de una vez."
+		"Puedes empezar la bodega antes de tener un pico de cobre. Moja la tierra con agua dulce y recoge el barro. Un bloque de barro y una unidad de paja dan cuatro ladrillos húmedos."
+		"Extiéndelos en el suelo. De derecha a izquierda se ven los ladrillos húmedos, los secos y el bloque para la pared."
+		"{image:kubejs:textures/quests/atlas/store_mud.png width:200 height:113 align:center fit:true}"
+		"Déjalos un día entero con tiempo despejado. Recógelos y junta cuatro para hacer un bloque. Si no para de llover y tienes un ahumador, sécalos ahí."
+		"Un bloque entero de adobe aísla tan bien como la piedra común."
 	]
 	quest.5E1A2B3C4D5E6F70.quest_subtitle: "Aislamiento sin un solo lingote"
 	quest.5E1A2B3C4D5E6F70.title: "Adobe y paredes de bodega"
@@ -5806,4 +5826,9 @@
 	quest.1E988359FD5A5E6A.quest_subtitle: "Velocidad y esfuerzo"
 	quest.683C3DDCD3FC40C5.title: "Mochila sofisticada"
 	quest.683C3DDCD3FC40C5.quest_subtitle: "Manos libres en el campamento"
+	quest.02079461CB4F1A98.quest_subtitle: "Primero encurte la comida"
+	quest.11FCBEA058E78F53.quest_subtitle: "El pan arriba, la leña abajo"
+	quest.3270EADED45FCD0F.quest_subtitle: "Aún queda barro"
+	quest.73D9CB8C59B7F6A6.quest_subtitle: "Elige la montaña antes de picar"
+	quest.72843FF131D446B7.quest_subtitle: "Cruza dos líneas de sondeo"
 }

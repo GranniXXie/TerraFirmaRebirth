@@ -47,7 +47,7 @@
 			}]
 			tasks: [{
 				id: "6AE1200E2E3764EE"
-				icon: { id: "minecraft:dark_oak_log" }
+				icon: { id: "tfc:wood/log/oak" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:log_pile_logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]

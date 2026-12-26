@@ -22,6 +22,12 @@ def read(path: Path) -> str:
     return path.read_text(encoding="utf-8-sig")
 
 
+def comparable(path: str, lang: str) -> str:
+    """Leave shared photos untouched. UI photos can show the local game language."""
+    if path.startswith("textures/quests/atlas/ui_") and path.endswith(f"_{lang}.png"):
+        return path.removesuffix(f"_{lang}.png") + "_{locale}.png"
+    return path
+
 
 def book_layout(lang, s, graph, errors):
     """Check the book per objective. An image count alone can hide swapped diagrams."""
@@ -49,8 +55,11 @@ def book_layout(lang, s, graph, errors):
             if not hit or ".." in hit[1] or not hit[1].startswith("textures/"):
                 errors.append(f"{lang} {qid} invalid image directive {line[:100]}")
                 continue
-            images.append(line)
-            if lang != LANGS[0]:
+            name = hit[1]
+            if name.startswith("textures/quests/atlas/ui_") and not name.endswith(f"_{lang}.png"):
+                errors.append(f"{lang} {qid} wrong screen language {name}")
+            images.append(line.replace(name, comparable(name, lang)))
+            if lang != LANGS[0] and name == comparable(name, lang):
                 continue
             p = ASSETS / "kubejs" / hit[1]
             if not p.is_file():
@@ -61,7 +70,7 @@ def book_layout(lang, s, graph, errors):
             height = int.from_bytes(head[20:24], "big")
             if head[:8] != b"\x89PNG\r\n\x1a\n" or width * height == 0:
                 errors.append(f"{lang} {qid} not a usable PNG {p.name}")
-            elif "/workshop/" in hit[1] and abs(width * int(hit[3]) / (height * int(hit[2])) - 1) > 0.03:
+            elif ("/workshop/" in name or "/atlas/" in name) and abs(width * int(hit[3]) / (height * int(hit[2])) - 1) > 0.03:
                 errors.append(f"{lang} {qid} distorted illustration {p.name}")
         result[qid] = images
     for qid in sorted(set(graph) ^ set(result)):
@@ -153,9 +162,10 @@ def main() -> int:
             if layout.get(qid) != lines:
                 errors.append(f"{lang} {qid} different images, order or display size")
         images = re.findall(r"{image:kubejs:([^ }\n]+)", s)
+        counts_by_scene = collections.Counter(comparable(name, lang) for name in images)
         if refimages is None:
-            refimages = collections.Counter(images)
-        if collections.Counter(images) != refimages:
+            refimages = counts_by_scene
+        if counts_by_scene != refimages:
             errors.append(f"Illustration mismatch in {lang}")
         for name in set(images):
             if not (ASSETS / "kubejs" / name).is_file():

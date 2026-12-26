@@ -622,7 +622,7 @@
 			}]
 			tasks: [{
 				id: "41CD490C2271BED5"
-				icon: { id: "minecraft:dark_oak_log" }
+				icon: { id: "tfc:wood/log/oak" }
 				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:log_pile_logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
