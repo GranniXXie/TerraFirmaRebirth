@@ -2348,7 +2348,7 @@
 		"Want one bucket to start with? Make six ordinary batches. That's 480 mB each of plant oil and ethanol for 960 mB of biodiesel. Save another 100 mB of ethanol."
 		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_ports.png width:200 height:113 align:center fit:true}"
 		"Transfer the product to a tank. Empty the refinery or use a second one. Feed biodiesel and the reserved ethanol into opposite ends. Change the catalyst to HOP graphite dust."
-		"For 6,400 FE the refinery uses 900 mB of biodiesel and 100 mB of ethanol. Collect a full bucket of high-power biodiesel and tick this page. Save the spare 60 mB of ordinary fuel for next time."
+		"For 6,400 FE the refinery uses 900 mB of biodiesel and 100 mB of ethanol. Collect a full bucket of High-Cetane Biodiesel and tick this page. Save the spare 60 mB of ordinary fuel for next time."
 		"Ordinary biodiesel runs generators and engines. The extra step pays off for superheating burners and fuelling rockets from your farm."
 	]
 	quest.3DD999F93EBE72F0.quest_subtitle: "A bucket for an airfield without oil wells"
@@ -5159,7 +5159,7 @@
 	task.2FD61247CB8D3B16.title: "Please read the following, then click Confirm"
 	task.2FFC3B735F48DBC2.title: "Please read the following, then click Confirm"
 	task.308F9E18DFB02CE2.title: "Please read the following, then click Confirm"
-	task.318FFC3DB2DC6DD9.title: "Set Your Spawn on a Straw Bed"
+	task.318FFC3DB2DC6DD9.title: "Look at the finished straw bed"
 	task.32CE649B88C52E5A.title: "Any Mud Brick"
 	task.32D6E1227EB18AB2.title: "Please read the following, then click Confirm"
 	task.3304C6033C4A0CD6.title: "Please read the following, then click Confirm"

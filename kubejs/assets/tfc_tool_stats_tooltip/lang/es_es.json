@@ -1,0 +1,10 @@
+{
+  "tooltip.tfc_tool_stats_tooltip.header": "Atributos de la herramienta",
+  "tooltip.tfc_tool_stats_tooltip.tier": "Nivel %s",
+  "tooltip.tfc_tool_stats_tooltip.durability": "Durabilidad %s / %s",
+  "tooltip.tfc_tool_stats_tooltip.mining_speed": "Eficiencia %s",
+  "tooltip.tfc_tool_stats_tooltip.mining_speed_bonus": "Eficiencia %s → %s",
+  "tooltip.tfc_tool_stats_tooltip.forging_bonus": "Bonificación de forja %s",
+  "tooltip.tfc_tool_stats_tooltip.durability_bonus": "Probabilidad de conservar durabilidad %s",
+  "tooltip.tfc_tool_stats_tooltip.damage_bonus": "Multiplicador de daño %s"
+}

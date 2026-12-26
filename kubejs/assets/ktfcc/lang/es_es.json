@@ -1,0 +1,12 @@
+{
+  "tooltip.ktfcc.caterpillar": "A veces aparece al cosechar coles.",
+  "tooltip.ktfcc.straw_hat": "Con el sombrero puesto, la hierba da más paja.",
+  "tooltip.ktfcc.shawarma_spit": "Pon una fuente de calor debajo del asador.",
+  "tooltip.ktfcc.oil_pot": "Se puede llenar de aceite.",
+  "ktfcc.tooltip.food_trait.cellar_preserved": "Conservado en bodega",
+  "ktfcc.tooltip.food_trait.cellar_preserved_2": "Conservado en bodega",
+  "ktfcc.tooltip.food_trait.cellar_preserved_3": "Conservado en bodega",
+  "ktfcc.tooltip.food_trait.shawarma_cooked": "Asado en el espetón",
+  "ktfcc.tooltip.can_place_on_wooden_bowl": "Se puede poner en un cuenco de madera colocado en el suelo",
+  "ktfcc.tooltip.pick_fruit": "Haz clic derecho en el frutal para recoger la fruta"
+}

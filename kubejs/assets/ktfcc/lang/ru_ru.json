@@ -1,0 +1,12 @@
+{
+  "tooltip.ktfcc.caterpillar": "Иногда выпадает при сборе капусты.",
+  "tooltip.ktfcc.straw_hat": "Наденьте шляпу, чтобы собирать больше соломы с травы.",
+  "tooltip.ktfcc.shawarma_spit": "Под вертелом нужен источник тепла.",
+  "tooltip.ktfcc.oil_pot": "Можно наполнить жидким маслом.",
+  "ktfcc.tooltip.food_trait.cellar_preserved": "Хранится в погребе",
+  "ktfcc.tooltip.food_trait.cellar_preserved_2": "Хранится в погребе",
+  "ktfcc.tooltip.food_trait.cellar_preserved_3": "Хранится в погребе",
+  "ktfcc.tooltip.food_trait.shawarma_cooked": "Приготовлено на вертеле",
+  "ktfcc.tooltip.can_place_on_wooden_bowl": "Можно положить в деревянную миску на земле",
+  "ktfcc.tooltip.pick_fruit": "Нажмите ПКМ по фруктовому дереву, чтобы собрать плоды"
+}

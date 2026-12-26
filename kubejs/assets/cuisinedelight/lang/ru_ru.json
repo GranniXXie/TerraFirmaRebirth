@@ -1,0 +1,11 @@
+{
+  "cuisinedelight.tooltip.bad": "Несъедобно",
+  "cuisinedelight.tooltip.burnt": "Ингредиент сгорел (%s)",
+  "cuisinedelight.tooltip.creative": "Только для показа",
+  "cuisinedelight.tooltip.good": "Ингредиент готов (%s)",
+  "cuisinedelight.tooltip.overcooked": "Ингредиент пережарен (%s)",
+  "cuisinedelight.tooltip.raw": "Ингредиент сыроват (%s)",
+  "cuisinedelight.tooltip.score": "Качество %s%%",
+  "cuisinedelight.tooltip.shift": "Нажмите Shift, чтобы узнать о приготовлении",
+  "cuisinedelight.tooltip.size": "Размер порции %s"
+}
