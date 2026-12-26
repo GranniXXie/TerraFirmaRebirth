@@ -1,0 +1,35 @@
+{
+  "start": {
+    "type": "item_display",
+    "items": [
+      {
+        "id": "tfc:powder/saltpeter"
+      },
+      {
+        "id": "tfc:powder/sulfur"
+      }
+    ]
+  },
+  "fertilizer": {
+    "type": "crafting",
+    "recipe": "crafting/fertilizer"
+  },
+  "gunpowder": {
+    "type": "crafting",
+    "recipe": "tfc:crafting/gunpowder"
+  },
+  "gunpowder_graphite": {
+    "type": "item_display",
+    "items": [
+      {
+        "id": "tfc:ore/sulfur"
+      },
+      {
+        "id": "tfcorewashing:chunks_sulfur"
+      },
+      {
+        "id": "tfcorewashing:dirty_dust_sulfur"
+      }
+    ]
+  }
+}

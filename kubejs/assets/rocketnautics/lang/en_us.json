@@ -3,7 +3,7 @@
   "tooltip.tfcr.sputnik.graph": "Runs a Lua node graph every tick — read sensors,",
   "tooltip.tfcr.sputnik.controls": "control thrusters, send radio packets and more.",
   "tooltip.tfcr.sputnik.editor": "Right-click to open the node editor.",
-  "block.rocketnautics.rocket_thruster.summary": "Supply _diesel, gasoline or high-power biofuel_. Lava fuels the jetpack, not this engine.",
+  "block.rocketnautics.rocket_thruster.summary": "Supply _diesel, gasoline or High-Cetane Biodiesel_. This engine rejects ordinary biodiesel and lava. Save lava for your jetpack.",
   "block.rocketnautics.booster_thruster.summary": "Stack _coal blocks_ without gaps behind the nozzle. Set thrust before ignition. Cutting the signal will not stop the burn.",
   "block.rocketnautics.rcs_thruster.funny": "A short pulse is enough to start a turn.",
   "block.rocketnautics.rcs_thruster.summary": "Control with adjacent _redstone_ or a computer. The thrust limit rises with altitude. No compressed-air line is required.",

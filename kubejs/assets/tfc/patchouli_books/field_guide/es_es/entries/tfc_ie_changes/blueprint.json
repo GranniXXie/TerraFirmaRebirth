@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Elige el plano de componentes o moldes para la mesa de trabajo. Los electrodos de grafito se fabrican con la embotelladora. El plano antiguo está desactivado."
+      "text": "Comprueba qué plano requiere la mesa de trabajo para cada pieza o molde. El antiguo plano de electrodos está desactivado. Usa el plano de moldes para hacer uno para barras."
     },
     {
       "type": "patchouli:crafting",
@@ -17,7 +17,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Instala el electrodo en el horno de arco. Se desgasta, así que revisa la receta de la embotelladora y prepara repuestos."
+      "text": "La embotelladora usa un molde para barras, 4 de polvo de grafito y un cubo de creosota por electrodo. Reutiliza el molde dos veces más. El horno de arco lleva tres electrodos. Cámbialos al desgastarse."
     }
   ],
   "read_by_default": true,

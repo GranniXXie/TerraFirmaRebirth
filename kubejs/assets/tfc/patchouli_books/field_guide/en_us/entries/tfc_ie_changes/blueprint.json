@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Choose the correct blueprint for components or molds at the workbench. Use the bottling machine for graphite electrodes. The old electrode blueprint is disabled."
+      "text": "Check which blueprint the Engineer’s Workbench needs for the part or mold. The old electrode blueprint is disabled. For graphite electrodes, use the molds blueprint to make a rod mold."
     },
     {
       "type": "patchouli:crafting",
@@ -17,7 +17,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Install the electrode in the arc furnace. It wears out, so check the bottling recipe and make spares."
+      "text": "Feed a rod mold, four HOP Graphite Dust and one bucket of creosote to the Bottling Machine. Collect one electrode and reuse the mold twice more. The arc furnace takes three electrodes. Replace worn ones."
     }
   ],
   "read_by_default": true,

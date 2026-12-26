@@ -1,0 +1,5 @@
+Chemical Ingredients
+6.022×10²³
+Check whether you have TFC ore or a chunk from the washing line before choosing a machine.<br>
+<&fertilizer>One piece of TFC saltpeter in a quern yields four dust. A <link;crusher;Crusher> can also recover saltpeter dust from sandstone. Use it for fertilizer and save some as a catalyst for <link;industrial_fluids;biodiesel;biodiesel>.<br>
+<&gunpowder> <&gunpowder_graphite> Put TFC sulfur ore in Create’s Millstone for four sulfur per piece.<br>For sulfur chunks from ore washing, use the quern first and wash the resulting dirty dust.<br>Check what you found at a <link;mineral_deposits;mineral deposit>. If you run it through a <link;crusher;Crusher>, leave room for by-products.

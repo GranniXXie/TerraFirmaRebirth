@@ -42,7 +42,7 @@
     {
       "type": "patchouli:text",
       "title": "Metals & Smithing",
-      "text": "Check metal units before casting andesite alloy. A new ore grade changes the proportions.$(br2)Check anvil tiers for transmission parts. For graphite electrodes, look up pressing the powder. Keep steel blocks separate from sheetmetal.$(br2)$(l:tfcr/pack_changes#steel_parts)Steel block counts$()"
+      "text": "Check ore units before casting andesite alloy. Check anvil tiers for transmission parts.$(br2)Make graphite electrodes in the Bottling Machine with a rod mold, four HOP Graphite Dust and one bucket of creosote. Reuse the mold.$(br2)$(l:tfcr/pack_changes#steel_parts)Steel block counts$()"
     },
     {
       "type": "patchouli:text",
@@ -52,12 +52,12 @@
     {
       "type": "patchouli:text",
       "title": "Create Integration",
-      "text": "Start with one mill. Clear its output before feeding bulk material. Run one item through an assembly line and give scrap an exit too.$(br2)Use trains for long trips. See the moving structures quests for hoists and cables, or $(l:tfcr/flight_plans)flight plans$() to copy a vehicle."
+      "text": "Run one item through a Millstone. Give the output and by-products a way out.$(br2)Use trains for long hauls. For a lifting platform, see the Rope Pulley in Contraptions. To lower a basket from an airship, see the Rope Winch in Aeronautics. To copy a craft, see $(l:tfcr/flight_plans)Flight Plans$()."
     },
     {
       "type": "patchouli:text",
       "title": "Aeronautics & Space",
-      "text": "Practise assembly, balance and landing with a small balloon. Add propellers, avionics and a timetable later. Keep falling blocks off the hull.$(br2)For the Moon, plan propulsion, fuel and a return trip. Check titanium, alloys and lunar rock recipes.$(br2)$(l:tfcr/flight_plans)Copy a vehicle$()"
+      "text": "Practise landing with a balloon. Keep gravel off the hull. Overworld pressure hits zero at Y 1800. Balloons and ordinary propellers cannot reach the Moon.$(br2)Pack a rocket thruster and return fuel. Keep one shattered regolith block. Combine four others and crush the whole block for Moon Dust.$(br2)$(l:tfcr/flight_plans)Copy a vehicle$()"
     },
     {
       "type": "patchouli:text",

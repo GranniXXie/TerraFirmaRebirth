@@ -1,0 +1,5 @@
+Nuevas menas
+Roca y profundidad
+<&alu>Para obtener §laluminio§r, busca bauxita en rocas sedimentarias o metamórficas. Prueba en Y 48 a 100 o en Y -64 a 32. Los filones profundos tienen más mena rica.<br>
+<&lead>El §lplomo§r sirve para acumuladores. Busca galena en rocas metamórficas e ígneas entre Y 32 y 75 o entre Y -80 y 20.<br>
+<&uranium>Para el §luranio§r, usa el pico de prospección en rocas metamórficas o ígneas extrusivas entre Y -80 y 20. La uraninita no deja muestras en la superficie. Un bloque de uranio da calor al <link;thermoelectric_generator;generador termoeléctrico;start>.

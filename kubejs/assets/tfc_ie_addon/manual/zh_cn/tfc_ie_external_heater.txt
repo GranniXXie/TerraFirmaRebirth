@@ -1,4 +1,4 @@
 电坩埚？
 甚至比那还强！
-本模组并没有电坩埚，但外置加热器可以像木炭炉一样加热坩埚。<br>
+把外置加热器紧贴坩埚放好，给加热器接电。先让它攒过 3,200 FE，再看坩埚升温。<br>
 以<config;i;crucibleExternalHeaterFEPerTick>IF/t的能耗，它能把坩埚一路加热到<config;i;crucibleExternalHeaterTemperature>°C。

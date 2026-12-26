@@ -138,5 +138,6 @@
   "tag.item.tfc.rabbit_food": "Alimentos para conejos",
   "tag.item.tfc.sheep_food": "Alimentos para ovejas",
   "tag.item.tfc.yak_food": "Alimentos para yaks",
-  "block.tfc.metal.block.steel": "Bloque revestido de acero"
+  "block.tfc.metal.block.steel": "Bloque revestido de acero",
+  "block.tfc.power_loom": "Telar de eje de madera"
 }

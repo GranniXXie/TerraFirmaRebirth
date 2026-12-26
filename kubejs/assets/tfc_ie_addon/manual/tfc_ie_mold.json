@@ -1,0 +1,17 @@
+{
+  "sheet": {
+    "type": "blueprint",
+    "recipe": "tfc_ie_addon:blueprint/mold_sheet"
+  },
+  "block": {
+    "type": "item_display",
+    "items": [
+      {
+        "id": "tfc_ie_addon:mold_sheet"
+      },
+      {
+        "id": "immersiveengineering:mold_rod"
+      }
+    ]
+  }
+}

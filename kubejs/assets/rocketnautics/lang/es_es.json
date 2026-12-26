@@ -5,7 +5,7 @@
   "tooltip.tfcr.sputnik.editor": "Haz clic derecho para abrir el editor de nodos.",
   "block.rocketnautics.rocket_thruster": "Propulsor de cohete",
   "block.rocketnautics.rocket_thruster.funny": "Convierte _combustible_ en ruido y esperanza.",
-  "block.rocketnautics.rocket_thruster.summary": "Alimenta el depósito con _diésel, gasolina o biocombustible de alta potencia_. La lava sirve para la mochila, no para este motor.",
+  "block.rocketnautics.rocket_thruster.summary": "Usa _diésel, gasolina o biodiésel de alto cetanaje_. El motor rechaza el biodiésel normal y la lava. Reserva la lava para la mochila.",
   "block.rocketnautics.creative_thruster": "Propulsor creativo",
   "block.rocketnautics.creative_thruster.funny": "La termodinámica se ha tomado el día libre.",
   "block.rocketnautics.creative_thruster.summary": "En creativo, usa una señal de _redstone_ para regular el empuje sin gastar combustible.",

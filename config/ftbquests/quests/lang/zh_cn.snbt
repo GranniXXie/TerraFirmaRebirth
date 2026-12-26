@@ -39,21 +39,19 @@
 	chapter_group.7230BCDFA3557B8C.title: "任务主线：你与群峦星"
 	chapter_group.787619235D44E5B6.title: "机械动力与沉浸工程"
 	quest.00572026F4A12262.quest_desc: [
-		"从矿工指南的钛矿开始，把钛矿石送进电弧炉，先拿到钛锭。下一项合金任务要两种材料：钛合金和钛板，别把钛锭全拿去做合金。"
-		""
-		"备齐后，按 JEI 的配方准备火箭发动机和钛合金喷管，再看本章的控制与分离部件。"
-		""
-		"出发前先对照《航天服》检查航天头盔和宇航喷气背包，另存一份世界备份再试飞。"
+		"飞艇飞到一千多格就不肯再爬了？再添气囊也没用，主世界到了 Y 1,800 就没有气压，普通旋翼也推不动。真正要去深空，得带上在真空里也能用的推进器。"
+		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
+		"我会先留一小块地方试单台火箭发动机。找钛，炼合金，装发动机，再把发动机旁边的供油、停机和控制练熟。箭体越小，接错一根管也越好找。"
+		"载人前另存一份世界备份。头盔要有气源，喷气背包要有熔岩，箭体油箱装的却是燃油。先在地面把这三件事分清楚。"
 		"{\"text\":\"查看任务：钛\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"34FFDE76B445328D/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.00572026F4A12262.quest_subtitle: "我们的目标是星辰大海..."
 	quest.00572026F4A12262.title: "机械动力：宇航学"
 	quest.0067038823493751.quest_desc: [
-		"机械手在动态结构上不能执行配方，只能模仿玩家行为。但是不消耗应力。"
-		""
-		"如果机械手的过滤器上设置了动态结构的容器内存在的物品，它就会在动态结构移动时自动使用这些物品。"
-		""
-		"如果动态结构上有容器，机械手破坏方块的掉落物就会被转移到容器里。"
+		"想让锯子后面跟个种树的？把机械手朝下装，切到使用模式，过滤格点上想种的树苗。箱子里还得放一批同种树苗，过滤格那张图可长不出树。"
+		"{image:kubejs:textures/quests/atlas/jd_plant.png width:200 height:113 align:center fit:true}"
+		"先让它从一块能种树的土上走过去。手伸到地面，树苗才种得下去。树苗没少，就检查高度、过滤格和箱子有没有粘上。"
+		"{image:kubejs:textures/quests/atlas/jd_planted.png width:200 height:113 align:center fit:true}"
 	]
 	quest.0079DF1195F93142.quest_desc: [
 		"想焊双锭却找不到好用的石头？硼砂也能做助焊剂。看清楚脚下的字，是黏土岩，光挖黏土可没用。"
@@ -113,20 +111,33 @@
 	quest.014E3312B13E7457.quest_subtitle: "在沉积岩里找铁"
 	quest.014E3312B13E7457.title: "磁铁矿"
 	quest.01528A1A4E1B74CC.quest_desc: [
-		"这两种过滤器可用于带有过滤器槽的设备，以增加其过滤项，二者都可以直接通过jei拖动来添加物品。"
-		""
-		"列表过滤器可以过滤18个任意物品，而属性过滤器过滤的是有相同属性的一类物品。可以通过堆叠过滤器来复制配置。"
-		""
-		"太多的过滤项可能会导致tps降低，使游戏卡顿提升！"
+		"两个过滤器中间都放羊毛。左右各一粒铁，做列表过滤器。换成两粒黄铜，做属性过滤器。"
+		"只收铜锭、铜板和铜线，拿列表过滤器右键，填上三件样品，选允许。最多能列 18 种。只想把这三样挡在外面，就改成拒绝。"
+		"想收一整类东西，给属性过滤器放一件样品，从它列出的属性里挑。最后别忘了把设好的过滤器装到黄铜漏斗或智能溜槽上。"
+		"{image:kubejs:textures/quests/atlas/jd_brassfunnel.png width:200 height:113 align:center fit:true}"
 	]
 	quest.01A897954EAC215B.quest_desc: [
 		"从本地石材做起。用群峦平滑石台阶当轨枕，平滑玄武岩台阶就行。"
 		"{image:kubejs:textures/quests/workshop/sleepers.png width:200 height:113 align:center fit:true}"
 		"把台阶送过两次机械手，每次装 1 粒铁或锌，最后用动力冲压机压成轨道。只有一只机械手也行，让半成品回来再装一次。"
 		"先放下第一截轨道。手持轨道右键起点，走到终点，检查曲线预览，再右键铺设。"
+		"{image:kubejs:textures/quests/atlas/jd_tracks.png width:200 height:113 align:center fit:true}"
+		"这一版一段最多铺 32 格。先试一段直线，再拐弯。要把弯拉得更舒展，确认前按住疾跑键看看预览怎么变。"
+		"{image:kubejs:textures/quests/atlas/jd_bend.png width:200 height:113 align:center fit:true}"
+		"副手拿着合适的铺路方块，还能顺便铺路基。搭高架前先看一眼副手，免得辛苦攒的漂亮石材全铺在桥底下。"
 	]
-	quest.01C4BFE307119D2B.quest_desc: ["2x2x2放置八个窑砖，用工程师锤右击就成了合金窑。它能够支持简单合金的制作，但无法用物流方法输入输出。"]
-	quest.01FFB92709ABF783.quest_desc: ["沉浸工程是一种注重于构建多方块机器的mod，模组的最终目标是搭建终极的熔炼厂：电弧炉。在建造它的过程中将能够解锁一些机器和物品以优化你的游戏体验。"]
+	quest.01C4BFE307119D2B.quest_desc: [
+		"先拿一块窑砖，任务就能认。真要开窑，得凑 8 块砌成 2×2×2 的实心方块，用工程师锤右键侧面的砖。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_alloy_smelter_layout.png width:200 height:113 align:center fit:true}"
+		"炉门出来就可以加燃料了。想拉中压线？两个原料格各放一枚普通金锭和银锭，一炉出两枚琥珀金锭。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_alloy_smelter_ready.png width:200 height:113 align:center fit:true}"
+		"先看清金、银锭上有没有劣质标记。掺了劣质锭，这一炉可能就成未知金属了。"
+	]
+	quest.01FFB92709ABF783.quest_desc: [
+		"挑块能绕着机器走一圈的空地。第一座焦炉不用接电，开炉后拿杂酚油泡木材，就能给作坊添两张工程师的台子。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_coke_oven_ready.png width:200 height:113 align:center fit:true}"
+		"等钢攒起来，再把电接到金属冲压机上。你要是冲着电弧炉来的，焦炉可别急着拆，做电极还得找它要油。"
+	]
 	quest.01FFB92709ABF783.title: "欢迎来到沉浸工程"
 	quest.02079461CB4F1A98.quest_desc: [
 		"&6这回把醋留在桶里&r　先看马铃薯上有没有「酸渍」。只有「卤渍」的话，先去上一页做酸渍。取出酸渍好的 8 个马铃薯，另备 1,000 mB 醋。每个要浸在 125 mB 醋里。"
@@ -149,10 +160,19 @@
 		"{image:kubejs:textures/quests/workshop/plaster.png width:200 height:113 align:center fit:true}"
 		"&6台阶和楼梯&r　图中左边是未染色的砖，中间用白色，右边用蓝色。每个砖块用 25 mB 相应染液在大桶里密封，染好后再选台阶或楼梯模式凿。想要浅色台阶也要先染白，未染砖和白砖是两种方块。"
 	]
-	quest.024C7F4406D16A26.quest_desc: ["理包机必须连接到容器才能工作。它在被红石信号激活后会将连接容器中的包裹合并成一个，有助于解决不同来源包裹的运送顺序不同导致的合成配方混乱。"]
+	quest.024C7F4406D16A26.quest_desc: [
+		"一张单子的木棍从一号库来，木板从二号库来。中途插进别人订的一箱石头，到了动力合成器就乱套了。"
+		"{image:kubejs:textures/quests/atlas/jd_broken.png width:200 height:113 align:center fit:true}"
+		"进合成器前留个箱子，把同一路要用的包裹先送进去。给箱子贴一台理包机，接通红石。它等同一单的各份货到齐了，重新打好才往外送。"
+		"{image:kubejs:textures/quests/atlas/jd_fixed.png width:200 height:113 align:center fit:true}"
+		"一直不出货，就沿着地址往回找。很可能还有一箱在路上打转。"
+	]
 	quest.02988D2038D79AD9.quest_desc: [
-		"蒸汽喷口是燃烧室的工业升级版：接在蒸汽锅炉上，用蒸汽代替热空气为气球充气。和蒸汽引擎一样，它需要足够的热量、水和锅炉空间。"
-		"多个喷口可以对同一个气球并联输出，但锅炉的功率等级必须跟得上。升力更大、格调更高，是飞艇时代的标配。"
+		"给气球烧锅炉，先在地面试。把蒸汽喷口装在锅炉上，让它对准上方的气囊。锅炉要有水、有热量，也要有够大的储罐。"
+		"{image:kubejs:textures/quests/atlas/jd_vent.png width:200 height:113 align:center fit:true}"
+		"和热空气燃烧室一样，在面板设出气上限，接红石调出气量。锅炉有读数却不出气，回头看看喷口有没有信号。"
+		"{image:kubejs:textures/quests/atlas/jd_steam.png width:200 height:113 align:center fit:true}"
+		"多个喷口可以给同一只气球供气。第二只开了没变化，先看锅炉等级够不够，再看气囊是不是填满了。蒸汽气球同样受气压限制。"
 	]
 	quest.02988D2038D79AD9.quest_subtitle: "烧锅炉上天"
 	quest.02988D2038D79AD9.title: "蒸汽喷口"
@@ -163,9 +183,10 @@
 	]
 	quest.02ED753941A99D46.title: "谷物加工"
 	quest.02FEAFC709453F5E.quest_desc: [
-		"如果你还不知道，锻铁后原版箱子就可以制作了。"
-		""
-		"原版箱子是最适配动态结构的，他不仅可以被识别做存储方块，甚至可以在动态结构上直接打开。"
+		"搜「箱子」会跳出一大家子。先做 7 个木箱，工作台上排正中和下排正中各放一张铁板，其余 7 格填满木箱，一次换回 7 个原版箱子。"
+		"{image:kubejs:textures/quests/atlas/jd_chests.png width:200 height:113 align:center fit:true}"
+		"铁板选机械动力或沉浸工程的。开 F3+H 看成品编号，任务收 minecraft:chest。"
+		"粘一个到结构上，给钻头收石头、给机械手备树苗都行。结构组装着也能直接右键打开它。"
 	]
 	quest.0319BFEDA67C819B.quest_desc: ["这是一个可选任务，在你没完成上一章的任务时可以完成该任务以解锁后续。"]
 	quest.0319BFEDA67C819B.title: "石标枪"
@@ -193,7 +214,17 @@
 		"{image:kubejs:textures/quests/atlas/ore_mill.png width:200 height:113 align:center fit:true}"
 		"从顶上丢进洗好的矿块，空手右键取粉。粉还是脏的，留着再洗一遍。"
 	]
-	quest.03B7D89DD6AC9237.quest_desc: ["流体泵是一种能主动运送流体的设备，使用前需要用工程师锤设定输入输出。只要被红石信号激活便会开始工作，从输入端抽取流体并排放到输出端。如果接入了电力，泵的速度会变得更快。"]
+	quest.03B7D89DD6AC9237.quest_desc: [
+		"试泵时用两个金属桶，一桶有水，一桶空着。泵架在有水的桶顶，桶顶要能出水。工程师锤敲泵的下半截，底面蓝色进水，朝空桶的一面橙色出水。"
+		"{image:kubejs:textures/quests/atlas/jd_base.png width:200 height:113 align:center fit:true}"
+		"从橙口铺管到空桶顶，接收端也得能进水。拉杆装上去，给红石信号，打开两边桶看看水去了哪儿。"
+		"{image:kubejs:textures/quests/atlas/jd_flow.png width:200 height:113 align:center fit:true}"
+		"慢慢抽有红石就行，想提速再供电。工程师螺丝刀能反转开关。抽池子前留个心眼，泵可能用圆石填坑，潜行拿工程师锤右键泵顶可以切换。"
+		"想找台能吃水的机器试管路？沉浸工程的搅拌机正合适。照手册搭好，工程师锤敲中间的铁板金属。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_mixer_full.png width:200 height:113 align:center fit:true}"
+		"电口下方进水，背后喂一份盐，正面接成品。花 800 FE，125 mB 淡水就能变成等量盐水。别把回水管也接回淡水罐。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_mixer_pan.png width:200 height:113 align:center fit:true}"
+	]
 	quest.0405DAAE5B61A651.quest_desc: [
 		"当然，你也可以不跟着这条任务线，去网上寻找其他的攻略。大佬们早就在不同的社区准备好了攻略，去寻找吧。"
 		""
@@ -242,24 +273,41 @@
 	quest.051EA6F7628BA048.quest_desc: ["机械动力与原版红石有较好的兼容，其中部分方块能够使用红石控制状态，还有一些功能较为简便的红石元件，例如简易的红石脉冲生成器和无线红石。关于这部分的内容建议查阅思索。"]
 	quest.051EA6F7628BA048.title: "高阶红石控制"
 	quest.0521B9E491C0D01C.quest_desc: [
-		"邮箱能搭配列车实现包裹的运输，在放置之前首先要绑定列车站。"
-		""
-		"右键打开邮箱，最上方可以配置邮箱的地址。如果到站列车上有包裹地址和自己相同，则从列车上取下包裹，反之将包裹送到车上。"
-		""
-		"邮箱和列车一样，就算区块被卸载也能自动装卸货。"
+		"这里用机械动力的邮箱，颜色随便挑。先手持邮箱右键点列车站点，再放到站旁，右键填地址。另一站也装一个，名字分开。"
+		"{image:kubejs:textures/quests/atlas/jd_mail.png width:200 height:113 align:center fit:true}"
+		"让一列带储物空间的普通列车在两站都停靠。往 Dock 的邮箱放一个寄给 Mill 的包裹。列车停站才会把货取走，到 Mill 再交给当地邮箱。"
+		"{image:kubejs:textures/quests/atlas/jd_mailcar.png width:200 height:113 align:center fit:true}"
+		"就算沿途区块卸载，这套列车邮路也能收发包裹。先查时刻表里有没有写停靠，再查车上有没有空位。"
+		"{image:kubejs:textures/quests/atlas/jd_mailtrip.png width:200 height:113 align:center fit:true}"
+		"要给朋友寄封信或一张地图，翻到「写信回家」，那边用的是 Firma Post。"
 	]
 	quest.055FFAB83C1BE571.quest_desc: [
-		"动态结构控制器用于控制动态结构的上的机器，将其安装在动态结构上，对其右键即可控制动态结构上的机器是否运作。为其设置过滤可使其控制特定的机器。"
-		"无线红石遥控器可以手持直接操控已绑定的动态结构；想固定在讲台上遥控，必须先在地面上完成固定，再组装——物理结构内部的讲台无法完成固定。另外注意：物理结构反复拆装会让讲台弄丢遥控器的绑定数据，飞行器上请优先使用舵轮和驾驶台。"
+		"手持这块时，F3+H 能看到 create:contraption_controls。想调吊臂角度，翻到「航空学」的「可以转动的吊臂」，那里才用 Powertrain 的控制器。"
+		"想让车继续走，钻头先歇着？在车上装动态结构控制器。趁还没组装，往过滤格点一下动力钻头。"
+		"{image:kubejs:textures/quests/atlas/jd_switches.png width:200 height:113 align:center fit:true}"
+		"组装后右键控制器，就能单独开关钻头。组装时给控制器红石信号，这一类机器一开始就会关着。"
+		"{image:kubejs:textures/quests/atlas/jd_switched.png width:200 height:113 align:center fit:true}"
+		"要遥控飞艇，记得它属于航空学的物理结构。想把无线红石遥控器固定到讲台上，先在地面装好。反复拆装后重新试一下绑定。日常驾驶用舵轮或驾驶台更方便。"
 	]
 	quest.055FFAB83C1BE571.title: "进阶动态结构"
 	quest.057BFABF2D5AED4C.quest_desc: [
-		"在沉浸工程柴油发电机的输入口接入生物柴油、柴油或高十六烷值生物柴油。先接好用电设备与输电线，再供油。发电机的输出是 FE，接转轴要用机械动力柴油引擎。"
-		"农场稳定供应的生物柴油适合做日常电源。储罐加一个低液位指示，给发酵机和挤压机留够回启动力。"
+		"留一块 3×5 的地，往上搭三层。用工程师锤敲正中那块发电机方块。两边底角进油，顶上横梁有三个接电口。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_layout.png width:200 height:113 align:center fit:true}"
+		"整台柴油发电机合计出 4,096 FE/t，三个口一起分。先把线接到还有空位的蓄电池，再从底下供油。没有地方收电，它宁可停着省油。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_ports.png width:200 height:113 align:center fit:true}"
+		"普通生物柴油一桶能跑 250 刻。刚开张时，给挤压机和发酵机留点启动电，别把最后一滴油也烧光了。要带转轴，去找机械动力那边的柴油引擎。"
 	]
-	quest.057BFABF2D5AED4C.quest_subtitle: "从旋转动力分出一条发电线"
+	quest.057BFABF2D5AED4C.quest_subtitle: "三个接口合计 4,096 FE/t"
 	quest.057BFABF2D5AED4C.title: "把燃油变成电"
-	quest.058D3C28DA2940FD.quest_desc: ["谷物磨粉机是一种将谷物粒磨成面粉的机器，搭建方式详见jei，其面粉的产量是手推磨的两倍，还具有能够自动化的输入和输出接口。"]
+	quest.058D3C28DA2940FD.quest_desc: [
+		"磨粉机占地 4×3，高 3 格。找找中层靠近正中的那块钢。这里放群峦镀钢块，旁边几块才用钢板金属。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_grist_mill_layer2.png width:200 height:113 align:center fit:true}"
+		"盖好顶上的漏斗以后，从侧面找回那块镀钢块。工程师锤右键它，黄框被旁边的板挡住一截也没关系。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_grist_mill_layout.png width:200 height:113 align:center fit:true}"
+		"接电，谷粒从顶上进。往漏斗里放一份没腐烂的小麦粒，80 刻花 6,400 FE，能收两份小麦粉。整穗小麦还得先脱粒。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_grist_mill_feed.png width:200 height:113 align:center fit:true}"
+		"连着脱粒机用，一穗会送来两份谷粒。满负荷跑起来，一台磨粉机得磨两轮才赶得上这一穗，给谷粒留个缓冲箱。"
+	]
 	quest.058D3C28DA2940FD.quest_subtitle: "渣渣！"
 	quest.058D3C28DA2940FD.title: "谷物磨粉机"
 	quest.0593955C5444B2DB.quest_desc: ["反转齿轮箱在处于红石激活状态下将会反转输入的动力方向。"]
@@ -292,7 +340,13 @@
 		"把九种原矿各拿进背包一次，再去切割。核对紫水晶、钻石、绿宝石、青金石、蛋白石、黄铁矿、红宝石、蓝宝石和黄玉。很容易漏掉黄铁矿。"
 	]
 	quest.075F00263E56C723.title: "&e挑战：矿业大亨"
-	quest.077923B370F52B53.quest_desc: ["一个动力轴承，一个箱子，一个动力锯，两个移动式存储接口就能搭建一个简单的树场。如果你想要自动种树苗，还可以加上一个机械手。"]
+	quest.077923B370F52B53.quest_desc: [
+		"最小的树场先砍一棵。动力轴承朝上，横臂末端装一把动力锯，臂上粘个原版箱子。让锯齿从树干根上扫过去。"
+		"{image:kubejs:textures/quests/atlas/jd_treearm.png width:200 height:113 align:center fit:true}"
+		"收进箱子以后，再给横臂装移动式存储接口。地面那只跟它对齐，中间空一格，往外接漏斗和仓库。"
+		"{image:kubejs:textures/quests/atlas/jd_portout.png width:200 height:113 align:center fit:true}"
+		"最后才补种。机械手跟在锯子后面，朝下，过滤树苗。仓库这边的漏斗只收木头，给机械手留口饭。先看它种成第二棵，再往外扩。"
+	]
 	quest.077923B370F52B53.title: "自动树场"
 	quest.077A6316F3122567.quest_desc: ["获得钢之后，群峦的内容就剩的不多了，钢以上升级的金属并没有太广泛的用途。因此钢基本都用于建设沉浸动力的机械，当然，锻造黑钢红钢和蓝钢还是要很多钢的。"]
 	quest.077A6316F3122567.quest_subtitle: "完成了最大的挑战，后续的事情就比较简单了"
@@ -315,13 +369,12 @@
 		"&c没有蒸汽？&r　检查盖子、液体和新鲜度，读锅温。中途降到 300°C 或更低会重计时间。"
 	]
 	quest.086DCB92F2D515AC.quest_desc: [
-		"手持坚固板右键黄铜机壳得到列车机壳，这是列车的基础方块。"
-		""
-		"列车站用于建立站点，手持列车站点击轨道上的某一位置选定停车位置，再放下列车站建立站点。"
-		""
-		"列车站上有创建列车的选项，搭建列车和搭建动态结构差不多。首先手持列车机壳右键轨道放置转向架，一节车厢最好有两个转向架。之后搭建车厢并用强力胶粘起来，最后放置一个驾驶台即可完成搭建。"
-		""
-		"你可以用扳手把列车转移到近处的列车轨道上。"
+		"拿坚固板右键黄铜机壳，得到列车机壳。一个机壳加指南针能做两个列车站点，装转向架还要另外留机壳。"
+		"站在直轨旁，拿站点先点轨道确定停车位置，再点旁边地面放下站点。打开站点，给它起个好认的名字，切到创建列车。"
+		"{image:kubejs:textures/quests/atlas/jd_mark.png width:200 height:113 align:center fit:true}"
+		"拿列车机壳点高亮直轨放转向架。短车先放一个，长车厢可放两个。用强力胶把这一节的地板、箱子和列车驾驶台粘到转向架上，别把不同车厢粘成一整根。"
+		"{image:kubejs:textures/quests/atlas/jd_assemble.png width:200 height:113 align:center fit:true}"
+		"回站点确认组装。需要原路倒回来的车，可以加一台反向驾驶台。改车先把车停进站，再从站点里拆回方块。"
 	]
 	quest.086DCB92F2D515AC.quest_subtitle: "做的不好看的列车，拐弯都是穿模的"
 	quest.086DCB92F2D515AC.title: "列车建设"
@@ -354,13 +407,20 @@
 	quest.08F44649495B615A.quest_subtitle: "先探辉长岩"
 	quest.08F44649495B615A.title: "绿镍矿"
 	quest.093E2CBCB7707870.quest_desc: [
-		"分液池能将输入或丢入的物品按输入方向运送一格后丢出（垂直丢入则默认向北）。"
-		""
-		"看似没用，但这其实是机械动力稀缺的一格物流，常见情况为安山漏斗输入分液池，分液池滚动一圈到置物台上。"
+		"传送带只差一格就能把东西送上置物台？试着把分液池夹在中间，从侧面送进来。东西会沿着进来的方向滚过去。"
+		"{image:kubejs:textures/quests/atlas/pipe_drain.png width:200 height:113 align:center fit:true}"
+		"要是送来一桶水，它会顺手把水倒进池里，另一头送出空桶。池下接管抽水，别让它满到再也倒不进下一桶。"
+		"{image:kubejs:textures/quests/atlas/pipe_bottle.png width:200 height:113 align:center fit:true}"
 	]
 	quest.093E2CBCB7707870.quest_subtitle: "副用法比主用法好用的典型范例"
 	quest.093E2CBCB7707870.title: "另类物流"
-	quest.094D58277DD958E3.quest_desc: ["在机械动力6.0中，机械动力新增了一套与ae类似的物流系统，你可以通过一系列物流设备搭建物流网络，在网络中存取物品，并实现例如下单合成、商店买卖、快递物流的功能。"]
+	quest.094D58277DD958E3.quest_desc: [
+		"试着让仓库送一根木棍到磨坊。先别急着下单。给仓库和磨坊各摆一个箱子、贴一台打包机。先把包裹亲手送过去，看看能不能拆进箱子里。"
+		"{image:kubejs:textures/quests/atlas/jd_package.png width:200 height:113 align:center fit:true}"
+		"然后给两头接上锁链和货物蛙港。仓库叫 Dock，磨坊叫 Mill。写着 Mill 的包裹能自己跑到磨坊，这才算路通了。"
+		"{image:kubejs:textures/quests/atlas/jd_dispatch.png width:200 height:113 align:center fit:true}"
+		"最后给仓库打包机装仓储链接站，把仓储发报机连进来。你在磨坊下单，仓库负责发货。等第一根木棍送到，再想自动补货、配料和开店的事。"
+	]
 	quest.094D58277DD958E3.title: "进阶物流"
 	quest.098B2C65DDD98688.quest_desc: [
 		"刚有锯子，先拿一根橡木原木和锯一起合成，得到 8 块「橡木木材」。这就够做一个箱子了。"
@@ -379,9 +439,11 @@
 	quest.099A619313B81629.quest_subtitle: "如果你不小心弄丢了，就回这里重新拿一本"
 	quest.099A619313B81629.title: "关于这本书"
 	quest.09CE4D4DF2AE6255.quest_desc: [
-		"粉碎机的作用是粉碎各种矿物。可以作为矿物处理的一环来对矿物进行增产。粉碎机的搭建方法具体参考沉浸工程的工程师手册。"
-		""
-		"粉碎机正面有一个开关面板，可以用红石信号来控制机器的开关。玩家若是不慎掉入粉碎机中会造成大量伤害。同样的，无法被处理的物品丢进粉碎机中也会被销毁。"
+		"先找到有红石工程块的长边，拿工程师锤右键这边正中的钢栅栏。粉碎机组装好，电就接到旁边凸起的顶面。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_crusher_layout.png width:200 height:113 align:center fit:true}"
+		"上面的滚筒收矿，也收人。先装条传送带或溜槽，站到边上再投料。正面靠下是出料口，旁边的红石控制面板默认给信号就停。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_crusher_feed.png width:200 height:113 align:center fit:true}"
+		"试投一块富集孔雀石，能收 7 块多石孔雀石粗块，还会出小撮矿粉。收料箱别只给粗块留位置。下一步照洗矿线走，等矿块攒够五块再进电弧炉。"
 	]
 	quest.09CE4D4DF2AE6255.quest_subtitle: "当你家里有一台粉碎机时，你家里就只剩一台粉碎机了。"
 	quest.09CE4D4DF2AE6255.title: "危险机械"
@@ -389,12 +451,15 @@
 	quest.09FF39E8779DCF92.quest_subtitle: "是石磨不是石墨"
 	quest.09FF39E8779DCF92.title: "不手推磨"
 	quest.0A4C81319EA728EC.quest_desc: [
-		"用储液罐、鼓风机和六张锻铁薄板制作便携引擎。先接上负载，试送完整一桶燃料。引擎还在燃烧上一桶时，下一桶会留在储罐里。"
+		"这页认红色便携式引擎。中间放鼓风机，下面放流体储罐，左右两列各放 3 张锻铁薄板。装上一只齿轮，先在地面确认转向，再给车接传动。"
+		"{image:kubejs:textures/quests/atlas/jd_motor.png width:200 height:113 align:center fit:true}"
+		"第一次供油先试足 1000 mB。上一桶还没烧完，下一桶会留在储罐里。看到液面不动，也看看输出轴还转不转。"
 		"按 20 TPS 连续运行算，每 1000 mB 植物油约 6 分 40 秒，乙醇 10 分钟，普通生物柴油 15 分钟，柴油 16 分 40 秒，汽油 20 分钟。原油只能应急，约 3 分 20 秒。"
+		"{image:kubejs:textures/quests/atlas/jd_motorhot.png width:200 height:113 align:center fit:true}"
 		"高十六烷值生物柴油可用 33 分 20 秒，还能进入高功率档。预留返航油量，别把续航当成可飞距离。"
 	]
 	quest.0A4C81319EA728EC.quest_subtitle: "按航程选油，先在地面试车"
-	quest.0A4C81319EA728EC.title: "便携引擎"
+	quest.0A4C81319EA728EC.title: "红色便携式引擎"
 	quest.0A5B42FDCB46B18B.quest_desc: [
 		"拿着高岭土回家之前，留心路上切开山坡的洞。石墨没有地表矿粒，得用勘矿镐敲洞壁。"
 		"&6Y -30～60&r  片麻岩、大理岩、石英岩、片岩"
@@ -518,14 +583,16 @@
 	quest.0E65B41C92E17572.quest_subtitle: "和磨人的大东西"
 	quest.0E65B41C92E17572.title: "磨人的小东西"
 	quest.0E9454F2656BBB89.quest_desc: [
-		"物理装配器是航空学的心脏：先用强力胶或蜂蜜胶框选一组方块，然后右键装配器拉动拉杆，它们就会组装成一个拥有真实物理的载具。注意对角相邻的方块也会被一起粘上。"
-		"组装完成后装配器就不再需要，任何一台装配器都可以把物理结构拆回方块。"
-		"物理结构上的方块有各自的重量和特性（轻、很重、滑、易碎……），造船造车前，先在物品提示里看看方块的物理属性。"
-		""
-		"&4注意：群峦的重力方块（泥土、草方块、黏土、泥炭、圆石、沙子、沙砾等一切会塌方的方块）无法被组装进物理结构，也无法放置到已经物理化的载具上。&r物理引擎托不住会塌方的东西，这是本包为了防止恶性崩档专门设的限制。"
+		"安山机壳左右各一块安山合金，上面装拉杆，做出物理组装器。拿强力胶或蜂蜜胶框选车架。斜角挨上的方块也可能被带走，先看一眼框里有没有脚手架。"
+		"{image:kubejs:textures/quests/atlas/jd_assembly.png width:200 height:113 align:center fit:true}"
+		"按住右键拉动组装器的拉杆。装好后零件还能操作，原来那台组装器可以留下。要拆车，先在平地停稳，旁边放另一台也能拆。"
+		"{image:kubejs:textures/quests/atlas/jd_free.png width:200 height:113 align:center fit:true}"
+		"车一歪就往一头倒？先看零件提示里的重量。拆掉中间唯一的连接，两截车会分开。拿黏液球可以把两段物理结构合起来。"
+		"{image:kubejs:textures/quests/atlas/jd_split.png width:200 height:113 align:center fit:true}"
+		"&4别把地皮一起粘走。&r　群峦会滑落或坍塌的方块、泥土、草方块、泥炭、沙砾等都要留在地上。物品保险库也不能装车，装配好了再放上去同样不行。"
 	]
 	quest.0E9454F2656BBB89.quest_subtitle: "物理学圣剑"
-	quest.0E9454F2656BBB89.title: "物理装配器"
+	quest.0E9454F2656BBB89.title: "物理组装器"
 	quest.0E9DCEC6190B6CC9.quest_desc: [
 		"&6先磨石盐&r　把一份石盐放进手推磨，转动手柄，磨完右键底座取 4 份盐。"
 		"&6住海边也有办法&r　有了机械动力，用动力搅拌器和工作盆，给盆底加热。每 125 mB 咸水搅出 1 份盐。记住是海边舀来的咸水，兑过醋的卤水留着卤渍食物。"
@@ -599,9 +666,10 @@
 	]
 	quest.10C0DBCBA961CB05.title: "原木的储存"
 	quest.10E7BA2131CC0264.quest_desc: [
-		"发条轴承能同时识别其前方的两个粘连区域，并将其视作时针和分针。"
-		""
-		"为发条轴承接入应力可以使其时针和分针按照当前世界的时间转动，同样匹配群峦世界的时间。"
+		"时钟轴承朝外，紧贴它的短针当时针。沿同一根轴线往外再接一根长针当分针。两根针分别粘，千万别让两个胶框重叠。"
+		"{image:kubejs:textures/quests/atlas/jd_clock.png width:200 height:113 align:center fit:true}"
+		"从背后接旋转动力，右键轴承切换运行。等一阵再看，长针应该走得更快。两根像焊死了一样？回头看胶框有没有粘到同一块。"
+		"{image:kubejs:textures/quests/atlas/jd_minute.png width:200 height:113 align:center fit:true}"
 	]
 	quest.119CEDE0A8B2E7F2.quest_desc: [
 		"冬天在寒冷地区找冰。手边只有雪块时，把 9 个雪块放进工作盆，用动力冲压机压出 1 块冰。"
@@ -638,11 +706,17 @@
 	]
 	quest.140CA6C75C16C942.title: "篝火"
 	quest.142140E2E271B7D2.quest_desc: [
-		"把方向盘和油门杆装上载具，你就能亲自驾驶了：按住右键抓住方向盘，移动鼠标转向，潜行转动可以45度步进；油门杆右键拖拽，输出精确的模拟信号控制引擎出力。"
-		"方向盘背后放红石比较器可以读取转角。记得调好轴承模式，别让结构开着开着变回了方块。"
+		"左边是舵轮，中间是油门拉杆，右边的小盒子是里程表。装好舵轮还得往转向机构接传动。按住右键抓住舵轮，挪鼠标转向。潜行时每次转 45°，面板能改最大转角。"
+		"{image:kubejs:textures/quests/atlas/jd_helm.png width:200 height:113 align:center fit:true}"
+		"要看往哪边转，把比较器放在舵轮两侧。转到设好的最大角度，对应一侧就到满信号。"
+		"{image:kubejs:textures/quests/atlas/jd_steerside.png width:200 height:113 align:center fit:true}"
+		"比较器贴在背后，测的是有没有人握着。松手试试，灯该灭了。"
+		"{image:kubejs:textures/quests/atlas/jd_steerheld.png width:200 height:113 align:center fit:true}"
+		"油门拉杆右键拖动，输出 0 到 15 级红石信号。拿扳手能反转信号。先接红石灯看方向，再接需要这个信号的传动装置。用普通机械轴承带舵面，记得改成停转时保持组装。"
+		"{image:kubejs:textures/quests/atlas/jd_throttleon.png width:200 height:113 align:center fit:true}"
 	]
 	quest.142140E2E271B7D2.quest_subtitle: "驾照拿到了吗"
-	quest.142140E2E271B7D2.title: "方向盘与油门杆"
+	quest.142140E2E271B7D2.title: "舵轮与油门拉杆"
 	quest.144A45B3C280CA58.quest_desc: [
 		"&6桶里的是卤水&r　海边舀咸水，给群峦大桶装 9 木桶，再加 1 木桶醋。满桶先舀出一桶再加，河里的淡水不行。用空木桶舀满 1,000 mB 卤水，先留在物品栏里完成任务。"
 		"&6食物做的是卤渍&r　把这一木桶卤水倒进另一个空大桶，放 8 个新鲜马铃薯，密封 3,600 刻。鼠标移到左边的液面，能看见卤水，右边写着「卤渍」。"
@@ -657,7 +731,11 @@
 		"除此之外，机械手还视作假玩家。能够手持某种物品对其正对第二格的位置执行右键使用，也可以执行左键攻击，两种模式的切换可通过扳手进行切换。"
 	]
 	quest.1450C76C168E8678.quest_subtitle: "王之右手"
-	quest.1457B4E84642DF12.quest_desc: ["基础物流设备是那些原理简单的，把物品从一个地方搬到另一个地方的东西。"]
+	quest.1457B4E84642DF12.quest_desc: [
+		"先拿两个箱子、两个安山漏斗、一条短传送带试。一个箱子边上的箭头朝外，另一个朝里。给传送带接上动力，往第一个箱子丢几块石头。"
+		"{image:kubejs:textures/quests/atlas/jd_shortbelt.png width:200 height:113 align:center fit:true}"
+		"在第二个箱子找到它们，这条小线就跑通了。接机器的时候，把其中一头换成机器的进料口，先别急着拉满整个厂房。"
+	]
 	quest.1457B4E84642DF12.title: "基础物流"
 	quest.149844B06EC2B2F0.quest_desc: [
 		"先看新鲜度。大蒜等耐放的菜可以先放进地窖里的食物架。把同一批菜分出一份放在外面，过一天对比保质期。"
@@ -676,12 +754,14 @@
 	quest.14A11CD892C4F1F3.quest_desc: ["鹤嘴锄是一种用于铺设道路，或更便捷地制作屋顶的工具，使用鹤嘴锄制作的屋顶耗材更少，铺设的道路还会有加速的效果。"]
 	quest.14A11CD892C4F1F3.title: "屋顶与道路"
 	quest.14AB9880993734CD.quest_desc: [
-		"打字机是无线红石系统的核心：两台链接过的打字机可以跨越距离互传红石信号，激活后会接管移动控制和所有已分配的按键。"
-		"潜行右击打开配置界面，在绑定模式下按任意键，即可把该键绑定到一个无线频率。站在地面上遥控天上的飞艇——或者反过来。"
-		"打字机还能放上原版讲台变成固定遥控台，右击讲台即可站在原地遥控。注意只有原版讲台支持这个玩法——老式的群峦木质讲台会把它当成书夹住，别放上去。"
+		"一盏红石灯、一只无线红石信号终端就能试。把终端装在灯边，潜行右键切到接收，给两个频率格各放个好记的物品。"
+		"{image:kubejs:textures/quests/atlas/jd_linklamp.png width:200 height:113 align:center fit:true}"
+		"拿无线红石打字机右键这个接收端，进入绑定模式后按想用的键。再把打字机放到驾驶位，潜行右键能手动检查分配。已经配好无线红石遥控器，也能拿它右键打字机拷过去。"
+		"{image:kubejs:textures/quests/atlas/jd_typelamp.png width:200 height:113 align:center fit:true}"
+		"空手右键打字机开始操作，按刚才的键看灯亮不亮。方向键和分配过的键都会被接管，想自己走动先退出。原版讲台的遥控玩法留给无线红石遥控器，打字机直接放下就能用。"
 	]
 	quest.14AB9880993734CD.quest_subtitle: "无线遥控时代"
-	quest.14AB9880993734CD.title: "链接打字机"
+	quest.14AB9880993734CD.title: "无线红石打字机"
 	quest.14B141E51322E51E.quest_desc: [
 		"在你出发之前，最好做好准备。"
 		""
@@ -708,11 +788,10 @@
 	quest.14B2CA889CED1685.title: "喂食"
 	quest.14B52DDE8430672C.quest_desc: ["木材在配方上代替了木板，由原木与锯合成得到四个。"]
 	quest.1597FFAC1D8851E8.quest_desc: [
-		"堆肥滚筒是堆肥桶的升级，需要通过接入群峦动力。其容量是堆肥桶的两倍，且能稍微容纳一点肉和骨头。"
-		""
-		"它只有在不接入动力的时候才能放入物品，只有在接入动力的时候才会转化堆肥，因此你可以考虑用一个离合器与其连接。"
-		""
-		"如果你放入了总共32单位的物品，就会生成3个堆肥，24单位及以上是2个，16单位及以上只有一个，再少就没有堆肥了。"
+		"从滚筒背面接木轴。停转才能装料和取肥，装完就让它一直转。半路停下来，已经等的时间要重算。"
+		"{image:kubejs:textures/quests/atlas/jd_tumbler.png width:200 height:113 align:center fit:true}"
+		"头一锅用 8 单位绿料、8 单位褐料就够了。看的是单位数，一件原料可能算好几份。两种料差到 10 单位就会腐烂，鱼和骨头也别一股脑往里塞。"
+		"装够 16 单位出 1 份，24 单位出 2 份，装满 32 单位出 3 份。少于 16 单位，转得再快也白搭。"
 	]
 	quest.15D5737B671A7F2A.quest_desc: [
 		"矿车虽然原始，但仍然有效，机械动力使矿车能够具有更多功能。"
@@ -747,7 +826,11 @@
 	]
 	quest.16AC8D3CB8FA3933.quest_subtitle: "没锡也能炼青铜"
 	quest.16AC8D3CB8FA3933.title: "辉铋矿"
-	quest.16C867DD567F1FBB.quest_desc: ["风箱可以用曲轴驱动来达到自动化，不过你早就可以用机械手实现了。"]
+	quest.16C867DD567F1FBB.quest_desc: [
+		"让风箱的出风口对准炉子，背面贴着曲轴伸出来的钢棒。转一圈，钢棒推一下，风箱就鼓一次风。"
+		"{image:kubejs:textures/quests/atlas/jd_bellows.png width:200 height:113 align:center fit:true}"
+		"还想用手拉两下？连着曲轴时手动压不动。要停风，在木轴上加个离合器，省得守着炉子一直添炭。"
+	]
 	quest.16C867DD567F1FBB.title: "自动风箱"
 	quest.1702D2412B7F5094.quest_desc: [
 		"&6先认手里的皮&r　剥皮刀取下来的是兽皮。有毛的羊皮先配小刀合成，收下羊毛和同样大小的兽皮。"
@@ -814,7 +897,13 @@
 		"这条烹饪线用的是农夫乐事的炉灶和厨锅。做面包时要去看群峦生活的烤炉，煮果酱则另有陶锅和大锅两条路。"
 	]
 	quest.183EEF139E3C4BCC.quest_subtitle: "给厨锅提供热源"
-	quest.18653925561A463A.quest_desc: ["脱粒机是一种将谷物穗加工成谷物粒和干草的机器，搭建方式详见jei，其产量是小刀脱粒的两倍，还具有能够自动化的输入和输出接口。"]
+	quest.18653925561A463A.quest_desc: [
+		"整穗小麦先别拿小刀划。照手册搭好 3×3×3 的脱粒机，工程师锤敲正面中间的轻型工程块。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_thresher_layout.png width:200 height:113 align:center fit:true}"
+		"插上电，往顶部接漏斗、滑道或卸货传送带。试投一穗没腐烂的小麦，80 刻花 6,400 FE，能收 2 份小麦粒和 4 份干草。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_thresher_feed.png width:200 height:113 align:center fit:true}"
+		"已经脱过粒的直接送磨粉机。谷粒还会腐烂，别让它堵在路上。"
+	]
 	quest.18653925561A463A.quest_subtitle: "摇 摇 晃 摇"
 	quest.18653925561A463A.title: "脱粒机"
 	quest.18F6E5DCEAF82F45.quest_desc: ["剪切板，能够用作备忘录，不过其最重要的还是复制机器的配置。它能复制一些机器的配置并粘贴到其他同类机器上，避免你每次都要打开机器重新配置一遍。"]
@@ -822,14 +911,22 @@
 	quest.19007A8B1BC8381F.quest_desc: ["把精铁方坯再锻打一次，就能得到锻铁锭。"]
 	quest.19007A8B1BC8381F.quest_subtitle: "全力挥锤！"
 	quest.190BB8C303D9BF0F.quest_desc: [
-		"在充电设备中把磁轨炮充好电，背包里只带一种弹药。先用一根群峦锻铁棒或钢棒，看看物品栏能否识别。"
-		"手持磁轨炮，按住使用键充能，听到蓄力完成的提示再松开。默认按键是鼠标右键。若没有反应，先检查剩余电量和弹药。"
-		"想试其他弹药或升级，请查工程师手册。"
+		"给充电站底部供电，拿磁轨炮右键放上去。先让它充满，取回来时看看电量。"
+		"{image:kubejs:textures/quests/atlas/jd_railgun.png width:200 height:113 align:center fit:true}"
+		"图里这台热传导发电机每刻给 16 FE。没改装的磁轨炮一发用 800 FE，等 50 刻够打一发。别光看充电站，它的电可能一到手就进了炮里。"
+		"背包里先放一根群峦钢棒，手持磁轨炮按住使用键，等数字到 99 再松开。带着好几种弹药时，潜行滚动鼠标滚轮来选。"
+		"别把电弧炉的备用电极也带出去。它可真能把那玩意儿打出去。"
 	]
 	quest.190BB8C303D9BF0F.quest_subtitle: "先充电，再备一根金属棒"
 	quest.190BB8C303D9BF0F.title: "磁轨炮"
-	quest.1920E4FABD8DC5AD.quest_desc: ["如前文所述，齿轮箱用于延长传动杆的连接距离，同时它还可以将动力分散到其他三个面上。用锤子在齿轮箱上右键开孔才能连接动力，最多能在两对相对的方向上开四个孔。"]
-	quest.1920E4FABD8DC5AD.title: "齿轮箱"
+	quest.1920E4FABD8DC5AD.quest_desc: [
+		"用四根同种木材围住一个黄铜机件，四角空着，一次做两个木齿轮箱。"
+		"拿群峦锤右键要接杆的那一面。来力的面敲一下，出力的面也得敲一下。够不着背面？潜行敲正面就能改背面。"
+		"{image:kubejs:textures/quests/atlas/jd_holes.png width:200 height:113 align:center fit:true}"
+		"直角转弯就开相邻两面。想再接一根往上走，得看箱子里还有没有位置。东西、南北、上下这三条轴线，一个箱子只能用其中两条。"
+		"{image:kubejs:textures/quests/atlas/jd_elbow.png width:200 height:113 align:center fit:true}"
+	]
+	quest.1920E4FABD8DC5AD.title: "给木齿轮箱开孔"
 	quest.1963C4D0F2C52430.quest_desc: [
 		"转速在大部分时间都只影响机器的效率，在没有其他设备影响的情况下，整个应力网络的转速都是统一的，原本应是低转速的部分会强制变成高转速。"
 		""
@@ -837,11 +934,12 @@
 	]
 	quest.1963C4D0F2C52430.title: "转速"
 	quest.19908A9AD562B70D.quest_desc: [
-		"铜质腿部推进器消耗压缩空气即可实现创造模式式飞行，按Z切换惯性阻尼器；水中效率翻倍，太空中四倍——它本质上是台水下推进器改行的。"
-		"铜锚定靴让你站在方块上时拥有微弱重力，在失重的空间站里也能正常走楼梯，顺便还能兼任潜水靴。"
-		"这两件加起来不如喷气背包快，但胜在便宜——在钛还是稀缺物资的阶段，它们是你触摸天空的第一张门票。"
-		"小贴士：惯性阻尼开着适合精确停靠，关掉适合赶路。太空行走前先穿好锚定靴，不然一脚蹬出去，就不知道要飘到哪里去了。"
+		"这双腿原本是拿来潜水的，改行飞行员也挺合适。穿上铜腿部推进器，配好有气的背罐，像创造模式那样连按两下跳跃，先在离地一格的地方练停靠。"
+		"在按键设置里查惯性阻尼，默认 Z。开着时松开方向键容易停住，关掉会继续飘。水下同样的气能用两倍久，到了稀薄大气环境能用四倍久。"
+		"铜锚定靴踩到方块才好借力，靠近空间站的地板再试走路。名字里虽有个铜，鞋底却得用两张钛合金板，另备四枚铜锭。"
+		"{image:kubejs:textures/quests/atlas/jd_soles.png width:200 height:113 align:center fit:true}"
 		"&6修靴子&r　把锻铁砧单独放进合成格，制成原版铁砧。打开「修复和命名」，左边放受损的铜锚定靴，右边放群峦铜锭。铜板和锻铁锭都不行。"
+		"{image:kubejs:textures/quests/atlas/jd_bootfix.png width:200 height:113 align:center fit:true}"
 		"新靴第一次修理时，每枚铜锭最多补 22 点耐久。差 23 点要两枚，差 90 点要五枚。先看经验花费再取出，反复修理的旧靴可能更贵。"
 	]
 	quest.19908A9AD562B70D.quest_subtitle: "便宜也有便宜的道理"
@@ -849,11 +947,11 @@
 	quest.19D7E7F1F554DB6E.quest_desc: ["钢的下一级金属是黑钢，这需要镍和黑铜，也就是镍、铜、银、金四种金属的参与。"]
 	quest.19D7E7F1F554DB6E.title: "镍锭"
 	quest.1A3E6BE202975FF2.quest_desc: [
-		"动力犁只能用于动态结构上。"
-		""
-		"它在经过不具有固体碰撞箱的方块，如铁轨时会直接将其破坏。如果动态结构上有容器，掉落物就会被转移到容器里。"
-		""
-		"动力犁还可以用来耕地。"
+		"把动力犁装在移动臂的前缘，犁口顺着前进方向，贴着地面走。拿一小块空地试，看看走过的土有没有变成耕地。"
+		"{image:kubejs:textures/quests/atlas/jd_plough.png width:200 height:113 align:center fit:true}"
+		"犁也会清掉路上没有实体碰撞的东西，普通铁轨就经不起它刮。要收回掉落物，在移动臂上粘个箱子。"
+		"{image:kubejs:textures/quests/atlas/jd_row.png width:200 height:113 align:center fit:true}"
+		"田边有支架、幼苗或刚铺好的轨道？先在空地画好犁的路线再开过去。"
 	]
 	quest.1A3E6BE202975FF2.title: "锄大地"
 	quest.1A4ACE662911DA36.quest_desc: [
@@ -894,7 +992,13 @@
 		"不同的岩石中包含着不同的矿石，有些矿石甚至只会在特定的岩石中生成，要想快速的挖到想要的矿物，就需要记住矿物和岩石的关系，后面的任务中也会标注出矿石与岩石种类之间的关系。"
 	]
 	quest.1AA27925AD62B190.title: "地质"
-	quest.1AB737C31EDC08D5.quest_desc: ["曲轴需要钢才能使用，用于驱动另外的一些设备。曲轴的工作需要手持钢棒对曲轴右键，动力从曲轴的背面输入，从曲轴的左面由钢棒输出，连接曲轴的设备需要放置在曲轴左侧距离曲轴一格的位置。"]
+	quest.1AB737C31EDC08D5.quest_desc: [
+		"曲轴底座用的是黄铜。接好木轴，看看曲轴朝哪边伸，给钢棒留出一格空位。"
+		"{image:kubejs:textures/quests/atlas/jd_crank.png width:200 height:113 align:center fit:true}"
+		"拿钢棒右键底座。棒子伸出去占了一格，在它尽头紧挨着放风箱或钢泵。木轴和钢棒互相垂直，别排成一条直线。"
+		"{image:kubejs:textures/quests/atlas/jd_rod.png width:200 height:113 align:center fit:true}"
+		"钢棒没装上？看看旁边那格是不是让机器抢先占了。"
+	]
 	quest.1AB737C31EDC08D5.quest_subtitle: "一些简单的机械原理"
 	quest.1AE74184E202E553.quest_desc: [
 		"图标为圆角方形的任务为关键任务，八边形的则是一章的最终任务，完成关键任务可以推进主线，而完成非关键任务则会开放支线章节。部分支线章节也需要完成其他支线章节的任务才能解锁。"
@@ -907,20 +1011,22 @@
 		"现在打开工作台，四份面粉分四格放，再加一木桶淡水。只用掉 100 mB 水，就能拿到 8 份&6玛萨面团&r。磨完粉还差这一步。"
 	]
 	quest.1B05E693BBFE6443.quest_desc: [
-		"先在手册里核对多方块结构，再用 JEI 查实际输入和产出。留出检修面，分别接好电源、投料和出料。"
-		"第一次只投一份材料，看机器是否持续耗电并交付成品，再接自动化。"
+		"麦田旁边留两座机器的位置，我会先搭脱粒机，再搭谷物磨粉机。一穗小麦进这两台，最后能拿 4 份面粉和 4 份干草。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_thresher_ready.png width:200 height:113 align:center fit:true}"
+		"两台都接电。先只放一穗，看看脱粒机吐出的谷粒有没有进磨粉机，干草记得分出去。磨出第一批面粉，就知道往哪儿接粮仓了。"
+		"想做皮革和布，手册里还有浸灰间和动力织机。它们都有一步要自己上手，别接完电就走。"
 	]
 	quest.1B05E693BBFE6443.title: "群峦工程"
 	quest.1B29C064B62C5CCE.quest_desc: [
-		"群峦动力的动力源十分简易：水车和风车。"
-		""
-		"水车在其下半一或两格浸在河中的时候才会转动，而且不能是流动水必须是河流，有效的水流越多转速越快。"
-		""
-		"风车则需要13x1x13的巨大空间，手持风车叶片右键传动杆即可放置五个叶片，叶片越多转速越快。"
-		""
-		"这两个动力源都只能带动10个设备运作，再多就需要新的动力源。"
+		"水车和叶片是可选目标。找个合适的地方，选一种试转，再回来打勾。"
+		"&6住在河边&r　木轴横着伸到河面上方，离水面一两格。把水车装到轴头，给轮子留一整片 5×5 的位置。让河水顺着轮子下沿流，别把轴心淹了。"
+		"{image:kubejs:textures/quests/atlas/jd_river.png width:200 height:113 align:center fit:true}"
+		"自己倒桶水挖条沟，群峦木水车吃不上劲。找有流向的天然河水，水流横过叶片才有用。"
+		"&6住在山上&r　给水平木轴的端头留一面 13×13 的空地。手持风车叶片右键轴头，一片也能转，最多装 5 片。"
+		"{image:kubejs:textures/quests/atlas/jd_wind.png width:200 height:113 align:center fit:true}"
+		"要换动力源，先把旧的拆掉。两架轮子接到同一条线上容易坏。"
 	]
-	quest.1B29C064B62C5CCE.title: "动力源"
+	quest.1B29C064B62C5CCE.title: "河边用水车，山上架风车"
 	quest.1B4770643123E26F.quest_desc: [
 		"&6先弄匹马&r　马、驴、骡子都吃谷粒和水果，只要新鲜的。亲密度喂到超过 15%，找成年的，空手右键骑上去认主。要自己驾驭，给它装鞍。"
 		"&6剪一张鞍&r　拿皮革打开裁剪界面，上下两排各只留正中一格，中间三排全留。驴和骡子还能驮木箱或群峦大桶。"
@@ -1055,10 +1161,14 @@
 	]
 	quest.1F58485DED80F718.title: "认识世界：历法"
 	quest.1F67CB96F0EF37A2.quest_desc: [
-		"先在平地做一辆空载试验车：框选、装配，再检查质心。能安全停车后，再加推力或浮力。按住 W 查看有思索动画的零件。"
-		"左边是车轮与履带，中间是引擎和升力，右边是连接与操纵。铁、铜、染色把手和改色配方均开放。要复制载具，从物理装配器向右看。"
+		"找块平地搭辆空车，装配好，看看重心在哪儿。学会停稳、扶正、拆回方块，再往车上加推力和浮力。零件有「思索」提示时，按住提示的键看演示，默认是 W。"
+		"{image:kubejs:textures/quests/atlas/jd_firstcar.png width:200 height:113 align:center fit:true}"
+		"车轮和履带在左边，引擎和升力在中间，右边是操纵与连接。铁把手、铜把手、染色把手都能做，也能改色。"
+		"&6飞艇能飞到月球吗？&r　只靠热气球和普通螺旋桨飞不到。主世界升到 Y 1800，空气给的升力和推力都没了。想进深空，去「宇航学」找能在真空里工作的推进器。"
+		"{image:kubejs:textures/quests/atlas/jd_pressure.png width:200 height:113 align:center fit:true}"
+		"想再造一艘，先把手头这艘停稳，往物理组装器右边看。"
 		"{\"text\":\"已装配的载具？点此查看航空蓝图\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6A11B10000000001/1\"},\"underlined\":true,\"color\":\"aqua\"}"
-		"视频示范：XeKr（中文）"
+		"XeKr 的中文示范"
 		"{\"text\":\"打开网页\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1y8dZBVEEX\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.1F67CB96F0EF37A2.quest_subtitle: "接下来，是重力失灵的时间"
@@ -1083,15 +1193,20 @@
 	]
 	quest.20CAEFF29E12B9CC.title: "巧克力糊"
 	quest.20E251A41A35E400.quest_desc: [
-		"动力钻头在动态结构上也只能破坏其面前的方块，不过不消耗应力。"
-		""
-		"如果动态结构上有容器，掉落物就会被转移到容器里。"
+		"把钻尖朝前，后面粘个箱子，再让动力活塞推着它走。伸出去两格，停下来看看，箱子里有石头才好往前加杆子。"
+		"{image:kubejs:textures/quests/atlas/fac_rig.png width:200 height:113 align:center fit:true}"
+		"第一趟就卡住，先看看钻头旁边的箱子有没有顶到墙。钻尖只开面前这一格。车身比钻头宽，路也得跟着开宽点。"
 	]
 	quest.2121C8FA109E1C34.quest_desc: ["制作蓝钢需要先制作脆蓝钢，一种黑钢、钢、铋铜和纹银的合金。"]
 	quest.2121C8FA109E1C34.title: "纹银锭"
 	quest.2199434138EE8F2D.quest_desc: [
+		"做航天头盔，上排两张蓝钢薄板夹一张钛合金板，下一排两张蓝钢薄板夹一块玻璃。"
+		"{image:kubejs:textures/quests/atlas/jd_visor.png width:200 height:113 align:center fit:true}"
+		"做宇航喷气背包，中间放下界合金背罐，顶上放精密构件，左右各一张钛板，底下两角各放一只钛合金喷管。"
+		"{image:kubejs:textures/quests/atlas/jd_packlay.png width:200 height:113 align:center fit:true}"
 		"做出航天头盔与宇航喷气背包。把背包放在物品栏，鼠标拿起已装熔岩的耐热容器，右键点背包。留意容器余量与背包液位。普通木桶不能舀熔岩。"
-		"穿戴后在按键设置中搜索喷气背包开关，排除冲突再试飞。先在地面确认头盔供气和推力，再去真空环境。"
+		"先戴头盔、穿上背包。背包开关默认是 G。按了却打开饰品栏，就去按键设置里给喷气背包换个键。打开背包后轻按跳跃，离地一点就松手。试完关掉，看看还剩多少熔岩。"
+		"头盔得配气源才管用。背包会消耗燃料给用气装备供气，别把熔岩全花在起飞上。火箭油箱里的柴油救不了空背包。"
 	]
 	quest.2199434138EE8F2D.quest_subtitle: "喷气背包用熔岩，火箭另备燃油"
 	quest.2199434138EE8F2D.title: "航天服"
@@ -1125,7 +1240,15 @@
 		""
 		"置物台的六个面都是输入输出面，也可以接收掉落物，但在其存储的一批物品离开之前不会再接收其他物品。"
 	]
-	quest.21F33563EF259066.quest_desc: ["金属冲压机是制造沉浸工程各项零件的机器，可以将材料变成不同的形状，例如板材，棒材，线材和金属块。可以配合沉浸工程的传送带使用，有16kfe电容量，能量输入端在上方，下方可以红石控制开关，使用工程师螺丝刀右键红石控制方块可以反转传送带方向。"]
+	quest.21F33563EF259066.quest_desc: [
+		"底层两头摆钢脚手架，中间放红石工程块。凑齐这一排就够了。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_metal_press_layer1.png width:200 height:113 align:center fit:true}"
+		"第二层两头放传送带，箭头都指向出料端。中间装朝下的活塞，上面压一块重型工程块。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_metal_press_layout.png width:200 height:113 align:center fit:true}"
+		"工程师锤右键活塞组装。顶上接电，压头装模具。底部中间那块吃红石信号，工程师螺丝刀调的是红石逻辑。皮带走反了就回头查搭建时的朝向。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_metal_press_ready.png width:200 height:113 align:center fit:true}"
+		"先做齿轮模具试机。装配台放模具蓝图、三张钢板和剪线钳。手持模具右键冲压机，送进一枚黄铜锭，另一头能收两套黄铜机件。"
+	]
 	quest.21F33563EF259066.title: "冲压金属"
 	quest.220E00DDC712BD11.quest_desc: [
 		"水袋需要配合锅炉和冰箱使用，在使用之前它们需要被装满水。"
@@ -1167,9 +1290,11 @@
 	quest.2422EF40DDF3F28F.quest_subtitle: "群峦星人是不用上厕所的"
 	quest.2422EF40DDF3F28F.title: "堆肥桶"
 	quest.24B6EF9798DD901F.quest_desc: [
-		"动力压路机只能用于动态结构上，能够挖掘自身所在高度与低一格的方块。"
-		""
-		"其还具有多种填充地形的模式，可以替换地面的方块用于平整地貌，还填充路面与地形下方的空隙用于构建桥墩。"
+		"动力压路机先装到车头，保持未组装状态调模式。默认清障铺路，没指定材料就只清障。想换路面，点选铺路方块，再往车上的箱子里放一批。"
+		"{image:kubejs:textures/quests/atlas/jd_pave.png width:200 height:113 align:center fit:true}"
+		"想补桥下的空洞，改选填充。直线填充往下打直柱，斜坡填充越往下越宽。两种填充都保留原地已有的方块。"
+		"{image:kubejs:textures/quests/atlas/jd_slope.png width:200 height:113 align:center fit:true}"
+		"清障会损失一部分掉落物。真要收石料，先让钻头打过去，再换压路机整路。"
 	]
 	quest.24B6EF9798DD901F.quest_subtitle: "Road Roller哒！"
 	quest.24B6EF9798DD901F.title: "压路机"
@@ -1187,7 +1312,12 @@
 	]
 	quest.2544550FCC093678.quest_desc: ["为适配群峦传说的重量系统，群峦原版的存储方块功能十分有限，不仅容量小而且无法容纳过大的物品。只能作为前期过渡用。"]
 	quest.2544550FCC093678.title: "群峦原版的存储方块"
-	quest.25E42DD7011EAE24.quest_desc: ["红石请求器需要首先连接到存储网络，在被红石信号激活后会向仓储网络发送信号，请求将设定好的物品发送到特定地址。"]
+	quest.25E42DD7011EAE24.quest_desc: [
+		"磨坊每次只想要一组木棍？拿着红石请求器先右键仓储链接站，再把它装在磨坊，选木棍、设数量、填地址 Mill。"
+		"{image:kubejs:textures/quests/atlas/jd_order.png width:200 height:113 align:center fit:true}"
+		"接一个按钮试。按一次发一张单，看到仓库发货了再按第二次。按钮按得再勤，也催不快路上的那一箱。"
+		"{image:kubejs:textures/quests/atlas/jd_orders.png width:200 height:113 align:center fit:true}"
+	]
 	quest.2643DF4CC466346D.quest_desc: [
 		"如果软管末端所在的流体总体积超过了 10,000 格（配置可修改），那它将被视为是“巨大的流体”，比如地狱的岩浆海。此时准心指向软管滑轮时会显示“无限供应”字样。"
 		""
@@ -1196,20 +1326,29 @@
 	quest.2643DF4CC466346D.quest_subtitle: "一个群峦地下岩浆湖即可解决"
 	quest.2643DF4CC466346D.title: "无限岩浆"
 	quest.269CABDFE57142E2.quest_desc: [
-		"本任务收集火箭推进器与钛合金喷管。尝试第一种方案时，把单体推进器的喷口朝下，向它的 1000 mB 油槽持续供油。固定箭体后再小推力点火，确认方向。"
-		"要组装模块化发动机，沿同一轴线安装发动机支架、循环管路和喷管。支架内两只 1000 mB 储槽各接一条管道，燃料和氧化剂都要有。"
-		"钛合金喷管用于后者。别把它当成单体推进器上缺少的零件。尾焰下方留空，先检查泵、阀门和姿态控制。"
+		"先把钛合金喷管拿进背包。动力合成器要把它吃进去，做成一整台火箭发动机。两件都让任务认过，就省得回头再做一个。"
+		"&6单体发动机&r　动力合成图样宽 3 格、高 4 格。喷管放在从上数第三排正中。成品喷口朝下，背后留出供油位置。内部只能装 1,000 mB，先固定好机体，关好供油再接管。"
+		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
+		"&6模块化发动机&r　这台要分三格装。上面是发动机支架，中间是发动机循环管路，最下面叫「发动机喷管」。"
+		"{image:kubejs:textures/quests/workshop/table.png width:200 height:113 align:center fit:true}"
+		"两种喷管名字相近。「钛合金喷管」用来合成单体、固体发动机和喷气背包，装不到模块化管路底下。"
 	]
 	quest.269CABDFE57142E2.quest_subtitle: "先分清单体推进器和模块化发动机"
 	quest.269CABDFE57142E2.title: "两种火箭推进"
-	quest.26BC95484D4DDCEF.quest_desc: ["一种鞘翅的替代用装备，其滑翔性能与鞘翅相差不大，但耐久度极低且不能附魔。虽能修复，但难以承受高速带来的损害，在高速俯冲和使用烟花时，其耐久度消耗将会更快。"]
+	quest.26BC95484D4DDCEF.quest_desc: [
+		"皮革胸甲放中间，上方和底下两角放坚韧布料，左右两边和正下方各放一根铝棒。做好的可折叠滑翔翼穿在胸甲位。"
+		"{image:kubejs:textures/quests/atlas/jd_cloth.png width:200 height:113 align:center fit:true}"
+		"先找个有缓坡的地方试。下落时按一次跳跃展开，抬头一点，看看能滑多远。"
+		"这副翅膀不能附魔。俯冲太快、用烟花加速都会加快磨损。随身带点坚韧布料，趁没坏透先修一修。"
+	]
 	quest.26BC95484D4DDCEF.quest_subtitle: "丐版鞘翅"
 	quest.26D1B97DFE73847E.quest_desc: [
-		"动力臂能从几乎任何机械动力的容器中拿取和放置物品，还能穿墙。"
-		""
-		"放置前你需要选择动力臂的输入输出端，接入动力后，动力臂会隔空从输入端拿取物品，并将其放置输出端中，它还会根据容器的过滤自动拿取对应的物品。"
-		""
-		"你可以通过其底盘的配置面板切换其拿取和放置物品的规律。"
+		"先摆两只置物台，动力臂留在手里。右键第一只，标成蓝色输入。右键第二只，点到黄色输出。选错了就左键取消。"
+		"{image:kubejs:textures/quests/atlas/jd_armio.png width:200 height:113 align:center fit:true}"
+		"选完再放动力臂，手臂离两边都别超过 5 格。接上动力，第一只上放块石头，看它会不会挪到第二只。"
+		"{image:kubejs:textures/quests/atlas/jd_armsort.png width:200 height:113 align:center fit:true}"
+		"有些箱子没法直接选。给箱子装个漏斗，把漏斗选成目标。黄铜漏斗还会把过滤条件告诉动力臂，没地方放的东西它就不拿。"
+		"给动力臂红石信号，它会先把手里这趟送完再停。旁边有好几个出口，底座面板能改轮流送还是优先送第一个。"
 	]
 	quest.26D1B97DFE73847E.quest_subtitle: "聪明臂"
 	quest.26DEEFF8A5942B26.quest_desc: [
@@ -1240,9 +1379,14 @@
 	]
 	quest.2703BCA3E265C338.title: "认识抽屉"
 	quest.27042E3F6BBBCAD8.quest_desc: [
-		"纯钛还不够格上火箭。钛合金由3份钛锭加1份下界合金锭超级加热搅拌而成——下界合金在本包用电弧炉以红钢蓝钢加地狱疣熔炼，矿业大亨成就和远古残骸钻井也能产出。"
-		"搅拌需要烈焰人燃烧室超级加热，也就是喂烈焰蛋糕。转速和应力都不是问题，蛋糕才是。提前开一条蛋糕产线，你会感谢自己的。"
-		"钛合金强度与耐热俱佳，是发动机喷管和承重件的指定材料——铜喷管在大推力下会过热，钛合金喷管不会。顺便把钛压成板，箭体外壳要用。"
+		"先用动力冲压机把一枚冷却的钛锭压成钛板。图里从左到右是钛板、钛合金、钛合金板。任务认前两件，钛合金先拿进背包再压板。"
+		"{image:kubejs:textures/quests/atlas/jd_plates.png width:200 height:113 align:center fit:true}"
+		"&6一锅四份&r　在工作盆里放 3 枚钛锭和 1 枚下界合金锭。搅拌器已经有 64 RPM，怎么半天没反应？看底下这团火，烧木炭的黄火还差一档。"
+		"{image:kubejs:textures/quests/atlas/jd_warmalloy.png width:200 height:113 align:center fit:true}"
+		"给烈焰人燃烧室喂一块烈焰蛋糕。火焰变蓝，原来那一盆就能搅出 4 份钛合金。有炼油厂的话，高十六烷值生物柴油也能供这档超级加热。"
+		"{image:kubejs:textures/quests/atlas/jd_bluealloy.png width:200 height:113 align:center fit:true}"
+		"缺下界合金锭？电弧炉左边一格放 8 枚红钢锭，右边加 8 枚蓝钢锭和 32 份地狱疣。400 刻花 102,400 FE，冶出一枚。"
+		"第一锅 4 份钛合金别全压成板。做一只钛合金喷管，正好留两份原样，另两份压板。"
 	]
 	quest.27042E3F6BBBCAD8.quest_subtitle: "顶配金属"
 	quest.27042E3F6BBBCAD8.title: "钛合金"
@@ -1255,8 +1399,18 @@
 		"&6薄板另算。&r用沉浸工程剪线钳剪开 1 张群峦黄铜薄板，得到 2 张机械动力黄铜板。"
 	]
 	quest.276F1852697AE589.quest_subtitle: "锭、粒和薄板怎么算"
-	quest.277349DD2693B7CA.quest_desc: ["沉浸工程的机器大多以多方块结构的形式出现，你需要按照工程师手册中要求的方式搭建结构，然后手持工程师锤右键特定方块以创建机器。"]
-	quest.277349DD2693B7CA.title: "沉浸工程：多方块结构"
+	quest.277349DD2693B7CA.quest_desc: [
+		"手册里的模型可以转。先找要敲的那一格，再看机器朝哪边。下面几页的黄框标的就是下锤的位置。比如金属冲压机，敲的是中间这只朝下的活塞。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_metal_press_layout.png width:200 height:113 align:center fit:true}"
+		"用工程师锤右键活塞。几块零件一下变成整台机器，这才算组装成功。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_metal_press_ready.png width:200 height:113 align:center fit:true}"
+		"一点反应都没有？逐层看一遍。常见的错是把钢板金属放到钢块位、传送带装反，或拿了群峦的锻造锤。"
+		"下一台试试装配机。照手册把两条传送带朝同一方向接好。敲向里送料的那一段，别去敲铁板金属。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_assembler_full.png width:200 height:113 align:center fit:true}"
+		"机舱里能排三道工作台配方，前一道的成品可以留给下一道。先只填第一张配方，把材料放到底下的库存格，接电试一轮。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_assembler_unit.png width:200 height:113 align:center fit:true}"
+	]
+	quest.277349DD2693B7CA.title: "沉浸工程的多方块结构"
 	quest.27AD50F2899C636A.quest_desc: ["机械动力的基本所有流体设备都需要用到铜。"]
 	quest.27AD50F2899C636A.title: "流体运输"
 	quest.27E7D972AE5F15B2.quest_desc: [
@@ -1286,11 +1440,12 @@
 	]
 	quest.288B45ED152DEEB8.title: "猎杀动物"
 	quest.28E17A2BBCF31633.quest_desc: [
-		"起重机取物器可以使面前的粘连区域变为动态结构并与其一起运动。它需要被放置在起重机杆上，也只能沿起重机杆运动。"
-		""
-		"被起重机带动的动态结构被方块阻挡时就会停止移动。"
-		""
-		"起重机可以进行串联，具体用法推荐查看思索。"
+		"起重机杆铺成一条直线，纹路朝同一边。把起重机取物器扣到杆上，货物贴在取物器外侧，别把货物粘到整条杆上。"
+		"{image:kubejs:textures/quests/atlas/jd_gantry.png width:200 height:113 align:center fit:true}"
+		"给杆接动力。来回走的方向取决于杆的朝向和转向。走到一半卡住，先沿途看看有没有一块梁伸进来。"
+		"{image:kubejs:textures/quests/atlas/jd_slide.png width:200 height:113 align:center fit:true}"
+		"杆在转，取物器却纹丝不动？查一下红石。起重机杆收到信号会停下取物器，改从取物器的轴头输出旋转动力。"
+		"{image:kubejs:textures/quests/atlas/jd_gear.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2949C7D752F14BA5.quest_desc: [
 		"&6从右往左接&r　水源正上方是水泵操作站，泵头上叠灌溉水箱。接出铜管，末端装朝下的洒水器。图里为了看清水路拆掉了外墙和传动轴，用时得给泵接上机械动力，洒水器也得装在有效的温室里。"
@@ -1308,8 +1463,9 @@
 	quest.29868E685B95DCE5.quest_desc: ["石灰是建筑方块的一个核心材料，除了制作砂浆以外，混凝土也需要用到石灰。"]
 	quest.29868E685B95DCE5.quest_subtitle: "CaO"
 	quest.29A4B21CB648052D.quest_desc: [
-		"任务需要普通分离器和分离装药各一件。图中从左到右是能传动的分离轴、分离装药、普通分离器。"
+		"任务需要分离器和级间分离装药各一件。图中从左到右是级间分离传动杆、分离装药、普通分离器。"
 		"{image:kubejs:textures/quests/workshop/stages.png width:200 height:113 align:center fit:true}"
+		"要让转轴穿过分级处，把普通分离器和一根传动杆合成图左的级间分离传动杆。记得先把普通分离器拿进背包。"
 		"让助推器只通过分离器和主体相接。先在地面用便宜的方块试接，别让另一根梁或胶水把两级连在一起。"
 		"按下按钮给普通分离器一个红石信号。连在一起的分离件会依次触发，分离器会消耗掉。分两次抛掉的部件要分开接。"
 		"&c装药会破坏背后一格的可破坏方块。&r用一块木板试方向，别让它挨着要保留的储罐或驾驶舱。"
@@ -1338,20 +1494,23 @@
 	quest.2A6AA37EBBE50925.quest_desc: ["最基础的热源，只能使用低温燃料，虽然可以配合风箱但是效率与成本不平衡。所幸需要用到篝火加热的物品温度需求都不是很高。"]
 	quest.2A6AA37EBBE50925.title: "篝火"
 	quest.2A840AC056888886.quest_desc: [
-		"你可以选择手动操纵列车，但是列车是可以自动运行的。"
-		""
-		"你需要准备一张列车时刻表，这个表能够设定列车完成一次路线需要做的事情。列车会根据最短的线路完成时刻表，如果有些站点无法抵达，则列车不会运行。"
-		""
-		"时刻表设定完毕后，你需要把这个表给列车的驾驶员。这个驾驶员可以是被拴在列车驾驶台面前一格坐垫上的动物，或者烈焰人燃烧室。驾驶员收到时刻表之后就会自己开车了。"
-		""
-		"如果你在列车发动时在其上面的储存方块里存入了一些燃料，则列车会跑得更快。"
+		"这页要列车时刻表和任意颜色的坐垫。坚固板加纸能做 4 张时刻表。先别交给司机，自己右键驾驶台跑一趟，靠站时按住跳跃键。"
+		"{image:kubejs:textures/quests/atlas/jd_driver.png width:200 height:113 align:center fit:true}"
+		"拿时刻表右键，先填两座站的名字，每站等几秒，设成循环。想原路折返，检查反向驾驶台和信号方向。"
+		"{image:kubejs:textures/quests/atlas/jd_schedule.png width:200 height:113 align:center fit:true}"
+		"用拴绳把动物领到驾驶台旁的坐垫上，让它面向驾驶台，再把时刻表交给它。图里先用烈焰人燃烧室示范，也能当司机。"
+		"{image:kubejs:textures/quests/atlas/jd_seats.png width:200 height:113 align:center fit:true}"
+		"普通列车空着油箱也能开。给车上的箱子备点能烧的燃料，它还会跑得快些。"
 	]
-	quest.2A840AC056888886.quest_subtitle: "黑奴烈焰人还在被压榨"
+	quest.2A840AC056888886.quest_subtitle: "烈焰人今天又值夜班"
 	quest.2A840AC056888886.title: "列车的运行"
 	quest.2A8A8C83490EFD87.quest_desc: ["木制储物箱是沉浸工程新增的存储方块，需要有杂酚油后才可制作。它类似潜影盒，在拥有原版箱子容量的同时被破坏还能保留内部物品。"]
 	quest.2AAA5BC1B8F2C8C9.quest_desc: [
-		"手持绳索右击绞盘或绳索连接器，就能把两个物理结构用绳子连起来：热气球吊着吊篮、飞艇拖着货舱，都靠它。"
-		"绞盘通入旋转力会收放绳索；手持扳手右击绳索可以顺着绳子滑下去，剪刀可以剪断绳子。"
+		"想把吊篮放下去，船上装绳索绞盘，篮子上装绳索连接器。拿绳索依次右键两头，再给绞盘接上动力。方向反了就反转输入。"
+		"{image:kubejs:textures/quests/atlas/jd_reel.png width:200 height:113 align:center fit:true}"
+		"固定长度用两个连接器也行。两台绞盘不能直接互连，留一头给连接器。"
+		"{image:kubejs:textures/quests/atlas/jd_ropepair.png width:200 height:113 align:center fit:true}"
+		"手持扳手右键绳索，可以顺绳滑下去。要拆绳用剪刀，先确认篮子已经落地。"
 	]
 	quest.2AAA5BC1B8F2C8C9.quest_subtitle: "放风筝从娃娃抓起"
 	quest.2AAA5BC1B8F2C8C9.title: "绳索与绞盘"
@@ -1366,34 +1525,29 @@
 	]
 	quest.2B6C10EBEFAC8A8E.title: "鼓风机加工"
 	quest.2B91688E20CE8A18.quest_desc: [
-		"移动式存储接口能够实现动态结构的物流。"
-		""
-		"将一个移动式存储接口放置在动态结构上，当其与正常放置的存储接口间隔一格面对面时，它们就会对接，此时你可以从正常放置的存储接口向动态结构输出或输入物品。当然，这需要动态结构上有存储方块。"
-		""
-		"移动式流体接口和移动式存储接口的能力相似，只不过你需要使用管道来运输流体。"
+		"做两个移动式存储接口。一个粘在带箱子的臂上，另一个固定在地面。让两个口转到对面时正好同高，面对面，&6中间空 1 格或 2 格&r。"
+		"{image:kubejs:textures/quests/atlas/jd_portin.png width:200 height:113 align:center fit:true}"
+		"臂转过来，两个口伸长接上。现在固定那头能访问车上的库存，接黄铜漏斗就能卸货。最后一件货过去，闲一会儿，它们就会松开。"
+		"{image:kubejs:textures/quests/atlas/jd_portout.png width:200 height:113 align:center fit:true}"
+		"对得很准，怎么也不肯伸头？固定接口吃到红石信号就拒绝对接。要给机械手留树苗，记得给卸货漏斗装过滤。"
+		"换成流体，车上粘储罐，两边各换一个移动式流体接口，从固定那头接管和泵。"
+		"{image:kubejs:textures/quests/atlas/pipe_splice.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2B91688E20CE8A18.title: "移动结构的物流"
 	quest.2B949E68DF47E3C1.quest_desc: [
-		"采矿机械钻是个人手持挖掘工具，效率比群峦的工具高许多。它需要安装钻头，还需要生物柴油作为燃料。"
-		""
-		"钻头有三个等级。铁钻头的挖掘范围为2x2，钢和黑钢的为3x3，蓝钢和红钢的为5x5。"
-		""
-		"采矿机械钻可以附加三个不同的升级模块，能赋予其更强的能力。"
-		""
-		"每挖掘一个方块，采矿机械钻会消耗1mb燃料，可以在炼油厂或者装有生物柴油的大桶添加燃料。使用大桶添加时，机械钻中必须没有燃料。"
+		"先在工程师装配台给采矿机械钻装个钻头。钢钻头拿一张钢双层薄板上钢砧打。带着装好的钻去炼油厂灌生物柴油，看看油量再下矿。"
+		"{image:kubejs:textures/quests/atlas/jd_handdrill.png width:200 height:113 align:center fit:true}"
+		"铁钻头挖 2×2，钢和黑钢挖 3×3，蓝钢和红钢挖 5×5。矿道里靠近支撑梁时，按住潜行只挖眼前这一格，别连梁一起钻了。"
+		"钻不动就查油量和钻头耐久。水下作业还得回装配台补一个压缩空气罐。"
 	]
-	quest.2B949E68DF47E3C1.quest_subtitle: "オレを谁だとおもってやがる！！"
+	quest.2B949E68DF47E3C1.quest_subtitle: "オレを誰だと思ってやがる！！"
 	quest.2B949E68DF47E3C1.title: "天元突破"
 	quest.2BB6A4E867BC5097.quest_desc: [
-		"桌布用于装饰，或者建立商店。装饰方面，它可以展示最多4个物品。"
-		""
-		"商店方面，需要手持桌布右键点击仓库管理员，选择仓库里的一个物品来出售（记得设定地址）。随后放置桌布，并在其正面设置价格（卖东西时最好在仓库管理员中锁定物流网络）。"
-		""
-		"购买时，右键点击桌布获取采购清单，之后所有点击桌布的行为都会为采购清单增加购买项。"
-		""
-		"手持采购清单右键点击店主以结账，结账时扣除玩家背包内的需要支付的物品。之后发报机会发送一次信号以请求购买的物品。"
-		""
-		"顾客支付的物品会储存在仓储发报机内。"
+		"挑块喜欢的桌布。摆在桌上能展示 4 件东西。想开店，先拿着它右键点仓库管理员，挑件库里有的货，把收件地址填成店门口的蛙港。"
+		"{image:kubejs:textures/quests/atlas/jd_storetable.png width:200 height:113 align:center fit:true}"
+		"放好桌布，在侧面的格子里标价。开张前自己走一遍从仓库到柜台的路，顺手锁好物流网络。"
+		"{image:kubejs:textures/quests/atlas/jd_sale.png width:200 height:113 align:center fit:true}"
+		"顾客右键桌布拿采购清单，再点别的桌布往清单里加货。拿清单右键管理员结账，货款从背包里扣，店家去发报机里收。付过钱还要等包裹送到店门口。"
 	]
 	quest.2BB6A4E867BC5097.title: "桌布"
 	quest.2BD6562746D0B990.quest_desc: [
@@ -1420,9 +1574,10 @@
 	quest.2C90232F314ABFDC.quest_subtitle: "一份糖，一张空巢脾"
 	quest.2C90232F314ABFDC.title: "给蜂群备糖"
 	quest.2CF285001286EB5B.quest_desc: [
-		"机械动力的部分机器可以在动态结构上工作，此时它们执行配方的能力消失，只剩下与世界交互的能力。有些机器只能在动态结构上工作，它们跟前者的功能也差不多。"
-		""
-		"这些安装在动态结构上的机器工作时不需要任何应力，能够自动工作，工作效率取决于动态结构的移动速度。如果动态结构上有容器在，那么动态结构破坏方块后会自动将其储存在容器里。"
+		"想象把动力钻头装到车头。车走，钻头遇到石头就钻。再粘一个能存东西的箱子，挖下来的石头就有地方去了。"
+		"{image:kubejs:textures/quests/atlas/fac_rig.png width:200 height:113 align:center fit:true}"
+		"这样的钻头、动力锯、机械手跟着结构走，不用从车尾给每个头单独拉轴。带动车身的活塞、轴承照样要动力。"
+		"搬上车的锯子忙着砍树，想按配方把木头锯成板，还得在车间给固定的锯子接轴。"
 	]
 	quest.2CF285001286EB5B.title: "动态结构上的机器"
 	quest.2D12A78196D788A3.quest_desc: ["有了线就能制作弓了，记得也多准备一些箭。"]
@@ -1440,13 +1595,20 @@
 	quest.2D6453B208327031.quest_desc: ["最基础的燃料，用于篝火和烤炉的工作，也可以进行进一步加工以提高燃烧性能。"]
 	quest.2D6453B208327031.title: "原木"
 	quest.2D68D0EECF694474.quest_desc: [
-		"蜂蜜胶是物理结构专用的胶水，由铁板灌注蜂蜜制成。右键两个端点创建胶合区域，按住Ctrl滚动滚轮扩大范围，按住Alt可以把端点放在空中。"
-		""
-		"和强力胶不同，蜂蜜胶只粘物理结构，不会误伤机械动力的动态结构。搭建复杂载具时，两种胶搭配使用效果最好。"
+		"给铁板注入 500 mB 蜂蜜。拿蜂蜜胶右键点两个端点，黄框里就是选中的范围。按住 Ctrl 滚动滚轮可以收放，按住 Alt 能把端点定在空中。"
+		"{image:kubejs:textures/quests/atlas/jd_honey.png width:200 height:113 align:center fit:true}"
+		"车上有一扇要单独开合的门？用强力胶粘门，再用蜂蜜胶粘车厢。物理组装器能一起带走两种胶框住的部分，开门的普通机械轴承只认强力胶。"
+		"{image:kubejs:textures/quests/atlas/jd_hinge.png width:200 height:113 align:center fit:true}"
+		"留意两块胶的重叠处。蜂蜜胶能带上强力胶粘的部分，反过来接不上。"
 	]
 	quest.2D68D0EECF694474.quest_subtitle: "黏住你的野心"
 	quest.2D68D0EECF694474.title: "蜂蜜胶"
-	quest.2D7441C2B65BA37F.quest_desc: ["将木材放进有杂酚油的大桶内密封8分钟变成防腐木材，4个防腐木材可以合成防腐木板。每一个普通木材变成防腐木材需要消耗50mb杂酚油。"]
+	quest.2D7441C2B65BA37F.quest_desc: [
+		"一桶 1,000 mB 杂酚油正好泡 20 根群峦木材。把油和木材放进群峦大桶，封上盖，等 7,200 刻。"
+		"{image:kubejs:textures/quests/atlas/jd_creosote.png width:200 height:113 align:center fit:true}"
+		"中间那根叫「防腐木板材」。拿四根排成 2×2，才是右边任务要的「防腐木板」。这样一桶油能做 5 块。"
+		"&6想快点出料？&r　动力搅拌器带工作盆也行。倒一桶杂酚油，丢 8 根橡木木材，64 RPM 不用加热就能收 8 根防腐木板材。只丢 7 根它还会等你。论省油，还是用大桶。"
+	]
 	quest.2D90F91942AE919A.quest_desc: [
 		"陶锅可以右键放置在篝火上。变成烹饪锅的篝火将失去烤制物品的功能，所以你需要再造一个篝火。"
 		""
@@ -1474,9 +1636,13 @@
 	]
 	quest.2EFC30C54F4F811C.title: "塌方是什么？"
 	quest.2F2D53888136A19E.quest_desc: [
-		"工程师装配台能够制造冲压模板，各种子弹还有电子元件。它需要蓝图才能制作物品，蓝图可以自行合成。放入不同的蓝图，右侧就会出现不同的对应的合成项以进行对应的制作。"
-		""
-		"工程师工作台和工作台唯一的区别在于具有少量储存空间。"
+		"先做工程师工作台，拿起来让任务记一下。做工程师装配台还要用掉这张工作台。想像图里这样摆两张，就得多做一张。"
+		"{image:kubejs:textures/quests/atlas/jd_benches.png width:200 height:113 align:center fit:true}"
+		"窄的能合成、存材料，宽的能装工具、看蓝图。要做冲压模具，蓝图最下排放三张纸，中间一排蓝色染料，顶排正中放铁板。把图放进装配台，右边就能选模具。"
+		"常用一张蓝图，手工做烦了？后面可以搭自动化工程师装配台。工程师锤要敲的是黄框里的防腐木台阶。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_auto_workbench_full.png width:200 height:113 align:center fit:true}"
+		"放好蓝图再选成品。蓝点口进料，电从上面接，成品在传送带尽头等你。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_auto_workbench_back.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2F4813E06F69E1A2.quest_desc: [
 		"烧好一个小缸和一个大缸，等凉了再装吃的。两种都收进背包，让任务认一认。"
@@ -1516,13 +1682,12 @@
 	]
 	quest.308C74C2017D7D52.title: "其他维度"
 	quest.3134942B4B939CA6.quest_desc: [
-		"仓储发报机能让玩家从存储网络中远程提取物品。"
-		""
-		"手持仓储发报机右键点击库存链接器以连接到其网络，放置后需要邻近有坐着生物的坐垫或烈焰人燃烧室作为仓库管理员。"
-		""
-		"你可以从仓库管理员处查看存储网络中的物品，并下单将物品送到指定的地址。"
-		""
-		"仓储发报机可以放置过滤器以对仓库管理员显示的物品进行分类，方便查找。"
+		"拿着仓储发报机，右键点仓储链接站，再拿到磨坊去放。发报机前面摆个坐垫，找个生物坐上去当仓库管理员。烈焰人燃烧室也能值这班。"
+		"{image:kubejs:textures/quests/atlas/jd_keeper.png width:200 height:113 align:center fit:true}"
+		"下单要右键点管理员。选一根木棍，把收件地址填成 Mill，确认后去仓库看打包机。已经吐出包裹，就沿着运输线找货。"
+		"{image:kubejs:textures/quests/atlas/jd_shop.png width:200 height:113 align:center fit:true}"
+		"想把矿石和木材分开看，右键发报机本身，放列表过滤器或属性过滤器。蓝图加农炮印好的材料清单，也可以直接交给管理员。"
+		"{image:kubejs:textures/quests/atlas/jd_supply.png width:200 height:113 align:center fit:true}"
 	]
 	quest.3148DC2DBA3849AE.quest_desc: [
 		"想找钻石，先找辉长岩。金伯利岩在里面歪歪斜斜穿过好几层，挖出一块以后，上一层和下一层也试试。"
@@ -1542,11 +1707,10 @@
 	quest.31854FA6B7ED3C26.quest_desc: ["由于工具的耐久限制，第一把石质工具选择石刀最为推荐。你需要把树枝或木棍与石刀刃在一起合成以制作石刀。"]
 	quest.31854FA6B7ED3C26.title: "石刀刃"
 	quest.31C6A79A45DC491E.quest_desc: [
-		"包裹由打包机打包得到，其内部最多装有九组物品。"
-		""
-		"包裹与其他物品相同，可以正常地被运输，打包机和动力锯可以解包包裹得到里面的物品。"
-		""
-		"被带有地址的打包机打包的包裹会附带这个地址，它能够被包裹过滤器和其他设备识别。"
+		"包裹里哪怕塞满 9 组东西，上了传送带也只算一件货。先别拆，在分岔口给黄铜漏斗配个包裹过滤器，按收件地址分到两条线上。"
+		"{image:kubejs:textures/quests/atlas/jd_route.png width:200 height:113 align:center fit:true}"
+		"要把东西放进箱子，交给贴在箱子上的打包机。要让里面的东西接着走传送带，沿路装一把动力锯就能拆包。小心，拆完地址就没了。"
+		"背包、抽屉、潜影盒、收纳袋和 Firma Post 的邮包，别再往新包裹里套。数据太多的物品也会被拒收。遇到这种情况，把里面的货分开寄。"
 	]
 	quest.31C6A79A45DC491E.title: "包裹"
 	quest.31DC9CC3F6C92B9A.quest_desc: [
@@ -1556,7 +1720,11 @@
 	]
 	quest.31DC9CC3F6C92B9A.quest_subtitle: "找一块平整的空地"
 	quest.31DC9CC3F6C92B9A.title: "篝火已燃"
-	quest.3216401F1B6C669A.quest_desc: ["炼钢是沉浸工程进阶工业的材料基础，没有钢就无法搭建沉浸工程的多方块机器。"]
+	quest.3216401F1B6C669A.quest_desc: [
+		"留一枚群峦钢锭在背包里。焦炉早就能开工，到了搭金属冲压机这一步，才轮到钢脚手架上场。"
+		"钢锭三枚摆满顶排，中间放一根钢棒，底下左右各一根钢棒，一次出 6 块钢脚手架。认准格子架，旁边那种实心的钢块另有用处。"
+		"{image:kubejs:textures/quests/atlas/jd_steel.png width:200 height:113 align:center fit:true}"
+	]
 	quest.322DA724CB100A09.quest_desc: [
 		"当你没有其他道具辅助只能徒步行走的时候，跑图是很困难的，因为草会限制你的速度。"
 		""
@@ -1579,16 +1747,21 @@
 	]
 	quest.3270EADED45FCD0F.title: "磨一次"
 	quest.32778D39E6113B91.quest_desc: [
-		"工厂仪表需要首先连接到存储网络，它会检测存储网络中的特定物品数量，若少于该数量则会向网络发送信号以运送到特定地址。"
-		""
-		"贴在打包机上时，会检测打包机连接容器中的特定物品，如果小于设定数量就会工作。"
-		""
-		"未贴在打包机上时，会检测整个存储网络中的特定物品。此时可以放置其他工厂仪表来构建一个配方。如果设定物品小于设定数量就会将材料发送到特定地址。这个配方可以是动力合成器的有序配方。"
+		"拿工厂仪表右键仓储链接站，接下来放在哪儿，决定它数哪一份库存。"
+		"&6只想给磨坊补货&r　贴在磨坊收货的打包机上。拿木棍右键点仪表，再打开设置填地址 Mill，按住右键把目标量调到 64。仪表只数这只箱子里的木棍，少了就下单。"
+		"{image:kubejs:textures/quests/atlas/jd_restock.png width:200 height:113 align:center fit:true}"
+		"&6想让全仓常备成品&r　改贴普通墙面，它就数整个网络。给成品和每种原料各设一块仪表。从成品这块连向原料，填好每批投入、产出和加工点地址，再定目标量。"
+		"{image:kubejs:textures/quests/atlas/jd_auto.png width:200 height:113 align:center fit:true}"
+		"动力合成器用的工作台配方，识别成功才会出现自动摆放选项。排好 3×3 合成器，用扳手连通背面，来料先经理包机凑齐一单再拆。"
+		"{image:kubejs:textures/quests/atlas/jd_autocraft.png width:200 height:113 align:center fit:true}"
+		"成品记得送回联网的仓库。否则墙上的仪表数不到，你在这头收一箱，它在那头还喊缺货。"
 	]
 	quest.32972ACE7076CD4F.quest_desc: [
-		"风车轴承会将其前方的粘连区域视作风车并使其转动，前提是区域内的方法符合风车的要求。一旦开始转动，风车轴承便会变成应力源。"
-		""
-		"具体运用可以查看“应力与传动装置”章节。"
+		"看好手里的轴承，要靠风发力就拿风车轴承。圆面朝外，轮心和帆粘一起，先凑够 8 格帆面。别把后面的塔架也算上。"
+		"{image:kubejs:textures/quests/atlas/drv_wind.png width:200 height:113 align:center fit:true}"
+		"空手右键轴承边缘，等风车转起来，从背面接出动力。中间的箭头用来调方向。"
+		"{image:kubejs:textures/quests/atlas/drv_spin.png width:200 height:113 align:center fit:true}"
+		"风小的时候带不动车间，先断开一台机器。想加高塔架、加帆，翻回「应力与传动装置」看风车那一页。"
 	]
 	quest.32CCA4DFDD85BD46.quest_desc: [
 		"找硫磺用不着一上来就往熔岩边凑。附近有凝灰岩，先在那里试。两种硫磺矿都很扁，找到一块就顺着岩层走。"
@@ -1608,11 +1781,12 @@
 		"两道工序都要完成各自的锻造目标。只敲两锤做不出钢。"
 	]
 	quest.33318AF7E086B8E3.quest_desc: [
-		"打包机必须连接到容器才能工作，它会记录连接容器内部的物品，并将其传递给仓储链接站。"
-		""
-		"打包机连接上容器后，受到红石信号和来自存储连接器的信号激活时，就会打包包裹，一次最多打包九组。"
-		""
-		"在打包机周围放置的告示牌，其上方的文字会成为打包机的地址。此时打包机打包的包裹会带上这个地址以便其他设备识别。"
+		"让打包机背面贴住箱子，留出正面取货。箱里放一根木棍，给打包机一个红石脉冲。拿走正面的小纸箱，里面就是那根木棍。一次最多装 9 组。"
+		"{image:kubejs:textures/quests/atlas/jd_pack.png width:200 height:113 align:center fit:true}"
+		"给另一只箱子也装一台。送包裹进去，这台就会拆包。要是死活不肯收，看看箱子还装不装得下整包货。"
+		"{image:kubejs:textures/quests/atlas/jd_unpack.png width:200 height:113 align:center fit:true}"
+		"想让每批货都去磨坊，给发货这台紧挨着放块告示牌，写上 Mill，再按一下按钮。拿起新包裹看看收件地址。"
+		"{image:kubejs:textures/quests/atlas/jd_address.png width:200 height:113 align:center fit:true}"
 	]
 	quest.3334A1823AF502AF.quest_desc: [
 		"旅行地图已经接入群峦。打开全屏地图，给营地、淡水和露头各留一个标记。找不到快捷键时，在按键绑定里搜 JourneyMap。"
@@ -1693,11 +1867,11 @@
 	]
 	quest.3426F71FFE26FC02.title: "航空学"
 	quest.343FF73154FB81F9.quest_desc: [
-		"仓储链接站用于创建存储网络，必须放在打包机上才能发挥其用途。"
-		""
-		"直接放置的链接站会创建一个新网络，其他的网络设备，包括同种方块，需要右键已放置的链接站才能并入同一个网络。"
-		""
-		"存储网络会记录所有链接站下方的打包机连接的容器中的物品，供其他设备进行调配。"
+		"第一台仓储链接站直接放在仓库打包机上，就有了自己的网络。装第二台之前，手持它右键点第一台，再放到另一台打包机上。后面做的发报机、请求器和仪表也这么认网。"
+		"{image:kubejs:textures/quests/atlas/jd_stock.png width:200 height:113 align:center fit:true}"
+		"想检查两头有没有连对，往两个库各放一根木棍，打开仓库管理员的清单，应该能看到两根。要是只看到一根，很可能第二台另开了个网。"
+		"{image:kubejs:textures/quests/atlas/jd_stocked.png width:200 height:113 align:center fit:true}"
+		"链接站隔得远也能接单，实物得靠你自己铺好路。想优先用一号库的货，就给二号库的链接站一点红石信号。信号满 15，这台就不再上报库存了。"
 	]
 	quest.344C0DE52BB39203.quest_desc: [
 		"先用黏土捏个纺锤头。中间一排捏满 5 格，紧挨着的上下两排各捏正中一格，像个矮十字。烧好后，把纺锤头放在木棍正上方合成纺锤。"
@@ -1716,20 +1890,22 @@
 	]
 	quest.34968B0E98E0361B.title: "染料工艺"
 	quest.34C46B1F330D644B.quest_desc: [
-		"基础的发电机分为动能发电机和热传导发电机。其中动能发电机中的水车以及热传导发电机都需要钢。风车不需要钢，但是需要大量的纤维材料以制作风车叶片。"
-		""
-		"热传导发电机可以在其周围对侧放置温度相差比较大的方块来进行发电，铀块的温度最高，蓝冰的温度最低。具体的温度和算法请查阅沉浸工程的手册。满载的热传导发电机能提供60fe/t左右的电量。"
-		""
-		"动能发电机分为风车和水车。三个水车并联满速状况下能达到75fe/t，风车不稳定，放在越高越空旷的地方发电量越高。"
+		"手边有浮冰和玄武岩浆块？中间夹一台热传导发电机，冷、热两块正好隔着机器相望。贴成直角就白忙了。"
+		"{image:kubejs:textures/quests/atlas/jd_gradient.png width:200 height:113 align:center fit:true}"
+		"河边已经架了群峦木水车，也可以沿木轴接到动能发电机的轴孔。用沉浸工程自己的水车或风车，先摆动能发电机，再把轮子装到轴孔那面。"
+		"{image:kubejs:textures/quests/atlas/jd_dynamo.png width:200 height:113 align:center fit:true}"
+		"发电机、轮子和风车帆都是可选目标，挑顺手的试。给蓄电池接一条低压线，看存量涨不涨，比空看轮子转靠谱。"
 	]
 	quest.34C46B1F330D644B.title: "发电"
 	quest.34CF2CC505369BDE.quest_desc: ["只要获得了锻铁锭，本章节的内容就会自动开放。"]
 	quest.34CF2CC505369BDE.quest_subtitle: "最折磨的一段来了"
 	quest.34FFDE76B445328D.quest_desc: [
-		"钛是火箭的骨架。钛矿脉十分稀有，生成在辉绿岩、玄武岩、闪长岩和花岗岩中（y=-60到30），地表指示物也很少见——用探矿杖定位矿脉，或者架起矿物钻井直接抽。"
-		"最快的冶炼路线是沉浸电弧炉：钛矿粉碎后直接电炼成钛锭。官方的粉碎、水洗、煅烧链也能用，但慢得多，不推荐。"
-		"钛锭的两大用途：辊压机压成钛板做箭体外壳，或者攒起来冶炼钛合金。量产箭体之前先算好钛账——你会需要很多，多得超出想象。"
-		"钛工具确实能打，但别浪费。在这个包里，每一锭钛的归宿都应该是发射场。"
+		"想拿到第一枚钛锭，去辉长岩、玄武岩、闪长岩或花岗岩里找钛，矿脉在 Y -60 到 30 之间。地表指示少，认准岩层后带探矿工具下去找。"
+		"&6有电弧炉&r　粗钛直接下炉，200 刻花 51,200 FE，出一锭。已经有粉碎粗钛，100 刻花 25,600 FE 也出一锭。整块钛矿石进炉，400 刻出两锭。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_arcfurnace_ready.png width:200 height:113 align:center fit:true}"
+		"&6有粉碎轮和风扇&r　先把粗钛粉碎，再让风穿过水去洗粉碎粗钛。每份收 9 粒钛，刚好合回一锭，还有 5% 的机会捡到下界合金碎片。"
+		"{image:kubejs:textures/quests/atlas/jd_wash.png width:200 height:113 align:center fit:true}"
+		"第一批留足 4 锭。3 锭拿去搅钛合金，第 4 锭单独辊成钛板。"
 	]
 	quest.34FFDE76B445328D.quest_subtitle: "航天金属"
 	quest.34FFDE76B445328D.title: "钛"
@@ -1758,17 +1934,28 @@
 	]
 	quest.35761A414FD15CF7.quest_subtitle: "秘制小烧烤"
 	quest.35B744A70CF5346E.quest_desc: [
-		"红石累加器存储可以随时间增减的模拟信号：背面输入加、侧面输入减，变化速率最长可配置到一小时。"
-		"电感器让输出信号平滑地追随输入变化。它们是载具自动化——定速巡航、自动悬停——的逻辑积木。"
+		"用两个按钮试红石累加器。背后那颗多按几下，存下的信号往上走。想减回来就按侧面那颗。面板先调快点，免得站在旁边以为它坏了。"
+		"{image:kubejs:textures/quests/atlas/jd_grow.png width:200 height:113 align:center fit:true}"
+		"{image:kubejs:textures/quests/atlas/jd_fall.png width:200 height:113 align:center fit:true}"
+		"想让油门别一下子从零跳到满格，换红石自感器。它的输出会慢慢追上输入，收油时也得等它降下来。"
+		"{image:kubejs:textures/quests/atlas/jd_smooth.png width:200 height:113 align:center fit:true}"
+		"两台的面板都能把时间调到一小时。给刹车另留一路直接控制，别让它也跟着慢慢来。"
 	]
 	quest.35B744A70CF5346E.quest_subtitle: "模拟信号的艺术"
-	quest.35B744A70CF5346E.title: "累加器与电感器"
+	quest.35B744A70CF5346E.title: "红石累加器与自感器"
 	quest.35EB4D21853E71CD.quest_desc: [
-		"悬浮石（浮空水晶）可以让物理结构无视重力漂浮：数量足够时结构悬停不动，低速下会阻滞移动，高速时阻力减小。它只能保持高度、不能提升高度，所以还得配合螺旋桨或气球。"
-		"划重点：本包中它来自月球。登月后把月壤粉碎成月尘，与锌粒和水加热搅拌成悬浮混合物，再加热结晶而得。这是宇航学章之后的终极材料，先在这里混个眼熟。"
+		"这个材料得等登月以后再来。要的是「浮空水晶」，先去「宇航学」学会分辨三种月壤。整块月壤进粉碎轮，每块保底 1 份月尘，还有一半机会再出 1 份。"
+		"月尘在物品栏里很好认。按 F3+H，再把鼠标移上去，看最后的编号 aeronautics:end_stone_powder。"
+		"工作盆里放 4 份月尘、2 枚锌粒和 500 mB 水。燃烧室喂木炭，看到黄火就够了。64 RPM 搅出 500 mB 浮空混合物。想凑满一桶，做两锅。"
+		"{image:kubejs:textures/quests/atlas/jd_crystal.png width:200 height:113 align:center fit:true}"
+		"先用石砖围个小槽，把混合物倒好，再让旁边的玄武岩浆块引它结晶。反应开始就没法收回液体，连通的混合物也会跟着结晶。先分开存！"
+		"{image:kubejs:textures/quests/atlas/jd_harden.png width:200 height:113 align:center fit:true}"
+		"图里的模具在结晶时会碎。头一回试，别把整桶倒进车间的地沟。"
+		"{image:kubejs:textures/quests/atlas/jd_buoyant.png width:200 height:113 align:center fit:true}"
+		"装够浮空水晶，载具能保持高度，低速时还挺难推。要往上爬，照样得给它别的升力。"
 	]
 	quest.35EB4D21853E71CD.quest_subtitle: "来自星辰的石头"
-	quest.35EB4D21853E71CD.title: "悬浮石"
+	quest.35EB4D21853E71CD.title: "浮空水晶"
 	quest.35EDA0570B25B5B7.quest_desc: [
 		"&6先交任务&r　背包里备好 1 个温室专用方块、1 块玻璃和 1 个种植盆。拿铜温室墙、橙色染色玻璃块和四槽种植盆就行。普通玻璃块也算，玻璃板不行。水培种植盆也能交。"
 		"&6再验收温室&r　任务亮了，房子还得自己检查。四周封好，水平跨度最多 24 格，高度最多 8 格。屋顶至少一半是合格又见天的玻璃。防腐木、铜、铁、不锈钢可以混搭，省下造气象站的工夫。"
@@ -1783,8 +1970,11 @@
 	quest.35F4AC7FB65C9134.title: "一盏烛光"
 	quest.3606AB504297B1DA.quest_desc: ["流体阀门能够控制流体是否通过，通过输入方向不同的动力可以改变流体阀门的开关状态。"]
 	quest.362650C4D6EE8386.quest_desc: [
-		"木制螺旋桨和安山螺旋桨装在螺旋桨轴承上，旋转即产生推力，反转旋转（或用扳手）就反转推力。"
-		"注意气压：海拔越高空气越稀薄，推力越弱。戴着工程师护目镜，可以直接看到螺旋桨的推力与气流。"
+		"这页要木制螺旋桨和安山螺旋桨各一只。两种小桨背面都能直接接传动杆。让桨叶前方空出来，先低速试推。"
+		"{image:kubejs:textures/quests/atlas/aero_thrust.png width:200 height:113 align:center fit:true}"
+		"装上去车却往后跑？反转输入轴，或者拿扳手右键螺旋桨，二选一。戴工程师护目镜看气流和推力，再把另一头也调到同一方向。"
+		"{image:kubejs:textures/quests/atlas/jd_airflow.png width:200 height:113 align:center fit:true}"
+		"同一只桨、同样转速，飞高了推力也会变小。升到 Y 1200，主世界气压只剩低空的四成左右。调桨前先看看高度计。"
 	]
 	quest.362650C4D6EE8386.quest_subtitle: "风的形状"
 	quest.362650C4D6EE8386.title: "螺旋桨"
@@ -1802,14 +1992,13 @@
 	quest.36541C2252B8E3CF.quest_subtitle: "这玩意容易无视护甲秒人"
 	quest.36541C2252B8E3CF.title: "伐木工"
 	quest.36635352EDEFED02.quest_desc: [
-		"传动杆由两个安山合金竖排合成（一次做出8根），是动力传输的介质，它能将动力装置和机器连接在一起。"
-		"早期也可以在铜砧上锻打：1个安山合金锭能打出4根传动杆。"
-		"需要改变传动方向、合并或分流动力时，就轮到齿轮箱出场了。"
-		""
-		"小提示：之后做动态结构要用到强力胶，它的原料是群峦胶水——600mB石灰水加1份骨粉，在密封大桶里静置约6分钟（有了搅拌器也能直接搅出来）。粘液球则用面团加黄绿色染料合成（面团=小麦面粉+水）。"
+		"拿两根同种的去皮原木，中间夹一份群峦胶水，横着摆成一排。两根去皮橡木原木就能出 4 根橡木传动杆。任务也认其他树种。"
+		"{image:kubejs:textures/quests/atlas/jd_woodglue.png width:200 height:113 align:center fit:true}"
+		"胶水不够？往大桶里加 600 mB 石灰水和一份骨粉，封上盖等它做好。"
+		"直着接最多 5 根。第六根老是掉，换成木齿轮箱，两头都开孔，就能往前接了。"
 	]
 	quest.36635352EDEFED02.quest_subtitle: "原始动力"
-	quest.36635352EDEFED02.title: "传动杆"
+	quest.36635352EDEFED02.title: "木传动杆"
 	quest.36A613F0590DA6C6.quest_desc: [
 		"拿刀和 1 份没坏的烘焙可可豆合成。输出格里是&6可可脂&r，顺手看看背包，另有 1 份&6可可粉&r。两样都要拿到，别急着往搅拌碗里倒。"
 	]
@@ -1862,7 +2051,16 @@
 	quest.3868F993DA506EFB.quest_subtitle: "神中神"
 	quest.3868F993DA506EFB.title: "蓝图加农炮"
 	quest.39107DBA8BD69DCC.quest_desc: ["一种消耗电力的热源，需搭配坩埚使用，只要有电就会让面对的坩埚一直升温直到炽白。"]
-	quest.3932DC5968DF0C33.quest_desc: ["储物箱需要8个防腐木板制作，其容量与原版箱子同等大小，但破坏后内容物会保留在箱子里，相当于潜影盒。你也可以用锻铁做出其拥有防爆能力的强化版。"]
+	quest.3932DC5968DF0C33.quest_desc: [
+		"8 块防腐木板围一圈，做出 27 格的木制储物箱。搬家前先拿几块石头试，千万别装满家当就直接拆。"
+		"{image:kubejs:textures/quests/atlas/jd_store.png width:200 height:113 align:center fit:true}"
+		"装好以后拿工程师锤，潜行对着箱子按住右键。听见 6 下敲击，看到封箱提示再挖，里面的东西才能跟箱子一起走。"
+		"想要图里的强化储物箱，就在普通箱子上下各放一张钢板，左右各一根钢棒，四角补防腐木板。它能抗爆，搬走前照样得封箱。"
+		"要是箱子里一半都是炉渣，给它单搭一座储物筒仓。四根防腐木栅栏做脚，图里还用了 50 块铁板金属。占地 3×3，连脚高 7 格。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_silo_full.png width:200 height:113 align:center fit:true}"
+		"敲完黄框那一格，就能从顶上送料。筒仓只装一种物品，下方正中出料。给底部红石信号，还能自动往外送。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_silo_unit.png width:200 height:113 align:center fit:true}"
+	]
 	quest.3932DC5968DF0C33.quest_subtitle: "青春版潜影盒"
 	quest.398B6DAC78DC2CFE.quest_desc: [
 		"拿烧好的群峦陶锅右键普通篝火。站着右键看锅，放料用上面五格，一格放一份。倒水前先分清要用的是淡水、咸水，还是别的液体。"
@@ -1907,11 +2105,10 @@
 	]
 	quest.3AC8BBC5D8A18D03.title: "动态结构"
 	quest.3AE900D7D541CE10.quest_desc: [
-		"动态结构说白了就是以某种方式连接，可以被特定的设备移动的方块群。"
-		""
-		"在不移动时，动态结构基本都是“方块化”状态，一旦处于移动状态，这些方块都会被“实体化”，部分情况下甚至可以穿墙。"
-		""
-		"实体化的方块在变回方块时会破坏与其重叠的方块，这也是某些盾构机的原理。"
+		"拿三块木板，贴着动力轴承排成一条短臂。把木板粘好，给轴承接上慢速动力，看看是不是三块都跟着走。"
+		"{image:kubejs:textures/quests/atlas/cr_move.png width:200 height:113 align:center fit:true}"
+		"这就是机械动力的动态结构。轴承带它转，活塞带它平移，滑轮带它上下走。想带箱子、锯子，都得把它们接进这只臂里。"
+		"停机前看看它要落回哪几格。旋转时扫得过去，落成方块时却可能撞掉别的东西。第一次试，别在仓库里转。"
 	]
 	quest.3AE900D7D541CE10.title: "动态结构"
 	quest.3B2B3B973F81A152.quest_desc: ["木材四合一即可得到木板。木板是一种实心反重力方块，在防塌方方面非常有用。"]
@@ -1924,13 +2121,14 @@
 	]
 	quest.3BD5B18C86A48A8F.title: "大锤"
 	quest.3BE6B2F8C725A33B.quest_desc: [
-		"伐木机械锯是个人手持砍树工具，对比群峦的斧子，机械锯的优点在于连锁砍树能同时破坏树叶。它需要生物柴油作为燃料。"
-		""
-		"伐木机械锯必须要装配锯条才能工作，锯条拥有耐久，在损坏时必须进行更换。"
-		""
-		"伐木机械锯可以附加三个不同的升级模块。能赋予其更强的能力"
-		""
-		"每挖掘一个方块，伐木机械锯会消耗1mb燃料，可以在炼油厂或者装有生物柴油的大桶添加燃料。使用大桶添加时，机械锯中必须没有燃料。"
+		"做普通锯片，中间空着，四角放钢锭，四边放钢板。锯片和伐木机械锯一起拿到工程师装配台，装好锯片再去炼油厂灌生物柴油。"
+		"{image:kubejs:textures/quests/atlas/jd_teeth.png width:200 height:113 align:center fit:true}"
+		"找棵离房子远点的树，从树干下方开锯，连枝带叶一起收拾。要是油还足却锯不动，先看锯片耐久。"
+		"装了镶钻的切石锯片？它是拿来切整块石头的，回林场记得换回来。"
+		"原木都搬回来了，想直接出木材？再做一片锯片，留给厂里的锯木机。机器占地 5×3，工程师锤敲黄框里的铁板金属。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_sawmill_full.png width:200 height:113 align:center fit:true}"
+		"接好电，装好锯片，从带子送一根群峦橡木原木。一根能出 12 根橡木木材，正面的锯末也别漏接。只收到去皮原木，先看机器里还有没有锯片。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_sawmill_unit.png width:200 height:113 align:center fit:true}"
 	]
 	quest.3BE6B2F8C725A33B.quest_subtitle: "腥风血雨"
 	quest.3BE8BA6DBF8C0672.quest_desc: [
@@ -1990,11 +2188,11 @@
 	quest.3CE7C06DCC97A989.quest_subtitle: "流水线基础"
 	quest.3CE7C06DCC97A989.title: "精密构件与序列组装"
 	quest.3D212DF3C92D3A48.quest_desc: [
-		"货物蛙港能够搭配锁链传动轮实现包裹的运输，在放置之前首先要绑定到锁链上的某个点。"
-		""
-		"右键打开货物蛙港，上方可以配置其地址。如果锁链上有包裹的地址和自己的地址相同，它就会在包裹到达绑定点时将其取下，反之则将自己库存内的包裹挂到绑定点上。"
-		""
-		"货物蛙港能够识别自己下方容器的库存并进行自动存取。"
+		"锁链传动轮之间先用锁链接好，给其中一头动力。手拿货物蛙港，右键点想挂货的地方，再把蛙港放到附近，尽量靠近锁链。另一头照做。"
+		"{image:kubejs:textures/quests/atlas/jd_frog.png width:200 height:113 align:center fit:true}"
+		"右键蛙港起名，发货端叫 Dock，收货端叫 Mill。给 Dock 塞一个写着 Mill 的包裹，看它一舌头把包裹挂上去。"
+		"{image:kubejs:textures/quests/atlas/jd_frognet.png width:200 height:113 align:center fit:true}"
+		"货绕圈，多半是没找到同名的蛙港。拿剪贴板右键收货端，抄好地址再去填单。收发跑通后，蛙港底下可以直接接箱子或打包机。"
 	]
 	quest.3D4A2683955E9A3E.quest_desc: [
 		"&6做马苏里拉&r　先给群峦大桶装 9 木桶普通牛奶，共 9,000 mB。留出最后一桶的位置倒醋。装满牛奶就加不进去了，先舀出一桶。"
@@ -2013,10 +2211,17 @@
 	]
 	quest.3DA307C6BE5C30E9.quest_subtitle: "&c红色是毁灭"
 	quest.3DA307C6BE5C30E9.title: "&4分外眼红"
-	quest.3DBEC5FDBDA6531C.quest_desc: ["离合器用于控制传动，只要接入红石信号离合器的动力输出端就会停止传动。"]
+	quest.3DBEC5FDBDA6531C.quest_desc: [
+		"想停堆肥滚筒，总不能每回都拆水车。把靠近滚筒的一根木轴换成同方向的木离合器，在上面安个拉杆。"
+		"{image:kubejs:textures/quests/atlas/jd_clutch.png width:200 height:113 align:center fit:true}"
+		"拉杆亮了，后面的轴停转，前面的水车照转。添完料记得关掉红石信号。"
+	]
 	quest.3DD999F93EBE72F0.quest_desc: [
-		"把 900 mB 生物柴油和 100 mB 乙醇分开送入空炼油厂，催化格放高定向热解石墨粉。接入 6400 FE，收满 1000 mB 高十六烷值生物柴油后勾选。"
-		"普通生物柴油可以驱动引擎、给柴油发电机供油。要让燃烧室进入超级加热，或从农场给火箭供油，就把它升级。两种成品分罐储存。"
+		"只想先灌满一桶？先炼 6 批普通生物柴油。共用 480 mB 植物油和 480 mB 乙醇，能收 960 mB 生物柴油。另留 100 mB 乙醇。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_ports.png width:200 height:113 align:center fit:true}"
+		"先把成品转到罐子里，清空炼油厂，或另接一台。两头分别送入生物柴油和预留的乙醇，催化格改放高定向热解石墨粉。"
+		"花 6,400 FE，吃掉 900 mB 生物柴油和 100 mB 乙醇，收一整桶高十六烷值生物柴油，再勾这页。多出来的 60 mB 普通油留着下次用。"
+		"普通油能发电、带引擎。要给燃烧室上超级加热，或拿农场的油送火箭上天，才值得多炼这一道。"
 	]
 	quest.3DD999F93EBE72F0.quest_subtitle: "给不靠油井的机场备一桶"
 	quest.3DD999F93EBE72F0.title: "高十六烷值生物柴油"
@@ -2041,9 +2246,9 @@
 	quest.3EC674D6F7C27E47.title: "第三轨供电"
 	quest.3EDEBC9A4690B413.quest_desc: ["集料由沙子、石灰和砂砾制成，这是所有种类混凝土的原材料。"]
 	quest.3EE9FAE53AF76B68.quest_desc: [
-		"安山隧道只能放在传送带上面，用于遮掩传送带，还有分流和整合物品。"
-		""
-		"当隧道侧面出现了另一根传送带，且传送带转动方向向外，那么它就会在物品经过它时分流一个到侧面。"
+		"直带上扣个安山隧道，旁边垂直接一条往外走的短带。让一叠 8 件货一起经过，侧面分走 1 件，其余 7 件继续直走。"
+		"{image:kubejs:textures/quests/atlas/jd_splitter.png width:200 height:113 align:center fit:true}"
+		"主线怎么空了？回头看看上游。安山漏斗往外吐的每批只有 1 件，隧道每次也正好拿走这 1 件。想让两边都有货，用黄铜漏斗凑成一批再送。"
 	]
 	quest.3F0784CD76D70976.quest_desc: ["板条是一种可用的建筑材料，它一开始是非实心方块。只有手持四根木棍对其进行加固，再安装涂料才能变成实心方块。之后你还可以对其进行染色。"]
 	quest.3F1BA95908C2732B.quest_desc: [
@@ -2058,10 +2263,13 @@
 		"大齿轮必须在各自的斜上或斜下方垂直放置才能相互连接。此时的大齿轮也起到改变方向的作用。"
 	]
 	quest.3F56FC7D615285CF.quest_desc: [
-		"沉浸新加的三种金属中，铅和铝是用于制造电池和电线的，铀则用作温差发电机的温度指示方块。"
-		"试回熔时先拿 1 枚沉浸工程的普通铝锭。熔点 1550°C，一锭出 100 mB。劣质铝和矿料要另查配方。"
+		"这页要铝锭、铅锭、铀锭各一枚。石英岩里三种矿都有机会碰到。看图认矿纹，左边铝土矿，中间方铅矿，右边沥青铀矿。下图的锭也照这个顺序排。"
+		"{image:kubejs:textures/quests/atlas/jd_rocksamples.png width:200 height:113 align:center fit:true}"
+		"铝留点做电线，铅留给蓄电池。铀块可以当热传导发电机的热端。"
+		"{image:kubejs:textures/quests/atlas/jd_ingots.png width:200 height:113 align:center fit:true}"
+		"铝土矿熔出来了，坩埚却倒不动？先看温度。5 份普通铝土矿有 100 mB 铝。浇铸时要到 1,550°C，留点余温，到 1,560°C 再试。普通铝锭回熔也是 1,550°C。"
 	]
-	quest.3F56FC7D615285CF.title: "沉浸独占的金属"
+	quest.3F56FC7D615285CF.title: "铝、铅和铀"
 	quest.3FAFD4C71152501D.quest_desc: [
 		"8 张锻铁双层薄板围住坩埚，做出高炉方块。另备一个坩埚放在炉底接生铁。炉内右上角装鼓风口，风箱要朝向炉体。"
 		"{image:kubejs:textures/quests/workshop/blastone.png width:200 height:113 align:center fit:true}"
@@ -2088,20 +2296,28 @@
 		"传动杆能把群峦的水车、风车接到手推磨等设备上。装的时候看清模组名，机械动力的传动杆另成一套，两根直接拼起来带不动。"
 		"接下来解锁「群峦传说的机械动力」。我会先让水车替我磨矿，你也可以先磨包面粉。"
 	]
-	quest.412838D43D7696DE.quest_desc: ["蓄电池是沉浸工程的储能方块，低压蓄电池储存的最少，高压的则最多。蓄电池可以通过用工程师锤改变电力的输入输出，其自身输出电力的速度跟同等级的电线是相等的。"]
+	quest.412838D43D7696DE.quest_desc: [
+		"电池刚放下，顶面就能充电。拿工程师锤右键侧面，没颜色是关，蓝色进电，橙色出电。要改背面，潜行敲正面。"
+		"{image:kubejs:textures/quests/atlas/jd_cells.png width:200 height:113 align:center fit:true}"
+		"想试试？把有电那块电池的顶面敲成橙色，在上面安一台充电站，放件没充满的工具进去。只设了蓝面，电池就成了貔貅。"
+		"{image:kubejs:textures/quests/atlas/jd_charger.png width:200 height:113 align:center fit:true}"
+		"看单面每刻的上限，低压蓄电池是 256 FE，中压蓄电池是 1,024 FE，高压蓄电池是 4,096 FE。机器一开电量就往下掉，看看发电量和线路上最慢的接线器。"
+	]
 	quest.412838D43D7696DE.title: "蓄电池"
-	quest.4138359FFA31C5AA.quest_desc: ["列车能够兼容任何兼容移动结构的设备，比如保险库、压路机等。列车上的座椅可以用坐垫，而列车门可以用于自动开关门。"]
+	quest.4138359FFA31C5AA.quest_desc: [
+		"给列车粘一个原版箱子，再给车厢侧面装移动式存储接口。先把车停准，站台那头隔一格装一只迎面的接口，再接漏斗。"
+		"{image:kubejs:textures/quests/atlas/jd_portout.png width:200 height:113 align:center fit:true}"
+		"车没停准，门开了也卸不出货。时刻表先多等几秒，确认第一批货能进站台箱子，再把等待条件改成装卸完成。"
+		"想用列车铺路，先只装一台动力压路机试一小段。记得人得跟上，空区块里开得动的车，车头机器却干不了活。"
+	]
 	quest.4138359FFA31C5AA.title: "列车上的机器运行"
 	quest.41DAAB831CADD8D6.quest_desc: [
-		"溜槽用于垂直运输物品，它自己能容纳同类最多一组物品。扳手右键溜槽可以为其打开观察窗。"
-		""
-		"它能自动抽取上方容器的物品，或吸取掉在其上方的掉落物。根据其下方的方块不同，它分别会把物品一次性输入下方容器、丢出、或者保存在内部。"
-		""
-		"用掉落物或者其他物流方式最多可以一次输入一组物品进溜槽，但它自己从容器抽取则最多16个。"
-		""
-		"溜槽可以斜向连接。风箱正确的鼓风机可以让溜槽向上方输出物品。"
-		""
-		"溜槽只会接受与其上表面接触的掉落物，而不是其正上方一格的掉落物。"
+		"两个箱子一上一下，留个空位塞溜槽。上面放一组石头，下面的箱子就能接到。扳手右键开个窗，能看见东西往哪儿走。"
+		"{image:kubejs:textures/quests/atlas/jd_chute.png width:200 height:113 align:center fit:true}"
+		"溜槽自己从容器里一次最多取 16 件。想让旁边那路也汇进来，拿一段普通溜槽对着另一段的侧面放，会斜着接上。"
+		"{image:kubejs:textures/quests/atlas/jd_slant.png width:200 height:113 align:center fit:true}"
+		"想反过来往楼上送？顶部用鼓风机往上吸，或在底部往上吹。戴工程师护目镜检查流向。被鼓风机堵住的那一端，从侧面进出货。"
+		"{image:kubejs:textures/quests/atlas/jd_up.png width:200 height:113 align:center fit:true}"
 	]
 	quest.425D15D6FDA4B24F.quest_desc: [
 		"先拿三块木材摆个 V，做一只空木桶。找一头成年母牛，拿小麦粒喂到亲密度超过 15%，手持空木桶右键挤奶，一次 1,000 mB。"
@@ -2136,9 +2352,10 @@
 		"火药桶会引燃旁边的火药桶。想试试效果就离家和同伴远些，别拿自己的仓库试。"
 	]
 	quest.436CFC57235037BF.quest_desc: [
-		"动力收割机只能用于动态结构上。"
-		""
-		"它在经过成熟的作物时会将其收割，重置其生长状态并掉落产物。如果动态结构上有容器，掉落物就会被转移到容器里。"
+		"刀口朝着前进方向，跟作物根部那格齐平。把动力收割机和箱子一起粘到移动臂上，先挑一小行已经成熟的试。"
+		"{image:kubejs:textures/quests/atlas/jd_wheat.png width:200 height:113 align:center fit:true}"
+		"本包收割机默认跳过没熟的作物，能补种的也会尝试补种。转完一圈既要看箱里的收成，也要回头看看田里还剩什么。"
+		"群峦作物有高有矮，果树、藤架和普通麦田的收法也不一样。一行试过再把刀排满整片地。"
 	]
 	quest.436CFC57235037BF.title: "动力收割"
 	quest.436FA5779CCC1FE4.quest_desc: [
@@ -2175,11 +2392,11 @@
 		"成本和奖励是固定对应的：粗粘液对富集绿镍矿，圆石对黑石，诅咒皮革对大块皮革。而惩罚则完全随机，从没有惩罚，到使你头晕目眩，甚至会出现凋灵！当然，你也可以利用惩罚机制来刷怪，至少它们会掉落经验。"
 	]
 	quest.43ED67D161B4D11E.quest_desc: [
-		"强力胶是建造动态结构的最简便方法。"
-		""
-		"右键一个矩形区域的对角线以将这个区域内的所有相连方块粘连在一起，左键可以解除这个粘连区域。"
-		""
-		"两个选中了相同方块的粘连区域会被视作一个整体，当机器移动其中一个方块时，区域中的所有方块都会跟着移动，一次以此形成动态结构。"
+		"拿着机械动力的强力胶，对要粘的第一块右键，再点长方体对角的那块。看绿框，机器要带走的相邻方块都得在框里。"
+		"{image:kubejs:textures/quests/atlas/jd_glue.png width:200 height:113 align:center fit:true}"
+		"拐角处再框一次，让两只框共用一块木板。这样带动一头，另一头也会跟着走。"
+		"{image:kubejs:textures/quests/atlas/jd_overlap.png width:200 height:113 align:center fit:true}"
+		"框到墙了？趁还没开动，拿着强力胶左键打掉粘错的框。轴承、活塞本体和地板都留在框外。"
 	]
 	quest.43ED67D161B4D11E.quest_subtitle: "多大的粘性能把方块粘在一起跑？"
 	quest.43ED67D161B4D11E.title: "动态结构基础"
@@ -2238,9 +2455,11 @@
 	]
 	quest.45BA1D7C95494A6A.title: "果树苗从哪里来"
 	quest.45C227A1327D347F.quest_desc: [
-		"黏着器能够合并两个粘连区域，常用于多个动态结构的灵活组合。将其用红石信号激活可以使其与其面前的粘连区域连接，并在自身移动时带着它移动。"
-		""
-		"黏着器自身并不能移动动态结构，需要其他设备的辅助。"
+		"黏着器像个能收起来的粘头。让绿色一面对着货物，给它一个红石脉冲，看看粘头有没有伸出去。"
+		"{image:kubejs:textures/quests/atlas/jd_stick.png width:200 height:113 align:center fit:true}"
+		"再来一个脉冲就松开。单把拉杆关掉还不算第二次，得再打开一下。"
+		"{image:kubejs:textures/quests/atlas/jd_stuck.png width:200 height:113 align:center fit:true}"
+		"给黏着器背后装动力活塞才推得动。想把货卸在原地，等货物落成方块，再松开粘头。"
 	]
 	quest.45C78FC9FC33C382.quest_desc: [
 		"木炭坑、坑窑之类的方块会大量消耗原木，在你发现家周围的树被砍伐殆尽之前最好先准备开始种树。"
@@ -2288,11 +2507,11 @@
 	quest.46DF54D6E0F92F32.quest_desc: ["恭喜你成功获得钢锭，不知不觉群峦传说的主线流程你已经走到尾声了，接下来只剩最后的冲刺。"]
 	quest.46DF54D6E0F92F32.quest_subtitle: "上帝通过铁器创造了我们。然后他升高温度，将其中一些铸造成钢。——玛莉·奥斯蒙"
 	quest.47855701499FB613.quest_desc: [
-		"动力活塞能够推动粘连区域使其变为动态结构，粘性版本还可以拉动，它们需要放在后面的活塞杆为其提供移动长度。"
-		""
-		"被动力活塞推动的动态结构可以带动阻挡它的方块一起运动，但并不会把它们拉回来。"
-		""
-		"你可以通过其侧面的配置面板选择何时将动态结构方块化。"
+		"想推三格，就在动力活塞屁股后面接三根活塞杆。没杆子，转得再欢也伸不出去。这包最多接 64 根。"
+		"{image:kubejs:textures/quests/atlas/jd_pole.png width:200 height:113 align:center fit:true}"
+		"普通的能推，想把东西拉回来，换黏性动力活塞。要带走的部分单独粘好，路上顺手推到的方块可未必会跟回来。"
+		"{image:kubejs:textures/quests/atlas/jd_piston.png width:200 height:113 align:center fit:true}"
+		"反转输入试收回。侧面的模式决定停机时就落成方块、只在原点落下，还是保留动态结构。"
 	]
 	quest.47893AFAA75E6084.quest_desc: ["将锻铁背包用钢锭团团围住，就能升级为钢背包。"]
 	quest.47893AFAA75E6084.title: "背包升级"
@@ -2388,9 +2607,11 @@
 	]
 	quest.497C472062AAA77F.title: "装瓶"
 	quest.498C0678E848015F.quest_desc: [
-		"物品保险库和流体储罐拥有许多共同点：可多方块放置，不能直接手动存取。不过物品保险库只能向水平方向拓展长度，而流体储罐是竖直方向。"
-		""
-		"两者都可以被动态结构识别为存储方块。保险库存储物品，储罐存储流体。"
+		"东西多了就横着搭物品保险库。端面要正方形，最大 3×3，长度最多是边长的 3 倍。比如端面 2×2，最多接到 6 格长。这包每块能放 20 组。"
+		"{image:kubejs:textures/quests/atlas/jd_vaultsize.png width:200 height:113 align:center fit:true}"
+		"保险库没法直接开盖翻，用漏斗、溜槽或接口往里送、往外取。第一批少送点，先看另一头出不出货。"
+		"{image:kubejs:textures/quests/atlas/jd_vault.png width:200 height:113 align:center fit:true}"
+		"流体储罐往上接，底面最大 3×3，最高 32 格，每块装 8 桶。装到移动结构上，搬物品找存储接口，抽液体找流体接口。"
 	]
 	quest.49E9A981425AB2FC.quest_desc: [
 		"想留种，斧头先别急着掏。砍倒整棵树的时候，一起消失的叶子可指望不上。趁树还站着，先打叶子，把掉下来的树苗捡好。"
@@ -2413,9 +2634,10 @@
 	quest.4A7ADAB0AB733D4B.title: "煤炭"
 	quest.4A99F71C49461D9E.quest_desc: [
 		"背包里各留 1 个「车轮」和「大型车轮」。两种都被任务识别后，再升级或安装。"
-		"&6普通&r　工作台正中放传动杆，正上、下、左、右各放 1 份 AFC 橡胶，四角留空。"
-		"&6大型&r　把上面的 4 份橡胶换成机械动力的传送带。想做巨型，就把大型车轮放在正中，四周再围 4 份橡胶。"
-		"手持车轮，右键点车轮悬架正面装上。需要换尺寸时，空手右键取下。"
+		"&6车轮&r　工作台正中放传动杆，上下左右各放 1 根 AFC 橡胶棒。角上留空。传动杆加 1 根橡胶棒做的是小型车轮，不算这页。"
+		"&6大型车轮&r　把那 4 根橡胶棒换成机械动力的传送带。想做巨型的，把大型车轮放在正中，四边再围 4 根橡胶棒。"
+		"{image:kubejs:textures/quests/atlas/jd_tyres.png width:200 height:113 align:center fit:true}"
+		"图里左边是车轮，右边是大型车轮。拿着轮子右键车轮悬架正面装上，空手右键取下。"
 	]
 	quest.4A99F71C49461D9E.quest_subtitle: "先交普通和大型，再做巨型"
 	quest.4A99F71C49461D9E.title: "越野车轮"
@@ -2442,7 +2664,13 @@
 		"皮革水壶装 500 mB，正好半木桶。喝水会消耗耐久。水壶用旧了，甚至已经变成「损坏的皮革水壶」，都可以在它右边放一份膀胱修好。"
 	]
 	quest.4B56E71B921DDA48.quest_subtitle: "参考现实工艺"
-	quest.4B76274FC4069E8D.quest_desc: ["工程塑胶是炼油厂炼制的酚醛树脂在灌装机中灌装得到的，主要用作制作磁轨炮。"]
+	quest.4B76274FC4069E8D.quest_desc: [
+		"为了一张工程塑胶板，先拿 384 mB 乙醇去炼油厂，催化格放一张银板。收齐 384 mB 乙醛，先泵到旁边空罐。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_feed.png width:200 height:113 align:center fit:true}"
+		"再把乙醛送回进液口，另一头接 256 mB 杂酚油。每 12 mB 乙醛配 8 mB 油，出 8 mB 酚醛树脂。跑完 32 批就有 256 mB。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_ports.png width:200 height:113 align:center fit:true}"
+		"灌装机接树脂，传送带送板材模具。用掉 250 mB 得一张板，模具退回来。带上这张板、两个电子管和一根铝线，用「合成用零件」蓝图做高级电子元件，磁轨炮上用得着。"
+	]
 	quest.4B92A8A1B66D3449.quest_desc: [
 		"路上捡到石灰岩、白云岩、白垩岩或大理岩的小石子，留几块。用锤子在合成格敲，一块出 2 份助焊剂。放进手推磨里磨也是 2 份。"
 		"有硼砂就更省事了。手推磨每磨一份硼砂出 6 份助焊剂。先留几份焊双锭，要调石灰水也能直接用。"
@@ -2456,14 +2684,16 @@
 	quest.4B9C11A6C3097BD9.quest_subtitle: "你也不想整天吃腐烂的食物，对吧？"
 	quest.4B9C11A6C3097BD9.title: "食物保存"
 	quest.4BADFA04EF810F23.quest_desc: [
-		"&6先认零件&r　图中从左到右是支架、循环管路、喷管。本任务检查管路和喷管，装机还要前面做的支架。"
+		"&6先认零件&r　图中从左到右是发动机支架、发动机循环管路、发动机喷管。本任务检查管路和喷管，装机还要前面做的支架。"
 		"{image:kubejs:textures/quests/workshop/table.png width:200 height:113 align:center fit:true}"
+		"要的是「发动机喷管」。合成格左右两列各排满 3 张钛合金板，顶排正中放坚固板。中间那节管路另用 6 根机械动力流体管道和 2 张钛板。"
 		"&6装机&r　图中并排展示，实际要竖着装。支架朝上，紧贴下方放管路，再往下放喷管。中间不留空，喷口下方留空。"
 		"&c接管前固定机体，把支架推力调到 0。&r新支架初始值不为零，管路和喷管装好、两种液体到齐就可能点火。"
 		"&6供液&r　竖装时从支架东、西两侧各接一路。一路供柴油或高十六烷值生物柴油，另一路供淡水做氧化剂。两格内罐各装 1,000 mB，长途要接外部储罐。普通生物柴油需要先升级。"
 		"{image:kubejs:textures/quests/workshop/motorfront.png width:200 height:113 align:center fit:true}"
 		"图中两台泵各接一个储罐，都朝支架送液。示例省略了传动，接入动力前请再次确认流向。"
 		"&6试车&r　用扳手右键管路切换循环。戴护目镜检查两种液体，固定机体后调低推力试车。喷管发热时先停机冷却。"
+		"用电脑也得留个关泵的开关。这种支架不响应 setActive(false)，收推力、断供液得先在地面试过。"
 	]
 	quest.4BADFA04EF810F23.quest_subtitle: "从箭体向喷口装三格"
 	quest.4BADFA04EF810F23.title: "模块化火箭发动机"
@@ -2488,13 +2718,20 @@
 	]
 	quest.4C395797A48CBFFF.title: "流体运输"
 	quest.4C3A07A84F7C25FE.quest_desc: [
-		"找一段空旷的机械动力列车直轨。手持物理转向架，潜行右击轨道顶面，直接创建物理结构。站直后空手右击转向架，查看控制设置。"
-		""
-		"给车上的转向架接入低速旋转动力。反转动力可以换向。默认刹车模式下，从转向架顶部输入红石信号即可制动。"
-		""
-		"试车后手动勾选。任务不会自动检测行驶或刹车。"
+		"在空直轨上，拿物理转向架潜行右键轨道顶面，直接生成一台物理载具。站直、空手右键转向架，查「控制信号」是不是刹车。蹲着点开的是外观。"
+		"{image:kubejs:textures/quests/atlas/jd_railcar.png width:200 height:113 align:center fit:true}"
+		"车上给转向架接慢速旋转动力，先跑几格。默认刹车模式下从顶部给红石信号，停稳再松闸，反转动力倒回来。来回和刹车都试过就能勾选。"
+		"{image:kubejs:textures/quests/atlas/jd_railrun.png width:200 height:113 align:center fit:true}"
+		"&6到岔道再加的东西&r　侧面信号能选岔道。两只转向架各走各的，就用转向架连接器把它们编成一组。车厢要挂在一起，车头车尾再装同类型的自动车钩。"
+		"{image:kubejs:textures/quests/atlas/jd_trainlink.png width:200 height:113 align:center fit:true}"
+		"地面想控道岔，手持转辙器先选交叉处，再放到路旁。右键往右切，潜行右键往左切。"
+		"{image:kubejs:textures/quests/atlas/jd_junction.png width:200 height:113 align:center fit:true}"
+		"&6想换成电车&r　到「电力工学」接好接触网与接地棒。车上受电弓碰到线，接电动马达，马达的另一端回接物理转向架。马达的轴还得带动转向架。"
+		"{image:kubejs:textures/quests/atlas/jd_pantograph.png width:200 height:113 align:center fit:true}"
+		"走第三轨，把取电的受电弓换成接触靴。电路、传动都通了，才能沿着轨道走。"
+		"{image:kubejs:textures/quests/atlas/jd_contactshoe.png width:200 height:113 align:center fit:true}"
 	]
-	quest.4C3A07A84F7C25FE.title: "Simurail：直轨试车"
+	quest.4C3A07A84F7C25FE.title: "Simurail 直轨试车"
 	quest.4C42A21E7B59CC9F.quest_desc: [
 		"既然你点开了这个任务，就说明你已经准备好体验本整合包的内容了。任务线将尽可能为你的游玩提供帮助，祝你好运。"
 		""
@@ -2513,11 +2750,14 @@
 	quest.4C79708B45817652.quest_subtitle: "在石灰岩和大理岩里找蓝斑"
 	quest.4C79708B45817652.title: "青金石"
 	quest.4C915E1A95A2EB1A.quest_desc: [
-		"钢管道和钢泵是能够搬运流体源的装置。将曲轴用钢棒连接到钢泵较窄的那段，若观察到钢泵中有木块跟随钢棒运动即代表钢泵开始工作。用钢管道连接钢泵的底部到水源方块，管道的末端必须放在水中，管道的末端距离钢泵不能超过16格。"
-		""
-		"如果搭建成功，钢泵较宽的那头就会出现水源方块，一个钢泵会尝试填充最大32格的封闭区域，如果这个区域大于32格，就不会进行填充。"
+		"在砧上把一张钢薄板打成 8 根钢制管道。留两根做泵，剩下的够搭个小水池了。"
+		"&6出水端&r　把钢泵的窄头贴着曲轴的钢棒，宽头对着池子。先围一格试水，底下铺实，出水那格留空。"
+		"{image:kubejs:textures/quests/atlas/jd_pump.png width:200 height:113 align:center fit:true}"
+		"&6吸水端&r　从泵底往下接管，整条管路控制在 16 根以内。末段沉到水里，管口还得正对一格水源。"
+		"{image:kubejs:textures/quests/atlas/jd_intake.png width:200 height:113 align:center fit:true}"
+		"活塞来回动，池子却不满？查管口、池底和四壁。一个泵最多填 32 格，池子太大可以先用墙隔开一小块。"
 	]
-	quest.4C915E1A95A2EB1A.quest_subtitle: "群峦本体唯一搬运流体源的方式"
+	quest.4C915E1A95A2EB1A.quest_subtitle: "把水送到高处"
 	quest.4D00107C01892548.quest_desc: [
 		"对于每一个整合包来说，地狱似乎都是一个避免不了的话题。原本的群峦传说：次时代模组没有提供去地狱的手段，但是通过加入附属模组，本整合包让前往地狱成为了可能。"
 		""
@@ -2546,13 +2786,13 @@
 	]
 	quest.4D54513E21ADC4B6.title: "矿物处理"
 	quest.4DC9620F74CF73F0.quest_desc: [
-		"安山漏斗能够将物品从容器中以掉落物形式输出，或者将掉落物输入容器。它会被红石信号控制是否工作。"
-		""
-		"其上面的箭头指示了它的输入输出模式，通过扳手能够更改其模式。"
-		""
-		"安山漏斗一次可以不限量地输入物品，但一次最多输出一个物品。"
+		"把安山漏斗贴在箱子侧面，平常放是往外取，潜行放是往里收。看箭头最准，放反了拿扳手右键翻过来。"
+		"{image:kubejs:textures/quests/atlas/jd_intakebelt.png width:200 height:113 align:center fit:true}"
+		"贴到传送带上，漏斗会顺着带子的走向收货或出货。安山漏斗每次只往外取一件。拿一组石头试就能看见它一块一块往外吐。"
+		"{image:kubejs:textures/quests/atlas/jd_redgate.png width:200 height:113 align:center fit:true}"
+		"给漏斗红石信号就停。想从上面的箱子直接送进下面的箱子，中间换溜槽。两个封闭容器间隔着一个漏斗可走不通。"
 	]
-	quest.4DC9620F74CF73F0.title: "基础物流"
+	quest.4DC9620F74CF73F0.title: "安山漏斗看箭头"
 	quest.4DECDC947436829D.quest_desc: ["铬可以用来配制不锈钢。把铬双锭锻成薄板需要钢砧或更高等级的砧。做高炉的强化耐火砖请用锻铁薄板或钢薄板，不要把铬薄板算进备料。"]
 	quest.4DECDC947436829D.title: "铬锭"
 	quest.4E1DA53A0BC4CEF5.quest_desc: [
@@ -2638,11 +2878,15 @@
 	]
 	quest.5262E6B3F0A4C72F.title: "超级铲"
 	quest.528D8FB5A7903F41.quest_desc: [
-		"定向接收器根据与信号源的角度衰减信号：正前方满格，背后收不到，可以用来做自动寻的。"
-		"调制接收器则按距离衰减：设定最小与最大范围，信号强度随距离线性变化，是简易测距雷达的好材料。"
+		"这两种接收器都找同频率的无线红石信号终端。先让两边频率格里的物品和顺序完全一样。这个包的普通无线红石范围是 256 格，在码头近处试最方便。"
+		"&6想知道信号从哪边来&r　用定向无线红石接收器。先正对发射端，能收到原来的强度。稍微偏开，信号就弱了，绕到背后就收不到。"
+		"{image:kubejs:textures/quests/atlas/jd_direct.png width:200 height:113 align:center fit:true}"
+		"&6想知道船离码头还有多远&r　用调制无线红石接收器。右键设置近、远两条界线。近处保留原信号，超过远线就没信号，两者之间越远越弱。"
+		"{image:kubejs:textures/quests/atlas/jd_far.png width:200 height:113 align:center fit:true}"
+		"想用它靠港，先把码头那头的发射强度固定下来，否则光看读数分不清是船开远了还是岸上有人动了拉杆。"
 	]
 	quest.528D8FB5A7903F41.quest_subtitle: "信号的方向与距离"
-	quest.528D8FB5A7903F41.title: "链接接收器"
+	quest.528D8FB5A7903F41.title: "两种无线红石接收器"
 	quest.52A78A36C47026C0.quest_desc: ["铲子的用途与原版相同，用于挖掘土质和砂质方块。"]
 	quest.52A78A36C47026C0.title: "石铲"
 	quest.52AAAE7D38BCC11B.quest_desc: [
@@ -2716,8 +2960,13 @@
 	quest.54149DFBE04F9DCE.quest_subtitle: "欢迎大家积极交流讨论"
 	quest.54149DFBE04F9DCE.title: "交流社区"
 	quest.5417DFB03897C1A0.quest_desc: [
-		"智能螺旋桨会沿单一轴自动俯仰，努力让螺旋桨朝向上方；陀螺仪螺旋桨轴承则始终保持螺旋桨竖直，是造直升机的关键——用普通螺旋桨轴承的直升机，会翻给你看。"
-		"把陀螺仪轴承向下放置，还能稳定上重下轻的结构；通入红石信号可以把倾斜角度归零。"
+		"小桨先试智能螺旋桨。它会沿一个轴调整俯仰，尽量把桨朝上。放上去推力反了，先拿扳手右键换向。"
+		"做直升机的大旋翼，试试陀螺仪螺旋桨轴承。让机身稍微倾斜，看桨盘是不是还尽量保持水平。桨叶周围要给倾斜也留出余地。"
+		"{image:kubejs:textures/quests/atlas/jd_gyroprop.png width:200 height:113 align:center fit:true}"
+		"重心偏高，还可以试试倒着装，桨放在结构下面。记得留着陆空间。"
+		"{image:kubejs:textures/quests/atlas/jd_gyrobottom.png width:200 height:113 align:center fit:true}"
+		"需要桨跟机身一起转过去时，给轴承红石信号，把额外的倾角归零。"
+		"{image:kubejs:textures/quests/atlas/jd_gyroflat.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5417DFB03897C1A0.quest_subtitle: "自动扶正"
 	quest.5417DFB03897C1A0.title: "智能螺旋桨"
@@ -2734,9 +2983,10 @@
 	]
 	quest.543F2A726CFEC300.title: "吹和拉伸"
 	quest.54427CE3F2BA4109.quest_desc: [
-		"有些安装在动态结构上的方块可以被识别为存储方块。"
-		""
-		"它们内部的存储空间能够被动态结构访问。有些安装在结构上面的机器可以使用存储在其内部的物品，被动态结构破坏的物品会直接存储进它们内部，其内部的物品还可以被一些设备直接取出。"
+		"做个小试验。给带钻头的臂粘一个原版箱子，挖完一块石头，把臂停回起点，打开箱子看。"
+		"{image:kubejs:textures/quests/atlas/fac_rig.png width:200 height:113 align:center fit:true}"
+		"如果石头掉在地上，先看箱子刚才跟没跟着走，再看有没有空位。能带走一个方块，和能用上它的库存是两回事。"
+		"群峦大桶、坩埚、手推磨都在本包的不可移动名单里。做车载储水，先用机械动力的流体储罐。"
 	]
 	quest.54427CE3F2BA4109.title: "动态结构上的存储"
 	quest.5497D68A7D7C8F81.quest_desc: [
@@ -2813,9 +3063,10 @@
 		"锅里如果还剩上次煮蛋的淡水，先倒干净。"
 	]
 	quest.55F5B1391DA681D5.quest_desc: [
-		"动力锯在动态结构上不能执行配方，只能破坏木质方块。但是不消耗应力。"
-		""
-		"如果动态结构上有容器，掉落物就会被转移到容器里。"
+		"把动力锯横着装在臂头，锯齿朝着扫过去的方向，跟树干最下面一格齐平。臂上再带个箱子。"
+		"{image:kubejs:textures/quests/atlas/jd_treearm.png width:200 height:113 align:center fit:true}"
+		"先只种一棵试试。锯子转一圈碰不到树，多半是树种在了圆弧里面。挪到锯齿扫过的那一行，再看箱里有没有木头。"
+		"{image:kubejs:textures/quests/atlas/jd_logpile.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5635F6BCFB5B4838.quest_desc: [
 		"在河岸看到石英岩，可以下去找紫水晶。这里的紫水晶会夹在岩石里，露出来的有时就那么几道紫纹。"
@@ -2848,7 +3099,11 @@
 		"冰箱里只剩一颗西红柿？中间一排夹一到三样都行，食材得新鲜。这份三明治按面包片营养的 67.5%、夹心的 80% 来算。保质期看成品，别一次做太多。"
 	]
 	quest.568E34E1A29A4085.title: "三明治"
-	quest.56E3622EF6FA195E.quest_desc: ["前面的设备能够简单地移动动态结构，而后面的这几个会把动态结构用作明确的功能。"]
+	quest.56E3622EF6FA195E.quest_desc: [
+		"同样是绕轴转，挂帆的风车能把动力送出来，时钟的两根指针却要你从背后供动力。做之前先看哪头是进，哪头是出。"
+		"{image:kubejs:textures/quests/atlas/drive_wind.png width:200 height:113 align:center fit:true}"
+		"要让平台停在指定楼层，下一步就该换升降机滑轮了。"
+	]
 	quest.56E3622EF6FA195E.title: "功能性设备"
 	quest.56EF78C5DC998A39.quest_desc: [
 		"好了，是时候正式开始了"
@@ -2862,13 +3117,13 @@
 	quest.56EF78C5DC998A39.title: "认识世界"
 	quest.56F3357472C284D4.quest_desc: ["最泛用的高热值燃料，木炭炉、锻铁炉、高炉都需要它。把任何能放进原木堆的物品放在木炭坑中燃烧，或者在铁器时代后将这些物品放进焦炉可以制得。"]
 	quest.574AFF66679FF027.quest_desc: [
-		"升降机滑轮跟绳索滑轮的原理一致，但主要功能是搭建升降机，也就是电梯。它需要时刻不停地接入应力，但是不需求特定的方向。"
-		""
-		"在升降机滑轮下方搭建一个电梯结构，需要搭配接触式红石信号发生器和移动结构控制器。"
-		""
-		"搭建完成后右键升降机滑轮来创建电梯。届时所有能跟电梯上的信号发生器对接的同种方块都会变成升降机锚点，用于记录楼层。"
-		""
-		"你可以用红石信号激活升降机锚点或者在控制器上选择楼层来使电梯到达指定的楼层。"
+		"先试两层。在井顶装升降机滑轮，下方贴着搭轿厢。厢内装动态结构控制器，厢外装一个接触式红石信号发生器，触点朝墙。把这两件和轿厢胶在一起。"
+		"{image:kubejs:textures/quests/atlas/jd_lift.png width:200 height:113 align:center fit:true}"
+		"墙上每层各装一个触点，放在同一条竖线上。轿厢停靠时，两边触点要迎面贴住。墙上的别粘走。"
+		"{image:kubejs:textures/quests/atlas/jd_floors.png width:200 height:113 align:center fit:true}"
+		"给滑轮持续供动力，右键滑轮组装。墙上那一列会变成楼层锚点。站在外面，给对应锚点一个红石脉冲叫梯。进轿厢，滚轮选楼层，再点控制器确认。"
+		"{image:kubejs:textures/quests/atlas/jd_lifting.png width:200 height:113 align:center fit:true}"
+		"到站后锚点会出信号，可以接层门或灯。少了一层？右键滑轮拆回方块，查那层的触点朝向和位置。"
 	]
 	quest.57768FB38825611D.quest_desc: [
 		"在铜器时代，你可以制作锅炉和冰箱，使一定范围内的温度升高或降低。"
@@ -2891,8 +3146,13 @@
 	quest.57848BD26ABF0A51.title: "鞣酸与制革"
 	quest.5784D52F2EECFFBF.quest_desc: ["相互平行连接的链式传动箱组可以传递应力，你可以手持扳手右键任意数量的传动箱使其旋转而不破坏连接。"]
 	quest.57C85AE49C68DE22.quest_desc: [
-		"镗头轴承配上铣岩轮，就是一台行走的移动盾构机：铣岩轮会自动黏附彼此，一次破坏范围内所有方块，掉落物自动收进结构里的容器，容器满了就停工。"
-		"它的输出转速只有输入的四分之一，转向相反；要挖的方块越多，动作越慢，多装几组轴承可以分摊。"
+		"镗头轴承正面接铣岩轮，钻头上还要留储物空间。铣岩轮能自己粘住相邻方块和别的铣岩轮，别把支架一起带走。"
+		"{image:kubejs:textures/quests/atlas/jd_bore.png width:200 height:113 align:center fit:true}"
+		"输入 64 RPM，钻头会反着转 16 RPM。轮子会挖周围一片，不止眼前一格。先在空地试试开口有多宽，再去靠近矿道支柱。"
+		"{image:kubejs:textures/quests/atlas/jd_excavation.png width:200 height:113 align:center fit:true}"
+		"挖到一半不动了？掉落物都进了钻头的储物箱，箱满就停。从镗头轴承直接把货抽走，腾出地方。"
+		"{image:kubejs:textures/quests/atlas/jd_borestore.png width:200 height:113 align:center fit:true}"
+		"同一台轴承一口气要挖的方块越多，钻得越慢。大断面可以拆给几台轴承分着干。愚公这回知道找帮手了。"
 	]
 	quest.57C85AE49C68DE22.quest_subtitle: "愚公模拟器"
 	quest.57C85AE49C68DE22.title: "盾构钻头"
@@ -2913,10 +3173,11 @@
 	quest.5897ED90F5479263.quest_subtitle: "下层加柴，上层取物"
 	quest.5897ED90F5479263.title: "第一次烧炉"
 	quest.58B6D43ABBD7C9FD.quest_desc: [
+		"把一台单体火箭发动机和一份红石粉放进合成格，就能改成矢量火箭发动机。想保留原来那台，先多做一个。再做一台姿控发动机，这页要两种。"
 		"主发动机供油后，给矢量发动机喷口侧面接一路可调红石。先试弱信号，观察喷口往哪边偏，再接相反一边。两侧等强会互相抵消。"
-		"把 RCS 姿控推进器成对装在机体两侧。用相邻的红石信号短点一侧，松开后再点另一侧。也可用电脑控制。这个型号不用接压缩气管。"
 		"{image:kubejs:textures/quests/workshop/vector.png width:200 height:113 align:center fit:true}"
 		"下方中央是矢量喷口，左右两端是姿控喷口。顶部的磁力稳定器不属于本任务的检测目标。图中省略了燃料管和控制线。"
+		"把 RCS 姿控推进器成对装在机体两侧。用相邻的红石信号短点一侧，松开后再点另一侧。也可用电脑控制。这个型号不用接压缩气管。"
 		"低空的姿控推力上限较低。起飞偏转严重时先检查质心、推力线和左右载荷，别靠持续开着姿控硬顶。"
 	]
 	quest.58B6D43ABBD7C9FD.quest_subtitle: "一次只调一个方向"
@@ -2957,7 +3218,12 @@
 		"岩浆块最方便携带，但是似乎会随着时间失去效果。温泉水效果最好还能回血，但是较难运输。岩浆的升温效果最显著，但是缺点也很突出。"
 	]
 	quest.59B8A8468EEC484D.title: "天然热源"
-	quest.59D598D486914B1D.quest_desc: ["智能溜槽是溜槽的升级，一次抽取量加到了一组。且可自由调节输入输出量和进行物品过滤。但是智能溜槽之间不能进行斜向连接。"]
+	quest.59D598D486914B1D.quest_desc: [
+		"石头和矿混在一个箱子里，下面接智能溜槽。过滤格点上矿，数量面板设一批取多少，一次最多一组。"
+		"{image:kubejs:textures/quests/atlas/jd_smart.png width:200 height:113 align:center fit:true}"
+		"用拉杆给信号，看看矿是不是停住了。关掉信号才放行。需要斜着汇流，先用普通溜槽斜接，直上直下那段再换智能的。"
+		"{image:kubejs:textures/quests/atlas/jd_smartstop.png width:200 height:113 align:center fit:true}"
+	]
 	quest.5A304CBBF873084F.quest_desc: [
 		"机械动力的蓝图系统能够帮助你复制粘贴一个区域的方块。"
 		""
@@ -2971,8 +3237,13 @@
 	quest.5A304CBBF873084F.quest_subtitle: "建筑爱好者的福音"
 	quest.5A304CBBF873084F.title: "蓝图系统"
 	quest.5A5CAC4313674D3D.quest_desc: [
-		"种子送进挤压机之前，先留出下季播种的份额。以大麦或黄麻种子为例，每份能榨出 80 mB 植物油，刚好配一次基础炼油。"
-		"从液体出口接管，送去炼油厂的一侧。另一侧留给乙醇。想直接开动柴油引擎，也可以先把油泵过去。"
+		"留够明年播种的，再拿大麦或黄麻种子来榨油。挤压机占地 3×3。底层留两节沉浸工程流体管道，第二层用四只沉浸工程木桶摆成一方。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_layer2.png width:200 height:113 align:center fit:true}"
+		"照手册装好活塞和钢栅栏。站到有红石工程块的一边，拿工程师锤右键正中的木桶。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_layout.png width:200 height:113 align:center fit:true}"
+		"接电后，从背面两个蓝点口送种子。橙点口出物品，要接油就往下看一格。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_ports.png width:200 height:113 align:center fit:true}"
+		"一粒种子出 80 mB 植物油，花 6,400 FE，刚好配一批生物柴油。接根管子通往炼油厂，另一边留给乙醇。"
 	]
 	quest.5A5CAC4313674D3D.quest_subtitle: "给机器供电，下游留空罐"
 	quest.5A5CAC4313674D3D.title: "压出第一滴油"
@@ -2982,9 +3253,10 @@
 		"右键合成蓝图，在其中配置好配方。之后蓝图上会显示这个配方，之后右键这个配方就可以自动消耗携带的物品进行合成。"
 	]
 	quest.5A71C0B2E9D34F01.quest_desc: [
-		"轮胎走不了的烂路和陡坡，交给履带。履带底座是整套系统的骨架：手持悬挂履带或履带驱动轮右击底座即可装上，驱动轮接入旋转动力后，会带动相连的所有履带段。"
-		"装上之后用悬挂调节钥匙统一调教：对着空气右击循环切换模式（强度、弹性、阻尼、抓地力等），对着底座右击应用调节；位置模式可以微调履带的偏移，重置模式一键还原参数。"
-		"目前只有小型履带和驱动轮能量产，更大号的履带模组作者还没做完，先别惦记。"
+		"准备履带底座、小型悬挂履带、小型履带驱动轮和悬挂调节钥匙。这里用的是小型配件。把一排底座正面都朝向你，手里拿零件挨个右键装上去。"
+		"{image:kubejs:textures/quests/atlas/jd_trackrig.png width:200 height:113 align:center fit:true}"
+		"最左端这只带齿的是驱动轮。给它接旋转动力，看相邻的履带有没有跟着动。另一边照着镜像搭，先空车跑一小段。"
+		"拿钥匙对空气右键切模式，潜行时反着切。选好再点底座。试着先改抓地力，跑同一段坡。位置模式从点到的那面挪动，重置悬挂参数会保留位置偏移，挪过头了要自己调回来。"
 	]
 	quest.5A71C0B2E9D34F01.quest_subtitle: "轮子走不了的，履带能走"
 	quest.5A71C0B2E9D34F01.title: "履带行进"
@@ -3009,11 +3281,13 @@
 	]
 	quest.5AC7E0544016909D.title: "拾荒者"
 	quest.5B02A779263E1245.quest_desc: [
-		"斗轮式挖掘机是沉浸工程的最高科技。是后期进行大规模矿物开采的方法之一。斗轮式挖掘机非常耗电，耗电量为4096fe/t。因为耗电量巨大，所以具有三个输入能量的位点，以及一个红石控制面板，还有一个输出口，可以直接在输出口放置存储方块来进行存储工作。"
-		""
-		"使用斗轮式挖掘机首先要使用矿物探测器来探测哪个地方有什么矿脉，在探测结束之后可以使用岩芯钻井通电对此矿脉进行钻探，以判定该矿脉的具体成分以及矿脉丰度。这一系列进程结束之后就可以建造一个斗轮式挖掘机多方块结构以挖掘矿物。"
-		""
-		"开采效率高的矿脉，比起开采效率低的矿脉矿物的含量更多，石头和泥土的含量更少。判断此矿脉是否有价值进行开采是需要开采者权衡的一个很重要的点。"
+		"用沉浸工程的矿物探测器在天然石头上多找几处，别把机械动力钻井的矿点直接搬过来用。看到想要的矿脉，再搬岩芯钻井过去。"
+		"{image:kubejs:textures/quests/atlas/jd_sample.png width:200 height:113 align:center fit:true}"
+		"钻井放在实地，接电后右键启动。一次用 200 刻、8,000 FE。发电机跟不上？先让钻井攒够电再动手。"
+		"{image:kubejs:textures/quests/atlas/jd_drilling.png width:200 height:113 align:center fit:true}"
+		"图里两边各一台热传导发电机，背后还藏了一台。每台上面放浮冰，下面垫玄武岩浆块。三台合计 48 FE/t，钻井每刻用 40，边钻还能边攒电。停下来后再右键取岩芯样本，比比各处的成分和开采效率。"
+		"搭斗轮要另备 9 块镀钢块。看手册中机架和斗轮两幅图，把轮子嵌进支架。认准斗轮最底下一点，把它对到选好的矿脉上。"
+		"工程师锤敲机架背面正中的重型工程块，位置对就能一起组装。侧面三个接口合计要供 4,096 FE/t，机背留出红石面板，尾部接大箱子。矿脉会越挖越少，别把岩芯样本丢了。"
 	]
 	quest.5B02A779263E1245.quest_subtitle: "好像有点被机械动力的钻井薄纱了"
 	quest.5B02A779263E1245.title: "挖穿地心"
@@ -3024,11 +3298,15 @@
 	]
 	quest.5B08E6A714006B4D.quest_subtitle: "额外用法比主要用法更有用"
 	quest.5B19B19323DCF81D.quest_desc: [
-		"物理轴承会黏住正面的方块，通入旋转力后，整组结构就组装成物理结构开始转动；通入红石信号可以解锁，让它自由旋转。旋转力可以直接穿过它传递，不会中断。"
-		"螺旋桨轴承是它的航空版：在正面粘上至少两个风帆类方块，就是一副合格的螺旋桨，风帆越多，推力效率越高。"
+		"物理轴承先分清两处动力。胶住正面那根横梁，从侧面齿轮输入旋转力，轴承会把梁装成能转动的物理结构。"
+		"{image:kubejs:textures/quests/atlas/jd_swivel.png width:200 height:113 align:center fit:true}"
+		"如果想把动力送到横梁另一面，沿轴心接传动杆。就算横梁正在转，这路动力也能穿过去。默认模式下给轴承红石信号会解锁，让横梁自由转动。"
+		"{image:kubejs:textures/quests/atlas/jd_axial.png width:200 height:113 align:center fit:true}"
+		"另一件要做的是螺旋桨轴承。正面粘桨架，架上至少装两块有效风帆。先在两端各摆一块，留够桨尖转一圈的空位。增加风帆能提高推力效率。"
+		"{image:kubejs:textures/quests/atlas/jd_blades.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5B19B19323DCF81D.quest_subtitle: "让结构转起来"
-	quest.5B19B19323DCF81D.title: "物理轴承"
+	quest.5B19B19323DCF81D.title: "物理轴承和螺旋桨轴承"
 	quest.5B1F744DC1832782.quest_desc: [
 		"打开营养面板，看五类中哪条最低。用谷物、水果、蔬菜、蛋白质和乳制品搭配几餐，逐步把五条补满。只把饥饿值吃满不会完成这项进度。"
 	]
@@ -3066,11 +3344,15 @@
 		"拿 1 份没坏的玉米和刀一起合成，取出玉米粒，干草也收好。"
 		"想吃玉米饼，先别开磨。留着整粒去石灰水里煮，做成碱化玉米再磨。现在就磨，出的是普通玉米面粉，正好留给米粉或面包。"
 	]
-	quest.5BB99D08032A6CD3.quest_desc: ["将竖直传动杆与手推磨顶端链接即可使其自动磨碎物品，你只需要把物品放进去就可以了。"]
-	quest.5BB99D08032A6CD3.quest_subtitle: "自动化初见端倪"
+	quest.5BB99D08032A6CD3.quest_desc: [
+		"装好磨盘，在手推磨正上方竖着接一根木传动杆。河边过来的轴是横的，就在顶上放木齿轮箱，把侧面和底面敲开。"
+		"{image:kubejs:textures/quests/atlas/jd_headstone.png width:200 height:113 align:center fit:true}"
+		"放一份没坏的黑麦粒试试。磨盘自己转起来，取到黑麦面粉就成了。接着轴的时候手摇不动，真要自己磨，把上面那根杆拆了。"
+	]
+	quest.5BB99D08032A6CD3.quest_subtitle: "今天轮到河水值班"
 	quest.5BB99D08032A6CD3.title: "鬼推磨"
 	quest.5C7222F9A6C49487.quest_desc: [
-		"做出工程师手册即可完成本任务。用它查看多方块结构和接线图。配方以本包实际显示为准。"
+		"一本书加一根拉杆，合出工程师手册。搭机器时翻到对应那一页，转一转模型，看看背面还缺什么。想给风车上帆，就得出去找下面这株工业大麻了。"
 		"&6野外辨认&r　图中黄标是未成熟的野生工业大麻，绿标已经成熟。留意两格高的植株。采下半截可得种子，成熟后还可得纤维。打高草找不到这种种子。"
 		"{image:kubejs:textures/quests/workshop/hemp.png width:200 height:113 align:center fit:true}"
 		"&6到哪里找&r　到新的温暖区域探索，找平均气温 10–40°C、地下水 140–360 的地方。即便满足条件也只零星成片。"
@@ -3088,7 +3370,11 @@
 		"喝水有 2% 的概率摔碎陶壶。长途出门多备一只，沿路记下可靠的淡水点。"
 	]
 	quest.5CF8A7A930D963EB.quest_desc: ["自身不能消耗燃料来提高温度，但可以继承其下方木炭炉的温度。"]
-	quest.5D23F7FDFBBEEA0F.quest_desc: ["下面几个设备有助于你精准控制动态结构，制造更复杂的机械。"]
+	quest.5D23F7FDFBBEEA0F.quest_desc: [
+		"想让门移开两格，等人走过再关上？用可编程齿轮箱排好来回的动作。想知道门是不是真到了，再给门框装一对触点。"
+		"{image:kubejs:textures/quests/atlas/jd_seq.png width:200 height:113 align:center fit:true}"
+		"先让它空跑一个来回，确认开门和关门都不会把人夹在里面。"
+	]
 	quest.5D23F7FDFBBEEA0F.title: "动态结构控制"
 	quest.5D2476EFA33AE63A.quest_desc: [
 		"&6背包里要有&r　密封砖、密封砖门、食物架、悬挂架各 1 个。木架任选木种。任务只收集一扇门，照图施工要再做一扇。"
@@ -3120,7 +3406,9 @@
 		"装上斯普特尼克，检查燃料、供气和停机开关。图里三行依次是气球、旋翼和有燃料的火箭推进器。每一行以自身在 Y 64 的升力或推力为 100%，只比较它随高度的变化。"
 		"{image:kubejs:textures/quests/workshop/orbit.png width:200 height:113 align:center fit:true}"
 		"到 Y 1800，主世界的气压已经降为零。航空器可能凭惯性继续上冲，但气囊和普通旋翼已无法继续提供升力。要留足推进剂跨越余下的高度。"
+		"飞艇冲过 Y 1,800 也别急着庆祝。一次无人试飞里，气球凭惯性冲到了 Y 2,093 左右，最后还是落回 Y 1,377 附近。换船、换载荷，数字也会变。"
 		"物理结构上升越过 Y 20000 才能进入深空。转场后检查姿态和轨迹，再分离卫星、修正轨道。确认卫星稳定运行后手动勾选。"
+		"刚好停在 Y 20,000 还在主世界。坐好后越过这条线，再看斯普特尼克的 inDeepSpace。变成 true，才是进了深空。"
 		"进入深空后如果满眼斜纹，先收油门。镜头靠近飞行区域边界 8 格内时，宇航学会画出警示网格。留意惯性，向网格反方向轻推，让飞船回到区域内侧。"
 	]
 	quest.5D95BC05FB558E94.quest_subtitle: "越过 Y 20000 只是第一步"
@@ -3165,25 +3453,30 @@
 		"{image:kubejs:textures/quests/workshop/cane.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5E48820D1D48EF38.quest_desc: [
-		"沉浸工程中的绝大部分机器和部分工具都需要消耗电。沉浸工程的电网包括发电机，电线和蓄电池。"
-		""
-		"电线分高中低压三种，电压越高传电越快，损耗越小。每种电线都有自己的接线器和继电器，接线器用于向机器输送电力，只能接一条电线；继电器可以接多条电线。变压器可以转换电压。"
-		""
-		"如果不做绝缘处理的话，电线会对经过的实体造成伤害，电压越高，伤害越高，高压电线基本上是一击必死。只有高压电线不能做绝缘处理。"
-		""
-		"你可以制作法拉第套装来免于电线的伤害。"
+		"给发电机和蓄电池各装一个低压接线器，电池这头装在蓝面。主手拿低压线圈，右键第一个接线器，再点第二个。四根铜线围一根木棍，能绕出四个低压线圈。"
+		"{image:kubejs:textures/quests/atlas/jd_mains.png width:200 height:113 align:center fit:true}"
+		"要拐弯或分线，像图中间这样架个同电压的继电器。一段线点两头，下一段从继电器另起。继电器只负责转接，直接安在机器上也送不进电。"
+		"{image:kubejs:textures/quests/atlas/jd_relay.png width:200 height:113 align:center fit:true}"
+		"低压线圈绕铜线，中压线圈绕琥珀金线，高压线圈绕钢线。低、中压一段最远 16 格，高压 32 格。中间有墙就绕开。裸线会电人，过道上方把线架高，能用绝缘线就用绝缘线。"
+		"想接「电力工学」的电网，去那一章找转换器。这边用 FE。"
 	]
 	quest.5E48820D1D48EF38.quest_subtitle: "死亡率最高的内容"
 	quest.5E48820D1D48EF38.title: "电力传输"
 	quest.5E673992EF7CBA4C.quest_desc: [
-		"浸灰间和削肉机是两种用于自动化处理皮革的机器，可以实现自动化输入和输出。加工皮革的步骤跟群峦手工的步骤差不太多，需要你将不同状态的皮革和对应的液体放入浸灰间，而在原木上刮制皮革的步骤则由削肉机代劳。"
-		""
-		"由机器加工的皮革将被打上“机器制造”的标签，当具有该标签的皮革最终被加工成皮革时，产量将是没有标签的两倍。然而，任意一步没有由机器加工的皮革都会失去这个标签。"
+		"先把削肉机拿进背包。浸灰间占地 4×4，高 3 格。照手册搭好，工程师锤敲重型工程块，组装好再把准星对着浸灰间，让任务认一眼。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_beamhouse_layout.png width:200 height:113 align:center fit:true}"
+		"拿一张中块兽皮试。浸灰间接电，加 400 mB 石灰水，取出浸过的皮。削肉机也要接电，手持削肉刀刃右键装好，才轮到这张皮进去。"
+		"{image:kubejs:textures/quests/atlas/jd_fleshing.png width:200 height:113 align:center fit:true}"
+		"刮好的皮送回浸灰间，先用 400 mB 清水洗，取出后再用 400 mB 鞣酸加工。换液前先排空旧液，想省事就分三台，各守一种液体。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_beamhouse_ports.png width:200 height:113 align:center fit:true}"
+		"一路让机器做，皮上的「机器制造」就一直在，最后能收 4 张皮革。中途改回手刮或泡桶，标记掉了就只剩 2 张。"
 	]
-	quest.5E673992EF7CBA4C.quest_subtitle: "一般来说你会需要三台浸灰间"
+	quest.5E673992EF7CBA4C.quest_subtitle: "一台轮流换液，三台连成线"
 	quest.5E673992EF7CBA4C.title: "浸灰间"
 	quest.5EC0DE11FE000002.quest_desc: [
-		"任务收集固体助推器和发动机支架。试助推器时先把喷口朝下，在背面正上方紧贴一块煤炭块。用动力冲压机在工作盆里压 9 份烟煤或 9 份褐煤，就能得到煤炭块。"
+		"这页要「固体火箭发动机」和「发动机支架」。前一件就是固体助推器。试助推器时先把喷口朝下，在背面正上方紧贴一块煤炭块。用动力冲压机在工作盆里压 9 份烟煤或 9 份褐煤，就能得到煤炭块。"
+		"{image:kubejs:textures/quests/atlas/jd_booster.png width:200 height:113 align:center fit:true}"
+		"单独看这一只。黑色煤炭块紧贴发动机背面，两者中间不能垫支架。把喷口下方让出来，再看下面两侧成对的装法。"
 		"{image:kubejs:textures/quests/workshop/solid.png width:200 height:113 align:center fit:true}"
 		"图中两侧各有一个助推器，黑色的两格都是煤炭块。中间的单独喷口用液体，图中未接油路。这是安装示意，别在地面贴着方块点火。"
 		"启动前设好推力。红石或电脑可以点火。&c切断点火信号也不会立刻停机。&r先用一块煤试，烧完再靠近。"
@@ -3296,9 +3589,11 @@
 	quest.61730A756764E281.quest_subtitle: "量量体温"
 	quest.61730A756764E281.title: "温度计"
 	quest.61888AE6092F15D8.quest_desc: [
-		"黄铜隧道是安山隧道的升级版，能够自由调节分流量并对物品进行过滤。"
-		""
-		"同一排上的黄铜隧道会连接成一个整体，此时它们会具有多种分流逻辑，比如将输入的物品平均分流。其上方的配置面板可以修改它的分流逻辑，详细可以查阅思索。"
+		"三条传送带并排，上面各扣一个黄铜隧道，它们会连成一排。进料口的过滤决定谁能进，出料口的过滤决定谁往哪儿走。"
+		"{image:kubejs:textures/quests/atlas/jd_branched.png width:200 height:113 align:center fit:true}"
+		"要给几台机器平分一组货，在顶部面板选拆分。普通拆分会跳过塞满的出口，强制拆分会留下来等它。"
+		"{image:kubejs:textures/quests/atlas/jd_sync.png width:200 height:113 align:center fit:true}"
+		"只想轮流送整组，就选轮询。要是选到同步输入，三条带子得都送来货才会一起放行，少一路都等着。"
 	]
 	quest.61A70898D44DA38E.quest_desc: [
 		"群峦世界的生物群系足有上百种，有一些没什么好说的，另外一些则格外重要，下文着重讲几个比较重要的群系。"
@@ -3325,6 +3620,12 @@
 	quest.61EB56B64769566A.quest_desc: ["当你死亡时，你的营养值不会清空，但你身上的物品都会保存在死亡地点处的一个尸体上，这个尸体在你回收其中的物品之前不会消失。"]
 	quest.61EB56B64769566A.title: "死亡惩罚"
 	quest.621EBB2650EAE6B1.quest_desc: [
+		"炼油厂占地 5×3，高 3 格。底层正中一排铺满五节流体管道。两端和正面各留一条管道的位置。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_layer1.png width:200 height:113 align:center fit:true}"
+		"正面两块重型工程块上下叠着。照手册封好两边罐子，拿工程师锤敲中层那一块。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_layout.png width:200 height:113 align:center fit:true}"
+		"两头进料，正面橙口出油。催化剂手动放一次就能一直用。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_ready.png width:200 height:113 align:center fit:true}"
 		"从两端分别泵入 80 mB 植物油和 80 mB 乙醇。插入一份硝石粉作催化剂。机器接电后，一批消耗 1600 FE，产出 160 mB 生物柴油。"
 		"若机器不动，逐项检查两边进液、催化格、输出余量和红石停机信号。下图第二行是升级配方，换线时先排空两边的原料。"
 		"{image:kubejs:textures/quests/workshop/refine.png width:200 height:113 align:center fit:true}"
@@ -3351,8 +3652,13 @@
 	quest.632844FAC1275EE7.quest_subtitle: "先试一跨"
 	quest.632844FAC1275EE7.title: "电线杆"
 	quest.633574148FBB5CBF.quest_desc: [
-		"沉浸工程的发酵机接电后，喂一根群峦甘蔗可得 200 mB 乙醇。一个红苹果或马铃薯能出 80 mB。收集满一小罐再开炼油厂。"
-		"只有脱粒谷物和骨粉时，改走「流体运输」的盖盆发酵路线。两条线的乙醇都可以参与炼油。"
+		"挤压机旁边再空出 3×3 格。发酵机底层跟它一样，第二层的四只木桶换成四口炼药锅。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_fermenter_layer2.png width:200 height:113 align:center fit:true}"
+		"顶上盖四块铁板金属。站到红石工程块这边，拿工程师锤敲中间那口锅。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_fermenter_layout.png width:200 height:113 align:center fit:true}"
+		"接电，背面蓝口喂一根群峦甘蔗，橙色物品口底下接管，就有 200 mB 乙醇。换一个红苹果或马铃薯，出 80 mB，刚好配一粒种子的油。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_fermenter_ports.png width:200 height:113 align:center fit:true}"
+		"只有脱粒的谷粒？去「流体运输」看发酵盆盖。一份谷粒配一份骨粉，也能凑出这 80 mB。"
 	]
 	quest.633574148FBB5CBF.title: "工业乙醇"
 	quest.63743588B8A5D119.quest_desc: [
@@ -3387,27 +3693,32 @@
 	]
 	quest.648DA94A24E63FD6.title: "欢迎来到机械动力"
 	quest.64B8D6F8F9F15732.quest_desc: [
-		"动力轴承能把其面前的粘连区域化作一个旋转的动态结构，旋转轴是轴承的中轴线。"
-		""
-		"接入动力后轴承就会开始工作，旋转方向和应力方向相同。旋转的动态结构可以无视阻挡的方块穿过去。"
+		"把动力轴承的圆面朝向短臂，背面接旋转动力。贴着圆面的那块木板就是轴心。先让它慢慢转一圈，方向反了就把输入端的转向调过来。"
+		"{image:kubejs:textures/quests/atlas/cr_move.png width:200 height:113 align:center fit:true}"
+		"看一下轴承侧面的模式。默认停机后就近对齐方格，想让它只在起点落回去，或者一直保持动态，都能从这里选。"
+		"{image:kubejs:textures/quests/atlas/jd_stop.png width:200 height:113 align:center fit:true}"
 	]
 	quest.64B8D6F8F9F15732.title: "它转起来了"
 	quest.64D8DCED4F349CA2.quest_desc: [
-		"贴在容器侧面使用，手持物品右键将手持物品存入容器中，潜行右键存入背包中的所有物品（不包括装备、副手及快捷栏）。"
-		""
-		"物品舱口的底部有过滤槽，可指定过滤物品或放入过滤器。"
-		""
-		"物品舱口会自动过滤装配过的矿车、潜影盒以及类似潜影盒的容器（例如精妙背包），不会自动存入。"
+		"一扇群峦锻铁活板门加一块安山合金，做两个物品舱口。贴一个在仓库箱子侧面，底部过滤格点上想存的矿石。"
+		"{image:kubejs:textures/quests/atlas/jd_catch.png width:200 height:113 align:center fit:true}"
+		"普通右键存主手这叠。潜行右键，会把背包主区符合过滤的都送进去，快捷栏、副手和穿着的装备仍留在身上。"
+		"第一次先设过滤再试批量存入。结构矿车这类不能套进其他容器的物品会跳过，机械动力的包裹可以存。"
+		"用反了？按 F3+H 看编号。图里存东西的是 create:item_hatch。沉浸工程的取物舱口是 immersiveengineering:hatch，空手点它会往外拿一组。"
 	]
 	quest.653422DB56395B12.quest_desc: ["离合器是一个可以通过红石控制是否接入动力的方块，在其处于红石激活状态下将会不接入动力。"]
 	quest.658F3DB91D05D43A.quest_desc: [
-		"&6通电、供水、配土&r　图中拿掉了供水管和电线，便于看清玻璃罩。打开底座，土壤格放群峦泥土或农夫乐事的沃土，上面放水稻种子。留空输出格。"
+		"&6通电、供水、配土&r　图里为了看清玻璃罩，拿掉了线和管。自己搭时给顶部接电，底座接水。打开底座，下面放淋溶土，上面放群峦水稻种子。"
 		"{image:kubejs:textures/quests/workshop/glassrice.png width:200 height:113 align:center fit:true}"
-		"&6对比两块土&r　以淋溶土为例，同样条件下换沃土能把水稻一轮的时间减半。每轮都收 6 份水稻，种子有概率额外产出。想增加单位时间的收获，先换土。"
-		"&6种果树&r　取出种子，换成红苹果树苗。等满一轮，查看苹果和木棍，偶尔还能多收一株树苗。换品种前先用 JEI 查该种苗支持的土壤。"
+		"&6对比两块土&r　收完一茬换成农夫乐事的沃土。两边每轮都收 6 份水稻，还有四分之一的机会多收一份种子。区别在时间，沃土只要等一半。"
+		"&6种果树&r　试试看把种子换成红苹果树苗。一轮至少收 8 个红苹果和 6 根木棍，偶尔还能收回一株树苗。想接箱子，找玻璃罩正面的出料口，别挡住底座的水管。"
 	]
 	quest.658F3DB91D05D43A.quest_subtitle: "先种一茬水稻，再试果树"
-	quest.65A7A76B0E1D979E.quest_desc: ["这里着重讲解机械动力独特的物流手段，其他物流手段请查阅“存储与物流”支线章节。"]
+	quest.65A7A76B0E1D979E.quest_desc: [
+		"刚开工，仓库离机器只有几格，拉条传送带就够了。等你开始分拣矿石、给车间配料，再来找漏斗、隧道和动力臂。"
+		"{image:kubejs:textures/quests/atlas/drive_belt.png width:200 height:113 align:center fit:true}"
+		"要给远处的朋友送货，先拿一只包裹试地址。列车能替你跑长途，港口那头还可以接上船。最后有一趟送苹果的活儿，看看这一趟能保住几颗好苹果。"
+	]
 	quest.65A7A76B0E1D979E.title: "物流运输与列车"
 	quest.65EA9C50849C6157.quest_desc: [
 		"焊接脆蓝钢锭和黑钢得到高碳蓝钢锭，锻打高碳蓝钢锭得到蓝钢锭。"
@@ -3506,17 +3817,23 @@
 	]
 	quest.684FD1CC8061A1BA.quest_subtitle: "流体坦克"
 	quest.689E0B54747D7F59.quest_desc: [
-		"用挤压机处理 8 份石墨粉、8 份焦煤粉或 32 份木炭粉，每种方案都得到 1 份高定向热解石墨粉。"
-		"第一份放进炼油厂作催化剂，可重复使用。其余的留给电弧炉电极。"
+		"给一台电弧炉备齐三根电极，得要 12 份高定向热解石墨粉。打算顺手给机场炼油，就多压一份。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_ready.png width:200 height:113 align:center fit:true}"
+		"这回挤压机出的是粉，上次接油的管子可接不着。从橙点的物品口收。每批任选 8 份石墨粉、8 份焦煤粉或 32 份木炭粉，花 19,200 FE 压出 1 份。"
+		"炼油厂的那份一直留在催化格里，另外 12 份带去灌装机。"
 	]
 	quest.68B1EFDD124CFF4F.quest_desc: [
-		"气囊蒙皮在本包用布料制作：粗麻布、羊毛布、丝绸都可以，染料照常染色，1 卷布加 2 根木棍就是 4 个气囊。气囊包裹的空间充满热空气就会产生升力：把可调燃烧室放在气囊正下方，通入红石信号，热空气自上而下充满气球，你就离地了。"
-		"黄麻田就是气球工业的地基：黄麻泡出纤维、织成粗麻布，一田一季织出一只热气球。羊毛布同样能做气囊（2 个羊毛织 1 卷布），养羊不亏。等有了机械动力，给部署器装一把剪刀对着羊，还能自动剪毛。"
-		"热空气必须被气密的方块包裹，气球内部的方块会占用有效容积。海拔越高气压越低、升力越弱——气球会在升力与重力平衡的高度自然悬停，调节燃烧室输出即可控制高度。"
-		"投入缠魂物品还能改变火焰颜色，仪式感拉满。"
-		"主世界的气压从 Y 500 往上下降很快，Y 1800 已经为零。减载能飞高一点，进深空还要靠能在真空中工作的推进器。"
+		"先交没染色的气球蒙皮和热空气燃烧室。用一块粗麻布、羊毛布或丝绸，上下各放一根木棍，做出 4 块蒙皮。换成机械手拿一根木棍往布上装，同一块布能做 6 块。"
+		"{image:kubejs:textures/quests/atlas/jd_envelope.png width:200 height:113 align:center fit:true}"
+		"热空气从顶往下填。先封住顶和四周，里面留空。要让传动杆穿过气囊，拿蒙皮包住穿墙那一段。想换颜色，再拿染料右键。"
+		"{image:kubejs:textures/quests/atlas/jd_wrap.png width:200 height:113 align:center fit:true}"
+		"把热空气燃烧室放在气囊正下方，面板先定最大出气量，再给红石信号。信号越强，出气越多。想换个火焰颜色，还可以试试缠魂物品。"
+		"{image:kubejs:textures/quests/atlas/jd_burner.png width:200 height:113 align:center fit:true}"
+		"一只气囊能用几个燃烧室。要是已经充满还飞不起来，先减点货，或把里面能装气的地方做大些。再加火也挤不出空间。"
+		"{image:kubejs:textures/quests/atlas/jd_flying.png width:200 height:113 align:center fit:true}"
+		"到了 Y 1800，气球不再提供升力。轻载试验里有只气球靠惯性冲过了 Y 2000，后来又落到 Y 1377 附近。看它最后停在哪儿，再给航线定高度。"
 	]
-	quest.68B1EFDD124CFF4F.quest_subtitle: "人类最古老的航空器"
+	quest.68B1EFDD124CFF4F.quest_subtitle: "先把气囊顶封好"
 	quest.68B1EFDD124CFF4F.title: "热气球"
 	quest.68FAF5722D9330E6.quest_desc: [
 		"把 8 块同种木材沿工作台边缘摆一圈，中间留空。群峦的箱子就这么做好了。"
@@ -3526,16 +3843,20 @@
 	quest.68FAF5722D9330E6.quest_subtitle: "箱子在任何硬核mod里面都逃不掉被砍的命运"
 	quest.68FAF5722D9330E6.title: "箱子"
 	quest.691426FDDF1DBEE8.quest_desc: [
-		"列车，机械动力独有的强大物流方式，可以运送物品，流体，还有生物。"
-		""
-		"列车简单来说是一种独特的移动结构，类似结构矿车。但它速度比矿车快，运行比矿车准确，不消耗任何资源，还能够自动驾驶。"
-		""
-		"特制的轨道让列车能在下界运行，独立于mc的线程让它在未加载的区块中也能行驶。这使列车的运行极其稳定和准确，更加强了它的运输能力。只可惜车载的机器不能在未加载的区块运行。"
+		"先分清你想开哪种车。两种都能用机械动力的列车轨道，开工的第一步却不一样。"
+		"&6想让司机照时刻表跑&r　先放列车站点，在站点里创建列车。转向架是拿列车机壳点出来的。"
+		"{image:kubejs:textures/quests/atlas/cr_train.png width:200 height:113 align:center fit:true}"
+		"&6想在车上自己装传动和刹车&r　找 Simurail 的物理转向架，蹲着往轨道上一放，先试一节。物理车那两页就在旁边。"
+		"{image:kubejs:textures/quests/atlas/jd_bogey.png width:200 height:113 align:center fit:true}"
+		"按时刻表开的普通列车能经过没加载的区段，还会等信号、停站。随车的钻头等机器到了那儿会停工，沿途施工可别只派司机去。"
 	]
 	quest.691426FDDF1DBEE8.title: "列车"
 	quest.697A86EBB3FDC50C.quest_desc: [
-		"石墨电极要在装瓶机里压出来：放入杆模具和4份高定向热解石墨粉，再注入1000mB杂酚油即可（石墨电极可以附魔耐久）。电弧炉工作时电极会慢慢损耗，记得时常检查更换。"
-		"顺带一提：石墨粉也能在锻造炉里拉到炽白（要风箱）烧成高定向热解石墨锭，但那只是中间形态——电极用不到锭，做多了的锭放进破碎机可以无损打回粉。"
+		"上回接的杂酚油还有吗？每根电极要用一桶。灌装机照手册搭，传送带统一朝出料端，用工程师锤敲中间那段。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_layout.png width:200 height:113 align:center fit:true}"
+		"金属罐这边接杂酚油，对面顶上接电。往带上送一块金属棒模具和 4 份高定向热解石墨粉，机器会用掉 1,000 mB 油，送出一根石墨电极，模具也会跟着出来。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_ready.png width:200 height:113 align:center fit:true}"
+		"把模具捡回来再跑两遍，三根齐了。用粉就行，不用先烧成锭。电弧炉开工会磨损电极，做条线接着补货也值。"
 	]
 	quest.69A8552ABEA84FCD.quest_desc: [
 		"熔炼合金需要将几种金属材料按比例混合在一起，例如青铜，就可以用18个5mb的原生铜粉和2个5mb的锡石粉熔炼成100mb的青铜（铜占90%，恰好在88%~92%的区间内）。"
@@ -3552,22 +3873,25 @@
 	]
 	quest.69D9F9E88DEDCC2E.title: "&e挑战：流光溢彩"
 	quest.69F961197D5DCA72.quest_desc: [
-		"左轮手枪是一种远程攻击武器。可以装填多种不同的弹药进行远程攻击。但是在攻击时会发出巨大的声响，会吸引附近的敌对生物。"
-		""
-		"左轮手枪的弹药需要配合子弹蓝图，分为普通子弹和特种子弹两种。在工程师装配台中进行制造。不同的子弹具有不同的功能。"
-		""
-		"左轮手枪可以附加升级，升级可以增强左轮手枪自身的性能。"
+		"左轮手枪先拿进背包。想打一发试试，工程师装配台上要换「普通子弹」蓝图，右边选好弹种，再照格子补材料。「特种子弹」另用一张蓝图。"
+		"{image:kubejs:textures/quests/atlas/jd_loader.png width:200 height:113 align:center fit:true}"
+		"拿着左轮潜行右键，打开弹巢，把子弹放进去。物品栏里带个装满的左轮快速装弹器，打空后就能自动换一轮。"
+		"声音大得很。洞里才刚消停，开一枪，附近的怪又知道你在哪儿了。"
 	]
 	quest.69F961197D5DCA72.quest_subtitle: "午时已到……"
 	quest.6A199E4C85A3D13F.quest_desc: [
-		"&6先认表&r　图里是高度传感器。戴工程师护目镜可读高度和气压，输出红石时用的是它在世界中的 Y 坐标。速度传感器测移动，陀螺仪看姿态。"
+		"&6先认表&r　戴工程师护目镜对准高度传感器，看高度和气压。它按传感器所在的世界 Y 坐标输出红石信号。"
 		"{image:kubejs:textures/quests/workshop/dial.png width:200 height:113 align:center fit:true}"
 		"&6选量程&r　打开高度传感器。近地用 Y 320，飞艇用 Y 2000，远航用 Y 20000。切档会保留两个触发高度。要缩小量程，先把两端都拖进较小的范围。"
 		"{image:kubejs:textures/quests/workshop/flightwide.png width:200 height:113 align:center fit:true}"
 		"图中选中的是第三档。左边的 4953 是输出 0 的高度，右边的 19999 是输出 15 的高度。这两个数字是开关点，飞行时照自己的路线设。"
 		"&6试接线&r　左滑块设信号 0，右滑块设信号 15。试着把左侧调到 Y 200、右侧调到 Y 600。在 Y 400 附近应该能读到约 8 级。调换左右端点的高度，越高信号就越弱。"
 		"&6微调&r　按 0 或 15 旁的减号、加号，每次调 1 格，按住 Shift 每次调 10 格。关掉界面后再打开核对。先在地上用灯试接，确认后再接动力控制。"
-		"量程只影响读数设置。Y 1800 左右空气已经很稀薄，调高量程不会增加气球浮力或旋翼推力。"
+		"&6再看速度&r　速度传感器只量朝向这根轴上的速度，默认从运动方向的反面输出信号。横着装在车上，往前开也可能一直读到零。"
+		"{image:kubejs:textures/quests/atlas/jd_speed.png width:200 height:113 align:center fit:true}"
+		"&6看姿态还差一步&r　交任务要的是陀螺仪构件。交完把指南针、构件、黄铜机壳从上到下排一列，做出姿态传感器。它默认往低的一侧发信号，两根轴各算各的。"
+		"{image:kubejs:textures/quests/atlas/jd_gimbal.png width:200 height:113 align:center fit:true}"
+		"高度量程调得再大，Y 1800 的气压也还是零。"
 	]
 	quest.6A199E4C85A3D13F.quest_subtitle: "用高度设定红石信号"
 	quest.6A199E4C85A3D13F.title: "飞行传感器"
@@ -3579,7 +3903,15 @@
 	]
 	quest.6A4F03F6CAE9D73E.quest_subtitle: "开关前面空一格"
 	quest.6A4F03F6CAE9D73E.title: "高压开关与断路器"
-	quest.6A64F6EBAE7BFD8B.quest_desc: ["使用流体泵长距离运输流体需要流体管道的协助，该管道没有运输距离的限制。"]
+	quest.6A64F6EBAE7BFD8B.quest_desc: [
+		"从流体泵下半截的橙口往外接流体管道。管子挨到能连的口会自己接上，到了收料桶那头，检查桶顶有没有开输入。"
+		"{image:kubejs:textures/quests/atlas/jd_pipes.png width:200 height:113 align:center fit:true}"
+		"最怕两排管子并着走，半道偷偷牵了手。拿工程师锤右键多出来的连接就能断开。给管子染上不同颜色再并排铺，炼油厂的油和乙醇就各走各的了。"
+		"金属桶放不下了？沉浸工程的流体储罐占地 3×3，连支架高 5 格。图里四只脚用防腐木栅栏，罐身用了 34 块铁板金属。工程师锤敲黄框处。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_sheetmetal_tank_full.png width:200 height:113 align:center fit:true}"
+		"这只罐装得下 512 桶。上、下两口都能进液，要抽出来就得接底面正中。给底部红石信号能自动出液，记得给四只脚中间留条管路。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_sheetmetal_tank_unit.png width:200 height:113 align:center fit:true}"
+	]
 	quest.6A6AEEC2EE72BF27.quest_desc: [
 		"沉浸工程是一种注重于构建多方块机器的mod，模组的最终目标是搭建终极的熔炼厂：电弧炉。在建造它的过程中将能够解锁一些机器和物品以优化你的游戏体验。"
 		""
@@ -3602,7 +3934,12 @@
 	]
 	quest.6B327EF0395DA47B.quest_subtitle: "花岗岩里的另一条红石路"
 	quest.6B327EF0395DA47B.title: "冰晶石"
-	quest.6B370BF364CDDA3E.quest_desc: ["可编程齿轮箱能以时序控制旋转，能够精准控制动态结构移动的距离或旋转的角度。"]
+	quest.6B370BF364CDDA3E.quest_desc: [
+		"试一扇两格宽的滑门。粘性动力活塞背后接两根杆，输入轴中间串一个可编程齿轮箱。右键打开设置。"
+		"{image:kubejs:textures/quests/atlas/jd_timer.png width:200 height:113 align:center fit:true}"
+		"先排三步，往前推两格，停一会儿，再反向走两格。给齿轮箱一个红石脉冲，等这一轮彻底结束再给下一个。"
+		"开门方向错了就把两段的方向一起反过来。需要看跑到第几步，旁边接个红石比较器。"
+	]
 	quest.6B4A1551D821D424.quest_desc: [
 		"暖天进林子，抬头看树枝和树叶下有没有滴蜜的野生蜂箱。找到先别砍树，连着它的那根原木也留着。"
 		"{image:kubejs:textures/quests/atlas/ka_wildhive.png width:200 height:113 align:center fit:true}"
@@ -3633,21 +3970,28 @@
 		"如果你阅读了本章节还是不会，或者压根就不想学习锻造。那推荐你去寻找一些辅助工具。比如本整合包内置的辅助锻造材质包。"
 	]
 	quest.6BA53B79C2386CC4.title: "锻造指南"
-	quest.6BF33599AF371658.quest_desc: ["接触式红石信号发生器用于检测动态结构位置，安装在动态结构上的和正常放置的只要相互对接就会发出红石信号。"]
+	quest.6BF33599AF371658.quest_desc: [
+		"把一只接触式红石信号发生器粘到门上，另一只留在门框。两只触点面对面贴上就出信号，中间别留空格。"
+		"{image:kubejs:textures/quests/atlas/jd_contact.png width:200 height:113 align:center fit:true}"
+		"在固定那头接一盏红石灯。门合上灯亮，移开灯灭。灯始终不亮，先看看哪一只拿背面对着人家。"
+		"{image:kubejs:textures/quests/atlas/jd_pair.png width:200 height:113 align:center fit:true}"
+	]
 	quest.6C2A997579F144FB.quest_desc: [
 		"&6先用大桶做&r　放 1 份骨粉和 600 mB 石灰水，密封 7,200 刻，取 1 份胶水。只调了 500 mB 怎么办？再调 500 mB 合到一起，剩的石灰水留着拌砂浆。"
 		"&6有动力搅拌器以后&r　给工作盆加热，用 1 份骨粉和 500 mB 石灰水就能搅出 1 份胶水。想省那点石灰水，别把搅拌配方的用量抄回大桶里。"
 	]
 	quest.6C30EA272020B7E0.quest_desc: [
-		"这项任务认的是一整块月壤，不是碎散月壤。开采月壤时如果只掉了碎散月壤，把 4 块摆成 2×2 就能拼回 1 块完整月壤。"
-		""
-		"先把完整月壤放进背包，等任务识别后再加工。多余的月壤可以在切石机里切成月壤砖。"
-		""
-		"想做悬浮石，先在 JEI 找到产物是月尘的粉碎配方，注意和产出碎散月壤的配方区分。"
-		"留一块碎散月壤做建材。和一块群峦玄武岩原石一起加热搅拌，能得到 2 块月球玄武岩和 1 份余烬面粉。"
+		"取样时先记住这三块。从左到右是松散月壤、碎散月壤和整块的月壤。要合成的是最右这块，先拿进背包让任务认一下。"
+		"{image:kubejs:textures/quests/atlas/jd_samples.png width:200 height:113 align:center fit:true}"
+		"中间这种，先单留一块做种，另拿 4 块摆成 2×2，就能拼回整块。左边这种名字只差一个字，拼不回去。"
+		"&6想多带点月面建材回去&r　在工作盆里放 1 块碎散月壤和 1 块群峦的天然玄武岩。按 F3+H 看编号，认准 tfc:rock/raw/basalt。"
 		"{image:kubejs:textures/quests/workshop/basalt.png width:200 height:113 align:center fit:true}"
-		"图左是两种原料，中间标出工作盆位置，右边是成品。实际加工还需要搅拌器和加热。"
-		"{\"text\":\"查看任务：悬浮石\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"35EB4D21853E71CD/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"图里中间是工作盆。正下方放烈焰人燃烧室，喂块木炭或烟煤，让火亮起来。上方留一格空位，再装动力搅拌器。照图试 64 RPM，普通加热就够了。"
+		"{image:kubejs:textures/quests/atlas/jd_mixerhot.png width:200 height:113 align:center fit:true}"
+		"一锅出 2 块风化玄武岩和 1 份余烬面粉。拿一块风化玄武岩去石磨磨回碎散月壤，下一锅就只用补天然玄武岩了。"
+		"&6想做浮空水晶&r　把做好的整块月壤送进粉碎轮。每块保底出 1 份月尘，还有一半机会多出 1 份。整块进石磨只出碎散月壤。拿碎散月壤喂粉碎轮，出来的又是松散月壤。这两条路都拿不到月尘。"
+		"{image:kubejs:textures/quests/atlas/fac_crush.png width:200 height:113 align:center fit:true}"
+		"{\"text\":\"打开「浮空水晶」\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"35EB4D21853E71CD/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.6D0D57C8EED694B0.quest_desc: [
 		"拿 1 份助焊剂加热到 840°C，取出 1 份「生石灰」。做玻璃配料得烧这一步，备好造纸和建材要用的份量就行。"
@@ -3708,11 +4052,12 @@
 	quest.6FD979AE52D97E48.quest_desc: ["篝火，坑窑等热源可以提高自身温度。这些热源可以叠加。"]
 	quest.6FD979AE52D97E48.title: "生火"
 	quest.70295CA9D4E03DDA.quest_desc: [
-		"轮座是把轮胎装上物理结构的悬架。从上方通入红石信号可以增大摩擦刹车，从侧面通入信号则控制转向。"
-		"四个轮座、一台便携引擎、一个方向盘——你的第一辆越野车就齐活了。"
+		"车轮悬架有正反。把一对装在车架两边，轮子朝外，传动杆从背面接进去。先让车架离地一点，方便装轮。"
+		"{image:kubejs:textures/quests/atlas/jd_mounts.png width:200 height:113 align:center fit:true}"
+		"上面来的红石信号会增加摩擦，用来刹车。侧面有信号，轮子就往那一侧转。先让前轮转向，后轮跑直线。第一次上路前，架空试试两边是不是一起往前转。"
 	]
 	quest.70295CA9D4E03DDA.quest_subtitle: "四轮驱动的起点"
-	quest.70295CA9D4E03DDA.title: "轮座"
+	quest.70295CA9D4E03DDA.title: "车轮悬架"
 	quest.703BA870985FA0C5.quest_desc: [
 		"学会了搭建篝火和床后，你需要选择一个合适的位置作为基地，一个好的基地会决定你后续发展的速度与舒适度。一般来说，一个合适的基地选址需要有以下几点："
 		""
@@ -3741,10 +4086,17 @@
 		"等树结果，空手右键挂果的叶子，采下群峦生活的可可豆。原版可可豆和树苗都交不了。"
 		"想带回树苗，先采豆，再用斧头砍上方还连着树枝的成熟可可树枝。树叶不掉树苗。"
 	]
-	quest.7080738BD3CA6DEA.quest_desc: ["一开始提到的工具箱是可以被识别为存储方块的，但是你不能在动态结构上打开它。"]
+	quest.7080738BD3CA6DEA.quest_desc: [
+		"棕色工具箱中间用木箱，上面小齿轮，下面皮革，左右各一张金板。别做成沉浸工程那只，任务要机械动力的。"
+		"{image:kubejs:textures/quests/atlas/jd_toolboxes.png width:200 height:113 align:center fit:true}"
+		"它能跟着结构走，里面的东西也能给结构用。麻烦在于，组装后你没法直接打开它。要是每趟都得自己翻找工具，另粘一个原版箱子更顺手。"
+	]
 	quest.70858B757E28F524.quest_desc: [
-		"飞行员目镜戴上后，看向动力元件就能在HUD里看到应力、气流、气压等一切飞行数据，开飞机必备。"
-		"固定式土豆加农炮是土豆炮的方块版：通入旋转力蓄力，红石信号开火，持续信号连续射击，还支持自动装填。给飞艇装上一圈，你就是空中堡垒。"
+		"皮革加工程师护目镜，做出飞行员护目镜。戴上看动力零件的应力和容量。桨没转起来，先看应力表有没有过载。"
+		"{image:kubejs:textures/quests/atlas/jd_cannon.png width:200 height:113 align:center fit:true}"
+		"固定式土豆加农炮吃手持土豆炮用的弹药。先装一发，接上旋转动力蓄力，再给一次红石信号。等这发打出去了，再试自动装填。"
+		"{image:kubejs:textures/quests/atlas/jd_ammo.png width:200 height:113 align:center fit:true}"
+		"一直通电会连续开火。空港试机的时候，把炮口转到外面去，别把刚来送货的朋友当靶子。"
 	]
 	quest.70858B757E28F524.quest_subtitle: "土豆炮塔是防空刚需"
 	quest.70858B757E28F524.title: "飞行员的浪漫"
@@ -3795,11 +4147,11 @@
 		"每升一级至少需要 4 个储罐和每刻 10 mB 水。看容量、供水和热量三项，先补最低的那一项，再给多出的蒸汽装引擎。"
 	]
 	quest.7195F732DEE35696.quest_desc: [
-		"传送带在物流方面相当于可转动的置物台，它可以运输放置在其上方的物品，运输方向跟转动方向相同。"
-		""
-		"传送带末端的物品若其他设备接收，则会转化为掉落物飞出。若有另外的传送带和置物台，就会转移到它们上面。若有方块阻挡则会停止运输。"
-		""
-		"安山漏斗和黄铜漏斗如果放置在传送带上面，就会自动抽取物品。"
+		"把两根平行的传动杆放在起点、终点。拿传送带依次点两根杆，在其中一头接动力，往带子上放块石头试方向。"
+		"{image:kubejs:textures/quests/atlas/drive_belt.png width:200 height:113 align:center fit:true}"
+		"这包一条带最长 20 格。要上坡，横向每走一格就升一格。想从带子上捡回东西，空手右键。"
+		"{image:kubejs:textures/quests/atlas/jd_slopebelt.png width:200 height:113 align:center fit:true}"
+		"末端不接货，东西就会飞出去。先放置物台接住它，或在箱子口装个朝里的漏斗。带子转，货不走，先看最前面那件被什么挡着。"
 	]
 	quest.7195F732DEE35696.quest_subtitle: "可能是机械动力最强的方块"
 	quest.7195F732DEE35696.title: "传送带物流"
@@ -3824,9 +4176,9 @@
 	]
 	quest.72843FF131D446B7.title: "勘矿"
 	quest.7346528C14F14C00.quest_desc: [
-		"群峦传说的机械动力没有机械动力模组那样具有创造性，不过它也能在一定程度上改善生活。"
-		""
-		"对于大部分玩家来说，他可能只是用来辅助进行矿物处理的。所以现在，它现在被提前到在铜时代就可以制作了。"
+		"手推磨的把手都快让你盘出包浆了？看看附近有没有河。沿河架一架木水车，把轴接到磨盘上，往后你只管添粮。"
+		"{image:kubejs:textures/quests/atlas/jd_grind.png width:200 height:113 align:center fit:true}"
+		"这一路用群峦的木传动杆。搜「传动杆」时先看材质，机械动力那根灰色的接不上木齿轮箱。"
 	]
 	quest.7346528C14F14C00.title: "群峦传说的机械动力"
 	quest.73B1158E0411628B.quest_desc: [
@@ -3890,13 +4242,21 @@
 		"{image:kubejs:textures/quests/atlas/ore_splash.png width:200 height:113 align:center fit:true}"
 		"把夹着石头的粗块放到台上，等它洗完再收。气流往风机里吸？把转向反过来。"
 	]
-	quest.75045CB20541CA03.quest_desc: ["黄铜漏斗是安山漏斗的升级，一次输出量变成一组。且可自由调节输入输出量和进行物品过滤。"]
-	quest.75045CB20541CA03.quest_subtitle: "常是tps骤降的罪魁祸首"
+	quest.75045CB20541CA03.quest_desc: [
+		"洗好的孔雀石矿块攒在箱里，出口换个黄铜漏斗。往过滤格点一下矿块，按住数量面板，把提取数量调成「等于」5 个。"
+		"{image:kubejs:textures/quests/atlas/jd_brassfunnel.png width:200 height:113 align:center fit:true}"
+		"先只丢 4 个进去。这时候不出料才对。再加 1 个，五块一起上带子，刚好够电弧炉开一炉。"
+		"{image:kubejs:textures/quests/atlas/jd_brassline.png width:200 height:113 align:center fit:true}"
+		"最多一次抽一整组。只想限制上限，就把「等于」改成「最多」。差一个不肯出料，先看看选的是哪一档。"
+	]
+	quest.75045CB20541CA03.quest_subtitle: "五个一批，少一个也等"
 	quest.75045CB20541CA03.title: "黄铜漏斗"
 	quest.752983EAD0DDBF03.quest_desc: [
-		"弹射置物台能够远距离移动物品，在放置之前需要被设置弹射的目的地。"
-		""
-		"接入动力后，它就能够弹射其上方的实体和物品。但弹射路径上如果被其他方块阻挡会无法到达目的地。"
+		"先别放。拿着弹射置物台潜行右键落点，再退回来放下。两头要在同一直线上，高低可以不同，这包最远设到 32 格。"
+		"{image:kubejs:textures/quests/atlas/jd_launcher.png width:200 height:113 align:center fit:true}"
+		"给底座接动力蓄劲，先扔一块石头去试。落在半道上，抬头看看房梁，东西飞的是条弧线。"
+		"{image:kubejs:textures/quests/atlas/jd_launched.png width:200 height:113 align:center fit:true}"
+		"面板上调过数量，就得凑够数才弹。人踩上去可不等凑数，别站在上面调机器。"
 	]
 	quest.752983EAD0DDBF03.quest_subtitle: "弹不走鱼尾纹"
 	quest.7529C31878D646B6.quest_desc: [
@@ -3966,11 +4326,11 @@
 	]
 	quest.75ADB32D28D01951.title: "横向连接与直线连接"
 	quest.761A2980CF36CC0E.quest_desc: [
-		"绳索滑轮能够使其正下方的粘连区域变为动态结构并带动其垂直运动。被其带动的动态结构一旦遭到方块阻挡就会停止移动。"
-		""
-		"当绳索滑轮被其他设备带着移动时，它会带着它附着的动态结构一起移动。"
-		""
-		"你可以通过其上方的配置面板控制其何时将动态结构方块化。"
+		"把绳索滑轮架在井口正上方。平台紧贴滑轮下方，先胶好平台，再接慢速动力。转向决定收绳还是放绳。"
+		"{image:kubejs:textures/quests/atlas/jd_pulley.png width:200 height:113 align:center fit:true}"
+		"这一卷最长能放 384 格。平台走两格就停，多半是井壁有凸起。要把滑轮挂在横移的吊臂上，先让滑轮停稳，再横移。"
+		"{image:kubejs:textures/quests/atlas/jd_hanging.png width:200 height:113 align:center fit:true}"
+		"顶部能改停机模式。要在井底添箱子，选能落回方块的模式，改好以后把箱子也胶进平台。"
 	]
 	quest.761B5E1EB307786B.quest_desc: ["两个横向相互连接的齿轮旋转方向必定相反，可以用于改变旋转方向。"]
 	quest.761B5E1EB307786B.title: "齿轮转向"
@@ -4044,21 +4404,28 @@
 	quest.78E37868E67448FF.title: "齿轮换挡"
 	quest.78F298F669A621AE.quest_desc: ["箱子无法容纳工具，这个时候就需要工具架的出场了。工具架可以放在墙上，一个工具架可以放四把工具。"]
 	quest.78F298F669A621AE.title: "工具架"
-	quest.78FFB948EC6DF56A.quest_desc: ["蓄电池背包能够为携带的耗电设备供电，使用前需要先在工程师装配台上装配一个蓄电池。"]
+	quest.78FFB948EC6DF56A.quest_desc: [
+		"刚做好的蓄电池背包只是个架子。把它放进工程师装配台，再给它装上一块蓄电池。想背着走，先把背包放上充电站充饱。"
+		"{image:kubejs:textures/quests/atlas/jd_benches.png width:200 height:113 align:center fit:true}"
+		"穿在胸甲位，手里和身上的用电装备就能慢慢补电。想给物品栏里的工具也充上，得装感应充电升级。"
+		"还能把它跟胸甲合在一起穿。合上以后没法整件塞进充电站，出门前记得看一眼电量。"
+	]
 	quest.790918B6292256FE.quest_desc: [
-		"放置一个铁轨，装配站放置在铁轨上，在铁轨上放一个任意的矿车。被红石激活的装配站能够将上方的粘连区域转化为动态结构并将其安装在矿车上，使矿车变成结构矿车。未激活状态则可以把矿车上的动态结构方块化。"
-		""
-		"结构矿车在开动时可以带动其上方的动态结构移动，结构可以穿模。"
-		""
-		"扳手右键可以收集结构矿车，结构矿车会保留其原本就有的矿车功能，例如动力矿车可以吃燃料加速。"
-		""
-		"装配站侧面的配置面板可以控制移动结构是否会转向。"
+		"铺一截普通矿车铁轨，手持矿车装配站点在铁轨上。要带走的车斗紧贴装配站上方，胶水只框车斗。"
+		"{image:kubejs:textures/quests/atlas/jd_cartdock.png width:200 height:113 align:center fit:true}"
+		"给装配站红石信号，让空矿车开过来。车斗装上车，再开过一座没信号的装配站就会卸下来。"
+		"{image:kubejs:textures/quests/atlas/jd_cartglue.png width:200 height:113 align:center fit:true}"
+		"装配站侧面箭头认车头，想让车斗过弯也不转就选锁定旋转。"
+		"{image:kubejs:textures/quests/atlas/jd_cartturn.png width:200 height:113 align:center fit:true}"
+		"本包生存模式允许拿扳手收起结构矿车。点矿车本身，背包先空一格。装着结构的矿车不能再往容器物品里套。"
 	]
 	quest.790918B6292256FE.quest_subtitle: "小小的矿车，装着大大的移动结构"
 	quest.791B4E8780BEA31C.quest_desc: [
+		"这一页先收一个管路固定接头。流体阀放中间，左、上、右各一张钛板，下面一枚钛锭。看到旧说明让你找「流体软管」就略过，本版没有那件独立物品。"
 		"蒸馏塔中层取柴油，顶层取汽油。没有油井时，用炼油厂升级出高十六烷值生物柴油。这三种都可用作火箭燃料。普通生物柴油和熔岩无法点这台火箭。"
-		"把两个管路固定接头分别装在地面供油端和箭体上，用流体软管依次连接。模块化发动机再单独接一路淡水作氧化剂。"
-		"先少量注入，确认油和水进入各自的槽。检查两种液位后再试点火。"
+		"我会先在箭体上装储罐，接一台机械泵，朝发动机送油。图里用两只罐试流向，给泵接动力，看哪一只的液位上涨，就知道出口在哪边。"
+		"{image:kubejs:textures/quests/atlas/jd_port.png width:200 height:113 align:center fit:true}"
+		"单体发动机只接油。模块化支架还要另接一路淡水作氧化剂。先固定，推力调零，分别试送一点，戴上护目镜看两只槽里的液体名称。"
 	]
 	quest.791B4E8780BEA31C.quest_subtitle: "三种燃料任选一种，模块化发动机另接清水"
 	quest.791B4E8780BEA31C.title: "燃料与氧化剂"
@@ -4107,18 +4474,24 @@
 	]
 	quest.79677EAC27182F25.title: "蜂王的性状"
 	quest.796AEB66DF6C4865.quest_desc: [
-		"列车信号机主要用于轨道交叉和多列车同时运行的路段，使用得当可以防止列车相撞。"
-		""
-		"列车侦测器会在列车经过时发出红石信号，便于配合其他设备工作。"
+		"像放站点一样，拿列车信号机先点轨道，再放到路边。两个信号之间是一段区间。前车没出去，下一趟按表开的车就会等在外面。"
+		"{image:kubejs:textures/quests/atlas/jd_signal.png width:200 height:113 align:center fit:true}"
+		"来回共用一条线，信号也得两面都有。单面信号会拦住反方向的自动列车。自己开时别抢红灯，司机手里的方向可归你管。"
+		"{image:kubejs:textures/quests/atlas/jd_cross.png width:200 height:113 align:center fit:true}"
+		"路口太挤，拿扳手把进口信号改成黄铜模式，出口留普通信号。前面没地方让车驶出去，它就不会先把路口堵住。"
+		"想让列车经过时亮灯，拿列车侦测器标记一段轨道，再放到旁边接红石灯。还能给它设货物过滤。"
+		"{image:kubejs:textures/quests/atlas/jd_detect.png width:200 height:113 align:center fit:true}"
 	]
 	quest.796AEB66DF6C4865.title: "高阶列车控制"
 	quest.79A04CC6D7668085.quest_desc: ["让黑曜石通过粉碎轮即可获得黑曜石粉末，黑曜石粉末是制造坚固板的原料，而坚固板是建造列车系统的核心材料。"]
 	quest.79A04CC6D7668085.quest_subtitle: "坚不可摧，但火车相撞还是会坏掉"
 	quest.79A04CC6D7668085.title: "列车基础"
 	quest.79A6AFA8ADE287D0.quest_desc: [
-		"外置加热器是一种使用电力来进行加热的设备。能够与坩埚进行联动。可以在前后左右上5个面放置坩埚，以达到加热的作用。"
-		""
-		"外置加热器加热坩埚的最高温度可以达到炽白（事实上炽白也分温度，但外置加热器能达到最高一档）。需要高温熔炼金属时推荐用它，比守着木炭炉拉风箱省心得多。"
+		"外置加热器上放一只群峦坩埚，接电的那面留出来。拿充过电的蓄电池试，橙色输出面贴着加热器的电口，先别接红石。"
+		"{image:kubejs:textures/quests/atlas/jd_heater.png width:200 height:113 align:center fit:true}"
+		"加热器自己得先攒到 3,200 FE 以上，坩埚才开始升温。每只坩埚要 20 FE/t，目标温度 2,000°C。刚通电时多等一会儿，开坩埚看温度有没有往上走。"
+		"{image:kubejs:textures/quests/atlas/jd_wired.png width:200 height:113 align:center fit:true}"
+		"升温需要时间。通了电却一直不热，就查接电面、蓄电池余量，还有旁边那根忘了关的拉杆。"
 	]
 	quest.79A6AFA8ADE287D0.quest_subtitle: "木炭炉是什么?"
 	quest.7A4DA3A53A991C89.quest_desc: [
@@ -4132,8 +4505,12 @@
 	quest.7A6BEFCF3EC358AC.quest_desc: ["锯用于执行切割配方，常用于加工木质方块。使用锯可以对原木进行进一步加工。"]
 	quest.7A6BEFCF3EC358AC.title: "锯子"
 	quest.7AB085673037FF4A.quest_desc: [
-		"扭力弹簧在设定的角度范围内传递旋转，输入停止后会自动回弹到起始角度。角度限制可以在数值面板配置，红石比较器能读取当前角度。"
-		"用它做回弹机构、悬挂，或者投石机——后者显然是更重要的用途。"
+		"想让横杆转到一定角度就停？在传动中间加扭力弹簧，面板先调 90°，给点动力看它转到哪儿。轴承记得设成停转仍保持组装。"
+		"{image:kubejs:textures/quests/atlas/jd_torsion.png width:200 height:113 align:center fit:true}"
+		"停掉输入，横杆会弹回起点。想让它先别回来，就给弹簧红石信号。"
+		"{image:kubejs:textures/quests/atlas/jd_twist.png width:200 height:113 align:center fit:true}"
+		"比较器能把当前角度读出来。自动回位的门、悬挂，还有最要紧的用途……投石机。"
+		"{image:kubejs:textures/quests/atlas/jd_torque.png width:200 height:113 align:center fit:true}"
 	]
 	quest.7AB085673037FF4A.quest_subtitle: "物理学的浪漫"
 	quest.7AB085673037FF4A.title: "扭力弹簧"
@@ -4164,8 +4541,12 @@
 	quest.7AD5BC6414AFE439.quest_subtitle: "有效的气流交换"
 	quest.7AD5BC6414AFE439.title: "强风吹拂"
 	quest.7B071B5BED46039A.quest_desc: [
-		"对接连接器成对工作：伸出的连接器自动对齐，完全对齐后刚性锁定，物品和流体可以双向传输；任一连接器缩回即可分离。红石比较器可以读取对接进度。"
-		"飞船对接、车厢连挂、自动装卸货站，都靠这一对。"
+		"两只对接连接器面对面装好，高度尽量相同。两头都给红石信号，慢慢靠近。伸出来的接头会试着对齐，然后锁住。"
+		"{image:kubejs:textures/quests/atlas/jd_align.png width:200 height:113 align:center fit:true}"
+		"接比较器看进度。接头没伸出时是 0，找到另一头后是 15。等接头锁稳再装卸，别让船还顶着码头往前开。"
+		"{image:kubejs:textures/quests/atlas/jd_locked.png width:200 height:113 align:center fit:true}"
+		"锁住后两边仍是独立的结构。物品和流体都能双向过，送货这头要往里送，收货那头也要往外抽。哪头断掉控制信号，接头缩回就分开。"
+		"{image:kubejs:textures/quests/atlas/jd_unlink.png width:200 height:113 align:center fit:true}"
 	]
 	quest.7B071B5BED46039A.quest_subtitle: "太空之吻的地面版"
 	quest.7B071B5BED46039A.title: "对接连接器"
@@ -4261,35 +4642,45 @@
 	quest.7B2E00000000000C.title: "开个酒馆吧"
 	quest.7DA4ADB609684513.quest_desc: [
 		"四块木板排成十字，中心放一根树枝，做出一个木车轮。再用八块木板围住它就能得到大型木车轮。"
-		"车轮不是方块。先做一对，给车架两侧各装一个。"
+		"先做两个一样大的。拿着车轮往地上点，怎么也放不出来？把它留在手里，下一页做车轴，轮子装在轴头上。"
+		"{image:kubejs:textures/quests/atlas/jd_cartmounts.png width:200 height:113 align:center fit:true}"
 	]
 	quest.7DA4ADB609684513.title: "木轮起步"
 	quest.7176EDDBC906BB72.quest_desc: [
 		"原木左右各放一块木板，正上方放一根树枝。把刚性车轴装在车架侧面，使轴头朝外。"
 		"{image:kubejs:textures/quests/workshop/harness.png width:200 height:113 align:center fit:true}"
 		"手持车轮右键轴头。每个车轴只装一个车轮，左右对称，记得给轮子留出空间。"
+		"{image:kubejs:textures/quests/atlas/jd_wheelpair.png width:200 height:113 align:center fit:true}"
+		"图里车架底下的石砖只是临时支撑。接下来抹胶，只把车身和它上面的零件粘在一起，别把砖带上路。"
 	]
 	quest.7176EDDBC906BB72.title: "车轴向外"
 	quest.44379162B8287336.quest_desc: [
 		"三块木板排成一行，中间那块上方放原木。把挂钩环朝前装在车头。"
-		"每环最多四头成年牲畜：群峦的马、驴、骡、牛、牦牛或麝牛。先喂到至少 30% 熟悉度。马、驴、骡还要先骑乘认主，由主人套车。"
+		"{image:kubejs:textures/quests/atlas/jd_hooked.png width:200 height:113 align:center fit:true}"
+		"每个环最多套 4 头。群峦的马、驴、骡、牛、牦牛和麝牛都能拉车。挑成年、还没老的，喂到熟悉度至少 30%。"
+		"马、驴和骡还要先骑乘认主，由主人套车。明明吃过料却套不上，先看看有没有主人，再去查年龄和熟悉度。"
 	]
 	quest.44379162B8287336.title: "车头的挂钩环"
 	quest.0E74A7D143728B96.quest_desc: [
-		"用强力胶或蜂蜜胶框选轻车架、车轴与挂钩环。按住右键拉动物理装配器的拉杆，组装成物理载具。"
-		"用拴绳把牲畜牵到车头正前方的近处，右键挂钩环逐头套上。每头备一根拴绳，另留一根在主手，靠近后朝畜队右键，再站上车。"
-		"W 前进、S 倒车、A/D 转向、空格刹车。按住 Shift 可自行走动；切换物品或走远即可松手。翻车时下车，空手潜行右键车上任一方块扶正。"
+		"用强力胶或蜂蜜胶框住车架、车轴和挂钩环。按住右键拉动物理组装器的拉杆，先把车装好再去牵牲畜。"
+		"每头一根拴绳，自己再带一根。把牲畜牵到挂钩环正前方，靠近些，右键环逐头套上。再把多带的拴绳拿在主手，近距离朝畜队右键，站上车。"
+		"默认按 W 前进、S 倒车、A 和 D 转向、空格刹车。按住潜行键能自己走动。换掉手里的拴绳或走远就松手了。"
+		"翻车了先下车，空手潜行右键车上任意方块扶正。自己跑一小圈、停稳，再勾选。"
 	]
 	quest.0E74A7D143728B96.quest_subtitle: "装配、套车与试驾"
 	quest.0E74A7D143728B96.title: "握紧缰绳"
 	quest.2412FAF6C2780535.quest_desc: [
-		"一个木车轮加一根锻铁杆就能箍铁，大型木车轮也一样。把两个同尺寸的铁箍车轮合成一个宽车轮。"
+		"先拿普通木车轮和一根锻铁棒合成铁箍车轮，放进背包交任务。再用两个同尺寸的铁箍车轮合一个宽车轮。大型木车轮也能这么升级。"
+		"{image:kubejs:textures/quests/atlas/jd_ironwheels.png width:200 height:113 align:center fit:true}"
 		"加宽不等于增加畜力。先在平地空车试跑，超载就减重或增加牲畜。"
 	]
 	quest.2412FAF6C2780535.title: "锻铁箍轮"
 	quest.7B2E000000000025.quest_desc: [
 		"从「探险指南」的水路支线学习 FirmaCiv 造船。三座划艇适合同行和运牲畜，单桅帆船适合远航。对准支持装货的位置使用箱子，驾驶位留空。"
 		"简单木船和箱船已经停用。上岸要带走整艘船，请选皮艇。"
+		"看清两把桨。左边是独木舟桨，中间是皮艇，右边才是它用的双头桨。"
+		"{image:kubejs:textures/quests/atlas/jd_canoekit.png width:200 height:113 align:center fit:true}"
+		"第一次拉货，先试着带一只空箱出去，靠岸再取下来。找到好卸货的位置再把仓库修在码头边。"
 	]
 	quest.7B2E000000000025.quest_subtitle: "先给驾驶员留个座"
 	quest.7B2E000000000025.title: "水路运输"
@@ -4325,18 +4716,19 @@
 	quest.7B2E000000000028.quest_subtitle: "让村子响起你的歌"
 	quest.7B2E000000000028.title: "音乐盒与节拍器"
 	quest.7B2E00000000002A.quest_desc: [
-		"Create: Towed 使用绳索（simulated:rope_coupling）连接能拴绳的动物与空闲的绳索连接点，每头最多两条。"
-		"这不是挂钩环的缰绳。请分开测试，不要把同一动物同时连到两套牵引系统。"
+		"这次试 Create: Towed。拿「绳索」（simulated:rope_coupling）右键一头能拴的动物，再点一个空闲的绳索连接器。每头最多接两条。"
+		"{image:kubejs:textures/quests/atlas/jd_ropehaul.png width:200 height:113 align:center fit:true}"
+		"第一下点错了，手拿绳索潜行右键可拴的动物，清掉这次选择再来。畜力车那根用来接缰绳的「拴绳」先收好，同一头牲畜别同时接两套。"
 	]
 	quest.7B2E00000000002A.quest_subtitle: "绳索与拴绳别混用"
 	quest.7B2E00000000002A.title: "另一种牵引法"
 	quest.7B2E00000000002B.quest_desc: [
-		"航空护目镜加一张结构图纸，就是制图师护目镜。戴上后进入制图视野：世界以蓝图描边风格呈现；看向任何物理化结构（船、飞艇）时，会标出它的质心，并把升力、阻力、推力、重力等力组画成彩色矢量箭头。"
-		""
-		"飞船会不会翻、重心稳不稳，戴上一目了然。手持右键或用快捷键（按键设置里搜 Schematician）开关制图视野。"
+		"飞行员护目镜加一张「结构图解」，做出析图师护目镜。手持右键切换草图视图，戴上对准已经组装好的车船。想改键，在按键设置里搜「析图师」，草图视图和力提示框各有一个开关。"
+		"{image:kubejs:textures/quests/atlas/jd_lenses.png width:200 height:113 align:center fit:true}"
+		"先找质心，再看升力、推力、阻力和重力的彩色箭头。船头一给油就往下栽？看看推力从重心上面还是下面穿过。只挪一台引擎，再在相同油门下试一次。"
 	]
 	quest.7B2E00000000002B.quest_subtitle: "看见力与重心"
-	quest.7B2E00000000002B.title: "制图师护目镜"
+	quest.7B2E00000000002B.title: "析图师护目镜"
 	quest.7B2E00000000002C.quest_desc: [
 		"&6第一块&r　把锌锭放进切石机，可以切出 4 块仿制面板。想要斜坡、门或齿轮，在 JEI 里搜 @copycats 查看对应做法。"
 		"&6试材质&r　先放仿制斜坡，再拿群峦花岗岩原石右键它。看图最左边，斜面已经换成花岗岩。"
@@ -4419,9 +4811,17 @@
 	quest.7B2E000000000049.quest_subtitle: "会动的电路，纯属好玩"
 	quest.7B2E000000000049.title: "红石路由与电子人偶"
 	quest.7B2E000000000051.quest_desc: [
-		"把 CC 电脑接到兼容的推进器，先用 peripheral.getNames() 确认接在哪一侧，再用 peripheral.getMethods(侧名) 查看实际开放的方法。"
-		"先读 isActive()、getThrust() 与 getData()。固定好机体后才试 setActive(true) 和 setThrust(功率)。能改变喷口方向的矢量推进器另有 getGimbal()、setGimbal(x,y,z)。"
-		"断电时仍要能手动关机。先在地面检查停机信号。"
+		"图标虽是金边的，这页收的是普通电脑。先把它拿进背包，再紧贴一台单体火箭发动机放好。暂时别接油。"
+		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
+		"在电脑里输入 lua，回车。下面每行输完也按一次回车。"
+		"print(textutils.serialize(peripheral.getNames()))"
+		"t = peripheral.find(\"thruster\")"
+		"print(textutils.serialize(t.getData()))"
+		"找不到 t 就检查第一行有没有列出相邻的一面。只有一台发动机时，读到 engine_type 是 rocket_thruster，就接对了。"
+		"t.setActive(false)"
+		"print(t.isActive(), t.getThrust())"
+		"单体机停下以后再试供油。要试改变推力，可用 t.setThrust(100)，这里按 50 一档，填 1 会取成 0。固定机体、留好独立断油开关，才考虑用 t.setActive(true) 点火。"
+		"模块化支架不听这个开关，固体助推器点着了也关不掉。读到状态、试过停机再打勾。"
 	]
 	quest.7B2E000000000051.quest_subtitle: "先读状态，再给指令"
 	quest.7B2E000000000051.title: "飞控计算机"
@@ -4435,9 +4835,9 @@
 	quest.7B2F1F1B385A6B97.quest_subtitle: "一块串着接，一块并着接"
 	quest.7B2F1F1B385A6B97.title: "电流表与电压表"
 	quest.7B339888D26E793E.quest_desc: [
-		"使用锻铁即可锻造，工程师锤和工程师剪线钳，它们是沉浸工程的基本工具。"
-		""
-		"工程师锤可以用来搭建多方块结构，以及进行部分捶打工作。剪线钳用于制造金属板，金属线。"
+		"在锻铁砧上用两枚锻铁锭分别打出锤头和钳头，图样分别选「工程师锤头」和「剪线钳头」。锤头配一根木棍，剪线钳要两根。"
+		"{image:kubejs:textures/quests/atlas/jd_tools.png width:200 height:113 align:center fit:true}"
+		"左边的工程师锤用来组装机器、改接口。拿中间的工程师剪线钳和一张铜板合成，能剪出两根铜线。右边的螺丝刀以后再做，调红石开关用得上。"
 	]
 	quest.7B60B2649CFF790C.quest_desc: [
 		"壁炉能够提供冷却或加热效果，也可以同时给予2个效果，只要它的燃料和制冷剂足够。"
@@ -4496,17 +4896,22 @@
 	quest.7D3E4A5B6C7D8E9F.quest_subtitle: "先看气候，再定居"
 	quest.7D3E4A5B6C7D8E9F.title: "真实世界"
 	quest.7D4CB2C7344BFAAC.quest_desc: [
-		"先在低空小推力试飞。让推力线尽量穿过质心，开启磁稳定器抑制自旋。若点火后持续向一侧歪，先关机，检查发动机朝向和两侧载荷。"
-		"把全息操作台放在驾驶位附近，留出看清投影的空间。飞进深空后再根据速度和轨迹调整航向。只看高度无法判断轨道是否稳定。"
+		"左边是磁力稳定器，中间是全息操作台，右边的电脑可以以后再添。把稳定器装到同一艘船上，给它红石信号，试着收住船头的旋转。"
+		"{image:kubejs:textures/quests/atlas/jd_control.png width:200 height:113 align:center fit:true}"
+		"稳定器能帮你止转。船头已经歪了，它可不知道你想往哪儿飞。点火就向一边栽，先停下来，让推力线穿过质心，再平一平两边载荷。"
+		"全息操作台放在驾驶位旁边，顶上留空。短按调节点改变投影比例。进深空后观察一阵轨迹，配合斯普特尼克读速度和到天体的距离，别光盯着高度表。"
 	]
-	quest.7D4CB2C7344BFAAC.quest_subtitle: "磁稳定器与全息操作台"
+	quest.7D4CB2C7344BFAAC.quest_subtitle: "磁力稳定器与全息操作台"
 	quest.7D4CB2C7344BFAAC.title: "稳住火箭"
 	quest.7D5E480E38E98AD5.quest_desc: [
-		"通电的红石磁铁会互相吸引或排斥：异极相吸，同极相斥，相吸的磁铁还会尝试对齐。"
-		"用它给载具做软对接、磁悬浮展示台，或者单纯把朋友的船吸过来。"
+		"岸上放一块红石磁铁，船头放另一块，都接上红石信号，慢慢把船靠过去。异极相对时，两块磁铁会相吸，还会试着对齐。"
+		"{image:kubejs:textures/quests/atlas/jd_pull.png width:200 height:113 align:center fit:true}"
+		"同极相对，船头就被推开了。靠港越靠越远，停船看看两边的磁极。"
+		"{image:kubejs:textures/quests/atlas/jd_push.png width:200 height:113 align:center fit:true}"
+		"要固定在一起装卸货，后面还有专门的对接连接器。朋友的船……还是先打声招呼吧。"
 	]
 	quest.7D5E480E38E98AD5.quest_subtitle: "异性相吸"
-	quest.7D5E480E38E98AD5.title: "电磁铁"
+	quest.7D5E480E38E98AD5.title: "红石磁铁"
 	quest.7D9E434665E86F03.quest_desc: [
 		"一把小麦粒能喂奶牛、山羊和牦牛。山羊还吃水果、蔬菜。腐烂的饲料奶牛和山羊肯吃，牦牛只吃新鲜的。"
 		"挤完一桶，牦牛等 23,500 刻，奶牛等 24,000 刻，山羊等 72,000 刻。轮换着挤，别光守着一头。"
@@ -4514,8 +4919,10 @@
 	]
 	quest.7D9E434665E86F03.title: "产奶动物"
 	quest.7DBE6817E1F6E30F.quest_desc: [
-		"弹簧用弹性连接两个方块：手持扳手右击调整劲度，手持弹簧右击调整原长。悬挂、减震、弹射器，都少不了它。"
-		"顺带一提：想搬动造好的船和车，别指望徒手硬拉——这世界没有那种巧劲。造发动机、挂气球、上绞盘，用动力说话。"
+		"看左列，两张铁板上下夹一根锻铁棒，一次做 2 个弹簧。右列是另一张配方。弹簧上面放传动杆、下面放安山机壳，做出来的是扭力弹簧。"
+		"{image:kubejs:textures/quests/atlas/jd_springs.png width:200 height:113 align:center fit:true}"
+		"拿弹簧连起两个方块。先看它不受力时有多长。拿弹簧右键会增加原长，潜行右键会缩短。想让它更硬或更软，换扳手右键。"
+		"试悬挂就用同一辆空车，压下去再松开。每次只调一项，免得车身升高了，还没弄清是弹簧变长还是变硬。"
 	]
 	quest.7DBE6817E1F6E30F.quest_subtitle: "以柔克刚"
 	quest.7DBE6817E1F6E30F.title: "弹簧"
@@ -4530,9 +4937,11 @@
 	quest.7E07F5E0C5A3983A.quest_subtitle: "在喷出岩里找铁"
 	quest.7E07F5E0C5A3983A.title: "赤铁矿"
 	quest.7E16777BC2F51A44.quest_desc: [
-		"3x3x3摆放27个焦炉砖，用工程师锤右键任何一个面的正中心，就搭建出了焦炉。焦炉可以将原木变成木炭，生成250mb的杂酚油。也可以将烟煤、褐煤变成焦煤，同时生成500mb杂酚油。"
-		""
-		"焦炉的每个面都支持流体和物品的输入输出。"
+		"焦炉砖一次做 3 块，做 9 次刚好。先把砖拿进背包，再砌成实心的 3×3×3。中间那块也别省。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_coke_oven_layout.png width:200 height:113 align:center fit:true}"
+		"看黄框，拿工程师锤右键这一面正中的砖。炉门出来才算组装好了。这一页既认焦炉砖，也看你有没有拿到组装焦炉的进度。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_coke_oven_ready.png width:200 height:113 align:center fit:true}"
+		"一根原木出木炭和 250 mB 杂酚油，一块烟煤或褐煤出焦煤和 500 mB 油。一次最多烧 8 根原木或 16 块同种煤。油满了炉子就停，放空桶接油，或者从炉壁往外抽。"
 	]
 	quest.7E2FC20911AAC17A.quest_desc: ["加热高岭土可以得到高岭石粉，这个配方有20%的概率，其他80%什么都不会得到。鉴于高岭石的巨大需求量，推荐使用小缸和坑窑批量加热。"]
 	quest.7E2FC20911AAC17A.quest_subtitle: "20%是你的谎言"
@@ -4543,10 +4952,18 @@
 	]
 	quest.7E4A47E018C581AD.title: "应力与传动装置"
 	quest.7E668B651B6954CB.quest_desc: [
-		"按工程师手册搭炉。先备好耐火材料，接电、装齐三根石墨电极，检查红石开关。留出成品和炉渣的去路。"
-		"每种配方的能耗与时长各不相同。以橙色玻璃为例，51200 FE 分 100 刻消耗，平均 512 FE/t。同时开多道工序时要合计用电。"
-		"本包沉浸工程柴油发电机额定 4096 FE/t。先只放一份料，看电量变化，再逐步增加并行。电极耗尽时及时更换。"
-		"洗矿线接入时，先把净粉四合一做成矿块。黄铜漏斗设为每次 5 个，先在箱中攒齐一种料。5 矿块出 1 锭，5 团矿出 4 锭。每锭用 25,600 FE 和 100 刻。别把两种矿混着凑数。"
+		"电弧炉要留 5×5×5。先分开 6 块镀钢块、8 块钢板金属和 14 块钢板金属台阶。手册里看着都是灰扑扑的，放错一块，最后那一锤就白敲了。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_arcfurnace_layer1.png width:200 height:113 align:center fit:true}"
+		"正面底层的炼药锅别堵住。左右两面墙的正中，从底层往上各摞 3 块镀钢块。中间三层合计用 27 块群峦的耐火砖块。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_arcfurnace_layer3.png width:200 height:113 align:center fit:true}"
+		"照手册封顶，回到正面，用工程师锤右键黄框里的炼药锅。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_arcfurnace_layout.png width:200 height:113 align:center fit:true}"
+		"正面接成品，背面中间接炉渣。背后三个口接电，前面控制板有红石信号会停机。右键炼药锅打开界面，最上面依次装三根电极。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_arcfurnace_ports.png width:200 height:113 align:center fit:true}"
+		"左边放矿，右边放添加剂。试洗矿线时，把左上角切到集中进料。用黄铜漏斗一次送 5 个同种孔雀石矿块，凑在一格就行，右边留空。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_arcfurnace_ready.png width:200 height:113 align:center fit:true}"
+		"5 个孔雀石矿块出 1 铜锭，100 刻花 25,600 FE。换 5 个孔雀石团矿，400 刻花 102,400 FE，出 4 锭。两种料别混着凑数。"
+		"这两种每路都要 256 FE/t。先跑一路，电够再开下一路。炉里有料却不动，除了查电，再看看电极是不是少了一根。"
 	]
 	quest.7E668B651B6954CB.quest_subtitle: "先装满三个电极槽"
 	quest.7E668B651B6954CB.title: "电弧炉"
@@ -4582,6 +4999,8 @@
 		"print(textutils.serialize(s.getGlobalPos()))"
 		"第一行得到 nil？检查两者是否相邻，再用 peripheral.getNames() 查连接。读到坐标后试 s.getPhysics()。"
 		"s.getDeepSpaceData() 会返回一张表。先看 inDeepSpace，进入深空后再读 period 和 distanceToPlanet。地面看到 NaN 很正常。"
+		"print(s.getDeepSpaceData().inDeepSpace)"
+		"地面先读到 false，过界后再看它有没有变成 true。想知道船还在不在转，可以比较两次 s.getPhysics() 里的 euler。"
 		"斯普特尼克能让所在的物理载具保持加载。地面农场的区块仍要另作安排。"
 	]
 	quest.7F3BD13A6D3468CF.quest_subtitle: "先在地面读出坐标"
@@ -4604,25 +5023,29 @@
 	quest.7F53EF08F17732CE.quest_subtitle: "八次搅拌装满一桶"
 	quest.7F53EF08F17732CE.title: "变压器"
 	quest.7FB7DE2F975A4095.quest_desc: [
-		"收集 1 个 Simurail 的物理转向架，检测后可以直接拿去试车。无动力版和倒置版不算。"
-		""
-		"在工作台上从上到下摆三行："
-		"黄铜板、列车机壳、黄铜板"
-		"玫瑰石英、精密构件、玫瑰石英"
-		"钢锭、传动杆、钢锭"
+		"认准 Simurail 的「物理转向架」。无动力和倒置版不计入这一项。手里已经有倒置的动力版，单独放进合成格就能翻回正的。"
+		"{image:kubejs:textures/quests/atlas/jd_bogeyset.png width:200 height:113 align:center fit:true}"
+		"从头做，工作台顶排两张黄铜板夹一个列车机壳，中排两块玫瑰石英夹一个精密构件，底排两枚钢锭夹一根传动杆。"
+		"只做了无动力版？左右各添一张黄铜板，下面添一个精密构件，也能改成动力版。先拿到背包里，再去找一段空直轨。"
+		"{image:kubejs:textures/quests/atlas/jd_bogey.png width:200 height:113 align:center fit:true}"
+		"在站点里拿列车机壳点出来的，是普通列车的转向架。图中这只要拿成品蹲着往轨顶放。"
 	]
-	quest.7FB7DE2F975A4095.title: "Simurail：物理转向架"
+	quest.7FB7DE2F975A4095.title: "Simurail 物理转向架"
 	quest.7FD6A364CBAA7533.quest_desc: [
-		"动力织布机是一种能够自动织布的机器，搭建方式详见jei。其运作方式略微有些复杂，我们详细讲解。"
-		""
-		"以动力织布机的能量输入侧为左侧，其正面有一个物品输出的接口，右侧有一个放置纱管的支架，可以放置最多8根纱管。"
-		""
-		"首先用产品对应的原材料丝线制作缠绕式纱管，例如羊毛布则需要使用羊毛纱制作纱管。这之后，手持16份同种丝线右键机器中间格栅，这些丝线并不会被消耗。最后，把剩下的丝线放置在机器正面下方的支架上。如果丝线数量足够，动力织布机就会开始工作。"
-		""
-		"织布机工作一次需要32份丝线（黄麻是48份），制成的布可以通过潜行右键背面下方的支架取出，也可以在背面的中间放置一个容器，消耗的缠绕式纱管则会从正面的输出口以掉落物的形式输出，或者输出到输出口处的容器里。"
+		"这回搭的是接电的多方块动力织机。去工程师手册看模型。群峦那台接木轴的「动力织布机」，留给另一间工坊。"
+		"做第一批羊毛布，先分三堆羊毛纱，8 份、16 份、32 份。动力织机占地 3×5，高 3 格。底层短边中央放群峦镀钢块。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_power_loom_layer1.png width:200 height:113 align:center fit:true}"
+		"搭完回到这个短边，拿工程师锤敲镀钢块正上面的轻型工程块。接上电，咱们来穿纱。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_power_loom_layout.png width:200 height:113 align:center fit:true}"
+		"&68 份&r　把第一堆围着空纱管排一圈，合成羊毛缠绕式纱管。拿着它右键织机侧面的纱管架。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_power_loom_ports.png width:200 height:113 align:center fit:true}"
+		"&616 份&r　拿第二堆右键正中的格栅，给机器挂经线。它们会从手里转到织机上，织完这批还留着。"
+		"{image:kubejs:textures/quests/atlas/jd_ie_power_loom_feed.png width:200 height:113 align:center fit:true}"
+		"&632 份&r　拿最后一堆右键短边下方那根横梁。织机开动后，等 250 刻，绕到背面潜行右键取出 4 块羊毛布。空纱管从另一头退出来，捡回来继续绕。"
+		"换粗麻布要用黄麻纤维，纱管和经线也一起换。下梁这次喂 48 份，一轮织 8 块。"
 	]
 	quest.7FD6A364CBAA7533.quest_subtitle: "我爱珍妮"
-	quest.7FD6A364CBAA7533.title: "动力织布机"
+	quest.7FD6A364CBAA7533.title: "动力织机"
 	quest.7FE1A1E9B7570F36.quest_desc: ["只要获得了铜物品，本章节的内容就会自动开放。"]
 	quest.7FEDA6C95FF9F710.quest_desc: [
 		"两根不锈钢棒放上排两端，下面横着摆 3 块防腐木材，合成装罐台。"
@@ -4999,16 +5422,11 @@
 	quest.7B2E00000000004A.quest_subtitle: "给飞机装上大脑"
 	quest.7B2E00000000004A.title: "飞控电脑"
 	quest.5D23F7FDFBBEEA10.quest_desc: [
-		"陀螺仪通入旋转动力后，会自动约束载具的姿态、抵抗侧倾与俯仰，是大型飞艇和船舶的稳姿核心。"
-		""
-		"注意新版的真实物理，和旧印象不同："
-		"· 飞轮有起旋惯性——接入动力后要十几秒逐渐满转，不是即通即稳；"
-		"· 效能按转速分级：128 RPM 满效（本包已下调，默认256），转速不足时按比例打折；"
-		"· 单机可稳定的转动惯量有限——大船需要多台陀螺仪并联，tooltip 显示 &6Underpowered(欠功率)&f 就是不够，加机器。"
-		""
-		"手持对准陀螺仪可读 tooltip 状态：Off 停转 / Unstable 不稳 / Underpowered 欠功率 / Steady 稳定 / Level 水平锁定。"
-		""
-		"老规矩：别把它装上火箭——姿态锁死会让宇航学的矢量发动机全部白给。"
+		"这台是给航空学的物理载具稳姿态的。搜「陀螺仪」，拿到 AeroWorks 这台。先像图里这样给它接一根轴，再把动力也带上船。"
+		"{image:kubejs:textures/quests/atlas/jd_gyroscope.png width:200 height:113 align:center fit:true}"
+		"别刚开机就急着推船。等飞轮转起来，戴工程师护目镜看状态。这包的满效转速是 &6256 RPM&r。128 RPM 只有一半转速系数。"
+		"显示 Off 先查轴，Unstable 先等它稳下来。满速后还显示 Underpowered，说明这条船太难扳正，可以再装一台，也可以先把两侧货物放匀。"
+		"稳住以后试着轻轻转向，再回来打勾。想让矢量火箭主动俯仰，记得陀螺仪也在努力把船扳平。"
 	]
 	quest.5D23F7FDFBBEEA10.quest_subtitle: "越转越稳"
 	quest.5D23F7FDFBBEEA10.title: "陀螺仪"
@@ -5023,44 +5441,55 @@
 	quest.7B2E000000000050.title: "附魔台"
 	quest.6A11B10000000001.title: "航空蓝图 ① 拍下物理结构"
 	quest.6A11B10000000001.quest_desc: [
-		"要复制一艘已装配的飞船？先拿小型空载结构练手。这里用 Sable 照相机，不是机械动力的蓝图大炮。"
+		"要照着飞船再造一艘，先把它组装成物理结构。第一张蓝图挑辆空车试，收起箱子里的货，也别把旁边的船一起拍进去。"
 		"{image:kubejs:textures/quests/flight/camera.png width:174 height:104 align:center fit:true}"
-		"准备精密构件、黄铜板和恶魂之泪。手持照相机长按右键取景，左键选中目标并保存；拍不全就退后换角度。"
-		"本支线不消耗任务物品。放下机器前先拿进背包。报错见群峦手册 → 群峦：重生 → 航空蓝图。"
+		"拿的是 Sable 的照相机。做一台要 1 个精密构件、3 张黄铜板、2 块边框玻璃板和 1 颗恶魂之泪。长按右键取景，滚轮调远近。对准车，等轮廓亮起来，再按左键拍。"
+		"这时候照片还暂存在相机里。拿着它按 Tab，点 Save camera cache，起个新名字，点 Confirm。再拍下一张前，先在本地蓝图列表里找找刚取的名字。"
+		"看不全时先后退或换个角度。这版取景距离上限 128 格，一张蓝图最多选 128 个物理体。一整块车架可以只算一个，另外装配的活动部件也可能各算一个。"
+		"这条支线的任务不会收走实物。放机器前先拿进背包。再遇到报错，翻群峦手册里的「航空蓝图」。"
 		"{\"text\":\"要复制静态建筑？打开机械动力蓝图系统\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.6A11B10000000002.title: "航空蓝图 ② 选定手稿"
 	quest.6A11B10000000002.quest_desc: [
-		"用纸和机械动力的空白蓝图做蓝图手稿。手持手稿右键打开本地列表，选中刚保存的蓝图，点左上角箭头确认。检查手稿上的名称。"
+		"把机械动力的空白蓝图放中间，四边各放 1 张纸，做出蓝图手稿。手持手稿右键，选刚才保存在本地的蓝图，点左上角箭头确认。关掉窗口，看看手稿上是不是那艘船的名字。"
 		"{image:kubejs:textures/quests/flight/manuscript.png width:174 height:134 align:center fit:true}"
-		"另做一批空胶卷（纸、金板、磨制玫瑰石英）。手稿可反复打印，每次投放用一卷录好的胶卷。"
+		"再拿 6 张纸铺满上下两排，中排两张金板夹一颗磨制玫瑰石英，得到 8 卷空胶卷。"
+		"手稿能反复打印，别当废纸扔了。投放成功一次才消耗一卷成片。打印新船还得按清单备齐材料，原船箱里的东西不会凭空多出一份。"
 	]
 	quest.6A11B10000000003.title: "航空蓝图 ③ 报价与打印"
 	quest.6A11B10000000003.quest_desc: [
-		"放下胶卷打印机，让普通箱子紧贴机器的一面（如背面或底面），不要隔一格或斜放。把选好蓝图的手稿和空胶卷放入对应槽。"
+		"胶卷打印机旁边贴一只普通箱子，背面和底面也行。箱子得跟机器共用一个面，斜角挨着或隔了空位都取不到料。"
+		"{image:kubejs:textures/quests/atlas/jd_printer.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/flight/supply.png width:129 height:97 align:center fit:true}"
+		"把选好蓝图的手稿和空胶卷分别放进对应槽。想抄材料清单再放剪贴板，手稿要留在原位。"
 		"{image:kubejs:textures/quests/flight/slots.png width:174 height:107 align:center fit:true}"
-		"点右上角启动，等报价，按清单把缺料补到箱子里。剪贴板可抄清单，不代替手稿。停住时查暂停、红石信号和输出槽。"
+		"点右上角启动，等报价。先看缺什么，再照清单把料补进箱子。大船一箱塞不下，可以再给机器贴一个材料箱。"
 		"{image:kubejs:textures/quests/flight/start.png width:174 height:108 align:center fit:true}"
-		"空卷和成片是同一种物品。取出带蓝图数据的胶卷后，再手动打勾。"
+		"材料齐了还停着，检查暂停按钮、红石信号和输出槽。空卷和成片都叫「胶卷」，取出时认准蓝图数据，拿到成片再手动勾选。"
 		"{image:kubejs:textures/quests/flight/film.png width:112 height:68 align:center fit:true}"
 	]
 	task.6A11B11000000032.title: "已取出带数据的胶卷"
 	quest.6A11B10000000004.title: "航空蓝图 ④ 对准幕布"
 	quest.6A11B10000000004.quest_desc: [
-		"建议先摆 3×3：外圈 8 块幕布，正中恰好 1 个定位块。整个面厚 1 格，填满矩形，不留孔。定位块的标记面朝向放映机。"
+		"青色陶瓦可以在桶里染。每块陶瓦用 25 mB 群峦青色染料，封桶 1200 刻。"
+		"先做两批放映幕布。一批出 8 块，做幕布定位块要用掉 1 块，正好会让第一圈差一块。定位块从上往下放恶魂之泪、发信线圈、幕布。"
 		"{image:kubejs:textures/quests/flight/screen.png width:114 height:114 align:center fit:true}"
-		"每次合成出 8 块幕布，制作定位块又要用掉 1 块。先多备一批。放映机底座是制作放映机的材料。放映机镜头与定位块等高，正对它直射。"
+		"搭一个 3×3 的实心方阵，外圈 8 块幕布，中间 1 个定位块。厚度 1 格，定位块的标记面朝向放映机。做大幕布也要铺满矩形，只留一个定位块。"
+		"{image:kubejs:textures/quests/atlas/jd_screen.png width:200 height:113 align:center fit:true}"
+		"放映机底座是合成胶卷放映机的材料。把镜头抬到和定位块一样高，正对着它。先从侧面看一眼，两者之间要给整艘船留出地方。"
 		"{image:kubejs:textures/quests/flight/align.png width:185 height:37 align:center fit:true}"
+		"报找不到幕布或超出锥角，先查镜头朝向、定位块和中间的遮挡。本包射线最远 256 格，幕布最多 4096 块。"
 	]
 	quest.6A11B10000000005.title: "航空蓝图 ⑤ 留出净空再投放"
 	quest.6A11B10000000005.quest_desc: [
-		"把成片放入胶卷放映机，核对蓝图名和物理体数，点投放。检查期间保持机器、幕布和胶卷不动。"
+		"把成片放进胶卷放映机，核对名字和物理体数。先退到侧面看净空，连船头、桅杆和伸出去的桨都要算进去。点投放后别动放映机、幕布和胶卷。"
+		"{image:kubejs:textures/quests/atlas/jd_level.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/flight/failed.png width:174 height:77 align:center fit:true}"
-		"FAILED：计划投放的物理体与世界地形相交？移走幕布与放映机之间的铁轨、台阶等障碍，按整架载具的体积清场，不只清一条射线。"
+		"&6FAILED，计划投放的物理体与世界地形相交&r　先别重印。地形检查没过，胶卷还在。清掉幕布和镜头之间的铁轨、台阶等障碍。船有可能竖着出来，头顶也要留足空间。"
 		"{image:kubejs:textures/quests/flight/cleared.png width:185 height:46 align:center fit:true}"
-		"载具可能竖着出现。上方留足高度，人退到侧面，再试投放。成功后检查连接和姿态再勾选。"
+		"如果提示跟物理体相交，先挪开旁边的船。确认人也让开了，再投放。成功后绕一圈，检查朝向、连接处和活动零件，再勾选。"
 		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
+		"&6大船怎么试？&r　有个长 35 格、宽 5 格的单体试件，用 3×3 幕布就能投放，重进后也在。你那艘带好几处关节的大船，先拿一段试。真缺了零件，记下原船、成片和投放结果差在哪里。"
 	]
 	task.6A11B11000000051.title: "已试投放并检查姿态"
 	quest.6A11B10000000C01.title: "远景开关"
@@ -5325,7 +5754,10 @@
 	quest.72AAB4000B000001.quest_subtitle: "先有地址"
 	quest.72AAB4000B000001.quest_desc: [
 		"Firma Post 有两种箱子。先在主世界放收信箱，起个好找的名字。箱主空手潜行右键可以更名。每人最多 4 个收信箱。"
+		"图里左边一对收信，右边一对寄信。木头和石头的都能用。"
+		"{image:kubejs:textures/quests/atlas/jd_letters.png width:200 height:113 align:center fit:true}"
 		"旗子升起就去取信。木质与石质收信箱共用名额。这里用橡木举例，换别的木材也可以。"
+		"先给自己寄一封试试。两个箱子在主世界隔 100 格，路上约要 1400 刻。按正常速度算是 70 秒，刚按下寄信按钮就去开箱，难怪没信。"
 	]
 	quest.72AAB4000B000002.title: "寄一张地图"
 	quest.72AAB4000B000002.quest_subtitle: "在寄信箱选择收件人"
@@ -5333,6 +5765,7 @@
 		"右键寄信箱，输入箱名或 @玩家名，点选收信箱。只寄文字时侧格放一张纸，附文件则换成一块粗麻布。"
 		"{image:kubejs:textures/quests/workshop/post.png width:200 height:113 align:center fit:true}"
 		"文件有六格，每格一件，可寄纸、书与笔、成书或绘好的地图。背包留空位再拆包。工业货物用列车或船送。"
+		"信里最多写 300 个字符。塞了两张地图却发不出去？先看看是不是叠在同一格了，分开摆好再寄。"
 	]
 	quest.0B60FB437AD62D0B.title: "毛橄榄油"
 	quest.0B60FB437AD62D0B.quest_subtitle: "一木桶未过滤的油"
@@ -5341,107 +5774,154 @@
 	quest.4A2459F2548324B8.title: "大豆油"
 	quest.4A2459F2548324B8.quest_subtitle: "用木桶取满 1000 mB"
 	quest.72AAB4000E000001.title: "投影里的钢块"
-	quest.72AAB4000E000001.quest_subtitle: "先做八块，别等高炉"
+	quest.72AAB4000E000001.quest_subtitle: "八块刚好分给三台机器"
 	quest.72AAB4000E000001.quest_desc: [
-		"把四张钢板、一块木板和锤子按 JEI 排好，一次可做八个群峦钢板块（镀钢块）。按 F3+H 打开高级提示，核对 tfc:metal/block/steel。"
-		"对照工程师手册的钢块位放置。磨粉机、动力织布机各用一块，电弧炉用六块，斗轮用九块。投影里的钢板金属另做，别把它放进钢块位。"
-		"从本版起新组装的这四台机器会记住每格用的钢块。旧机器拆解时仍可能还原为沉浸工程钢块。"
+		"工作台正中放木板，四边各贴一张钢薄板，右上角放锤子。一次做出 8 块镀钢块。按 F3+H 看高级提示，认准 tfc:metal/block/steel。"
+		"{image:kubejs:textures/quests/atlas/jd_steel.png width:200 height:113 align:center fit:true}"
+		"从左往右是镀钢块、钢板金属、钢脚手架。投影里要钢块的格子，才放第一种。磨粉机、织布机各用 1 块，电弧炉用 6 块，正好分完。斗轮另备 9 块。"
+		"新装的这四台机器拆开时会记得原来放的钢块。拆旧机器还可能拿到沉浸工程钢块。"
 	]
 	quest.72AAB4000C000001.title: "第一次往返"
-	quest.72AAB4000C000001.quest_subtitle: "给载具装航程表"
+	quest.72AAB4000C000001.quest_subtitle: "给载具装里程表"
 	quest.72AAB4000C000001.quest_desc: [
-		"把表装在会跟着载具走的那部分。记下出发读数，开到对岸再回来。比较总里程、单程和垂直距离，回到原点也走过了一段路。"
-		"夹在支架上的表不会随车移动。若读数不变，先确认装配范围，再检查是否一直在极低速挪动。"
+		"辉光管、黄铜机壳、红石粉从上到下摆一列，做出这页要的里程表。装在车上，别装在地面的支架上。图里最右边那只就是。"
+		"{image:kubejs:textures/quests/atlas/jd_helm.png width:200 height:113 align:center fit:true}"
+		"记下出发读数，再去对岸跑个来回。直走 100 格又原路回来，总里程该多 200 米，也就是 0.20 千米。试试把计数换到单程，再分别看水平和垂直距离。"
+		"原地轻晃时数字不跳很正常。低于 0.02 米每秒的移动会被忽略。真跑了一段还没变，先确认它跟着车一起装配了。"
 	]
 	quest.72AAB4000C000002.title: "把港口搬上桌"
 	quest.72AAB4000C000002.quest_subtitle: "先标原点，再出发"
 	quest.72AAB4000C000002.quest_desc: [
-		"用地图、制图台、木板和木棍做地图桌。先在码头试放地图桌与标记器，确认能辨认返航方向，再把同样的布局移到舰桥。做标记器可用群峦的灯。"
-		"准备一份纸面航行记录，写下出发点坐标和航程读数。迷航时两者都能帮上忙。"
+		"先做空地图。把一张皮革放中间，周围一圈纸。再用空地图、制图台、4 块木板和 2 根木棍做地图桌。"
+		"{image:kubejs:textures/quests/atlas/jd_map.png width:200 height:113 align:center fit:true}"
+		"图里左边是地图桌，右边是标记方块。做标记方块时，中间放一盏群峦的灯，底下一排放 3 块雕纹石砖，其余 5 格放石头。一次做两个，给两处码头各留一个。"
+		"桌上先认清回家的方向。船上另外留一张纸，记下出发坐标和里程表读数。雾里绕一圈，才知道这张纸有多值钱。"
 	]
 	quest.72AAB4000C000003.title: "可以转动的吊臂"
 	quest.72AAB4000C000003.quest_subtitle: "用载具传动做小样"
 	quest.72AAB4000C000003.quest_desc: [
-		"先在空地搭一个短臂。打开动力结构控制器，分开调偏航和俯仰，给每个方向留出净空。先小角度试转，再接上完整吊臂。"
-		"需要跨活动接头传动力时查应力联轴器。传液查流体联轴器，两条管路分开搭。"
+		"这里用 Create Powertrain 的「动态结构控制器（Powertrain）」。拿不准就按 F3+H 看编号，找 createpowertrain:contraption_controller。另一章里控制钻头开关的那块用在别处。"
+		"给动态结构控制器装一根短臂，先把吊钩和货留在地上。主副手都腾空，右键打开面板。潜行右键会切换组装和拆卸，调角度时站直了再点。"
+		"{image:kubejs:textures/quests/atlas/jd_actuator.png width:200 height:113 align:center fit:true}"
+		"先看输入转速。偏航先转个小角度，看看吊臂旁边，回正后再单独试俯仰，看看头顶和脚下。两边都不碰东西，再把吊臂接长。"
+		"活动接头要传动力就看「应力铰链」，要送液体就看「流体铰链」。这两件和空气里伸缩的气压杆各管一摊。"
 	]
 	quest.72AAB4000C000004.title: "河谷索道"
 	quest.72AAB4000C000004.quest_subtitle: "先铺短线试车"
 	quest.72AAB4000C000004.quest_desc: [
-		"在高低两个支架上各放一个索道轮。拿缆绳依次右键两轮，把吊厢装在缆绳中段。给一个轮子接上机械动力，先让空厢走一趟。"
-		"要重新布线，拿机械动力扳手潜行右键索道轮。"
+		"第一次就把两只大型索道轮挨着摆？怪不得缆绳挂不上。这一版按两轮之间的空间直线距离算，最少 20 格，最多 256 格。找两根相距 24 格的柱子正好练手。"
+		"{image:kubejs:textures/quests/atlas/jd_cablepair.png width:200 height:113 align:center fit:true}"
+		"绳索放中间，四边各 1 份黑色染料，制成索道缆绳。拿它依次右键两轮。想改线路，拿扳手潜行右键解除联接。"
+		"{image:kubejs:textures/quests/atlas/jd_cableend.png width:200 height:113 align:center fit:true}"
+		"把任务要的索道吊厢拿进背包，再对着缆绳中段右键，先挂出吊架。给轮子接旋转动力，跑通以后再搭客舱。空手右键轮子能开车站菜单。"
 	]
 	quest.72AAB4000C000005.title: "离港信号"
 	quest.72AAB4000C000005.quest_subtitle: "和同伴约好鸣笛规则"
 	quest.72AAB4000C000005.quest_desc: [
-		"要造飞艇汽笛，先做两个蒸汽哨和两个精密构件，在 JEI 里看动力合成的格子。先在码头试鸣，和同伴约好出发与靠港信号。"
-		"车铃、雾笛和列车喇叭也有单独配方。这里只检测飞艇汽笛。"
+		"飞艇汽笛这张动力合成配方，占 5 格宽、3 格高。左右对称，先拿齐两只蒸汽笛和两个精密构件。"
+		"上排正中一张坚固板，两旁放蒸汽笛，最外侧放黄铜板。中排正中黄铜块，两旁放流体储罐，最外侧放精密构件。下排只在两个储罐正下方放黄铜机壳。"
+		"{image:kubejs:textures/quests/atlas/jd_tyfon.png width:200 height:113 align:center fit:true}"
+		"装上后空手右键试鸣。约好一短声离港、两短声靠岸，免得同伴刚跳上船你就开走了。任务认飞艇汽笛，列车喇叭和车铃留着给别的车用。"
 	]
 	quest.72AAB4000C000006.title: "雨天校表"
 	quest.72AAB4000C000006.quest_subtitle: "同时记录气压和天气"
 	quest.72AAB4000C000006.quest_desc: [
-		"把气压计接到电脑旁，先在地面读一次气压，再在同一地点升高读第二次，单位为百帕。雨天也会改变气压，单看数字容易误判高度。"
-		"用温度计、湿度计和雨量计搭一个小型气象站，作为起飞前的对照。"
+		"左边是气压计，右边是温度计，中间放电脑。先在电脑里输入 peripherals，看看有没有 barometer。"
+		"{image:kubejs:textures/quests/atlas/jd_weather.png width:200 height:113 align:center fit:true}"
+		"输入 lua 进入交互模式，再逐行输入下面两行。"
+		"&6b = peripheral.find(\"barometer\")&r"
+		"&6b.read()&r"
+		"value 是读数，unit 是单位，气压计用 hPa（百帕）。如果找不到 b，就查气压计有没有紧贴电脑。"
+		"记一次地面读数，升高后再读。下雨也会让气压变低。要看天气的影响，就在同一个高度等雨来。湿度计和雨量计也能接到电脑旁。"
 	]
 	quest.72AAB4000C000007.title: "哪边是机头"
 	quest.72AAB4000C000007.quest_subtitle: "给电脑一个参照方向"
 	quest.72AAB4000C000007.quest_desc: [
-		"让航空电子控制器的箭头朝机头，贴着电脑放或用有线调制解调器连接。打开电脑，输入 peripherals 查看连接。设备的相对名称取决于机头方向。"
-		"改了机头方向，先核对外设名再运行旧程序。打开应答机，其他载具的雷达才能读到你的船名。"
+		"把航空电子控制器装在船上。看顶面的箭头，让它指向机头。拿扳手右键侧面转向，点顶面切换应答机。两处挨得近，下手前看准了。"
+		"{image:kubejs:textures/quests/atlas/jd_bow.png width:200 height:113 align:center fit:true}"
+		"控制器紧贴电脑，或接入有线调制解调器。电脑里输入 peripherals，看外设名。换过机头方向，原来按前后左右写的名字可能也要改，跑旧程序前先对一遍。"
+		"想让朋友的雷达认出船名，打开应答机。这是给雷达看的，后面录航线还要另外装载具应答器。"
 	]
 	quest.72AAB4000C000008.title: "靠港雷达"
 	quest.72AAB4000C000008.quest_subtitle: "先对着静止目标"
 	quest.72AAB4000C000008.quest_desc: [
-		"雷达沿正前方发出一道波束。接到电脑后先瞄准固定地形，再让同伴沿波束慢慢靠近，比较目标和接近速度。"
-		"没有船名时先看对方的应答机。障碍物离开波束也会失去信号，转弯时记得留出观察窗。"
+		"图里电脑右边是雷达 Mk.1。它只朝正前方打一束波。先对准码头的固定墙面，打开电脑，输入 lua，再逐行输入。"
+		"{image:kubejs:textures/quests/atlas/jd_radar.png width:200 height:113 align:center fit:true}"
+		"&6r = peripheral.find(\"radar\")&r"
+		"&6r.getRange()&r"
+		"&6r.getContact()&r"
+		"第一条读数是量程，第二条才是目标。kind 看打到什么，distance 看距离，closingSpeed 看接近速度。让朋友慢慢开进波束，再读一次。"
+		"r 能找到，getContact() 却返回 nil，说明这一刻没探到目标。有目标却没船名，就问对方开没开应答机。转弯时记得看看窗外。"
 	]
 	quest.72AAB4000C000009.title: "调平甲板"
 	quest.72AAB4000C000009.quest_subtitle: "配重一层一层加"
 	quest.72AAB4000C000009.quest_desc: [
-		"先固定载具，卸掉散货，观察哪一端翘起。把压舱石放在翘起一端的低处，一次加一层，松开固定后观察变化。"
-		"按住 Shift 看层数与质量。最多八层。满载前再试一次起浮，配重也会占用升力。"
+		"7 块圆石在工作台上合成 4 份压舱石。先卸掉散货，确认甲板哪一端翘起来。把船固定好，往翘起那一端的低处加一层，再松开看变化。"
+		"{image:kubejs:textures/quests/atlas/jd_balance.png width:200 height:113 align:center fit:true}"
+		"图里从左到右是 1、4、8 层，质量分别是 2、5、9 kpg。一格最多 8 层，按住 Shift 看物品说明。"
+		"第一层就有 2 kpg，后面每层才加 1 kpg。两格各铺一层比同一格摞两层还重。别只顾调平，装回货物再试一次能不能起浮。"
 	]
 	quest.72AAB4000C00000A.title: "停泊前先收油"
 	quest.72AAB4000C00000A.quest_subtitle: "看清重锚的状态"
 	quest.72AAB4000C00000A.quest_desc: [
-		"先在浅水码头试锚。把锚系好后检查界面的绳索连接和轻重状态。用自动模式或约定频率控制，先试释放和回收，再做满载测试。"
-		"起飞前确认锚已减重。带着重锚起飞，可能让整艘飞艇都抬不起头。"
+		"先把船停在浅水码头。图里左边是重型锚，右边是绳索绞盘。锚本身就能接绳。把锚和船分成两段，拿绳索连起来，别一把胶把锚粘死在甲板上。"
+		"{image:kubejs:textures/quests/atlas/jd_anchor.png width:200 height:113 align:center fit:true}"
+		"戴工程师护目镜看绳索有没有连上。自动模式下，把锚慢慢放到底，触地后看它切到重载。收绳时留意减重倒计时，等它回到轻载再起飞。"
+		"想自己控制，收起绳索，空手潜行右键锚，给开和关设两组不同的频率。轻载只有 0.25 kpg，重载可是 10000 kpg。船抬不起头，先看看锚。"
 	]
 	quest.72AAB4000C00000B.title: "把缆绳送到岸上"
 	quest.72AAB4000C00000B.quest_subtitle: "先在短距离对接"
 	quest.72AAB4000C00000B.quest_desc: [
-		"准备投掷式绳索连接器和绞盘。先靠近码头，对准无遮挡的固定面练习。用手持发射器时，把弹药放到另一只手里。"
-		"重新对接现有连接点，用未连接的绳索接头。选好后再到空闲绞盘完成连接。遇到提示先看距离、遮挡和绞盘占用。"
+		"岸边还没接头，就拿投掷式绳索连接器，找一面没有遮挡的实墙试投。手投上限 10 格，先靠近到五六格。"
+		"{image:kubejs:textures/quests/atlas/jd_cleat.png width:200 height:113 align:center fit:true}"
+		"岸上已经有空闲的绳索连接器，想再接回来，就用没连过的绳索。选中岸上接头后，拿这根绳索右键船上空闲的绳索绞盘。"
+		"手持发射器时，另一只手要拿弹药，最大距离 20 格。固定式发射器最远 40 格，要先装填。没反应就依次查遮挡、距离和绞盘有没有被占用。"
 	]
 	quest.72AAB4000C00000C.title: "从船尾看码头"
 	quest.72AAB4000C00000C.quest_subtitle: "布置远程摄像机"
 	quest.72AAB4000C00000C.quest_desc: [
-		"把远程摄像机对准泊位，准备摄像机连接器和终端。这个镜头用来实时观察。上条蓝图教程中的照相机负责保存结构，两者分开用。"
-		"手持连接器依次右键两个角把摄像机框在里面，再右键确认登记。潜行右键取消选择。"
+		"想看船尾离码头多远，用远程摄像机。要把整艘船存成蓝图，才用前面那台照相机。把镜头朝泊位装，别让船舷占掉一半画面。"
+		"{image:kubejs:textures/quests/atlas/jd_lens.png width:200 height:113 align:center fit:true}"
+		"强力胶、电子管和黄铜锭合成摄像机连接器。拿它右键选两个角，把镜头框进去。再右键一次确认登记，潜行右键则取消。"
+		"框选时每边最多 96 格，个人列表最多存 64 项。先只圈一台摄像机，打开终端核对数量，省得把半座港口也登记了。"
 	]
 	quest.72AAB4000C00000D.title: "切换观察位"
 	quest.72AAB4000C00000D.quest_subtitle: "先试近处的一台"
 	quest.72AAB4000C00000D.quest_desc: [
-		"右键终端，从列表选刚才登记的镜头，点观看。给镜头起个能分清方向的名字，例如「左舷码头」。在按键设置里搜 Aeronautics Camera，记下退出键。"
-		"列表空白就重新框选并确认。距离过远、区块卸载或跨维度都可能中断画面。第一次试用请让同伴掌舵。"
+		"从左到右是远程摄像机、摄像机连接器、摄像机终端。用最右边这件看画面。"
+		"{image:kubejs:textures/quests/atlas/jd_terminal.png width:200 height:113 align:center fit:true}"
+		"右键摄像机终端，从列表点选刚登记的镜头。给它起个看得懂的名字，像「船尾看码头」。点 Watch 进入画面，第一回先别让船动。"
+		"默认左右方向键切镜头，R 复位，退格键 Backspace 退出。改过键，到按键设置里搜 Aeronautics Camera。没带无线红石遥控器也能看。"
+		"列表空白先回去确认登记。最远看 512 格，不能跨维度。目标没加载、镜头被拆或自己受伤，都可能退出画面。靠港时让同伴先看着舵。"
 	]
 	quest.72AAB4000C00000E.title: "两座小空港"
 	quest.72AAB4000C00000E.quest_subtitle: "把起点和终点分开"
 	quest.72AAB4000C00000E.quest_desc: [
-		"先在近处建两个飞艇站，取两个好记的名字。在船上装自动物流模组的船舶应答器，打开录制模式。选择起点与终点，亲手飞一次短航段。"
-		"返回起点还要录制返航段。停船后再编辑停靠顺序，在站内选附近的船预览路线。需要自动对接时还要关联站台的对接口。"
+		"在附近建两座飞艇站，起名 Dock 和 Mill。给组装好的船安一台自动物流模组的「载具应答器」，把船停到 Dock 旁。航空电子控制器上那个给雷达看船名的开关，在这里帮不上忙。"
+		"{image:kubejs:textures/quests/atlas/jd_harbor.png width:200 height:113 align:center fit:true}"
+		"打开载具应答器，切到录制模式，点 +。起点选 Dock，终点选 Mill。亲自飞过去，到了 Mill 再保存航段。"
+		"{image:kubejs:textures/quests/atlas/jd_between.png width:200 height:113 align:center fit:true}"
+		"想来回跑，就从 Mill 再录一段回 Dock。在停靠页面把两站排好，切回运行模式，停在航线上的站旁开始回放。离航线端点超过 24 格，先靠近。"
+		"{image:kubejs:textures/quests/atlas/jd_return.png width:200 height:113 align:center fit:true}"
+		"要自动装卸，在站台和船上各装一只对接连接器。站点和应答器各找最近的对接口。选对接等待条件，再把两端的红石输出分别接到各自的连接器。"
+		"{image:kubejs:textures/quests/atlas/jd_docking.png width:200 height:113 align:center fit:true}"
+		"先让空船走一趟。对上了却不走，看看等待条件是不是还没满足。"
+		"{image:kubejs:textures/quests/atlas/jd_dockinglock.png width:200 height:113 align:center fit:true}"
 	]
 	quest.72AAB4000C00000F.title: "下一班船"
 	quest.72AAB4000C00000F.quest_subtitle: "查询运行中的航线"
 	quest.72AAB4000C00000F.quest_desc: [
-		"让一条录好的航线开始运行，在聊天栏输入 /airships 查看航班。要查某个站，在 /airships at 后面加空格和实际站名。"
-		"空列表时先确认航线已经启动，再看站名是否匹配。物流终端可以从上方查看站点和运行中的载具。此处读完打勾即可。"
+		"先让录好的航线开始运行。聊天栏输入 &6/airships&r 看正在跑的班次。想看 Mill 站接下来有谁到，输入 &6/airships at Mill&r。换了站名，就把最后的 Mill 换成实际站名。"
+		"{image:kubejs:textures/quests/atlas/jd_airroute.png width:200 height:113 align:center fit:true}"
+		"列表空的？录完航线还要点回放。再看看这班船下一站是不是你要查的地方。想从上面看，物流终端能看自己和队伍的站点、线路和运行中的载具。"
+		"这包按队伍合计，最多同时运行 8 辆自动载具。开不了下一班，先问问同伴有几艘还在跑。读完勾选。"
 	]
 	quest.72AAB4000C000010.title: "载具故障如何求助"
 	quest.72AAB4000C000010.quest_subtitle: "不需要制作冻结杖"
 	quest.72AAB4000C000010.quest_desc: [
-		"打印前先清空投放区。载具倾倒或失踪，记下最后坐标、维度、时间和载具名称，给服主管理员查看。请勿连续投放同一胶卷。"
-		"冻结杖和 sableFinder 的管理功能仅供管理员排查。生存玩家无需取得这把杖。读完打勾即可。"
+		"刚投放就报地形相交，先看「航空蓝图 ⑤」，别急着重印。要是放映机提示已经成功，却找不到船，先停手，别接着投第二艘。"
+		"给管理员留下载具名称、最后坐标、维度和大概时间。能说清是过界、重进、靠港还是拆装之后发生的，就更好找。能拍到就附上原船、放映机提示和出事位置的画面。"
+		"冻结杖和 Sable Finder 的管理功能留给管理员排查。这页读完勾选，不用做杖。"
 	]
 	quest.72AAB4000D000001.title: "到海岸找油"
 	quest.72AAB4000D000001.quest_subtitle: "先扫描，再下钻"
@@ -5484,36 +5964,52 @@
 		"接头能接上以后再查泵的方向。最远位置也要留点松量，过度拉伸会扯断软管。用过水的管线清空后再接燃油。"
 	]
 	quest.72AAB4000F000001.title: "外挂油箱"
-	quest.72AAB4000F000001.quest_subtitle: "先接一台引擎，再测一次完整补给"
+	quest.72AAB4000F000001.quest_subtitle: "看引擎什么时候取第二桶油"
 	quest.72AAB4000F000001.quest_desc: [
-		"油箱紧贴便携引擎，加注口贴在油箱上。用木桶或管道经加注口送入一种油。默认容量 16000 mB，每次补给需要满 1000 mB。"
+		"先接一台试试。图左是红色便携式引擎，轴朝我们伸出来。让右边的航空油箱挨着引擎，再把油箱加注口安在油箱顶上。"
+		"{image:kubejs:textures/quests/atlas/jd_tank.png width:200 height:113 align:center fit:true}"
+		"拿一桶生物柴油往加注口里倒，也可以从这里接管。油箱装得下 16,000 mB，每次得凑够 1,000 mB 才给引擎送一次油。"
 		"{image:kubejs:textures/quests/workshop/flight.png width:200 height:113 align:center fit:true}"
 		"图里每行用一桶，依次是生物柴油、汽油、高十六烷值生物柴油。20 刻约合 1 秒。外挂油箱和直接加注的续航一致。"
-		"燃料迟迟不降时，先看上一桶是否还在烧，再看停机信号和剩余油量。熔岩不能进入这只外挂油箱。"
+		"倒了第二桶还不见油面往下走？等上一桶烧完，再看停机信号有没有解除。熔岩只能从引擎本身加进去，航空油箱不收。"
 	]
 	quest.72AAB4000F000002.title: "返航之前"
 	quest.72AAB4000F000002.quest_subtitle: "油量报警与断油测试"
 	quest.72AAB4000F000002.quest_desc: [
-		"把低油量报警器贴在油箱旁边。默认阈值为 20%，触发时会亮起并输出强度 15 的红石信号。也可接比较器看分级读数。"
-		"把断油杆贴在引擎旁，先在地面试停机。无线接收器也要紧贴引擎，和发射器调到同一频道。出发前检查停机信号已经解除。"
+		"看看油箱右边亮着的那一格。把低油量报警器贴着油箱放，剩下两成油或更少时，它会亮起来，发出强度 15 的红石信号。满箱 16,000 mB，剩 3,200 mB 就亮了。"
+		"{image:kubejs:textures/quests/atlas/jd_alarm.png width:200 height:113 align:center fit:true}"
+		"想一路看油量高低，把比较器接在油箱上。想随时停机，把发动机停机拉杆贴在引擎旁，先在地上试一次停机和重启。"
+		"驾驶位离得远，就换无线停机接收器贴着引擎，驾驶位放无线停机发射器。空手潜行右键分别调到同一频道，两端在同一维度、相距不超过 64 格，沿途都得保持加载。"
 	]
 	quest.72AAB40010000001.title: "水线两边"
 	quest.72AAB40010000001.quest_subtitle: "给物理船体加浮子"
 	quest.72AAB40010000001.quest_desc: [
-		"在 Sable 物理船体的两侧对称装一对木质浮子。先空载下水，观察水线，再把一箱货放在甲板中央。浮子要接触液体才能提供浮力。"
-		"普通木桶、半砖、木棍和线可以做基础浮子。船一边低，先挪货再加浮子。FirmaCiv 独木舟走自己的造船流程，不用装它。"
+		"先找原版木桶。配方里左右两列摆满木箱，中列上下各一块铁板，中间那格留空，一次做六只。"
+		"把一只桶摆正中，四边放木台阶。左上、右下各一根木棍，另两个角放线，一次出八只木质浮子。"
+		"{image:kubejs:textures/quests/atlas/jd_hull.png width:200 height:113 align:center fit:true}"
+		"图里甲板两侧各排三只，箱子放正中。组装好先空载下水，让浮子碰着水，记住水线，再往箱里加货。船歪了先挪货。FirmaCiv 独木舟用不着这套。"
 	]
 	quest.72AAB40010000002.title: "让吊臂伸缩"
-	quest.72AAB40010000002.quest_subtitle: "连接两只气压接头"
+	quest.72AAB40010000002.quest_subtitle: "连接两只气压连接头"
 	quest.72AAB40010000002.quest_desc: [
-		"先把基座和能摆动的吊臂分别装配好。在两侧各装一只气压接头，手持气压杆依次右键两个接头。留出伸缩和转动空间。"
-		"先用短行程、空吊钩试动。气压杆沿两个接头的连线施力。按住思索键查看目标长度、回弹力和拉伸阻力对摆动的影响。"
+		"先把基座和能活动的吊臂分开组装，各安一只气压连接头。两头隔 2 到 15 格，手持气压杆，依次右键两头。"
+		"{image:kubejs:textures/quests/atlas/jd_ram.png width:200 height:113 align:center fit:true}"
+		"空手右键已经连好的接头，先把目标长度调大一点。动的是两头之间的距离，吊臂走哪条弧线，还得看你的铰链安在哪儿。"
+		"{image:kubejs:textures/quests/atlas/jd_extend.png width:200 height:113 align:center fit:true}"
+		"先空钩试短行程，再挂重物。重物把杆压得太低，就调大回弹力。吊臂来回晃个没完，再加拉伸阻力。"
+		"{image:kubejs:textures/quests/atlas/jd_resistance.png width:200 height:113 align:center fit:true}"
+		"要从驾驶位调节，再试气压调节器。给它接上转动和红石信号，别让管线挡住行程。"
+		"{image:kubejs:textures/quests/atlas/jd_regulator.png width:200 height:113 align:center fit:true}"
 	]
 	quest.72AAB40010000003.title: "一块自己的仪表板"
 	quest.72AAB40010000003.quest_subtitle: "布置第一个开关"
 	quest.72AAB40010000003.quest_desc: [
-		"用锻铁锭、木板和红石制作控制面板，装在驾驶位看得到、够得着的地方。主手拿开关模块对准面板，先看放置预览，再装上。"
-		"给开关加标签，留出指示灯的位置。电缆和剥线钳另做。装好面板不会自动接管发动机，先在地面逐路检查输入和输出。"
+		"四个锻铁锭、两块木板、一份红石粉，先做一块控制面板。坐到驾驶位上看看够不够得着，嫌窄还可以并排铺。"
+		"{image:kubejs:textures/quests/atlas/jd_dashboard.png width:200 height:113 align:center fit:true}"
+		"主手拿开关对准面板，预览合适了再装。旁边留个位子给指示灯泡，顺手贴上标签，省得半空中猜这是哪一路。"
+		"{image:kubejs:textures/quests/atlas/jd_switchparts.png width:200 height:113 align:center fit:true}"
+		"拿面板扳手右键开关来设置，潜行右键把它取下来。还得另做控制线缆和剥线钳。拿钳子右键线缆剥皮，再右键剥好的那段设置输入输出。"
+		"先在地面试一路。拨开关，回头看接的机器有没有响应，再接下一路。"
 	]
 	quest.72AAB40011000001.title: "一锭还是两锭"
 	quest.72AAB40011000001.quest_subtitle: "辨认航空用薄板"
@@ -5589,7 +6085,7 @@
 	quest.5CE11F6803ECFC83.title: "陶壶"
 	quest.5CE11F6803ECFC83.quest_subtitle: "随身带一口水"
 	quest.48F4F67F7CE0B7A9.quest_subtitle: "出发前先认路"
-	quest.1B05E693BBFE6443.quest_subtitle: "把炼钢接上电网"
+	quest.1B05E693BBFE6443.quest_subtitle: "从一穗小麦到四份面粉"
 	quest.72AAB60005000001.title: "带上渔具篮"
 	quest.72AAB60005000001.quest_subtitle: "五份茅草，两份黄麻纤维"
 	quest.72AAB60005000001.quest_desc: [
@@ -5764,4 +6260,61 @@
 	quest.04CBBF61E5ACDAD5.title: "生鸡蛋面和生米粉"
 	quest.61145C1D390AB6BB.quest_subtitle: "群峦生活的红葡萄和白葡萄"
 	quest.26E91EAA9E4DB9EF.title: "有机堆肥和沃土"
+	quest.7B339888D26E793E.title: "工程师锤和剪线钳"
+	quest.7E16777BC2F51A44.title: "第一座焦炉"
+	quest.2D7441C2B65BA37F.title: "第一桶杂酚油"
+	quest.2F2D53888136A19E.title: "两张工程师的台子"
+	quest.3216401F1B6C669A.title: "钢锭与脚手架"
+	quest.697A86EBB3FDC50C.title: "给电弧炉做电极"
+	quest.4B76274FC4069E8D.title: "从乙醇到工程塑胶板"
+	quest.3932DC5968DF0C33.title: "木制储物箱"
+	quest.01C4BFE307119D2B.title: "合金窑"
+	quest.03B7D89DD6AC9237.title: "流体泵"
+	quest.6A64F6EBAE7BFD8B.title: "流体管道"
+	quest.79A6AFA8ADE287D0.title: "外置加热器和坩埚"
+	quest.78FFB948EC6DF56A.title: "蓄电池背包"
+	quest.3BE6B2F8C725A33B.title: "伐木机械锯"
+	quest.69F961197D5DCA72.title: "左轮手枪"
+	quest.26BC95484D4DDCEF.title: "可折叠滑翔翼"
+	quest.6C30EA272020B7E0.title: "月壤与风化玄武岩"
+	quest.6C30EA272020B7E0.quest_subtitle: "整块进粉碎轮，碎块留给搅拌器"
+	quest.7FB7DE2F975A4095.quest_subtitle: "先做能自己驱动的那一只"
+	quest.4C3A07A84F7C25FE.quest_subtitle: "先把车停住，再去研究道岔"
+	quest.41DAAB831CADD8D6.title: "溜槽也能往上送"
+	quest.59D598D486914B1D.title: "智能溜槽"
+	quest.3EE9FAE53AF76B68.title: "安山隧道分走一件"
+	quest.61888AE6092F15D8.title: "黄铜隧道"
+	quest.26D1B97DFE73847E.title: "动力臂先选后放"
+	quest.752983EAD0DDBF03.title: "弹射置物台"
+	quest.01528A1A4E1B74CC.title: "列表和属性过滤器"
+	quest.64D8DCED4F349CA2.title: "机械动力的物品舱口"
+	quest.094D58277DD958E3.quest_subtitle: "先寄一根木棍"
+	quest.33318AF7E086B8E3.title: "打包机"
+	quest.024C7F4406D16A26.title: "理包机"
+	quest.3D212DF3C92D3A48.title: "货物蛙港"
+	quest.0521B9E491C0D01C.title: "邮箱与列车站点"
+	quest.343FF73154FB81F9.title: "仓储链接站"
+	quest.3134942B4B939CA6.title: "仓储发报机"
+	quest.25E42DD7011EAE24.title: "红石请求器"
+	quest.32778D39E6113B91.title: "工厂仪表"
+	quest.47855701499FB613.title: "动力活塞和活塞杆"
+	quest.28E17A2BBCF31633.title: "横着走的起重机"
+	quest.761A2980CF36CC0E.title: "绳索滑轮"
+	quest.790918B6292256FE.title: "矿车装配站"
+	quest.45C227A1327D347F.title: "黏着器"
+	quest.574AFF66679FF027.title: "先通两层楼"
+	quest.10E7BA2131CC0264.title: "时钟轴承"
+	quest.32972ACE7076CD4F.title: "风车轴承"
+	quest.6BF33599AF371658.title: "到位就亮的触点"
+	quest.6B370BF364CDDA3E.title: "可编程齿轮箱"
+	quest.20E251A41A35E400.title: "会走的动力钻头"
+	quest.55F5B1391DA681D5.title: "让动力锯去找树"
+	quest.0067038823493751.title: "跟车的机械手"
+	quest.02FEAFC709453F5E.title: "车上的原版箱子"
+	quest.498C0678E848015F.title: "保险库横着接，储罐竖着摆"
+	quest.7080738BD3CA6DEA.title: "棕色工具箱"
+	quest.3DBEC5FDBDA6531C.title: "木离合器"
+	quest.1597FFAC1D8851E8.title: "堆肥滚筒"
+	quest.1AB737C31EDC08D5.title: "曲轴和钢棒"
+	quest.4C915E1A95A2EB1A.title: "钢泵和钢制管道"
 }

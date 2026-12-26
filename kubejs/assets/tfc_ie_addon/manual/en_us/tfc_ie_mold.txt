@@ -1,0 +1,4 @@
+New Molds
+Oh sheet!
+<&sheet>Put the molds <link;blueprints;blueprint> on the <link;engineers_workbench;Engineer’s Workbench>. Select the sheet mold. Add three steel plates and the engineer’s wirecutters.<br>Fit the mold to a <link;metal_press;Metal Press> and check the recipe for your metal.<br>
+<&block>These are the sheet and rod molds. Use the rod mold for graphite electrodes. The block mold is unavailable in this pack.

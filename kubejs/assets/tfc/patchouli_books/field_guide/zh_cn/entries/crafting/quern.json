@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:spotlight",
-      "text": "群峦硫磺矿可用机械动力的动力磨石研磨，一份出四份硫磺粉。",
+      "text": "群峦硫磺矿可用机械动力的石磨研磨，一份出四份硫磺粉。",
       "item": "tfc:ore/sulfur"
     }
   ],

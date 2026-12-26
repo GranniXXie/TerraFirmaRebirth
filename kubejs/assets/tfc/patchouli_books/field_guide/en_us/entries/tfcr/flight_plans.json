@@ -8,17 +8,17 @@
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:camera",
-      "text": "Practice with a small assembled vehicle, unloaded. Hold right-click to frame it, left-click to select and save. Back up or change angle if needed.$(br2)Quests: right of the Physics Assembler in Aeronautics."
+      "text": "Hold right-click to frame an assembled cart. Left-click to shoot. Keep holding the camera. Press Tab, choose Save camera cache, enter a new name and click Confirm.$(br2)See Aeronautics."
     },
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:blueprint_manuscript",
-      "text": "Right-click the manuscript, pick the saved plan and confirm with the top-left arrow. Check the name. Reuse this manuscript, not a clipboard. A Blueprint Table is not a printer."
+      "text": "Right-click with the manuscript. Pick a local plan and confirm with the top-left arrow. Check the name. Reuse the manuscript for printing. A clipboard only copies the list."
     },
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:film_printer",
-      "text": "Insert the selected manuscript and blank film. Put a chest flush against the back or bottom, not diagonally. Press Start at top right. Supply the quoted materials. A clipboard can copy the list."
+      "text": "Insert the manuscript and blank film. Put a chest against the printer’s side, back or bottom. Click Start at top right. Supply the quoted materials. Add a second chest for large builds."
     },
     {
       "type": "patchouli:spotlight",

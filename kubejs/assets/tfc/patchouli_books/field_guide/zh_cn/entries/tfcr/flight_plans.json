@@ -8,17 +8,17 @@
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:camera",
-      "text": "拍摄已装配的物理结构。拿空载小车练习：长按右键取景，左键选中并保存。大型载具要退后换角度。$(br2)任务书：航空学 → 物理装配器右侧。"
+      "text": "拿已组装的空车试拍。长按右键取景，左键拍下。手持照相机按 Tab，点 Save camera cache，起个新名字，点 Confirm。$(br2)任务在「航空学」的物理组装器右侧。"
     },
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:blueprint_manuscript",
-      "text": "右键手稿，选本地蓝图，点左上角箭头确认。核对名称再放进打印机。$(br2)手稿可以复用。手稿不是剪贴板；蓝图桌也不是胶卷打印机。"
+      "text": "手持手稿右键，选本地蓝图，点左上角箭头确认。对一遍名字再拿去打印。$(br2)手稿能重复用。剪贴板只抄材料清单，打印时仍要放手稿。"
     },
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:film_printer",
-      "text": "手稿＋空胶卷 → 打印机。材料箱贴紧后面或底面，不能隔空或斜放。点右上角启动，看报价，按清单补料。剪贴板可抄清单。"
+      "text": "放入手稿和空胶卷。把材料箱紧贴胶卷打印机摆好，左右、背后、底下都行。点右上角启动，看报价再补料。大船一箱装不下，多贴一箱。"
     },
     {
       "type": "patchouli:spotlight",

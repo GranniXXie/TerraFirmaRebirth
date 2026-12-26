@@ -1,0 +1,4 @@
+Moldes nuevos
+Láminas y barras
+<&sheet>Coloca el <link;blueprints;plano> de moldes en la <link;engineers_workbench;mesa del ingeniero>. Elige el molde para láminas. Añade tres placas de acero y los cortacables del ingeniero.<br>Monta el molde en la <link;metal_press;prensa de metal> y comprueba la receta del metal que quieras usar.<br>
+<&block>Estos moldes sirven para láminas y barras. Para los electrodos de grafito usa el de barras. El molde para bloques está desactivado.

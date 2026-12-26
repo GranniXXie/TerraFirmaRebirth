@@ -1,7 +1,5 @@
 化工原料
-6.022x10²³
-并不是所有工程材料都像木头、石头和各种金属那样直白。想摸清你能用到的材料究竟有多丰富，对化学过程的基本了解必不可少。<br>
-<&fertilizer>§l硝石§r是一种碱盐，可以在<link;crusher;粉碎机>中处理§2砂岩§r获得。群峦世界中也能找到硝石矿，可以用手推磨加工。<br>
-它是生产<link;industrial_fluids;生物柴油;biodiesel>时的催化剂，也可以按上图所示用来制作肥料。<br>
-<&gunpowder> <&gunpowder_graphite> §l硫磺§r是一种粉末，产自某些矿石，在<link;mineral_deposits;矿床>中尤为常见。偶尔也能通过<link;crusher;粉碎>§2硫矿石§r或§2石英块§r得到。群峦世界中同样能找到硫磺矿，可以用手推磨加工。<br>
-<br>把硝石、硫磺和木炭混在一起就能做出火药——这可比从怪物尸体上搜刮科学多了。
+6.022×10²³
+先分清矿石和洗矿线的粗块。长得像，进的机器可不一样。<br>
+<&fertilizer>一份群峦硝石送进手推磨，能收 4 份粉。用<link;crusher;粉碎机>处理砂岩也有机会收硝石粉。做肥料要用它，生产<link;industrial_fluids;生物柴油;biodiesel>还要留一份当催化剂。<br>
+<&gunpowder> <&gunpowder_graphite> 群峦硫磺矿送进机械动力的石磨，每份出 4 份硫磺。<br>如果拿到洗矿附属的硫磺矿粗块，先用手推磨研成脏粉，再用水洗。<br>在<link;mineral_deposits;矿床>附近收集的材料也要先认准品种。换用<link;crusher;粉碎机>时，留意它的副产物。

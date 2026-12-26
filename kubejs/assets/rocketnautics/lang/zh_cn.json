@@ -20,7 +20,7 @@
   "tooltip.tfcr.sputnik.graph": "每刻执行一次 Lua 节点图，可读取传感器、",
   "tooltip.tfcr.sputnik.controls": "控制推进器、收发无线电数据等。",
   "tooltip.tfcr.sputnik.editor": "右键打开节点编辑器。",
-  "block.rocketnautics.rocket_thruster.summary": "持续供给_柴油、汽油或高功率生物燃油_。熔岩可以给喷气背包补充燃料，不能驱动这台发动机。",
+  "block.rocketnautics.rocket_thruster.summary": "持续供给_柴油、汽油或高十六烷值生物柴油_。普通生物柴油和熔岩都无法驱动这台发动机。熔岩留给喷气背包。",
   "block.rocketnautics.booster_thruster.summary": "在喷口背面连续放_煤炭块_。点火前调好推力，断开点火信号也不会中断燃烧。",
   "block.rocketnautics.rcs_thruster.funny": "想转个小弯，给个短脉冲就够了。",
   "block.rocketnautics.rcs_thruster.summary": "用相邻_红石信号_或电脑控制。高空的推力上限更高，无需连接压缩气管。",

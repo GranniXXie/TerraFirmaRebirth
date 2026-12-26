@@ -1,0 +1,5 @@
+Ingredientes químicos
+6,022×10²³
+Comprueba si tienes mena de TFC o trozos de la línea de lavado antes de elegir la máquina.<br>
+<&fertilizer>En el molino de mano, cada unidad de salitre de TFC da cuatro de polvo. Al procesar arenisca en la <link;crusher;trituradora> también puede salir salitre. Sirve para fertilizante y como catalizador del <link;industrial_fluids;biodiésel;biodiesel>.<br>
+<&gunpowder> <&gunpowder_graphite> La muela de Create da cuatro unidades de azufre por cada mena de azufre de TFC.<br>Si tienes trozos de azufre de la línea de lavado, usa el molino de mano y lava el polvo sucio.<br>Revisa lo que traes del <link;mineral_deposits;yacimiento>. Si usas la <link;crusher;trituradora>, reserva espacio para los subproductos.

@@ -42,7 +42,7 @@
     {
       "type": "patchouli:text",
       "title": "Metales y forja",
-      "text": "Recalcula las unidades de metal al cambiar la calidad del mineral para la aleación de andesita.$(br2)Comprueba el nivel de yunque de las piezas. Busca el prensado de polvo para los electrodos. Distingue los bloques de acero de la chapa.$(br2)$(l:tfcr/pack_changes#steel_parts)Cantidades de acero$()"
+      "text": "Calcula las unidades de mena para la aleación de andesita y comprueba el nivel del yunque.$(br2)La embotelladora da un electrodo con un molde para barras, 4 de polvo de grafito y un cubo de creosota. Recuperas el molde.$(br2)$(l:tfcr/pack_changes#steel_parts)Bloques de acero$()"
     },
     {
       "type": "patchouli:text",
@@ -52,12 +52,12 @@
     {
       "type": "patchouli:text",
       "title": "Integración de Create",
-      "text": "Empieza con un molino. Despeja la salida y procesa una pieza antes de alimentar la línea. Reserva otra salida para la chatarra.$(br2)Usa trenes en rutas largas. Consulta las misiones de estructuras móviles para grúas y cables, o los $(l:tfcr/flight_plans)planos$() para copiar vehículos."
+      "text": "Prueba la muela con una pieza y reserva una salida para los sobrantes.$(br2)Usa trenes para viajes largos. Para elevar una plataforma, busca la polea en «Artilugios móviles». Para bajar una cesta del dirigible, busca el cabrestante en «Aeronáutica». Para copiar la nave, consulta $(l:tfcr/flight_plans)Planos aéreos$()."
     },
     {
       "type": "patchouli:text",
       "title": "Aeronáutica y espacio",
-      "text": "Practica el montaje, el equilibrio y el aterrizaje con un globo pequeño. Añade hélices, aviónica y horarios. Evita la grava en el casco.$(br2)Para ir a la Luna calcula el empuje, el combustible y la vuelta. Revisa las recetas de titanio y roca lunar.$(br2)$(l:tfcr/flight_plans)Copiar un vehículo$()"
+      "text": "Practica el aterrizaje en globo. Evita la grava. En el mundo principal la presión cae a cero en Y 1800. Los globos y las hélices normales no llegan a la Luna.$(br2)Lleva un propulsor y combustible de vuelta. Reserva un regolito triturado. Junta otros cuatro y tritura el bloque entero para sacar polvo lunar.$(br2)$(l:tfcr/flight_plans)Copiar un vehículo$()"
     },
     {
       "type": "patchouli:text",

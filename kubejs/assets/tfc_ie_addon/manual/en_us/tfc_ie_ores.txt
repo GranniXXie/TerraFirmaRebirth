@@ -1,0 +1,5 @@
+New Ores
+Diggy diggy hole
+<&alu>Look for bauxite in sedimentary and metamorphic rocks for §laluminium§r. Try Y 48 to 100 near the surface or Y -64 to 32 at depth. Deeper veins have more rich ore.<br>
+<&lead>Use §llead§r for capacitors. Galena occurs in metamorphic and igneous rocks at Y 32 to 75 and Y -80 to 20.<br>
+<&uranium>For §luranium§r take a prospector's pick to metamorphic or extrusive igneous rock at Y -80 to 20. Uraninite leaves no loose surface samples. Uranium blocks can heat a <link;thermoelectric_generator;Thermoelectric Generator;start>.
