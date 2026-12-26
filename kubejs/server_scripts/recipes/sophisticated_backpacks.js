@@ -81,9 +81,6 @@ ServerEvents.recipes(event => {
 
 // JEI 隐藏（KubeJS 1.21 统一配方查看器事件，服务端脚本生效）
 RecipeViewerEvents.removeEntries('item', event => {
-    bannedBackpackUpgrades.forEach(id => {
-        event.remove(id)
-    })
-    // 气候站配方已被 FirmaLife HardCore 移除（地窖/温室改为自动检测），隐藏避免误导
-    event.remove('firmalife:climate_station')
+    // 地窖和温室已自动检测，气候站没有配方。
+    event.remove(bannedBackpackUpgrades.concat(['firmalife:climate_station']))
 })

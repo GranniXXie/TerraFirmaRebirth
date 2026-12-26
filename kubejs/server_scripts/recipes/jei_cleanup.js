@@ -33,8 +33,7 @@ RecipeViewerEvents.removeEntries('item', event => {
         'tracks:track_drive_wheel',
         'tracks:large_track_drive_wheel',
 
-        // 原版船/箱船/竹筏：包内用群峦船（5群峦木板合成，手持群峦箱子右键船升级箱船），
-        // 原版木板不可得，这批配方纯属误导性残留（下方枚举实现，不用正则）
+        // 造船走 FirmaCiv。下方枚举简易船和竹筏，保留旧存档中的船。
 
         // woodencog 动力桥接两件套：木制动力源白嫖应力、传动转换器与 c2tfc 应力转换器重复，
         // 配方已在 woodencog_fix.js 删除，藏掉避免误导
@@ -48,8 +47,6 @@ RecipeViewerEvents.removeEntries('item', event => {
         'minecraft:dried_kelp_block'
     ]
 
-    hidden.forEach(id => event.remove(id))
-
     // 木质讲台全系（TFC/AFC/Beneath）：枚举注册表，纯字符串匹配，杜绝正则谓词误判
     var itemReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
     var lecternCount = 0
@@ -61,16 +58,17 @@ RecipeViewerEvents.removeEntries('item', event => {
         var path = key.substring(colon + 1)
         // 讲台
         if ((ns == 'tfc' || ns == 'afc' || ns == 'beneath') && path.indexOf('wood/lectern/') == 0) {
-            event.remove(key)
+            hidden.push(key)
             lecternCount++
             return
         }
         // 原版船/箱船/竹筏：*_(chest_)boat 或 *_raft（竹筏）
         if ((ns == 'minecraft' && (/_(chest_)?boat$/.test(path) || /_raft$/.test(path))) ||
             ((ns == 'tfc' || ns == 'afc' || ns == 'beneath') && path.indexOf('wood/boat/') == 0)) {
-            event.remove(key)
+            hidden.push(key)
             boatCount++
         }
     })
+    event.remove(hidden)
     console.log('[TFCR] hidden: lecterns=' + lecternCount + ', simple boats=' + boatCount)
 })

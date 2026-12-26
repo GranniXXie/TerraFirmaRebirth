@@ -338,28 +338,3 @@ ServerEvents.recipes(event => {
         show_notification: false
     }).id('kubejs:mechanical_crafting/sulfur_hexafluoride_breaker')
 })
-
-// JEI 隐藏原版流体桶（本包不可得，显示会造成误导）
-RecipeViewerEvents.removeEntries('item', event => {
-    event.remove('minecraft:water_bucket')
-    event.remove('minecraft:milk_bucket')
-    event.remove('minecraft:lava_bucket')
-    event.remove('minecraft:powder_snow_bucket')
-    // 电力学变压器油桶同样不可得（合成已改用群峦木桶），一并隐藏
-    event.remove('electroenergetics:transformer_oil_bucket')
-})
-
-// woodencog 序列组装中间态物品：无名字/紫黑贴图，是动力锯与冲压工序的内部产物
-// ⚠️ 不用带斜杠正则（KubeJS 谓词转换会吞路径段导致误伤），枚举注册表 + 纯字符串匹配
-RecipeViewerEvents.removeEntries('item', event => {
-    var itemReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
-    var wcCount = 0
-    itemReg.forEach(item => {
-        var key = String(itemReg.getKey(item))
-        if (key.indexOf('woodencog:') == 0 && key.indexOf('unfinished') != -1) {
-            event.remove(key)
-            wcCount++
-        }
-    })
-    console.log('[TFCR] woodencog unfinished entries hidden: ' + wcCount)
-})
