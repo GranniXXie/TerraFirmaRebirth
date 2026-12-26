@@ -1,0 +1,35 @@
+{
+  "name": "石头铺面",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:rock/flagstones/basalt",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "路基铺完，拿石子、单块石砖或石板点一下，试试三种花样。铺哪一种，走起来都快 35%。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gneiss_flagstones",
+      "recipe": "rnr:crafting/flagstone/gneiss",
+      "title": "切石板",
+      "text": "两块同种的天然岩石，配凿子切出 16 块。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "pink_sandstone_flagstones",
+      "recipe": "rnr:crafting/flagstone/pink_sandstone",
+      "title": "砂岩也能切",
+      "text": "用一块平滑砂岩，能切出八块。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "玄武岩铺面",
+      "images": [
+        "rnr:textures/gui/book/sett_road.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 12
+}

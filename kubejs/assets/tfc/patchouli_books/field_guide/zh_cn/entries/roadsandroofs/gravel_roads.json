@@ -1,0 +1,24 @@
+{
+  "name": "砂砾路和碎石路",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:rock/gravel_road/chert",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gravel_fill",
+      "recipe": "rnr:crafting/gravel_fill/chert",
+      "title": "砂砾填充料",
+      "text": "往路基上填一层，移速加 15%。再填一层，用鹤嘴锄夯实，碎石路就有 35% 加成了。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "再压实一层",
+      "images": [
+        "rnr:textures/gui/book/macadam.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

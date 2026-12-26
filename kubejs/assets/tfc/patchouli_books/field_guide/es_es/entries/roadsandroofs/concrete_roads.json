@@ -1,0 +1,71 @@
+{
+  "name": "Camino de hormigón",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:concrete_road_panel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El hormigón intacto da un 55 % más de velocidad. Mientras está húmedo solo avanzas al 65 % de lo normal. Valla la obra antes de empezar. Tú sabes que hay que rodearla, tus vacas no."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Pavimento de hormigón",
+      "images": [
+        "rnr:textures/gui/book/concrete_road.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "concrete_powder",
+      "recipe": "rnr:crafting/concrete_powder",
+      "title": "Mezcla seca",
+      "text": "Dos porciones de base triturada y dos de cal dan una de mezcla. Prepara cinco para un cubo."
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "anchor": "limewater",
+      "recipe": "rnr:barrel/concrete_from_powder",
+      "title": "En el barril",
+      "text": "Usa 200 mB de agua dulce por porción. Cinco dan 1000 mB, justo un cubo de madera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Vierte un cubo sobre la base. La mezcla se extiende a las bases contiguas. Déjala fraguar un día. Alisa las pisadas con la azada de pico antes de que se seque."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Vierte sobre la base",
+      "images": [
+        "rnr:textures/gui/book/wet_concrete.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Una explanada grande se agrieta por el centro. Deja cuatro bloques entre juntas. Marca el quinto con la azada de pico mientras esté húmedo. Ningún bloque debe quedar a más de dos del borde o de una junta."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Juntas de control",
+      "images": [
+        "rnr:textures/gui/book/control_joints.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Presiona un ladrillo, una loseta o una piedra lisa sobre la superficie húmeda para dejar un dibujo. Esos bloques también sirven de juntas. Espera a que endurezca antes de tallar losas o escaleras."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Hormigón estampado",
+      "images": [
+        "rnr:textures/gui/book/faux_sett.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

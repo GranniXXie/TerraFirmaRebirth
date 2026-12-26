@@ -1,0 +1,20 @@
+{
+  "name": "Camino de zahorra",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:hoggin",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "anchor": "hoggin_mix",
+      "recipe": "rnr:crafting/hoggin_mix",
+      "title": "Mezcla de zahorra",
+      "text": "Mezcla grava, arena y una bola de arcilla para obtener ocho porciones. Se colocan sobre la base."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Da un 15 % más de velocidad, como una capa de grava. Si quieres añadir otra capa y apisonarla después, empieza con $(l:roadsandroofs/gravel_roads)grava$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

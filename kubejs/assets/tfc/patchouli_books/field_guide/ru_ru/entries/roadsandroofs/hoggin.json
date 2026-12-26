@@ -1,0 +1,20 @@
+{
+  "name": "Гравий с глиной",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:hoggin",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "anchor": "hoggin_mix",
+      "recipe": "rnr:crafting/hoggin_mix",
+      "title": "Смесь с глиной",
+      "text": "Смешайте по одной порции гравия, песка и глины. Получится восемь порций смеси для укладки на основание."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эта смесь даёт те же 15% к скорости, что и один слой гравия. Если потом захотите утрамбовать второй слой, выберите $(l:roadsandroofs/gravel_roads)гравий$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

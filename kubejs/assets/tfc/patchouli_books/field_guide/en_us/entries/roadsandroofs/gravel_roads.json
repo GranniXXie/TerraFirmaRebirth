@@ -1,0 +1,24 @@
+{
+  "name": "Gravel and macadam",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:rock/gravel_road/chert",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gravel_fill",
+      "recipe": "rnr:crafting/gravel_fill/chert",
+      "title": "Gravel fill",
+      "text": "One layer on a road base gives 15% more speed. Add another layer and tamp with a mattock for macadam and 35% more speed."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Tamp the top layer",
+      "images": [
+        "rnr:textures/gui/book/macadam.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

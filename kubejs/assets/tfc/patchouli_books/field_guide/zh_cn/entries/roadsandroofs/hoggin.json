@@ -1,0 +1,20 @@
+{
+  "name": "砂石路",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:hoggin",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "anchor": "hoggin_mix",
+      "recipe": "rnr:crafting/hoggin_mix",
+      "title": "砂石混合物",
+      "text": "砂砾、沙子、黏土球各一份，拌出八份。点路基就能铺。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "砂石路和单层砂砾路一样，移速加 15%。这段路打算以后再加铺一层？那就先选$(l:roadsandroofs/gravel_roads)砂砾路$()。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

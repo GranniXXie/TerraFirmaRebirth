@@ -1,0 +1,35 @@
+{
+  "name": "Stone paving",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:rock/flagstones/basalt",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use a loose rock, a brick item or a flagstone on the base. They give three patterns and the same 35% speed bonus."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gneiss_flagstones",
+      "recipe": "rnr:crafting/flagstone/gneiss",
+      "title": "Cutting flagstones",
+      "text": "A chisel and two matching raw stone blocks give 16 flagstones."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "pink_sandstone_flagstones",
+      "recipe": "rnr:crafting/flagstone/pink_sandstone",
+      "title": "Sandstone works too",
+      "text": "One smooth sandstone block gives eight flagstones."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Basalt setts",
+      "images": [
+        "rnr:textures/gui/book/sett_road.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 12
+}

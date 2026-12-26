@@ -1,0 +1,20 @@
+{
+  "name": "Hoggin",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:hoggin",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "anchor": "hoggin_mix",
+      "recipe": "rnr:crafting/hoggin_mix",
+      "title": "Hoggin mix",
+      "text": "Mix one gravel, one sand and one clay ball for eight portions. Apply to road bases."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hoggin gives 15% extra speed, just like a single layer of gravel. For an upgrade to macadam later, start with $(l:roadsandroofs/gravel_roads)gravel$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

@@ -1,0 +1,33 @@
+{
+  "name": "El primer camino",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:metal/mattock/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Elige un tramo llano. Apisona la tierra con la $(thing)azada de pico$(), coloca la $(thing)base triturada$() y usa encima el material de acabado. Prueba el camino hasta el agua antes de pavimentar la aldea entera."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "De tierra a camino",
+      "images": [
+        "rnr:textures/gui/book/path_building.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pulsa $(k:key.use) en tierra o césped. De lado verás que ha bajado un poco. ¿No cambia? Comprueba el modo del cincel. Usa el de alisar para el camino llano. Cámbialo para losas o escaleras."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Combina grava, una piedra suelta y un martillo. Obtendrás ocho porciones de base triturada. Aplica una en cada bloque apisonado. Reserva el relleno de grava para la capa siguiente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La $(l:roadsandroofs/gravel_roads)grava$() y la $(l:roadsandroofs/hoggin)mezcla con arcilla$() dan un 15 % más de velocidad. $(br2)El macadán y la $(l:roadsandroofs/stone_roads)piedra$(), un 35 %. $(br2)El $(l:roadsandroofs/concrete_roads)hormigón$() seco e intacto, un 55 %. En el húmedo te frenas."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

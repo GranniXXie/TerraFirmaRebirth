@@ -1,0 +1,33 @@
+{
+  "name": "Your first path",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:metal/mattock/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Start with a short, flat stretch. Tamp dirt with a $(thing)mattock$(), add $(thing)crushed base course$(), then use the surface material on the base. Try the walk to the water before paving the whole village."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "From dirt to road",
+      "images": [
+        "rnr:textures/gui/book/path_building.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use $(k:key.use) on dirt or grass. From the side you should see a small drop. No change? Check your chisel mode. Use the default smoothing mode for level roads. Switch for slabs or stairs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft gravel, a loose rock and a hammer together for eight $(thing)crushed base courses$(). Use one on each tamped block. Save gravel fill for the next layer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:roadsandroofs/gravel_roads)Gravel$() and $(l:roadsandroofs/hoggin)hoggin$() give 15% extra speed. $(br2)Macadam and $(l:roadsandroofs/stone_roads)stone$() give 35%. $(br2)Sound, dry $(l:roadsandroofs/concrete_roads)concrete$() gives 55%. Wet concrete slows you down."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

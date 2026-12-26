@@ -1,0 +1,71 @@
+{
+  "name": "浇混凝土路",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:concrete_road_panel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "完整的混凝土路让你快 55%。还湿着的时候，速度反而只剩平地的 65%。$(br2)动工前先围一圈栅栏。你知道要绕路，你家的牛可不知道。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "混凝土路",
+      "images": [
+        "rnr:textures/gui/book/concrete_road.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "concrete_powder",
+      "recipe": "rnr:crafting/concrete_powder",
+      "title": "干混凝土",
+      "text": "路基碎石和生石灰各两份，只拌出一份干混凝土。装满木桶要配五次。"
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "anchor": "limewater",
+      "recipe": "rnr:barrel/concrete_from_powder",
+      "title": "大桶拌料",
+      "text": "一份干料兑 200 mB 淡水。一次做五份，正好能用木桶舀走 1000 mB。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对着路基浇一桶，湿混凝土会顺着相连的路基摊开。留一天让它硬化。$(br2)有谁趁湿踩了脚印？趁还没干，拿鹤嘴锄抹平。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "从路基上开始浇",
+      "images": [
+        "rnr:textures/gui/book/wet_concrete.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一口气浇出大广场，中间容易裂。按四格一段来铺，第五格趁湿用鹤嘴锄划出控制缝。$(br2)检查一下，离边缘和缝都超过两格的地方就该补一道。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "混凝土控制接缝",
+      "images": [
+        "rnr:textures/gui/book/control_joints.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "想铺出石路的样子，也可以在湿混凝土上按石砖、石板或平滑岩石压出花纹。压花的位置也能代替控制缝。等完全干透，再拿凿子修台阶。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "压花路面",
+      "images": [
+        "rnr:textures/gui/book/faux_sett.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

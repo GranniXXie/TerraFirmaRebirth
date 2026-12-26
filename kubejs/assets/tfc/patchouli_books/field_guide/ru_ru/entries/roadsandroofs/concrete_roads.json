@@ -1,0 +1,71 @@
+{
+  "name": "Бетонная дорога",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:concrete_road_panel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Целый бетон даёт 55% к скорости. На сыром бетоне остаётся лишь 65% обычной скорости. Сначала поставьте ограду. Вы-то обойдёте стройку, а коровы вряд ли."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Бетонное покрытие",
+      "images": [
+        "rnr:textures/gui/book/concrete_road.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "concrete_powder",
+      "recipe": "rnr:crafting/concrete_powder",
+      "title": "Сухая смесь",
+      "text": "Из двух порций щебня и двух порций извести выйдет одна смесь. На ведро нужно пять."
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "anchor": "limewater",
+      "recipe": "rnr:barrel/concrete_from_powder",
+      "title": "Замес в бочке",
+      "text": "На порцию нужно 200 мВ пресной воды. Пять порций дадут 1 000 мВ, полное деревянное ведро."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Вылейте ведро на основание. Смесь растечётся на соседние участки основания. Оставьте на сутки. Пока бетон сырой, следы можно загладить киркой-мотыгой."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Начало заливки",
+      "images": [
+        "rnr:textures/gui/book/wet_concrete.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В центре большой площадки бетон трескается. Оставляйте по четыре блока между швами. На пятом проведите шов киркой-мотыгой по сырому бетону. До края или шва от любой точки должно быть не больше двух блоков."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Усадочные швы",
+      "images": [
+        "rnr:textures/gui/book/control_joints.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На сыром бетоне можно отпечатать рисунок кирпича, плитки или гладкого камня. Такие места работают и как швы. Плиты и ступени высекайте долотом после застывания."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Бетон с оттиском",
+      "images": [
+        "rnr:textures/gui/book/faux_sett.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

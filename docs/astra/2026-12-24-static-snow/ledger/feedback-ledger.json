@@ -2444,16 +2444,17 @@
       "codex_evidence_status": "待补证",
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/roads.md"
       ],
-      "resolution_or_next_step": "区分制作路基、压实与铺路。重复压低见 F079。"
+      "resolution_or_next_step": "平滑模式下实测锻铁鹤嘴锄能夯泥土，路基上连续两层砂砾填充料再夯，速度由 1.15 提升到 1.35。另记已成型道路改形 F079。"
     },
     {
       "id": "F120",

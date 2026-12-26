@@ -1,0 +1,71 @@
+{
+  "name": "Pouring a concrete road",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:concrete_road_panel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Intact concrete adds 55% to walking speed. While wet it cuts you to 65% of normal speed. Fence off the work first. You know to walk around it. Your cows don’t."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Concrete road",
+      "images": [
+        "rnr:textures/gui/book/concrete_road.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "concrete_powder",
+      "recipe": "rnr:crafting/concrete_powder",
+      "title": "Dry mix",
+      "text": "Two crushed base courses and two lime give one mix. Make five for a bucket."
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "anchor": "limewater",
+      "recipe": "rnr:barrel/concrete_from_powder",
+      "title": "Mixing in a barrel",
+      "text": "Use 200 mB of fresh water per mix. Five mixes make 1,000 mB, one full wooden bucket."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pour a bucket on a road base. Wet concrete spreads to adjoining bases. Allow a day for it to set. Smooth any footprints with the mattock while it’s wet."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Pour onto the base",
+      "images": [
+        "rnr:textures/gui/book/wet_concrete.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A big unbroken square cracks in the middle. Leave four blocks between joints. Use a mattock on the fifth while it’s wet. No block should sit more than two blocks from the nearest edge or joint."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Control joints",
+      "images": [
+        "rnr:textures/gui/book/control_joints.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Press a brick, flagstone or smooth stone into the wet surface to leave a pattern. Those blocks also act as joints. Wait for the concrete to harden before chiselling slabs or stairs."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Stamped concrete",
+      "images": [
+        "rnr:textures/gui/book/faux_sett.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

@@ -1,0 +1,33 @@
+{
+  "name": "第一段路",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:metal/mattock/bismuth_bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "挑一小段平地。先拿$(thing)鹤嘴锄$()夯低泥土，再铺$(thing)路基碎石$()。最后一层随你挑，拿手里的材料点路基就能铺上。$(br2)先从门口铺到水边试试。想好了再修整条路，能少拆不少方块。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "从泥地到路面",
+      "images": [
+        "rnr:textures/gui/book/path_building.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对着泥土或草方块按$(k:key.use)。从侧面看，夯过的土会矮一截。$(br2)没反应就先检查凿子模式。铺平路用默认的平滑模式。做台阶或楼梯时再换。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一份砂砾、一颗石子和一把锤子，能敲出八份$(thing)路基碎石$()。拿在手里，逐格点夯过的地面。$(br2)砂砾填充料是下一层才用的，别和路基碎石弄混了。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:roadsandroofs/gravel_roads)砂砾路$()和$(l:roadsandroofs/hoggin)砂石路$()快 15%。$(br2)压实的碎石路和$(l:roadsandroofs/stone_roads)石路$()快 35%。$(br2)$(l:roadsandroofs/concrete_roads)混凝土路$()硬化完好后快 55%。还没干时走上去可就慢了。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

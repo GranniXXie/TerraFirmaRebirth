@@ -1,0 +1,35 @@
+{
+  "name": "Pavimento de piedra",
+  "category": "tfc:roadsandroofs",
+  "icon": "rnr:rock/flagstones/basalt",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Prueba una piedra suelta, un ladrillo individual y una loseta sobre la base. Tres dibujos distintos, el mismo 35 % más de velocidad."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gneiss_flagstones",
+      "recipe": "rnr:crafting/flagstone/gneiss",
+      "title": "Cortar losetas",
+      "text": "Un cincel y dos bloques de la misma roca en bruto dan 16 losetas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "pink_sandstone_flagstones",
+      "recipe": "rnr:crafting/flagstone/pink_sandstone",
+      "title": "También con arenisca",
+      "text": "Un bloque de arenisca lisa da ocho losetas."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Adoquines de basalto",
+      "images": [
+        "rnr:textures/gui/book/sett_road.png"
+      ],
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 12
+}
