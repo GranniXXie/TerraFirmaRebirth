@@ -1,0 +1,2323 @@
+[
+  {
+    "name": "0Pack2Reload-NeoForge-1.21.1-1.0.1.jar",
+    "sha256": "a0c5e1558db5c5bab7547cfe68f75b84ddaad3abcbe7b6a0eb72238e61ff610d",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 923755,
+    "id": 6786683,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/opack2reload/files/6786683"
+  },
+  {
+    "name": "AdvancedTFCTech-NeoForge-1.21.1-3.3.jar",
+    "sha256": "43f10f179dfa4410d0fe2fac9e824d0b5367b784bc5d9d78993dda51271b641a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 862559,
+    "id": 8479012,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/advanced-tfc-tech-unofficial/files/8479012"
+  },
+  {
+    "name": "aero_addition-1.0.2.jar",
+    "sha256": "2d8a0280c55d12f81a0469b831e3487e557a9cc66cc05c81b1b24cef9b4a2e34",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1539472,
+    "id": 8103056,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aeronautics-addition/files/8103056"
+  },
+  {
+    "name": "aero_cam_sync-1.3.6.jar",
+    "sha256": "9cf4f2b8def02922b9ad10cbf1be444c998bb1dded8febe16d1745ae129eced6",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1526820,
+    "id": 8549361,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync/files/8549361"
+  },
+  {
+    "name": "aeronautical_diesel-1.2.1.jar",
+    "sha256": "f648f401deac94dbfed0eaa9b0d6eb29e55c506e89ff846241d5400f12f7e5f9",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1640042,
+    "id": 10542003,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aeronautical-diesel/files/10542003"
+  },
+  {
+    "name": "aeronautics_modernui_compat-1.0.1.jar",
+    "sha256": "f8b58a0a28b9ed8c6604e75cad7fb021660b33dc6bd2643d1fcb13dd93216f42",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1657903,
+    "id": 8675958,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aeronautics-modernui-compat/files/8675958"
+  },
+  {
+    "name": "aeronauticshotairfix-1.1.0.jar",
+    "sha256": "7e14856a11b1df80e8d44c0a6b32c0bdcd8d61c1f126e8405bd298e8cbfb680a",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1633376,
+    "id": 8654146,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aeronautics-hot-air-fix/files/8654146"
+  },
+  {
+    "name": "aeroworks-1.5.0.jar",
+    "sha256": "30bad4bf907ee5ae2849de163634cf9a5bc8507bb4b12d7d291c59f3265d7bad",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1522473,
+    "id": 8743051,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeroworks/files/8743051"
+  },
+  {
+    "name": "afc-2.1.4-1.21.1.jar",
+    "sha256": "5f0a715ed520f5082cc5a396ef13ffc23b6dcd567a8d92606ba5f4770c9af704",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 877545,
+    "id": 10096053,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/arborfirmacraft/files/10096053"
+  },
+  {
+    "name": "ahandfulofacorns-1.21.1-1.2.jar",
+    "sha256": "1c8114ddaf2c57c8fdbd9453f41e030b38075c1b5bf3407125766c606f57b4e9",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1473091,
+    "id": 8661080,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/a-handful-of-acorns/files/8661080"
+  },
+  {
+    "name": "airshiptimetable-0.2.0.jar",
+    "sha256": "a8d956cb6882218062be69af5bd02ecf8a5ff490d27b646a2145cfee250cf737",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1879546,
+    "id": 10363582,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-airship-timetable/files/10363582"
+  },
+  {
+    "name": "alltheleaks-1.1.12+1.21.1-neoforge.jar",
+    "sha256": "ca64ec07c29cadb0e7703e993fbaad26029ebc4203626d2638aefe989e5be74f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1091339,
+    "id": 8648639,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks/files/8648639"
+  },
+  {
+    "name": "AmbienceMini-1.21.1-2.7.10.jar",
+    "sha256": "cfaf1e243d4ce5e693dcf8b393f416af6282055ac81ee6592ea0ecc30953ac52",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1311926,
+    "id": 8515427,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ambience-mini/files/8515427"
+  },
+  {
+    "name": "architectury-13.0.11-neoforge.jar",
+    "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 419699,
+    "id": 8492726,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api/files/8492726"
+  },
+  {
+    "name": "AsyncParticles-21.1.4.2+1.21.1.jar",
+    "sha256": "14ee75f8cd028df0a08c929f3486fe8cd4e25af3b4670afbe0db9e7ca651d984",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1215753,
+    "id": 8761025,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/asyncparticles/files/8761025"
+  },
+  {
+    "name": "baguettelib-1.21.1-NeoForge-2.0.9.jar",
+    "sha256": "5d1a394e28b9b18f8b7a6fe76005136d0e9c0339657e8ee5f44e462a9dd14b0d",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1264423,
+    "id": 10406611,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/baguettelib/files/10406611"
+  },
+  {
+    "name": "ballastmod-0.1.1.jar",
+    "sha256": "7200de0da7fc271f51e7e1d7c436228d8b1f95114c58ff9c4dc82622786be699",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1532013,
+    "id": 8870309,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-ballast/files/8870309"
+  },
+  {
+    "name": "Barrels_2012-NeoForge-1.21.1-3.0.0.jar",
+    "sha256": "1b2296a2c7144e03242bd2cb4f52c957588361f258c8371f74ca2e1e5641e472",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 662156,
+    "id": 7255234,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/barrels-2012/files/7255234"
+  },
+  {
+    "name": "Beneath-NeoForge-1.21.1-2.0.5.jar",
+    "sha256": "48234d9d30536f3045ed2aef85aa02efcf360b362b408becc5207e49354ba11a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1113980,
+    "id": 9399641,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/beneath/files/9399641"
+  },
+  {
+    "name": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
+    "sha256": "60b548bef04a2f0e1da686ee9035c2e3d4ed0459a17d7a4836fc26af6de6b60e",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 272515,
+    "id": 5850587,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/better-advancements/files/5850587"
+  },
+  {
+    "name": "bigcontraptions-neoforge-1.0.jar",
+    "sha256": "7ed381abb65639833e8ddb708124c60387823cf3db95bdadc5fceb1b5c37fec8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 877334,
+    "id": 7073839,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-big-contraptions/files/7073839"
+  },
+  {
+    "name": "BlockRunner-v21.1.2-1.21.1-NeoForge.jar",
+    "sha256": "ff337de308c0ac97f15cb774c08e28a009288eca6c5aaa25c898d0f698bae75c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 442842,
+    "id": 6215039,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/block-runner/files/6215039"
+  },
+  {
+    "name": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+    "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 228525,
+    "id": 7606240,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bookshelf/files/7606240"
+  },
+  {
+    "name": "burningblock-1.0.0.jar",
+    "sha256": "eecb87995548ab53f759f961b784a4625ee25397c0d1dfba1194ed0a6bd31e9b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1388422,
+    "id": 7242177,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/burning-block/files/7242177"
+  },
+  {
+    "name": "burningblocktfc-1.0.0.jar",
+    "sha256": "3d3c7c4d0bf0dad60ff29040d7f18b8b9956b6b10f4b3148d539c3c355eb5580",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1388439,
+    "id": 7242241,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/burning-block-tfc/files/7242241"
+  },
+  {
+    "name": "byepregen-1.21.1-1.1.2.1.jar",
+    "sha256": "096589b0722cd1718970e3e6367d3ceba03678b6e4856a214dfc2bb2656a8e65",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1567378,
+    "id": 8767046,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bye-pregen/files/8767046"
+  },
+  {
+    "name": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar",
+    "sha256": "67fe384ae84f947e999a02ebde5f5e7de3a632803304a625beee9c4268509a76",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 533097,
+    "id": 8646869,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/c2me/files/8646869"
+  },
+  {
+    "name": "c2tfc-1.1.0-1.21.1.jar",
+    "sha256": "83d57c725b5d4a6d1f62bd6b2c792982a2a6924adf9bf9ffdd7c80d52feb7d7a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1481933,
+    "id": 8638215,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/torque-link-create-to-tfc/files/8638215"
+  },
+  {
+    "name": "cablecars-1.1.2.jar",
+    "sha256": "e11e7b037ad7fdc172c4cc374b0aa424e0ebe8a79092eedd19c011df0951c4a8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1691619,
+    "id": 9849211,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-cablecars/files/9849211"
+  },
+  {
+    "name": "cacophony-0.1.0-1.21.1.jar",
+    "sha256": "a326f58e49915ef1a22e859b4ddcf46cc0a101bdcb2cad6f95b14f9f5701440c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1629976,
+    "id": 8566679,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cacophony-tfc/files/8566679"
+  },
+  {
+    "name": "carryon-neoforge-1.21.1-2.2.8.jar",
+    "sha256": "de96ef570ae18bdc32d9a9a02e5ff90dfffaf1e04fe3dbe4c8989d7cdb3285b8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 274259,
+    "id": 10506458,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/carry-on/files/10506458"
+  },
+  {
+    "name": "CastIronGrill-NeoForge-1.21.1-3.1-tfc4.2.16-fix.jar",
+    "sha256": "d3a0ebf73ae36ad086cba2d904f8e21fdcaa64850cb6b71ad764c37980424e1c",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "catalyst-0.17.0.jar",
+    "sha256": "e7b61771e6d0dec95814037f61af3e7afd58e5c972d12ab87ca014a1510d3c12",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1620723,
+    "id": 8544138,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-catalyst/files/8544138"
+  },
+  {
+    "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+    "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "LicenseRef-CCPL",
+    "url": "https://modrinth.com/mod/cc-tweaked/version/2jhB1Ii4"
+  },
+  {
+    "name": "cc_sable-neoforge-1.3.4.jar",
+    "sha256": "7504abc1666a03e25ee2b8f99c352571b84edc5f85db24fa492d7b70d77adfeb",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1475663,
+    "id": 8081540,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cc-sable/files/8081540"
+  },
+  {
+    "name": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
+    "sha256": "e78571c5c794e0fa6499331dd1b3ae9171f2f4af1b3b6a814343c5fadca04cbd",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 656214,
+    "id": 8232436,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cccbridge/files/8232436"
+  },
+  {
+    "name": "cdgoillakes-3.0.0.jar",
+    "sha256": "d24e759fb3c89940b192469245fb8cc4fffa931c8df175da9705d94336433655",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1880350,
+    "id": 10364089,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/createundergroundoildeposits/files/10364089"
+  },
+  {
+    "name": "chat_heads-0.15.7-neoforge-1.21.jar",
+    "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 407206,
+    "id": 8642154,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/chat-heads/files/8642154"
+  },
+  {
+    "name": "Chunky-NeoForge-1.4.23.jar",
+    "sha256": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 485681,
+    "id": 6383261,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge/files/6383261"
+  },
+  {
+    "name": "citadel-2.7.1-1.21.1.jar",
+    "sha256": "a2d4c5dd17375090467db9f66d2aae41e17cb0b324902534580078bd23944925",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 331936,
+    "id": 8458935,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/citadel/files/8458935"
+  },
+  {
+    "name": "climbable_ropes-2.2.3.jar",
+    "sha256": "d227c3206393c86f03599df3c5336bb66846738496c39e95f7c7de1843524c3d",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1528764,
+    "id": 9733043,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-climbable-ropes/files/9733043"
+  },
+  {
+    "name": "cloth-config-15.0.140-neoforge.jar",
+    "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 348521,
+    "id": 5729127,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/5729127"
+  },
+  {
+    "name": "ColdSweat-2.4.5.jar",
+    "sha256": "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 506194,
+    "id": 9391557,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cold-sweat/files/9391557"
+  },
+  {
+    "name": "coldsweat_altitude-0.8.2.jar",
+    "sha256": "425f22d0157b7a87bc635e8b518fb34194229aeab82ce2c8ac819ed3748d27ec",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1528631,
+    "id": 9409293,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cold-sweat-altitude/files/9409293"
+  },
+  {
+    "name": "colorwheel-neoforge-1.3.3+mc1.21.1.jar",
+    "sha256": "41674df89ec29fed6ec5518a8a9029c88a2ecd6cfbd82193772146dd7cd6259a",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1254143,
+    "id": 10058304,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/colorwheel/files/10058304",
+    "downloadName": "colorwheel-neoforge-1.3.3-mc1.21.1.jar"
+  },
+  {
+    "name": "connector-2.0.0-beta.17+1.21.1-full.jar",
+    "sha256": "5a4ad10e57b8b1690832d9b77fc488fbe5e7cf41ac5a90d9f569bd78fbea25be",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 890127,
+    "id": 8654089,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sinytra-connector/files/8654089"
+  },
+  {
+    "name": "continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
+    "sha256": "324b943f53b7843c225426ea0f4313f6bba8d4218f0dd76b872d55bcf22aa227",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1377279,
+    "id": 7178602,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/neocontinuity/files/7178602"
+  },
+  {
+    "name": "Controlling-neoforge-1.21.1-19.0.5.jar",
+    "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 250398,
+    "id": 6368976,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/controlling/files/6368976"
+  },
+  {
+    "name": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
+    "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 968398,
+    "id": 9504789,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/copycats/files/9504789",
+    "downloadName": "copycats-3.0.11-mc.1.21.1-neoforge.jar"
+  },
+  {
+    "name": "coralstfc-1.21.1-neoforge-1.0.3.jar",
+    "sha256": "c20119aea119c0f477fd259de4150f6b607b1b4d9665e595aa1dbd24e2bbd3d2",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 950924,
+    "id": 7883936,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corals-tfc/files/7883936"
+  },
+  {
+    "name": "coroutil-neoforge-1.21.0-1.3.8.jar",
+    "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 237749,
+    "id": 5622966,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/coroutil/files/5622966"
+  },
+  {
+    "name": "corpse-neoforge-1.21.1-1.1.22.jar",
+    "sha256": "3733d86452b9ac572e924c2946e15e6b7052cc8fc990911f1c79b36ac3651b9f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 316582,
+    "id": 9289316,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corpse/files/9289316"
+  },
+  {
+    "name": "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+    "sha256": "0236bda4df5f57e708431278b355034f8f318492909809bd20945c393f5fc918",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1138130,
+    "id": 9541624,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corpse-x-curios-api-compat/files/9541624"
+  },
+  {
+    "name": "cosmonautics-26.12.310.jar",
+    "sha256": "3f746985724f18159d55eec18ad226c69b32a0b9077e11cbf6f5245f0c54d950",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1595491,
+    "id": 10195088,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-cosmonautics/files/10195088"
+  },
+  {
+    "name": "create-1.21.1-6.0.10.jar",
+    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 328085,
+    "id": 7963363,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create/files/7963363"
+  },
+  {
+    "name": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+    "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 676721,
+    "id": 9711672,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics/files/9711672"
+  },
+  {
+    "name": "create-aeronautics-camera-neoforge-1.21.1-0.1.0.jar",
+    "sha256": "a3c8edb7cdecd3ee973f8a11b5f30474e005b605fd6d93ef51a0f5668faab87c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1878993,
+    "id": 10351029,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-camera/files/10351029"
+  },
+  {
+    "name": "create-aeronautics-lift-patch-1.1.0.jar",
+    "sha256": "1c88ad4acec065ded70d991f4788a445b8dbe4b5493d28d62be346b5d7ea3b3e",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1527553,
+    "id": 8004030,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-lift-patch/files/8004030"
+  },
+  {
+    "name": "create-animal-harness-0.2.0.jar",
+    "sha256": "f121f77ed0ad98703043100e3d76fbb724c824d068f195a4288dc48846325aec",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1837400,
+    "id": 10049641,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-animal-harness/files/10049641"
+  },
+  {
+    "name": "create-odometer-neoforge-1.21.1-1.3.0.jar",
+    "sha256": "db63e64d74009c97eb83e3a5deb267753330ed69cdc8f901594a6ff1af373b6c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1731093,
+    "id": 10530550,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-odometer/files/10530550"
+  },
+  {
+    "name": "create-pickywheels-tfc-wind-0.1.0.jar",
+    "sha256": "b726a69c3f12c724eb5f87e6d272cec90f4733660e8a6147c39b52ebe1ad3535",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1654461,
+    "id": 8658567,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-picky-wheels-tfc-wind/files/8658567"
+  },
+  {
+    "name": "create_aeronautics_automated_logistics-0.7.0.jar",
+    "sha256": "a7f1519f19b54363de387381e0e37192e0a5929c5f72d8e778425c1a39496956",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1537420,
+    "id": 9184782,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-automated-logistics/files/9184782"
+  },
+  {
+    "name": "create_aeronautics_roller_fix-1.0.4-neoforge-1.21.1.jar",
+    "sha256": "032de2040e487a2f61dcee38299d1a50f8be45383ac9fc1001ff713800381b9e",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1557241,
+    "id": 8621510,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-mechanical-roller-fix/files/8621510"
+  },
+  {
+    "name": "create_aeronautics_throwable_rope_connector-0.5.1.jar",
+    "sha256": "3e4347a707d67b6915107986f2c3f9a32aef4fe54be9664a7a068d709852d584",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1529882,
+    "id": 9781672,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-throwable-rope-connector/files/9781672"
+  },
+  {
+    "name": "create_aeronautics_transmission_linkage-0.2.9.jar",
+    "sha256": "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1548056,
+    "id": 9392020,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-transmission-linkage/files/9392020"
+  },
+  {
+    "name": "create_avionics-neoforge-1.21.1-0.8.3.jar",
+    "sha256": "7670e1a1f1b2946965a70ded1984cca95f0b593e50b9210ad28c068fc0b3fe65",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1539942,
+    "id": 10526245,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-avionics/files/10526245"
+  },
+  {
+    "name": "create_cold_sweat-1.1.2.jar",
+    "sha256": "7b9260cef82a343e68c7fdbbfd8a955c1cf3bdf1f52b09989ca7971e3cce1224",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1184450,
+    "id": 7214552,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-cold-sweat/files/7214552"
+  },
+  {
+    "name": "create_connected-1.3.4-mc1.21.1.jar",
+    "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 947914,
+    "id": 9868814,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-connected/files/9868814"
+  },
+  {
+    "name": "createaeronauticscurios-neoforge-1.21.1-2.4.jar",
+    "sha256": "9d8e112ec7d8d90fff211d9e182f12bae3ab097e3de377301fbd0f94694c1b45",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1532334,
+    "id": 10353413,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-x-curios-api-compat/files/10353413"
+  },
+  {
+    "name": "createbetterfps-1.21.1-1.1.6.jar",
+    "sha256": "110ae388b2123efecaa8f7a61f5ae4080e351bd96a3e2a6d16e5aa02fb42bec0",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1217518,
+    "id": 10136007,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-better-fps/files/10136007"
+  },
+  {
+    "name": "createdieselgenerators-1.21.1-1.3.16.jar",
+    "sha256": "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 869316,
+    "id": 9739370,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators/files/9739370"
+  },
+  {
+    "name": "CreateEntityControl-0.6.16.10-6.0.x-neoforge-1.21.1.jar",
+    "sha256": "f4bc19c3cc386ac8bf2b777954cf47ec1eafc63846dfe5074d05fe2e09a5d49a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1256076,
+    "id": 8658204,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-entitycontroller/files/8658204"
+  },
+  {
+    "name": "CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar",
+    "sha256": "062a395d87f8526bb441d03f47570c72852260e8eff7b7d1c7943d9bf165f267",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1352204,
+    "id": 9882715,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-fast-schematiccannon/files/9882715"
+  },
+  {
+    "name": "createliquidfuel-3.0.0-1.21.1.jar",
+    "sha256": "e1851b34916270a7b400b6a123df34f90f5b525f3c7d7b1a50d4f6dd870bc103",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 840734,
+    "id": 8812977,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-liquid-fuel/files/8812977"
+  },
+  {
+    "name": "createoreexcavation-1.21-1.6.8.jar",
+    "sha256": "d3a2e1a6e65de7e50ae9e279de399b6535da407abc8e6b4688a56f2e461aab99",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 649832,
+    "id": 7199305,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-ore-excavation/files/7199305"
+  },
+  {
+    "name": "createpickywheels-neoforge-1.21.1-6.0.9-6.jar",
+    "sha256": "01e68517cd830a1c80363c2cfaa35b354c0ae15721fac97c02b118aec5f7564a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 866839,
+    "id": 7893094,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-picky-waterwheels/files/7893094"
+  },
+  {
+    "name": "createpowertrain-0.3.1-release.jar",
+    "sha256": "e34169069234938b8d0423d7e3425ebf5113999f0354c3e35b72d4dcbdffa80c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1846675,
+    "id": 10143346,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-powertrain/files/10143346"
+  },
+  {
+    "name": "CreateSableOptimization-0.1.3-tfcr.1.jar",
+    "sha256": "56ed50a5a52897ea2002a2e10e4b6db926a9a43c27a5951bb99a110f9ea62650",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "createschematicchecker-3.34.78-6.0-neoforge-1.21.1.jar",
+    "sha256": "96a28f01ffb304e32413056e5ceda04130dd1b8be2f04916a70423f3fcd10753",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1357430,
+    "id": 10516412,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-schematicchecker/files/10516412"
+  },
+  {
+    "name": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+    "sha256": "680848c9288935d4458524b98bff0114dd46827e0938734dcb64190bb1b204cf",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 257814,
+    "id": 10385702,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/creativecore/files/10385702"
+  },
+  {
+    "name": "cuisinedelight-1.2.11.jar",
+    "sha256": "cb010dfcccb775c291530b52855a60408c4693d846d8da97e3d7f140dd04f819",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 893541,
+    "id": 10157603,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cuisine-delight/files/10157603"
+  },
+  {
+    "name": "cuisinetfc-1.4.2-1.21.1.jar",
+    "sha256": "81cd2a0b486bba9e746f8a6e50b7b225b447695396b6ccf55671b57962c095ed",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1307435,
+    "id": 8849638,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cuisine-tfc/files/8849638"
+  },
+  {
+    "name": "curios-neoforge-9.6.1+1.21.1.jar",
+    "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 309927,
+    "id": 9806453,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/curios/files/9806453",
+    "downloadName": "curios-neoforge-9.6.1-1.21.1.jar"
+  },
+  {
+    "name": "CustomSkinLoader_Universal-15.0.1.jar",
+    "sha256": "026d8b38ea93edccd647f60568193e79801a377b7bd4e916dcfc0d5482b767fc",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 286924,
+    "id": 8291183,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/customskinloader/files/8291183"
+  },
+  {
+    "name": "dashpanels-2.1+neoforge1.21.1.jar",
+    "sha256": "2598d248c4820d58c5fb7e19ddf2106960d758b6ff7c419aa4bc57e176b2540b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1585610,
+    "id": 8592505,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dashpanels/files/8592505"
+  },
+  {
+    "name": "deployer_got_dizzy-0.1.2.jar",
+    "sha256": "0ff774efc6baf2a568a91e169893236b5a4765ad25e28a6ab27eab51e57faf5a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1544067,
+    "id": 8094798,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aeronautics-deployer-direction-fix/files/8094798"
+  },
+  {
+    "name": "diegesis-neoforge-1.21.1-1.0.0-beta.28.jar",
+    "sha256": "d310e6fc0b1cf752d1207ab2c051996ce535ba6a4f9fab1795fb2c4ba10a61d8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1790227,
+    "id": 10422014,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/diegesis/files/10422014"
+  },
+  {
+    "name": "dieselcompat-1.0.0.jar",
+    "sha256": "bbb7a2bb47e233e70b9ea8b9898ad78ed3c7e12406d32f7733f6d3159ffd63e0",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1602539,
+    "id": 8394202,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-compat-ie-diesel-generator/files/8394202"
+  },
+  {
+    "name": "drivebywire-0.3.0.jar",
+    "sha256": "256600adcd4c811dba480752d76048a053760038ff0a45b37d5d3a0164145f8f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1520378,
+    "id": 8247104,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/drive-by-wire-with-sable/files/8247104"
+  },
+  {
+    "name": "drivebywire-typewriter-1.2.0.jar",
+    "sha256": "8be920ebdce22666a96e85ae5ac3f359064cfdfcc3a950d1d6589329bebbc43c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1558687,
+    "id": 8887381,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/drive-by-wire-typewriter/files/8887381"
+  },
+  {
+    "name": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+    "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 335493,
+    "id": 7546938,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dynamic-fps/files/7546938"
+  },
+  {
+    "name": "e33chat-NeoForge-1.21.1-2.4.17.jar",
+    "sha256": "e10b7831ce4f2f8ed51229eed6491d77eb61c74fa4f2a2bc58e681e89743c97f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1599940,
+    "id": 9045898,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/e33chat/files/9045898"
+  },
+  {
+    "name": "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar",
+    "sha256": "a967801992de8e22879369cc2ce2dc8abbee7c5c773ec97b29db7e27aee235c8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1118306,
+    "id": 10399774,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ecliptic-seasons/files/10399774"
+  },
+  {
+    "name": "EclipticSeasons-VoxyCompact-1.21.1-neoforge-0.2.14-alpha-v3-2.jar",
+    "sha256": "ea9bbc2be1b05a595ee37dbe283c14aba07cad11fa08163548e873b6bd9ba24d",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1519898,
+    "id": 9527249,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ecliptic-seasons-voxy-compact/files/9527249"
+  },
+  {
+    "name": "electroenergetics-1.1.1-TFCR.jar",
+    "sha256": "09ca2425f642c5c888e6b63b4273033a97da38aed6c6c910aed16c1814080e51",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "emi-1.1.24+1.21.1+neoforge.jar",
+    "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 580555,
+    "id": 8081408,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/emi/files/8081408"
+  },
+  {
+    "name": "emi_accelerator-1.1.4.jar",
+    "sha256": "001e602e9d418346f39661a841782a05efb05d3fde2bdd874c13cfe8505a8166",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1542062,
+    "id": 8443308,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/project-1542062/files/8443308"
+  },
+  {
+    "name": "enchdesc-neoforge-1.21.1-21.1.10.jar",
+    "sha256": "9424c9aff4edf4d8730c931df4253138aeaee745ec839af7078d292bb4eeaa16",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 250419,
+    "id": 8240827,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions/files/8240827"
+  },
+  {
+    "name": "estfc-0.1.6-beta.jar",
+    "sha256": "b4f18ca83ca5375f9cf46a1865640c4211d78bcdca2380f160d356e4b5ad43fe",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1663811,
+    "id": 9408501,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ecliptic-seasons-tfc-repair/files/9408501"
+  },
+  {
+    "name": "EuphoriaPatcher-1.9.3-r5.8.1-neoforge.jar",
+    "sha256": "9ff48c18cb5fd3425a6c15b16ce16656d6419fdb695e662d9a3cbe5604c40563",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 915902,
+    "id": 8177588,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/8177588"
+  },
+  {
+    "name": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+    "sha256": "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 367706,
+    "id": 10203525,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fancymenu/files/10203525"
+  },
+  {
+    "name": "FarmersDelight-1.21.1-1.3.4.jar",
+    "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 398521,
+    "id": 8765184,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/8765184"
+  },
+  {
+    "name": "farmerstfc-2.1.8-1.21.1.jar",
+    "sha256": "04827d63a6483319bf4952b3c6d01ba28ad50dc013b39b942fd8073a777dac91",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1318733,
+    "id": 9573212,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-tfc/files/9573212"
+  },
+  {
+    "name": "fast-ip-ping-v1.0.11-mc1.21.1-neoforge.jar",
+    "sha256": "c93500aa25eaa7bc473e753b8abf4234e7c46713d50bb82b30383ee47e646f5a",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 904356,
+    "id": 7936390,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fast-ip-ping/files/7936390"
+  },
+  {
+    "name": "ferritecore-7.0.3-neoforge.jar",
+    "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 429235,
+    "id": 7524151,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/7524151"
+  },
+  {
+    "name": "firmacivport-1.0.4-1.21.1.jar",
+    "sha256": "e0ee57c3e2c1b40647d27ccef1fb971806850d2cd320b0c24de541f469556ab1",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1860146,
+    "id": 10458119,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/firma-civilization-unofficial-port/files/10458119"
+  },
+  {
+    "name": "Firmalife-NeoForge-1.21.1-3.0.16.jar",
+    "sha256": "1c632109b408f9a0b39a637a56f235fe5fef53de81fa57bca0be1e1c9436286c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 453394,
+    "id": 9399547,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/firmalife/files/9399547"
+  },
+  {
+    "name": "firmalifehardcore-neoforge-0.3.4-beta-tfc4.2.16-fix.jar",
+    "sha256": "1453158acd3438e2cdc1ad6a6bd54dafb72ba2ee29a98e41a909949f5d958a53",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "firmapost-1.0.0-1.21.1.jar",
+    "sha256": "ece81f5bc89a7bc6d50f241cd3dec202203e491e1a1736a028eebab0128e7dc7",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1873637,
+    "id": 10292113,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/firma-post/files/10292113"
+  },
+  {
+    "name": "fl_beehive_greenhouse-1.21.1-1.3.6.jar",
+    "sha256": "56509a187ec2967048cb06611f1b78877592c92ded92a21526cf8c90d9179568",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+    "sha256": "8504d7ceedb7b537ab4b028c17a673e6d428298cc7fc6c330ba843b128361a8c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 889079,
+    "id": 9195559,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api/files/9195559"
+  },
+  {
+    "name": "freeze_staff-1.0.4.jar",
+    "sha256": "570a5287abc5fa43daac496ef507b63393651c78ee35ead13f66e6d4b6db96d1",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1665471,
+    "id": 9366974,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-freeze-staff/files/9366974"
+  },
+  {
+    "name": "ftb-backups-3-21.1.5.jar",
+    "sha256": "b769eb27e8a26c8a894d87ae0bea5c544ebb3ef6712af2f79cd6ef16afe685d4",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1294188,
+    "id": 8078605,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-backups-3/files/8078605"
+  },
+  {
+    "name": "ftb-chunks-neoforge-2101.1.25.jar",
+    "sha256": "9b6d970fbffd59a1ba39f167bd0561390e526e19dcc2055e3acdd4a5292bb25b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 314906,
+    "id": 10122163,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge/files/10122163"
+  },
+  {
+    "name": "ftb-filter-system-neoforge-21.1.5.jar",
+    "sha256": "0d6b9fe2d0d26ed326ed074b18d436d51e2a610042577093b2bba71f895f243b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 943925,
+    "id": 9698388,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system/files/9698388"
+  },
+  {
+    "name": "ftb-library-neoforge-2101.1.41.jar",
+    "sha256": "c77728d73d363f50736c0e1ef071fd32f9743883e9352684737f352fcc042a7a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 404465,
+    "id": 10116940,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/10116940"
+  },
+  {
+    "name": "ftb-quests-neoforge-2101.1.42.jar",
+    "sha256": "06457189752ba30e68580fd5052f3bf9628d4b9089c460bee05263800b705797",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 289412,
+    "id": 10412788,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/10412788"
+  },
+  {
+    "name": "ftb-teams-neoforge-2101.1.12.jar",
+    "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 404468,
+    "id": 9434081,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/9434081"
+  },
+  {
+    "name": "ftb-xmod-compat-neoforge-21.1.15.jar",
+    "sha256": "bd402a6d2dd6e32932e4cd4f8b5df40f08b50253d055da01037775fa2d81ccf5",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 889915,
+    "id": 10118842,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/10118842"
+  },
+  {
+    "name": "functionalstorage-1.21.1-1.5.8.jar",
+    "sha256": "e3e7368c28a24e7de5b877988aa92cc94ca7417c8f60b7d28e7f584a94a51147",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 556861,
+    "id": 8459097,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/functional-storage/files/8459097"
+  },
+  {
+    "name": "fwa+1.21.1-neoforge-1.2.31.jar",
+    "sha256": "bb57d6ab7161b3ef0e72a67537728dfc4aee706b4b15a367362903623d8ce1b0",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1452982,
+    "id": 8221257,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fwa/files/8221257"
+  },
+  {
+    "name": "geckolib-neoforge-1.21.1-4.9.6.jar",
+    "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 388172,
+    "id": 9939003,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9939003"
+  },
+  {
+    "name": "genviewermarker-1.0.0-1.21.1.jar",
+    "sha256": "fdfdaa380e7c78c52a47debc8d0cddcd742f30234a5e768052e0ea3edbc61bea",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1855093,
+    "id": 10077137,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/genviewer-marker/files/10077137"
+  },
+  {
+    "name": "globalpacks-neoforge-1.21.1-21.0.6.jar",
+    "sha256": "598781933726c596ac95a4dc960861af0746d5713a12fb8a05d4b8cef45ec48d",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 317134,
+    "id": 6634585,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/globalpacks/files/6634585"
+  },
+  {
+    "name": "gnetum-3.3.6.jar",
+    "sha256": "19471108f3c2d799831ee52bc9d04d99cf745f0c1699b992ee981508befb583b",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1220460,
+    "id": 8312039,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gnetum/files/8312039"
+  },
+  {
+    "name": "handson_tfc_fishing-1.3.2-1.21.1.jar",
+    "sha256": "17aa601334ea2941354e874ff0840c47d8ea024455a4a9a0a3cd6725920998f4",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1873608,
+    "id": 10459743,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hands-on-tfc-fishing/files/10459743"
+  },
+  {
+    "name": "heavyanchor-1.2.5.jar",
+    "sha256": "dbcb95fdd518f8e75ecf2b17291760e3176f536fc7c6918b8eb40d90b4e0bff6",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1832796,
+    "id": 9827431,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-heavy-anchor/files/9827431"
+  },
+  {
+    "name": "horns-and-whistles-neoforge-0.3.0-beta.2.jar",
+    "sha256": "a33172dc9f2a00c4ae9175463159d596fb771351add9f2353fb4cffdd01d71d8",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/create-horns-n-whistles/version/ew6Nr8Ci"
+  },
+  {
+    "name": "hpslib-1.21.1-neoforge-1.8.0.jar",
+    "sha256": "78fbb34b5669ae02e20eafcb0b4292720aa28afaade71a77f9cb8f063ca3b5e0",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1852767,
+    "id": 10366370,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hpslib/files/10366370"
+  },
+  {
+    "name": "Iceberg-1.21.1-neoforge-1.3.3.jar",
+    "sha256": "1eac4b5a560a6d094e2a8c82a1253577aa5437d5c34a57bd74571fb59abacc97",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 520110,
+    "id": 10170717,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iceberg/files/10170717"
+  },
+  {
+    "name": "IMBlocker-5.5.4-neoforge+1.20.6-1.21.8.jar",
+    "sha256": "08c5581bda0ab0fbfdbb10c51102685b403f64b0e712517c4b2d918b2c83cea3",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 483760,
+    "id": 8167852,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/imblocker/files/8167852"
+  },
+  {
+    "name": "ImmediatelyFast-NeoForge-1.6.13+1.21.1.jar",
+    "sha256": "fa3aec87e9880d0a8ab9663c96ad0206fd59de5e71acfccbebc264f7ad0ae153",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 686911,
+    "id": 8749421,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast/files/8749421"
+  },
+  {
+    "name": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+    "sha256": "45942985a4a4aebf265b8e22a0c54a96208637471f36f2532ff5d4911322debc",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 231951,
+    "id": 6733669,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immersive-engineering/files/6733669"
+  },
+  {
+    "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 455508,
+    "id": 8242804,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/irisshaders/files/8242804"
+  },
+  {
+    "name": "Jade-1.21.1-NeoForge-15.11.0.jar",
+    "sha256": "940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 324717,
+    "id": 10124526,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade/files/10124526"
+  },
+  {
+    "name": "JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+    "sha256": "1e7ce561f66c90446797e57f836c4459bb0dbc408b6bd551e5e18038774641ae",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 583345,
+    "id": 9056575,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade-addons/files/9056575"
+  },
+  {
+    "name": "jammies-1.21.1-1.1.0.jar",
+    "sha256": "77a8742b4850062c417c6b2c259023426f5ce1928958b20bf8622a9d4e054e23",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1372643,
+    "id": 8600434,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jammies-tfc/files/8600434"
+  },
+  {
+    "name": "jecharacters-1.21.1-neoforge-5.1.0.jar",
+    "sha256": "cedafb7d455d422654ecb8aa32231f2c3d2337c02636f8e0f264e518ba6bca63",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 250702,
+    "id": 10433610,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/just-enough-characters/files/10433610"
+  },
+  {
+    "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+    "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 238222,
+    "id": 9882346,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jei/files/9882346"
+  },
+  {
+    "name": "jmi-neoforge-1.21.1-1.9.1.jar",
+    "sha256": "5261d7de1880cfad30ddf609e7337be82fa12369edde01c0ca5096cf08fe7ffe",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 525447,
+    "id": 9121304,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap-integration/files/9121304"
+  },
+  {
+    "name": "jmsharedmaps-1.8-1.21.1-neoforge.jar",
+    "sha256": "877f87abc5b39567f85dc10df556b12b0effb92368e4dfb928af02438f555cc5",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1643123,
+    "id": 9317655,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap-shared-maps/files/9317655"
+  },
+  {
+    "name": "journeymap-neoforge-1.21.1-6.0.11.jar",
+    "sha256": "4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 32274,
+    "id": 10140858,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap/files/10140858"
+  },
+  {
+    "name": "journeymaptfcintegration-neoforge-1.0.3.jar",
+    "sha256": "a189bcf1871d5ffb8e3e9db462467ae2daaa301a1ec7acd543648714c10430ca",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1605985,
+    "id": 8676615,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap-tfc-integration/files/8676615"
+  },
+  {
+    "name": "jupiter-2.3.3-bugfix-1.21.1-neoforge.jar",
+    "sha256": "8d6f8fb0050641bc39025bf8c451bc7b436375db32c8fb5a1c5b31e02e2380dd",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1072905,
+    "id": 7372570,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jupiter/files/7372570"
+  },
+  {
+    "name": "justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar",
+    "sha256": "4857ff49f674dac569495eb6cd4252cf5bb075c0c2566923b44be434c4c401d2",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 899386,
+    "id": 6816404,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/justenoughbreeding/files/6816404"
+  },
+  {
+    "name": "kaleidoscope_contraption-1.0.4.jar",
+    "sha256": "015f0549001d8a34c9d04ba6ab0aa2e1bf9c60d34a4c440cd7932dba36cecaa4",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1500547,
+    "id": 9043908,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-contraption/files/9043908"
+  },
+  {
+    "name": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar",
+    "sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1309203,
+    "id": 9788736,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-cookery/files/9788736"
+  },
+  {
+    "name": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+    "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1475175,
+    "id": 8350856,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-tavern/files/8350856"
+  },
+  {
+    "name": "kaleidoscopetfctavern-1.0.0-neoforge+mc1.21.1.jar",
+    "sha256": "9c7d498a306e093529646bb626dc008d72dbfc60790b654a183f11041d90aa7b",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+    "sha256": "f1222ac3773b2814d40ee6e77129bb27a29d82ec76d7a878ba23d3f5f9f8a392",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 303657,
+    "id": 8423062,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kiwi/files/8423062"
+  },
+  {
+    "name": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+    "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 410295,
+    "id": 5453385,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/konkrete/files/5453385"
+  },
+  {
+    "name": "kotlinforforge-5.13.0-all.jar",
+    "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 351264,
+    "id": 9641139,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge/files/9641139"
+  },
+  {
+    "name": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+    "sha256": "05ebe849611daafe533fc57ed9b5156edfa9157ced04d38a7860b1e2075984b9",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1269169,
+    "id": 7461802,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/krypton-fnp/files/7461802"
+  },
+  {
+    "name": "ktfcc-1.4.1-1.21.1.jar",
+    "sha256": "53ac6ac01d98adac6d47106c8777ef439ab4369e09832ba03259dbc572e68762",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1475772,
+    "id": 9115679,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-tfc-cookery/files/9115679"
+  },
+  {
+    "name": "kubejs-create-neoforge-2101.3.1-build.18.jar",
+    "sha256": "60fab77c339e5757a97a9a1e2d4019ed2a610bd46583d4353c9a13596e01e614",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 429371,
+    "id": 7213667,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kubejs-create/files/7213667"
+  },
+  {
+    "name": "kubejs-neoforge-2101.7.2-build.381.jar",
+    "sha256": "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 238086,
+    "id": 9396059,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kubejs/files/9396059"
+  },
+  {
+    "name": "kubejs_tfc-1.21.1-2.1.0.jar",
+    "sha256": "6836ebcf827d5fb193d3be0c9aad5ac0fe6297975025f5810c0c6472caec0f3c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 841001,
+    "id": 8841292,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kubejs-tfc/files/8841292"
+  },
+  {
+    "name": "lambdynamiclights-4.8.12+1.21.1.jar",
+    "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 393442,
+    "id": 10123501,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights/files/10123501",
+    "downloadName": "lambdynamiclights-4.8.12-1.21.1.jar"
+  },
+  {
+    "name": "ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+    "sha256": "44443a6c711ecd0ee027f6ab500dd06823a66c9e297908b2fcd58617bbb2017f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 626676,
+    "id": 10446607,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ldlib/files/10446607"
+  },
+  {
+    "name": "liubai-neoforge-1.21.1-1.0.3.jar",
+    "sha256": "f6347e387a1cb52227bde85bfc914213d0a0a0810d5941ea67a95e10e06541f3",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1625840,
+    "id": 9071171,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/liubai/files/9071171"
+  },
+  {
+    "name": "lod-server-support-neoforge-0.14.0+1.21.1.jar",
+    "sha256": "ffcea086f319cb8562c9af44ad69f2239d620d809ecfcb58b9b1eeb4dbe3a3d4",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/lod-server-support/version/sfXs3zXw"
+  },
+  {
+    "name": "maptablesable-1.21.1.7.jar",
+    "sha256": "c2227789835210151fe80116daf1002471b9c8318c34b20c947a9fad60fa507f",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "LicenseRef-All-Rights-Reserved",
+    "url": "https://modrinth.com/mod/epic-map-table-create-aeronautics/version/FkKUqiaz"
+  },
+  {
+    "name": "melody_neoforge_1.0.10_MC_1.21.jar",
+    "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 938643,
+    "id": 5453382,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/melody/files/5453382"
+  },
+  {
+    "name": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+    "sha256": "f84cc83e968e7b7afd024eff0d2281249a81c0d7940554f3499188648f92d5b5",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/mezzconfig/version/SRjy4ICI"
+  },
+  {
+    "name": "ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+    "sha256": "258623778012daad6fdd8793add3324b970df62a07c477697c43fe85deef1db6",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 352491,
+    "id": 8206075,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modern-ui/files/8206075"
+  },
+  {
+    "name": "moonlight-1.21-2.29.4-neoforge.jar",
+    "sha256": "2e84e0ff71501c72431e3c9f09bae41ace170196e27a9d87b61a13f0d95eae2b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 499980,
+    "id": 7396730,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/selene/files/7396730"
+  },
+  {
+    "name": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 60089,
+    "id": 5637846,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks/files/5637846"
+  },
+  {
+    "name": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+    "sha256": "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 634062,
+    "id": 5885735,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/no-chat-reports/files/5885735"
+  },
+  {
+    "name": "oelib-neoforge-1.21.1-0.3.2.jar",
+    "sha256": "c088828b332da215f428c93f55c033bef8357647c6eccafe01fcf6ac4dd2e3f3",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1319210,
+    "id": 9486535,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/oelib/files/9486535"
+  },
+  {
+    "name": "OneEnoughItem-neoforge-1.21.1-1.0.10.jar",
+    "sha256": "e0597fa6a84ac8aa906904c6d32adcc794e290dc129f829d718120d36becb9e0",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1312660,
+    "id": 9405255,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/one-enough-item/files/9405255"
+  },
+  {
+    "name": "Opticores-1.1.1+1.21.x.jar",
+    "sha256": "76cce37149aca694f00e9ce1512b12acdcf7325e89a78af028bb713b4afadeb4",
+    "shared": false,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/opticores/version/sdoLjZoP"
+  },
+  {
+    "name": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+    "sha256": "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 532610,
+    "id": 9215303,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/owo-lib/files/9215303"
+  },
+  {
+    "name": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+    "sha256": "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 689467,
+    "id": 7221528,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/packet-fixer/files/7221528"
+  },
+  {
+    "name": "Patchouli-1.21.1-93-NEOFORGE.jar",
+    "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 306770,
+    "id": 7730942,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/patchouli/files/7730942"
+  },
+  {
+    "name": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+    "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 266890,
+    "id": 9790494,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/playerrevive/files/9790494"
+  },
+  {
+    "name": "polymorph-neoforge-1.2.0+1.21.1.jar",
+    "sha256": "4a09b7a3c8ea4f5b79acadb405a18140fe20d882e6930403c46cc7ad49c5ec06",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 388800,
+    "id": 8849478,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/polymorph/files/8849478"
+  },
+  {
+    "name": "portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar",
+    "sha256": "39bd87ba2731d2f2416f464120f9019e733558156dbcf85552ef3d5e0703b11b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1521213,
+    "id": 8002670,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-portable-engine-liquid-fuel/files/8002670"
+  },
+  {
+    "name": "precisionprospecting-1.21.1-2.1.jar",
+    "sha256": "049709b348002844a7e1cbf0d6a364a32b57bf9f7fbb795143e1309e7f7ea4cf",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 700638,
+    "id": 8672142,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/precision-prospecting/files/8672142"
+  },
+  {
+    "name": "prickle-neoforge-1.21.1-21.1.11.jar",
+    "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1023259,
+    "id": 6961457,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/prickle/files/6961457"
+  },
+  {
+    "name": "PuzzlesLib-v21.1.39-1.21.1-NeoForge.jar",
+    "sha256": "305c828c171a5b52867b56686665b525bcf286018496ece81f376806794ba914",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 495476,
+    "id": 7140307,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/puzzles-lib/files/7140307"
+  },
+  {
+    "name": "quest_enhance-1.21.1-neoforge-3.21.jar",
+    "sha256": "e05ef569c68128803593a97791d1caebb137c9d67a36e46abc6b83c018452eeb",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1610171,
+    "id": 10184002,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/quest-enhance/files/10184002"
+  },
+  {
+    "name": "randomoptimization-1.7.4-all.jar",
+    "sha256": "65bf07eb173d62e0722130fa877187e5144bf52159335cc846dd77d7bbd3f19f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1640654,
+    "id": 8667109,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/random-optimization/files/8667109"
+  },
+  {
+    "name": "reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar",
+    "sha256": "786acfa0f65c63ad7383c8ee09b652e8a81c6713966d1b544edbd921d9688b1b",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 511319,
+    "id": 10158855,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/10158855"
+  },
+  {
+    "name": "rhino-2101.2.8-build.91.jar",
+    "sha256": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 416294,
+    "id": 8463898,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rhino/files/8463898"
+  },
+  {
+    "name": "rnr-1.0.4-1.21.1.jar",
+    "sha256": "13f2c454e64181f3b053439dcf1a286ab728545360d4ff4d2cda72ab44011b06",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1048212,
+    "id": 8336335,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/roads-and-roofs-tfc/files/8336335"
+  },
+  {
+    "name": "roxy-1.21.1-NeoForge-0.4.2.1.jar",
+    "sha256": "ae556af241a5f330aa3a486890474028571bebf6017b8fc85f6b50baf3ca3e5b",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1626949,
+    "id": 9739751,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/roxy/files/9739751"
+  },
+  {
+    "name": "sable-dynamic-lights-1.21.1-2.0.1.jar",
+    "sha256": "65893d1623b36670de0438752a7c1e7c023ce1226ead08beea8ee4d4e8938f7b",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1584370,
+    "id": 8538633,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sable-dynamic-lights/files/8538633"
+  },
+  {
+    "name": "sable-neoforge-1.21.1-2.0.7.jar",
+    "sha256": "ab8727c58c190263d93c7b2b1f0e2fb0a541a1905ad3b3e999a5c254ee2b7716",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1312371,
+    "id": 10459668,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sable/files/10459668"
+  },
+  {
+    "name": "sable-photomancy-1.0.1.jar",
+    "sha256": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1526951,
+    "id": 8606655,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sable-schematic-tool/files/8606655"
+  },
+  {
+    "name": "Sable_Cleanup_0.4.0.jar",
+    "sha256": "3fda7e5bc60fd6123025aebbad342a82a57789373073f5c848d7649ba4a56964",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/sable-cleanup/version/jSPWQAww"
+  },
+  {
+    "name": "sable_fix_mod-1.1.0.jar",
+    "sha256": "3faa954be48d5057383342ea8988bdc1a0ce257187f2dae91d9d22d55ea2a31c",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/sable-fix-mod/version/nu5TnfWZ"
+  },
+  {
+    "name": "sable_optimized_entities-0.1.1.jar",
+    "sha256": "81a8d256dd751177ac920155d69cb441c70c85edcb8bfc7980f6a0fbf7538c91",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/sable-optimized-entities/version/hdCG5PKa"
+  },
+  {
+    "name": "sablecollisiondamage-1.0.8.jar",
+    "sha256": "a053bc5aba63563918608dd9a53077d7dc832ce32066322fc0f0235c0deda62a",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1521697,
+    "id": 8253180,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sable-collision-damage-create-aeronautics/files/8253180"
+  },
+  {
+    "name": "sableexplosionfix-1.0.0.jar",
+    "sha256": "456c257f1e4f176cce07b9bbd0e48c31338414a5ed0d277dc8ac57105c4c63cb",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/sable-explosions-fix/version/vN3gvLQk"
+  },
+  {
+    "name": "sablefinder-1.3.11.jar",
+    "sha256": "481a621e1e386211d6fb3f9be9421889dfb513712ac6422d5bf9e8140f6ccc99",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "GPL-3.0-only",
+    "url": "https://modrinth.com/mod/sablefinder/version/Do5zL35S"
+  },
+  {
+    "name": "sablefloaters-1.0.0.jar",
+    "sha256": "7086df8b3bca25c38d3db493ea9f999ee623e84b0056d3163cd8784bd701e643",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1575208,
+    "id": 8311356,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sable-floaters/files/8311356"
+  },
+  {
+    "name": "sablejade-1.3.0.jar",
+    "sha256": "f26e974115226d83ec363e3d327e739c87ded760d781ca0538181094eb4bb9a2",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1530988,
+    "id": 8681404,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade-sable-compat/files/8681404"
+  },
+  {
+    "name": "sablemassview-1.0.0.jar",
+    "sha256": "8e5632e0ae6ce790b585dac2fd315c3ce58ae31441818f3adae3aa059b25d3af",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1518454,
+    "id": 7948985,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-sable-mass-view/files/7948985"
+  },
+  {
+    "name": "schematician-0.10.0.jar",
+    "sha256": "9034f669c43458ee420ba1e45018f8b7efb1409c2bf2666f58277683951bd74c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1542643,
+    "id": 8427178,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/schematicians-goggles/files/8427178"
+  },
+  {
+    "name": "Searchables-neoforge-1.21.1-1.0.2.jar",
+    "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 858542,
+    "id": 5831692,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/searchables/files/5831692"
+  },
+  {
+    "name": "seasonhud-neoforge-1.21.1-2.0.9.jar",
+    "sha256": "e691c22dbbc3729a6ce1f9a7198ad2f71664541605ca729af76b36233dcfe1e2",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 690971,
+    "id": 8771172,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/seasonhud/files/8771172"
+  },
+  {
+    "name": "simulatedhoses-0.1.8c-beta.jar",
+    "sha256": "e8b6b034cf0404d737b1662588713a6b6377d669ce5b517509425307afaa643b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1859103,
+    "id": 10117984,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/simulated-hoses/files/10117984"
+  },
+  {
+    "name": "simurail-0.1.11-mc1.21.1.jar",
+    "sha256": "57508304abee6730fa75df83c4209732ec0894747364870eac5572a800f046b1",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1583981,
+    "id": 10520816,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-simurail/files/10520816"
+  },
+  {
+    "name": "skinlayers3d-neoforge-1.10.1-mc1.21.1.jar",
+    "sha256": "b3e10dd28ba72f2bee961e6e783749f15eca84aee804aad74a4d6c97ddde8a79",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 521480,
+    "id": 7322374,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d/files/7322374"
+  },
+  {
+    "name": "sodium-extra-neoforge-0.9.7-mc1.21.1.jar",
+    "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 447673,
+    "id": 10140836,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sodium-extra/files/10140836"
+  },
+  {
+    "name": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+    "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 394468,
+    "id": 10139633,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sodium/files/10139633"
+  },
+  {
+    "name": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+    "sha256": "033903c00ce6bd61ae242c02c74717fdf086d99e67ff5805c2fcf9b27e8b249d",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 422301,
+    "id": 10219337,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/10219337"
+  },
+  {
+    "name": "sophisticatedcore-1.21.1-1.5.52.2544.jar",
+    "sha256": "5a251b91ca266f5876035ad02deef0b12a757d7c758a82b775f07f20b90fe31e",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 618298,
+    "id": 10466963,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/10466963"
+  },
+  {
+    "name": "sound-physics-remastered-neoforge-1.21.1-1.5.1.jar",
+    "sha256": "65372ad64422a20f03ad6e39aabaa827c191abbe9be5c35631acc3a8105fe177",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 535489,
+    "id": 7032247,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered/files/7032247"
+  },
+  {
+    "name": "spark-1.10.124-neoforge.jar",
+    "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 361579,
+    "id": 6225208,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/spark/files/6225208"
+  },
+  {
+    "name": "synaxis-1.7.0.jar",
+    "sha256": "9c33546f6e05d47a3e0a1833c9c01c4214f78a59e4791816cbebe31c54b4b3a0",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1526348,
+    "id": 10238295,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/synaxis/files/10238295"
+  },
+  {
+    "name": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+    "sha256": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 940057,
+    "id": 6054947,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge/files/6054947"
+  },
+  {
+    "name": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+    "sha256": "6ba2f29803a27cb8c10811f4cb6870ad8af7261898b0601dbdf1ba2d63b7ac44",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 302973,
+    "id": 9569280,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/terrafirmacraft/files/9569280"
+  },
+  {
+    "name": "TFC Canes-1.21.1-3.0.0.jar",
+    "sha256": "b78709594cc91aa7512a899249ee0389852b88783716ce5005c3c6d192ea3464",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 920202,
+    "id": 7255647,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-canes/files/7255647"
+  },
+  {
+    "name": "tfc-ability-fix-1.0.0.jar",
+    "sha256": "a02f1257103402c9624953be9060f66cbd1b156a05da22cbfee8605a1e524979",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "tfc-field-butchery-1.21.1-0.1.0-beta-gpl.jar",
+    "sha256": "c09a97579d6d5687db8056929a00d9009aa8476f70ae7dbcd90697cb162ef598",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1881898,
+    "id": 10383411,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-field-butchery/files/10383411"
+  },
+  {
+    "name": "TFC-IE-Crossover-NeoForge-1.21.1-2.2.0.jar",
+    "sha256": "705018e5649e04008633c2dd299cefa92ebe3857274a6fe11b4b4caa10a09f58",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 830886,
+    "id": 10107768,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-ie-crossover/files/10107768"
+  },
+  {
+    "name": "TFC-Real-World-NeoForge-1.21.1-4.2.3.jar",
+    "sha256": "70517d1241e10d07f0a63b91b208ea2daa7d9919ea1d109b88349c440ce7ea7b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1419802,
+    "id": 9507712,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-real-world/files/9507712"
+  },
+  {
+    "name": "tfc-sable-rivers-0.1.1.jar",
+    "sha256": "49c3a914f438d1402c3d9e17caadb497e782f9ffa125335870d34910b8e92920",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1582882,
+    "id": 9024819,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-sable-rivers/files/9024819"
+  },
+  {
+    "name": "tfc-scales-0.1.0.jar",
+    "sha256": "71b328ce02e61de8954ebe777931694bfba03e5069f0f9d4eb1e1fbbb1c59d77",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1778735,
+    "id": 9398870,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-scales-alloy-calculator/files/9398870"
+  },
+  {
+    "name": "tfc-tool-stats-tooltip-0.2.1.jar",
+    "sha256": "54281cd8d5db79bdc53823d52debd830137fcdab6c1f632ceefdf6253a724ba5",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1639986,
+    "id": 8611972,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-tool-stats/files/8611972"
+  },
+  {
+    "name": "tfc_aeronautics-0.2.0.jar",
+    "sha256": "dd1d8349152333f0d6cdcad92d990d158dc51b7c6b4ab80dc9bb7ae508497b96",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1636971,
+    "id": 8576814,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-aeronautics/files/8576814"
+  },
+  {
+    "name": "tfc_alloy_ext-neoforge-0.1.0-beta.jar",
+    "sha256": "f3350fe95d48abe5376ff2e6130cadc272ce38d929584be9d1a3fccac7944d4d",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1605979,
+    "id": 8411574,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-alloy-extension/files/8411574"
+  },
+  {
+    "name": "tfc_cloche-1.1.31.jar",
+    "sha256": "787c4c6714cf6420ed553694745067e30029102a5609da9c17ba37761fb76577",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1627688,
+    "id": 8856066,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/terrafirmacraft-immersive-gardening/files/8856066"
+  },
+  {
+    "name": "tfc_coldsweat-2.1.3.jar",
+    "sha256": "012606edf8ac1788fdc71045d67c7df670dcee3d0609df87cf49ebe4868a5412",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1130934,
+    "id": 9339538,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-cold-sweat/files/9339538"
+  },
+  {
+    "name": "tfc_eratosthenes-NeoForge-1.21.1-4.0.1.jar",
+    "sha256": "a896e15fc908b2ace9ac14a167ecf89f7a8f1ddbae68a598a1e282178fd79a76",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1455019,
+    "id": 9628261,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-eratosthenes/files/9628261"
+  },
+  {
+    "name": "tfc_glass_workshop-0.0.3-1.21.1-neoforge.jar",
+    "sha256": "557b8953c759db548db09ae945accfe950cbe5353f6959890c52807a3562cf47",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1526434,
+    "id": 9375542,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-glass-workshop/files/9375542"
+  },
+  {
+    "name": "tfc_sample_tracker-1.0.0.jar",
+    "sha256": "a71a080992913b7a3036f16668c64ef2dd8f1e6a3427b8899b0afb92e720d18f",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1785862,
+    "id": 9460293,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-ore-waypoint/files/9460293"
+  },
+  {
+    "name": "tfc_support_indicator-1.0.7+mc1.21.1.jar",
+    "sha256": "0451b79463b047310416c2294304c4575a36eedc59c4f0f485c33b61347ec91c",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1195624,
+    "id": 7699998,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-support-indicator/files/7699998"
+  },
+  {
+    "name": "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar",
+    "sha256": "08a7eb5b25735c1b5cd6a249e70b79c03ad44697616c76ae138d44392d795f2f",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 880532,
+    "id": 7172822,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-aged-alcohol/files/7172822"
+  },
+  {
+    "name": "TFCBetterBlastFurnace-TFCR-1.21.1-2.0.0.jar",
+    "sha256": "c0141381622b1c19c333aaf0e5b42baf7b6b97bf96b30a4764cd2c7bb2f7f507",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "tfcblacksmithsblueprint-0.1.0.jar",
+    "sha256": "98224f1509632ecf1355a4aa6baeb4bdac65967849ef311190b693fa8e531797",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1762133,
+    "id": 9302672,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-blacksmiths-blueprint/files/9302672"
+  },
+  {
+    "name": "tfcforgememory-1.1.1.jar",
+    "sha256": "2a08e1050634e77831cac0a7295aa2814c94e0da9a45eef111850a14db1a2170",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1684476,
+    "id": 9302806,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfcforgememery/files/9302806"
+  },
+  {
+    "name": "tfcgenviewer-1.21.1-2.1.2.jar",
+    "sha256": "70f75139fe4f447afe041fe3eb30bb6530835d6754c280c2ad276eff7e306de3",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1062270,
+    "id": 8681793,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfcgenviewer/files/8681793"
+  },
+  {
+    "name": "TFCMusicMaker-1.1.0.jar",
+    "sha256": "185b9eb491853b2a812edd5afc43445cf89f5df576103ac85b1b6fb4f83d9c0b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1355917,
+    "id": 8732255,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-music-maker/files/8732255"
+  },
+  {
+    "name": "tfcnotrottenfix-1.0.0.jar",
+    "sha256": "84e734bf95623c83c21210b933ebdc7d21c9a673083c7af2023d046bf7891b7f",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "tfcorewashing-1.21.1-neoforge-1.1.7.jar",
+    "sha256": "9b0597f1c3a7a48f48704ed81eb1a783ee994de0d204f46bb80a342ef7fda806",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 959262,
+    "id": 10073964,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-ore-washing/files/10073964"
+  },
+  {
+    "name": "tfcr-expeditions-1.0.1.jar",
+    "sha256": "0e45d02bbe07a5d048e50d46760043f06ee979ca6827e992ea917e25a746b6bb",
+    "shared": true,
+    "origin": "build",
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/codex/tfcr-1.1-city-20261225"
+  },
+  {
+    "name": "tfcr-field-notes-1.0.0.jar",
+    "sha256": "9d5f1627204893b7d647802edbc164afadb1f570e036966d32e2c045828daed0",
+    "shared": true,
+    "origin": "build",
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/codex/tfcr-1.1-city-20261225"
+  },
+  {
+    "name": "tfcr-fixes-1.8.15.jar",
+    "sha256": "8de5384d7e184c47397e8aee876b993097488544db4cde0939833dc74162d267",
+    "shared": true,
+    "origin": "build",
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/codex/tfcr-1.1-city-20261225"
+  },
+  {
+    "name": "TFCRegistryAPI-1.21.x-1.2.jar",
+    "sha256": "c546be1e27e78786a1c0b8749a41765824aab8fdd79ed31fcf01690e6335ada8",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1396119,
+    "id": 7324760,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-registry-api/files/7324760"
+  },
+  {
+    "name": "tfcsbu-0.4.1-1.21.1.jar",
+    "sha256": "7ffff821325feb9e296794314830ede840f09d42d23a06bf910d39c3ea301b05",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1432680,
+    "id": 9678922,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-sophisticated-backpacks-upgrade/files/9678922"
+  },
+  {
+    "name": "tfcscraping-2.0.0.jar",
+    "sha256": "446649d6b31eb4f36474d719a7bb1f6c2788b22f47be7f4c9d6d67ad42fb6ba0",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1172700,
+    "id": 8826939,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-scraping-knives/files/8826939"
+  },
+  {
+    "name": "tfcsuperhammer-1.0.5-1.21.1.jar",
+    "sha256": "fc867cc004a8caefee4b7f115809e808aa039539dd7c88e2ccedaa40336f0ac7",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1486676,
+    "id": 8568158,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-super-hammer/files/8568158"
+  },
+  {
+    "name": "tfctrough-1.5.jar",
+    "sha256": "73f15a023ea307b2689f8c444f0e2d2809c470616823d345c65f40ce896a3ef7",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1508002,
+    "id": 10059784,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfctrough/files/10059784"
+  },
+  {
+    "name": "TFCVesselTooltip-NeoForge-1.21.1-2.0.jar",
+    "sha256": "3bd42f8b8c38c9161d5500483eefbcd36c93e7c5ff1c974bd6e74b01740c2013",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 952386,
+    "id": 7041417,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-vessel-tooltip/files/7041417"
+  },
+  {
+    "name": "tipsmod-neoforge-1.21.1-21.1.3.jar",
+    "sha256": "242d7ed8d7b78e12be37c09d38ed0dc25e55d3af9d5f4395400b7c57cb30381b",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 306549,
+    "id": 7126358,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tips/files/7126358"
+  },
+  {
+    "name": "titamlib-neoforge-1.21.1-1.0.4.jar",
+    "sha256": "06946193f3f17707eb74608d429e0bc82139306f9d2412db6063295ef1938178",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1862541,
+    "id": 10400882,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/titam-library/files/10400882"
+  },
+  {
+    "name": "titanium-1.21-4.0.57.jar",
+    "sha256": "8a0ef19c0e1aac80dc7628f60e8fa699fd859ef04e7e9e7890d66bb078a50a6c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 287342,
+    "id": 9917135,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/titanium/files/9917135"
+  },
+  {
+    "name": "towed-1.2.0.jar",
+    "sha256": "c50a63fb2dabc95a0ceb5892d04c5b4451290a3273950bccca74384e7f8d8406",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1520427,
+    "id": 7997655,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-towed/files/7997655"
+  },
+  {
+    "name": "tracks_plus-1.0.6b2.jar",
+    "sha256": "eb85699ccf098f1c814d601e747c898543bceb5608381d1f8e266bdfcd3c382b",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/create-tracks-plus/version/aknIwLJT"
+  },
+  {
+    "name": "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+    "sha256": "f7d6811b58a432e4d7f0e80bfcc48210f7a8da251d1c3e528a73c26d0f2a56ed",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1015155,
+    "id": 6294123,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-titles-neoforge/files/6294123"
+  },
+  {
+    "name": "UntamedWilds-CE-1.2.jar",
+    "sha256": "df046908188fa0b454cafefcfb1dbd1cecc3d9e842d4e49506f758be4bf78879",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1875913,
+    "id": 10530073,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/untamed-wilds-ce/files/10530073"
+  },
+  {
+    "name": "voxy-0.2.16-beta+1.21.11.jar",
+    "sha256": "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b",
+    "shared": false,
+    "origin": "modrinth",
+    "license": "LicenseRef-All-Rights-Reserved",
+    "url": "https://modrinth.com/mod/voxy/version/H3w2nVdU"
+  },
+  {
+    "name": "wabbanode-companion-neoforge-1.21.1-1.0.1.jar",
+    "sha256": "33789b7c8ac39b99dc5096b76b90fe16c646ba645ee7807d887d26db0f707e9b",
+    "shared": false,
+    "origin": "curseforge",
+    "project": 1300459,
+    "id": 7735541,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/wabbanode-companion/files/7735541"
+  },
+  {
+    "name": "warypredators-0.1.4.jar",
+    "sha256": "3ccd7cc3e0f50b6d37621d8d72e7fc889b4d5b7937e7045e095a5cec7a61a2ed",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1626740,
+    "id": 8563122,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/wary-predators-for-tfc/files/8563122"
+  },
+  {
+    "name": "Waterflasks-1.21.1-4.0.2.jar",
+    "sha256": "56e2e506ffd27d6777904b4c670a94c1ee1b65707faccc8951ade13829a5a265",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 354353,
+    "id": 9885618,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/water-flasks/files/9885618"
+  },
+  {
+    "name": "watut-neoforge-1.21.0-1.2.7.jar",
+    "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 945479,
+    "id": 6418577,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/what-are-they-up-to/files/6418577"
+  },
+  {
+    "name": "weight-1.2.1.jar",
+    "sha256": "38f771a134273c50bb8a31345d6261fa906d0667ebc50d484f5fa41a781aa71b",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1607986,
+    "id": 9384278,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-weight/files/9384278"
+  },
+  {
+    "name": "westernpump-0.0.14.jar",
+    "sha256": "7a9486dabdc6e893b12ca71c36c8156c25dc0fc991a44bc687276e5251bbb599",
+    "shared": true,
+    "origin": "modrinth",
+    "license": "MIT",
+    "url": "https://modrinth.com/mod/create-western-pump/version/IG2fg4Dn"
+  },
+  {
+    "name": "woodencog-1.2.18-1.21.1-TFCR-tfc4.2.16-fix.jar",
+    "sha256": "5c41d934847a09fea50cf3c60342d5224c274849485402fe04872d9107d6ae6b",
+    "shared": true,
+    "origin": "build"
+  },
+  {
+    "name": "xercamusic-neoforge-1.21.1-1.2.1.jar",
+    "sha256": "ad73febf4c93fa968bd4d691813d33c4109fd0ac5604452565359a9c375204c6",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 341448,
+    "id": 8519624,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/music-maker-mod/files/8519624"
+  },
+  {
+    "name": "YungsApi-1.21.1-NeoForge-5.1.6.jar",
+    "sha256": "08e1d21690d3213a4c62de6b6cf79f3527afb2e72e0cad0e1848d46eb8f682ca",
+    "shared": true,
+    "origin": "curseforge",
+    "project": 1015100,
+    "id": 6715463,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge/files/6715463"
+  }
+]

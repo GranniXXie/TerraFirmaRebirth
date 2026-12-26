@@ -14,7 +14,7 @@ import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCKS = ROOT / "docs/codex/2026-12-26"
+LOCKS = ROOT / "docs/codex/2026-12-27"
 
 
 def safe_checker(path: Path) -> None:
@@ -56,7 +56,7 @@ def digest(path: Path) -> str:
 
 # Git may check text out with CRLF. Candidate bytes and settings locks use LF
 # on every platform. Never change a pixel, structure, resource archive or JAR.
-TEXT = {".json", ".js", ".snbt", ".toml", ".txt", ".properties", ".local", ".mcmeta", ".ini", ".cfg"}
+TEXT = {".json", ".js", ".snbt", ".toml", ".xml", ".txt", ".properties", ".local", ".mcmeta", ".ini", ".cfg"}
 
 
 def text_bytes(path: Path) -> bytes:

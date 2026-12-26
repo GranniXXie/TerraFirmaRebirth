@@ -29,7 +29,7 @@ def main() -> int:
     args = parser.parse_args()
     if args.server and args.previous:
         parser.error("The previous inventory is for clients only")
-    folder = INVENTORY / ("2026-12-25" if args.previous else "2026-12-26")
+    folder = INVENTORY / ("2026-12-25" if args.previous else "2026-12-27")
     lock = folder / ("server.sha256" if args.server else "client.sha256")
     if not (args.instance / "mods").is_dir():
         parser.error("Choose an instance containing mods/")
