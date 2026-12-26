@@ -10,7 +10,7 @@
     {
       "type": "patchouli:text",
       "title": "热阻等级",
-      "text": "$(li)$(thing)高 (0.75)$()：密封砖系列。$()$(br)$(li)$(thing)中 (0.55)$()：泥砖整块、带支撑土、石头、圆石、泥土、草地、木板、原木等。$()$(br)$(li)$(thing)低 (0.25)$()：玻璃、玻璃板、金属块、灌溉水箱。$()$(br2)门按中档算。$(l:firmalife/cellar)里外各一扇$()，中间不留空格，门的热阻乘 4。左右并排无加成。"
+      "text": "$(thing)0.75$()　密封砖及其变种。$(br)$(thing)0.55$()　泥砖整块、带支撑土、石头、圆石、泥土、草地、木板和原木。$(br)$(thing)0.25$()　玻璃、玻璃板、金属块和灌溉水箱。$(br2)密封砖门按中档算。$(l:firmalife/cellar)里外各装一扇$()，中间不留空，门的热阻乘 4。普通木门能封住地窖，但不隔热。"
     },
     {
       "type": "patchouli:text",
@@ -20,12 +20,12 @@
     {
       "type": "patchouli:text",
       "title": "建造建议",
-      "text": "$(li)水平跨度不超过 24 格，竖直不超过 8 格。$()$(br)$(li)先放食品架、悬挂架或大陶缸；在室内装食物、封缸。$()$(br)$(li)用$(thing)温度计$()的红石信号观察室温变化。$()$(br2)看$(l:firmalife/cellar)建材配方$()或$(l:firmalifehardcore/climate_station)检查方法$()。"
+      "text": "$(li)水平跨度不超过 24 格，竖直不超过 8 格。$()$(br)$(li)先放食物架、悬挂架或大陶缸；在室内装食物、封缸。$()$(br)$(li)用$(thing)温度计$()的红石信号观察室温变化。$()$(br2)看$(l:firmalife/cellar)建材配方$()或$(l:firmalifehardcore/climate_station)检查方法$()。"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "minecraft:blue_ice",
-      "text": "把室内地板换成$(thing)蓝冰$()。5×5 地面铺两排，额外降 3.2°C。铺满最多降 8°C，至少需 4 块。墙面、第二层和温室无加成。食物仍会腐败。"
+      "text": "地窖地板换一块$(thing)蓝冰$()就能降温。铺满最多降 8°C，地面不足四格按四格算。墙面、第二层和温室不算。食物仍会变坏。"
     }
   ],
   "read_by_default": true,

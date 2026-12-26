@@ -79,16 +79,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)蜂蜡$()来自$(l:firmalife/beekeeping)养蜂$()。可先用木板、石头或泥砖整块（热阻 0.55）建造，再换成密封砖（0.75）。玻璃与金属块仅 0.25。$(br2)沿进门方向连续两格各装一扇门，中间不留空。左右并排无加成。只有门的热阻乘 4。这里也可以$(l:firmalife/cheese#aging)熟化奶酪$()。"
+      "text": "还没靠$(l:firmalife/beekeeping)养蜂$()攒够蜂蜡？先用木板、石头或泥砖整块围出地窖。橡木门也能封住入口，但不隔热。$(br2)窖内侧换成$(thing)密封砖门$()，橡木门紧贴在外侧。只有门的热阻乘 4，左右并排不算。$(br2)窖里还可以$(l:firmalife/cheese#aging)熟化奶酪$()。"
     },
     {
       "type": "patchouli:text",
-      "text": "把$(l:firmalife/food_shelves)食品架$()、$(l:firmalife/hangers)悬挂架$()或大陶缸放在室内。看$(thing)有效室温$()：≤ 16°C 开始保鲜，≤ 8°C 进入第二档，≤ 0°C 进入第三档；超过 16°C 则无地窖加成。$(br2)若不生效，进屋输入 $(thing)/flhc cellar info$()（需权限等级 2） 核对空间和温度。"
+      "text": "把$(l:firmalife/food_shelves)食物架$()、$(l:firmalife/hangers)悬挂架$()或大陶缸放在室内。看$(thing)有效室温$()：≤ 16°C 开始保鲜，≤ 8°C 进入第二档，≤ 0°C 进入第三档；超过 16°C 则无地窖加成。$(br2)若不生效，进屋输入 $(thing)/flhc cellar info$()（需权限等级 2） 核对空间和温度。"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "minecraft:blue_ice",
-      "text": "把室内地板换成$(thing)蓝冰$()。5×5 地面铺两排，额外降 3.2°C。铺满最多降 8°C，至少需 4 块。墙面、第二层和温室无加成。食物仍会腐败。"
+      "text": "地窖地板换一块$(thing)蓝冰$()就能降温。铺满最多降 8°C，地面不足四格按四格算。墙面、第二层和温室不算。食物仍会变坏。"
     }
   ],
   "read_by_default": true,

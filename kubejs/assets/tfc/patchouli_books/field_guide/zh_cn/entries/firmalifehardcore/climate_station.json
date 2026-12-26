@@ -10,7 +10,7 @@
     {
       "type": "patchouli:text",
       "title": "接收方",
-      "text": "改动墙体、门或接收方后，系统会重新检查。没有接收方的空房可能不再被跟踪。$(br2)$(li)存粮：把$(l:firmalife/food_shelves)食品架$()、$(l:firmalife/hangers)悬挂架$()或大陶缸放在室内。$()$(br)$(li)种植：$(l:firmalife/planters#planters)种植盆$()和洒水器都接收温室状态。盆用于种植，不决定温室类型。$()"
+      "text": "改动墙体、门或接收方后，系统会重新检查。没有接收方的空房可能不再被跟踪。$(br2)$(li)存粮：把$(l:firmalife/food_shelves)食物架$()、$(l:firmalife/hangers)悬挂架$()或大陶缸放在室内。$()$(br)$(li)种植：$(l:firmalife/planters#planters)种植盆$()和洒水器都接收温室状态。盆用于种植，不决定温室类型。$()"
     },
     {
       "type": "patchouli:text",

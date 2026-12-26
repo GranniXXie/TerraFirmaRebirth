@@ -79,7 +79,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Get $(thing)beeswax$() through $(l:firmalife/beekeeping)beekeeping$(). Start with planks, stone or full mud brick blocks (0.55), then upgrade to sealed bricks (0.75). Glass and metal blocks rate only 0.25.$(br2)Place one door directly behind the other. Side-by-side doors give no bonus. Only door resistance is quadrupled. You can $(l:firmalife/cheese#aging)age cheese$() here."
+      "text": "No $(l:firmalife/beekeeping)beeswax$() yet? Try planks, stone or mud bricks. An oak door seals the room but adds no insulation.$(br2)Fit a $(thing)Sealed Brick Door$() inside and an oak door directly outside for ×4 door resistance. Side-by-side doors get no bonus.$(br2)You can $(l:firmalife/cheese#aging)age cheese$() here."
     },
     {
       "type": "patchouli:text",
@@ -88,7 +88,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "minecraft:blue_ice",
-      "text": "Use $(thing)blue ice$() for the cellar floor. Two rows out of five cool it by 3.2°C. A full floor of at least four cools it by 8°C. No bonus for walls, extra layers or greenhouses. Food still spoils."
+      "text": "Even one $(thing)blue ice$() tile helps. A full cellar floor cools by up to 8°C. Floors under four tiles count as four. Walls, extra layers and greenhouses don’t count. Food spoils."
     }
   ],
   "read_by_default": true,

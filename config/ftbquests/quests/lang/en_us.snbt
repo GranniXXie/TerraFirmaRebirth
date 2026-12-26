@@ -3567,13 +3567,13 @@
 	]
 	quest.5D23F7FDFBBEEA0F.title: "Contraption Control"
 	quest.5D2476EFA33AE63A.quest_desc: [
-		"&6What to carry&r Bring a block of sealed bricks, a sealed brick door, a food shelf and a hanger. Any wood works for the racks. The quest asks for one door. Craft a second for the entrance in the picture."
+		"&6What to carry&r Bring a block of Sealed Bricks, a Sealed Brick Door, a food shelf and a hanger. Any wood works for the racks. The quest needs one door and the pictured entrance needs two. Fill one column of the crafting table with brass rods and the next with sealed bricks for one door."
 		"&6Walk in from outside&r Open the outer door, take one step forward, then open the inner door. Make a passage one block wide. The doors occupy two consecutive blocks along your path. Leave no empty block between them."
 		"{image:kubejs:textures/quests/workshop/doorline.png width:200 height:113 align:center fit:true}"
-		"Follow the &2green carpet&r and you’ll pass through both doors. On &cred&r they’re side by side. You only walk through one and get no bonus. Putting one directly behind the other quadruples the doors’ thermal resistance. It won’t quadruple shelf life."
+		"Follow the &2green carpet&r through two doors in a row for ×4 door resistance. To save brass, put a Sealed Brick Door on the inside and an oak door directly outside it. Reverse them or use two oak doors and the cellar still counts, but the doors add no insulation. Side by side on the &cred carpet&r, they get no double-door bonus."
 		"{image:kubejs:textures/quests/workshop/doorcompare.png width:200 height:113 align:center fit:true}"
 		"&6Finish the walls&r The side wall and roof are cut away to show the doors. Try a 5×5 interior three blocks high. Finish the floor, walls and opaque roof, then close both doors. Stay within 24 blocks horizontally and 8 vertically. No climate station needed."
-		"&6Store a batch&r Place the shelves and hangers inside the cellar. Seal large vessels of food in there too. Keep a sample of the same crop on you to compare shelf life."
+		"&6Split a batch&r Put the shelves and hangers inside. Seal large vessels of food in there too. Take two red apples from the same batch. Put one on the shelf and one in a regular chest outside. Later, right-click the shelf with an empty hand. Keep the stacks separate. The apples spoil at their usual rate again, but you keep the time you saved."
 		"{image:kubejs:textures/quests/workshop/store.png width:200 height:113 align:center fit:true}"
 		"The first bonus starts at an effective room temperature of 16°C. It improves at 8°C and again at 0°C. Above 16°C there’s no bonus. The base is 4°C, but outdoor temperature and insulation affect the reading."
 		"No beeswax yet? Start with full mud brick blocks, planks or stone at 0.55 resistance. Sealed bricks give 0.75, glass and metal blocks just 0.25. Open Cellar in the Field Guide for a build preview."
@@ -6410,7 +6410,7 @@
 		"&bStart with two rows&r A 5×5 cellar has 25 floor tiles. Replacing 10 with blue ice cools it by an extra 3.2°C. Cover all 25 for the full 8°C. The same number of ice blocks does less in a larger cellar."
 		"{image:kubejs:textures/quests/workshop/halfice.png width:200 height:113 align:center fit:true}"
 		"The front wall and roof are cut away so you can count the blocks. Put them back before testing. Tiles under food shelves count. Walls, blocks outside and a second layer underground don’t. Greenhouses get no ice bonus. On floors smaller than 4 tiles, each block cools by 2°C."
-		"&6Try some apples&r Close the doors and let the room update. Split a batch of fresh apples between a food shelf and your inventory."
+		"&6Try some apples&r Close the doors and let the room update. Split a batch of fresh apples between the shelf and a regular chest outside the cellar. Later, take the apples off the shelf and compare how long each batch has left. Keep them in separate stacks."
 		"{image:kubejs:textures/quests/workshop/iceindoors.png width:200 height:113 align:center fit:true}"
 		"The same three thresholds apply at 16°C, 8°C and 0°C. Cooling from 10°C to 6.8°C, for example, takes you up one tier. In the tropics even a full floor might stay above freezing. Apples still spoil."
 	]

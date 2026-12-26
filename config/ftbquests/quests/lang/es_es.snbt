@@ -3567,13 +3567,13 @@
 	]
 	quest.5D23F7FDFBBEEA0F.title: "Control de artilugios"
 	quest.5D2476EFA33AE63A.quest_desc: [
-		"&6En el inventario&r Lleva un bloque de ladrillos sellados, una puerta de ese material, un estante para comida y un colgador. Vale cualquier madera. La tarea pide una puerta. Para copiar la entrada de la foto fabrica otra."
+		"&6En el inventario&r Busca «Ladrillos sellados» y «Puerta de ladrillos sellados». Lleva un bloque, una puerta, un estante para comida y un colgador. Vale cualquier madera para los dos últimos. La misión pide una puerta, pero en la foto hay dos. Para fabricar cada una, llena una columna de la mesa con varillas de latón y la de al lado con ladrillos sellados."
 		"&6Entra desde fuera&r Abre la puerta exterior, da un paso y abre la interior. El pasillo mide un bloque de ancho. Las puertas ocupan dos bloques consecutivos en la dirección de la marcha, sin dejar un bloque libre entre ellas."
 		"{image:kubejs:textures/quests/workshop/doorline.png width:200 height:113 align:center fit:true}"
-		"Desde la alfombra &2verde&r atraviesas ambas puertas. En la &croja&r están una al lado de la otra, solo pasas por una y pierdes la bonificación. Una detrás de otra multiplican por 4 la resistencia térmica de las puertas. La comida no dura cuatro veces más."
+		"En la alfombra &2verde&r las puertas van en fila y sin hueco. La resistencia térmica de la puerta se multiplica por 4. Para ahorrar latón, usa una puerta de ladrillos sellados por dentro y una de roble por fuera. Si inviertes el orden o usas dos de roble, la bodega queda cerrada, pero las puertas no aíslan. En la alfombra &croja&r están en paralelo y no hay bonificación por puerta doble."
 		"{image:kubejs:textures/quests/workshop/doorcompare.png width:200 height:113 align:center fit:true}"
 		"&6Termina las paredes&r Hemos retirado una pared lateral y el techo para que se vean las puertas. Prueba con un interior de 5×5 y 3 bloques de alto. Completa el suelo, las paredes y el techo opaco. Cierra las dos puertas. El límite es de 24 bloques en horizontal y 8 en vertical. No hace falta estación climática."
-		"&6Guarda la cosecha&r Pon los estantes y colgadores dentro de la bodega. Sella allí también las vasijas grandes con comida. Quédate con una pieza de la misma cosecha para comparar cuánto dura."
+		"&6Reparte la cosecha&r Pon los estantes y colgadores dentro de la bodega. Sella allí también las vasijas grandes con comida. Toma dos manzanas rojas de la misma cosecha. Deja una en el estante y la otra en un cofre normal fuera. Más tarde, haz clic derecho en el estante con la mano vacía. Mantén las pilas separadas. Las manzanas vuelven a estropearse al ritmo habitual, pero conservan el tiempo ganado."
 		"{image:kubejs:textures/quests/workshop/store.png width:200 height:113 align:center fit:true}"
 		"La primera mejora se activa cuando la temperatura efectiva baja a 16 °C. Las siguientes llegan a 8 °C y 0 °C. Por encima de 16 °C no hay bonificación. La base es de 4 °C, pero influyen la temperatura exterior y el aislamiento."
 		"¿Aún no tienes cera? Los bloques de adobe, tablones y piedra ofrecen 0,55 de resistencia. Los ladrillos sellados dan 0,75 y el vidrio y el metal solo 0,25. Abre la entrada de la bodega en la guía de campo para ver la proyección."
@@ -6410,7 +6410,7 @@
 		"&bEmpieza con dos filas&r El suelo de una bodega de 5×5 tiene 25 bloques. Con 10 de hielo azul la temperatura baja 3,2 °C más. Con los 25 baja 8 °C. La misma cantidad de hielo enfría menos una bodega más grande."
 		"{image:kubejs:textures/quests/workshop/halfice.png width:200 height:113 align:center fit:true}"
 		"Quitamos la pared frontal y el techo para que puedas contar los bloques. Repón ambos antes de probar. El suelo bajo los estantes cuenta. Las paredes, el exterior y una segunda capa bajo el suelo no cuentan. En los invernaderos no hay bonificación. Si el suelo tiene menos de 4 bloques, cada bloque de hielo enfría 2 °C."
-		"&6Prueba con manzanas&r Cierra las puertas y espera a que se actualice la sala. Divide un lote de manzanas frescas entre el estante y tu inventario."
+		"&6Prueba con manzanas&r Cierra las puertas y espera a que se actualice la sala. Reparte las manzanas de una misma cosecha entre el estante y un cofre normal fuera de la bodega. Al cabo de un rato, retira las del estante y compara cuánto les queda sin juntar las pilas."
 		"{image:kubejs:textures/quests/workshop/iceindoors.png width:200 height:113 align:center fit:true}"
 		"Los umbrales siguen en 16, 8 y 0 °C. Por ejemplo, al pasar de 10 a 6,8 °C ganas un nivel de conservación. En el trópico puede que ni un suelo entero de hielo baje de cero. Las manzanas siguen caducando."
 	]

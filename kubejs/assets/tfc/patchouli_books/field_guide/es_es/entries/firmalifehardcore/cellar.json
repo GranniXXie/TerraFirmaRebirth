@@ -10,7 +10,7 @@
     {
       "type": "patchouli:text",
       "title": "Resistencia térmica",
-      "text": "$(li)$(thing)Alta (0,75)$(): ladrillos sellados y variantes.$()$(br)$(li)$(thing)Media (0,55)$(): bloques enteros de adobe, tierra reforzada, piedra, tierra, tablones y troncos.$()$(br)$(li)$(thing)Baja (0,25)$(): cristal, paneles de cristal, bloques de metal y depósitos de riego.$()$(br2)Las puertas son de nivel medio. $(l:firmalife/cellar)Dos en fila sin hueco$() dan ×4 a la puerta. En paralelo no hay ventaja."
+      "text": "$(thing)0,75$() Ladrillos sellados.$(br)$(thing)0,55$() Adobe, tierra reforzada, piedra, roca, tierra, césped, tablones y troncos.$(br)$(thing)0,25$() Vidrio, paneles, bloques de metal y depósitos de riego.$(br2)Puerta de ladrillos sellados, 0,55. $(l:firmalife/cellar)Dos en fila sin hueco$() dan ×4. Las puertas de madera no aíslan."
     },
     {
       "type": "patchouli:text",
@@ -25,7 +25,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "minecraft:blue_ice",
-      "text": "Pon $(thing)hielo azul$() en el suelo. Dos filas de cinco restan 3,2°C. Todo el suelo con al menos cuatro bloques resta 8°C. No cuentan paredes, capas extra ni invernaderos. La comida aún se estropea."
+      "text": "Un bloque de $(thing)hielo azul$() en el suelo ya enfría. El suelo completo resta hasta 8°C. Si mide menos de 4 bloques, cuenta como 4. Solo vale el suelo de la bodega. La comida caduca."
     }
   ],
   "read_by_default": true,

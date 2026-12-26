@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)气象站$()是群峦生活旧版控制器。本包由 FirmaLife HardCore 自动检测$(l:firmalife/greenhouse)温室$()和$(l:firmalife/cellar)地窖$()，$(l)不需要气象站$()，其合成配方已停用。$(br2)用合适的方块封闭房间，再放入要使用的种植盆或食品架。不用对着控制器按$(item)$(k:key.use)$()。"
+      "text": "$(thing)气象站$()是群峦生活旧版控制器。本包由 FirmaLife HardCore 自动检测$(l:firmalife/greenhouse)温室$()和$(l:firmalife/cellar)地窖$()，$(l)不需要气象站$()，其合成配方已停用。$(br2)用合适的方块封闭房间，再放入要使用的种植盆或食物架。不用对着控制器按$(item)$(k:key.use)$()。"
     },
     {
       "type": "tfc:multimultiblock",

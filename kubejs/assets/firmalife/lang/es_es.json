@@ -96,5 +96,7 @@
   "item.firmalife.bucket.yeast_starter": "Cubo de masa madre",
   "item.firmalife.bucket.soybean_oil": "Cubo de aceite de soja",
   "item.firmalife.bucket.cream": "Cubo de nata",
-  "item.firmalife.bucket.whey": "Cubo de suero de leche"
+  "item.firmalife.bucket.whey": "Cubo de suero de leche",
+  "block.firmalife.sealed_brick_door": "Puerta de ladrillos sellados",
+  "block.firmalife.sealed_bricks": "Ladrillos sellados"
 }

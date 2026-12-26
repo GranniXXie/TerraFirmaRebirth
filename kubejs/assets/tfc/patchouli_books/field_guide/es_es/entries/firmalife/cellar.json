@@ -79,7 +79,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Consigue $(thing)cera$() mediante la $(l:firmalife/beekeeping)apicultura$(). Empieza con tablones, piedra o bloques enteros de adobe (0,55) y mejora con ladrillos sellados (0,75). El cristal y los bloques de metal solo dan 0,25.$(br2)Pon una puerta justo detrás de otra, sin hueco. Una al lado de la otra no da ventaja. Solo se cuadruplica la resistencia de la puerta. Aquí puedes $(l:firmalife/cheese#aging)madurar queso$()."
+      "text": "¿Sin $(l:firmalife/beekeeping)cera$()? Usa tablones, piedra o adobe. La puerta de roble cierra la bodega, pero no aísla.$(br2)Pon la $(thing)puerta de ladrillos sellados$() por dentro y la de roble justo detrás, por fuera. En paralelo no hay mejora.$(br2)Aquí puedes $(l:firmalife/cheese#aging)madurar queso$()."
     },
     {
       "type": "patchouli:text",
@@ -88,7 +88,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "minecraft:blue_ice",
-      "text": "Pon $(thing)hielo azul$() en el suelo. Dos filas de cinco restan 3,2°C. Todo el suelo con al menos cuatro bloques resta 8°C. No cuentan paredes, capas extra ni invernaderos. La comida aún se estropea."
+      "text": "Un bloque de $(thing)hielo azul$() en el suelo ya enfría. El suelo completo resta hasta 8°C. Si mide menos de 4 bloques, cuenta como 4. Solo vale el suelo de la bodega. La comida caduca."
     }
   ],
   "read_by_default": true,

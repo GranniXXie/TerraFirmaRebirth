@@ -10,7 +10,7 @@
     {
       "type": "patchouli:text",
       "title": "Thermal Resistance",
-      "text": "$(li)$(thing)High (0.75)$(): sealed bricks and variants.$()$(br)$(li)$(thing)Medium (0.55)$(): full mud brick blocks, reinforced soil, stone, cobble, dirt, grass, planks, logs.$()$(br)$(li)$(thing)Low (0.25)$(): glass, panes, metal blocks, irrigation tanks.$()$(br2)Doors are medium. $(l:firmalife/cellar)One right behind another$() gives 4× door resistance. Side-by-side doors give no bonus."
+      "text": "$(thing)0.75$() Sealed bricks.$(br)$(thing)0.55$() Mud bricks, reinforced soil, stone, cobble, dirt, grass, planks, logs.$(br)$(thing)0.25$() Glass, panes, metal blocks, irrigation tanks.$(br2)A Sealed Brick Door rates 0.55. $(l:firmalife/cellar)Two in a row$() give ×4 door resistance. Wooden doors add none."
     },
     {
       "type": "patchouli:text",
@@ -25,7 +25,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "minecraft:blue_ice",
-      "text": "Use $(thing)blue ice$() for the cellar floor. Two rows out of five cool it by 3.2°C. A full floor of at least four cools it by 8°C. No bonus for walls, extra layers or greenhouses. Food still spoils."
+      "text": "Even one $(thing)blue ice$() tile helps. A full cellar floor cools by up to 8°C. Floors under four tiles count as four. Walls, extra layers and greenhouses don’t count. Food spoils."
     }
   ],
   "read_by_default": true,
