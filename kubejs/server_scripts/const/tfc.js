@@ -35,7 +35,8 @@ const metal_temperature = {
     blue_steel: 1540,
     red_steel: 1540,
     chromium: 1250,
-    aluminum: 650,
+    // 与本包铝液、铝锭和小块铝土矿一致。低于液相温度时，坩埚不能浇铸。
+    aluminum: 1550,
     lead: 500,
     uranium: 1250
 }

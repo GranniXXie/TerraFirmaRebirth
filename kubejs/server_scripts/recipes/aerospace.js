@@ -16,6 +16,8 @@ ServerEvents.recipes(event => {
         X: 'rocketnautics:lunar_shattered_regolith'
     }).id('kubejs:crafting/lunar_regolith_from_shattered')
     event.remove({ id: 'aeronautics:crushing/end_stone_powder' })
+    // 同一块月壤只保留一条粉碎配方。要破碎月壤仍可用机械动力的石磨。
+    event.remove({ id: 'rocketnautics:crushing/lunar_regolith' })
     event.recipes.create.crushing(
         [
             'aeronautics:end_stone_powder',

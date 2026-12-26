@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfc_ie_addon"
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:ores/clean_dusts/aluminum"
+  },
+  "result_fluid": {
+    "id": "tfc_ie_addon:metal/aluminum",
+    "amount": 5
+  },
+  "temperature": 1550
+}
