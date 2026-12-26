@@ -1,4 +1,4 @@
 interface:
   display_name: "群峦重生 2 任务与教程"
-  short_description: "用老玩家带新人的口吻写任务和图解，核对四语、提交物和实机操作"
-  default_prompt: "用 $tfcr-writing 改写这一章，保留好笑的原句，看看哪些操作缺少实机图。"
+  short_description: "对照正式版保留原稿，沿用老任务的写法补充新玩法、实机图与四语说明"
+  default_prompt: "用 $tfcr-writing 对照旧任务审稿。能用的原文保留，只改失效的地方，新内容接着同章的口吻写。"
