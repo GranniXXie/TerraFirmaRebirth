@@ -7556,4 +7556,70 @@
 	task.7B2E000000000153.title: "Lectura de masa recibida en tierra"
 	task.7B2E000000000162.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.7D3E4A5B6C7D8EA0.title: "Lee lo siguiente y luego haz clic en Confirmar"
+	chapter.72AABC0000000000.title: "Quedan dos veranos"
+	quest.72AABC0000000001.title: "El parte"
+	quest.72AABC0000000001.quest_subtitle: "Volverá la primavera"
+	quest.72AABC0000000001.quest_desc: [
+		"«Ya es primavera y el río sigue helado». Es todo lo que llegó de la estación. Siembra pronto, guarda semillas y llena la despensa. Tienes dos años para llegar a la Luna."
+		"{image:kubejs:textures/quests/atlas/ui_last_log_es_es.png width:200 height:113 align:center fit:true}"
+		"Haz clic derecho al aire con el diario. El reloj arranca al crear el mundo. Cada mes dura 15 días y cada año 180. Los 360 días son para todos. Las noches que pasas durmiendo también cuentan."
+		"Al cabo de un año hará 12 °C menos de lo habitual. Durante los últimos 36 días perderás vida a la intemperie. Pisa la Luna antes de la helada final. Después, ni el abrigo ni una mina te salvarán."
+		"El día dura 24 minutos. Sin dormir tenéis 144 horas. El reloj se para cuando no queda nadie en el servidor."
+	]
+	task.72AABC0000010001.title: "El parte"
+	quest.72AABC0000000002.title: "Bajo techo"
+	quest.72AABC0000000002.quest_subtitle: "Aleja el fuego de la madera"
+	quest.72AABC0000000002.quest_desc: [
+		"En la Tierra, quédate junto al fuego 15 segundos. Pon techo encima y alrededor. Levanta tres paredes de dos bloques de alto a cuatro bloques como máximo. La última helada traspasará las paredes."
+		"{image:kubejs:textures/quests/atlas/fire_lit.png width:200 height:113 align:center fit:true}"
+		"Caliéntate junto al fuego antes de salir. El calor dura unos minutos. El invernadero ayuda en invierno, pero no cuentes con la última cosecha. Cuando se congele la Tierra, los cultivos dejarán de crecer."
+	]
+	task.72AABC0000010002.title: "Bajo techo"
+	quest.72AABC0000000003.title: "La bodega"
+	quest.72AABC0000000003.quest_subtitle: "Guarda una semilla"
+	quest.72AABC0000000003.quest_desc: [
+		"Lleva un lingote de acero en el inventario en la Tierra. Guarda la plantilla para el depósito y lleva la semilla de patata a la Luna."
+		"El envío llega una sola vez, al llevar acero por primera vez. Si no cabe, mira al suelo. Si pierdes la semilla, recoge otra antes del despegue."
+	]
+	task.72AABC0000010003.title: "La bodega"
+	quest.72AABC0000000004.title: "Prueba de aire"
+	quest.72AABC0000000004.quest_subtitle: "Tampoco hay aire bajo techo"
+	quest.72AABC0000000004.quest_desc: [
+		"Ponte el casco espacial y un depósito con aire o una mochila propulsora con lava. Lleva cuatro raciones sin pudrir y abre el diario. Con dos depósitos puedes cargar uno mientras respiras del otro."
+		"{image:kubejs:textures/quests/atlas/jd_visor.png width:200 height:113 align:center fit:true}"
+		"Pon un depósito de cobre en suelo seco y dale giro por arriba. Basta una manivela. Guarda un depósito de repuesto y la manivela en el equipaje, sin fijarlos a la nave."
+	]
+	task.72AABC0000010004.title: "Prueba de aire"
+	quest.72AABC0000000005.title: "Adiós, Tierra"
+	quest.72AABC0000000005.quest_subtitle: "Reserva combustible para frenar"
+	quest.72AABC0000000005.quest_desc: [
+		"Sube por encima de los 20 000 bloques y espera a que la nave entre en el espacio profundo. Reserva tiempo para girar y frenar."
+		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
+		"Consulta los motores y combustibles en Cosmonáutica. Prueba la nave con cabina, tripulación y carga. En vacío vuela de otra manera."
+	]
+	task.72AABC0000010005.title: "Adiós, Tierra"
+	quest.72AABC0000000006.title: "Huellas"
+	quest.72AABC0000000006.quest_subtitle: "Baja de la nave"
+	quest.72AABC0000000006.quest_desc: [
+		"No te quites el traje. Todos tienen que bajar de la nave y pisar la Luna antes de la helada. Reaparecerás donde aterrices."
+		"{image:kubejs:textures/quests/atlas/jd_samples.png width:200 height:113 align:center fit:true}"
+		"Un poco de regolito en la mochila no cuenta. Tu equipo puede completar la misión. Comprueba tu propia fecha de aterrizaje en el diario. Abajo verás cuánto tiempo le queda a la Tierra."
+	]
+	task.72AABC0000010006.title: "Huellas"
+	quest.72AABC0000000007.title: "Un bancal"
+	quest.72AABC0000000007.quest_subtitle: "Un rincón para sembrar"
+	quest.72AABC0000000007.quest_desc: [
+		"Pon un bloque de regolito sobre magma dentro de una casa lunar. Súbete y pon una lámpara para llegar a nivel 8 de luz de bloque. Con el diario en la mano principal y la semilla en la otra, agáchate y haz clic derecho al aire. Un bancal por persona."
+		"{image:kubejs:textures/quests/atlas/last_bed.png width:200 height:113 align:center fit:true}"
+		"Lleva un bloque de magma de TFC, una semilla de patata, una jarra cocida y una lámpara. Recoge regolito allí. Monta techo y paredes como en la Tierra. No te quites el casco. Al sembrar, cambiará tu punto de reaparición."
+	]
+	task.72AABC0000010007.title: "Un bancal"
+	quest.72AABC0000000008.title: "La primera cena"
+	quest.72AABC0000000008.quest_subtitle: "La primera cosecha lunar"
+	quest.72AABC0000000008.quest_desc: [
+		"Seis horas de juego después, vuelve al bancal con el diario y una jarra de cerámica vacía en la mano secundaria. Agáchate y haz clic derecho al aire. Recogerás cuatro patatas y 100 mB de agua. La próxima cosecha ya crece."
+		"{image:kubejs:textures/quests/atlas/last_supper.png width:200 height:113 align:center fit:true}"
+		"La última vez que desenterraste una patata estabas en la Tierra. Vuelve en seis horas con la jarra vacía. Si cambias de bancal perderás la cosecha anterior y gastarás otra semilla."
+	]
+	task.72AABC0000010008.title: "La primera cena"
 }

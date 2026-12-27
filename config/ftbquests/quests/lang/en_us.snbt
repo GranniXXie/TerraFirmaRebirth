@@ -7556,4 +7556,70 @@
 	task.7B2E000000000153.title: "Mass reading received on the ground"
 	task.7B2E000000000162.title: "Please read the following, then click Confirm"
 	task.7D3E4A5B6C7D8EA0.title: "Please read the following, then click Confirm"
+	chapter.72AABC0000000000.title: "Two Summers Left"
+	quest.72AABC0000000001.title: "Weather wire"
+	quest.72AABC0000000001.quest_subtitle: "You'll see another spring"
+	quest.72AABC0000000001.quest_desc: [
+		"“It's spring and the river is still frozen.” That's all the station sent. Plant early. Keep seed and put food away. You have two years to reach the Moon."
+		"{image:kubejs:textures/quests/atlas/ui_last_log_en_us.png width:200 height:113 align:center fit:true}"
+		"Right-click the air with the field log. The clock starts at world creation. Each month lasts 15 days, each year 180. Everyone shares those 360 days. Sleep through a night and the clock skips it too."
+		"After one year the surface is 12°C colder than usual for the season. In the last 36 days just standing outside hurts. Set foot on the Moon before the freeze. No coat or mineshaft will save you afterwards."
+		"Each day takes 24 minutes. Without sleep you get 144 hours. The clock stops when the server is empty."
+	]
+	task.72AABC0000010001.title: "Weather wire"
+	quest.72AABC0000000002.title: "A roof over the fire"
+	quest.72AABC0000000002.quest_subtitle: "Keep wood clear of the fire"
+	quest.72AABC0000000002.quest_desc: [
+		"On Earth, stand by a lit hearth for 15 seconds. Cover the space above and around you. Build three walls two blocks high within four blocks. This buys time until the final freeze."
+		"{image:kubejs:textures/quests/atlas/fire_lit.png width:200 height:113 align:center fit:true}"
+		"Warm up before heading out. The heat lasts a few minutes. A greenhouse helps in winter, but don't count on that last harvest. Earth's crops stop growing when the freeze hits."
+	]
+	task.72AABC0000010002.title: "A roof over the fire"
+	quest.72AABC0000000003.title: "Old cargo hold"
+	quest.72AABC0000000003.quest_subtitle: "Save one seed"
+	quest.72AABC0000000003.quest_desc: [
+		"Keep one steel ingot in your inventory on Earth. Save the upgrade template for a backtank. Pack the potato seed for the Moon."
+		"You get this parcel once, when you first carry steel. Check the ground if your bags are full. Lost the seed? Harvest another before launch."
+	]
+	task.72AABC0000010003.title: "Old cargo hold"
+	quest.72AABC0000000004.title: "Air check"
+	quest.72AABC0000000004.quest_subtitle: "A roof won't give you air"
+	quest.72AABC0000000004.quest_desc: [
+		"Wear the space helmet with a charged backtank or a lava-filled jetpack. Carry four unspoiled meals and open the log. Bring a second tank so you can charge one while breathing from the other."
+		"{image:kubejs:textures/quests/atlas/jd_visor.png width:200 height:113 align:center fit:true}"
+		"Set a copper backtank on dry ground and drive it from the top. A hand crank fits in your luggage. Pack a spare tank and a crank separately from anything you bolt to the ship."
+	]
+	task.72AABC0000010004.title: "Air check"
+	quest.72AABC0000000005.title: "Last look back"
+	quest.72AABC0000000005.quest_subtitle: "Plan your braking burn"
+	quest.72AABC0000000005.quest_desc: [
+		"Climb past 20,000 blocks. Wait for the ship to enter deep space. The clock keeps running while you turn and brake."
+		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
+		"Read the propulsion and fuel pages of Cosmonautics. Test with the cabin, freight and crew aboard. An empty rocket can give you a very misleading first flight."
+	]
+	task.72AABC0000010005.title: "Last look back"
+	quest.72AABC0000000006.title: "Boot prints"
+	quest.72AABC0000000006.quest_subtitle: "Step off the ship"
+	quest.72AABC0000000006.quest_desc: [
+		"Keep your suit on. Everyone must leave the ship and stand on lunar ground before the freeze. Your first landing sets your respawn point."
+		"{image:kubejs:textures/quests/atlas/jd_samples.png width:200 height:113 align:center fit:true}"
+		"A piece of regolith in your bag won't count. A teammate can light up the quest. Look for your own landing day in the log. The bottom line tells you how long Earth has left."
+	]
+	task.72AABC0000010006.title: "Boot prints"
+	quest.72AABC0000000007.title: "One small bed"
+	quest.72AABC0000000007.quest_subtitle: "Room for a garden"
+	quest.72AABC0000000007.quest_desc: [
+		"In a lunar hut put a full block of regolith over a magma block. Stand on top in block light 8 or more. Log in your main hand, potato seed in the other. Sneak and right-click the air. One bed per person."
+		"{image:kubejs:textures/quests/atlas/last_bed.png width:200 height:113 align:center fit:true}"
+		"Bring a TFC magma block, a potato seed, a fired jug and a lamp. Dig up regolith nearby. Use the same roof and wall layout as on Earth. Keep your helmet on. Planting sets a new respawn point."
+	]
+	task.72AABC0000010007.title: "One small bed"
+	quest.72AABC0000000008.title: "First supper"
+	quest.72AABC0000000008.quest_subtitle: "Grown here"
+	quest.72AABC0000000008.quest_desc: [
+		"Come back in six game hours. Stand on the same bed holding the log and an empty ceramic jug in your off hand. Sneak and right-click the air for four potatoes and 100 mB of water. The next crop is already growing."
+		"{image:kubejs:textures/quests/atlas/last_supper.png width:200 height:113 align:center fit:true}"
+		"Last time you dug up a potato, you were standing on Earth. Come back in six hours with the empty jug. Moving costs another seed and leaves the old crop behind."
+	]
+	task.72AABC0000010008.title: "First supper"
 }

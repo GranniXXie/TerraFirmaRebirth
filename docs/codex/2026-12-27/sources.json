@@ -2099,8 +2099,8 @@
     "url": "https://www.curseforge.com/minecraft/mc-mods/tfc-ore-washing/files/10073964"
   },
   {
-    "name": "tfcr-expeditions-1.0.1.jar",
-    "sha256": "0e45d02bbe07a5d048e50d46760043f06ee979ca6827e992ea917e25a746b6bb",
+    "name": "tfcr-expeditions-1.1.0.jar",
+    "sha256": "9965043724bc14d477955b9c544f9e5efdb51ac4574faf448da1b832aa17f569",
     "shared": true,
     "origin": "build",
     "url": "https://github.com/GranniXXie/tfcr-fixes/tree/codex/tfcr-1.1-city-20261225"

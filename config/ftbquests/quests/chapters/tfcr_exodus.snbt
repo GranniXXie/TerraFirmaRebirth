@@ -1,0 +1,187 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfcr_exodus"
+	group: "47652EC60BA7B927"
+	icon: {
+		id: "tfcr_expeditions:field_log"
+	}
+	id: "72AABC0000000000"
+	images: [ ]
+	order_index: 18
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "tfcr_expeditions:field_log"
+			}
+			id: "72AABC0000000001"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/forecast"
+				criterion: ""
+				icon: {
+					id: "tfcr_expeditions:field_log"
+				}
+				id: "72AABC0000010001"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AABC0000000001"]
+			icon: {
+				id: "tfc:firepit"
+			}
+			id: "72AABC0000000002"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/hearth"
+				criterion: ""
+				icon: {
+					id: "tfc:firepit"
+				}
+				id: "72AABC0000010002"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: -1.6d
+		}
+		{
+			dependencies: ["72AABC0000000001"]
+			icon: {
+				components: {
+					"tfc:heat": { }
+				}
+				id: "tfc:metal/ingot/steel"
+			}
+			id: "72AABC0000000003"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/steel"
+				criterion: ""
+				icon: {
+					components: {
+						"tfc:heat": { }
+					}
+					id: "tfc:metal/ingot/steel"
+				}
+				id: "72AABC0000010003"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["72AABC0000000001"]
+			icon: {
+				id: "rocketnautics:space_helmet"
+			}
+			id: "72AABC0000000004"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/oxygen"
+				criterion: ""
+				icon: {
+					id: "rocketnautics:space_helmet"
+				}
+				id: "72AABC0000010004"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -1.6d
+		}
+		{
+			dependencies: ["72AABC0000000001"]
+			icon: {
+				id: "rocketnautics:rocket_thruster"
+			}
+			id: "72AABC0000000005"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/orbit"
+				criterion: ""
+				icon: {
+					id: "rocketnautics:rocket_thruster"
+				}
+				id: "72AABC0000010005"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AABC0000000005"]
+			icon: {
+				id: "rocketnautics:lunar_regolith"
+			}
+			id: "72AABC0000000006"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/landing"
+				criterion: ""
+				icon: {
+					id: "rocketnautics:lunar_regolith"
+				}
+				id: "72AABC0000010006"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AABC0000000006"]
+			icon: {
+				id: "tfc:seeds/potato"
+			}
+			id: "72AABC0000000007"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/sow"
+				criterion: ""
+				icon: {
+					id: "tfc:seeds/potato"
+				}
+				id: "72AABC0000010007"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AABC0000000007"]
+			icon: {
+				id: "tfc:ceramic/jug"
+			}
+			id: "72AABC0000000008"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72AABC0000020008"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "gear"
+			tasks: [{
+				advancement: "tfcr_expeditions:crossing/harvest"
+				criterion: ""
+				icon: {
+					id: "tfc:ceramic/jug"
+				}
+				id: "72AABC0000010008"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

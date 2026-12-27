@@ -7799,4 +7799,70 @@
 	task.7B2E000000000153.title: "地面收到机载机发来的质量读数"
 	task.7B2E000000000162.title: "请在阅读以下内容后点击确认"
 	task.7D3E4A5B6C7D8EA0.title: "请在阅读以下内容后点击确认"
+	chapter.72AABC0000000000.title: "最后两个夏天"
+	quest.72AABC0000000001.title: "气象站来电"
+	quest.72AABC0000000001.quest_subtitle: "第一个冬天还能过去"
+	quest.72AABC0000000001.quest_desc: [
+		"“今年的河，开春了还没化。”手记里只有这么一句。第一年尽量多种点地，留种，入冬前存够粮。没登月的人过不了第二个年头。"
+		"{image:kubejs:textures/quests/atlas/ui_last_log_zh_cn.png width:200 height:113 align:center fit:true}"
+		"握住远征手记，对着天右键。电台从开档那一刻就开始报时。我们这儿一个月 15 天，一年 180 天。你和朋友共用这 360 天，睡一觉，少一夜。"
+		"第一年过完，同样的天气，地表会比平常低 12°C。等到最后 36 天，露天就会掉血。封冻那一刻还没亲脚踩上月球，穿再厚、钻再深都活不了。"
+		"一天 24 分钟。没人睡觉的话，两年能玩 144 小时。专服没人在线时不走表。"
+	]
+	task.72AABC0000010001.title: "气象站来电"
+	quest.72AABC0000000002.title: "屋檐下"
+	quest.72AABC0000000002.quest_subtitle: "篝火别挨着木头"
+	quest.72AABC0000000002.quest_desc: [
+		"在地球生火，靠近火堆站稳 15 秒。头顶和身边要有屋顶，四步内至少三面墙，两格高。屋里能熬过寒潮，熬不过最后一天。"
+		"{image:kubejs:textures/quests/atlas/fire_lit.png width:200 height:113 align:center fit:true}"
+		"贴着火堆烤一会儿，出门还能暖上几分钟。温室过冬管用，可别把最后一茬菜也算进路粮里。封冻后地球上的作物就不长了。"
+	]
+	task.72AABC0000010002.title: "屋檐下"
+	quest.72AABC0000000003.title: "旧货舱"
+	quest.72AABC0000000003.quest_subtitle: "给月球留一粒"
+	quest.72AABC0000000003.quest_desc: [
+		"在地球上把一锭钢放进随身物品栏。收到的升级模板可以留给背罐。马铃薯种子装进行李，到了月球再拆。"
+		"第一次带着钢锭时，东西会直接交到你手上。包满了就看看脚底下。要是弄丢了种子，出发前再从地里收一粒。"
+	]
+	task.72AABC0000010003.title: "旧货舱"
+	quest.72AABC0000000004.title: "先试气"
+	quest.72AABC0000000004.quest_subtitle: "月球的房子里也没空气"
+	quest.72AABC0000000004.quest_desc: [
+		"戴上航天头盔，胸口穿充过气的背罐或装过熔岩的喷气背包。带四份没坏的食物，打开手记。罐子空了怎么办？再带一只，轮着充。"
+		"{image:kubejs:textures/quests/atlas/jd_visor.png width:200 height:113 align:center fit:true}"
+		"把铜背罐放在干地上，从顶部接入转动。最省事的办法是带上手摇曲柄。背罐和曲柄得留在行李里，别一股脑全装到船身上。"
+	]
+	task.72AABC0000010004.title: "先试气"
+	quest.72AABC0000000005.title: "告别地球"
+	quest.72AABC0000000005.quest_subtitle: "上去以后，先想好怎么停"
+	quest.72AABC0000000005.quest_desc: [
+		"把火箭送到两万格以上。看见星星还早，得等整艘船进深空。倒计时没停，给转向和减速也留点时间。"
+		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
+		"第一次造火箭，先翻「宇航学」里讲推进和燃料的几页。等你把操纵室和货舱都装上，空船能飞可算不得数。试飞时就把货带齐。"
+	]
+	task.72AABC0000010005.title: "告别地球"
+	quest.72AABC0000000006.title: "脚印"
+	quest.72AABC0000000006.quest_subtitle: "人得下船"
+	quest.72AABC0000000006.quest_desc: [
+		"下船，穿好装备，在月面站稳。每个人都得下来。谁赶在封冻前落地，谁就能留下。首次着陆处会成为你的重生点。"
+		"{image:kubejs:textures/quests/atlas/jd_samples.png width:200 height:113 align:center fit:true}"
+		"在背包里翻出一块月壤交不了差。队友到了，任务书可能先亮，自己还得看手记里有没有着陆日期。地球那边再过多久封冻，也写在手记底下。"
+	]
+	task.72AABC0000010006.title: "脚印"
+	quest.72AABC0000000007.title: "一垄月壤"
+	quest.72AABC0000000007.quest_subtitle: "把一块地带上天"
+	quest.72AABC0000000007.quest_desc: [
+		"月球小屋里，岩浆块上铺一整块月壤，脚边放灯，方块光照至少 8。站上去，主手手记，副手马铃薯种子，蹲下对空右键。一人一垄。"
+		"{image:kubejs:textures/quests/atlas/last_bed.png width:200 height:113 align:center fit:true}"
+		"记得带一块群峦的岩浆块、一粒马铃薯种子、一只烧好的陶壶和灯。月壤就地取。墙和屋顶照地球上的小屋搭。头盔别摘，种下去的地方也会成为新重生点。"
+	]
+	task.72AABC0000010007.title: "一垄月壤"
+	quest.72AABC0000000008.title: "月球开饭"
+	quest.72AABC0000000008.quest_subtitle: "这顿饭，地球没搭把手"
+	quest.72AABC0000000008.quest_desc: [
+		"过 6 个游戏小时再站回原处，副手换成空陶壶，主手还是手记。蹲下对空右键，接 100 mB 水，收四个马铃薯。下茬已经种上了。"
+		"{image:kubejs:textures/quests/atlas/last_supper.png width:200 height:113 align:center fit:true}"
+		"上回吃到刚挖出来的马铃薯，脚底下还是地球。壶空了，再过六小时回来就行。要换地方种得再用一粒种子，原来那垄就收不着了。"
+	]
+	task.72AABC0000010008.title: "月球开饭"
 }
