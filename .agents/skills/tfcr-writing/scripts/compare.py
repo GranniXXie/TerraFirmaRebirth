@@ -52,14 +52,42 @@ def words(entry, full=False):
                 yield f"{field}  {s}"
 
 
+def chapter_openings(path, old, current):
+    # TFCR's exported chapters indent quest IDs three tabs, child tasks one level deeper.
+    ids = re.findall(r'^\t{3}id: "([A-F0-9]{16})"', read(path), re.MULTILINE)
+    if not ids or len(set(ids)) != len(ids) or not set(ids) <= current.keys():
+        raise ValueError(f"Check chapter layout and version for {path}")
+
+    def opening(entry):
+        for s in entry.get("quest_desc", []):
+            if s.strip() and not s.lstrip().startswith("{"):
+                return s.strip()
+        return ""
+
+    for key in ids:
+        entry = current[key]
+        title = " ".join(entry.get("title", []))
+        first = opening(entry)
+        was = opening(old.get(key, {}))
+        print(key, title)
+        if was and was != first:
+            print("  旧稿", was)
+        print("  原文" if was == first and was else "  当前", first or "（无文字首段）")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("old", type=Path)
     parser.add_argument("current", type=Path)
+    parser.add_argument("--chapter", type=Path, help="Read first paragraphs in a TFCR chapter file's order")
     parser.add_argument("--id", default="", help="Task ID or prefix")
     parser.add_argument("--full", action="store_true", help="Include blank lines and rich content")
     args = parser.parse_args()
     a, b = load(args.old), load(args.current)
+    if args.chapter:
+        if args.id or args.full:
+            parser.error("Use --chapter alone or --id for a detailed comparison")
+        return chapter_openings(args.chapter, a, b)
     groups = {}
     for key in sorted(a.keys() | b.keys()):
         if not key.startswith(args.id.upper()):

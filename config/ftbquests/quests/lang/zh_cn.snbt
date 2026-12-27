@@ -56,11 +56,11 @@
 		"{image:kubejs:textures/quests/atlas/jd_planted.png width:200 height:113 align:center fit:true}"
 	]
 	quest.0079DF1195F93142.quest_desc: [
-		"想焊双锭却找不到好用的石头？硼砂也能做助焊剂。看清楚脚下的字，是黏土岩，光挖黏土可没用。"
+		"硼砂磨成粉可以直接当助焊剂用。下图中生成硼砂的岩石叫黏土岩，和你挖来做陶器的黏土没什么关系。"
 		"&6Y 40～100&r  黏土岩、石灰岩、页岩"
 		"{image:kubejs:textures/quests/atlas/sample_borax.png width:200 height:113 align:center fit:true}"
 		"&7左边是黏土岩，右边是矿。&r"
-		"薄矿层多往两侧挖。回家拿手推磨磨一下，一块出 6 份，焊补工具也能用。"
+		"硼砂矿层比较薄，挖到了可以往两边找。一块硼砂用手推磨能磨出 6 份粉，焊补工具时也能用。"
 	]
 	quest.0079DF1195F93142.quest_subtitle: "一块硼砂，六份助焊剂"
 	quest.0079DF1195F93142.title: "硼砂"
@@ -106,7 +106,7 @@
 	]
 	quest.01439887E8F1802C.title: "智能机械"
 	quest.014E3312B13E7457.quest_desc: [
-		"家附近都是页岩和石灰岩？照样能炼铁。沿着露头找磁铁矿，顺便留意褐铁矿。"
+		"磁铁矿和褐铁矿都生成在沉积岩里。如果你家附近到处都是页岩、石灰岩之类的石头，可以在露出地表的岩层上找找这两种铁矿。"
 		"&6Y 10～250&r  白垩岩、硅质岩、黏土岩、砾岩、白云岩、石灰岩、页岩、凝灰岩"
 		"{image:kubejs:textures/quests/atlas/sample_magnetite.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　页岩、贫矿、普通矿、富矿&r"
@@ -518,7 +518,7 @@
 	quest.0A4C81319EA728EC.quest_subtitle: "载具的心脏"
 	quest.0A4C81319EA728EC.title: "红色便携式引擎"
 	quest.0A5B42FDCB46B18B.quest_desc: [
-		"拿着高岭土回家之前，留心路上切开山坡的洞。石墨没有地表矿粒，得用勘矿镐敲洞壁。"
+		"做坩埚除了高岭土还得有石墨。石墨在地表没有对应的小块矿石，找矿时可以进山洞用勘矿镐探一探。"
 		"&6Y -30～60&r  片麻岩、大理岩、石英岩、片岩"
 		"{image:kubejs:textures/quests/atlas/sample_graphite.png width:200 height:113 align:center fit:true}"
 		"&7左边是片麻岩，右边是矿。&r"
@@ -580,7 +580,7 @@
 	quest.0B92663BAE48B51B.title: "传动杆怎么接木轴？"
 	quest.0B94A6058F1333A5.title: "牧场的第一桶奶"
 	quest.0BC70390C3F82272.quest_desc: [
-		"蛋白石的矿床小，沿河床和湖底找。先从岸边下去看看岩石，再往水下探，别站在水底翻书。"
+		"蛋白石的矿床比较小，河床和湖底都有可能生成。下水之前可以先看看岸边露出来的岩石。"
 		"&6Y 40～60&r  安山岩、玄武岩、白垩岩、硅质岩、黏土岩、砾岩、英安岩、白云岩、石灰岩、流纹岩、页岩、凝灰岩"
 		"{image:kubejs:textures/quests/atlas/sample_opal.png width:200 height:113 align:center fit:true}"
 		"&7左边是页岩，右边是矿。&r"
@@ -976,7 +976,7 @@
 	]
 	quest.1658AD7F89A9C484.title: "建筑工指南"
 	quest.16AC8D3CB8FA3933.quest_desc: [
-		"手里有铜、锌，偏偏找不到锡？看看附近的沉积岩里有没有辉铋矿。深处那一批得换到侵入岩里找。"
+		"如果你找到了铜和锌，唯独没找到锡，也可以再找点辉铋矿炼铋青铜。浅层的辉铋矿生成在沉积岩里，深层的则生成在侵入岩里。"
 		"&6Y 40～220&r  白垩岩、硅质岩、黏土岩、砾岩、白云岩、石灰岩、页岩、凝灰岩"
 		"&6Y -80～20&r  闪长岩、辉长岩、花岗岩"
 		"{image:kubejs:textures/quests/atlas/sample_bismuthinite.png width:200 height:113 align:center fit:true}"
@@ -1133,7 +1133,7 @@
 	]
 	quest.1A3E6BE202975FF2.title: "锄大地"
 	quest.1A4ACE662911DA36.quest_desc: [
-		"硝石摊成薄薄一层。刚探到微量就向下挖，很可能一镐子穿过去。先在这个高度往左右试。"
+		"硝石的矿层很薄，勘矿镐刚探到一点就往下挖，很容易挖过头。在同一高度往四周多探几下反而好找。"
 		"&6Y 40～100&r  白垩岩、硅质岩、黏土岩、砾岩、白云岩、石灰岩、页岩、凝灰岩"
 		"{image:kubejs:textures/quests/atlas/sample_saltpeter.png width:200 height:113 align:center fit:true}"
 		"&7左边是页岩，右边是矿。&r"
@@ -1151,7 +1151,7 @@
 	quest.1A55D63A9A97B3C0.quest_subtitle: "Ca(OH)2"
 	quest.1A55D63A9A97B3C0.title: "石灰水"
 	quest.1A8A48BED6032904.quest_desc: [
-		"看大理岩上那几抹绿。挖到这样的孔雀石，第一炉铜就有着落了。"
+		"大理岩上的绿色斑块就是孔雀石。孔雀石也能炼铜，没找到原生铜一样可以做铜器。"
 		"&6Y -30～300&r  白垩岩、白云岩、石灰岩、大理岩"
 		"{image:kubejs:textures/quests/atlas/sample_malachite.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　大理岩、贫矿、普通矿、富矿&r"
@@ -1301,7 +1301,7 @@
 	quest.1DD8C59B7FC94A8A.quest_subtitle: "现在你要天天浇水了"
 	quest.1DD8C59B7FC94A8A.title: "种植盆"
 	quest.1DFE9CB59336AF65.quest_desc: [
-		"山坡上的铬矿脉很小。探到微量也别急着走，往旁边换几块石头再试。要多炼几炉，就去深层找。"
+		"浅层的铬矿脉比较小，即使勘矿镐只探到微量也可以在附近找找。需要的铬比较多的话还是找深层的矿脉比较合适。"
 		"&6Y 40～130&r  安山岩、玄武岩、英安岩、片麻岩、大理岩、千枚岩、石英岩、流纹岩、片岩、板岩"
 		"&6Y -80～20&r  闪长岩、辉长岩、片麻岩、花岗岩、大理岩、千枚岩、石英岩、片岩、板岩"
 		"{image:kubejs:textures/quests/atlas/sample_chromite.png width:200 height:113 align:center fit:true}"
@@ -1334,7 +1334,7 @@
 	]
 	quest.1E988359FD5A5E6A.title: "工程师装备"
 	quest.1E9D624342B76DEE.quest_desc: [
-		"闪锌矿在浅处和深处喜欢的岩石不同。地表捡到矿粒，先在这层找，别一路挖穿了。"
+		"浅层的闪锌矿主要生成在喷出岩里，深层的则生成在侵入岩里。在地表捡到了小块闪锌矿，可以先在浅层找。"
 		"&6Y 40～220&r  安山岩、玄武岩、英安岩、流纹岩"
 		"&6Y -80～20&r  闪长岩、辉长岩、花岗岩"
 		"{image:kubejs:textures/quests/atlas/sample_sphalerite.png width:200 height:113 align:center fit:true}"
@@ -2038,7 +2038,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_supply.png width:200 height:113 align:center fit:true}"
 	]
 	quest.3148DC2DBA3849AE.quest_desc: [
-		"想找钻石，先找辉长岩。金伯利岩在里面歪歪斜斜穿过好几层，挖出一块以后，上一层和下一层也试试。"
+		"群峦的钻石是从金伯利岩里开出来的。金伯利岩只生成在辉长岩里，矿脉倾斜，挖到一块以后可以在上面和下面几层找找。"
 		"&6Y -64～100&r  辉长岩"
 		"{image:kubejs:textures/quests/atlas/sample_diamond.png width:200 height:113 align:center fit:true}"
 		"&7左边是辉长岩，右边是矿。&r"
@@ -2127,7 +2127,7 @@
 		"风小的时候带不动车间，先断开一台机器。想加高塔架、加帆，翻回「应力与传动装置」看风车那一页。"
 	]
 	quest.32CCA4DFDD85BD46.quest_desc: [
-		"找硫磺用不着一上来就往熔岩边凑。附近有凝灰岩，先在那里试。两种硫磺矿都很扁，找到一块就顺着岩层走。"
+		"除了熔岩附近的硫磺，凝灰岩里也能找到硫磺。两种矿层都很薄，顺着岩层往旁边挖就行了。"
 		"&6Y 40～200&r  凝灰岩"
 		"&6Y -64～-45 靠近熔岩&r  闪长岩、辉长岩、片麻岩、花岗岩、大理岩、千枚岩、石英岩、片岩、板岩"
 		"{image:kubejs:textures/quests/atlas/sample_sulfur.png width:200 height:113 align:center fit:true}"
@@ -2166,7 +2166,7 @@
 	]
 	quest.3334A1823AF502AF.title: "已有的便利工具"
 	quest.334C1658B421E704.quest_desc: [
-		"石头上这些灰斑不太像铜，可烧出来的确实是铜。附近全是变质岩，先找黝铜矿，省得翻山去找原生铜。"
+		"黝铜矿看上去灰扑扑的，和原生铜差得挺远，倒是一样能炼铜。如果你出生在一片变质岩上，可以找这种矿。"
 		"&6Y 90～270  /  Y -30～70&r  片麻岩、大理岩、千枚岩、石英岩、片岩、板岩"
 		"{image:kubejs:textures/quests/atlas/sample_tetrahedrite.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　石英岩、贫矿、普通矿、富矿&r"
@@ -3065,11 +3065,11 @@
 	quest.4621165AE02945E7.quest_subtitle: "了解自己，才能更好地生存"
 	quest.4621165AE02945E7.title: "血条、背包和提示"
 	quest.4644474B31278A94.quest_desc: [
-		"褐铁矿和磁铁矿认同一批岩石。洞口探到的铁和地上捡的颜色不同，看看名字，兴许两种都有。"
+		"褐铁矿和磁铁矿生成的岩石种类和高度都一样。在洞口探到的铁矿和地上捡的不一样，有可能这两种都在附近。"
 		"&6Y 10～250&r  白垩岩、硅质岩、黏土岩、砾岩、白云岩、石灰岩、页岩、凝灰岩"
 		"{image:kubejs:textures/quests/atlas/sample_limonite.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　页岩、贫矿、普通矿、富矿&r"
-		"两种矿都能进锻铁炉，另带一份木炭。黄铁矿长得也像矿，名字里这个「铁」可炼不出来。"
+		"两种矿都可以用锻铁炉冶炼，投入铁矿的同时记得加木炭。至于黄铁矿，虽然也带个铁字，在这里可炼不出铁来。"
 		"{\"text\":\"查看任务：锻铁指南\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A894FCB5BD3AFC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.4644474B31278A94.quest_subtitle: "和磁铁矿做邻居"
@@ -3104,7 +3104,7 @@
 	]
 	quest.47893AFAA75E6084.title: "背包升级"
 	quest.478AAC782ABD463B.quest_desc: [
-		"在地表捡不到沥青铀矿粒。带勘矿镐进深洞，在下面这几种岩石上试。"
+		"沥青铀矿生成在地下深处，地表捡不到对应的小块矿石，得带勘矿镐到深一些的洞穴里找。"
 		"&6Y -80～20&r  安山岩、玄武岩、英安岩、片麻岩、大理岩、千枚岩、石英岩、流纹岩、片岩、板岩"
 		"{image:kubejs:textures/quests/atlas/sample_uraninite.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　石英岩、贫矿、普通矿、富矿&r"
@@ -3130,7 +3130,7 @@
 	quest.47D557DEACB82596.quest_subtitle: "不想改变自己，就去改变环境"
 	quest.47D557DEACB82596.title: "改变环境"
 	quest.4826595E2F983E4D.quest_desc: [
-		"祖母绿矿脉细长，顺着直井追很容易挖偏。读数越来越弱，就回到刚挖到那块的高度，看看它往哪边歪了。"
+		"祖母绿的矿脉细长，往下挖着挖着就可能挖偏了。如果勘矿镐的读数越来越小，回到上次挖到矿的那一层，往四周探一下。"
 		"&6Y -64～100&r  闪长岩、辉长岩、花岗岩"
 		"{image:kubejs:textures/quests/atlas/sample_emerald.png width:200 height:113 align:center fit:true}"
 		"&7左边是花岗岩，右边是矿。&r"
@@ -3366,11 +3366,11 @@
 		"{image:kubejs:textures/quests/atlas/jd_railcar.png width:200 height:113 align:center fit:true}"
 		"车上给转向架接慢速旋转动力，先跑几格。默认刹车模式下从顶部给红石信号，停稳再松闸，反转动力倒回来。来回和刹车都试过就能勾选。"
 		"{image:kubejs:textures/quests/atlas/jd_railrun.png width:200 height:113 align:center fit:true}"
-		"&6到岔道再加的东西&r　侧面信号能选岔道。两只转向架各走各的，就用转向架连接器把它们编成一组。车厢要挂在一起，车头车尾再装同类型的自动车钩。"
+		"侧面的红石信号控制转向架在岔道上的走向。前后两个转向架用&6转向架连接器&r编成一组，免得过岔道时各走各的。车厢之间的连接需要在车头和车尾装上同类型的自动车钩。"
 		"{image:kubejs:textures/quests/atlas/jd_trainlink.png width:200 height:113 align:center fit:true}"
 		"地面想控道岔，手持转辙器先选交叉处，再放到路旁。右键往右切，潜行右键往左切。"
 		"{image:kubejs:textures/quests/atlas/jd_junction.png width:200 height:113 align:center fit:true}"
-		"&6想换成电车&r　到「电力工学」接好接触网与接地棒。车上受电弓碰到线，接电动马达，马达的另一端回接物理转向架。马达的轴还得带动转向架。"
+		"要用电力驱动列车，可以参考「电力工学」里的&6接触网&r和接地棒。让车上的受电弓碰到电线。受电弓接电动马达，马达另一端接回物理转向架。别忘了马达的轴也得接到转向架上。"
 		"{image:kubejs:textures/quests/atlas/jd_pantograph.png width:200 height:113 align:center fit:true}"
 		"走第三轨，把取电的受电弓换成接触靴。电路、传动都通了，才能沿着轨道走。"
 		"{image:kubejs:textures/quests/atlas/jd_contactshoe.png width:200 height:113 align:center fit:true}"
@@ -3462,7 +3462,7 @@
 	quest.4E1DA53A0BC4CEF5.quest_subtitle: "看到这些蘑菇了吗？殴打它吧。"
 	quest.4E1DA53A0BC4CEF5.title: "下界里的饮用水"
 	quest.4E73C5BC16FA0E74.quest_desc: [
-		"在海边的花岗岩里找了一下午锡？抬头看看山。岩石找对了，还得往高处走。"
+		"锡石生成的位置比较高，同样是花岗岩，山上的就比海边的合适。"
 		"&6Y 80～300&r  闪长岩、辉长岩、花岗岩"
 		"{image:kubejs:textures/quests/atlas/sample_cassiterite.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　花岗岩、贫矿、普通矿、富矿&r"
@@ -3968,7 +3968,7 @@
 	]
 	quest.58CA9F3CFFBF9F48.quest_subtitle: "你该学会预判了"
 	quest.58FC62BF4D2DF3B1.quest_desc: [
-		"看见石英岩山头露出的红点先探探。朱砂有上下两段，中间空着一大截，顺着山顶一直往下凿可够累的。"
+		"朱砂生成的高度分为两段。如果你在石英岩山头挖到朱砂，把这条矿脉挖完就可以了。要再往下挖很深才有下一层。"
 		"&6Y 120～280  /  Y -70～10&r  片麻岩、千枚岩、石英岩、片岩"
 		"{image:kubejs:textures/quests/atlas/sample_cinnabar.png width:200 height:113 align:center fit:true}"
 		"&7左边是石英岩，右边是矿。&r"
@@ -4266,7 +4266,7 @@
 	quest.5E1A2B3C4D5E6F70.quest_subtitle: "不花一块金属的保温墙"
 	quest.5E1A2B3C4D5E6F70.title: "泥砖与地窖墙"
 	quest.5E2ABBBF1C21DBB3.quest_desc: [
-		"眼前这层是页岩？省把镐，换个地方找铅。方铅矿在火成岩和变质岩里才有。"
+		"方铅矿可以用来炼铅。火成岩和变质岩里都有可能生成，沉积岩里没有，所以不用在页岩里找。"
 		"&6Y 32～75  /  Y -80～20&r  安山岩、玄武岩、英安岩、闪长岩、辉长岩、片麻岩、花岗岩、大理岩、千枚岩、石英岩、流纹岩、片岩、板岩"
 		"{image:kubejs:textures/quests/atlas/sample_galena.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　石英岩、贫矿、普通矿、富矿&r"
@@ -4375,7 +4375,7 @@
 		"{image:kubejs:textures/quests/atlas/bloom_mouth.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5F30596BED8AEA3E.quest_desc: [
-		"农田缺钾，带把镐去找钾石盐。认准页岩，板岩虽然只差一个字，挖一片山也没用。"
+		"钾石盐磨成粉可以给农田补钾。注意下图中的是页岩，和它只差一个字的板岩里可没有钾石盐。"
 		"&6Y 40～100&r  硅质岩、黏土岩、页岩"
 		"{image:kubejs:textures/quests/atlas/sample_sylvite.png width:200 height:113 align:center fit:true}"
 		"&7左边是页岩，右边是矿。&r"
@@ -4565,12 +4565,12 @@
 	quest.63B0A375259D2711.quest_subtitle: "接线端子"
 	quest.63B0A375259D2711.title: "连接器"
 	quest.63D803AB50F9247D.quest_desc: [
-		"银有两处好找。山上找花岗岩和闪长岩，进了深洞再把片麻岩、片岩也算上。"
+		"在山上找原生银主要看花岗岩和闪长岩。到了地下深处，片麻岩和片岩里也有。"
 		"&6Y 90～280&r  闪长岩、花岗岩"
 		"&6Y -80～20&r  闪长岩、片麻岩、花岗岩、片岩"
 		"{image:kubejs:textures/quests/atlas/sample_native_silver.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　花岗岩、贫矿、普通矿、富矿&r"
-		"打算炼蓝钢的话，先把标准银备好。拿 7 份银配 3 份铜就行，按金属量算。脆蓝钢那一步用的是标准银，别直接往里倒纯银。"
+		"炼脆蓝钢用的是标准银，直接加纯银会得到未知金属。按金属量算，7 份银和 3 份铜就能配成标准银。"
 		"{\"text\":\"查看任务：合金用金属\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3501024A6D495590/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.63D803AB50F9247D.quest_subtitle: "上山也能找银"
@@ -4868,7 +4868,7 @@
 	]
 	quest.6ACB2CD1D0982CA2.quest_subtitle: "狠狠灌注了"
 	quest.6B327EF0395DA47B.quest_desc: [
-		"脚下全是花岗岩，别再找朱砂了。在深处找冰晶石，同样能做红石粉。"
+		"花岗岩和闪长岩里没有朱砂，不过在地下深处能挖到冰晶石，同样可以加工成红石粉。"
 		"&6Y -70～-10&r  闪长岩、花岗岩"
 		"{image:kubejs:textures/quests/atlas/sample_cryolite.png width:200 height:113 align:center fit:true}"
 		"&7左边是花岗岩，右边是矿。&r"
@@ -4883,11 +4883,11 @@
 		"开门方向错了就把两段的方向一起反过来。需要看跑到第几步，旁边接个红石比较器。"
 	]
 	quest.6B4A1551D821D424.quest_desc: [
-		"暖天进林子，抬头看树枝和树叶下有没有滴蜜的野生蜂箱。找到先别砍树，连着它的那根原木也留着。"
+		"天气暖和的时候，树林里偶尔能看到下图这样的野生蜂箱，挂在树枝或树叶下面，还会往下滴蜂蜜。打算养蜂的话，这棵树就先留着，尤其是连着蜂箱的那根原木。"
 		"{image:kubejs:textures/quests/atlas/ka_wildhive.png width:200 height:113 align:center fit:true}"
-		"带把锄头看蜂群的状态。附近有野蜂就用蜂篮去接。林子找了个遍还没见着？往蜂篮里放诱饵也能起家。选好办法就可以勾选。"
+		"手持锄头可以查看蜂群的情况。找得到野生蜂箱，就在旁边放个蜂篮接蜂。找不到的话，往蜂篮里放些诱饵，等蜜蜂自己找上门来也行。选好一种方法就可以打勾了。"
 	]
-	quest.6B4A1551D821D424.quest_subtitle: "从一棵树开始"
+	quest.6B4A1551D821D424.quest_subtitle: "锄头还能用来看蜜蜂"
 	quest.6B4A1551D821D424.title: "跟着蜂群走"
 	quest.6B58C0FBF30A5BFD.quest_desc: [
 		"炼铜需要收集可用的铜原料，你可以使用淘金盘，它与其他陶器一样由黏土塑形且需要加热硬化。手持淘金盘右键任意一种砂砾，站在水中按住右键就有几率收集原生铜粉。"
@@ -5085,7 +5085,7 @@
 	]
 	quest.70B1AC12C3B73185.quest_subtitle: "内部结构很有趣"
 	quest.70DFA9BB33B8B524.quest_desc: [
-		"路上那点铜粒可别嫌少。还没有镐，先拿这些小块去烧第一炉铜。"
+		"没有镐也能捡到小块原生铜。刚开始做铜器的时候，第一炉铜一般就是这么凑出来的。"
 		"&6Y 40～300&r  安山岩、玄武岩、英安岩、流纹岩"
 		"{image:kubejs:textures/quests/atlas/sample_native_copper.png width:200 height:113 align:center fit:true}"
 		"&7从左往右　流纹岩、贫矿、普通矿、富矿&r"
@@ -5760,12 +5760,12 @@
 	quest.44379162B8287336.title: "车头的挂钩环"
 	quest.0E74A7D143728B96.quest_desc: [
 		"用强力胶或蜂蜜胶框住车架、车轴和挂钩环。按住右键拉动物理组装器的拉杆，先把车装好再去牵牲畜。"
-		"每头牲畜带一根拴绳，给自己多留一根。牵到挂钩环正前方，靠近点，右键环，一头一头套好。"
+		"套车需要拴绳，每头牲畜一根，另外还得有一根用来赶车。把牲畜牵到挂钩环正前方，一头一头右键挂钩环套上。"
 		"{image:kubejs:textures/quests/atlas/cart_turn.png width:200 height:113 align:center fit:true}"
-		"手里还有一根吧？拿在主手，站近些，朝畜队右键，再站上车。看手里牵出来的两根细绳，这会儿才轮到你赶车。"
+		"套好了牲畜，主手拿着多出来的那根拴绳，走到畜队旁边对其右键。看到手里牵着两根缰绳，就可以上车了。"
 		"{image:kubejs:textures/quests/atlas/cart_coast.png width:200 height:113 align:center fit:true}"
 		"默认按 W 前进、S 倒车、A 和 D 转向、空格刹车。按住潜行键能自己走动。换掉手里的拴绳或走远就松手了。"
-		"翻车了先下车，空手潜行右键车上任意方块扶正。自己跑一小圈、停稳，再勾选。"
+		"翻车了就下车，空手潜行右键车上的任意方块能把车扶正。自己赶一圈，停稳以后就可以打勾了。"
 	]
 	quest.0E74A7D143728B96.quest_subtitle: "装配、套车与试驾"
 	quest.0E74A7D143728B96.title: "握紧缰绳"
@@ -6698,7 +6698,7 @@
 	quest.6A11B10000000004.title: "航空蓝图 ④ 对准幕布"
 	quest.6A11B10000000004.quest_desc: [
 		"青色陶瓦可以在桶里染。每块陶瓦用 25 mB 群峦青色染料，封桶 1200 刻。"
-		"先做两批放映幕布。一批出 8 块，做幕布定位块要用掉 1 块，正好会让第一圈差一块。定位块从上往下放恶魂之泪、发信线圈、幕布。"
+		"放映幕布一次做 8 块，刚好围一圈。可惜做幕布定位块还得用掉 1 块，所以还是得做两批。合成定位块时从上到下依次放恶魂之泪、发信线圈和幕布。"
 		"{image:kubejs:textures/quests/flight/screen.png width:114 height:114 align:center fit:true}"
 		"搭一个 3×3 的实心方阵，外圈 8 块幕布，中间 1 个定位块。厚度 1 格，定位块的标记面朝向放映机。做大幕布也要铺满矩形，只留一个定位块。"
 		"{image:kubejs:textures/quests/atlas/jd_screen.png width:200 height:113 align:center fit:true}"
@@ -6736,75 +6736,75 @@
 	quest.72AAB10000000001.quest_desc: [
 		"工作台左右两列摆满干草，中间一列只在上下各放一根木棍。带上做好的蜂篮，找还在滴蜜的野生蜂箱。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_skep_zh_cn.png width:200 height:113 align:center fit:true}"
-		"把蜂篮放稳，离野蜂箱别超过 15 格。看见一串粒子在两处之间飞，就让蜂篮留在原地。"
+		"在滴蜜的野生蜂箱附近放下蜂篮，两者相距不要超过 15 格。等蜂箱和蜂篮之间出现一串粒子，蜜蜂就开始搬家了。"
 		"{image:kubejs:textures/quests/atlas/ka_huntbees.png width:200 height:113 align:center fit:true}"
-		"等粒子消失，手持锄头对准蜂篮，确认有蜂王再搬。装了蜂群的篮子很重，一回带一个就好。"
+		"等粒子消失，拿锄头看看蜂篮，有蜂王就可以搬回家了。装了蜜蜂的篮子很重，一次搬一个就好。"
 	]
 	quest.72AAB10000000002.title: "没有野蜂怎么办"
 	quest.72AAB10000000002.quest_subtitle: "芳香蜂巢脾和野生蜂巢脾都能引蜂"
 	quest.72AAB10000000002.quest_desc: [
-		"&6做诱饵&r　上排放 3 份糖，中排放 3 份黄色染料，下排放 3 株香草。图里用的是整株罗勒香草，别提前摘成叶子。拿做好的芳香蜂巢脾右键没有蜂王的蜂篮。野生蜂巢脾也能用。"
+		"工作台上排放 3 份糖，中排放 3 份黄色染料，下排放 3 株香草。下图用的是整株罗勒香草，摘下来的叶子不能用。手持合成的&6芳香蜂巢脾&r右键没有蜂王的蜂篮即可。野生蜂巢脾也可以用来当诱饵。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_bait_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6花要多一朵&r　蜂篮往各个方向数 5 格，在这个范围里至少要有 31 朵有效花。双格高的花也只算一朵。拿锄头看计数，正好 30 就再补。架高花床时，先在泥土下铺一层石头。泥土塌了，掉在地上的花就不算了。"
+		"蜂篮前后、左右、上下各 5 格内要有&6至少 31 朵花&r。两格高的花只算一朵。花够不够用锄头一看就知道了，显示 30 还差一朵。图里直接种在地上。如果打算垒个花坛，泥土下面记得垫一层石头，免得塌下来。"
 		"{image:kubejs:textures/quests/atlas/ka_baitbed.png width:200 height:113 align:center fit:true}"
-		"诱饵在、温度够、花也够，每过一个蜂群更新日有 1/8 的机会引来蜂王。等几天没动静很正常，先别拆篮子。"
+		"有了诱饵和足够的花，天气也合适的话，每个蜂群更新日有 1/8 的概率引来蜂王。运气不好多等几天也很正常。"
 	]
 	quest.72AAB10000000003.title: "制作空巢脾"
-	quest.72AAB10000000003.quest_subtitle: "先做三张"
+	quest.72AAB10000000003.quest_subtitle: "合成蜂箱用两张，存蜜还得有一张"
 	quest.72AAB10000000003.quest_desc: [
 		"五块木材摆成 X，做一张空巢脾。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_frame_zh_cn.png width:200 height:113 align:center fit:true}"
-		"可以一口气做 6 张。造木制蜂箱会用掉 2 张，剩下 4 张刚好装满。木材紧张就做 3 张，给蜂箱留 1 张存蜜。"
+		"做木制蜂箱需要 2 张，存蜜还得有 1 张，所以最少也得做 3 张。你要是有足够的木材，干脆做 6 张，合成完蜂箱剩下的 4 张刚好装满。"
 	]
 	quest.72AAB10000000004.title: "给蜂王安家"
 	quest.72AAB10000000004.quest_subtitle: "木制蜂箱最多放四张巢脾"
 	quest.72AAB10000000004.quest_desc: [
-		"6 块木材、2 张巢脾、1 块茅草块，合成木制蜂箱。把它放在有蜂王的蜂篮 5 格内。顶上留空气，四边别贴墙。"
+		"用 6 块木材、2 张巢脾和 1 块茅草块合成木制蜂箱，放在有蜂王的蜂篮 5 格以内。上面留空，四周不要紧挨着墙。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_hive_zh_cn.png width:200 height:113 align:center fit:true}"
-		"右键打开木箱，手持空巢脾右键放入。想关盖，空手潜行右键。"
+		"右键打开箱盖，再手持空巢脾右键蜂箱就能放进去。空手潜行右键可以关上箱盖。"
 		"{image:kubejs:textures/quests/atlas/ka_transfer.png width:200 height:113 align:center fit:true}"
-		"等暖天看蜂群搬家。拿锄头看木箱，确认蜂王已经到了再收蜂篮。这趟是搬家，别指望篮里还能留一群。"
+		"天气暖和时蜂王会带着蜂群搬进木制蜂箱，原来的蜂篮也就空了。拿锄头看一眼，确认蜂王已经搬过去就可以把篮子收起来。"
 	]
 	quest.72AAB10000000005.title: "第一张充满的巢脾"
-	quest.72AAB10000000005.quest_subtitle: "种花、留空、等暖天"
+	quest.72AAB10000000005.quest_subtitle: "空着的格子放不了蜜"
 	quest.72AAB10000000005.quest_desc: [
-		"拿锄头对准木箱。蜂王到家、温度高于耐寒下限以后，再看花数。以蜂箱为中心，沿每个轴向外 5 格，至少得有 10 朵有效花。"
-		"箱里留一张空巢脾。空着一个格子却没放巢脾，蜜蜂也没地方存蜜。"
+		"木制蜂箱有了蜂王，气温也高于蜂群的耐寒下限，还得在附近种花。和用诱饵时一样，前后、左右、上下各算 5 格，不过这回有 10 朵有效的花就够了。手持锄头可以查看。"
+		"蜜蜂把蜜存在空巢脾里，箱子里光有空位没用。"
 		"{image:kubejs:textures/quests/atlas/ka_frames.png width:200 height:113 align:center fit:true}"
-		"等到夜里，开盖后站着空手右键，一张张取出，找到「充满的巢脾」。把没用完的放回去，给蜂群留些口粮，再补空巢脾。想分蜂就先别收蜜。"
+		"到了晚上打开箱盖，不要潜行，空手右键就能一张张取出巢脾。拿走「充满的巢脾」，剩下的放回去，再补上空巢脾。记得给蜜蜂留些吃的。如果打算分蜂，暂时不要收蜜。"
 	]
 	quest.72AAB10000000006.title: "先刮蜡"
 	quest.72AAB10000000006.quest_subtitle: "保留刮过的巢脾"
 	quest.72AAB10000000006.quest_desc: [
 		"打开物品栏，拿起小刀，右键「充满的巢脾」。也可以把刀和满巢脾一起放进合成栏。"
 		"{image:kubejs:textures/quests/workshop/bees.png width:200 height:113 align:center fit:true}"
-		"先收蜂蜡，别把「刮过的巢脾」丢了，蜂蜜还在里面。下一步才轮到离心机。"
+		"刮下来的是蜂蜡，蜂蜜还在「刮过的巢脾」里，得用离心机才能取出来。"
 	]
 	quest.72AAB10000000007.title: "离心取蜜"
-	quest.72AAB10000000007.quest_subtitle: "收好生蜂蜜和空巢脾"
+	quest.72AAB10000000007.quest_subtitle: "原蜜从机器正面掉出来"
 	quest.72AAB10000000007.quest_desc: [
-		"还记得木制蜂箱怎么摆吗？把上下两张巢脾换成黄铜机件，中间照旧放茅草块，两边摆满木材，就做成了离心机。"
+		"离心机的配方和木制蜂箱很像，把上下两张巢脾换成黄铜机件就行了。中间还是茅草块，左右各一列木材。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_centrifuge_zh_cn.png width:200 height:113 align:center fit:true}"
-		"右键放入刮过的巢脾。还没接动力时，站着空手右键就能转。也可以在正上方接群峦传动轴。"
+		"手持刮过的巢脾右键离心机放入，空手右键就能转。嫌麻烦的话在离心机正上方接一根群峦的传动轴即可。"
 		"{image:kubejs:textures/quests/atlas/ka_spin.png width:200 height:113 align:center fit:true}"
-		"转完去机器前面捡原蜜，前面堵住了就看上面。空手取回空巢脾，放回蜂箱。想给蜜蜂留点吃的，就把一份新鲜原蜜和空巢脾合成涂蜜的巢脾。"
+		"原蜜会从离心机正面掉出来，正面被挡住了就从上面掉出来。空手取回巢脾放回蜂箱，或者和一份新鲜原蜜合成涂蜜的巢脾，留着给蜂群过冬。"
 	]
 	quest.72AAB10000000008.title: "蜂箱过冬"
-	quest.72AAB10000000008.quest_subtitle: "羊毛保温，存蜜越冬"
+	quest.72AAB10000000008.quest_subtitle: "保温的巢脾放一张就够了"
 	quest.72AAB10000000008.quest_desc: [
-		"空巢脾加群峦羊毛，做一张「保温的巢脾」。放进去，耐寒下限就降 2°C。第二张不再降温，还会多占一个位置。"
-		"耐寒 2 级的蜂群原本要高于 3°C，装一张保温巢脾后，高于 1°C 就能干活。正好 1°C 还差一点。搬进温室也要用锄头看读数，花别忘了种。"
+		"空巢脾和群峦的羊毛可以合成「保温的巢脾」，放进蜂箱能让蜂群的耐寒下限降低 2°C。放第二张除了多占个位置以外没什么用。"
+		"比如耐寒 2 级的蜂群原本要高于 3°C 才能干活，放一张保温的巢脾以后只要高于 1°C 就行了。刚好 1°C 也不行。搬进温室同样需要种花，具体温度可以拿锄头查看。"
 		"{image:kubejs:textures/quests/workshop/green.png width:200 height:113 align:center fit:true}"
-		"入冬前放好涂蜜的巢脾或加糖的巢脾，断粮可能失去蜂王。从上一次能干活算起，连着 13 次蜂群更新都太冷，就吃掉一份。中途能干活了就重新算。开春换回空巢脾。"
+		"如果连续 13 次蜂群更新都冷得没法干活，蜜蜂就要吃掉一份存粮。中间暖和到能干活了就重新算。入冬前给它们放些涂蜜的巢脾或加糖的巢脾，断了粮有可能会失去蜂王。开春再换回空巢脾。"
 	]
 	quest.72AAB10000000009.title: "蜂箱不产蜜"
-	quest.72AAB10000000009.quest_subtitle: "按顺序查一次"
+	quest.72AAB10000000009.quest_subtitle: "寄生虫可以用蓝霉治"
 	quest.72AAB10000000009.quest_desc: [
-		"先拿锄头看有没有蜂王，温度够不够，花数到没到 10。检查箱顶和四面有没有完整方块挡着。开盖看看，得有空巢脾才能装新蜜。全都对了也要等，蜜蜂不会天天装满一张。"
+		"手持锄头检查蜂王、气温和花的数量，花至少要有 10 朵。再看看蜂箱顶上和四周有没有完整方块挡着，箱子里有没有放空巢脾。即使都符合要求，也不一定每天都能装满一张。"
 		"{image:kubejs:textures/quests/atlas/ka_split.png width:200 height:113 align:center fit:true}"
-		"锄头提示有寄生虫？把 1 份腐烂的面包和 100 mB 淡水放进群峦大桶密封 24,000 刻，取出 4 份蓝霉。木制蜂箱正上方要空一格。打开箱盖，拿蓝霉右键蜂箱。"
+		"如果锄头提示有寄生虫，用 1 份腐烂的面包和 100 mB 淡水在群峦大桶里密封 24,000 刻，可以得到 4 份蓝霉。木制蜂箱上方空一格，打开箱盖，手持蓝霉右键蜂箱即可。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_mold_vol_zh_cn.png width:200 height:113 align:center fit:true}"
-		"瓦螨和遗传病治不了。把病箱与健康蜂群分开，别指望多种几朵花就能治病。"
+		"瓦螨和遗传病都没法治。这种情况下最好把病箱和其他蜂箱分开。"
 	]
 	quest.72AAB1000000000A.title: "从一箱分成两箱"
 	quest.72AAB1000000000A.quest_subtitle: "给新蜂群留位置"
@@ -6857,25 +6857,25 @@
 	quest.72AAB30000000001.title: "水路启程"
 	quest.72AAB30000000001.quest_subtitle: "沿岸找一块船台"
 	quest.72AAB30000000001.quest_desc: [
-		"五块木板的船、箱船和竹筏都做不了了。想走水路，看看你要去哪儿。"
-		"&6一条河走到底&r　带着锯和斧子，找三根松木做独木舟。"
+		"本整合包禁用了五块木板合成的小船、箱船和竹筏。走水路可以用以下几种船。"
+		"有了锯和斧子，找三根松木就可以做一条&6独木舟&r，用来沿河跑图很方便。"
 		"{image:kubejs:textures/quests/atlas/bay_bow.png width:200 height:113 align:center fit:true}"
-		"&6中途还要翻山&r　皮艇上岸能带走。划它得用双头桨。"
+		"赶路时要是经常得翻山，&6皮艇&r就方便多了。上岸以后可以把它收起来带走，划的时候得用双头桨。"
 		"{image:kubejs:textures/quests/atlas/bay_kayak.png width:200 height:113 align:center fit:true}"
-		"&6带着朋友和货物&r　造三座划艇。等有了钢，再来造单桅帆船。"
+		"要带上其他人和货物可以做载三人的&6划艇&r。有了钢以后还能造单桅帆船。"
 		"{image:kubejs:textures/quests/atlas/bay_row_ready.png width:200 height:113 align:center fit:true}"
-		"群峦手册里翻「造船与航海」。把船架投在水边，转一圈看看船头、船尾和道具的朝向，再动手。"
+		"群峦手册的「造船与航海」里有船架的投影。把投影放在水边，绕着它走一圈，看看船头、船尾和各个零件的朝向。"
 	]
 	quest.72AAB30000000002.title: "第一把桨"
 	quest.72AAB30000000002.quest_subtitle: "独木舟从松木开始"
 	quest.72AAB30000000002.quest_desc: [
-		"一根木棍、一根锯出来的木材，斜着放就能做独木舟桨。把桨收好，在水边摆三根松木原木，切面挨着切面。附近没松树？三根木棉原木也行。"
+		"一根木棍和一根锯出来的木材斜着摆放，可以合成独木舟桨。船身需要三根松木原木，切面挨着切面横放在水边，没有松木就用三根木棉原木。"
 		"{image:kubejs:textures/quests/atlas/ui_box_paddle_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6先去皮&r　用斧子右键三根原木。横着看，木纹得顺着船身。"
+		"确认三根原木的木纹都顺着船身，手持斧子分别右键&6去皮&r。"
 		"{image:kubejs:textures/quests/atlas/bay_stripped.png width:200 height:113 align:center fit:true}"
-		"&6再挖空&r　每一节都用锯右键 5 次，再换斧子各削 6 次。别只顾着削中间那一节。"
+		"&6每一节&r都需要用锯右键 5 次，再用斧子右键 6 次才能挖空。"
 		"{image:kubejs:textures/quests/atlas/bay_hollow.png width:200 height:113 align:center fit:true}"
-		"趁手里还有木棍，拿两根做个起火器。对准中段按住右键，没点着就再试。三节都冒烟就成了。等 8,000 刻，和烧一坑陶器一样久。有打火石也能用。"
+		"两根木棍做个起火器，对着中间那节按住右键，没点着就再试一次。三节都开始冒烟就可以等了，和烧一坑陶器一样需要 8,000 刻。打火石也能用。"
 		"{image:kubejs:textures/quests/atlas/bay_burn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.72AAB30000000003.title: "沿岸试航"
@@ -6889,7 +6889,7 @@
 	quest.72AAB30000000004.quest_subtitle: "能收起来的皮艇"
 	quest.72AAB30000000004.quest_desc: [
 		"皮艇得用&6两张&r大块防水皮。大块预制皮革刚漂洗好就先留出来，鞣成皮革可就晚了。"
-		"每张用 100 mB 蜡脂，或者 200 mB 橄榄油，放进群峦大桶密封 8,000 刻。养蜂的朋友，一张皮配 8 份蜂蜡也成。"
+		"每张大块预制皮革需要 100 mB 蜡脂或 200 mB 橄榄油，放在群峦大桶里密封 8,000 刻。如果你养了蜜蜂，一张皮还可以用 8 份蜂蜡处理。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_hide_olive_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 		"两张皮配 4 根线和 3 根木材。造好先拿进背包，再往水面放。"
 		"{image:kubejs:textures/quests/atlas/ui_box_kayak_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -6902,13 +6902,13 @@
 	quest.72AAB30000000005.quest_subtitle: "先看手册的多方块预览"
 	quest.72AAB30000000005.quest_desc: [
 		"造划艇最好找块方便下水的地方。最后一个桨架装上去，整条船就能动了。除非你家院子里有条河，否则还是别在家里造了。"
-		"&6先搭 2×3 的底&r　6 个全用斜船架。中间这对背靠背，各朝一边。两头的各一对，分别朝船头和船尾。"
+		"划艇的船底是&62×3&r 的，6 个船架全用斜船架。中间两个背靠背，分别朝向船身两侧，两头的各一对，分别朝船头和船尾。"
 		"{image:kubejs:textures/quests/atlas/bay_row_map.png width:200 height:113 align:center fit:true}"
-		"&6再蒙板&r　拿整块橡木木板右键，每个船架吃 4 块，6 个要 24 块。锯出来的一根根木材先收好。"
+		"手持&6橡木木板&r右键船架，每个船架需要 4 块，6 个一共 24 块。这里用的是整块的木板，锯出来的木材用不了。"
 		"{image:kubejs:textures/quests/atlas/bay_row_boards.png width:200 height:113 align:center fit:true}"
-		"&6上螺栓&r　副手放锤子，主手拿铜螺栓，每格右键 4 次。二级砧上 1 锭铜打 4 枚，整条船刚好用 6 锭。"
+		"&6副手拿锤子&r，主手拿铜螺栓，每个船架右键 4 次。用二级砧，1 锭铜可以打 4 枚螺栓，一条划艇刚好用 6 锭铜。"
 		"{image:kubejs:textures/quests/atlas/bay_row_bolt.png width:200 height:113 align:center fit:true}"
-		"刚才拿螺栓怎么点都没用？先看看锤子是不是还在快捷栏里。"
+		"锤子放在快捷栏里是没用的。"
 		"{\"text\":\"↗ 接着装桨架\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"72AAB30000000006/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB30000000006.title: "装桨试载"
@@ -6926,13 +6926,13 @@
 	quest.72AAB30000000007.quest_subtitle: "钢器时代的单桅帆船"
 	quest.72AAB30000000007.quest_desc: [
 		"任务只检测中型三角帆。真要造船还得多做一面小三角帆。"
-		"&6从窄的一头数&r　船底长 7 格，最宽 4 格。金色用 18 个斜船架，绿色用 6 个平船架。蓝点先空着，待会儿在上面装系缆桩。"
+		"图中船头在左边。船底长&67 格&r，最宽 4 格。金色的位置放斜船架，一共 18 个，绿色的位置放平船架，一共 6 个。带蓝点的格子也要放斜船架，系缆桩等铺好船底再装在上面。"
 		"{image:kubejs:textures/quests/workshop/hull.png width:200 height:113 align:center fit:true}"
-		"图里船头朝左。前两排各宽 2 格，第三排一下子宽到 4 格。&6第三排中间那两个斜架，要分别朝着两边的水面放。&r放成同一个朝向，船壳看着齐活了也组不起来。"
+		"从船头数，前两排各宽 2 格，第三排宽 4 格。容易放错的是&6第三排中间的两个斜船架&r，要分别朝着船身两侧的水面。如果两个朝向一样，船壳看起来没有区别，最后却组装不了。"
 		"{image:kubejs:textures/quests/atlas/rig_map.png width:200 height:113 align:center fit:true}"
 		"每格用 4 块橡木木板和 4 枚铜螺栓，和划艇一样。光船底就得各 96 个。把 4 个系缆桩装在蓝点上，桩朝两舷外侧。"
 		"{image:kubejs:textures/quests/atlas/rig_hull.png width:200 height:113 align:center fit:true}"
-		"&6蓝锤换位置了&r　跟过去看它下一步要什么。以橡木为例，去皮原木、木板方块和锯出的木材要分三摞。图里最后一格是成船。"
+		"装好以后&6蓝色锤子&r会换一个位置，跟着提示接着装就行。以橡木为例，去皮原木、木板方块、锯出来的木材都要用到，三种不能混用。图中最后一格是装好的船。"
 		"{image:kubejs:textures/quests/workshop/rig.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/rig_ship.png width:200 height:113 align:center fit:true}"
 		"记下母港坐标。先起锚再张帆，逆风沿之字形航行。靠岸先收帆，选锚能触底的位置停船。"
@@ -6948,19 +6948,19 @@
 	quest.72AAB40005000001.title: "顺着碎矿找矿脉"
 	quest.72AAB40005000001.quest_subtitle: "看脚下的样品"
 	quest.72AAB40005000001.quest_desc: [
-		"脚边这种小矿石，先捡起来再赶路。"
+		"在地上捡到像下图这样的小块矿石会自动标点。"
 		"{image:kubejs:textures/quests/atlas/ore_loose.png width:200 height:113 align:center fit:true}"
-		"打开 JourneyMap，看看脚下有没有多出一个标记。附近五格内已经记过同种矿，就不会挤成一团。"
+		"打开 JourneyMap 就能看到。如果附近五格内已经标过同种矿石，就不会再标一次了。"
 		"它记的是你拿到样品时站的位置。要是搬完家，地图说箱子底下有铜，先想想刚才是不是从箱里拿过碎铜矿。真要往下挖，先拿勘矿镐在四周多敲几下。"
 	]
 	quest.72AAB40005000002.title: "称量矿石"
 	quest.72AAB40005000002.quest_subtitle: "先算金属量"
 	quest.72AAB40005000002.quest_desc: [
-		"别数块数了，把矿石往青铜天平上一放就知道。下面这台秤要用到黄铜机件，做秤时记得给它留一份。"
+		"同样是五块原生铜，能炼出多少铜还得看矿石的品质。嫌算起来麻烦可以用青铜天平称一下。虽说叫青铜天平，合成还得用一份黄铜机件。"
 		"{image:kubejs:textures/quests/atlas/ui_box_scale_zh_cn.png width:200 height:113 align:center fit:true}"
 		"这盘原生铜里，贫矿 1 块、普通矿 3 块、富矿 1 块。10 + 60 + 30，正好是一锭的 &6100 mB&r。"
 		"{image:kubejs:textures/quests/atlas/ui_scale_batch_zh_cn.png width:200 height:113 align:center fit:true}"
-		"把 3 块富铜矿和 1 块贫锡石放上去，铜占九成，锡占一成。照这个比例下坩埚，才是一炉青铜。"
+		"想配青铜，可以像下图这样放 3 块富原生铜和 1 块贫锡石，正好是九成铜、一成锡。按照天平上的用量把矿石放进坩埚即可。"
 		"{image:kubejs:textures/quests/atlas/ui_scale_bronze_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{\"text\":\"↗ 试着配青铜\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5DFBD6CE29081618/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
@@ -6969,9 +6969,9 @@
 	quest.72AAB40006000001.quest_desc: [
 		"锻完一把镐，把镐头拿走，换上一锭热铜，再选同样的配方。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_silver_rule_zh_cn.png width:200 height:113 align:center fit:true}"
-		"留意锤法按钮上的黄框。它记得上一次是怎么开头的，你照着点，框就会往下走。"
+		"如果锤法按钮上出现了黄框，说明上次的锤法已经记下来了。按黄框提示敲就行，每敲一步会提示下一步。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_silver_second_zh_cn.png width:200 height:113 align:center fit:true}"
-		"手快点偏了，高亮可能就没了。先别扔，把眼前这件打完，看看下一把能不能用上。换了配方或目标刻度，也得重新认一遍。"
+		"点错了锤法，黄框有可能会消失。这件照常打完就行，下次再打同样的东西还能试。换了配方或者目标刻度就得重新记。"
 	]
 	quest.72AAB40006000002.title: "把锤法画下来"
 	quest.72AAB40006000002.quest_subtitle: "给下一位铁匠留一份"
@@ -7071,7 +7071,7 @@
 		"右键寄信箱，输入箱名或 @玩家名，点选收信箱。只寄文字时侧格放一张纸，附文件则换成一块粗麻布。"
 		"{image:kubejs:textures/quests/workshop/post.png width:200 height:113 align:center fit:true}"
 		"文件有六格，每格一件，可寄纸、书与笔、成书或绘好的地图。背包留空位再拆包。工业货物用列车或船送。"
-		"信里最多写 300 个字符。塞了两张地图却发不出去？先看看是不是叠在同一格了，分开摆好再寄。"
+		"一封信最多写 300 个字符。寄两张地图也得分两个格子放，叠在一起寄不出去。"
 	]
 	quest.0B60FB437AD62D0B.title: "毛橄榄油"
 	quest.0B60FB437AD62D0B.quest_subtitle: "一木桶未过滤的油"
@@ -7090,9 +7090,9 @@
 	quest.72AAB4000C000001.title: "第一次往返"
 	quest.72AAB4000C000001.quest_subtitle: "给载具装里程表"
 	quest.72AAB4000C000001.quest_desc: [
-		"辉光管、黄铜机壳、红石粉从上到下摆一列，就能合成里程表。装在车上，别装在地面的支架上。图里最右边那只就是。"
+		"图中最右边的是里程表，用辉光管、黄铜机壳和红石粉从上到下摆成一列合成。组装载具时记得把里程表也装上去，留在地面支架上测不出车走了多远。"
 		"{image:kubejs:textures/quests/atlas/jd_helm.png width:200 height:113 align:center fit:true}"
-		"记下出发读数，再去对岸跑个来回。直走 100 格又原路回来，总里程该多 200 米，也就是 0.20 千米。试试把计数换到单程，再分别看水平和垂直距离。"
+		"里程表记录的是走过的路程。比如往前开 100 格再原路返回，虽然车还停在原地，总里程已经多了 200 米，也就是 0.20 千米。也可以切换成单程，分别查看水平和垂直距离。"
 		"原地轻晃时数字不跳很正常。低于 0.02 米每秒的移动会被忽略。真跑了一段还没变，先确认它跟着车一起装配了。"
 	]
 	quest.72AAB4000C000002.title: "把港口搬上桌"
@@ -7106,7 +7106,7 @@
 	quest.72AAB4000C000003.title: "可以转动的吊臂"
 	quest.72AAB4000C000003.quest_subtitle: "用载具传动做小样"
 	quest.72AAB4000C000003.quest_desc: [
-		"这里用 Create Powertrain 的「动态结构控制器（Powertrain）」。拿不准就按 F3+H 看编号，找 createpowertrain:contraption_controller。另一章里控制钻头开关的那块用在别处。"
+		"这里用的方块叫「动态结构控制器（Powertrain）」，和另一章里开关钻头的那个控制器不是同一个东西。分不清的话可以按 F3+H，物品编号是 createpowertrain:contraption_controller。"
 		"给动态结构控制器装一根短臂，先把吊钩和货留在地上。主副手都腾空，右键打开面板。潜行右键会切换组装和拆卸，调角度时站直了再点。"
 		"{image:kubejs:textures/quests/atlas/jd_actuator.png width:200 height:113 align:center fit:true}"
 		"先看输入转速。偏航先转个小角度，看看吊臂旁边，回正后再单独试俯仰，看看头顶和脚下。两边都不碰东西，再把吊臂接长。"
@@ -7115,11 +7115,11 @@
 	quest.72AAB4000C000004.title: "河谷索道"
 	quest.72AAB4000C000004.quest_subtitle: "先铺短线试车"
 	quest.72AAB4000C000004.quest_desc: [
-		"第一次就把两只大型索道轮挨着摆？怪不得缆绳挂不上。这一版按两轮之间的空间直线距离算，最少 20 格，最多 256 格。找两根相距 24 格的柱子正好练手。"
+		"两个大型索道轮之间的直线距离需要在 20 到 256 格之间，高度差也算在内。你可以先找两根相距 24 格的柱子搭一段短的。离得太近，缆绳反而挂不上去。"
 		"{image:kubejs:textures/quests/atlas/jd_cablepair.png width:200 height:113 align:center fit:true}"
 		"绳索放中间，四边各 1 份黑色染料，制成索道缆绳。拿它依次右键两轮。想改线路，拿扳手潜行右键解除联接。"
 		"{image:kubejs:textures/quests/atlas/jd_cableend.png width:200 height:113 align:center fit:true}"
-		"把任务要的索道吊厢拿进背包，再对着缆绳中段右键，先挂出吊架。给轮子接旋转动力，跑通以后再搭客舱。空手右键轮子能开车站菜单。"
+		"做好索道吊厢先放进背包交任务，再拿着它右键缆绳中间的位置，装上去的是个吊架。给索道轮接上旋转动力，让吊架跑一趟再搭客舱。空手右键索道轮可以打开车站菜单。"
 	]
 	quest.72AAB4000C000005.title: "离港信号"
 	quest.72AAB4000C000005.quest_subtitle: "和同伴约好鸣笛规则"
@@ -7156,8 +7156,8 @@
 		"&6r = peripheral.find(\"radar\")&r"
 		"&6r.getRange()&r"
 		"&6r.getContact()&r"
-		"第一条读数是量程，第二条才是目标。kind 看打到什么，distance 看距离，closingSpeed 看接近速度。让朋友慢慢开进波束，再读一次。"
-		"r 能找到，getContact() 却返回 nil，说明这一刻没探到目标。有目标却没船名，就问对方开没开应答机。转弯时记得看看窗外。"
+		"getRange() 查的是量程，getContact() 查的是目标。返回结果里的 kind 表示探测到了什么，distance 是距离，closingSpeed 是接近速度。可以让朋友开船慢慢经过雷达正前方，再查一次。"
+		"如果 r 有值而 getContact() 返回 nil，说明这时正前方没有探测到目标。有目标却看不到船名，可以问问对方开了应答机没有。转弯的时候还是得自己往窗外看看。"
 	]
 	quest.72AAB4000C000009.title: "调平甲板"
 	quest.72AAB4000C000009.quest_subtitle: "配重一层一层加"
@@ -7225,27 +7225,27 @@
 	quest.72AAB4000C000010.title: "载具故障如何求助"
 	quest.72AAB4000C000010.quest_subtitle: "不需要制作冻结杖"
 	quest.72AAB4000C000010.quest_desc: [
-		"刚投放就报地形相交，先看「航空蓝图 ⑤」，别急着重印。要是放映机提示已经成功，却找不到船，先停手，别接着投第二艘。"
+		"放映机提示和地形相交，可以翻回「航空蓝图 ⑤」看看，原来的胶卷还能用。如果已经提示投放成功却找不到船，暂时不要再投放一次。"
 		"给管理员留下载具名称、最后坐标、维度和大概时间。能说清是过界、重进、靠港还是拆装之后发生的，就更好找。能拍到就附上原船、放映机提示和出事位置的画面。"
 		"冻结杖和 Sable Finder 的管理功能留给管理员排查。不用专门做一根杖来交任务。"
 	]
 	quest.72AAB4000D000001.title: "到海岸找油"
 	quest.72AAB4000D000001.quest_subtitle: "先扫描，再下钻"
 	quest.72AAB4000D000001.quest_desc: [
-		"原油探测器做出来，带着它去海边走一趟。老家的海岸要是早就跑过了，就乘船去探一段没开过的海图。"
+		"原油主要在沿海一带找。如果你家附近的海岸在加这个模组之前就已经生成了，可以坐船去远一点的地方找新生成的区块。"
 		"{image:kubejs:textures/quests/atlas/ui_box_scan_zh_cn.png width:200 height:113 align:center fit:true}"
 		"站在海岸、岩岸或海面上，手持原油探测器右击。按 &6F3 + G&r 看区块边界，过了线再测一次。有油的几个区块都记到地图上。"
-		"指针有动静，说明这片区块有油。它可没说油就在你鞋底下。先找一条能打到油层的竖线，再花材料搭井架。"
+		"指针有反应只能说明当前区块里有原油，脚底下未必有。抽油机的管子要竖着插进油层，所以最好先找准位置再搭井架。"
 		"{\"text\":\"↗ 井口往哪放\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"72AAB4000D000002/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB4000D000002.title: "井管要碰到原油"
 	quest.72AAB4000D000002.quest_subtitle: "先找准一列，再装井口"
 	quest.72AAB4000D000002.quest_desc: [
-		"手里的「抽油机油泵」就是井口。原油探测器有读数，抽油机却空转，最常漏看的是井底最后那一格。"
+		"物品栏里叫「抽油机油泵」的这个东西就是井口。原油探测器有读数，抽油机也在动，却抽不上油，往往是井底最后一格出了问题。"
 		"{image:kubejs:textures/quests/atlas/ui_box_jack_zh_cn.png width:200 height:113 align:center fit:true}"
 		"玻璃是为了让你看清油层，不用跟着装。管子下面隔着一块石头，旁边的原油再多也抽不上来。"
 		"{image:kubejs:textures/quests/atlas/fuel2_blocked.png width:200 height:113 align:center fit:true}"
-		"这样才对。井口正下方接一列机械动力流体管，管底碰到原油。地下施工记得架支柱，别站在自己挖的那一格上。"
+		"从井口正下方接一列机械动力的流体管，一直接到管底碰到原油为止。挖井的时候记得架支柱，也别站在自己挖的那一格上。"
 		"{image:kubejs:textures/quests/atlas/fuel2_contact.png width:200 height:113 align:center fit:true}"
 		"回到地面，把驴头对准井口，横梁中段装轴承，另一头接曲柄。按住 W 看思索，对照箭头粘好活动的部分，别连支架也粘上。"
 		"{image:kubejs:textures/quests/atlas/rig_oil_runner.png width:200 height:113 align:center fit:true}"
@@ -7255,40 +7255,40 @@
 	quest.72AAB4000D000003.title: "三层蒸馏塔"
 	quest.72AAB4000D000003.quest_subtitle: "下进原油，中出柴油，顶出汽油"
 	quest.72AAB4000D000003.quest_desc: [
-		"一次能做四个分馏塔控制器。这座塔用三个，剩下那个收好。"
+		"分馏塔控制器一次合成四个，搭下图这座蒸馏塔只用得上三个。"
 		"{image:kubejs:textures/quests/atlas/ui_box_still_zh_cn.png width:200 height:113 align:center fit:true}"
 		"烈焰人燃烧室放最底下，往上叠三个流体储罐。拿着控制器右击中间的罐子。"
 		"{image:kubejs:textures/quests/atlas/fuel_tanks.png width:200 height:113 align:center fit:true}"
-		"装好以后认准三层。下层泵入原油，中层往外抽柴油，顶层往外抽汽油。两根出油管各回各的空罐。"
+		"原油从下层泵入，柴油从中层抽出，汽油从顶层抽出。柴油和汽油各接一个空的储罐。"
 		"{image:kubejs:textures/quests/atlas/fuel_levels.png width:200 height:113 align:center fit:true}"
-		"拿 100 mB 原油试塔。普通火焰等 3 秒，柴油、汽油各 50 mB。工厂缺柴油，就把火烧蓝。2 秒后出 60 mB 柴油，汽油相应少了 10 mB。"
+		"100 mB 原油用普通火焰加热 3 秒，能得到柴油和汽油各 50 mB。缺柴油的话，可以把燃烧室烧到蓝火。同样多的原油只要 2 秒就能蒸馏完，可以得到 60 mB 柴油，不过汽油也会少 10 mB。"
 		"{image:kubejs:textures/quests/atlas/fuel_blue.png width:200 height:113 align:center fit:true}"
 		"{\"text\":\"↗ 怎么把火烧蓝\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"73B13479C0974BB1/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB4000D000004.title: "第一台柴油引擎"
 	quest.72AAB4000D000004.quest_subtitle: "从菜籽油起步，给重载留柴油"
 	quest.72AAB4000D000004.quest_desc: [
-		"你家第一台柴油引擎，喝的很可能是橄榄油。"
+		"名字虽然叫柴油引擎，拿来炒菜的橄榄油也能用。"
 		"{image:kubejs:textures/quests/atlas/ui_box_engine_zh_cn.png width:200 height:113 align:center fit:true}"
-		"把引擎横着放，轴接在头上，油管从&6正下方&r往上接。图里油泵要另接动力。从背后接，看着挺像那么回事，表上却一直是 0。"
+		"如图将引擎横放，一端接传动轴，油管从&6正下方&r接入，接在背面转速一直是 0。给引擎供油的动力泵还要另外接动力。"
 		"{image:kubejs:textures/quests/atlas/fuel2_lower.png width:200 height:113 align:center fit:true}"
-		"先拿菜籽油、橄榄油或大豆油试车。单台普通引擎能跑 74 转，带 2,048 SU。想停机就给它红石信号。"
+		"普通柴油引擎用菜籽油、橄榄油和大豆油都能提供 2,048 SU 的应力，转速为 74 转。给红石信号即可停机。"
 		"{image:kubejs:textures/quests/atlas/fuel2_real.png width:200 height:113 align:center fit:true}"
-		"手里有乙醇？直接加进去，转速能上 96，带的机器还是只有 2,048 SU。"
-		"一接破碎轮就过载，那就换油。普通生物柴油能带 4,096 SU，高十六烷值的能带 5,120 SU，柴油能带 6,144 SU。三种油都是 96 转。井里抽出来的原油得先蒸馏。"
+		"烧乙醇转速能达到 96 转，但应力还是 2,048 SU。原来带不动的机器换了乙醇也带不动。"
+		"需要更大的应力就要换油了。普通生物柴油能提供 4,096 SU，高十六烷值生物柴油能提供 5,120 SU，柴油则能提供 6,144 SU。这三种油的转速都是 96 转。刚抽上来的原油还得经过蒸馏才能用。"
 		"{\"text\":\"↗ 用家里的谷粒做燃料\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"72AAB60001000002/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"{\"text\":\"↗ 给便携式引擎挑油\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0A4C81319EA728EC/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB4000D000005.title: "码头加油机"
 	quest.72AAB4000D000005.quest_subtitle: "先看箭头，再拿油枪"
 	quest.72AAB4000D000005.quest_desc: [
-		"在码头边备两只罐，往其中一只装两桶汽油。先在岸上加一回，省得追着船跑。"
+		"下图用两个储罐演示一下怎么加油，其中一个罐子里装了两桶汽油。"
 		"{image:kubejs:textures/quests/atlas/ui_box_industrial_zh_cn.png width:200 height:113 align:center fit:true}"
-		"加油机直接坐在有油的罐上。看它腰间的小齿轮，旁边并排咬上一个竖轴小齿轮，把动力送进去。图里紫色的是试车用的动力源，换成自家的传动轴就行。"
+		"加油机放在有油的储罐上方，侧面有个小齿轮，旁边再放一个轴朝上的小齿轮与它啮合，就能接入动力。图里紫色的方块是演示用的，实际使用时接你的传动轴即可。"
 		"{image:kubejs:textures/quests/atlas/fuel2_shaft.png width:200 height:113 align:center fit:true}"
-		"看计数器下方的拨杆，选加注。空手右击拿起油枪，再右击另一只罐。看哪边的液面在升。"
+		"把计数器下方的拨杆拨到加注，空手右击取下油枪，再拿着油枪右击另一个储罐，汽油就会加到这个罐子里。"
 		"{image:kubejs:textures/quests/atlas/fuel2_nozzle.png width:200 height:113 align:center fit:true}"
-		"拨到回抽，油就往回走。看到接收罐空了也先别换油，加油机肚子里可能还剩一点。等管路也清干净，收好油枪再离港。"
+		"拨到回抽可以把刚才加进去的油抽回来。注意，储罐空了加油机和管子里可能还有油，想换一种油得先把它们清空。开船前记得把油枪收回来。"
 		"{\"text\":\"↗ 两只罐之间留一段软管\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"72AAB4000D000006/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB4000D000006.title: "给软管留余量"
@@ -7297,29 +7297,29 @@
 		"&6软管接头&r装在罐上，一边一个，口朝里。"
 		"{image:kubejs:textures/quests/atlas/ui_box_elbow_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/wharf_pair.png width:200 height:113 align:center fit:true}"
-		"拿在手里的是&6软管连接器&r。先点左边的接头，再点右边。同一件要点两次，别点完一头就换手。"
+		"手持&6软管连接器&r依次右击两个接头。用同一个连接器点两次就行了。"
 		"{image:kubejs:textures/quests/atlas/ui_box_couple_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/wharf_coupled.png width:200 height:113 align:center fit:true}"
-		"第一次接好，先用水试泵。移动时别把软管绷直，拉得太狠会扯断。需要收放时再装软管卷盘。"
+		"两头能移动的软管需要留长一些，绷得太紧会断。需要经常收放软管的话还有软管卷盘。第一次接好最好用水试试，省得漏油。"
 		"经常接接拆拆的话，可以做个&6流体快接头&r。用一根电子管、一条橡胶和一个软管接头合成。比如装在船上，靠岸时接上就能加油。"
 		"{image:kubejs:textures/quests/atlas/ui_box_quick_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.72AAB4000F000001.title: "外挂油箱"
 	quest.72AAB4000F000001.quest_subtitle: "看引擎什么时候取第二桶油"
 	quest.72AAB4000F000001.quest_desc: [
-		"先接一台试试。图左是红色便携式引擎，轴朝我们伸出来。让右边的航空油箱挨着引擎，再把油箱加注口安在油箱顶上。"
+		"下图左边是红色的便携式引擎，传动轴朝外。航空油箱紧挨着引擎放，上面装一个油箱加注口。"
 		"{image:kubejs:textures/quests/atlas/jd_tank.png width:200 height:113 align:center fit:true}"
 		"拿一桶生物柴油往加注口里倒，也可以从这里接管。油箱装得下 16,000 mB，每次得凑够 1,000 mB 才给引擎送一次油。"
 		"{image:kubejs:textures/quests/workshop/flight.png width:200 height:113 align:center fit:true}"
 		"图里每行用一桶，依次是生物柴油、汽油、高十六烷值生物柴油。20 刻约合 1 秒。外挂油箱和直接加注的续航一致。"
-		"倒了第二桶还不见油面往下走？等上一桶烧完，再看停机信号有没有解除。熔岩只能从引擎本身加进去，航空油箱不收。"
+		"引擎里的上一桶油用完了才会再加，油面一直不动可以检查一下停机信号。熔岩只能直接加到引擎里，航空油箱不收。"
 	]
 	quest.72AAB4000F000002.title: "返航之前"
 	quest.72AAB4000F000002.quest_subtitle: "油量报警与断油测试"
 	quest.72AAB4000F000002.quest_desc: [
-		"看看油箱右边亮着的那一格。把低油量报警器贴着油箱放，剩下两成油或更少时，它会亮起来，发出强度 15 的红石信号。满箱 16,000 mB，剩 3,200 mB 就亮了。"
+		"贴在油箱右边的是低油量报警器。油量剩下两成或更少时，报警器会亮起并发出强度 15 的红石信号。能装 16,000 mB 的油箱，剩 3,200 mB 的时候就会报警。"
 		"{image:kubejs:textures/quests/atlas/jd_alarm.png width:200 height:113 align:center fit:true}"
-		"想一路看油量高低，把比较器接在油箱上。想随时停机，把发动机停机拉杆贴在引擎旁，先在地上试一次停机和重启。"
+		"油箱也能接比较器，用来显示剩余的油量。把发动机停机拉杆装在引擎旁就能控制引擎的启停。头一次试还是在地上试比较好。"
 		"驾驶位离得远，就换无线停机接收器贴着引擎，驾驶位放无线停机发射器。空手潜行右键分别调到同一频道，两端在同一维度、相距不超过 64 格，沿途都得保持加载。"
 	]
 	quest.72AAB40010000001.title: "水线两边"
@@ -7335,9 +7335,9 @@
 	quest.72AAB40010000002.quest_desc: [
 		"先把基座和能活动的吊臂分开组装，各安一只气压连接头。两头隔 2 到 15 格，手持气压杆，依次右键两头。"
 		"{image:kubejs:textures/quests/atlas/jd_ram.png width:200 height:113 align:center fit:true}"
-		"空手右键已经连好的接头，先把目标长度调大一点。动的是两头之间的距离，吊臂走哪条弧线，还得看你的铰链安在哪儿。"
+		"空手右键接好的气压连接头可以调整两端的距离。把目标长度调大一点就能看到吊臂转动，转动的方向取决于铰链的位置。"
 		"{image:kubejs:textures/quests/atlas/jd_extend.png width:200 height:113 align:center fit:true}"
-		"先空钩试短行程，再挂重物。重物把杆压得太低，就调大回弹力。吊臂来回晃个没完，再加拉伸阻力。"
+		"空钩时调好的长度，挂上重物以后又短了，可以把回弹力调大些。如果吊臂来回晃动停不下来就增加拉伸阻力。第一次用最好先空钩试一小段。"
 		"{image:kubejs:textures/quests/atlas/jd_resistance.png width:200 height:113 align:center fit:true}"
 		"要从驾驶位调节，再试气压调节器。给它接上转动和红石信号，别让管线挡住行程。"
 		"{image:kubejs:textures/quests/atlas/jd_regulator.png width:200 height:113 align:center fit:true}"
@@ -7350,7 +7350,7 @@
 		"主手拿开关对准面板，预览合适了再装。旁边留个位子给指示灯泡，顺手贴上标签，省得半空中猜这是哪一路。"
 		"{image:kubejs:textures/quests/atlas/jd_switchparts.png width:200 height:113 align:center fit:true}"
 		"拿面板扳手右键开关来设置，潜行右键把它取下来。还得另做控制线缆和剥线钳。拿钳子右键线缆剥皮，再右键剥好的那段设置输入输出。"
-		"先在地面试一路。拨开关，回头看接的机器有没有响应，再接下一路。"
+		"开关多的话最好在地面上一个个试过去，看看动的是不是你想让它动的那台机器。"
 	]
 	quest.72AAB40011000001.title: "一锭还是两锭"
 	quest.72AAB40011000001.quest_subtitle: "辨认航空用薄板"
@@ -7363,11 +7363,11 @@
 	quest.72AAB60001000001.title: "油田便道"
 	quest.72AAB60001000001.quest_subtitle: "给泵站铺四块沥青"
 	quest.72AAB60001000001.quest_desc: [
-		"刚抽上来的原油别全送去蒸馏，给修路的留 &6100 mB&r 就成。"
+		"原油除了蒸馏以外还可以拿来做沥青，一次只要 &6100 mB&r。"
 		"{image:kubejs:textures/quests/atlas/fuel2_asphalt.png width:200 height:113 align:center fit:true}"
 		"往工作盆里丢 2 块砂砾、2 块沙子，泵进原油。下图从左到右是花岗岩砂砾、红沙和成品沥青。"
 		"{image:kubejs:textures/quests/atlas/heat_mixroad.png width:200 height:113 align:center fit:true}"
-		"上面的动力搅拌器转起来，一次出 4 块沥青。先铺井口到储罐这几步路看看。"
+		"用动力搅拌器搅拌，一次可以得到 4 块沥青。"
 		"{\"text\":\"↗ 搅拌器和工作盆隔几格\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6E0D1DF72B94ADC9/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB60001000002.title: "用余粮制乙醇"
@@ -7386,13 +7386,13 @@
 	quest.72AAB60001000003.title: "从田里到油箱"
 	quest.72AAB60001000003.quest_subtitle: "按图炼一批，再手动勾选"
 	quest.72AAB60001000003.quest_desc: [
-		"第一批只炼 &6160 mB&r。先把两根进料管分开，左边送 80 mB 植物油，另一边送刚才发酵的 80 mB 乙醇。"
+		"沉浸工程炼油厂的两根进料管要分开接。一边泵入 80 mB 植物油，另一边泵入刚才发酵出来的 80 mB 乙醇，刚好够炼 &6160 mB&r 生物柴油。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_ports.png width:200 height:113 align:center fit:true}"
-		"打开沉浸工程的炼油厂，催化剂格放一份硝石粉。80 mB 只够铺个底。鼠标移到两根刻度条上，各读到 80 mB 再通电。"
+		"催化剂格里放一份硝石粉。80 mB 在槽里看上去只有薄薄一层，把鼠标移到两边的刻度条上，各有 80 mB 即可通电。"
 		"{image:kubejs:textures/quests/atlas/ui_ingot_ie_bio_zh_cn.png width:200 height:113 align:center fit:true}"
 		"每次消耗 1,600 FE，产出 160 mB 生物柴油。硝石粉可以接着用。"
 		"{image:kubejs:textures/quests/atlas/ui_ingot_ie_bio_end_zh_cn.png width:200 height:113 align:center fit:true}"
-		"农场里常开的机器烧这种就够了。要出远门，把生物柴油留下再炼一道。"
+		"如果普通生物柴油的应力还不够，可以把它再加工成高十六烷值生物柴油。"
 		"{\"text\":\"↗ 找炼油厂的输入和输出\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"621EBB2650EAE6B1/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"{\"text\":\"↗ 配一桶高十六烷值生物柴油\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3DD999F93EBE72F0/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
@@ -7513,72 +7513,72 @@
 	quest.72AABA0000000001.title: "第一把火种"
 	quest.72AABA0000000001.quest_subtitle: "低纬度更适合第一次尝试"
 	quest.72AABA0000000001.quest_desc: [
-		"先翻手记，别等到手脚冻僵再翻。建档时选了冰河纪，第一次在主世界以生存模式落地，你会拿到远征手记、起火器、8 根木棍、2 把干草和 2 根松木原木，还有 15 分钟体温保护。"
-		"&6第一枚章&r　拿着远征手记，对空右键。把它留在快捷栏或主物品栏。队友走完了，自己也得开本手记，路上的坐标和章各记各的。"
-		"&6先住暖和些的地方&r　从海平面往上，气温比普通世界同一时刻低 16°C。每 6 天有 1 天寒潮，再低 6°C。翻手记看下方预报，趁天好把家安在低纬度。"
+		"如果创建世界时开启了冰河纪，你第一次以生存模式进入主世界时会有 15 分钟的体温保护。物品栏里多出来的起火器、8 根木棍、2 把干草和 2 根松木原木正好用来生火。另外还有一本远征手记。"
+		"手持&6远征手记&r对空右键就能盖上第一枚章。平时把它放在物品栏或快捷栏里就行。即使组了队，每个人也有各自的进度和坐标。"
+		"海平面及以上的气温比普通世界低 16°C，每 6 天还有 1 天&6寒潮&r，额外降温 6°C。手记下方有寒潮预报。第一次玩冰河纪最好找个纬度低些的地方安家。"
 		"{image:kubejs:textures/quests/atlas/out_shelter.png width:200 height:113 align:center fit:true}"
-		"手记丢了？2 张纸、1 份黄麻纤维和 1 块木炭放进合成栏就能补一本。进度跟着人走。"
+		"把手记弄丢了也没什么，2 张纸、1 份黄麻纤维和 1 块木炭可以再合成一本，原来的进度还在。"
 	]
 	quest.72AABA0000000002.title: "掌心的余温"
 	quest.72AABA0000000002.quest_subtitle: "靠近火堆 8 秒"
 	quest.72AABA0000000002.quest_desc: [
-		"&6生火&r　在一块平地上丢 3 根木棍、1 根松木原木和 1 把干草，堆到一起。拿起火器对着那格地面，按住右键。留一根原木给下一堆火。"
+		"从刚才给你的东西里拿出&63 根木棍、1 根松木原木和 1 把干草&r，丢在同一格平地上。手持起火器对着这格地面按住右键。另一根原木可以留着下次生火。"
 		"{image:kubejs:textures/quests/atlas/kb_kindling.png width:200 height:113 align:center fit:true}"
-		"&6烤烤手&r　看见火苗后，站在一两格外的干地上烤够 8 秒。别隔着实心墙。架了陶锅或烤架的篝火也算。"
+		"离篝火一两格，站在地上烤&68 秒&r就可以了。篝火上架了烤架或陶锅也能取暖，隔着堵实心墙就不行了。"
 		"{image:kubejs:textures/quests/atlas/kb_lit.png width:200 height:113 align:center fit:true}"
-		"重新翻开手记，看底部的余温。蓄满能把耐寒下限降低 10°C，离火后通常能撑 180 秒。穿两件冬衣再烤满，能撑 360 秒。淋雨时消耗翻倍，泡水时消耗是平时的六倍，渡河前先找桥。"
+		"手记下方能看到还剩多少余温。烤暖以后耐寒下限降低 10°C，离开火堆能维持 180 秒。穿着两件冬衣烤火可以延长到 360 秒。淋雨时余温消耗加倍，泡在水里则是平时的六倍。"
 	]
 	quest.72AABA0000000003.title: "三面挡风"
 	quest.72AABA0000000003.quest_subtitle: "守住炉火 30 秒"
 	quest.72AABA0000000003.quest_desc: [
-		"&6先留出一间小屋&r　屋里空出 5×5 格，净高 3 格。先围左、右、后三面，正面留作入口。图里浅色地砖是站位，火堆放在它旁边。"
+		"下图这间小屋里面有 5×5 格，高 3 格。正面没砌墙，留着进出。营地有&6三面墙&r就够了。浅色地砖是人站的位置，篝火就在旁边。"
 		"{image:kubejs:textures/quests/atlas/kb_shelter.png width:200 height:113 align:center fit:true}"
-		"&6站回浅色砖上检查&r　从脚下朝前后左右看，至少三个方向要在 4 格内碰到墙。每面墙在脚边和头边都要挡住风。关着的门也算，开着的门不算。"
-		"&6补上屋顶&r　从脚下往上数，第 2 到第 5 格之间要有顶。自己正上方和前后左右至少三格的上方都要盖住。"
+		"检查墙的位置时，从&6你站的那一格&r往前后左右看。至少有三个方向能在 4 格内碰到墙，脚和头这两格都得挡住。关着的门也算墙，打开就不算了。"
+		"&6屋顶&r得盖在脚往上数第 2 到第 5 格之间。除了自己头顶这一格，前后左右相邻的四格也得有至少三格盖上顶。"
 		"{image:kubejs:textures/quests/atlas/kb_camp.png width:200 height:113 align:center fit:true}"
-		"手记带在身上，双脚落地，在这堆火旁待满 30 秒。翻开手记，看看是缺屋顶、墙还是火。火灭了、离开营地或下线，没攒足的时间就得重来。"
+		"带上手记，在屋里的篝火旁站满 30 秒。一直盖不上章的话，翻开手记看看缺的是墙、屋顶还是火。中途离开、火灭了或者下线都得重新计时。"
 	]
 	quest.72AABA0000000004.title: "穿暖再出门"
 	quest.72AABA0000000004.quest_subtitle: "两件冬衣要穿在身上"
 	quest.72AABA0000000004.quest_desc: [
-		"&6从左边这两件做起&r　皮革外套和皮革靴子各用一张皮革。拿皮革对空右键裁剪。做外套，只去掉第一排中间 3 格，其他全留。"
-		"&6靴子怎么裁？&r　从上到下，前三排各留最左边 2 格，第四排留左边 4 格，最后一排全留。"
+		"皮革外套和皮革靴子各用一张皮革。手持皮革对空右键就可以裁剪。做&6皮革外套&r只需要去掉第一排中间 3 格。"
+		"&6皮革靴子&r的前三排各留最左边 2 格，第四排留左边 4 格，最后一排全留。"
 		"{image:kubejs:textures/quests/atlas/kb_kit.png width:200 height:113 align:center fit:true}"
-		"穿进护甲栏，两件就够。皮甲、山羊毛皮衣、羊毛衣可以混搭。手记里能看件数。趁还没走，再把余温烤满。图里右边三样是手记、温度计和起火器，下一站都用得上。"
+		"皮甲、山羊毛皮衣和羊毛衣可以混着穿。穿在护甲栏里的才算，手记里能看到件数。出门前穿好冬衣再烤一会儿火，余温能留得更久。右边的手记、温度计和起火器待会儿都要用到。"
 	]
 	quest.72AABA0000000005.title: "点亮母站"
 	quest.72AABA0000000005.quest_subtitle: "备齐物资再潜行翻开手记"
 	quest.72AABA0000000005.quest_desc: [
-		"&6出发前点一次名&r　两件冬衣穿好。远征手记、温度计、起火器和 4 份新鲜口粮放进快捷栏或主物品栏。打火石、燧石火镰也能代替起火器。"
-		"&6做群峦温度计&r　工作台正中放群峦玻璃瓶，正上方放玻璃板，左右各放 1 份红石粉，下面放黄铜薄板，四角留空。"
-		"&6口粮怎么数？&r　能填肚子、还没坏的食物才算，4 个苹果叠一起就够。想分开装，做 1 只旅行饭盒就能装 4 份。用鼠标拿起食物，右键点饭盒，一次装 1 份。"
+		"从这里出发，还得回到这里来，所以母站最好就设在家里。穿上两件冬衣，带好远征手记、温度计、起火器和&64 份新鲜食物&r，放在物品栏或快捷栏里。起火器也可以换成打火石或燧石火镰。"
+		"合成&6群峦温度计&r用的是群峦的玻璃瓶。瓶子放在工作台正中间，上面放玻璃板，左右各放 1 份红石粉，下面放黄铜薄板，四角留空。"
+		"能恢复饥饿值又没腐烂的食物都可以，一摞 4 个苹果就够了。装在&6旅行饭盒&r里也算。用鼠标拿起食物右键饭盒，一次放 1 份，1 只饭盒能装 4 份。"
 		"{image:kubejs:textures/quests/atlas/ui_box_lunch_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6定下回程的地方&r　回到刚搭好的小屋，站稳在火边。拿手记对空潜行右键。看到母站坐标再出门，路上多带几份吃的，到零度线还得有 4 份。蓝冰地窖留给后备口粮就好，盖章不查地窖。"
+		"站在屋里的篝火旁，手持手记对空&6潜行右键&r，手记上就会记下母站的坐标。家里的蓝冰地窖做不做都行，吃的倒是得多带点。到零度线时你身上还要有 4 份，路上吃掉的可不算。"
 	]
 	quest.72AABA0000000006.title: "零度线"
 	quest.72AABA0000000006.quest_subtitle: "离开母站至少 512 格"
 	quest.72AABA0000000006.quest_desc: [
-		"&6离家 512 格&r　只算母站到脚下的水平直线距离。爬高山有助于降温，高度可不抵路程。图里带的是 1 只饭盒和 4 份路粮，到这里还要穿两件冬衣，带温度计和点火工具。"
+		"爬山确实凉快些，不过离母站的 512 格算的是&6水平直线距离&r，高度不算在内。两件冬衣照旧穿着，温度计和点火工具都要带，图里剩下的 4 份口粮放在 1 只旅行饭盒里。"
 		"{image:kubejs:textures/quests/atlas/kb_meal.png width:200 height:113 align:center fit:true}"
-		"&6找块能看见天的地面&r　从坐骑或船上下来，离开水，走到屋檐外站稳。拿手记对空右键，看右上角当时的气温。要在 0°C 或以下，别拿地图上的年均温来比。"
-		"要是正好显示 0.0°C 却没盖章，再往高处走走。手记只显示一位小数，实际气温可能还略高。寒潮来了也是个好机会。"
-		"盖章后翻到第七页。那组坐标就是刚才站的地方，下一座营地得在它水平 64 格内。"
+		"找个露天的地方，在地上站稳，别骑着马、坐在船上或泡在水里，拿手记对空右键。看手记右上角的&6当地气温&r，降到 0°C 或以下就可以了。地图上写的是年均温。"
+		"手记只显示一位小数，有时显示 0.0°C，实际还在零上。碰到这种情况再往山上走一点，或者等寒潮来了再测。"
+		"盖好章，手记第七页就会记下测温时的坐标。第二座营地要搭在这个地方水平 64 格以内。"
 	]
 	quest.72AABA0000000007.title: "把灯留在山口"
 	quest.72AABA0000000007.quest_subtitle: "在第二座火堆前值守 45 秒"
 	quest.72AABA0000000007.quest_desc: [
-		"&6天黑前把屋盖好&r　翻到手记第七页，检查第二座营地离测温点有没有超过 64 格。照第一座营地搭三面墙、盖顶，火旁留个站脚的地方。"
+		"第二间小屋的搭法和家里一样，三面墙、屋顶，再生一堆火。离手记第七页的&6测温点&r别超过 64 格，火旁边给自己留块站的地方。"
 		"{image:kubejs:textures/quests/atlas/kb_watch.png width:200 height:113 align:center fit:true}"
-		"&6夜里值守&r　看手记上的钟，从 20 时起到次日 5 时前都算。穿两件冬衣，手记留在身上，站在屋里的火边连续守满 45 秒。四份口粮和温度计在这一站不查，记得给回程留一份吃的。"
-		"火快熄了就先添柴。到 5 时、火灭、离开范围、换掉冬衣或下线，没守完的 45 秒都要重计。白天把屋子修好，入夜就能再试。已经盖上的章不会丢。"
+		"从晚上 20 时到次日 5 时以前，带着手记在屋里的火边连续站满&645 秒&r。两件冬衣得穿着。这回不查温度计和四份口粮，不过回家时记得给自己留一份吃的。"
+		"到第二天 5 时就算天亮了。如果还没站够 45 秒，只好等下个晚上。中途火灭了、走远了、脱了冬衣或下线也会重新计时，前面盖过的章不会丢。"
 	]
 	quest.72AABA0000000008.title: "带一份晚饭回来"
 	quest.72AABA0000000008.quest_subtitle: "在母站封存这条路线"
 	quest.72AABA0000000008.quest_desc: [
-		"回家吧。翻到最后一页，坐标又指回母站。回到母站水平 64 格内，找间仍有屋顶、三面挡风的营地，重新把火生起来。"
-		"&6给自己留一份晚饭&r　身上还有一份能充饥的新鲜食物就行，放在旅行饭盒里也认。脚踩实地站在火边，拿手记对空潜行右键。白天回来也能盖章。"
+		"该回家了。手记最后一页写着母站的坐标。回到出发前生火的那间小屋就行。原来的屋子拆了，在母站水平 64 格内另搭一间有屋顶、三面挡风的也可以。"
+		"生好火，站在火边，手持手记对空&6潜行右键&r。白天也能交，只要身上还剩一份没坏、能填肚子的食物。放在旅行饭盒里同样算数。"
 		"{image:kubejs:textures/quests/atlas/ui_box_lunch_zh_cn.png width:200 height:113 align:center fit:true}"
-		"晚饭还是你的。手记末页会留下往返用了几个日历日、山口那天有多冷。第七页还有第二站的坐标。要是有同伴正准备出门，把那串数字写给他。"
+		"这份晚饭是留给你自己吃的。手记末页还会记下这次往返花了几个日历日、山口那天有多冷。同伴要去你搭好的第二座营地，把第七页的坐标给他就行。"
 	]
 	quest.081423E323406D0D.title: "不锈钢大锅"
 	quest.081423E323406D0D.quest_subtitle: "先用一颗蛋试火"
@@ -7620,12 +7620,12 @@
 	quest.72843FF131D446B7.quest_subtitle: "先走个十字"
 	quest.72AAB40006000003.title: "这把镐还能用"
 	quest.72AAB40006000003.quest_desc: [
-		"铜镐快用坏了，先别急着再浇一把。找块石砧，把镐放左下格，另烧一锭铜，等它显示「可焊接」再放左上格。镐用冷的就行。"
+		"快用坏的金属工具可以在砧上焊修。以铜镐为例，石砧就够了。左下格放铜镐，左上格放一锭加热到「可焊接」的铜。这种修法不用加热镐。"
 		"{image:kubejs:textures/quests/atlas/ui_repair_zh_cn.png width:200 height:113 align:center fit:true}"
 		"一颗石灰岩石子和锤子合成两份助焊剂，分一份放到铜锭正下方的小格，锤子放右下格。鼠标移到焊接按钮上就能看到能修多少，点一下即可。"
 		"{image:kubejs:textures/quests/atlas/ui_gain_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_mended_zh_cn.png width:200 height:113 align:center fit:true}"
-		"有了铜砧，一锭铜能打两根铜棒。镐只掉了一点耐久，用棒修就行，搭上一整锭铜多可惜。其他金属同理，砧能焊这种金属的双锭就行。"
+		"有铜砧的话，一锭铜能打成两根铜棒。只掉了少许耐久，用一根铜棒修就省下了半锭铜。其他金属同理，用能焊接相应双锭的砧即可。"
 		"铜、锻铁和钢还可以分别拿铜粒、铁粒和钢粒修。这回要烧到「可焊接」的是&6装备本身&r。"
 		"每次用掉一整份补料和一份助焊剂。用锭、棒、粒时，补量减半的概率分别是 5%、7%、9%。如果半份也够补满，预览就只显示一个数。已有的耐久和锻造品质都保留。"
 	]
