@@ -81,7 +81,7 @@
         "../../codex/2026-12-26/feedback-review.md",
         "../../codex/2026-12-27/flat.md"
       ],
-      "resolution_or_next_step": "离线超平坦存档生成 1 艘结构，正常退出、重开客户端、返回同一世界，结构标识、部件、箱中 7 个红石均保留。未复现稳定版玩家所报的重进失败。"
+      "resolution_or_next_step": "离线超平坦存档测试补了五次冷启动，覆盖升级、回退和再次升级。船的标识、位置、部件和箱中 7 个红石均保留。稳定版玩家所报的重进失败仍未复现。"
     },
     {
       "id": "F002",
@@ -790,9 +790,10 @@
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/profile.md"
+        "../../codex/2026-12-27/profile.md",
+        "../../codex/2026-12-27/two-hours.md"
       ],
-      "resolution_or_next_step": "同一小岛实测光照和地层的临时分配，也做了多次进档对照。另在定点长测中看到自动保存造成的长帧。未拿到反馈区块。"
+      "resolution_or_next_step": "5 GiB 单机在同一座岛两次各跑 2 小时，另测了 8 次短线保存。最终四次对照里，开优化的两次完整保存平均 481 毫秒，关闭时 963 毫秒。仍缺玩家的反馈区块、笔记本和原档。"
     },
     {
       "id": "F028",
