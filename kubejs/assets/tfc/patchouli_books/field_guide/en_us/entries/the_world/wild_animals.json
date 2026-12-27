@@ -1,0 +1,463 @@
+{
+  "name": "Wild Animals",
+  "category": "tfc:the_world",
+  "icon": "tfc:medium_raw_hide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The world of TFC is full of animal life. Some animals are here to help, and some are incredibly dangerous. This section is about wild animals. For information on livestock, animals that can give you items you need, see the $(l:food/animal_husbandry)Animal Husbandry$() page."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look up $(l:the_world/wild_animals#predators)Predators$(), $(l:the_world/wild_animals#prey)Prey$(), or $(l:the_world/wild_animals#aquatic)Aquatic Animals$().$(br2)Spawning uses the average annual temperature at your elevation. Ranges include both ends.$(br2)Groundwater is average annual $(l:core_mechanics/climate#rainfall)rainfall$() plus base groundwater, capped at 500 mm. Rivers can raise the base.$(br2)Forest density varies by chunk. Grasslands rate 0, savannas 1, forest edges 2 and woods 3 or 4."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "predators",
+      "text": "$(thing)Predators$() are animals that can attack the player. They are either $(thing)Nocturnal$(), only hunting at night, or $(thing)Diurnal$(), only hunting during the day. Predators can be neutral or hostile, depending on if they have killed a target recently. Predators have a home territory that they will defend - if you run far enough away, the predator will stop chasing and return home.",
+      "title": "Predators"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:polar_bear",
+      "scale": 0.49,
+      "name": "Polar Bear",
+      "text": "Polar bears spawn in the coldest regions, with a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:-10) and at least 100 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grizzly_bear",
+      "scale": 0.55,
+      "name": "Grizzly Bear",
+      "text": "Look for grizzly bears along forest edges and in the woods (density 2–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-15) to $(cfg:temperature:15) and at least 200 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:black_bear",
+      "scale": 0.55,
+      "name": "Black Bear",
+      "text": "Black bears prefer warmer, wetter woods and forest edges (density 2–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:5) to $(cfg:temperature:20) and at least 250 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cougar",
+      "scale": 0.49,
+      "name": "Cougar",
+      "text": "Cougars favor moderate climates with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-10) to $(cfg:temperature:21) and at least 150 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:panther",
+      "scale": 0.49,
+      "name": "Panther",
+      "text": "Panthers favor moderate climates with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-10) to $(cfg:temperature:21) and at least 150 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lion",
+      "scale": 0.46,
+      "name": "Lion",
+      "text": "Lions spawn in open country and along forest edges (density 0–2). They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:16) and 50–300 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tiger",
+      "scale": 0.4,
+      "name": "Tiger",
+      "text": "Look for tigers in warm forests and along their edges (density 2–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:13) and at least 100 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sabertooth",
+      "scale": 0.54,
+      "name": "Sabertooth",
+      "text": "The sabertooth spawns in cold regions with a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:0) and at least 250 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wolf",
+      "scale": 0.6,
+      "text": "Wolves hunt in packs. Feed a wolf until it becomes a $(l:food/pets)dog$(). Wolves need forest density 0–3, a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-12) to $(cfg:temperature:17) and 150–420 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:direwolf",
+      "scale": 0.5,
+      "text": "Direwolves hunt in packs. They are larger than wolves and cannot be tamed. They need forest density 0–3, a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:-5) and 150–420 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:hyena",
+      "scale": 0.49,
+      "text": "Hyenas hunt in packs and cannot be tamed. They need forest density 0–3, a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:15) and 80–380 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crocodile",
+      "scale": 0.46,
+      "name": "Crocodile",
+      "text": "Crocodiles spawn by rivers, lakes and marshes at or below sea level. Any $(l:core_mechanics/climate#rainfall)groundwater$() level works at a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:15). They hunt at night. Watch the water."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:ocelot",
+      "scale": 0.43,
+      "text": "Ocelots hunt small prey. Feed an ocelot raw fish until it becomes a $(l:food/pets)cat$(). Ocelots need forest density 2–4, a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:15) to $(cfg:temperature:30) and 300–500 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "ramming_prey",
+      "text": "$(thing)Ramming$() animals occasionally attempt to charge nearby creatures, including the player. Their attacks are powerful, but can be dodged. They will ram more frequently if attacked.",
+      "title": "Ramming"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:boar",
+      "scale": 0.52,
+      "name": "Boar",
+      "text": "Boars spawn anywhere from open ground to woodland (forest density 0–3). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-5) to $(cfg:temperature:25) and 130–400 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:moose",
+      "scale": 0.54,
+      "text": "Moose spawn in cool forests and along their edges (density 2–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-15) to $(cfg:temperature:10) and 150–300 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wildebeest",
+      "scale": 0.7,
+      "text": "Wildebeest roam open land and forest edges (density 0–2). Look for a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:13) and 90–380 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bison",
+      "scale": 0.6,
+      "name": "Bison",
+      "text": "Bison spawn on open land and along forest edges (density 0–2). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-10) to $(cfg:temperature:15) and 160–420 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "prey",
+      "text": "$(thing)Prey$() animals fear players and predators. They are adept at fleeing from danger, but generally cannot fight back. Some prey animals enjoy snacking on crops.",
+      "title": "Prey"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:fox",
+      "scale": 0.42,
+      "name": "Fox",
+      "text": "Foxes like to eat berries off bushes. Look for them in woods and along forest edges (density 2–4) with a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:25) and 130–400 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:deer",
+      "scale": 0.57,
+      "text": "Deer spawn in forests and along their edges (density 2–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-12) to $(cfg:temperature:16) and 160–500 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:caribou",
+      "scale": 0.29,
+      "name": "Caribou",
+      "text": "Caribou spawn in cold regions with a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:-9) and 110–500 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:gazelle",
+      "scale": 0.7,
+      "text": "Gazelles roam open land and forest edges (density 0–2). Look for a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:12) and 90–380 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bongo",
+      "scale": 0.53,
+      "name": "Bongo",
+      "text": "Bongos spawn in warm, wet forests and along their edges (density 2–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:15) and 230–500 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grouse",
+      "scale": 0.7,
+      "text": "Grouse spawn in areas with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-12) to $(cfg:temperature:13) and 150–400 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pheasant",
+      "scale": 0.7,
+      "text": "Look for pheasants in woods and along forest edges (density 2–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-5) to $(cfg:temperature:17) and 100–300 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turkey",
+      "scale": 0.38,
+      "text": "Turkeys spawn on open ground as well as in woods (forest density 0–3). They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:0) to $(cfg:temperature:17) and 250–450 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peafowl",
+      "scale": 0.28,
+      "name": "Peafowl",
+      "text": "Look for peafowl inside forests (density 3–4). They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:14) and 190–500 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:armadillo",
+      "scale": 0.7,
+      "name": "Armadillo",
+      "text": "Armadillos shed scutes every 30 hours. Look for them in areas with a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:12) and 100–400 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aquatic",
+      "text": "$(thing)Aquatic Animals$() are a broad category which covers a number of different behaviors. They may be $(thing)Shore Dwellers$(), $(thing)Fish$(), $(thing)Shellfish$(), or $(thing)Large Aquatic Creatures$()",
+      "title": "Aquatic Animals"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Shore Animals$() only spawn on sea shores and spend some of their day swimming, and some walking on the beach. They are curious creatures, and will follow the player around, but cannot be tamed."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:penguin",
+      "scale": 0.7,
+      "name": "Penguin",
+      "text": "Penguins spawn on cold beaches, ice sheet edges and sea ice. They need a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:-11) and at least 75 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:leopard_seal",
+      "scale": 0.32,
+      "name": "Leopard Seal",
+      "text": "Leopard seals spawn on cold beaches, ice sheet edges and sea ice. They need a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:-9) and at least 105 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turtle",
+      "scale": 0.43,
+      "name": "Sea Turtle",
+      "text": "Sea turtles like warm water. Look for them on shores with a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:21) and at least 250 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Try $(l:food/fishing)fishing$() in oceans, rivers and lakes. You can catch most $(thing)fish$() this way.$(br2)Freshwater fish spawn naturally only from May through October in the Northern Hemisphere and November through April in the Southern Hemisphere.$(br2)Use average annual $(l:core_mechanics/climate#rainfall)rainfall$() for these fish. Ignore any extra groundwater from rivers. Crappie and bluegill have no rainfall limit.",
+      "title": "Fish"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cod",
+      "scale": 0.7,
+      "name": "Cod",
+      "text": "Cod spawn in colder oceans at least 5 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:18). You can catch them by fishing."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pufferfish",
+      "scale": 0.7,
+      "name": "Pufferfish",
+      "text": "Pufferfish spawn in the ocean at least 3 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:10)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:jellyfish",
+      "scale": 0.7,
+      "name": "Jellyfish",
+      "text": "Jellyfish spawn in warm oceans at least 3 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:18)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tropical_fish",
+      "scale": 0.7,
+      "name": "Tropical Fish",
+      "text": "Tropical fish spawn in warm oceans at least 3 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:18)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:salmon",
+      "scale": 0.43,
+      "name": "Salmon",
+      "text": "Salmon spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-8) to $(cfg:temperature:12) and 250–500 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rainbow_trout",
+      "scale": 0.7,
+      "name": "Rainbow Trout",
+      "text": "Rainbow Trout spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-12) to $(cfg:temperature:10) and at least 150 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lake_trout",
+      "scale": 0.7,
+      "name": "Lake Trout",
+      "text": "Lake Trout spawn in lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-5) to $(cfg:temperature:15) and at least 250 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:largemouth_bass",
+      "scale": 0.7,
+      "name": "Largemouth Bass",
+      "text": "Largemouth Bass spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-14) to $(cfg:temperature:16) and 200–500 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:smallmouth_bass",
+      "scale": 0.7,
+      "name": "Smallmouth Bass",
+      "text": "Smallmouth Bass spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-14) to $(cfg:temperature:16) and 0–300 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crappie",
+      "scale": 0.7,
+      "name": "Crappie",
+      "text": "Crappie spawn in any river or lake with a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:-10) and at most $(cfg:temperature:20)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bluegill",
+      "scale": 0.7,
+      "name": "Bluegill",
+      "text": "Bluegill spawn in any river or lake with a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:-10) and at most $(cfg:temperature:15)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:northern_pike",
+      "scale": 0.6,
+      "name": "Northern Pike",
+      "text": "Northern Pike spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-14) to $(cfg:temperature:-5) and 150–400 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peacock_bass",
+      "scale": 0.7,
+      "name": "Peacock Bass",
+      "text": "Peacock Bass spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:12) to $(cfg:temperature:25) and 200–400 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:arctic_char",
+      "scale": 0.7,
+      "name": "Arctic Char",
+      "text": "Arctic Char spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-20) to $(cfg:temperature:-8) and 150–400 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:muksun",
+      "scale": 0.7,
+      "name": "Muksun",
+      "text": "Muksun spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-20) to $(cfg:temperature:-10) and 250–500 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:burbot",
+      "scale": 0.7,
+      "name": "Burbot",
+      "text": "Burbot spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:-16) to $(cfg:temperature:-9) and 0–350 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tilapia",
+      "scale": 0.7,
+      "name": "Tilapia",
+      "text": "Tilapia spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:10) to $(cfg:temperature:32) and 0–300 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:spotted_gudgeon",
+      "scale": 0.7,
+      "name": "Spotted Gudgeon",
+      "text": "Spotted Gudgeon spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:6) to $(cfg:temperature:24) and 0–250 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pacu",
+      "scale": 0.7,
+      "name": "Pacu",
+      "text": "Pacu spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:20) to $(cfg:temperature:35) and 200–500 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:red_piranha",
+      "scale": 0.7,
+      "name": "Red Piranha",
+      "text": "Red Piranha spawn in rivers and lakes with a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:22) to $(cfg:temperature:35) and 300–500 mm of $(l:core_mechanics/climate#rainfall)rainfall$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "shellfish",
+      "text": "$(thing)Shellfish$() are small animals that live on the floor of bodies of water. They cannot be fished, but drop shells that can be eaten or made into $(l:metalworking/flux)flux$(). Shellfish can be $(l:food/fishing)bait$() for fish.",
+      "title": "Shellfish"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:isopod",
+      "scale": 0.7,
+      "name": "Isopod",
+      "text": "Isopods spawn in the ocean at least 20 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:14)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lobster",
+      "scale": 0.7,
+      "name": "Lobster",
+      "text": "Lobsters spawn in the ocean at least 1 block below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:21)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crayfish",
+      "scale": 0.7,
+      "name": "Crayfish",
+      "text": "Crayfish resemble lobsters. They spawn in rivers and lakes at least 2 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:5) and at least 125 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horseshoe_crab",
+      "scale": 0.7,
+      "name": "Horseshoe Crab",
+      "text": "Horseshoe crabs spawn in the ocean at least 1 block below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of $(cfg:temperature:10) to $(cfg:temperature:21) and at most 400 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Large Water Creatures$() are larger animals that live in the bigger bodies of water. Some of them hunt fish. They drop $(l:mechanics/lamps#tallow)blubber$(), which can be made into lamp fuel.",
+      "title": "Large Water Creatures"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:orca",
+      "scale": 0.21,
+      "name": "Orca",
+      "text": "Orcas spawn in the ocean at least 6 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at most $(cfg:temperature:19) and at least 100 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dolphin",
+      "scale": 0.4,
+      "name": "Dolphin",
+      "text": "Dolphins spawn in the ocean at least 6 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:10) and at least 200 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:manatee",
+      "scale": 0.25,
+      "name": "Manatee",
+      "text": "Manatees spawn in warm lakes at least 3 blocks below sea level. They need a $(l:core_mechanics/climate#temperature)temperature$() of at least $(cfg:temperature:20) and at least 300 mm of $(l:core_mechanics/climate#rainfall)groundwater$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ordinary squid spawn in oceans at least 15 blocks below sea level. They drop $(thing)Ink Sacs$() and spray ink if you get too close. Some say stranger squid lurk in pitch-black water at least 40 blocks below sea level.",
+      "title": "Squid"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

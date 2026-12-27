@@ -53,7 +53,7 @@
     {
       "type": "patchouli:text",
       "anchor": "tallow",
-      "text": "For $(thing)tallow$(), put 5 pieces of blubber and 1000 mB of fresh water in a $(l:food/pot)pot$(). Cook at 600°C or hotter to get 1000 mB of tallow.$(br2)The same amount of olive oil lasts three times as long. Tallow also makes $(l:core_mechanics/lighting#candles)candles$()."
+      "text": "For $(thing)tallow$(), put 5 pieces of blubber and 1000 mB of fresh water in a $(l:food/pot)pot$(). Keep the pot above 600°C to get 1000 mB of tallow.$(br2)The same amount of olive oil lasts three times as long. Tallow also makes $(l:core_mechanics/lighting#candles)candles$()."
     },
     {
       "type": "tfc:multimultiblock",

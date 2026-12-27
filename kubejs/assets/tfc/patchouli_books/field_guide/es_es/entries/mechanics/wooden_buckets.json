@@ -1,0 +1,17 @@
+{
+  "name": "Cubos de madera",
+  "category": "tfc:mechanics",
+  "icon": "tfc:wooden_bucket",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con un $(thing)cubo de madera$() puedes llevar hasta $(cfg:woodenBucketCapacity) de líquido desde el principio. Sirve para recoger cualquier líquido que se use en recetas, como las de la $(l:food/pot)olla$() o el $(l:crafting/barrels)barril$(). No crea bloques fuente. Si lo vacías en el suelo, queda un pequeño charco que desaparece enseguida."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wooden_bucket",
+      "text": "Fabrica el cubo de madera con $(thing)madera aserrada$()."
+    }
+  ],
+  "read_by_default": true
+}

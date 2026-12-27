@@ -1,0 +1,53 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    [
+      {
+        "item": "tfc:food/yellow_bell_pepper"
+      },
+      {
+        "item": "tfc:food/red_bell_pepper"
+      },
+      {
+        "item": "kaleidoscope_cookery:red_chili"
+      }
+    ],
+    [
+      {
+        "item": "tfc:food/yellow_bell_pepper"
+      },
+      {
+        "item": "tfc:food/red_bell_pepper"
+      },
+      {
+        "item": "kaleidoscope_cookery:red_chili"
+      }
+    ],
+    {
+      "item": "tfc:food/carrot"
+    },
+    [
+      {
+        "item": "kaleidoscope_cookery:raw_pork_belly"
+      },
+      {
+        "item": "tfc:food/pork"
+      }
+    ],
+    [
+      {
+        "item": "kaleidoscope_cookery:raw_pork_belly"
+      },
+      {
+        "item": "tfc:food/pork"
+      }
+    ]
+  ],
+  "result": {
+    "id": "kaleidoscope_cookery:fish_flavored_shredded_pork",
+    "count": 1
+  },
+  "carrier": {
+    "item": "minecraft:bowl"
+  }
+}

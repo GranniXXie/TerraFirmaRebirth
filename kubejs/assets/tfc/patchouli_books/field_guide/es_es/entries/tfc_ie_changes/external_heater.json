@@ -1,0 +1,22 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "¿Crisol eléctrico?",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:crucible",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Este mod no tiene crisol eléctrico, pero el $(thing)calentador externo$() calienta el $(l:mechanics/crucible)crisol$() igual que una $(l:mechanics/charcoal_forge)forja de carbón$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersiveengineering:crafting/furnace_heater",
+      "text": "Por defecto, calienta el $(thing)crisol$() hasta 2000°C y consume 20IF/t."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 11,
+  "extra_recipe_mappings": {
+    "immersiveengineering:furnace_heater": 0
+  }
+}

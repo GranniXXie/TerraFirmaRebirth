@@ -1,0 +1,161 @@
+{
+  "name": "Energía mecánica",
+  "category": "tfc:mechanics",
+  "icon": "tfc:wood/water_wheel/oak",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La energía mecánica aprovecha el viento o el agua para hacer girar o mover objetos.$(br2)Puedes conectar muchos aparatos a una red mecánica para automatizar su movimiento o accionar otros mecanismos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para empezar, necesitas una $(thing)fuente$() de energía.$(br2)Los $(l:mechanics/mechanical_power#windmill)molinos de viento$() aprovechan el viento. Puedes montarlos casi en cualquier sitio con espacio suficiente.$(br2)Las $(l:mechanics/mechanical_power#water_wheel)ruedas hidráulicas$() dan algo más de potencia gracias a la corriente de los $(thing)ríos$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "windmill",
+      "text": "Los $(thing)molinos de viento$() aprovechan el viento para hacer girar un $(l:mechanics/mechanical_power#axle)eje$(). Necesitan un espacio de 13 x 13 x 1 totalmente despejado. Para montar uno, necesitas un $(thing)eje$() y una o más $(thing)aspas de molino$().",
+      "title": "Molinos de viento"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/windmill_blade/white",
+      "text": "Puedes fabricar $(thing)aspas de molino$() con tela. Cada molino admite hasta cinco aspas. Cuantas más tenga, más rápido girará."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca un $(l:mechanics/mechanical_power#axle)eje$() en horizontal, en cualquier dirección. Luego pulsa $(item)$(k:key.use)$() sobre el eje para montar hasta cinco $(thing)aspas de molino$(). El molino empezará a girar despacio.$(br2)Puede romperse si el eje ya está conectado a otra fuente o si falta espacio libre."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:windmill",
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "water_wheel",
+      "text": "Las $(thing)ruedas hidráulicas$() aprovechan la corriente de los $(3)ríos$(). Bien colocadas, alcanzan algunas de las mayores velocidades de giro posibles.$(br2)Necesitas un espacio de 5 x 5 x 1 para colocar una. La rueda puede romperse si hay obstáculos a su alrededor,",
+      "title": "Ruedas hidráulicas"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/water_wheel/oak",
+      "title": " ",
+      "text": "o si el eje ya estaba conectado a otra fuente.$(br2)Para fabricar una rueda hidráulica solo necesitas madera aserrada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca la $(thing)rueda hidráulica$() en el extremo de un $(thing)eje$(), uno o dos bloques por encima de la corriente de un río.$(br2)El agua que fluye por debajo del eje acelera la rueda. El agua estancada bajo el eje y el agua a su altura o por encima la frenan y pueden llegar a pararla."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:water_wheel",
+      "name": "",
+      "text": "Una $(thing)rueda hidráulica$()",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "axle",
+      "recipe": "tfc:crafting/wood/axle/oak",
+      "title": "Ejes",
+      "text": "Los ejes son la base de la red y transmiten el giro de un punto a otro. Puedes unir hasta cinco bloques de eje seguidos. ¡Si añades más, se romperán!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/encased_axle/oak",
+      "title": "Ejes revestidos",
+      "text": "También puedes fabricar ejes $(thing)revestidos$(). Colócalos solos o sobre otros ejes.$(br2)Para transmitir el giro más lejos, necesitas una $(l:mechanics/mechanical_power#gearbox)caja de engranajes de madera$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gearbox",
+      "recipe": "tfc:crafting/wood/gear_box/oak",
+      "title": "Caja de engranajes",
+      "text": "Las $(thing)cajas de engranajes de madera$() cambian la $(thing)dirección$() del giro mediante $(l:https://en.wikipedia.org/wiki/Gear)engranajes$(). También permiten unir largas cadenas de $(l:mechanics/mechanical_power#axle)ejes$() sin que se rompan."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Configura las caras de la caja de transmisión. Pulsa $(item)$(k:key.use)$() con un $(thing)martillo$() en una cara para que el giro pueda entrar o salir por ella. Si lo haces agachado, activarás o desactivarás la cara opuesta.$(br2)Por su diseño, la caja solo admite caras activas en dos ejes de rotación a la vez."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/clutch/oak",
+      "title": "Embrague",
+      "text": "El $(thing)embrague$() controla la red de transmisión con $(c)redstone$(). Es un $(l:mechanics/mechanical_power#axle)eje revestido$() que se desconecta al recibir señal. Solo transmite el giro sin señal."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Un $(thing)embrague$() en uso.",
+      "multiblocks": [
+        "tfc:clutch_off",
+        "tfc:clutch_on"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "quern",
+      "text": "Para conectar un $(l:crafting/quern)molino manual$() a la red, coloca un eje vertical justo encima. Una vez conectado, no podrás girarlo a mano. Molerá automáticamente mientras gire el eje.$(br2)Cuanto más rápido gire el eje, más rápido molerá.",
+      "title": "Molienda automática"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:rotating_quern",
+      "name": "",
+      "text": "Un $(thing)molino manual$() conectado a un $(l:mechanics/mechanical_power#axle)eje$().",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "trip_hammer",
+      "text": "El $(thing)martinete$() forja piezas automáticamente sobre un $(l:metalworking/anvils)yunque$(). Necesita un $(thing)eje con pala$(). Funciona como un eje normal, pero lleva una pala que acciona el martinete.",
+      "title": "Martinete"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/bladed_axle/oak",
+      "recipe2": "tfc:crafting/trip_hammer"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X "
+          ],
+          [
+            "YZ"
+          ],
+          [
+            "0 "
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:wood/bladed_axle/oak[axis=x]",
+          "Y": "tfc:trip_hammer[facing=south]",
+          "Z": "tfc:metal/anvil/copper[facing=west]"
+        }
+      },
+      "name": "",
+      "text": "Montaje de un martinete.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca el martinete bajo el eje y pulsa $(item)$(k:key.use)$() para añadirle un martillo de metal. Orienta el martinete de modo que la pala del eje empuje el mango hacia abajo. El martillo golpeará el yunque que pongas delante. Cada golpe cuenta como $(thing)'Golpe ligero'$() y siempre acerca el cursor al objetivo. Si el lingote no está lo bastante caliente o el yunque no es del nivel adecuado, oirás un golpe metálico grave. "
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puedes automatizar el $(l:crafting/weaving#power_loom)tejido$() con un $(l:crafting/weaving#power_loom)telar de eje de madera$(). Consulta ese capítulo para saber más."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:water_wheels": 6,
+    "tag:tfc:axles": 10,
+    "tag:tfc:gear_boxes": 12,
+    "tag:tfc:clutches": 14
+  }
+}

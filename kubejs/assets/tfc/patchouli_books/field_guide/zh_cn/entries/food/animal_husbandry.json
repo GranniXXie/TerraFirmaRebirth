@@ -21,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)亲密度$()$(br2)拿适合的饲料，对饥饿的牲畜按 $(item)$(k:key.use)$()。喂一顿通常增加 6 个百分点。刚喂过就收起饲料，它还得再过 24,000 刻才会饿。$(br2)想分清是吃饱了还是拿错了饲料？换一只还没吃过的同类试试。"
+      "text": "$(thing)亲密度$()$(br2)拿适合的饲料，对饥饿的牲畜按 $(item)$(k:key.use)$()。喂一顿通常增加 6 个百分点。刚喂过就收起饲料，过了 24,000 刻它才会再饿。$(br2)想分清是吃饱了还是拿错了饲料？换一只还没吃过的同类试试。"
     },
     {
       "type": "patchouli:image",
@@ -55,7 +55,7 @@
     {
       "type": "patchouli:text",
       "anchor": "wooly_animals",
-      "text": "$(thing)产毛动物$()$(br2)$(l:food/animal_husbandry#sheep)绵羊$()、$(l:food/animal_husbandry#alpaca)羊驼$()、$(l:food/animal_husbandry#musk_ox)麝牛$()和$(l:food/animal_husbandry#bactrian_camel)双峰驼$()都是能剪毛的$(l:food/animal_husbandry#mammals)哺乳动物$()。先把亲密度喂到超过 15%，等它成年、毛也长齐，再用剪刀剪。$(br2)从小养的绵羊亲密度超过 99%，一次能剪两份羊毛。"
+      "text": "$(thing)产毛动物$()$(br2)$(l:food/animal_husbandry#sheep)绵羊$()、$(l:food/animal_husbandry#alpaca)羊驼$()、$(l:food/animal_husbandry#musk_ox)麝牛$()和$(l:food/animal_husbandry#bactrian_camel)双峰驼$()都是能剪毛的$(l:food/animal_husbandry#mammals)哺乳动物$()。先把亲密度喂到 15%，等它成年、毛也长齐，再用剪刀剪。$(br2)从小养的绵羊亲密度超过 99%，一次能剪两份羊毛。"
     },
     {
       "type": "tfc:welding_recipe",
@@ -65,14 +65,14 @@
     {
       "type": "patchouli:text",
       "anchor": "dairy_animals",
-      "text": "$(thing)产奶动物$()$(br2)找一头成年的母$(l:food/animal_husbandry#cow)牛$()、母$(l:food/animal_husbandry#goat)山羊$()或母$(l:food/animal_husbandry#yak)牦牛$()。亲密度超过 15%，拿空木桶对它按 $(item)$(k:key.use)$()，就能挤到 1,000 mB 奶。不用先让它怀孕。$(br2)刚挤完还得等一阵子。山羊要等 72,000 刻，比奶牛慢得多。"
+      "text": "$(thing)产奶动物$()$(br2)找一头成年的母$(l:food/animal_husbandry#cow)牛$()、母$(l:food/animal_husbandry#goat)山羊$()或母$(l:food/animal_husbandry#yak)牦牛$()。亲密度达到 15%，拿空木桶对它按 $(item)$(k:key.use)$()，就能挤到 1,000 mB 奶。不用先让它怀孕。$(br2)刚挤完还得等一阵子。山羊要等 72,000 刻，比奶牛慢得多。"
     },
     {
       "type": "patchouli:crafting",
       "anchor": "oviparous_animals",
       "recipe": "tfc:crafting/nest_box",
       "title": "巢箱",
-      "text": "$(l:food/animal_husbandry#chicken)鸡$()、$(l:food/animal_husbandry#duck)鸭$()和$(l:food/animal_husbandry#quail)鹌鹑$()下蛋，跟$(l:food/animal_husbandry#mammals)哺乳动物$()不同。母禽成年、亲密度超过 15%，还要能走到有空位的巢箱。"
+      "text": "$(l:food/animal_husbandry#chicken)鸡$()、$(l:food/animal_husbandry#duck)鸭$()和$(l:food/animal_husbandry#quail)鹌鹑$()下蛋，跟$(l:food/animal_husbandry#mammals)哺乳动物$()不同。母禽成年、亲密度达到 15%，还要能走到有空位的巢箱。"
     },
     {
       "type": "tfc:heat_recipe",
@@ -193,7 +193,7 @@
     {
       "type": "patchouli:entity",
       "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
-      "scale": 0.75,
+      "scale": 0.66,
       "name": " ",
       "text": "麝牛长毛快，剪过 96,000 刻就能再剪。"
     },

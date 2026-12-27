@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Ponte donde irán los ladrillos y planta una $(thing)flor eructante$() en netherrack llana. Mirará hacia ti.$(br2)Ponte detrás y usa $(thing)azufre$() en el suelo junto a la flor. Reserva la casilla delantera para el material."
+      "text": "Ponte donde irán los ladrillos y planta una $(thing)flor eructante$() en netherrack llana. Mirará hacia ti.$(br2)Ponte detrás y usa $(thing)azufre en polvo$() en el suelo junto a la flor. Reserva la casilla delantera para el material."
     },
     {
       "type": "patchouli:text",

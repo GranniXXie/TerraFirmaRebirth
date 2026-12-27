@@ -46,7 +46,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Coloca la estación de bombeo justo sobre una fuente de agua y conecta el eje. Almacena 500 mB más 500 mB por depósito de riego apilado directamente encima (máximo 3). Al parar el eje, la reserva aún puede alimentar la red si hay presión."
+      "text": "Coloca la estación de bombeo justo sobre una fuente de agua dulce y conecta el eje. Almacena 500 mB más 500 mB por depósito de riego apilado directamente encima (máximo 3). Al parar el eje, la reserva aún puede alimentar la red si hay presión."
     },
     {
       "type": "patchouli:crafting",

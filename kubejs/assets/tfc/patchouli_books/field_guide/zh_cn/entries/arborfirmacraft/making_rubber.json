@@ -1,0 +1,13 @@
+{
+  "category": "tfc:arborfirmacraft",
+  "icon": "afc:rubber_bar",
+  "sortnum": 3,
+  "read_by_default": true,
+  "name": "制造橡胶",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "车轮要用的$(thing)橡胶条$()，陶锅就能煮。往锅里倒 1,000 mB 胶乳，加一份硫磺粉，把锅烧到 600°C 以上。一锅出一条。$(br2)要换回普通车轮模块，把手头的车轮模块和一条橡胶条放进合成栏就行。"
+    }
+  ]
+}

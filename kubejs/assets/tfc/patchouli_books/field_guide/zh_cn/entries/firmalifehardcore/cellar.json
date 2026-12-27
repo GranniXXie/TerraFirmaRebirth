@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)FirmaLife HardCore$() 自动识别封闭房间，$(l)不需要气象站$()。地窖基准为 4°C，避免用大片见天玻璃顶，以免切换到$(l:firmalifehardcore/greenhouse)温室$()的基准。$(br2)有效室温 = 基准 + (室外温度 − 基准) × (1 − 平均热阻)。$(br2)热阻越高，室温越接近基准，并非总是越冷。"
+      "text": "$(thing)FirmaLife HardCore$() 自动识别封闭房间，$(l)不需要气象站$()。地窖基准为 4°C，避免用大片见天玻璃顶，以免切换到$(l:firmalifehardcore/greenhouse)温室$()的基准。$(br2)有效室温 = 基准 + (室外温度 − 基准) × (1 − 平均热阻) − 蓝冰降温值。$(br2)热阻越高，室温越接近基准，并非总是越冷。"
     },
     {
       "type": "patchouli:text",

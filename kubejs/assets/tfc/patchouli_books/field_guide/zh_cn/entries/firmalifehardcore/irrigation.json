@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)水泵站$()有实际储水量。放在水源上方，接入机械动力，转速越高，补水越快。$(br2)基础容量 500 mB；正上方连续叠放$(thing)灌溉水箱$()，每个另加 500 mB，最多计 3 个，总容量 2000 mB。$(br2)先看泵内是否有水，再查$(l:firmalife/irrigation)管网和洒水器$()。"
+      "text": "$(thing)水泵站$()有实际储水量。放在淡水源正上方，接入机械动力，转速越高，补水越快。$(br2)基础容量 500 mB；正上方连续叠放$(thing)灌溉水箱$()，每个另加 500 mB，最多计 3 个，总容量 2000 mB。$(br2)先看泵内是否有水，再查$(l:firmalife/irrigation)管网和洒水器$()。"
     },
     {
       "type": "patchouli:text",

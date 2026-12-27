@@ -1,0 +1,74 @@
+{
+  "name": "Hoguera y olla",
+  "category": "tfc:food",
+  "icon": "tfc:pot",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con una $(thing)olla$() en la hoguera puedes preparar nuevos platos y elaborar otros productos útiles.$(br2)Primero haz una $(l:getting_started/firepit)hoguera$() y luego usa una $(thing)olla de cerámica$() sobre ella."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:pot"
+        }
+      },
+      "name": "",
+      "text": "Una hoguera con una olla encima.",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_pot",
+      "text": "Primero $(l:getting_started/pottery)moldea$() la olla con arcilla."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/ceramic/pot",
+      "text": "Luego $(l:core_mechanics/heating)cuécela$() para obtener una $(thing)olla de cerámica$() que podrás usar en la hoguera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Como la hoguera, la olla tiene un indicador de temperatura y cuatro ranuras para combustible. Añádelo por la de arriba. También tiene cinco ranuras para ingredientes y admite hasta $(thing)1000 mB$() de cualquier fluido.$(br2)Primero vierte el líquido en la olla con un cubo u otro recipiente. Añade los ingredientes y enciende el fuego. La mezcla hervirá un rato hasta que esté lista."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/pot.png"
+      ],
+      "text": "La interfaz de la olla mientras hierve la sopa.",
+      "border": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "soup",
+      "item": "tfc:food/fruit_soup",
+      "title": "Recetas de sopa",
+      "link_recipes": false,
+      "text": "Cuece en la olla 3-5 piezas de $(thing)fruta$(), $(thing)verdura$() o $(thing)carne$() en $(thing)agua$(). Cuando el agua se ponga roja, pulsa $(item)$(k:key.use)$() con un $(l:food/bowls)cuenco$() para servir la sopa. Cuanta más comida añadas, más raciones saldrán. La sopa combina varios nutrientes y es más barata que otros platos, aunque menos nutritiva."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:bucket/red_dye",
+      "title": "Recetas sencillas",
+      "link_recipes": false,
+      "text": "Otras recetas combinan los ingredientes y el líquido de la olla. Por ejemplo, si hierves cinco porciones de $(thing)ceniza$() en $(thing)agua$(), obtendrás $(thing)lejía$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 11,
+  "extra_recipe_mappings": {
+    "tfc:pot": 0,
+    "tfc:ceramic/unfired_pot": 2,
+    "tfc:ceramic/pot": 3
+  }
+}

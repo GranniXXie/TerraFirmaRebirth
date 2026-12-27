@@ -34,12 +34,12 @@
         }
       },
       "name": "Forja infernal",
-      "text": "Así queda la forja. Para encenderla necesitas nueve pilas de carbón.",
+      "text": "Así queda la forja. Para encenderla necesitas nueve pilas de carbón maldito.",
       "enable_visualize": false
     },
     {
       "type": "patchouli:text",
-      "text": "Comprueba la lava en las cuatro esquinas. Apila siete capas de $(l:beneath/ores_and_minerals#cursecoal)carbón maldito$() o más en $(thing)cada$() casilla interior. Deja aire encima.$(br2)Enciende el centro. Si falla, revisa cada pila, la lava y la base."
+      "text": "Comprueba la lava en las cuatro esquinas. Apila siete capas de $(l:beneath/ores_and_minerals#cursecoal)carbón maldito$() o más en $(thing)cada$() casilla interior. Deja aire encima.$(br2)Usa el iniciador de fuego en la pila central. Si falla, revisa cada pila, la lava y la base."
     },
     {
       "type": "patchouli:text",

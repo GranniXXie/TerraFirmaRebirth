@@ -1,0 +1,188 @@
+{
+  "name": "Fertilidad del suelo",
+  "category": "tfc:food",
+  "icon": "tfc:farmland/mollisol",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hay ocho tipos de suelo según la región. En los más fértiles aumenta un 20% la cantidad de nutrientes que aportan los $(l:food/fertilizers)fertilizantes$() y que reponen los $(l:food/crops)cultivos$(). Los más pobres reciben un 20% menos que un suelo normal.",
+      "title": "Fertilidad del suelo"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La calidad del suelo influye en los nutrientes que aportan los fertilizantes y reponen los cultivos. No afecta directamente a la velocidad de crecimiento. Los cultivos consumen nutrientes, pero sembrar varias veces no reduce la calidad del suelo.$(br)$(br)Estos son los tipos de suelo."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "entisol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/entisol"
+        }
+      },
+      "name": "Entisol",
+      "text": "El entisol es el suelo más común y se encuentra en todo el mundo. Es de calidad normal y no recibe nutrientes extra.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "andisol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/andisol"
+        }
+      },
+      "name": "Andisol",
+      "text": "El andisol se da en zonas volcánicas. Es fértil y recibe un 10% más de nutrientes.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "fluvisol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/fluvisol"
+        }
+      },
+      "name": "Fluvisol",
+      "text": "El fluvisol se da junto a los ríos en zonas con una estación seca y otra húmeda. Es fértil y recibe un 10% más de nutrientes.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "alfisol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/alfisol"
+        }
+      },
+      "name": "Alfisol",
+      "text": "El alfisol se da en bosques templados de frondosas. Es fértil y recibe un 10% más de nutrientes.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "mollisol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/mollisol"
+        }
+      },
+      "name": "Mollisol",
+      "text": "El mollisol se da en praderas frías con $(l:core_mechanics/climate#rainfall)precipitaciones$() de al menos 250mm. Es muy fértil y recibe un 20% más de nutrientes.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "podzol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/podzol"
+        }
+      },
+      "name": "Podzol",
+      "text": "El podzol se da en bosques de coníferas. Es pobre y recibe un 10% menos de nutrientes.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "aridisol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/aridisol"
+        }
+      },
+      "name": "Aridisol",
+      "text": "El aridisol se da en zonas secas. Es pobre y recibe un 10% menos de nutrientes.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "oxisol",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:dirt/oxisol"
+        }
+      },
+      "name": "Oxisol",
+      "text": "El oxisol se da en zonas tropicales húmedas. Es muy pobre y recibe un 20% menos de nutrientes.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "tfc:dirt/entisol": 2,
+    "tfc:dirt/andisol": 3,
+    "tfc:dirt/fluvisol": 4,
+    "tfc:dirt/alfisol": 5,
+    "tfc:dirt/mollisol": 6,
+    "tfc:dirt/podzol": 7,
+    "tfc:dirt/aridisol": 8,
+    "tfc:dirt/oxisol": 9
+  }
+}

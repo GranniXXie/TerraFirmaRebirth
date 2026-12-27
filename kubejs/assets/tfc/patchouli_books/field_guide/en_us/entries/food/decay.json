@@ -74,7 +74,7 @@
         }
       },
       "name": "Salt lick",
-      "text": "You may spot salt licks on the forest floor. Check which form of salt your recipe needs.",
+      "text": "You may spot salt licks on the forest floor. Break one to get salt directly.",
       "enable_visualize": false
     },
     {

@@ -24,7 +24,7 @@
     {
       "type": "patchouli:text",
       "title": "Watch the float",
-      "text": "Press $(k:key.use) as the float dips. If the fish runs left, sweep right. Ease off on red, then pull again.$(br2)Craft the pole with one Jute Fiber to bind it, or go straight to a seasoned pole with Willow Lumber. For large bait use a wrought iron hook or better."
+      "text": "Press $(k:key.use) as the float dips. If the fish runs left, sweep right. Hold right-click to reel in. Ease off on red, then pull again.$(br2)Craft the pole with one Jute Fiber to bind it, or go straight to a seasoned pole with Willow Lumber. For large bait use a wrought iron hook or better."
     },
     {
       "type": "patchouli:spotlight",

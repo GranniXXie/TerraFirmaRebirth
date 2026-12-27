@@ -1,0 +1,29 @@
+{
+  "name": "披萨",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/cooked_pizza.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "要制作$(thing)披萨$()，请在$(l:firmalife/mixing_bowl)搅拌碗$()中混合面团、盐、罗勒叶和100 mB油。油可以是橄榄油或大豆油（将大豆酱密封在一桶水中制成的产物）。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "shredded_cheese",
+      "recipe": "firmalife:crafting/food/shredded_cheese",
+      "text": "首先你需要一些奶酪丝。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tomato_sauce",
+      "text": "做$(thing)番茄酱$()，把一个新鲜番茄、大蒜、盐和 100 mB 淡水放进陶锅，煮出 3 份。换用$(l:firmalife/oven_appliances#vat)不锈钢锅$()，先用这三样食材合成 5 份$(thing)番茄酱混合料$()。每份配 200 mB 淡水，5 份加 1,000 mB，盖上盖子煮出 5 份酱。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pizza_with_ingredients_2",
+      "text": "披萨由1-3份蔬菜、熟肉或水果，一份奶酪丝和一份番茄酱制作而成。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 28
+}

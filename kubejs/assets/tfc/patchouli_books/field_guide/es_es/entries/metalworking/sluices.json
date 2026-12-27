@@ -1,0 +1,50 @@
+{
+  "name": "Esclusas",
+  "category": "tfc:metalworking",
+  "icon": "tfc:textures/gui/book/icons/sluice.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)esclusa$() procesa $(thing)depósitos de mineral$(). Da los mismos productos que el $(l:getting_started/panning)bateo$(), con otras probabilidades. Admite Rocky Chunks y Dirty Dust, pero no trozos ya lavados. Antes de lavar, combina 4 Dirty Pile del mismo mineral para obtener 1 Dirty Dust."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/sluice/sequoia",
+      "text": "Fabrica la canaleta con palos y madera aserrada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La canaleta ocupa dos bloques. El agua debe entrar por arriba y salir por abajo. Colócala de modo que el último bloque de la corriente coincida con la entrada. Deja un bloque libre bajo el extremo inferior para que caiga el agua. Si ves que el agua recorre la canaleta, ya puedes usarla."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/sluice_cross.png"
+      ],
+      "text": "Canaleta con el flujo de agua correcto.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Suelta los materiales en la corriente aguas arriba. Los verás en la canaleta y, al cabo de un rato, los productos saldrán por el extremo inferior. Pon una tolva justo debajo del agua de salida, con la boquilla hacia un cofre. El cofre solo no recoge nada."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/sluice_in_use.png"
+      ],
+      "text": "Canaleta en marcha con material dentro.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al lavar depósitos en la canaleta puedes obtener $(thing)mineral$(), $(thing)rocas sueltas$() y $(l:mechanics/gems)gemas$(). Probabilidades solo para depósitos:$(br)$(li)Mineral: 55%%$()$(li)Roca suelta: 22.5%%$()$(li)Gema: 0.9%%$()Cada tipo de roca da una gema exclusiva. Al lavar trozos o polvo, los subproductos dependen del mineral.",
+      "title": "Productos de la canaleta"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "tag:tfc:sluices": 0
+  }
+}

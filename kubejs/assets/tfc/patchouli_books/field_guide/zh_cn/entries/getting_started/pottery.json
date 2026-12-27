@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)黏土$()是一种特别有用的材料，你可以用它制作陶器。一开始你可能难以找到黏土，因为它们总是隐藏在草皮之下。但简而言之，有两种获取它们的手段。首先，黏土会在$(l:core_mechanics/climate#rainfall)年降雨量$()大于 175mm 的区域中成片地大量生成，而且有几种特殊的$(thing)植物$()会生长在黏土之上。"
+      "text": "$(thing)黏土$()是一种特别有用的材料，你可以用它制作陶器。一开始你可能难以找到黏土，因为它们总是隐藏在草皮之下。但简而言之，有两种获取它们的手段。首先，黏土会在地下水量（含$(l:core_mechanics/climate#rainfall)年降雨量$()）至少为 175 的区域中成片地大量生成，而且有几种特殊的$(thing)植物$()会生长在黏土之上。"
     },
     {
       "type": "patchouli:multiblock",
@@ -80,7 +80,7 @@
     {
       "type": "patchouli:text",
       "anchor": "mold",
-      "text": "黏土的另一大作用是用来制作$(thing)模具$()。将熔融金属浇铸进模具中并冷却就能将其制成各种有用的工具或物品。金属冷却后，手持模具并按下$(item)$(k:key.use)$()就可以将其取出了。$(br2)最简单的模具是$(thing)铸锭模具$()，可以按右侧所示的方法塑形出来。",
+      "text": "黏土的另一大作用是用来制作$(thing)模具$()。将熔融金属浇铸进模具中并冷却就能将其制成各种有用的工具或物品。金属冷却后，手持模具，潜行时按下$(item)$(k:key.use)$()就可以将其取出了。$(br2)最简单的模具是$(thing)铸锭模具$()，可以按右侧所示的方法塑形出来。",
       "title": "模具"
     },
     {
@@ -143,7 +143,7 @@
     {
       "type": "tfc:knapping_recipe",
       "recipe": "tfc:knapping/ceramic/unfired_hoe_head_mold",
-      "text": "A $(thing)Hoe$() used for planting and maintaining $(l:food/crops)Crops$()."
+      "text": "$(thing)锄头$()用来开垦耕地，也能查看$(l:food/crops)作物$()的生长情况。"
     },
     {
       "type": "tfc:knapping_recipe",

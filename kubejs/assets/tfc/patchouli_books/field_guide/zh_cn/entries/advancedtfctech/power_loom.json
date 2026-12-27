@@ -1,0 +1,65 @@
+{
+  "name": "动力织布机",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:power_loom",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "SM ",
+            "SM ",
+            "SM ",
+            "   "
+          ],
+          [
+            " L ",
+            "SMS",
+            " F ",
+            "SMS",
+            " L "
+          ],
+          [
+            " L ",
+            "SHS",
+            "S0S",
+            "SHS",
+            "RT "
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "T": "immersiveengineering:storage_steel",
+          "F": "immersiveengineering:steel_fence",
+          "L": "immersiveengineering:light_engineering",
+          "H": "immersiveengineering:heavy_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "immersiveengineering:heavy_engineering"
+        }
+      },
+      "name": "工业动力织机",
+      "text": "用工程师锤$(item)右键点击$()在钢块正上方的$(thing)轻型工程块$()以建造。",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)工业动力织机$()用电驱动，不接木轴。$(br2)梭子里装着缠好纱线的纱管。两组绷紧的纱线上下交替，梭子在中间来回穿梭。$(br2)开机前，把$(thing)缠好所需纱线或纤维的纱管$()装到机器$(thing)侧面$()的支架上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在织布机运行前，必须用$(thing)16根选定的纱线/纤维$()$(item)右键单击$()在机器$(thing)中心$()的“格栅”。$(br2)然后，可以用相同的方法将$(thing)输入纱线/纤维$()放在 $(thing)机器较短一侧的下梁上$()。$(br2)输出可以通过放置在$(thing)输出侧中央$()的存储设备检索，也可以通过$(item)shift+右键点击$()机器的背面。\n"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "默认情况下，它消耗 80IF/t."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "advancedtfctech:power_loom": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Nuevos moldes",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc_ie_addon:mold_sheet",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc_ie_addon:mold_sheet",
+      "title": "Molde para láminas",
+      "link_recipes": false,
+      "text": "Haz el $(thing)molde para láminas$() con un $(thing)plano de ingeniería$() en el $(thing)banco de trabajo del ingeniero$(). Consulta la receta de la $(thing)prensa de metales$() para el molde elegido. No confundas las hojas de TFC con las placas industriales."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc_ie_addon:mold_block",
+      "title": "Molde para bloques",
+      "link_recipes": false,
+      "text": "Haz el $(thing)molde para bloques$() del mismo modo. Con él puedes fabricar $(thing)bloques de acero$() y $(thing)bloques de uranio$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

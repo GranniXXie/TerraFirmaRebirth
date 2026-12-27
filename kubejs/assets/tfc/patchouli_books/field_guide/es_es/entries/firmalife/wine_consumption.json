@@ -1,0 +1,31 @@
+{
+  "name": "Consumo de vino",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/olivine_wine_bottle.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un buen sumiller distingue en el vino los matices que le dan las condiciones de cultivo. En Firmalife también puedes hacerlo. Todo empieza en el viñedo, donde el suelo y el entorno influyen en cada hilera de vides."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los tres rasgos de la uva que dependen del terreno son «Cultivada en grava», «Cultivada en ladera» y «Cultivada en tierra». El vino registra el clima de la zona de embotellado según la clasificación de Köppen. Si la uva crece cerca de abejas, adquiere el rasgo «Polinizada por abejas»."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El vino envejece desde que lo embotellas hasta que lo descorchas. Para quitar el corcho, pulsa $(item)$(k:key.use)$() sobre la botella con un cuchillo. Las botellas funcionan como los cubos. Puedes vaciarlas en barriles u otros dispositivos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/keg/pine",
+      "text": "El $(thing)tonel$() es un barril de 2x2x2 bloques con gran capacidad para objetos o líquidos. ¡Ideal para tu bodega!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/wine_shelf/hickory",
+      "text": "Con el $(thing)botellero$() puedes guardar y lucir tus botellas de vino en la bodega."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 26
+}

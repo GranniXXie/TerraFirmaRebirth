@@ -1,0 +1,66 @@
+{
+  "name": "Taller de curtido",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:beamhouse",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "    ",
+            " mmm",
+            " MMM",
+            " mmm"
+          ],
+          [
+            " L L",
+            "RMHM",
+            "LM M",
+            "LMMM"
+          ],
+          [
+            "SPSL",
+            "SP0S",
+            "LPSS",
+            "LSSS"
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "M": "immersiveengineering:sheetmetal_iron",
+          "m": "immersiveengineering:slab_sheetmetal_iron",
+          "P": "minecraft:orange_wool",
+          "H": "immersiveengineering:heavy_engineering",
+          "L": "immersiveengineering:light_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "immersiveengineering:steel_scaffolding_standard"
+        }
+      },
+      "name": "Taller de curtido",
+      "text": "$(item)Haz clic derecho$() con el martillo en el $(thing)bloque de ingeniería pesada$(). La $(#007500)lana naranja$() sustituye a las $(#007500)tuberías para fluidos$() porque al mostrarlas se cierra el juego.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)taller de curtido$() encala, lava y curte pieles.$(br2)Pon un cubo lleno en la interfaz o $(item)haz clic derecho$() con él en la entrada de fluidos. Para sacar el líquido, $(item)haz clic derecho$() en esa misma entrada con un cubo vacío.$(br2)Por defecto consume 20IF/t."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "machine_made",
+      "item": "tfc:large_prepared_hide[advancedtfctech:machine_made=true]",
+      "title": "Pieles hechas a máquina",
+      "link_recipes": false,
+      "text": "La piel en bruto recibe la etiqueta $(thing)«Hecha a máquina»$() al pasar por el $(thing)taller de curtido$(). La conserva si usas el $(thing)taller de curtido$() para el lavado y el curtido y la $(l:tfc:advancedtfctech/fleshing_machine)descarnadora$() para el raspado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si haces todo a máquina, obtendrás el $(thing)doble$() de cuero.$(br2)Con un solo paso a mano perderás la etiqueta $(thing)«Hecha a máquina»$() y la bonificación."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "advancedtfctech:beamhouse": 0
+  }
+}

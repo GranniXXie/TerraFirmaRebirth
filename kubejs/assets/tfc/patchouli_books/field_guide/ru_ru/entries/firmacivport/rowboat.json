@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "В железном веке постройте трёхместную шлюпку. Оставьте место для посадки и поворота. Гребец сидит лицом к корме. Установите оба весла."
+      "text": "Для трёхместной шлюпки нужны две уключины. Каждую куйте из двойного слитка кованого железа на наковальне 3 уровня. Оставьте место для посадки и поворота. Гребец сидит лицом к корме. Установите оба весла."
     },
     {
       "type": "patchouli:image",
@@ -43,7 +43,7 @@
       },
       "name": "Каркас шлюпки",
       "enable_visualize": true,
-      "text": "Нужно 6 наклонных рам. Среднюю пару поставьте спинками друг к другу, крайние направьте наружу."
+      "text": "Для каркаса нужно 6 наклонных стапелей. Среднюю пару поставьте спинками друг к другу, крайние направьте наружу."
     },
     {
       "type": "patchouli:multiblock",
@@ -61,12 +61,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=3]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=3]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=3]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=3]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=3]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=3]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=3]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=3]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
       "name": "Обшивка",
@@ -89,12 +89,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
       "name": "Медные болты",
@@ -117,12 +117,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]",
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
           "L": "alekiships:oarlock[facing=north]",
           "R": "alekiships:oarlock[facing=south]"
         }
@@ -134,7 +134,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "alekiships:crafting/oar",
-      "text": "Закрепите вёсла в уключинах."
+      "text": "После спуска на воду нажмите ПКМ по корпусу с каждым из двух вёсел."
     }
   ],
   "read_by_default": true,

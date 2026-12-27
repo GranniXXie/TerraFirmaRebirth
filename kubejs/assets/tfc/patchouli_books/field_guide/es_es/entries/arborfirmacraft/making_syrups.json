@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Vierte 1000 mB de savia de arce o de abedul en una olla. Pon un $(thing)palo$() en una ranura de ingredientes.$(br2)Cuece a 100°C o más durante 1500 ticks. De una cocción salen 50 mB de $(thing)sirope$()."
+      "text": "Vierte 1000 mB de savia de arce o de abedul en una olla. Pon un $(thing)palo$() en una ranura de ingredientes.$(br2)Cuece a más de 100°C unos 80 segundos. De una cocción salen 50 mB de $(thing)sirope$()."
     },
     {
       "type": "patchouli:text",

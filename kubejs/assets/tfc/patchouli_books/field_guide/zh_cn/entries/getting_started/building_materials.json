@@ -28,11 +28,11 @@
       "anchor": "mud_bricks",
       "recipe": "tfc:crafting/drying_bricks/entisol",
       "title": "晒泥砖",
-      "text": "在河底、湖底和沼泽找$(thing)泥巴$()。不同土质叫法不同，像淋溶土泥巴。用一份泥巴拌一份干草，做出四块湿泥砖。"
+      "text": "在河底、湖底和沼泽找$(thing)泥巴$()。不同土质叫法不同，像新成土泥巴。用一份泥巴拌一份干草，做出四块湿泥砖。"
     },
     {
       "type": "tfc:multimultiblock",
-      "text": "趁天晴把湿泥砖摆到地上，留一天晒干。以淋溶土为例，收起来叫$(thing)淋溶土泥砖$()。",
+      "text": "趁天晴把湿泥砖摆到地上，留一天晒干。以新成土为例，收起来叫$(thing)新成土泥砖$()。",
       "multiblocks": [
         {
           "pattern": [

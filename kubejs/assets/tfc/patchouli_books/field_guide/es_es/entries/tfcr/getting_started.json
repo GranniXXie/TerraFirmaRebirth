@@ -54,7 +54,7 @@
       "type": "patchouli:text",
       "anchor": "lunch",
       "title": "Comida para mañana",
-      "text": "En un servidor dedicado guarda hasta cuatro raciones frescas en la fiambrera de la barra rápida o el inventario principal. Busca el aviso verde.$(br2)Solo se pausa una. En la otra mano, cofres o mochilas la comida sigue caducando."
+      "text": "En un servidor dedicado guarda hasta cuatro raciones frescas en la fiambrera de la barra rápida o el inventario principal. Busca el aviso verde.$(br2)Al salir, solo se pausa el deterioro en una fiambrera. En la otra mano, cofres o mochilas la comida sigue caducando."
     }
   ]
 }

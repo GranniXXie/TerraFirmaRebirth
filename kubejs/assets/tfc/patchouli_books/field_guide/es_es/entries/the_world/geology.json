@@ -1,0 +1,87 @@
+{
+  "name": "Geología",
+  "category": "tfc:the_world",
+  "icon": "tfc:rock/raw/shale",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El mundo de TerraFirmaCraft se divide en continentes de muchos kilómetros de ancho, separados por océanos. En ellos encontrarás cordilleras, ríos y muchos otros paisajes."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/biomes/regions.png"
+      ],
+      "text": "Vista general de un mundo típico de TFC.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rocks",
+      "text": "El mundo también se divide en zonas según el tipo de $(thing)roca$(). Pueden medir más de un kilómetro de ancho. Bajo tus pies suele haber dos o tres capas de roca distintas. Muchas $(l:the_world/ores_and_minerals)menas$() solo aparecen en ciertos tipos de roca, así que conviene localizar primero la roca adecuada.",
+      "title": "Capas de roca"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/biomes/rock_layers.png"
+      ],
+      "text": "Corte transversal de un mundo de TFC.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El fondo oceánico es de roca $(l:the_world/geology#igneous_extrusive)ígnea extrusiva$(), que se forma cuando el magma se enfría deprisa. Debajo suele haber roca $(l:the_world/geology)ígnea intrusiva$() del mismo $(item)grupo$().$(br2)Por ejemplo, bajo el $(thing)basalto$() (roca ígnea extrusiva máfica) suele haber $(thing)gabro$() (roca ígnea intrusiva máfica).",
+      "title": "Fondo oceánico"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Las rocas $(l:https://en.wikipedia.org/wiki/Felsic)félsicas$() son el $(thing)granito$() y la $(thing)riolita$().$(li)Las $(l:https://en.wikipedia.org/wiki/Intermediate_composition)intermedias$() son la $(thing)andesita$(), la $(thing)dacita$() y la $(thing)diorita$().$(li)Las $(l:https://en.wikipedia.org/wiki/Mafic)máficas$() son el $(thing)basalto$() y el $(thing)gabro$().",
+      "title": "Grupos de rocas ígneas"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En los continentes, la capa superior es de roca ígnea extrusiva o $(l:the_world/geology#sedimentary)sedimentaria$(). Bajo las rocas sedimentarias suele haber formas $(l:the_world/geology#metamorphic)metamórficas$() de esas mismas rocas.$(br2)Por ejemplo, el $(thing)mármol$() es una roca metamórfica que suele hallarse bajo la $(thing)caliza$() o la $(thing)creta$(). Las rocas metamórficas de alto grado se encuentran a gran profundidad, bajo otras rocas metamórficas o ígneas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)La $(thing)pizarra$() y la $(thing)filita$() se forman bajo la $(thing)lutita$(), la $(thing)arcillita$() y el $(thing)conglomerado$().$(li)El $(thing)mármol$() se forma bajo la $(thing)caliza$(), la $(thing)dolomita$() y la $(thing)creta$().$(li)La $(thing)cuarcita$() se forma bajo el $(thing)sílex$().$(li)El $(thing)esquisto$() y el $(thing)gneis$() se forman bajo la $(thing)pizarra$() y la $(thing)filita$() o bajo rocas ígneas intrusivas.",
+      "title": "Rocas metamórficas"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En las montañas, el $(thing)levantamiento$() puede dejar al descubierto rocas metamórficas o ígneas intrusivas. Ambas pueden quedar sobre otras rocas metamórficas.$(br2)Por todo el mundo hay también $(l:https://en.wikipedia.org/wiki/Dike_%28geology%29)diques$(), estrechas franjas verticales de roca ígnea intrusiva",
+      "title": "Zonas de levantamiento"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "que atraviesan las capas superiores de roca.$(br2)Las páginas siguientes agrupan las rocas en $(thing)sedimentarias$(), $(thing)metamórficas$(), $(thing)ígneas extrusivas$() e $(thing)ígneas intrusivas$(). El grupo determina dónde aparece cada roca (consulta las páginas anteriores) y qué menas puede contener."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "sedimentary",
+      "text": "Las rocas $(l:https://en.wikipedia.org/wiki/Sedimentary_rock)sedimentarias$() se forman al depositarse partículas minerales u orgánicas. Suelen ocupar las capas superiores de los continentes.$(br)$(li)Lutita$(li)Arcillita$(li)Caliza$(li)Conglomerado$(li)Dolomía$(li)Sílex$(li)Creta",
+      "title": "Sedimentarias"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "metamorphic",
+      "text": "Las rocas $(l:https://en.wikipedia.org/wiki/Metamorphic_rock)metamórficas$() se forman por metamorfismo. Aparecen bajo las rocas sedimentarias o ígneas correspondientes y en zonas de levantamiento.$(br)$(li)Cuarcita$(li)Pizarra$(li)Filita$(li)Esquisto$(li)Gneis$(li)Mármol",
+      "title": "Metamórficas"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "igneous_extrusive",
+      "text": "Las rocas $(l:https://en.wikipedia.org/wiki/Igneous_rock#Extrusive)ígneas extrusivas$() se forman al enfriarse el magma en la superficie. Aparecen en la capa superior de los continentes o en el fondo oceánico.$(br)$(li)Riolita$(li)Basalto$(li)Andesita$(li)Dacita",
+      "title": "Ígneas extrusivas"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "igneous_intrusive",
+      "text": "Las rocas $(l:https://en.wikipedia.org/wiki/Igneous_rock#Intrusive)ígneas intrusivas$() se forman al enfriarse el magma bajo la corteza terrestre. Aparecen a gran profundidad y, rara vez, en diques o zonas de levantamiento.$(br)$(li)Granito$(li)Diorita$(li)Gabro",
+      "title": "Ígneas intrusivas"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

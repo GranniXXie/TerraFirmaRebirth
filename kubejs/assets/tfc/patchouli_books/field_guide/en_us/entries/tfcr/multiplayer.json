@@ -13,7 +13,7 @@
     {
       "type": "patchouli:text",
       "title": "Teams & Claims",
-      "text": "Invite friends through FTB Teams in your inventory. Check which quests and claim permissions you share.$(br2)Claim your home on the chunk map. Save limited force-loaded chunks for machines that must keep running. Check the server rules."
+      "text": "Invite friends through FTB Teams in your inventory. Check which quests and claim permissions you share.$(br2)Claim your home on the FTB Chunks map. Save limited force-loaded chunks for machines that must keep running. Check the server rules."
     },
     {
       "type": "patchouli:text",

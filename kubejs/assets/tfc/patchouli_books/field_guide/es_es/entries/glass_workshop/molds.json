@@ -1,0 +1,57 @@
+{
+  "name": "Moldes de prensa",
+  "category": "tfc:glass_workshop",
+  "icon": "tfc_glass_workshop:plate_mold",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para unas ventanas basta con un molde de arcilla cocida. Puede romperse al prensar. Si vas a hacer muchos paneles, te conviene forjar un molde de metal.$(br2)$(l:tfc:glass_workshop/glass_press)Volver a la prensa$()"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/plate_mold",
+      "text": "Paneles"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc_glass_workshop:heating/plate_mold",
+      "text": "Cuece el molde antes de colocarlo."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/jar_mold",
+      "text": "Tarros"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/block_mold",
+      "text": "Bloques de vidrio"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/bottle_mold",
+      "text": "Botellas"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/lamp_glass_mold",
+      "text": "Cristal de lámpara"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/lens_mold",
+      "text": "Lentes"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc_glass_workshop:anvil/wrought_iron_plate_mold",
+      "text": "Con una lámina de hierro forjado."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc_glass_workshop:anvil/steel_plate_mold",
+      "text": "Con una lámina de acero."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Parrilla",
+  "category": "tfc:food",
+  "icon": "tfc:stove",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/stove",
+      "title": "",
+      "text": "La $(thing)parrilla$() es una variante de la $(thing)hoguera$() que no prende fuego a los bloques cercanos. Funciona igual que una hoguera y admite una olla, pero no una rejilla."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:stove"
+        }
+      },
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 17
+}

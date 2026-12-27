@@ -1,0 +1,77 @@
+{
+  "name": "Accesorios del horno",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:vat",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los $(l:firmalife/ovens)hornos$() son modulares. Puedes añadirles varios accesorios para darles nuevos usos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/clay_oven_hopper",
+      "text": "La $(thing)tolva de horno$() mete troncos en el horno inferior al que apunta. Caben 16 troncos (4 grupos de 4, como en una pila de troncos). Échalos por arriba o usa otros mods para automatizar la carga."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/ashtray",
+      "text": "El $(thing)cenicero$() recoge $(thing)ceniza de madera$() si lo colocas bajo un $(thing)bloque de horno inferior$(). Cada vez que se consume combustible, la probabilidad de obtener ceniza es de 0.5. Pulsa $(item)$(k:key.use)$() para sacarla y golpea el cenicero para añadirla."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "vat",
+      "recipe": "firmalife:crafting/vat",
+      "text": "La $(thing)cuba$() permite hervir grandes cantidades en ciertas recetas. Como un barril, tiene una ranura para objetos y admite 10,000mB de líquido."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer $(thing)agua con aceite de oliva$(), usa 1 unidad de pasta de oliva por cada 200 mB de agua. Pulsa $(item)$(k:key.use)$() sobre la cuba para añadir líquidos y objetos. Con la mano vacía, mantén pulsada la tecla $(item)$(k:key.sneak)$() y haz clic para sellarla o abrirla. Solo hierve si está sellada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca la cuba justo encima de la $(thing)base del horno$(). Si el resultado de la receta no cabe, la cuba no hervirá. ¡Deja espacio, sobre todo si la receta produce más líquido del que consume! Puedes abrirla y cerrarla con $(thing)redstone$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:vat",
+          "Y": "firmalife:brick_oven_bottom"
+        }
+      },
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/jarring_station",
+      "text": "La $(thing)envasadora$() llena tarros con la mermelada de la cuba. Colócala pegada a la cuba, con el surtidor apuntando hacia ella."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Añade edulcorante al agua de la cuba y tápala. Cuando cambie de color, añade una mora fresca por cada 500 mB de agua azucarada. Vuelve a tapar la cuba y mantenla a más de 300 °C. Cuando la mermelada esté lista, haz clic en la cuba con un $(thing)tarro vacío con tapa$() para llenarlo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pulsa $(item)$(k:key.use)$() para colocar tarros vacíos con tapa en la envasadora. Cuando la $(thing)mermelada$() esté lista, la envasadora llenará y sellará los tarros automáticamente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puedes colocar ollas y parrillas de TFC sobre la $(thing)base del horno$(). Reciben el calor directamente del horno y por lo demás funcionan como siempre."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 17
+}

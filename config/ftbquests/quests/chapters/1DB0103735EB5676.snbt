@@ -48,8 +48,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 0.5d
+			x: 4.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["54A6F21FD436B7A2"]
@@ -260,8 +260,8 @@
 				id: "3DFCA80203735733"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: -1.0d
+			x: 3.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["4B9C11A6C3097BD9"]
@@ -338,7 +338,7 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["5D2476EFA33AE63A"]
+			dependencies: ["4B9C11A6C3097BD9"]
 			icon: {
 				id: "tfc:mud_bricks/alfisol"
 			}
@@ -357,7 +357,7 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["5E1A2B3C4D5E6F70"]
+			dependencies: ["5D2476EFA33AE63A", "5E1A2B3C4D5E6F70"]
 			id: "72AAB60008000001"
 			optional: true
 			quest_enhance_disable_scroll_paging: false

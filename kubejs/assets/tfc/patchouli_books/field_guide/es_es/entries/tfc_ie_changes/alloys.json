@@ -1,0 +1,32 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Nuevas aleaciones",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:ingot_electrum",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con el sistema de aleaciones de TerraFirmaCraft puedes preparar aleaciones de Immersive Engineering como el $(thing)electrum$() y el $(thing)constantán$(). Solo tienes que conocer las proporciones de cada una."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersiveengineering:ingot_electrum",
+      "title": "Electrum",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Proporciones:$()$(br)$(li)40 - 60 % : $(thing)Oro$()$(li)40 - 60 % : $(thing)Plata$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersiveengineering:ingot_constantan",
+      "title": "Constantán",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Proporciones:$()$(br)$(li)40 - 60 % : $(thing)Cobre$()$(li)40 - 60 % : $(thing)Níquel$()$(br2)"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "immersiveengineering:ingot_electrum": 1,
+    "immersiveengineering:ingot_constantan": 2
+  }
+}

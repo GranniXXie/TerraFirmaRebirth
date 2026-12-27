@@ -1,0 +1,165 @@
+{
+  "name": "Стройматериалы",
+  "category": "tfc:getting_started",
+  "icon": "tfc:wattle/unstained",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "На ранних этапах игры строительство может быть сложной задачей, поскольку многие прочные строительные блоки требуют металлических инструментов для получения. Однако, есть несколько строительных блоков, которые можно получить с помощью каменных инструментов. Больше $(l:mechanics/advanced_building_materials)продвинутых строительных материалов$() доступно с металлическими инструментами."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br)  1. $(l:getting_started/building_materials#thatch)Сноп соломы$()$(br)  2. $(l:getting_started/building_materials#mud_bricks)Глиняные кирпичи$()$(br)  3. $(l:getting_started/building_materials#wattle_and_daub)Обрешётка с глиной$()$(br)  4. $(l:getting_started/building_materials#clay_and_peat)Глиняные блоки и торф$()$(br)",
+      "title": "Содержание"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "thatch",
+      "text": "С помощью $(l:getting_started/introduction#knife)каменного ножа$() вы можете получить $(thing)солому$(), ломая всё, что похоже на растения. Из соломы можно сделать очень простой строительный материал: $(thing)сноп соломы$(). Сноп соломы — это легкий блок, который не подвержен гравитации, и игроки и другие существа могут проходить прямо сквозь него! Его можно переработать обратно в $(thing)солому$(), если нужно.",
+      "title": "Сноп соломы"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/thatch",
+      "recipe2": "tfc:crafting/straw"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "mud_bricks",
+      "recipe": "tfc:crafting/drying_bricks/entisol",
+      "title": "Глиняные кирпичи",
+      "text": "$(thing)Грязь$() встречается на поверхности, на дне рек и озёр и местами в болотистых низинах. Чтобы получить её, щёлкните ПКМ по блоку почвы, держа в руке кувшин или запечатанную бочку с пресной водой. Добавьте к грязи немного $(thing)соломы$(), чтобы сделать $()сырые глиняные кирпичи$()."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Их можно разместить на земле, и через день они высохнут, превратившись в $(thing)глиняные кирпичи$().",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:drying_bricks/entisol[count=4,dried=false]",
+            "Y": "tfc:grass/entisol"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:drying_bricks/entisol[count=4,dried=true]",
+            "Y": "tfc:grass/entisol"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/mud_bricks/entisol",
+      "title": " ",
+      "text": "Высушенные глиняные кирпичи можно собрать в блоки $(thing)глиняных кирпичей$(). Их также можно сделать в виде $(thing)лестниц$(), $(thing)плит$() или $(thing)стен$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "#tfc:mud_bricks"
+        }
+      },
+      "name": "",
+      "text": "Все виды глиняных кирпичей.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "wattle_and_daub",
+      "text": "$(thing)Плетень и глина$() — универсальный строительный и декоративный блок.$(br2)$(thing)Плетень$() можно поставить, но он легко ломается и позволяет игрокам и существам проходить насквозь. Его можно укрепить с помощью глины и палок.",
+      "title": "Плетень с глиной"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wattle",
+      "text": "Чтобы сделать $(thing)плетень$() твёрдым, его нужно сначала сплести, добавив до 4-ёх палок, а затем добавить комок гляняно-соломенной смеси."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/daub",
+      "recipe2": "tfc:crafting/daub_from_mud",
+      "text": ""
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_weave.png"
+      ],
+      "text": "Для $(thing)плетения$() требуется четыре палки.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Палки можно добавлять по обеим диагоналям, сверху и снизу. Держите одну $(thing)палку$() в руке и вставьте её, используя $(item)$(k:key.use)$(). Выбрать часть плетня, к которой вы добавляете палку, можно направляясь на разные стороны плетня."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_add_stick.png"
+      ],
+      "text": "Добавление палок к плетню.",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_add_daub.png"
+      ],
+      "text": "Использование $(thing)глины$() на $(thing)сплетённом плетне$() делает его твёрдым.",
+      "border": true
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/wattle_stained.png"
+      ],
+      "text": "Плетень с глиной можно $(thing)окрасить$(), используя $(l:mechanics/dye)краситель$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "clay_and_peat",
+      "text": "Глину, добытую из земли, можно превратить в глиняные блоки. Но при повторной добыче они превращаются обратно в глину. Несмотря на непривлекательный вид, их легко получить.$(br2)Торф встречается в мире залежами вдоль водоемов и может быть добыт каменными инструментами. На нем могут расти некоторые растения.$(br2)Торф очень легко воспламеняется!",
+      "title": "Глиняные блоки и торф"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:clay",
+      "title": "Глиняные блоки"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

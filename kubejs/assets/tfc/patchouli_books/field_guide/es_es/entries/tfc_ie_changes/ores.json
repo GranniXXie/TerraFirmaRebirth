@@ -1,0 +1,177 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Nuevas menas",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc_ie_addon:ore/normal_bauxite",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "bauxite",
+      "text": "De la bauxita se obtiene $(thing)aluminio$(), esencial para las redes de alta tensión. Aparece a cualquier altura, pero las vetas profundas suelen ser más ricas. Búscala en rocas $(l:the_world/geology#sedimentary)sedimentarias$() y $(l:the_world/geology#metamorphic)metamórficas$().",
+      "title": "Bauxita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de bauxita en mármol.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/poor_bauxite/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/normal_bauxite/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/rich_bauxite/marble"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "galena",
+      "text": "De la galena se obtiene $(thing)plomo$() para tus primeros acumuladores. Búscala por debajo de y=75 en rocas $(l:the_world/geology#metamorphic)metamórficas$(), $(l:the_world/geology#igneous_extrusive)ígneas extrusivas$() e $(l:the_world/geology#igneous_intrusive)ígneas intrusivas$().",
+      "title": "Galena"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de galena en mármol.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/poor_galena/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/normal_galena/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/rich_galena/marble"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "uraninite",
+      "text": "De la uraninita se obtiene $(thing)uranio$(). Búscala por debajo de y=75 en rocas $(l:the_world/geology#metamorphic)metamórficas$() e $(l:the_world/geology#igneous_extrusive)ígneas extrusivas$(). Un bloque de uranio sirve de fuente de calor para el $(thing)generador termoeléctrico$().",
+      "title": "Uraninita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de uraninita en mármol.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/poor_uraninite/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/normal_uraninite/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:ore/rich_uraninite/marble"
+          }
+        }
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "tfc_ie_addon:ore/small_bauxite": 0,
+    "tfc_ie_addon:ore/poor_bauxite": 0,
+    "tfc_ie_addon:ore/normal_bauxite": 0,
+    "tfc_ie_addon:ore/rich_bauxite": 0,
+    "tfc_ie_addon:ore/small_galena": 2,
+    "tfc_ie_addon:ore/poor_galena": 2,
+    "tfc_ie_addon:ore/normal_galena": 2,
+    "tfc_ie_addon:ore/rich_galena": 2,
+    "tfc_ie_addon:ore/small_uraninite": 4,
+    "tfc_ie_addon:ore/poor_uraninite": 4,
+    "tfc_ie_addon:ore/normal_uraninite": 4,
+    "tfc_ie_addon:ore/rich_uraninite": 4
+  }
+}

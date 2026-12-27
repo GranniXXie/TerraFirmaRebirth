@@ -1,0 +1,30 @@
+{
+  "name": "Sándwiches",
+  "category": "tfc:food",
+  "icon": "tfc:textures/item/food/barley_bread_sandwich.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer un $(thing)sándwich$(), usa dos piezas de $(l:food/bread)pan$() y hasta tres ingredientes. Puedes combinar $(l:food/bread)verduras$(), $(thing)carnes cocinadas$() y $(l:food/dairy)quesos$() como quieras."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/wheat_bread_sandwich_sss",
+      "text": "Prepara el sándwich en una $(thing)mesa de trabajo$() siguiendo esta receta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El sándwich combina los nutrientes, el agua y la saturación de sus ingredientes. Cuenta el 50% de los valores del pan y el 80% de los del relleno. No puedes usar alimentos podridos. Al prepararlo, el sándwich se considera fresco y su tiempo de conservación empieza a contar desde cero."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 10,
+  "extra_recipe_mappings": {
+    "tfc:food/barley_bread_sandwich": 0,
+    "tfc:food/maize_bread_sandwich": 0,
+    "tfc:food/oat_bread_sandwich": 0,
+    "tfc:food/rice_bread_sandwich": 0,
+    "tfc:food/rye_bread_sandwich": 0,
+    "tfc:food/wheat_bread_sandwich": 0
+  }
+}

@@ -74,5 +74,22 @@
   "sable_schematic_api.projector.status.ticket_failed": "无法强加载锚点物理体。",
   "sable_schematic_api.projector.status.film_changed": "任务保留的胶卷发生了变化。",
   "sable_schematic_api.projector.status.protection_failed": "无法保护新物理体，投放已回滚。",
-  "sable_schematic_api.projector.status.place_failed": "蓝图投放失败。"
+  "sable_schematic_api.projector.status.place_failed": "蓝图投放失败。",
+  "tooltip.sable_schematic_api.honey_welder.fuel": "燃料 %s / %s",
+  "tooltip.sable_schematic_api.honey_welder.consumer": "模式　%s",
+  "tooltip.sable_schematic_api.honey_welder.consumer_none": "未选择",
+  "tooltip.sable_schematic_api.honey_welder.consumer_missing": "不可用（%s）",
+  "tooltip.sable_schematic_api.honey_welder.open": "潜行右键加蜂蜜、选模式",
+  "gui.sable_schematic_api.honey_welder.fuel": "蜂蜜 %s / %s",
+  "gui.sable_schematic_api.honey_welder.consumer": "模式",
+  "gui.sable_schematic_api.honey_welder.select_consumer": "点开上面的列表，选「焊接」。",
+  "gui.sable_schematic_api.honey_welder.consumer_unavailable": "这个模式暂时用不了。",
+  "message.sable_schematic_api.honey_welder.unavailable": "拿着焊枪潜行右键，在上面的列表里选「焊接」。",
+  "message.sable_schematic_api.honey_welder.consumer_missing": "选的模式用不了，潜行右键重新选一次。",
+  "message.sable_schematic_api.honey_welder.consumer_rejected": "当前模式下做不了这个操作。",
+  "message.sable_schematic_api.honey_welder.consumer_error": "焊枪没能完成这次操作。",
+  "message.sable_schematic_api.honey_welder.session_active": "焊枪还在用，先结束上一次操作。",
+  "message.sable_schematic_api.honey_welder.fuel_empty": "焊枪里没蜂蜜了。潜行右键，左上角放蜂蜜瓶。",
+  "message.sable_schematic_api.honey_welder.insufficient_fuel": "剩的蜂蜜不够这次用了。",
+  "message.sable_schematic_api.honey_welder.consumer_busy": "焊枪正忙，等这次焊完。"
 }

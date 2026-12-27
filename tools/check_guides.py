@@ -26,6 +26,9 @@ def comparable(path: str, lang: str) -> str:
     """Leave shared photos untouched. UI photos can show the local game language."""
     if path.startswith("textures/quests/atlas/ui_") and path.endswith(f"_{lang}.png"):
         return path.removesuffix(f"_{lang}.png") + "_{locale}.png"
+    rod = f"textures/quests/atlas/tfcr_ui_sm_rod_rule_{lang}_for_8_15.png"
+    if path == rod:
+        return rod.replace(f"_{lang}_", "_{locale}_")
     return path
 
 
@@ -72,6 +75,16 @@ def book_layout(lang, s, graph, errors):
                 errors.append(f"{lang} {qid} not a usable PNG {p.name}")
             elif ("/workshop/" in name or "/atlas/" in name) and abs(width * int(hit[3]) / (height * int(hit[2])) - 1) > 0.03:
                 errors.append(f"{lang} {qid} distorted illustration {p.name}")
+        # The original Chinese paragraph describes surface rocks first.
+        # The three translations start underground. Keep each photo with its paragraph.
+        if qid == "1AA27925AD62B190":
+            order = ["extrusive", "intrusive"]
+            if lang != "zh_cn":
+                order.reverse()
+            if len(images) != 2 or any(f"/atlas/{rock}.png " not in img for rock, img in zip(order, images)):
+                errors.append(f"{lang} {qid} geology photos do not match the paragraph order")
+            if lang != "zh_cn":
+                images.reverse()
         result[qid] = images
     for qid in sorted(set(graph) ^ set(result)):
         errors.append(f"{lang} {qid} no matching objective/description")

@@ -1,0 +1,78 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Cambios en multibloques",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:fire_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para montar el $(thing)horno de arco$(), usa 27 $(thing)ladrillos refractarios$() de TerraFirmaCraft en lugar de ladrillos de alto horno. La proyección lleva 6 bloques revestidos de acero de TFC, 5 andamios de acero, 8 bloques de enchapado de acero y 14 losas de ese enchapado.$(br)No necesitas el alto horno ni el horno de aleaciones de Immersive Engineering. TerraFirmaCraft ya tiene su propio alto horno y te permite hacer aleaciones."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/fire_bricks"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "S    ",
+            "LLL  ",
+            "S    ",
+            "     "
+          ],
+          [
+            "     ",
+            "SBBB ",
+            "LBBB ",
+            "SBBB ",
+            "     "
+          ],
+          [
+            "M T  ",
+            "LBBBB",
+            "LBBBB",
+            "LBBBB",
+            "M T  "
+          ],
+          [
+            "HHT  ",
+            "LBB  ",
+            "LBB  ",
+            "LBB  ",
+            "HHT R"
+          ],
+          [
+            "MMTmm",
+            "Mmmmm",
+            "Hmmm0",
+            "Mmmmm",
+            "MMTmS"
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "T": "tfc:metal/block/steel",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "m": "immersiveengineering:slab_sheetmetal_steel",
+          "B": "tfc:fire_bricks",
+          "L": "immersiveengineering:light_engineering",
+          "H": "immersiveengineering:heavy_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "minecraft:cauldron"
+        }
+      },
+      "name": "Horno de arco",
+      "text": "",
+      "enable_visualize": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "immersiveengineering:cokebrick": 0,
+    "immersiveengineering:blastbrick": 0
+  }
+}

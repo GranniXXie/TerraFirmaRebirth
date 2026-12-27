@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)N / P / K$() 表示作物生长时消耗的$(l:food/fertilizers)氮、磷、钾$()。$(br2)$(l:firmalife/herbs_and_spices)香草$()的养分需求相同，合并为一行。"
+      "text": "$(thing)N / P / K$() 分别是$(l:food/fertilizers)氮、磷、钾$()。带 + 号的会补回盆里，其余是消耗量。$(br2)$(l:firmalife/herbs_and_spices)香草$()的养分需求相同，合并为一行。"
     },
     {
       "type": "tfc:table",

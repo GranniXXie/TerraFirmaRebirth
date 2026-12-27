@@ -1,0 +1,185 @@
+{
+  "name": "Гончарное дело",
+  "category": "tfc:getting_started",
+  "icon": "tfc:ceramic/vessel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Глина$() — крайне полезный и универсальный материал, который используется в гончарном деле. Глину может быть сложно найти, так как она обычно скрыта травой. Наиболее часто глина встречается в районах с $(l:the_world/climate#rainfall)осадками$() более 175 мм. Определить её залежи можно по растущим на поверхности $(thing)растениям-индикаторам$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " C ",
+            "   "
+          ],
+          [
+            "XXX",
+            "X0X",
+            "XXX"
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:clay_grass/aridisol",
+          "X": "tfc:clay_grass/aridisol",
+          "C": "#tfc:clay_indicators"
+        }
+      },
+      "name": "Растения-индикаторы",
+      "text": "Глина, рядом с одним из растений, которые указывают на её присутствие.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "knapping",
+      "text": "$(thing)Цветущий папоротник$(), $(thing)лилия-канна$(), $(thing)золотарник$(), $(thing)пампасная трава$(), $(thing)шалфей$() и $(thing)водная лилия-канна$() указывают на наличие глины поблизости. Глину также можно найти в небольших залежах рядом с источниками воды, такими как реки, озёра и пруды.$(br)Глину можно использовать для лепки, чтобы вылепить новые предметы. Для этого требуется пять комков глины в руке. В отличие от камней, если вы сделаете ошибку, можете просто закрыть интерфейс лепки и попробовать снова."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/clay_knapping.png"
+      ],
+      "text": "Интерфейс лепки.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "vessel",
+      "text": "Один из таких предметов — малый сосуд. Как и любое глиняное изделие, перед использованием его нужно $(l:https://en.wikipedia.org/wiki/Pottery)обжечь$(). При $(l:core_mechanics/heating)нагреве$() глина превращается в твёрдую $(thing)керамику$(). Для этого нужна температура $(cfg:pitKilnTemperature), или $(bold)$(cfg:pitKilnHeat)$().$(br2)В начале игры для обжига используйте $(l:getting_started/pit_kiln)земляную печь$().",
+      "title": "Малый сосуд"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_vessel",
+      "text": "Лепка малого глиняного сосуда."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:food/decay#large_vessels)Большой сосуд$() создаётся аналогичным образом. Его можно поставить, и он имеет девять слотов для предметов.",
+      "title": "Большой сосуд"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_large_vessel",
+      "text": "Лепка большого глиняного сосуда."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "jug",
+      "text": "Ещё один полезный керамический предмет — это $(thing)кувшин$(). С его помощью можно набирать и $(thing)пить$() жидкости, например пресную воду.$(br2)Чтобы использовать кувшин, просто нажмите $(item)$(k:key.use)$() кувшином на жидкость в мире. Затем задержите $(item)$(k:key.use)$(), чтобы отпить из него. Кувшин вмещает всего $(thing)100 мБ$() жидкости.",
+      "title": "Кувшин"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_jug",
+      "text": "Лепка глиняного кувшина."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mold",
+      "text": "Глина также нужна для изготовления $(thing)форм$(). В них можно залить расплавленный металл, и он затвердеет в нужной форме. Результат затем можно извлечь (но не всегда сохранив форму), используя $(item)$(k:key.use)$() с формой в руке.$(br2)Самый простой тип — это форма слитка, представлена справа.",
+      "title": "Формы"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_ingot_mold",
+      "text": "Лепка глиняной формы слитка."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/ceramic/ingot_mold",
+      "text": "Вылепленную форму нужно обжечь в $(l:getting_started/pit_kiln)земляной печи$(), как и другие глиняные предметы.$(br2)После обжига в неё можно залить расплавленный металл. Как только металл затвердеет, его можно будет извлечь."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:ceramic/ingot_mold[tfc:fluid={id:\"tfc:metal/copper\",amount:100}]",
+      "title": "Литьё",
+      "link_recipes": false,
+      "text": "Далее показаны несколько шаблонов лепки форм различных инструментов."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_propick_head_mold",
+      "text": "$(l:metalworking/prospecting#propick)Геологический молоток$() — важный инструмент для поиска больших количеств руды."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_pickaxe_head_mold",
+      "text": "$(thing)Кирка$()! Основной инструмент для горного дела."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_saw_blade_mold",
+      "text": "$(thing)Пила$() — инструмент для изготовления полезных деревянных предметов, таких как $(thing)верстак$() и $(l:core_mechanics/support_beams)опоры$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_scythe_blade_mold",
+      "text": "$(thing)Коса$() — инструмент, который может собирать растения и листья в радиусе 3 блоков!"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_chisel_head_mold",
+      "text": "$(l:metalworking/chisel)Долото$() — инструмент для шлифовки блоков, а также создания большого количества декоративных блоков."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_axe_head_mold",
+      "text": "$(thing)Топор$() для всех ваших нужд в рубке деревьев. Имейте ввиду, что каменные топоры менее эффективны, чем металлические!"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_hammer_head_mold",
+      "text": "$(thing)Молот$() — важный инструмент для работы на $(l:metalworking/anvils)наковальне$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_knife_blade_mold",
+      "text": "$(thing)Нож$() можно использовать как оружие или как режущий инструмент для расчистки растительности."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_hoe_head_mold",
+      "text": "$(thing)Мотыга$() нужна для посадки $(l:food/crops)культур$() и ухода за ними."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_shovel_head_mold",
+      "text": "$(thing)Лопата$() для всех ваших нужд в копании."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "minecraft:clay": 0,
+    "tag:tfc:clay_indicators": 2,
+    "tfc:ceramic/unfired_vessel": 4,
+    "tfc:ceramic/vessel": 4,
+    "tfc:ceramic/unfired_jug": 8,
+    "tfc:ceramic/jug": 8,
+    "tfc:ceramic/unfired_ingot_mold": 11,
+    "tfc:ceramic/ingot_mold": 11,
+    "tfc:ceramic/unfired_propick_head_mold": 14,
+    "tfc:ceramic/unfired_pickaxe_head_mold": 15,
+    "tfc:ceramic/pickaxe_head_mold": 15,
+    "tfc:ceramic/unfired_saw_blade_mold": 16,
+    "tfc:ceramic/saw_blade_mold": 16,
+    "tfc:ceramic/unfired_scythe_blade_mold": 17,
+    "tfc:ceramic/scythe_blade_mold": 17,
+    "tfc:ceramic/unfired_chisel_head_mold": 18,
+    "tfc:ceramic/chisel_head_mold": 18,
+    "tfc:ceramic/unfired_axe_head_mold": 19,
+    "tfc:ceramic/axe_head_mold": 19,
+    "tfc:ceramic/unfired_hammer_head_mold": 20,
+    "tfc:ceramic/hammer_head_mold": 20,
+    "tfc:ceramic/unfired_knife_blade_mold": 21,
+    "tfc:ceramic/knife_blade_mold": 21,
+    "tfc:ceramic/unfired_hoe_head_mold": 22,
+    "tfc:ceramic/hoe_head_mold": 22,
+    "tfc:ceramic/unfired_shovel_head_mold": 23,
+    "tfc:ceramic/shovel_head_mold": 23
+  }
+}

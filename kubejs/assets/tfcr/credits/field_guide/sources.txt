@@ -1,0 +1,34 @@
+TerraFirma Rebirth 2 • Field Guide • 2026-12-27
+TFCR2 added Spanish and Russian translations, revised instructions and links in
+four languages, and adjusted the rowboat and electric arc furnace previews.
+See kubejs/assets/tfc/patchouli_books/field_guide/<locale>/ for the editable
+source of every entry shipped here. The installed mods supply the assets.
+Notices below apply to the corresponding material, not to the entire pack.
+Original author and contributor credits remain in the guide.
+
+TerraFirmaCraft 4.2.16 • EUPL 1.2
+AlcatrazEscapee, Disastermoo, Dries007, Bunsan, Claycorp, DavidTriphon,
+EERussianguy, Gaelmare and the TFC contributors. Original mod by Bioxx,
+Dunk and Kitty. Includes corrections for the TFCR2 recipes.
+Precision Prospecting 2.1 • NotEnoughMail • EUPL 1.2
+https://github.com/Notenoughmail/precision-prospecting/tree/1.21.1
+Waterflasks 4.0.2 • Copyright (C) 2022 Gaelmare • GPLv3 (see gpl_3_0.txt)
+Firmalife 3.0.16 • EERussianguy, Charnuz, Dodo, Indi, Peffern and Lumintorious • MIT
+Advanced TFC Tech Unofficial 3.3 • HermitOwO, PyralIron and tao6626 • MIT
+TFC Cast Iron Grill 3.1 • HermitOwO • MIT
+FirmaLife HardCore 0.3.4-beta • Coin0804, YukiMods • MIT
+TFC + IE Crossover 2.2.0 • NMagpie, HermitOwO, eerussianguy, BluSunrize • MIT
+Chinese localization also builds on 群峦1.21.1本体及全附属完整汉化包 v1.1.
+TFCR2 wrote examples using recipes in ArborFirmaCraft (Therighthon)
+and TerraFirmaCraft: Glass Workshop (ly), including the wheel and jam jar
+examples. No third-party mod binaries are included here.
+
+Included notices and their upstream Git blob IDs
+
+mit_firmalife.txt    https://github.com/eerussianguy/firmalife    04b61dcd58b50792d3791e77cfcaf64fcac41043
+mit_advancedtfctech.txt    https://github.com/HermitOwO/AdvancedTFCTech    a0e67c59e256f7c3923124634d93acd228cc31b9
+mit_castirongrill.txt    https://github.com/HermitOwO/TFC-CastIronGrill    855514a78e73bed85f133b758e5f79bda429630c
+mit_firmalifehardcore.txt    https://github.com/Coin0804/FirmaLifeHardCore    b97cd4b2bd27afa5b646287434e222dda316d942
+mit_tfc_ie_crossover.txt    https://github.com/NMagpie/TFC-IE-Crossover    185d4500682ed6d9178bf4357dc56466f5a6d26a
+eupl_1_2.txt    https://github.com/TerraFirmaCraft/TerraFirmaCraft    b8d5ec1e76645b454b69d0568fb9a9666ead295e
+gpl_3_0.txt    https://github.com/Gaelmare/WaterFlasks    f288702d2fa16d3cdf0035b15a9fcbc552cd88e7

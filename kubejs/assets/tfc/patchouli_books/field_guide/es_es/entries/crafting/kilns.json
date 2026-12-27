@@ -1,0 +1,35 @@
+{
+  "name": "Hornos de cocción",
+  "category": "tfc:crafting",
+  "icon": "tfc:firebox",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)horno de cocción$() permite fundir muchos objetos a la vez en un espacio que tú delimitas. Necesitas un $(thing)fogón$(), al menos una $(thing)rejilla$() y materiales ignífugos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/firebox",
+      "recipe2": "tfc:crafting/metal/grate/bronze"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)fogón$() tiene un indicador de temperatura y 16 ranuras para cualquier combustible. En un espacio abierto no calienta nada. Por debajo del rojo brillante calienta 64 bloques y por encima, 128. El tiempo de calentamiento es proporcional al número de bloques y a la temperatura deseada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El fogón empieza a calentar por el bloque que tiene encima. El calor atraviesa las rejillas y los bloques sin oclusión. Conviene colocar una rejilla sobre el fogón para que el calor suba al horno y puedas acceder al fogón desde abajo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cierra el horno con ladrillos de arcilla, ladrillos refractarios, cristal tintado o puertas ignífugas. Los ladrillos de piedra no sirven. Si se abre un hueco, al volver a cerrarlo el calentamiento empieza de cero. El tiempo también se reinicia si la temperatura sube o baja respecto al valor inicial."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/fireproof_door",
+      "text": "Puedes fabricar la puerta ignífuga con láminas de hierro fundido."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

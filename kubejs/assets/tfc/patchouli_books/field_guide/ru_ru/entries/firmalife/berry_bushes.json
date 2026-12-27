@@ -1,0 +1,40 @@
+{
+  "name": "Ягодные кусты",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:plant/pineapple_bush",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Firmalife добавляет несколько ягодных кустов. Информацию о диких виноградных кустах см. в разделе $(l:firmalife/wine)виноделие$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:food/nightshade_berry",
+      "link_recipes": false,
+      "text": "Поздника — ядовитая ягода. Добавьте её в суп, и получится ядовитый $(thing)вонючий суп$(). Ищите кусты в лесах с 200-400 мм осадков при температуре от $(cfg:temperature:7) до $(cfg:temperature:24). Ягоды созревают в $(thing)августе$(), а кусты цветут месяцем раньше.$(br2)Условия роста:$(br)$(bold)$(l:core_mechanics/climate#temperature)Температура$(): $(flcfg:climate.nightshade.temperature)$(br)$(bold)$(l:food/hydration)Влажность$(): $(flcfg:climate.nightshade.hydration)%"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:food/pineapple",
+      "link_recipes": false,
+      "text": "Ищите кусты ананаса в лесах с 250-500 мм осадков при температуре от $(cfg:temperature:20) до $(cfg:temperature:32). Плоды созревают в $(thing)сентябре$(), а два месяца до этого кусты цветут.$(br2)Условия роста:$(br)$(bold)$(l:core_mechanics/climate#temperature)Температура$(): $(flcfg:climate.pineapple.temperature)$(br)$(bold)$(l:food/hydration)Влажность$(): $(flcfg:climate.pineapple.hydration)% Из ананасов можно сделать $(thing)ананасовую кожу$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pineapple_fiber",
+      "text": "Сушеные ананасы $(l:firmalife/drying)Сушеные$() могут быть переработаны в ананасовое волокно."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pineapple_yarn",
+      "text": "Ананасная пряжа изготавливается путем крафта $(thing)Прялки$() с волокном."
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "recipe": "firmalife:loom/pineapple_leather",
+      "text": "Наконец, ананасовая кожа может быть соткана на $(l:tfc:mechanics/weaving)ткацком станке$(). Это растительная замена обычной коже, которая может использоваться для обработки кремня, крафта и других целей!"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 23
+}

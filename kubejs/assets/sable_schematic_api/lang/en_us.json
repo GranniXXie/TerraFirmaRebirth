@@ -74,5 +74,22 @@
   "sable_schematic_api.projector.status.ticket_failed": "Could not retain an anchor body.",
   "sable_schematic_api.projector.status.film_changed": "The reserved film changed.",
   "sable_schematic_api.projector.status.protection_failed": "Could not protect the newly placed bodies; placement was rolled back.",
-  "sable_schematic_api.projector.status.place_failed": "Blueprint placement failed."
+  "sable_schematic_api.projector.status.place_failed": "Blueprint placement failed.",
+  "tooltip.sable_schematic_api.honey_welder.fuel": "Fuel %s / %s",
+  "tooltip.sable_schematic_api.honey_welder.consumer": "Mode  %s",
+  "tooltip.sable_schematic_api.honey_welder.consumer_none": "Not set",
+  "tooltip.sable_schematic_api.honey_welder.consumer_missing": "Unavailable (%s)",
+  "tooltip.sable_schematic_api.honey_welder.open": "Sneak and right-click to add honey and choose a mode",
+  "gui.sable_schematic_api.honey_welder.fuel": "Honey %s / %s",
+  "gui.sable_schematic_api.honey_welder.consumer": "Mode",
+  "gui.sable_schematic_api.honey_welder.select_consumer": "Select welding from the list above.",
+  "gui.sable_schematic_api.honey_welder.consumer_unavailable": "This mode is unavailable.",
+  "message.sable_schematic_api.honey_welder.unavailable": "Sneak and right-click the welder. Choose welding from the list at the top.",
+  "message.sable_schematic_api.honey_welder.consumer_missing": "This mode is unavailable. Sneak and right-click to choose again.",
+  "message.sable_schematic_api.honey_welder.consumer_rejected": "This action is unavailable in this mode.",
+  "message.sable_schematic_api.honey_welder.consumer_error": "The welder could not finish the job.",
+  "message.sable_schematic_api.honey_welder.session_active": "Finish the previous weld first.",
+  "message.sable_schematic_api.honey_welder.fuel_empty": "Out of honey. Sneak and right-click, then put a honey bottle in the top left slot.",
+  "message.sable_schematic_api.honey_welder.insufficient_fuel": "Not enough honey for this weld.",
+  "message.sable_schematic_api.honey_welder.consumer_busy": "Wait for the current weld to finish."
 }

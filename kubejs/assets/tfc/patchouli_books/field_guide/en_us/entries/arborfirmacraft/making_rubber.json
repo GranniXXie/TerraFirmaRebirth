@@ -1,0 +1,13 @@
+{
+  "category": "tfc:arborfirmacraft",
+  "icon": "afc:rubber_bar",
+  "sortnum": 3,
+  "read_by_default": true,
+  "name": "Making Rubber",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Need $(thing)rubber$() for a wheel? Pour 1,000 mB of latex into a pot, add one portion of sulfur powder and keep the pot above 600°C. You get one bar.$(br2)Craft it with an Aeroworks wheel module to return the wheel to its standard style."
+    }
+  ]
+}

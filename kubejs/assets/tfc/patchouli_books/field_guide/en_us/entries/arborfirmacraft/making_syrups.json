@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Pour 1000 mB of maple or birch sap into a pot. Use just one kind. Put a $(thing)stick$() in an ingredient slot.$(br2)Keep the pot at 100°C or hotter for 1500 ticks. One boil gives 50 mB of $(thing)syrup$()."
+      "text": "Pour 1000 mB of maple or birch sap into a pot. Use just one kind. Put a $(thing)stick$() in an ingredient slot.$(br2)Keep the pot above 100°C for about 80 seconds. One boil gives 50 mB of $(thing)syrup$()."
     },
     {
       "type": "patchouli:text",

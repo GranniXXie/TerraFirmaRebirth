@@ -53,7 +53,7 @@
     {
       "type": "patchouli:text",
       "anchor": "tallow",
-      "text": "Para hacer $(thing)sebo$(), pon 5 trozos de grasa y 1000 mB de agua dulce en una $(l:food/pot)olla$(). Cuece a 600°C o más para obtener 1000 mB de sebo.$(br2)A igual volumen, el aceite de oliva dura el triple. El sebo también sirve para hacer $(l:core_mechanics/lighting#candles)velas$()."
+      "text": "Para hacer $(thing)sebo$(), pon 5 trozos de grasa y 1000 mB de agua dulce en una $(l:food/pot)olla$(). Cuece a más de 600°C para obtener 1000 mB de sebo.$(br2)A igual volumen, el aceite de oliva dura el triple. El sebo también sirve para hacer $(l:core_mechanics/lighting#candles)velas$()."
     },
     {
       "type": "tfc:multimultiblock",

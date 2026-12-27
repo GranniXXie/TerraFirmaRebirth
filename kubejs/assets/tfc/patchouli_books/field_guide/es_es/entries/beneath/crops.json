@@ -13,7 +13,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Por aplicación$()$(br2)El azufre da 20% de putrefacción y 10% de llama.$(br)La pólvora da 60% de destrucción, 40% de muerte y 10% de llama.$(br)La lágrima de ghast da 30% de tristeza.$(br)El polvo de blaze da 20% de llama."
+      "text": "$(thing)Por aplicación$()$(br2)El azufre en polvo da 20% de putrefacción y 10% de llama.$(br)La pólvora da 60% de destrucción, 40% de muerte y 10% de llama.$(br)La lágrima de ghast da 30% de tristeza.$(br)El polvo de blaze da 20% de llama."
     },
     {
       "type": "patchouli:text",
@@ -21,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Recoge raíces silvestres sin tijeras para obtener semillas. La verruga de fortaleza también las da.$(br2)Las raíces carmesí aportan putrefacción, las distorsionadas, destrucción y la verruga, muerte. Ambas raíces dan semillas al cosecharlas."
+      "text": "Arranca raíces silvestres a mano hasta que caigan semillas. Con cuchillo obtienes paja y con tijeras, raíces. En la fortaleza, espera a que madure la verruga de la arena de almas. Al cosecharla también cae una semilla.$(br2)Las raíces carmesí aportan putrefacción, las distorsionadas, destrucción y la verruga, muerte. Ambas raíces dan semillas al cosecharlas."
     },
     {
       "type": "patchouli:multiblock",

@@ -1,0 +1,30 @@
+{
+  "name": "Bombas",
+  "category": "tfc:mechanics",
+  "icon": "tfc:steel_pipe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)bombas de acero$() y las $(thing)tuberías de acero$() transportan fluidos como $(thing)agua$(), $(thing)agua salada$() y $(thing)agua de manantial$(). Sirven para mover bloques fuente y llenar recintos pequeños. A diferencia de los $(l:food/aqueducts)acueductos$(), también pueden elevar bloques fuente."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/steel_pipe",
+      "text": "Forja las tuberías de $(l:metalworking/steel)acero$() en un $(l:metalworking/anvils)yunque$(). Fabrica una $(thing)bomba de acero$() con $(thing)tuberías de acero$() y $(l:getting_started/primitive_alloys#brass)mecanismos de latón$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/steel_pump",
+      "text": "Para accionar la bomba también necesitas un $(l:mechanics/crankshaft)cigüeñal$() y una fuente de $(l:mechanics/mechanical_power)energía mecánica$():$(br)$(li)Conecta una tubería a la parte $(bold)inferior$() de la bomba."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)La cara estrecha de la bomba debe tocar el extremo móvil del $(l:mechanics/crankshaft)cigüeñal$().$(li)La bomba alcanza hasta $(bold)16$() bloques. El extremo de la tubería debe quedar $(bold)sumergido$() en el fluido, junto a un bloque fuente del mismo fluido.$(li)Con el cigüeñal en marcha, el fluido sube y sale por la cara ancha de la $(thing)bomba$().$(li)La bomba puede llenar de bloques fuente un recinto de hasta $(bold)32$() bloques."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tfc:steel_pipe": 0,
+    "tfc:steel_pump": 0
+  }
+}

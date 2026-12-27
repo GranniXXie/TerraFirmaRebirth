@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Подготовьте восемь пучков соломы, восемь брёвен и $(l:getting_started/firepit#firestarter)огниво$().$(br2)Возьмите заготовку, наведите прицел на дно и нажмите $(k:tfc.key.place_block). Расставьте остальные рядом."
+      "text": "Подготовьте восемь пучков соломы, восемь брёвен и $(l:getting_started/firepit#firestarter)примитивное огниво$().$(br2)Возьмите заготовку, наведите прицел на дно и нажмите $(k:tfc.key.place_block). Расставьте остальные рядом."
     },
     {
       "type": "patchouli:text",

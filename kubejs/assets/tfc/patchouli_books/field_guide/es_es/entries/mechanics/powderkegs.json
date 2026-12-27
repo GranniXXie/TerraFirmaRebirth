@@ -1,0 +1,49 @@
+{
+  "name": "Barriles de pólvora",
+  "category": "tfc:mechanics",
+  "icon": "tfc:powderkeg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)barriles de pólvora$() sirven para provocar explosiones. Sus 12 ranuras solo admiten $(thing)pólvora$(). La potencia de la explosión es proporcional a la cantidad de pólvora."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:powderkeg[sealed=true]"
+        }
+      },
+      "name": "El barril de pólvora",
+      "text": "Al igual que el $(l:crafting/barrels)barril$(), el barril de pólvora se sella y se abre con $(item)$(k:key.use)$(). Solo puedes encenderlo si está sellado.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al explotar, un barril de pólvora prende los demás y los hace estallar. Todos los bloques destruidos sueltan objetos, aunque estos pueden caer en otro sitio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/powderkeg",
+      "text": "Añade $(l:mechanics/dye)tinte rojo$() e hilo a la receta de un barril para fabricar uno de pólvora."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/gunpowder",
+      "recipe2": "tfc:crafting/gunpowder_with_graphite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hay dos recetas para la pólvora. La primera lleva $(l:the_world/ores_and_minerals#saltpeter)salitre$(), $(l:the_world/ores_and_minerals#sulfur)azufre$() y $(l:metalworking/charcoal_pit)carbón vegetal$(). Muélelos en un $(l:crafting/quern)molino de mano$(). Si tienes $(l:the_world/ores_and_minerals#graphite)grafito$(), la segunda receta da más pólvora."
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,209 @@
+{
+  "name": "Hierbas y especias",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:spice/basil_leaves",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las hierbas de Firmalife son plantas pequeñas que puedes recoger y cultivar. Algunas sirven para cocinar. Una vez recogidas, puedes plantarlas en un $(thing)invernadero$(), donde consumen 20 puntos de N, P y K."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pasa página para ver dónde crece cada hierba y para qué sirve."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/basil"
+        }
+      },
+      "name": "",
+      "text": "La albahaca crece a $(cfg:temperature:0)-$(cfg:temperature:32) con 100-500mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/basil_leaves",
+      "text": "De la albahaca se obtienen las hojas que lleva la pizza."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/bay_laurel"
+        }
+      },
+      "name": "",
+      "text": "El laurel crece a $(cfg:temperature:10)-$(cfg:temperature:32) con 100-300mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/bay_leaves",
+      "text": "Trocea el laurel para obtener hojas. Échalas en la olla con cilantro para dar sabor al arroz."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/cardamom"
+        }
+      },
+      "name": "",
+      "text": "El cardamomo crece a $(cfg:temperature:17)-$(cfg:temperature:24) con 330-500mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmalife:quern/spice/ground_cardamom",
+      "text": "Muele la planta para obtener el cardamomo molido que lleva el arroz pilaf."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/cilantro"
+        }
+      },
+      "name": "",
+      "text": "El cilantro crece a $(cfg:temperature:10)-$(cfg:temperature:24) con 90-300mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/chopped_cilantro",
+      "text": "Pica el cilantro para la salsa o échalo en la olla con hojas de laurel para dar sabor al arroz."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/cumin"
+        }
+      },
+      "name": "",
+      "text": "El comino crece a $(cfg:temperature:16)-$(cfg:temperature:27) con 100-300mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmalife:quern/spice/ground_cumin",
+      "text": "Muele la planta para obtener comino molido y sazonar la carne asada."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/oregano"
+        }
+      },
+      "name": "",
+      "text": "El orégano crece a $(cfg:temperature:20)-$(cfg:temperature:27) con 90-350mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/raw_lasagna",
+      "text": "La lasaña lleva orégano."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/pimento"
+        }
+      },
+      "name": "",
+      "text": "El pimentero de Jamaica crece a $(cfg:temperature:18)-$(cfg:temperature:24) con 200-400mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmalife:quern/spice/allspice",
+      "text": "Muele la planta para obtener pimienta de Jamaica. Úsala para preparar la harina especiada de la tarta de calabaza."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/vanilla"
+        }
+      },
+      "name": "",
+      "text": "La vainilla crece a $(cfg:temperature:22)-$(cfg:temperature:30) con 350-500mm de agua subterránea.",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmalife:drying/spice/vanilla",
+      "text": "Seca la vainilla antes de hacer helado con ella."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 21
+}

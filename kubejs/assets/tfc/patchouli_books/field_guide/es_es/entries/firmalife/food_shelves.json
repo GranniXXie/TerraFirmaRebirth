@@ -1,0 +1,18 @@
+{
+  "name": "Estantes para alimentos",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:wood/food_shelf/pine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)estante para alimentos$() solo funciona en una $(l:firmalife/cellar)bodega$() válida. Admite una pila completa de un solo alimento. Pulsa $(item)$(k:key.use)$() para meterlo o sacarlo. Aquí se conserva mejor que en un recipiente."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/food_shelf/acacia",
+      "text": "Fabrica el estante con tablones y listones."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

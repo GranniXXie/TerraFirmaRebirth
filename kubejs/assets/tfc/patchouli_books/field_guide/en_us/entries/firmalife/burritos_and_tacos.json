@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "For $(thing)corn tortillas$(), keep the $(thing)maize grain$() whole. Cook one portion with 100 mB of $(thing)limewater$() in a pot at 300°C for 3,000 ticks. Seal the cured maize with 100 mB of fresh water in a barrel for 1,000 ticks.$(br2)Grind the $(thing)nixtamal$() in a $(thing)quern$() for four portions of $(thing)masa flour$()."
+      "text": "For $(thing)corn tortillas$(), keep the $(thing)maize grain$() whole. Cook one portion with 100 mB of $(thing)limewater$() in a pot above 300°C for 3,000 ticks. Seal the cured maize with 100 mB of fresh water in a barrel for 1,000 ticks.$(br2)Grind the $(thing)nixtamal$() in a $(thing)quern$() for four portions of $(thing)masa flour$()."
     },
     {
       "type": "patchouli:text",

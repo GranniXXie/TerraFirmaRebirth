@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Keep your first trip short. Turn back while the waterskin is still cool and you still have water to drink.$(br2)Watch for a $(thing)burpflower$() leaning to one side. Take one home to turn charcoal into cursecoal for your forge."
+      "text": "Keep your first trip short. Turn back while the waterskin is still cool and you still have water to drink.$(br2)Watch for a $(thing)burpflower$() leaning to one side. Take one home. Put sulfur behind it and a charcoal pile in front to make cursecoal for your forge."
     }
   ],
   "read_by_default": true

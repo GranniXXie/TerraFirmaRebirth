@@ -190,11 +190,17 @@ ServerEvents.recipes(event => {
 
     //IE线防腐木材量产（搅拌）：产物为 tfc_ie_addon 防腐木材（4个合成IE防腐木板，多方块结构用）
     //firmalife 温室处理木材走自己的蜂蜡合成配方（8木材围蜂蜡），与本配方互不冲突
+    // 防腐木板材也在 tfc:lumber 里，排除成品，避免回流时再次消耗杂酚油。
+    const untreatedLumber = {
+        type: 'neoforge:difference',
+        base: {tag: 'tfc:lumber'},
+        subtracted: {item: 'tfc_ie_addon:treated_wood_lumber'}
+    }
     event.custom({
         type: 'create:mixing',
         ingredients: [
-            {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'},
-            {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'}, {tag: 'tfc:lumber'},
+            untreatedLumber, untreatedLumber, untreatedLumber, untreatedLumber,
+            untreatedLumber, untreatedLumber, untreatedLumber, untreatedLumber,
             {type: 'neoforge:single', fluid: 'immersiveengineering:creosote', amount: 1000}
         ],
         results: [{id: 'tfc_ie_addon:treated_wood_lumber', count: 8}]
@@ -650,8 +656,9 @@ ServerEvents.recipes(event => {
         c:'#tfc:lumber'
     }).id('create:white_sail_from_cloth')
 
-    crushing("4x tfcorewashing:rock_powder", "tfc:rock/cobble/andesite")
-    .id('create:crushing/andesite_cobble')
+    // 整块安山岩留给石磨磨粉，粉碎轮和其他圆石一样出沙砾。
+    milling("4x tfcorewashing:rock_powder", "tfc:rock/cobble/andesite")
+    .id('create:milling/andesite_cobble')
 
     // 工程师护目镜：原版配方要玻璃块（本包没有原版玻璃），浇筑玻璃无法以物品形式获取（锯下来是玻璃板）
     // 换成TFC透镜（玻璃加工台盆吹制，玻璃工艺线产物）

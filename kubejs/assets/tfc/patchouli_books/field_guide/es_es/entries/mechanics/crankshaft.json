@@ -1,0 +1,28 @@
+{
+  "name": "Cigüeñales",
+  "category": "tfc:mechanics",
+  "icon": "tfc:crankshaft",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)cigüeñal$() transforma el $(l:mechanics/mechanical_power)movimiento giratorio$() en $(thing)movimiento de vaivén$(). Así puedes accionar el $(l:metalworking/bellows)fuelle$() o las $(l:mechanics/pumps)bombas de agua$().$(br2)El $(thing)cigüeñal$() tiene una base y un vástago. Conecta la base a un $(l:mechanics/mechanical_power#axle)eje$() y los aparatos al extremo del vástago."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:crankshaft",
+      "name": "",
+      "text": "Un $(thing)cigüeñal$() accionado por un $(l:mechanics/mechanical_power#axle)eje$()",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/crankshaft",
+      "text": "Fabrica la base con $(l:getting_started/primitive_alloys#brass)latón$(). Colócala y usa en ella una $(thing)varilla de acero$(). Si hay un hueco libre a un lado del cigüeñal, se instalará el vástago."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca un $(l:metalworking/bellows)fuelle$() junto al vástago. Soplará automáticamente con cada vaivén. Mientras esté conectado al cigüeñal, no podrás accionarlo a mano.$(br2)También puedes conectar el cigüeñal a una $(l:mechanics/pumps)bomba$() para transportar fluidos."
+    }
+  ],
+  "read_by_default": true
+}

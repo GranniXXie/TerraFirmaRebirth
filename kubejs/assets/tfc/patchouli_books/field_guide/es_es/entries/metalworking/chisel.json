@@ -1,0 +1,43 @@
+{
+  "name": "Cincel",
+  "category": "tfc:metalworking",
+  "icon": "tfc:metal/chisel/wrought_iron",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con el cincel puedes tallar bloques para hacer losas, escaleras y otras formas decorativas. Necesitas un $(thing)cincel$() y un $(thing)martillo$() de cualquier tipo. Haz el cincel en un molde o fórjalo en un $(l:metalworking/anvils)yunque$(). Pon el cincel en la mano principal y el martillo en la secundaria. Apunta a un bloque."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si puedes tallar el bloque, verás un $(c)contorno rojo$() con la forma que le dará el $(thing)modo$() elegido.$(br2)Pulsa $(item)$(k:tfc.key.cycle_chisel_mode)$() para alternar entre los tres modos: $(thing)Losa$(), $(thing)Escalera$() y $(thing)Alisado$(). Verás el modo activo junto a la barra de acceso rápido."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pulsa $(item)$(k:key.use)$() para darle al bloque la forma marcada en rojo. Si tallas una losa, se desprenderá la otra mitad del bloque y podrás recogerla. Para cambiar la orientación, gírate y apunta con el ratón a otra parte del bloque. Por lo general, quedará orientado igual que si lo colocaras tú."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/chisel_block.png",
+        "tfc:textures/gui/book/tutorial/chisel_stair.png",
+        "tfc:textures/gui/book/tutorial/chisel_slab.png"
+      ],
+      "text": "Los tres modos del cincel en un bloque de $(thing)piedra caliza en bruto$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/rock/smooth/marble",
+      "text": "Algunas recetas usan el cincel para fabricar muchas piezas de una vez."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "¡Cuidado al tallar en una galería! Cada golpe de cincel puede provocar un $(l:core_mechanics/support_beams)derrumbe$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "tag:c:tools/chisel": 0
+  }
+}

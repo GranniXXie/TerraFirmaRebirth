@@ -1,0 +1,27 @@
+{
+  "name": "Pasta",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/cooked_pasta.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hay $(thing)fideos$() al huevo y de arroz. Mezcla harina de arroz, harina de maíz, sal y 1000 mB de leche en un $(l:firmalife/mixing_bowl)cuenco de mezclas$() para hacer $(thing)fideos de arroz$(). Con harina, un huevo, sal y 1000 mB de leche haces $(thing)fideos al huevo$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/raw_lasagna",
+      "text": "Para la $(thing)lasaña$(), combina los fideos al huevo sin cocer con $(l:firmalife/pizza#tomato_sauce)salsa de tomate$(), carne cocinada y orégano. Luego métela en el $(l:firmalife/ovens)horno$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hierve los fideos en agua. Para sacar cualquiera de los dos tipos de la olla, haz clic en ella con un $(thing)cuenco$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/pasta_with_tomato_sauce",
+      "text": "¡Combina los fideos al huevo cocidos con salsa de tomate y tendrás pasta con tomate!"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 29
+}

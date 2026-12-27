@@ -1,0 +1,72 @@
+{
+  "name": "历法和气候",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:textures/gui/book/icons/thermometer.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "calendar",
+      "text": "在群峦传说中，气候和时间都是影响生存的非常重要的要素。首先，我们先来谈谈$(thing)日历$()。$(br2)在任何时候，只要打开物品栏并点击$(thing)日历$()选项卡就能查看日历。这里会显示当前的$(thing)季节$()、$(thing)日历日$()和$(thing)日期$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/calendar.png"
+      ],
+      "text": "日历界面",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一年四季，每季又分初、仲、暮三个月。下表按北半球算，南半球正好错开半年。六月北边入夏，南边就入冬了。$(br)$(li)$(bold)春季$()：三月 - 五月$(li)$(bold)夏季$()：六月 - 八月$(li)$(bold)秋季$()：九月 - 十一月$(li)$(bold)冬季$()：十二月 - 次年二月"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "新档从六月一日开始。一个月十五天，一年一百八十天。晚上不睡觉，正常过完一昼夜大概要现实里的二十四分钟。$(br2)过赤道那天不妨再翻翻日历。日期没变，季节可变了。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "climate",
+      "text": "主物品栏屏幕上的另一个选项卡是$(thing)气候$()屏幕。它显示当前位置的信息。$(br2)从上到下，屏幕依次显示$(l:https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification)当地气候$()、$(thing)年平均温度$()、当前温度、$(thing)年平均降雨量$()、当前降雨量、峰值降雨量以及峰值出现的月份。",
+      "title": "气候"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/climate.png"
+      ],
+      "text": "气候界面",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "temperature",
+      "text": "就算在同一个纬度，两座城的年均温也未必一样。爬山的时候多看两眼，越往山上走通常越冷。$(br2)越靠近赤道，冬夏温差越小。至于今天冷不冷，早晚的气温也有差别。",
+      "title": "温度"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "看你脚下的气温，翻到气候页，找温度栏里的「当前」。想知道田里冷不冷，拿把锄头对准庄稼就行。$(br2)只有开了冰河纪，主世界从 Y=63 往上才会额外降温。平时低 16°C，每六天有一天寒潮，寒潮那天一共低 22°C。往地下走，这个差值会变小。年均温照旧。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rainfall",
+      "text": "出门找地方种田，路上多看看气候页的年平均降雨量。往东走可不一定能找到雨水更足的地方。$(br2)后面几张表里写的「地下水」，是把当地的年均降水和基础地下水加在一起算，最多 500 mm。大河边上这个数有时比气候页的年均降水高。",
+      "title": "降雨量"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一年里什么时候最湿？看峰值旁边写的是一月还是七月。再拿当前降雨量跟年均值比一比，就知道眼下是偏干还是偏湿了。$(br2)要是全年雨量都一样，就用不着等雨季了。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "年平均降雨量在 0 到 500 mm 之间。当前降雨量会随季节变化，雨季最多能到 1,000 mm。别看外面大晴天这儿也有数，那是这个时节的气候，跟今天这场雨下了多少是两回事。$(br2)当地常不常下雨、下雪，能见到哪些动植物，都跟它有关。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一个区域的降雨量还决定了何种农作物能被种植在这儿。降雨量的多少是影响土地$(l:food/hydration)湿度$()的一个重要因素，而湿度则决定了$(l:food/crops)农作物$()、$(l:the_world/wild_fruits#fruit_trees)果树$()、和$(l:the_world/wild_fruits#tall_bushes)灌木丛$()是否可以生长。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

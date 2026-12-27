@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "To construct a trellis, place two posts on top of each other. Move two blocks to the left or right and repeat the action. Then, $(item)$(k:key.use)$() the side of one of the top and bottom posts with $(thing)Jute Fiber$() to string lines between the posts. Grape trellises can be chained horizontally to create rows of grapes."
+      "text": "To construct a trellis, place two posts on top of each other. Move two blocks to the left or right and repeat the action. Press $(item)$(k:key.use)$() on the inside of one post, high and low, with $(thing)Jute Fiber$(). Plant grape seeds on the lower line. It needs dirt or grass directly below it. Grape trellises can be chained horizontally to create rows of grapes."
     },
     {
       "type": "tfc:multimultiblock",
@@ -99,7 +99,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "For 8 $(thing)corks$(), seal one $(l:firmalife/greenhouse#treated_lumber)Treated Lumber$() in a barrel with 1000 mB of $(thing)limewater$() for a day.$(br2)When ready, use the bottle slot or press $(item)$(k:key.use)$() with an empty wine bottle in hand."
+      "text": "For 8 $(thing)corks$(), seal one $(l:firmalife/greenhouse#treated_lumber)Treated Lumber$() in a barrel with 1000 mB of $(thing)limewater$() for a day.$(br2)Put a cork in the top right slot. Set the empty bottle to its left or hold it and press $(item)$(k:key.use)$() on the press without sneaking."
     }
   ],
   "read_by_default": true,

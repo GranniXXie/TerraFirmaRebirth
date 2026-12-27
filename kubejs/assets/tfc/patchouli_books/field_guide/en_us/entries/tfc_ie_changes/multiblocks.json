@@ -1,0 +1,78 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Multiblock Changes",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:fire_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "For the $(thing)Arc Furnace$(), use 27 $(thing)Fire Bricks$() from TerraFirmaCraft instead of Blast Bricks. The projection uses 6 TFC Steel Plated Blocks, 5 Steel Scaffolding blocks, 8 Steel Sheetmetal blocks and 14 Steel Sheetmetal Slabs.$(br)TFC has its own blast furnace and lets you make alloys, so you can skip the Immersive Engineering Blast Furnace and Alloy Kiln."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/fire_bricks"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "S    ",
+            "LLL  ",
+            "S    ",
+            "     "
+          ],
+          [
+            "     ",
+            "SBBB ",
+            "LBBB ",
+            "SBBB ",
+            "     "
+          ],
+          [
+            "M T  ",
+            "LBBBB",
+            "LBBBB",
+            "LBBBB",
+            "M T  "
+          ],
+          [
+            "HHT  ",
+            "LBB  ",
+            "LBB  ",
+            "LBB  ",
+            "HHT R"
+          ],
+          [
+            "MMTmm",
+            "Mmmmm",
+            "Hmmm0",
+            "Mmmmm",
+            "MMTmS"
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "T": "tfc:metal/block/steel",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "m": "immersiveengineering:slab_sheetmetal_steel",
+          "B": "tfc:fire_bricks",
+          "L": "immersiveengineering:light_engineering",
+          "H": "immersiveengineering:heavy_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "minecraft:cauldron"
+        }
+      },
+      "name": "Arc Furnace",
+      "text": "",
+      "enable_visualize": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "immersiveengineering:cokebrick": 0,
+    "immersiveengineering:blastbrick": 0
+  }
+}

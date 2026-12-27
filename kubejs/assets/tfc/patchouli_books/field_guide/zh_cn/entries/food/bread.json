@@ -1,11 +1,11 @@
 {
-  "name": "烤面包与扁面包",
+  "name": "烤面包与粗饼",
   "category": "tfc:food",
   "icon": "tfc:food/barley_bread",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "以大麦为例。先脱粒，再把谷粒磨成粉。普通群峦面团加热会做出扁面包。想烤蓬松面包，先在大桶里用果干和淡水培养酵种。"
+      "text": "以大麦为例。先脱粒，再把谷粒磨成粉。普通群峦面团加热会做出粗饼。想烤蓬松面包，先在大桶里用果干和淡水培养酵种。"
     },
     {
       "type": "patchouli:crafting",
@@ -30,7 +30,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/food/barley_dough",
-      "text": "100 mB 酵种配新鲜面粉和糖或生蜂蜜，能做 4 份面团。先留好酵种，合成后拿回的是空木桶。"
+      "text": "100 mB 酵种配新鲜面粉和糖或原蜜，能做 4 份面团。先留好酵种，合成后拿回的是空木桶。"
     },
     {
       "type": "tfc:heat_recipe",

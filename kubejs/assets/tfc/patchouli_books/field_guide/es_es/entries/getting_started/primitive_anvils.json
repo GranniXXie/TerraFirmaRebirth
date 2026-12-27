@@ -1,0 +1,226 @@
+{
+  "name": "Yunques primitivos",
+  "category": "tfc:getting_started",
+  "icon": "tfc:rock/anvil/granite",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Al principio puedes usar un $(thing)yunque$() en vez de hacer las herramientas en moldes. Para trabajar metales de niveles superiores es imprescindible. Sirve para $(l:metalworking/anvils#working)forjar$() y $(l:metalworking/anvils#welding)soldar$(). Aquí aprenderás a hacer tu primer yunque de roca."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Busca un bloque de $(thing)roca en bruto$(). La roca debe ser $(thing)ígnea extrusiva$() (riolita, basalto, andesita o dacita) o $(thing)ígnea intrusiva$() (granito, diorita o gabro). Puedes usar un bloque que esté al descubierto o $(l:getting_started/primitive_anvils#raw_rock)extraer uno$() de la roca que lo rodea."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "stone_anvils",
+      "text": "Te vale un $(thing)martillo$() de cualquier material. Deja al descubierto la cara $(thing)superior$() del bloque y haz clic derecho en ella con el $(thing)martillo$(). ¡Ya tienes tu yunque!$(br2)Los yunques tienen varios $(l:metalworking/anvils#tiers)niveles$(). El de roca es de nivel 0, el más bajo. Solo permite $(l:metalworking/anvils#welding)soldar$() lingotes de nivel I.",
+      "title": "Yunque de roca"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "El bloque central de roca en bruto se convierte en un yunque.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              " 0 "
+            ],
+            [
+              "RRR"
+            ]
+          ],
+          "mapping": {
+            "0": "AIR",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        },
+        "tfc:rock_anvil"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "raw_rock",
+      "text": "Para obtener un bloque de roca en bruto sin romperlo en piedras, debes $(thing)extraerlo$(). Pica los bloques que tocan sus seis caras. Cuando solo lo rodee aire, se soltará y podrás recogerlo.",
+      "title": "Extraer roca en bruto"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Despeja las seis caras de la roca en bruto. El bloque central se soltará y podrás recogerlo.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "   ",
+              " R ",
+              "   "
+            ],
+            [
+              " R ",
+              "RRR",
+              " R "
+            ],
+            [
+              "   ",
+              " 0 ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "0": "tfc:rock/raw/gabbro",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "   ",
+              "   "
+            ],
+            [
+              " R ",
+              "RRR",
+              " R "
+            ],
+            [
+              "   ",
+              " 0 ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "0": "tfc:rock/raw/gabbro",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "   ",
+              "   "
+            ],
+            [
+              "   ",
+              "RRR",
+              " R "
+            ],
+            [
+              "   ",
+              " 0 ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "0": "tfc:rock/raw/gabbro",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "   ",
+              "   "
+            ],
+            [
+              "   ",
+              " RR",
+              " R "
+            ],
+            [
+              "   ",
+              " 0 ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "0": "tfc:rock/raw/gabbro",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "   ",
+              "   "
+            ],
+            [
+              "   ",
+              " RR",
+              "   "
+            ],
+            [
+              "   ",
+              " 0 ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "0": "tfc:rock/raw/gabbro",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "   ",
+              "   "
+            ],
+            [
+              "   ",
+              " R ",
+              "   "
+            ],
+            [
+              "   ",
+              " 0 ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "0": "tfc:rock/raw/gabbro",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "   ",
+              "   "
+            ],
+            [
+              "   ",
+              " R ",
+              "   "
+            ],
+            [
+              "   ",
+              " 0 ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "0": "AIR",
+            "R": "tfc:rock/raw/gabbro"
+          }
+        }
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "tfc:rock/anvil/granite": 0,
+    "tfc:rock/anvil/diorite": 0,
+    "tfc:rock/anvil/gabbro": 0,
+    "tfc:rock/anvil/rhyolite": 0,
+    "tfc:rock/anvil/basalt": 0,
+    "tfc:rock/anvil/andesite": 0,
+    "tfc:rock/anvil/dacite": 0
+  }
+}

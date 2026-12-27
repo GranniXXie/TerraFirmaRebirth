@@ -1,0 +1,39 @@
+{
+  "name": "Vagonetas",
+  "category": "tfc:mechanics",
+  "icon": "tfc:wood/chest_minecart/kapok",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)vagonetas$() transportan jugadores, entidades y bloques grandes que te $(l:core_mechanics/size_and_weight#overburdening)sobrecargarían$(). Para cargar $(l:food/decay#large_vessels)recipientes grandes$(), $(l:crafting/barrels)barriles$(), $(l:mechanics/powderkegs)barriles de pólvora$(), $(l:metalworking/anvils)yunques$() o $(l:metalworking/crucible)crisoles$(), pulsa a la vez $(item)$(k:key.use)$() y $(item)$(k:key.sneak)$(). Pulsa $(item)$(k:key.sneak)$() con la mano vacía para retirar el bloque. Puedes forjar las piezas de la vagoneta con $(thing)hierro$() o $(thing)acero$(). Con acero sale más barato."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:activator_rail",
+      "recipe2": "tfc:crafting/activator_rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:detector_rail",
+      "recipe2": "tfc:crafting/detector_rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:rail",
+      "recipe2": "tfc:crafting/rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:powered_rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/chest_minecart/kapok",
+      "text": "Las $(thing)vagonetas con cofre$() funcionan como los cofres de TFC. Solo tienen 18 huecos y no admiten objetos muy grandes, como los troncos."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "minecraft:minecart": 0
+  }
+}

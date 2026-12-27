@@ -1,0 +1,13 @@
+{
+  "category": "tfc:arborfirmacraft",
+  "icon": "afc:rubber_bar",
+  "sortnum": 3,
+  "read_by_default": true,
+  "name": "Cómo hacer caucho",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer $(thing)caucho$(), pon 1000 mB de látex y una porción de azufre en polvo en una olla de cerámica. Mantén la olla por encima de 600 °C. Sale una barra.$(br2)Combínala con un módulo de rueda de Aeroworks para volver al modelo básico."
+    }
+  ]
+}

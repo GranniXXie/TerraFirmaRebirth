@@ -1,0 +1,21 @@
+{
+  "name": "Fundente",
+  "category": "tfc:metalworking",
+  "icon": "tfc:powder/flux",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El fundente es un polvo imprescindible para $(l:metalworking/anvils#welding)soldar$(). También sirve de catalizador en el $(l:metalworking/blast_furnace)alto horno$(). Se obtiene al moler ciertos materiales en un $(l:crafting/quern)molino de mano$().$(br2)Una de las fuentes naturales de fundente es el $(l:the_world/ores_and_minerals#borax)bórax$()."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "tfc:quern/powder/flux",
+      "text": "Para obtener fundente, muele $(thing)caliza$(), $(thing)dolomita$(), $(thing)creta$() o $(thing)mármol$() en un $(l:crafting/quern)molino de mano$(). También sirven las $(thing)escamas$(), las $(thing)almejas$(), los $(thing)moluscos$() y los restos comestibles del $(l:the_world/wild_animals#shellfish)marisco$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "tfc:powder/flux": 0
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Hoguera y parrilla",
+  "category": "tfc:food",
+  "icon": "tfc:grill",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con una $(thing)parrilla$() sobre la hoguera puedes cocinar cinco alimentos a la vez. Al cocinarlos, adquieren el rasgo $(thing)Asado a la leña$(), que retrasa un poco su $(l:food/decay)fecha de caducidad$(). Primero haz una $(l:getting_started/firepit)hoguera$() y luego usa una $(thing)parrilla de hierro forjado$() sobre ella."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:grill"
+        }
+      },
+      "name": "Hoguera con parrilla",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/wrought_iron_grill",
+      "text": "Para hacer la parrilla, trabaja una $(thing)doble hoja de hierro forjado$() en un $(l:metalworking/anvils)yunque$().$(br2)En la página siguiente verás la interfaz. Como la hoguera, tiene un indicador de temperatura y cuatro ranuras para el combustible, que debes introducir por la de arriba. Para calentar objetos tienes cinco ranuras en vez de una."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/grill.png"
+      ],
+      "text": "Interfaz de la parrilla.",
+      "border": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 16,
+  "extra_recipe_mappings": {
+    "tfc:wrought_iron_grill": 0
+  }
+}

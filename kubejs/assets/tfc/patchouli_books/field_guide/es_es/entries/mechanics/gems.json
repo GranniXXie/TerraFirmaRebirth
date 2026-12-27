@@ -1,0 +1,26 @@
+{
+  "name": "Gemas",
+  "category": "tfc:mechanics",
+  "icon": "tfc:gem/opal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las gemas son minerales que aparecen, entre otros lugares, $(thing)bajo los ríos$() y en los $(l:the_world/geology)volcanes$(). Consulta las condiciones exactas en el capítulo de $(l:the_world/ores_and_minerals)menas y minerales$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:gem_powders",
+      "link_recipes": false,
+      "text": "Muele las gemas en un $(l:crafting/quern)molino de mano$(). El polvo te servirá sobre todo para $(l:crafting/glassworking_applications#coloring)teñir cristal$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con la $(l:metalworking/sluices)canaleta$() o el $(l:getting_started/panning)bateo$() consigues $(thing)gemas en bruto$(). En la canaleta, la gema depende del tipo de roca del depósito.$(br2)Para tallarla, fabrica $(thing)papel de lija$() con arena negra, fundente, pegamento, polvo de cualquier gema y papel. Combínalo con la gema en bruto en la cuadrícula de fabricación."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/sandpaper"
+    }
+  ],
+  "read_by_default": true
+}

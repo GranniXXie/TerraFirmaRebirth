@@ -1,0 +1,72 @@
+{
+  "name": "Calendar and Climate",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:textures/gui/book/icons/thermometer.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "calendar",
+      "text": "In TerraFirmaCraft, the climate and the time are both very important factors. Let's start with the $(thing)Calendar$().$(br2)At any time, you can view the calendar by pressing $(item)$(k:key.inventory)$(), and clicking on the calendar tab. This will show the $(thing)Season$(), the $(thing)Day$(), and the $(thing)Date$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/calendar.png"
+      ],
+      "text": "The Calendar Screen",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each season has an early, middle and late month. The list below is for the Northern Hemisphere. In the south the seasons shift by six months. June there is the start of winter.$(br)$(li)$(bold)Spring$(): March - May$(li)$(bold)Summer$(): June - August$(li)$(bold)Autumn$(): September - November$(li)$(bold)Winter$(): December - February"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You start on June 1. Each month has 15 days and each year has 180. A full day and night takes about 24 minutes if nobody skips the night.$(br2)Look at the calendar as you cross the equator. The date stays the same, but the season changes."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "climate",
+      "text": "Another tab on the main inventory screen is the $(thing)Climate$() screen. This one shows information about the current location$(br2)From top to bottom, the screen displays the $(l:https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification)Local Climate$(), the $(thing)Average Annual Temperature$(), the current temperature, the $(thing)Average Annual Rainfall$(), the current rainfall, the peak rainfall, and the month of the peak.",
+      "title": "Climate"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/climate.png"
+      ],
+      "text": "The Climate Screen",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "temperature",
+      "text": "Two towns at the same latitude can have different annual temperatures. Check the reading as you climb a mountain. It usually gets colder higher up.$(br2)Summer and winter temperatures are closer together near the equator. Temperature also changes over the course of a day.",
+      "title": "Temperature"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check the current reading on the Climate tab. To check a crop, point a hoe at it.$(br2)In Ice Age worlds, the Overworld is 16°C colder at Y=63 and above. One day in six brings a cold snap, with a total drop of 22°C. The effect fades underground. The annual average stays the same."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rainfall",
+      "text": "Compare annual rainfall on the Climate tab as you travel. Heading east will not always lead to wetter land.$(br2)The groundwater values in this guide include annual rainfall and local groundwater, up to 500 mm in total. Near large rivers the value can exceed the rainfall on the Climate tab.",
+      "title": "Rainfall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look for January or July next to peak rainfall. Compare current rainfall with the annual average to see how wet this part of the year is. Some places have the same rainfall year round."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mean annual rainfall ranges from 0 to 500 mm. The current value changes with the seasons and can reach 1,000 mm. It describes this time of year, so it can be high even under clear skies.$(br2)Rainfall affects local plants and wildlife and how often it rains or snows."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rainfall is also important as it affects what things can be grown in an area. Rainfall is one of the main contributors to $(l:food/hydration)Hydration$(), which is an exact measure of how wet the soil is in a given location, and is used by $(l:food/crops)Crops$(), $(l:the_world/wild_fruits#fruit_trees)Fruit Trees$(), and $(l:the_world/wild_fruits#tall_bushes)Berry Bushes$() to determine if they can grow."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

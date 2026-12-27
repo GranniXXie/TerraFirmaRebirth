@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)FirmaLife HardCore$() detecta recintos cerrados. $(l)No hace falta estación climática.$() La base es 4°C. Un tragaluz grande puede activar el modo $(l:firmalifehardcore/greenhouse)invernadero$().$(br2)Interior = base + (exterior − base) × (1 − resistencia media).$(br2)A mayor resistencia, más se acerca la temperatura a la base."
+      "text": "$(thing)FirmaLife HardCore$() detecta recintos cerrados. $(l)No hace falta estación climática.$() La base es 4°C. Un tragaluz grande puede activar el modo $(l:firmalifehardcore/greenhouse)invernadero$().$(br2)Interior = base + (exterior − base) × (1 − resistencia media) − enfriamiento por hielo azul.$(br2)A mayor resistencia, más se acerca la temperatura a la base."
     },
     {
       "type": "patchouli:text",

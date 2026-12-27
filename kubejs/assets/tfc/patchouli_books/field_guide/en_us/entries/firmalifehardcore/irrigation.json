@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "The $(thing)Pumping Station$() stores water. Place it over a water source and connect mechanical power. Faster rotation refills it faster.$(br2)Capacity starts at 500 mB. Each $(thing)Irrigation Tank$() stacked directly above adds 500 mB, up to 3 tanks and 2000 mB total.$(br2)Check the pump's water before the $(l:firmalife/irrigation)pipes and sprinklers$()."
+      "text": "The $(thing)Pumping Station$() stores water. Place it directly over a fresh water source and connect mechanical power. Faster rotation refills it faster.$(br2)Capacity starts at 500 mB. Each $(thing)Irrigation Tank$() stacked directly above adds 500 mB, up to 3 tanks and 2000 mB total.$(br2)Check the pump's water before the $(l:firmalife/irrigation)pipes and sprinklers$()."
     },
     {
       "type": "patchouli:text",

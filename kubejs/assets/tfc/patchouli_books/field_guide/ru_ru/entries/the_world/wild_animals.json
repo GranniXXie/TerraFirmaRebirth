@@ -1,0 +1,463 @@
+{
+  "name": "Дикие животные",
+  "category": "tfc:the_world",
+  "icon": "tfc:medium_raw_hide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Одни дикие животные могут вам помочь, другие чрезвычайно опасны. О домашнем скоте читайте в разделе «$(l:food/animal_husbandry)Разведение животных$()».$(br2)Здесь указаны условия появления животных в природе. Учитывается среднегодовая температура с поправкой на высоту. Границы всех диапазонов включены."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В этом разделе описаны $(l:the_world/wild_animals#predators)хищники$(), их $(l:the_world/wild_animals#prey)жертвы$() и $(l:the_world/wild_animals#aquatic)водные животные$().$(br2)$(l:core_mechanics/climate#rainfall)Грунтовые воды$() складываются из базового запаса и среднегодового количества осадков. У рек запас может быть больше. Всего учитывается до 500 мм.$(br2)Густота леса в чанке меняется от 0 до 4. На лугу она равна 0, в саванне — 1, на опушке — 2."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "predators",
+      "text": "$(thing)Хищники$() — это животные, которые могут атаковать игрока. Они могут быть $(thing)ночными$(), охотящимися только ночью, или $(thing)дневными$(), охотящимися только днем. Хищники могут быть нейтральными или враждебными, в зависимости от того, убили ли они цель недавно. Хищники имеют домашнюю территорию, которую они будут защищать — если вы убежите достаточно далеко, хищник прекратит погоню и вернется домой.",
+      "title": "Хищники"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:polar_bear",
+      "scale": 0.49,
+      "name": "Белый медведь",
+      "text": "Белый медведь обитает в самых холодных регионах при $(l:core_mechanics/climate#temperature)температуре$() не выше $(cfg:temperature:-10). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 100 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grizzly_bear",
+      "scale": 0.55,
+      "name": "Гризли",
+      "text": "Гризли обитает в лесах и на опушках при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-15) до $(cfg:temperature:15). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 200 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:black_bear",
+      "scale": 0.55,
+      "name": "Чёрный медведь",
+      "text": "Чёрный медведь обитает в лесах и на опушках при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:5) до $(cfg:temperature:20). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 250 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cougar",
+      "scale": 0.49,
+      "name": "Пума",
+      "text": "Пума встречается при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-10) до $(cfg:temperature:21). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 150 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:panther",
+      "scale": 0.49,
+      "name": "Пантера",
+      "text": "Пантера встречается при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-10) до $(cfg:temperature:21). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 150 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lion",
+      "scale": 0.46,
+      "name": "Лев",
+      "text": "Лев обитает на открытых местах и опушках при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:16). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 50–300 мм. Густота леса — 0–2."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tiger",
+      "scale": 0.4,
+      "name": "Тигр",
+      "text": "Тигр обитает в лесах и на опушках при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:13). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 100 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sabertooth",
+      "scale": 0.54,
+      "name": "Саблезуб",
+      "text": "Саблезуб обитает при $(l:core_mechanics/climate#temperature)температуре$() не выше $(cfg:temperature:0). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 250 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wolf",
+      "scale": 0.6,
+      "text": "Волк встречается при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-12) до $(cfg:temperature:17). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 150–420 мм. Густота леса — 0–3. Охотится в стае. Волка $(l:food/pets)приручают$() свежим мясом."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:direwolf",
+      "scale": 0.5,
+      "text": "Ужасный волк встречается при $(l:core_mechanics/climate#temperature)температуре$() не выше $(cfg:temperature:-5). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 150–420 мм. Густота леса — 0–3. Крупнее обычного волка. Охотится в стае. Не приручается."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:hyena",
+      "scale": 0.49,
+      "text": "Гиена встречается при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:15). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 80–380 мм. Густота леса — 0–3. Охотится в стае. Приручить её нельзя."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crocodile",
+      "scale": 0.46,
+      "name": "Крокодил",
+      "text": "Крокодил появляется у рек, озёр и болот не выше уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не ниже $(cfg:temperature:15). $(l:core_mechanics/climate#rainfall)Влажность$() значения не имеет. Активен ночью и особенно опасен в воде."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:ocelot",
+      "scale": 0.43,
+      "text": "Оцелот обитает при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:15) до $(cfg:temperature:30). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 300–500 мм. Густота леса — 2–4. Охотится на мелких животных. Оцелота $(l:food/pets)приручают$() свежей сырой рыбой."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "ramming_prey",
+      "text": "$(thing)Животные-таранщики$() иногда пытаются атаковать ближайших существ, включая игрока. Их атаки мощные, но от их можно уклониться. Будут делать это чаще, если их атаковать.",
+      "title": "Таранщики"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:boar",
+      "scale": 0.52,
+      "name": "Кабан",
+      "text": "Кабан встречается при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-5) до $(cfg:temperature:25). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 130–400 мм. Густота леса — 0–3."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:moose",
+      "scale": 0.54,
+      "text": "Лось обитает в лесах и на опушках при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-15) до $(cfg:temperature:10). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 150–300 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wildebeest",
+      "scale": 0.7,
+      "text": "Гну обитает на открытых местах и опушках при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:13). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 90–380 мм. Густота леса — 0–2."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bison",
+      "scale": 0.6,
+      "name": "Бизон",
+      "text": "Бизон обитает на открытых местах и опушках при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-10) до $(cfg:temperature:15). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 160–420 мм. Густота леса — 0–2."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "prey",
+      "text": "$(thing)Жертвы$() боятся игроков и хищников. Умело избегают опасности, но не могут сражаться. Некоторые животные-жертвы любят поедать культурные растения.",
+      "title": "Жертвы"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:fox",
+      "scale": 0.42,
+      "name": "Лиса",
+      "text": "Лиса любит есть ягоды с кустов. Её можно найти в лесу и на опушке при $(l:core_mechanics/climate#temperature)температуре$() не выше $(cfg:temperature:25). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 130–400 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:deer",
+      "scale": 0.57,
+      "text": "Олень обитает в лесах и на опушках при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-12) до $(cfg:temperature:16). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 160–500 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:caribou",
+      "scale": 0.29,
+      "name": "Северный олень",
+      "text": "Северный олень обитает при $(l:core_mechanics/climate#temperature)температуре$() не выше $(cfg:temperature:-9). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 110–500 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:gazelle",
+      "scale": 0.7,
+      "text": "Газель обитает на открытых местах и опушках при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:12). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 90–380 мм. Густота леса — 0–2."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bongo",
+      "scale": 0.53,
+      "name": "Антилопа",
+      "text": "Антилопа бонго обитает в лесах и на опушках при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:15). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 230–500 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grouse",
+      "scale": 0.7,
+      "text": "Тетерев встречается при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-12) до $(cfg:temperature:13). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 150–400 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pheasant",
+      "scale": 0.7,
+      "text": "Фазан обитает в лесах и на опушках при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-5) до $(cfg:temperature:17). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 100–300 мм. Густота леса — 2–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turkey",
+      "scale": 0.38,
+      "text": "Индюки встречаются и на открытых местах, и в лесах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:0) до $(cfg:temperature:17). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 250–450 мм. Густота леса — 0–3."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peafowl",
+      "scale": 0.28,
+      "name": "Павлин",
+      "text": "Павлин обитает в лесах при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:14). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 190–500 мм. Густота леса — 3–4."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:armadillo",
+      "scale": 0.7,
+      "name": "Броненосец",
+      "text": "Броненосец сбрасывает щитки каждые 30 часов. Ищите его там, где $(l:core_mechanics/climate#temperature)температура$() не ниже $(cfg:temperature:12). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — 100–400 мм."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aquatic",
+      "text": "$(thing)Водные животные$() — это обширная категория, которая охватывает множество различных поведений животных. Они могут быть $(thing)береговыми животными$(), $(thing)рыбами$(), $(thing)ракообразными$() или $(thing)крупными водоплавающими$()",
+      "title": "Водные животные"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Береговые животные$() появляются только на морских берегах и проводят часть дня плавая, а часть — гуляя по пляжу. Они любопытные существа и будут следовать за игроком, но их нельзя приручить."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:penguin",
+      "scale": 0.7,
+      "name": "Пингвин",
+      "text": "Пингвин обитает на холодных пляжах, у края ледяного щита и на морском льду при $(l:core_mechanics/climate#temperature)температуре$() не выше $(cfg:temperature:-11). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 75 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:leopard_seal",
+      "scale": 0.32,
+      "name": "Морской леопард",
+      "text": "Морской леопард обитает на холодных пляжах, у края ледяного щита и на морском льду при $(l:core_mechanics/climate#temperature)температуре$() не выше $(cfg:temperature:-9). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 105 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turtle",
+      "scale": 0.43,
+      "name": "Морская черепаха",
+      "text": "Морская черепаха любит тёплую воду. Она обитает у берегов при $(l:core_mechanics/climate#temperature)температуре$() не ниже $(cfg:temperature:21). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 250 мм."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Большинство $(thing)рыб$() можно $(l:food/fishing)ловить на удочку$(). Одни предпочитают океаны, другие — реки или озёра.$(br2)Пресноводные рыбы появляются в Северном полушарии с мая по октябрь, в Южном — с ноября по апрель. Для них берут среднегодовое количество осадков без прибавки от рек. Краппи и солнечник от осадков не зависят.",
+      "title": "Рыбы"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cod",
+      "scale": 0.7,
+      "name": "Треска",
+      "text": "Треска появляется в океане минимум на 5 блоков ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не выше $(cfg:temperature:18)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pufferfish",
+      "scale": 0.7,
+      "name": "Иглобрюх",
+      "text": "Иглобрюхи появляются в океане минимум на 3 блока ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не ниже $(cfg:temperature:10)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:jellyfish",
+      "scale": 0.7,
+      "name": "Медуза",
+      "text": "Медузы появляются в тёплом океане минимум на 3 блока ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не ниже $(cfg:temperature:18)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tropical_fish",
+      "scale": 0.7,
+      "name": "Тропическая рыба",
+      "text": "Тропические рыбы появляются в тёплом океане минимум на 3 блока ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не ниже $(cfg:temperature:18)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:salmon",
+      "scale": 0.43,
+      "name": "Лосось",
+      "text": "Лосось обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-8) до $(cfg:temperature:12). $(l:core_mechanics/climate#rainfall)Осадки$() — 250–500 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rainbow_trout",
+      "scale": 0.7,
+      "name": "Микижа",
+      "text": "Микижа обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-12) до $(cfg:temperature:10). $(l:core_mechanics/climate#rainfall)Осадки$() — от 150 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lake_trout",
+      "scale": 0.7,
+      "name": "Форель",
+      "text": "Форель обитает в озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-5) до $(cfg:temperature:15). $(l:core_mechanics/climate#rainfall)Осадки$() — от 250 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:largemouth_bass",
+      "scale": 0.7,
+      "name": "Большеротый окунь",
+      "text": "Большеротый окунь обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-14) до $(cfg:temperature:16). $(l:core_mechanics/climate#rainfall)Осадки$() — 200–500 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:smallmouth_bass",
+      "scale": 0.7,
+      "name": "Малоротый окунь",
+      "text": "Малоротый окунь обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-14) до $(cfg:temperature:16). $(l:core_mechanics/climate#rainfall)Осадки$() — 0–300 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crappie",
+      "scale": 0.7,
+      "name": "Краппи",
+      "text": "Краппи обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-10) до $(cfg:temperature:20)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bluegill",
+      "scale": 0.7,
+      "name": "Солнечник",
+      "text": "Солнечник обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-10) до $(cfg:temperature:15)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:northern_pike",
+      "scale": 0.6,
+      "name": "Щука",
+      "text": "Щука обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-14) до $(cfg:temperature:-5). $(l:core_mechanics/climate#rainfall)Осадки$() — 150–400 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peacock_bass",
+      "scale": 0.7,
+      "name": "Павлиний окунь",
+      "text": "Павлиний окунь обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:12) до $(cfg:temperature:25). $(l:core_mechanics/climate#rainfall)Осадки$() — 200–400 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:arctic_char",
+      "scale": 0.7,
+      "name": "Арктический голец",
+      "text": "Арктический голец обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-20) до $(cfg:temperature:-8). $(l:core_mechanics/climate#rainfall)Осадки$() — 150–400 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:muksun",
+      "scale": 0.7,
+      "name": "Муксун",
+      "text": "Муксун обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-20) до $(cfg:temperature:-10). $(l:core_mechanics/climate#rainfall)Осадки$() — 250–500 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:burbot",
+      "scale": 0.7,
+      "name": "Налим",
+      "text": "Налим обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:-16) до $(cfg:temperature:-9). $(l:core_mechanics/climate#rainfall)Осадки$() — 0–350 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tilapia",
+      "scale": 0.7,
+      "name": "Тиляпия",
+      "text": "Тиляпия обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:10) до $(cfg:temperature:32). $(l:core_mechanics/climate#rainfall)Осадки$() — 0–300 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:spotted_gudgeon",
+      "scale": 0.7,
+      "name": "Пятнистый пескарь",
+      "text": "Пятнистый пескарь обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:6) до $(cfg:temperature:24). $(l:core_mechanics/climate#rainfall)Осадки$() — 0–250 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pacu",
+      "scale": 0.7,
+      "name": "Паку",
+      "text": "Паку обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:20) до $(cfg:temperature:35). $(l:core_mechanics/climate#rainfall)Осадки$() — 200–500 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:red_piranha",
+      "scale": 0.7,
+      "name": "Красная пиранья",
+      "text": "Красная пиранья обитает в реках и озёрах при $(l:core_mechanics/climate#temperature)температуре$() от $(cfg:temperature:22) до $(cfg:temperature:35). $(l:core_mechanics/climate#rainfall)Осадки$() — 300–500 мм."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "shellfish",
+      "text": "$(thing)Ракообразные$() — это маленькие животные, живущие на дне водоемов. Их нельзя ловить на удочку, но они дают раковины, которые можно есть или использовать для получения $(l:metalworking/flux)флюса$(). Ракообразные могут быть $(l:food/fishing)приманкой$() для рыб.",
+      "title": "Ракообразные"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:isopod",
+      "scale": 0.7,
+      "name": "Изопод",
+      "text": "Изоподы появляются в океане минимум на 20 блоков ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не выше $(cfg:temperature:14)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lobster",
+      "scale": 0.7,
+      "name": "Лобстер",
+      "text": "Лобстеры появляются в океане минимум на 1 блок ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не выше $(cfg:temperature:21)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crayfish",
+      "scale": 0.7,
+      "name": "Рак",
+      "text": "Раки похожи на лобстеров. Они появляются в реках и озёрах минимум на 2 блока ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не ниже $(cfg:temperature:5). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 125 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horseshoe_crab",
+      "scale": 0.7,
+      "name": "Мечехвост",
+      "text": "Мечехвосты появляются в океане минимум на 1 блок ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() от $(cfg:temperature:10) до $(cfg:temperature:21). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — не более 400 мм."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Крупные водоплавающие$() — это крупные животные, живущие в больших водоемах. Некоторые из них охотятся на рыб. Являются источником $(l:mechanics/lamps#tallow)жира$(), который можно использовать в качестве топлива для ламп.",
+      "title": "Крупные водоплавающие"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:orca",
+      "scale": 0.21,
+      "name": "Косатка",
+      "text": "Косатки появляются в океане минимум на 6 блоков ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не выше $(cfg:temperature:19). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 100 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dolphin",
+      "scale": 0.4,
+      "name": "Дельфин",
+      "text": "Дельфины появляются в океане минимум на 6 блоков ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не ниже $(cfg:temperature:10). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 200 мм."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:manatee",
+      "scale": 0.25,
+      "name": "Ламантин",
+      "text": "Ламантины появляются в тёплых озёрах минимум на 3 блока ниже уровня моря. $(l:core_mechanics/climate#temperature)Температура$() не ниже $(cfg:temperature:20). $(l:core_mechanics/climate#rainfall)Грунтовые воды$() — от 300 мм."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В океане обычные кальмары появляются как минимум на 15 блоков ниже уровня моря, а светящиеся — как минимум на 40 блоков.$(br2)Кальмары дают $(thing)мешки с чернилами$(). Если подплыть слишком близко, они выстрелят в вас чернилами. Говорят, что у кальмаров из глубоких пещер есть странные свойства.",
+      "title": "Кальмар"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

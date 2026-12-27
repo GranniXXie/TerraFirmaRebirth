@@ -36,7 +36,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "如果大桶中物品的比例和配方所需的不一致，多余的物品或液体就会被浪费。但如果执行的是$(thing)瞬时配方$()，则必须提供对应液体的足量物品才能进行。"
+      "text": "泡一张大块兽皮用掉 500 mB 石灰水，剩下的还能再用。要是配方会换一种液体，原液就不能有剩。但如果执行的是$(thing)瞬时配方$()，则必须提供对应液体的足量物品才能进行。"
     },
     {
       "type": "tfc:instant_barrel_recipe",
@@ -48,7 +48,7 @@
       "type": "tfc:sealed_barrel_recipe",
       "anchor": "tannin",
       "recipe": "tfc:barrel/tannin",
-      "text": "$(bold)鞣酸$()是一种将某些$(thing)原木$()的树皮溶于$(thing)淡水$()中制得的酸性溶液。$(thing)橡木$()、$(thing)白桦木$()、$(thing)栗木$()、$(thing)花旗松木$()、$(thing)山核桃木$()、$(thing)枫木$()和$(thing)红杉木$()都可以用来合成$(thing)鞣酸$()。"
+      "text": "做$(bold)鞣酸$()，取下列任一种$(thing)原木$()，每根配 1000 mB $(thing)淡水$()，放进大桶密封。$(thing)橡木$()、$(thing)白桦木$()、$(thing)栗木$()、$(thing)花旗松木$()、$(thing)山核桃木$()、$(thing)枫木$()和$(thing)红杉木$()都可以用来合成$(thing)鞣酸$()。"
     },
     {
       "type": "patchouli:text",
@@ -64,7 +64,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "将食物封入装有$(thing)醋$()的大桶里有助于延长其保质期。将任意$(thing)水果$()密封在装有$(thing)酒精饮料$()的大桶中就能得到醋。有关于用醋保鲜的知识，请参看$(l:food/decay#vinegar)食物保鲜$()章节。"
+      "text": "食物先卤渍，再用$(thing)醋$()酸渍。酸渍后另加醋密封，能放得更久。新鲜$(thing)水果$()和$(thing)酒精饮料$()一起密封就能酿醋。有关于用醋保鲜的知识，请参看$(l:food/decay#vinegar)食物保鲜$()章节。"
     },
     {
       "type": "patchouli:crafting",

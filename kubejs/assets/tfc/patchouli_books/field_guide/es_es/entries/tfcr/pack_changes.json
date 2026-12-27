@@ -37,12 +37,12 @@
     {
       "type": "patchouli:text",
       "title": "Procesado de minerales",
-      "text": "Las muestras de mineral indican un filón cercano. Marca el sitio y explóralo con el pico de prospección.$(br2)Comprueba los usos antes de moler, triturar o lavar. Prueba un lote pequeño y revisa los subproductos. Busca la excavadora en las misiones de Immersive Engineering."
+      "text": "Las muestras de mineral indican un filón cercano. Marca el sitio y explóralo con el pico del buscador.$(br2)Comprueba los usos antes de moler, triturar o lavar. Prueba un lote pequeño y revisa los subproductos. Busca la excavadora en las misiones de Immersive Engineering."
     },
     {
       "type": "patchouli:text",
       "title": "Metales y forja",
-      "text": "Calcula las unidades de mena para la aleación de andesita y comprueba el nivel del yunque.$(br2)La embotelladora da un electrodo con un molde para barras, 4 de polvo de grafito y un cubo de creosota. Recuperas el molde.$(br2)$(l:tfcr/pack_changes#steel_parts)Bloques de acero$()"
+      "text": "Calcula las unidades de mena para la aleación de andesita y comprueba el nivel del yunque.$(br2)La embotelladora da un electrodo con un molde para barras, 4 porciones de polvo de grafito de Immersive Engineering (HOP) y un cubo de creosota. Recuperas el molde.$(br2)$(l:tfcr/pack_changes#steel_parts)Bloques de acero$()"
     },
     {
       "type": "patchouli:text",
@@ -67,7 +67,7 @@
     {
       "type": "patchouli:text",
       "title": "Ganadería, abejas y elaboración",
-      "text": "$(li)Para la apicultura prepara un cesto, marcos y una colmena.$(br)$(li)El grifo de madera recoge savia. El de taberna sirve vino.$(br)$(li)$(l:tfcr/winemaking)Tu primera cosecha$() explica cómo prensar, madurar y embotellar arándanos y cuatro clases de uva.$(br)$(li)Consulta las misiones de elaboración para los barriles sellados de TFC."
+      "text": "$(li)Para la apicultura prepara una colmena de paja, cuadros vacíos y una colmena de madera.$(br)$(li)El grifo de madera recoge savia. El de taberna sirve vino.$(br)$(li)$(l:tfcr/winemaking)Tu primera cosecha$() explica cómo prensar, madurar y embotellar arándanos y cuatro clases de uva.$(br)$(li)Consulta las misiones de elaboración para los barriles sellados de TFC."
     },
     {
       "type": "patchouli:text",

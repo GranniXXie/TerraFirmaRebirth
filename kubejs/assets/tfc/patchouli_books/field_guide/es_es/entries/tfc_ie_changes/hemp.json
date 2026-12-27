@@ -1,0 +1,169 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Cáñamo",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:hemp_fiber",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(l:the_world/climate#temperature)Temperatura$(): 10 - 31 °C$(br)$(bold)$(l:mechanics/hydration)Hidratación$(): 30 - 80 %$(br)$(br)$(bold)$(b)N: 0.6 $(bold)$(6)P: 0.2 $(bold)$(d)K: 0.6$()$(br)Ya puedes encontrar $(thing)cáñamo silvestre$() en TFC y sembrar sus semillas en suelos de TFC."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "minecraft:air",
+            "Y": "tfc_ie_addon:crop/hemp[age=0,part=bottom]",
+            "Z": "tfc:farmland/andisol"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "minecraft:air",
+            "Y": "tfc_ie_addon:crop/hemp[age=1,part=bottom]",
+            "Z": "tfc:farmland/andisol"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "minecraft:air",
+            "Y": "tfc_ie_addon:crop/hemp[age=2,part=bottom]",
+            "Z": "tfc:farmland/andisol"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "minecraft:air",
+            "Y": "tfc_ie_addon:crop/hemp[age=3,part=bottom]",
+            "Z": "tfc:farmland/andisol"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc_ie_addon:crop/hemp[age=4,part=top]",
+            "Y": "tfc_ie_addon:crop/hemp[age=4,part=bottom]",
+            "Z": "tfc:farmland/andisol"
+          }
+        }
+      ]
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "Temperatura (°C)",
+          "bold": true
+        },
+        {
+          "text": "Lluvia (mm)",
+          "bold": true
+        },
+        {
+          "text": "Cáñamo"
+        },
+        {
+          "text": " 10 - 40"
+        },
+        {
+          "text": "140 - 360"
+        }
+      ],
+      "text": "",
+      "title": "Requisitos del cultivo silvestre",
+      "legend": [],
+      "columns": 2,
+      "first_column_width": 80,
+      "column_width": 70,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "immersiveengineering:seed": 0,
+    "immersiveengineering:hemp_fiber": 0
+  }
+}

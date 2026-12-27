@@ -78,7 +78,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Wait for darkness before opening the lid and taking frames with an empty hand to reduce stings. Leave food and replace frames. To encourage a split, let the bees fill all four slots first."
+      "text": "To reduce stings, open the lid at night. Right-click empty-handed without sneaking to take frames. Leave food and replace frames. To encourage a split, let the bees fill all four slots first."
     },
     {
       "type": "patchouli:crafting",
@@ -97,7 +97,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Put a scraped frame in the centrifuge. Turn it by hand using the use button or power it from an axle above. Collect the raw honey beside the machine and reuse the empty frame.",
+      "text": "Put a scraped frame in the centrifuge. Right-click empty-handed without sneaking to spin it, or connect a TFC axle on top. Raw honey drops in front, or above if blocked. Right-click empty-handed to retrieve the empty frame for reuse.",
       "title": "Spin out the honey"
     },
     {

@@ -27,7 +27,7 @@
     {
       "type": "tfc:instant_barrel_recipe",
       "recipe": "tfc:barrel/clean_jar",
-      "text": "Lava los tarros antes de rellenarlos.",
+      "text": "Lava un tarro de mermelada en un barril con 100 mB de agua dulce. Solo queda el tarro vacío.",
       "anchor": "jar"
     }
   ],

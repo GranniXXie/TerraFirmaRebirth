@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "同一份热玻璃，浇到$(thing)平面$()上再压开，做出来是玻璃板。想要整块玻璃，就浇进$(thing)凹槽$()里。$(br2)两种都用$(thing)镀黄铜方块$()。第一次试，先给吹管装上一份$(l:crafting/glassworking)玻璃配料$()，加热到淡红色以上。"
+      "text": "同一份热玻璃，浇到$(thing)平面$()上再压开，做出来是玻璃板。想要整块玻璃，就浇进$(thing)凹槽$()里。$(br2)两种都用$(thing)镀黄铜方块$()。给吹管装一份$(l:crafting/glassworking)玻璃配料$()，加热到淡红色或更热。温度要超过 480 ℃，别到 1,500 ℃。"
     },
     {
       "type": "patchouli:text",
@@ -44,7 +44,7 @@
     {
       "type": "patchouli:text",
       "anchor": "coloring",
-      "text": "把$(l:mechanics/bowls)碗$()放在地上，手里拿着粉末，对碗按$(k:key.use)。$(br2)换成装有热玻璃料的吹管，点碗蘸粉。需要两种粉，就照配方的顺序各蘸一次。最后再去浇筑。",
+      "text": "把$(l:mechanics/bowls)碗$()放在地上，手里拿着粉末，对碗按$(k:key.use)。$(br2)换成装有热玻璃料的吹管，点碗蘸粉。做淡灰色，蘸一次石墨粉、两次苏打灰。最后再去浇筑。",
       "title": "玻璃染色"
     },
     {
@@ -67,10 +67,10 @@
           "text": ""
         },
         {
-          "text": "透明"
+          "text": "透"
         },
         {
-          "text": "遮光"
+          "text": "遮"
         },
         {
           "fill": "0xff42f2"
@@ -349,7 +349,7 @@
           "fill": "0x3eb340"
         }
       ],
-      "text": "C 代表透明，T 代表遮光。空格表示这份玻璃配料做不出这种颜色。",
+      "text": "透指透明玻璃，遮指遮光玻璃。绿色能做，红色不能做，蓝色是没加粉时的颜色。",
       "title": "玻璃颜色可用性",
       "legend": [
         {
@@ -366,8 +366,8 @@
         }
       ],
       "columns": 18,
-      "first_column_width": 35,
-      "column_width": 10,
+      "first_column_width": 55,
+      "column_width": 9,
       "row_height": 10,
       "left_buffer": 5,
       "top_buffer": 15,

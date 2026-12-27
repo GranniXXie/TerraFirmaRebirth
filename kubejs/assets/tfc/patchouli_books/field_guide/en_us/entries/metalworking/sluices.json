@@ -1,0 +1,50 @@
+{
+  "name": "Sluices",
+  "category": "tfc:metalworking",
+  "icon": "tfc:textures/gui/book/icons/sluice.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(thing)Sluice$() washes $(thing)Ore Deposits$(). You get the same products as with $(l:getting_started/panning)Panning$(), but the odds differ. You can also wash Rocky Chunks and Dirty Dust. Washed chunks won’t go through again. Craft four Dirty Piles of the same ore into one Dirty Dust before washing."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/sluice/sequoia",
+      "text": "The sluice is made from sticks and lumber."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When placed, the sluice takes up two blocks. Water must flow through the top of the sluice and out the bottom in order for it to operate. The sluice is able to work when water appears to be flowing through it. The water flowing into the sluice must be the last block of a water stream. There must be an empty block below the bottom of the sluice for water to flow into."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/sluice_cross.png"
+      ],
+      "text": "A sluice with the correct water setup.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Drop the items into the water upstream. You’ll see them on the sluice before any products wash out at the low end. Place a hopper directly under the water at the outlet, with its spout pointing into a chest. A chest alone won’t collect anything."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/sluice_in_use.png"
+      ],
+      "text": "A working sluice with items inside of it.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sluicing Ore Deposits can yield $(thing)Ore$(), $(thing)Loose Rocks$(), and $(l:mechanics/gems)Gems$(). These odds apply only to deposits:$(br)$(li)Ore: 55%%$()$(li)Loose Rock: 22.5%%$()$(li)Gem: 0.9%%$()Each rock type has its own exclusive gem. Byproducts from Rocky Chunks and Dirty Dust vary by ore.",
+      "title": "Sluice Products"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "tag:tfc:sluices": 0
+  }
+}

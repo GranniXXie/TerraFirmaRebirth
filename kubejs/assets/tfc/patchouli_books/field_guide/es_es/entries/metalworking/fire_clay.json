@@ -1,0 +1,40 @@
+{
+  "name": "Arcilla de fuego",
+  "category": "tfc:metalworking",
+  "icon": "tfc:fire_clay",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La arcilla de fuego tiene pocos usos, pero todos son importantes. Es más resistente y aguanta mejor el calor que la común. Úsala para piezas que se calientan mucho."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/fire_clay",
+      "text": "Para hacer arcilla de fuego, muele $(l:the_world/ores_and_minerals#graphite)grafito$() en un $(l:crafting/quern)molino de mano$() y mezcla el polvo con el de $(l:the_world/ores_and_minerals#kaolinite)caolinita$()."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/powder/kaolinite",
+      "text": "Calienta $(l:the_world/ores_and_minerals#kaolinite)arcilla de caolín$() para obtener polvo de caolinita. ¡Solo el 20%% de la arcilla se convierte en polvo!"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "crucible",
+      "recipe": "tfc:knapping/ceramic/unfired_crucible",
+      "text": "Moldea el $(l:metalworking/crucible)crisol$() con arcilla de fuego antes de cocerlo."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "fire_bricks",
+      "recipe": "tfc:knapping/ceramic/unfired_fire_brick",
+      "text": "El $(l:metalworking/blast_furnace)alto horno$() solo admite ladrillos refractarios como aislante."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_fire_ingot_mold",
+      "text": "Los $(thing)moldes refractarios para lingotes$() duran más que los $(l:getting_started/pottery#mold)moldes de lingotes$() normales. El riesgo de rotura es de 1 entre 100, frente a 1 entre 10."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 12
+}

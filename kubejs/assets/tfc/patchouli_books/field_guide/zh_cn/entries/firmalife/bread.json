@@ -10,7 +10,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/food/barley_dough",
-      "text": "100 mB 酵种、新鲜面粉和糖或生蜂蜜合成 4 份$(thing)面团$()。先留好酵种，合成后拿回的是空木桶。加热到 200°C 就能吃上$(thing)面包$()了。"
+      "text": "100 mB 酵种、新鲜面粉和糖或原蜜合成 4 份$(thing)面团$()。先留好酵种，合成后拿回的是空木桶。加热到 200°C 就能吃上$(thing)面包$()了。"
     },
     {
       "type": "patchouli:crafting",

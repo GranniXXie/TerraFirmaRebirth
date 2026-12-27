@@ -74,5 +74,22 @@
   "sable_schematic_api.projector.status.ticket_failed": "No se pudo mantener cargado un cuerpo de anclaje.",
   "sable_schematic_api.projector.status.film_changed": "La película cambió durante la operación.",
   "sable_schematic_api.projector.status.protection_failed": "No se pudieron proteger los cuerpos. Se revirtió el despliegue.",
-  "sable_schematic_api.projector.status.place_failed": "No se pudo desplegar el plano."
+  "sable_schematic_api.projector.status.place_failed": "No se pudo desplegar el plano.",
+  "tooltip.sable_schematic_api.honey_welder.fuel": "Combustible %s / %s",
+  "tooltip.sable_schematic_api.honey_welder.consumer": "Modo  %s",
+  "tooltip.sable_schematic_api.honey_welder.consumer_none": "Sin elegir",
+  "tooltip.sable_schematic_api.honey_welder.consumer_missing": "No disponible (%s)",
+  "tooltip.sable_schematic_api.honey_welder.open": "Agáchate y haz clic derecho para cargar miel y elegir el modo",
+  "gui.sable_schematic_api.honey_welder.fuel": "Miel %s / %s",
+  "gui.sable_schematic_api.honey_welder.consumer": "Modo",
+  "gui.sable_schematic_api.honey_welder.select_consumer": "Elige soldadura en la lista de arriba.",
+  "gui.sable_schematic_api.honey_welder.consumer_unavailable": "Este modo no está disponible.",
+  "message.sable_schematic_api.honey_welder.unavailable": "Agáchate y haz clic derecho con el soldador. Elige soldadura en la lista de arriba.",
+  "message.sable_schematic_api.honey_welder.consumer_missing": "Modo no disponible. Agáchate y haz clic derecho para elegir otro.",
+  "message.sable_schematic_api.honey_welder.consumer_rejected": "No puedes hacer eso en este modo.",
+  "message.sable_schematic_api.honey_welder.consumer_error": "El soldador no pudo terminar el trabajo.",
+  "message.sable_schematic_api.honey_welder.session_active": "Termina primero la soldadura anterior.",
+  "message.sable_schematic_api.honey_welder.fuel_empty": "Sin miel. Agáchate, haz clic derecho y pon un frasco de miel en la ranura superior izquierda.",
+  "message.sable_schematic_api.honey_welder.insufficient_fuel": "Falta miel para esta soldadura.",
+  "message.sable_schematic_api.honey_welder.consumer_busy": "Espera a que termine la soldadura."
 }

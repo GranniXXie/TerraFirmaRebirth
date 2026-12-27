@@ -52,6 +52,27 @@
         }
       ],
       "rolls": 1.0
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "minecraft:nether_wart",
+          "properties": {
+            "age": "3"
+          }
+        },
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "beneath:seeds/nether_wart"
+        }
+      ]
     }
   ],
   "random_sequence": "minecraft:blocks/nether_wart"

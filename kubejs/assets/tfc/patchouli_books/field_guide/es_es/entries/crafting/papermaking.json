@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Corta el papiro en tiras, remójalas en agua dulce y usa el telar. Consulta el acabado del papel basto en las recetas. También puedes usar pergamino."
+      "text": "Corta el papiro en tiras y séllalas en un barril con agua dulce. En el telar, teje cuatro tiras remojadas para hacer papel basto (Unrefined Paper) y ráspalo para obtener papel. También puedes usar pergamino."
     },
     {
       "type": "patchouli:crafting",
@@ -34,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Usa piedra pómez, martillo y piel raspada. Añade cal, harina y un huevo fresco. Lleva papel al $(l:firmapost/post_box)buzón de envío$() para mandar cartas.",
+      "text": "Usa piedra pómez, martillo y piel raspada. Añade cal viva, harina fresca y un huevo fresco. Lleva papel al $(l:firmapost/post_box)buzón de envío$() para mandar cartas.",
       "anchor": "parchment"
     },
     {

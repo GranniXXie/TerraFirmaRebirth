@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Comprueba qué plano requiere la mesa de trabajo para cada pieza o molde. El antiguo plano de electrodos está desactivado. Usa el plano de moldes para hacer uno para barras."
+      "text": "Comprueba qué plano requiere el banco de trabajo del ingeniero para cada pieza o molde. El antiguo plano de electrodos está desactivado. Usa el plano de moldes para hacer uno para barras."
     },
     {
       "type": "patchouli:crafting",
@@ -17,7 +17,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "La embotelladora usa un molde para barras, 4 de polvo de grafito y un cubo de creosota por electrodo. Reutiliza el molde dos veces más. El horno de arco lleva tres electrodos. Cámbialos al desgastarse."
+      "text": "La embotelladora usa un molde para barras, 4 de polvo de grafito de Immersive Engineering (HOP) y un cubo de creosota por electrodo. Reutiliza el molde dos veces más. El horno de arco lleva tres electrodos. Cámbialos al desgastarse."
     }
   ],
   "read_by_default": true,

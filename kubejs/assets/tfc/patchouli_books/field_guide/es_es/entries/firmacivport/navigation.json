@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Usa el reloj náutico para la longitud, el sextante para la latitud y el barómetro para la altitud sobre el mar."
+      "text": "Usa el cronómetro marino para la longitud, el sextante para la latitud y el barómetro marino para la altitud sobre el mar."
     },
     {
       "type": "patchouli:image",

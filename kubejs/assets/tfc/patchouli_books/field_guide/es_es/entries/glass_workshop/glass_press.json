@@ -1,0 +1,21 @@
+{
+  "name": "Prensa de vidrio",
+  "category": "tfc:glass_workshop",
+  "sortnum": 0,
+  "icon": "tfc_glass_workshop:glass_press",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc_glass_workshop:crafting/glass_press",
+      "text": "Conecta un $(l:tfc:mechanics/mechanical_power)eje o una caja de engranajes$() por arriba. Comprueba que gira. Para la carcasa sirven láminas de hierro forjado o de acero."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer ventanas, coloca el $(l:tfc:glass_workshop/molds)molde de paneles$(). $(l:tfc:core_mechanics/heating)Calienta$() una $(l:tfc:crafting/glassworking)carga de sílice$() y pásala a la prensa. Debe mantenerse al menos a $(cfg:heat:480)$() hasta el final. Recoge los 16 paneles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "¿Vas a hacer mermelada? Cambia al molde de tarros. Con otra carga igual salen 4.$(br2)Si quieres paneles de color, mira en EMI qué polvos necesitas y ponlos en las ranuras de arriba. Si se enfría la carga, sácala y vuelve a calentarla. La prensa no la calienta."
+    }
+  ]
+}

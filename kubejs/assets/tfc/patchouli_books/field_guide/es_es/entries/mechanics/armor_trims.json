@@ -1,0 +1,17 @@
+{
+  "name": "Adornos de armadura",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:rib_armor_trim_smithing_template",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Combina un $(thing)material de adorno$() con un $(l:crafting/sewing_table)molde de herrería$(). En TFC sirven todas las gemas, plata, plata de ley, oro, oro rosa y bismuto. Solo cambia el aspecto."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:smithing_table",
+      "text": "Usa la mesa de herrería para adornar armaduras de TFC."
+    }
+  ],
+  "read_by_default": true
+}

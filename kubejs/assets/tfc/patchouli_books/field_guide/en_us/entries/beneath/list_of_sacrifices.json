@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Rich ores$()$(br)Raw slime → garnierite$(br)Gold chunk → native gold$(br)Crackrack rock → cassiterite$(br)Cursed hide → sphalerite$(br2)$(thing)Other minerals$()$(br)Cursecoal → bituminous coal$(br)Cursecoal → sulfur"
+      "text": "$(thing)Rich ores$()$(br)Raw slime → garnierite$(br)Gold chunk → native gold$(br)Crackrack rock → cassiterite$(br)Cursed hide → sphalerite$(br2)$(thing)Other minerals$()$(br)Cursecoal → bituminous coal$(br)Cursecoal → sulfur powder"
     },
     {
       "type": "patchouli:text",

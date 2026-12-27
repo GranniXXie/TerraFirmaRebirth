@@ -55,7 +55,7 @@
     {
       "type": "patchouli:text",
       "anchor": "wooly_animals",
-      "text": "$(thing)Lana$()$(br2)Las $(l:food/animal_husbandry#sheep)ovejas$(), las $(l:food/animal_husbandry#alpaca)alpacas$(), los $(l:food/animal_husbandry#musk_ox)bueyes almizcleros$() y los $(l:food/animal_husbandry#bactrian_camel)camellos bactrianos$() son $(l:food/animal_husbandry#mammals)mamíferos$() que puedes esquilar. Supera el 15% de familiaridad y espera a que el adulto tenga todo el pelo antes de usar las tijeras.$(br2)Por encima del 99%, una oveja da dos unidades de lana."
+      "text": "$(thing)Lana$()$(br2)Las $(l:food/animal_husbandry#sheep)ovejas$(), las $(l:food/animal_husbandry#alpaca)alpacas$(), los $(l:food/animal_husbandry#musk_ox)bueyes almizcleros$() y los $(l:food/animal_husbandry#bactrian_camel)camellos bactrianos$() son $(l:food/animal_husbandry#mammals)mamíferos$() que puedes esquilar. Alcanza el 15% de familiaridad y espera a que el adulto tenga todo el pelo antes de usar las tijeras.$(br2)Por encima del 99%, una oveja da dos unidades de lana."
     },
     {
       "type": "tfc:welding_recipe",
@@ -65,14 +65,14 @@
     {
       "type": "patchouli:text",
       "anchor": "dairy_animals",
-      "text": "$(thing)Leche$()$(br2)Busca una $(l:food/animal_husbandry#cow)vaca$(), una $(l:food/animal_husbandry#goat)cabra$() o una hembra de $(l:food/animal_husbandry#yak)yak$() adulta con más del 15% de familiaridad. Con un cubo de madera vacío, pulsa $(item)$(k:key.use)$() para ordeñar 1000 mB de leche. No hace falta que esté preñada.$(br2)Entre ordeños, una cabra necesita 72 000 ticks, mucho más que una vaca."
+      "text": "$(thing)Leche$()$(br2)Busca una $(l:food/animal_husbandry#cow)vaca$(), una $(l:food/animal_husbandry#goat)cabra$() o una hembra de $(l:food/animal_husbandry#yak)yak$() adulta con al menos un 15% de familiaridad. Con un cubo de madera vacío, pulsa $(item)$(k:key.use)$() para ordeñar 1000 mB de leche. No hace falta que esté preñada.$(br2)Entre ordeños, una cabra necesita 72 000 ticks, mucho más que una vaca."
     },
     {
       "type": "patchouli:crafting",
       "anchor": "oviparous_animals",
       "recipe": "tfc:crafting/nest_box",
       "title": "Ponedero",
-      "text": "$(l:food/animal_husbandry#chicken)Gallinas$(), $(l:food/animal_husbandry#duck)patos$() y $(l:food/animal_husbandry#quail)codornices$() ponen huevos. Los $(l:food/animal_husbandry#mammals)mamíferos$() no. Las adultas necesitan más del 15% de familiaridad y sitio en un ponedero accesible."
+      "text": "$(l:food/animal_husbandry#chicken)Gallinas$(), $(l:food/animal_husbandry#duck)patos$() y $(l:food/animal_husbandry#quail)codornices$() ponen huevos. Los $(l:food/animal_husbandry#mammals)mamíferos$() no. Las adultas necesitan al menos un 15% de familiaridad y sitio en un ponedero accesible."
     },
     {
       "type": "tfc:heat_recipe",
@@ -193,7 +193,7 @@
     {
       "type": "patchouli:entity",
       "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
-      "scale": 0.75,
+      "scale": 0.66,
       "name": " ",
       "text": "El pelo del buey almizclero vuelve a crecer en solo 96 000 ticks."
     },

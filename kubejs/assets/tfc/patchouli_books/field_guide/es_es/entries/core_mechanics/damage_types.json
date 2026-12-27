@@ -1,0 +1,37 @@
+{
+  "name": "Tipos de daño",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:metal/sword/red_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Jugadores y criaturas infligen tres $(thing)tipos de daño físico$(). Son el $(thing)perforante$(), el $(thing)cortante$() y el $(thing)contundente$(). Algunas criaturas resisten tanto un tipo de daño que matarlas así resulta difícil o imposible."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Causan daño $(thing)perforante$() las puntas de $(thing)cuchillos$(), $(thing)flechas$() y $(thing)jabalinas$(), los colmillos de monstruos como las $(thing)arañas$() y las púas de los $(l:the_world/flora#cacti)cactus$(). Los $(thing)esqueletos$() son inmunes y los $(thing)zombis$(), algo vulnerables.",
+      "title": "Perforante"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Causan daño $(thing)cortante$() las armas de filo largo, como $(thing)hachas$() y $(thing)espadas$(), y los grandes $(l:the_world/wild_animals#predators)depredadores$(), como osos y pumas. Los $(thing)creepers$() son vulnerables a él.",
+      "title": "Cortante"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Causan daño $(thing)contundente$() las armas sin filo, como $(thing)martillos$() y $(thing)mazas$(). Los $(thing)zombis$() lo infligen y, al igual que los $(thing)creepers$(), lo resisten en parte$(). Los $(thing)esqueletos$() son vulnerables a él.",
+      "title": "Contundente"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "armor",
+      "text": "La resistencia de la $(l:mechanics/armor)armadura$() aumenta con la calidad, pero puede variar a igual nivel. Entre los bronces, el $(thing)bronce de bismuto$() protege mejor del daño $(thing)contundente$() y el $(thing)bronce negro$(), del $(thing)perforante$(). El $(thing)bronce$() común protege moderadamente de los tres."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "De los $(thing)aceros de color$(), el $(thing)acero azul$() protege mejor del daño $(thing)contundente$() y el $(thing)acero rojo$(), del $(thing)perforante$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

@@ -1,0 +1,16 @@
+{
+  "category": "tfc:precisionprospecting",
+  "icon": "precisionprospecting:metal/mineral_prospector_head/blue_steel",
+  "name": "Prospección de precisión",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Te cuesta encontrar minerales con el $(l:mechanics/prospecting#propick)pico de prospector$() normal? Quizá esto te ayude...$(br)Precision Prospecting añade tres herramientas de prospección, cada una con un alcance distinto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)El $(l:precisionprospecting/prospector_hammer)martillo de prospector$() es como el $(thing)pico de prospector$(), con menos alcance.$(li)El $(l:precisionprospecting/prospector_drill)taladro de prospector$() explora una zona no cúbica desplazada hacia donde apuntas.$(li)El $(l:precisionprospecting/mineral_prospector)prospector de minerales$() abarca más terreno, pero solo detecta $(thing)minerales no metálicos$()."
+    }
+  ],
+  "read_by_default": true
+}

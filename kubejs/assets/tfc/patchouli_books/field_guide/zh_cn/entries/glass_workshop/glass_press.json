@@ -1,0 +1,21 @@
+{
+  "name": "玻璃压制机",
+  "category": "tfc:glass_workshop",
+  "sortnum": 0,
+  "icon": "tfc_glass_workshop:glass_press",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc_glass_workshop:crafting/glass_press",
+      "text": "先把$(l:tfc:mechanics/mechanical_power)木轴或齿轮箱$()接在机器正上方，看看转没转。合成用的 4 张锻铁薄板也可以换成钢薄板。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "装窗户的话，先放好$(l:tfc:glass_workshop/molds)平板模具$()。把一份$(l:tfc:crafting/glassworking)石英玻璃原料$()$(l:tfc:core_mechanics/heating)烧热$()，再放到进料格里。从放进去到压完，温度别低于 $(cfg:heat:480)$()。一份原料能压出 16 块玻璃板。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "做果酱缺罐子？换上罐型模具，再来一份同样的原料，就有 4 个空罐子了。$(br2)要压彩色玻璃板，照着 EMI 把配方里的粉末放在上面三格。原料放凉了，拿出来重新加热。压制机自己不升温。"
+    }
+  ]
+}

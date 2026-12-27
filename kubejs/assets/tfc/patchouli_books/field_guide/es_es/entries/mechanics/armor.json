@@ -1,0 +1,41 @@
+{
+  "name": "Armadura",
+  "category": "tfc:mechanics",
+  "icon": "tfc:metal/chestplate/copper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)armadura$() te protege de depredadores y monstruos. Su calidad depende del nivel del $(thing)metal$(). El $(l:crafting/leather_making)cuero$() ofrece la menor protección y los $(l:metalworking/steel)aceros de colores$(), la mayor."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/leather_chestplate",
+      "text": "Para hacer la armadura, $(thing)recorta$() el $(l:crafting/leather_making)cuero$(). Dura poco, pero el conjunto completo protege bastante."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/unfinished_helmet/copper",
+      "text": "La $(thing)armadura metálica$() se hace en varias etapas en el $(l:metalworking/anvils)yunque$(). Primero forja la pieza $(thing)sin terminar$() con una $(thing)doble hoja$() de metal. Para las botas basta una lámina simple."
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "recipe": "tfc:welding/metal/greaves/bismuth_bronze",
+      "text": "Para terminar la pieza, añade una $(thing)lámina$() y $(l:metalworking/anvils#welding)suéldala$(). Para la pechera necesitas una $(thing)doble hoja$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A igual nivel, la durabilidad y las $(l:core_mechanics/damage_types)resistencias al daño$() varían un poco según el metal. De menor a mayor durabilidad, el orden es $(thing)bronce de bismuto$(), $(thing)bronce$() común y $(thing)bronce negro$(). El $(thing)acero rojo$() dura más que el $(thing)acero azul$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La armadura de acero también aporta $(thing)dureza$() y $(thing)resistencia al empuje$(). El $(thing)acero$() común da 1 punto de dureza, el $(thing)acero negro$() da 2 y los $(thing)aceros de colores$() dan 3. El $(thing)acero negro$() da un 5% de resistencia al empuje y los $(thing)aceros de colores$(), un 10%."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "minecraft:leather_helmet": 1,
+    "minecraft:leather_chestplate": 1,
+    "minecraft:leather_leggings": 1,
+    "minecraft:leather_boots": 1
+  }
+}

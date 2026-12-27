@@ -1,0 +1,20 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Nuevos usos del herbicida",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:herbicide_bucket",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)herbicida$() también funciona en TerraFirmaCraft. Cárgalo en el $(thing)lanzador químico$() para crear una fina niebla que marchita y destruye las plantas que toca. Elimina flores, cultivos y la hierba del suelo. También reseca la tierra de cultivo hasta dejarla inservible. Puedes usarlo en lugar del $(thing)abono podrido$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersiveengineering:herbicide_bucket",
+      "link_recipes": false,
+      "text": "Para hacer $(thing)herbicida$(), mezcla medio cubo de $(thing)etanol$() con cualquier tipo de $(thing)polvo de cobre$() y $(l:tfc:tfc_ie_changes/chemicals#sulfur)azufre$() en la $(thing)mezcladora industrial$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 10
+}

@@ -1,0 +1,42 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/prospector_drill/bismuth_bronze": 1,
+    "precisionprospecting:metal/prospector_drill/black_bronze": 1,
+    "precisionprospecting:metal/prospector_drill/black_steel": 1,
+    "precisionprospecting:metal/prospector_drill/blue_steel": 1,
+    "precisionprospecting:metal/prospector_drill/bronze": 1,
+    "precisionprospecting:metal/prospector_drill/copper": 1,
+    "precisionprospecting:metal/prospector_drill/red_steel": 1,
+    "precisionprospecting:metal/prospector_drill/steel": 1,
+    "precisionprospecting:metal/prospector_drill/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/prospector_drill/steel",
+  "name": "Бур искателя",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/prospector_drill/bismuth_bronze",
+      "link_recipe": false,
+      "text": "У $(thing)бура искателя$() область поиска не кубическая, а её центр не совпадает с выбранным блоком.$(br)Размер области — 7x25x7 блоков. Её квадратные грани параллельны грани блока, по которой вы щёлкнули. Вся область смещена от неё на 10 блоков вглубь.",
+      "title": "Бур искателя"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/prospector_drill_head_mold",
+      "text": "По схеме выше $(l:getting_started/pottery)слепите$() из глины форму для наконечника. В ней можно $(l:getting_started/finding_ores#casting)отлить$() наконечник из металлов низких уровней."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/prospector_drill/blue_steel",
+      "text": "Чтобы получить $(thing)головку бура искателя$(), можно $(l:mechanics/anvils#working)перековать$() $(thing)фурму$() из любого инструментального металла."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "precisionprospecting:crafting/metal/prospector_drill/bismuth_bronze",
+      "text": "Соедините наконечник с двумя палками, чтобы собрать разведочный бур."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

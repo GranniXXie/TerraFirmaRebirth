@@ -1,0 +1,19 @@
+{
+  "name": "Fuelle",
+  "category": "tfc:metalworking",
+  "icon": "tfc:bellows",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)fuelle$() aviva el fuego con aire. Así sube la temperatura, pero también se gasta más combustible. El aire llega al bloque que hay justo delante del fuelle o al que está un bloque más abajo. Úsalo, por ejemplo, con una $(l:getting_started/firepit)hoguera$() o una $(l:metalworking/charcoal_forge)forja de carbón vegetal$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/bellows",
+      "title": "",
+      "text": "Coloca el fuelle apuntando al aparato que quieras calentar y acciónalo. El aire que inyecta eleva la temperatura máxima durante unos instantes."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 10
+}

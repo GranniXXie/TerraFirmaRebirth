@@ -1,0 +1,27 @@
+{
+  "name": "Ensaladas",
+  "category": "tfc:food",
+  "icon": "tfc:textures/item/food/protein_salad.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Haz $(thing)ensaladas$() en un $(thing)cuenco$() con hasta cinco ingredientes entre $(thing)frutas$(), $(thing)verduras$() y $(thing)carnes cocinadas$().$(br2)Solo necesitas un $(l:food/bowls)cuenco$(). Con el $(thing)cuenco$() en la mano, pulsa $(item)$(k:key.use)$() sin soltar $(item)$(k:key.sneak)$() para abrir el menú de ensaladas."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:foods/salad",
+      "title": "",
+      "link_recipes": false,
+      "text": "Pon hasta cinco ingredientes en las ranuras de arriba y los $(thing)cuencos$() abajo a la izquierda. Saca la ensalada de la ranura inferior derecha."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 12,
+  "extra_recipe_mappings": {
+    "tfc:food/fruit_salad": 0,
+    "tfc:food/dairy_salad": 0,
+    "tfc:food/vegetables_salad": 0,
+    "tfc:food/protein_salad": 0,
+    "tfc:food/grain_salad": 0
+  }
+}

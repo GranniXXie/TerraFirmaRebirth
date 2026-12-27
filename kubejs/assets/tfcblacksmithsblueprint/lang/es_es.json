@@ -1,7 +1,7 @@
 {
   "block.tfcblacksmithsblueprint.blacksmith_design_desk": "Mesa de diseño del herrero",
   "item.tfcblacksmithsblueprint.blueprint": "Plano del herrero",
-  "container.tfcblacksmithsblueprint.design_desk": "Mesa del herrero",
+  "container.tfcblacksmithsblueprint.design_desk": "Diseño",
   "container.tfcblacksmithsblueprint.sample": "Muestra",
   "gui.tfcblacksmithsblueprint.select_recipe": "Elegir receta",
   "gui.tfcblacksmithsblueprint.recipe_page": "%s / %s",
@@ -12,7 +12,7 @@
   "gui.tfcblacksmithsblueprint.save": "Guardar borrador",
   "gui.tfcblacksmithsblueprint.make": "Crear plano",
   "gui.tfcblacksmithsblueprint.copy": "Copiar",
-  "gui.tfcblacksmithsblueprint.steps": "Pasos de forja",
+  "gui.tfcblacksmithsblueprint.steps": "Pasos",
   "gui.tfcblacksmithsblueprint.step_count": "Pasos %s",
   "gui.tfcblacksmithsblueprint.target": "Objetivo %s",
   "gui.tfcblacksmithsblueprint.work": "Trabajo %s",

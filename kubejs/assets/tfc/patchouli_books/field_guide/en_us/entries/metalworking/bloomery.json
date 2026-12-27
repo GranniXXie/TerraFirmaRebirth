@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "The $(thing)Bloomery$() is a device used to smelt $(thing)Iron Ore$() into $(thing)Iron Blooms$() which can be worked into $(thing)Wrought Iron$(). The iron ores are $(l:the_world/ores_and_minerals#hematite)Hematite$(), $(l:the_world/ores_and_minerals#limonite)Limonite$(), and $(l:the_world/ores_and_minerals#magnetite)Magnetite$(). These ores melt into $(thing)Cast Iron$() rather than $(thing)Wrought Iron$(). All iron-bearing items melt into Cast Iron. To turn them into usable iron, the bloomery is needed. Any iron item can be used in the bloomery, including iron tools and cast iron ingots!"
+      "text": "The $(thing)Bloomery$() is a device used to smelt $(thing)Iron Ore$() into $(thing)Iron Blooms$() which can be worked into $(thing)Wrought Iron$(). The iron ores are $(l:the_world/ores_and_minerals#hematite)Hematite$(), $(l:the_world/ores_and_minerals#limonite)Limonite$(), and $(l:the_world/ores_and_minerals#magnetite)Magnetite$(). These ores melt into $(thing)Cast Iron$() rather than $(thing)Wrought Iron$(). Anything that melts into Cast Iron can go into the bloomery, including wrought iron tools and cast iron ingots!"
     },
     {
       "type": "patchouli:crafting",
@@ -21,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Drop material that melts into cast iron and $(thing)Charcoal$() down the chimney. Use 2 charcoal per 100 mB of cast iron, in stacks of at least 2. An empty bloomery must detect both materials together. The grey pile forms only after it takes them in.$(br2)Each layer holds $(cfg:bloomeryCapacity) items including charcoal. Add up to two more stone layers for a total of $(cfg:bloomeryTotalCapacity)."
+      "text": "Drop material that melts into cast iron and $(thing)Charcoal$() down the chimney. Use 2 charcoal per 100 mB of cast iron, in stacks of at least 2. An empty bloomery must detect both materials together. A grey pile means the charge went in. Below 100 mB you get no bloom.$(br2)Each layer holds $(cfg:bloomeryCapacity) items including charcoal. Add up to two more stone layers for a total of $(cfg:bloomeryTotalCapacity)."
     },
     {
       "type": "patchouli:image",

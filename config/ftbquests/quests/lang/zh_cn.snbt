@@ -77,7 +77,7 @@
 	]
 	quest.00DDF32FC3452477.title: "机械动力的存储和物流"
 	quest.00E9E6C8653D0E65.quest_desc: [
-		"打开砧，左下放铜锭，右下放锤子。点锤子上方的按钮选择你要锻造的东西。"
+		"把铜锭烧到「可加工」，放进铜砧左下格，锤子放右下格。点锤子上方的按钮，选两根铜棒。"
 		"{image:kubejs:textures/quests/atlas/ui_plans_zh_cn.png width:200 height:113 align:center fit:true}"
 		"选好以后，先把鼠标挪到最上面那排小图标上。这张图要你&6最后连续击打三次&r，轻、中、重都算。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_rod_rule_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -122,7 +122,7 @@
 		""
 		"太多的过滤项可能会导致tps降低，使游戏卡顿提升！"
 		""
-		"只收铜锭、铜板和铜线，拿列表过滤器右键，填上三件样品，选允许。最多能列 18 种。只想把这三样挡在外面，就改成拒绝。"
+		"只收铜锭、铜板和铜线，拿列表过滤器右键，填上三件样品，选允许。只想把这三样挡在外面，就改成拒绝。设好以后，把过滤器装进黄铜漏斗或智能溜槽的过滤格。"
 		"{image:kubejs:textures/quests/atlas/jd_brassfunnel.png width:200 height:113 align:center fit:true}"
 	]
 	quest.01A897954EAC215B.quest_desc: [
@@ -138,7 +138,7 @@
 	quest.01C4BFE307119D2B.quest_desc: [
 		"2x2x2放置八个窑砖，用工程师锤右击其中一块窑砖就成了合金窑。它能够支持简单合金的制作，但无法用物流方法输入输出。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_alloy_smelter_layout.png width:200 height:113 align:center fit:true}"
-		"炉门出来就可以加燃料了。想拉中压线？两个原料格各放一枚普通金锭和银锭，一炉出两枚琥珀金锭。"
+		"炉门出来就可以加燃料了。想拉中压线？一格放一枚普通金锭，另一格放一枚普通银锭，一炉出两枚琥珀金锭。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_alloy_smelter_ready.png width:200 height:113 align:center fit:true}"
 		"先看清金、银锭上有没有劣质标记。掺了劣质锭，这一炉可能就成未知金属了。"
 	]
@@ -149,22 +149,22 @@
 	quest.01FFB92709ABF783.title: "欢迎来到沉浸工程"
 	quest.02079461CB4F1A98.quest_desc: [
 		"如果醋的量足够，可以让酸渍过的食物在醋中密封，每个食物需要 125 mB 醋。"
-		"刚才那桶醋已经在酸渍的时候用掉了。要把这八个马铃薯存起来，还得再来一木桶。"
-		"放进去，封好。看到「浸醋保存」就成了，这次不用等倒计时结束。"
+		"酸渍8个马铃薯要用掉一木桶醋。想把这8个马铃薯一直泡在醋里，还得再来一木桶。"
+		"放入酸渍过的马铃薯，密封大桶。显示「浸醋保存」就行了，这次不用等。"
 		"{image:kubejs:textures/quests/atlas/ui_vat_store_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/store_barrels.png width:200 height:113 align:center fit:true}"
-		"左边这样封好，腐败速度会降到封桶前的十分之一。开盖以后这层保护就没了，醋还在。把今晚上要吃的那几块先挑出来，省得刚封上又要开。"
+		"这样保质期就能延长到原来的十倍。开盖以后醋还在，保鲜的效果就没了。"
 	]
 	quest.02079461CB4F1A98.title: "浸醋保存"
 	quest.0209E651F7F5A346.quest_desc: [
 		"手持至少五个黏土即可进行黏土塑形，塑形的方法跟石器类似，也可以通过jei查阅。"
 		"{image:kubejs:textures/quests/atlas/ui_large_vessel_zh_cn.png width:200 height:113 align:center fit:true}"
-		"你需要先烧制一个大缸，这个物品坑窑一次只能烧制一个，其他的大部分陶器都可以烧制四个。"
+		"先捏一个未烧制的大缸，放进背包里再烧。大缸得单独占一个坑窑，其他的大部分陶器都可以烧制四个。"
 	]
 	quest.0209E651F7F5A346.quest_subtitle: "没有人把泥土弄湿了之后置之不管，好像砖就能神奇地自己造出来一样。——普鲁塔克"
 	quest.0209E651F7F5A346.title: "制陶术"
 	quest.020B7513E972F64E.quest_desc: [
-		"石膏和混凝土在大桶中密封可以得到雪花石膏，雪花石膏和天然岩石一样可以凿成平滑的版本。"
+		"把一块石膏和100 mB石灰水封在大桶里就能得到雪花石膏。和天然岩石一样，拿凿子就能凿平。想砌砖的话，另拿石膏和凿子合成，一块能切出4块小砖。凑齐5块砖和4份砂浆再砌。最下面那张图，左边的砖看着也挺白吧？得用25 mB白色染料在大桶里把它染成中间那样，才能凿出台阶和楼梯。"
 		"{image:kubejs:textures/quests/atlas/home_alabaster.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/workshop/plaster.png width:200 height:113 align:center fit:true}"
 	]
@@ -205,15 +205,15 @@
 	quest.03376277C54B5225.quest_desc: [
 		"电动马达把电能重新转化为旋转应力。发电机变电、马达变回旋转，看似脱裤子放屁，实则意义重大：旋转力从此可以借着导线翻山越岭，不再需要满地的传动杆和齿轮。"
 		"{image:kubejs:textures/quests/atlas/ee_motor.png width:200 height:113 align:center fit:true}"
-		"让马达的轴对准要带动的机器。水车留在河边带发电机，中间只拉电线。开机前先看看马达需要的电压。"
+		"这次用白色电动马达，把轴对准要带动的机器。水车留在河边带发电机，中间只拉电线。开机前先看看马达需要的电压。"
 	]
 	quest.03376277C54B5225.quest_subtitle: "电的回头路"
 	quest.03376277C54B5225.title: "电动马达"
 	quest.03436E35E643FAC3.quest_desc: [
 		"轴承朝外。正面装一根原木做轮心，背后接输出轴。先把帆沿着木头排成十字。"
 		"{image:kubejs:textures/quests/atlas/drv_wind.png width:200 height:113 align:center fit:true}"
-		"每 8 格帆面算一档，先攒够 8 格。风帆、风帆框架和羊毛都能用。添到 128 格就到基础转速上限了。"
-		"把帆和轮心用强力胶粘成一片，别把后面的支架一起粘了。图中一共 16 面帆。空手点一下轴承侧面的边缘，避开中间调转向的箭头。"
+		"每 8 格帆面算一档，先攒够 8 格。风帆、风帆框架和羊毛都能用。交任务用的是风车轴承和一面白色风帆。添到 128 格就到基础转速上限了。"
+		"把帆和轮心用强力胶粘成一片，别把后面的支架一起粘了。图中一共 16 面帆。空手右键点一下轴承侧面的边缘，避开中间调转向的箭头。"
 		"{image:kubejs:textures/quests/atlas/drv_spin.png width:200 height:113 align:center fit:true}"
 		"给风车留条风道。搭在坡边，别只数脚下的柱子。轴承比周围 49×49 格的平均地表高出 12 格，就吃满了高度加成。同样的风、一样的高度，河流群系的转速只有平原的四分之三。群峦的风也会变，风力这一项是 0.5 到 2 倍。"
 		"戴护目镜看轴承。刚才还能转，现在带不动？先断一台机器，再看是不是风小了。"
@@ -264,7 +264,7 @@
 		"堆肥滚筒是堆肥桶的升级，需要接入群峦动力。"
 		"&6改装&r　两张锻铁薄板中间夹一个堆肥桶，下一排两根群峦传动杆夹一份胶水。接进群峦传动，旁边留个离合器，好停机装料。"
 		"{image:kubejs:textures/quests/atlas/ka_tumble.png width:200 height:113 align:center fit:true}"
-		"&6停转装，转起来做&r　试试 8 份谷粒和 8 份草木灰，每份 2 点，正好 16 点绿料、16 点棕料。装好再接通动力，一直转到做好。中途停转会重计时间，做好再停下来收。"
+		"&6停转装，转起来做&r　备好 8 份谷粒和 8 份草木灰，一份谷粒、一份草木灰轮着放。每份 2 点，正好 16 点绿料、16 点棕料。装好再接通动力，一直转到做好。中途停转会重计时间，做好再停下来收。"
 		"&6按总点数出肥&r　16–23 点出 1 份，24–31 点出 2 份，装满 32 点出 3 份。差 1 点就少一份。"
 		"绿料和棕料相差 10 点就会坏。和普通堆肥桶不同，滚筒可以容纳少量骨头和鱼，肉和骨粉还是不要往里扔了。"
 	]
@@ -281,16 +281,16 @@
 		"面粉可以用来做面条，如果用大米面粉就会做成米粉。"
 		"面条用小麦面粉、盐、生鸡蛋各一份。做米粉得用大米面粉和玉米面粉各一份，加盐，不用鸡蛋。"
 		"{image:kubejs:textures/quests/atlas/jf_noodles.png width:200 height:113 align:center fit:true}"
-		"这两个配方都要往搅拌碗里倒一桶牛奶。搅一次出一份生鸡蛋面或两份生米粉，别全煮了，这里要的是生的。"
+		"先给搅拌碗装把勺子。这两个配方都得倒一桶牛奶。搅一次出一份生鸡蛋面或两份生米粉。先别急着煮，这里交的可是生的。两样都拿到手了，往陶锅里倒 100 mB 淡水，挑一份下锅，煮好拿空陶碗右键盛出来。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_noodle_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.051EA6F7628BA048.quest_desc: [
 		"机械动力与原版红石有较好的兼容，其中部分方块能够使用红石控制状态，还有一些功能较为简便的红石元件，例如简易的红石脉冲生成器和无线红石。关于这部分的内容建议查阅思索。"
 		"{image:kubejs:textures/quests/atlas/fac_link.png width:200 height:113 align:center fit:true}"
-		"在两个终端的上下两格分别放同样的物品，顺序也得一样。空手潜行右键，把离合器那边切成接收端，再去门口拉一下。"
+		"门口的拉杆旁放一个无线红石信号终端，离合器旁再放一个。两个终端上下两格放的物品和顺序都得一样。空手潜行右键，把离合器那边切成接收端，再去门口拉一下拉杆。"
 		"手上的遥控器也能配频。别让隔壁的门和你家电梯用上同一对物品。"
 		"{image:kubejs:textures/quests/atlas/fac_lever.png width:200 height:113 align:center fit:true}"
-		"要让机器看库存自己停，把存量转信器贴到仓库上，设好高低两条线。高线停料，低线再进料，就不会每用掉一个都开关一回。"
+		"要让机器看库存自己停，把存量转信器贴到仓库或储罐上，设好高低两条线。高线停料，低线再进料，就不会每用掉一个都开关一回。"
 		"{image:kubejs:textures/quests/atlas/fac_gauge.png width:200 height:113 align:center fit:true}"
 	]
 	quest.051EA6F7628BA048.title: "高阶红石控制"
@@ -308,15 +308,15 @@
 	quest.055FFAB83C1BE571.quest_desc: [
 		"动态结构控制器用于控制动态结构的上的机器，将其安装在动态结构上，对其右键即可控制动态结构上的机器是否运作。为其设置过滤可使其控制特定的机器。"
 		"{image:kubejs:textures/quests/atlas/jd_switches.png width:200 height:113 align:center fit:true}"
-		"无线红石遥控器可以手持直接操控已绑定的动态结构；想固定在讲台上遥控，必须先在地面上完成固定，再组装——物理结构内部的讲台无法完成固定。另外注意：物理结构反复拆装会让讲台弄丢遥控器的绑定数据，飞行器上请优先使用舵轮和驾驶台。"
 		"{image:kubejs:textures/quests/atlas/jd_switched.png width:200 height:113 align:center fit:true}"
+		"无线红石遥控器可以手持直接操控已绑定的动态结构；想固定在讲台上遥控，必须先在地面上完成固定，再组装——物理结构内部的讲台无法完成固定。另外注意：物理结构反复拆装会让讲台弄丢遥控器的绑定数据，飞行器上请优先使用舵轮和驾驶台。"
 	]
 	quest.055FFAB83C1BE571.title: "进阶动态结构"
 	quest.057BFABF2D5AED4C.quest_desc: [
 		"柴油发电机可以消耗生物柴油来发电。"
 		"留一块 3×5 的地，往上搭三层。用工程师锤敲正中那块发电机方块。两边底角进油，顶上横梁有三个接电口。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_layout.png width:200 height:113 align:center fit:true}"
-		"整台柴油发电机合计出 4,096 FE/t，三个口一起分。先把线接到还有空位的蓄电池，再从底下供油。没有地方收电，它宁可停着省油。"
+		"整台柴油发电机合计出 4,096 FE/t，三个口一起分。先把线接到还有空位的蓄电池，再把油管接到发电机这头左下角的左侧面，接右下角的右侧面也行。没有地方收电，它宁可停着省油。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_ports.png width:200 height:113 align:center fit:true}"
 		"普通生物柴油一桶能跑 250 刻。刚开张时，给挤压机和发酵机留点启动电，别把最后一滴油也烧光了。要带转轴，去找机械动力那边的柴油引擎。"
 	]
@@ -369,9 +369,9 @@
 	quest.075AE6BBAE11F698.title: "电力工学"
 	quest.075F00263E56C723.quest_desc: [
 		"你对挖矿的执着已经超越了矮人，你才是真正的矿业大亨。"
-		"&6宝石&r共9种，拿到手以后再切割。没错，黄铁矿也算。"
+		"&6宝石&r共9种，切割前记得先收进背包。没错，黄铁矿也算。"
 		"{image:kubejs:textures/quests/atlas/award_gemologist.png width:200 height:113 align:center fit:true}"
-		"&6矿物&r共16种。其中烟煤和褐煤是分开算的，和上图重复的矿物不需要再找一遍。"
+		"&6矿物&r共16种。其中烟煤和褐煤是分开算的，和上图重复的矿物不需要再找一遍。挖石盐层掉的盐可不算。拿探矿杖找「盐矿脉」，把矿物钻井钻出来的石盐拿进背包。"
 		"{image:kubejs:textures/quests/atlas/award_minerologist.png width:200 height:113 align:center fit:true}"
 		"&6金属锭&r共28种，脆钢、高碳钢之类的半成品也要经一下你的手。至于未知金属锭，想必各位多少都炼出来过几块。"
 		"{image:kubejs:textures/quests/atlas/award_metallurgist.png width:200 height:113 align:center fit:true}"
@@ -380,19 +380,19 @@
 	quest.075F00263E56C723.title: "&e挑战：矿业大亨"
 	quest.077923B370F52B53.quest_desc: [
 		"一个动力轴承，一个箱子，一个动力锯，两个移动式存储接口就能搭建一个简单的树场。如果你想要自动种树苗，还可以加上一个机械手。"
-		"{image:kubejs:textures/quests/atlas/jd_treearm.png width:200 height:113 align:center fit:true}"
+		"{image:kubejs:textures/quests/atlas/tfcr_jd_treearm_for_13_3.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/jd_portout.png width:200 height:113 align:center fit:true}"
 	]
 	quest.077923B370F52B53.title: "自动树场"
 	quest.077A6316F3122567.quest_desc: [
 		"获得钢之后，群峦的内容就剩的不多了，钢以上升级的金属并没有太广泛的用途。因此钢基本都用于建设沉浸动力的机械，当然，锻造黑钢红钢和蓝钢还是要很多钢的。"
-		"刚烧好一炉钢，先别全打成薄板。留 14 锭焊成 7 块双锭，做一座钢砧。"
+		"做钢砧要用 7 块钢双锭，记得留 14 锭钢。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_anvil_steel_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.077A6316F3122567.quest_subtitle: "完成了最大的挑战，后续的事情就比较简单了"
 	quest.077A6316F3122567.title: "第六章：章节目标"
 	quest.07A894FCB5BD3AFC.quest_desc: [
-		"锻铁炉每炼100 mB铸铁需要2份木炭。普通品质的赤铁矿每块含20 mB铁，拿5块试试。手上有铸铁锭的话也可以直接用一锭。"
+		"锻铁炉每炼100 mB铸铁需要2份木炭，能出一块生铁方坯。凑不满100 mB的零头就浪费了。普通品质的赤铁矿每块含20 mB铁，拿5块试试。手上有铸铁锭的话也可以直接用一锭。"
 		"炉门关好，把矿石和木炭从烟囱口扔进去，凑齐了才会变成一堆灰。只扔矿石进去是没反应的。"
 		"{image:kubejs:textures/quests/atlas/bloom_all.png width:200 height:113 align:center fit:true}"
 		"回到炉门前点火，等上半个游戏日。"
@@ -405,7 +405,7 @@
 	quest.081423E323406D0D.quest_desc: [
 		"不锈钢大锅只能配合烤炉底使用，可以批量执行一些陶锅的配方，具体可以查看EMI。"
 		""
-		"使用大锅的时候需要注意原料的配比，以及潜行右键盖上盖子才能让其工作。"
+		"料和水按配方放好，空手潜行右键，把锅盖盖上。"
 		"{image:kubejs:textures/quests/workshop/vatpair.png width:200 height:113 align:center fit:true}"
 		"比如煮鸡蛋，一颗蛋配 200 mB 淡水。所以倒了一桶水进去就干脆煮五个，省得下次换别的配方还得把水倒出来。"
 		"图中左边的锅盖好了，右边的还开着。煮鸡蛋锅温得高于 300°C，火小了得重新计时。"
@@ -431,7 +431,7 @@
 	quest.08C79C6017BF4193.quest_desc: [
 		"做保温层用的羊毛布要拿羊毛纱织，一块布需要16根羊毛纱。"
 		"{image:kubejs:textures/quests/atlas/ka_loom.png width:200 height:113 align:center fit:true}"
-		"有山羊毛皮也可以交任务，牛皮可不行。"
+		"有山羊毛皮也可以交任务，牛皮可不行。要做冷汗的缝纫台，还得织两块羊毛布，一共用32根羊毛纱。"
 	]
 	quest.08C79C6017BF4193.title: "保暖材料"
 	quest.08E78907ED01EFB3.quest_desc: [
@@ -465,22 +465,22 @@
 	quest.094D58277DD958E3.quest_desc: [
 		"在机械动力6.0中，机械动力新增了一套与ae类似的物流系统，你可以通过一系列物流设备搭建物流网络，在网络中存取物品，并实现例如下单合成、商店买卖、快递物流的功能。"
 		"{image:kubejs:textures/quests/atlas/jd_package.png width:200 height:113 align:center fit:true}"
-		"然后给两头接上锁链和货物蛙港。仓库叫 Dock，磨坊叫 Mill。写着 Mill 的包裹能自己跑到磨坊，这才算路通了。"
+		"仓库和磨坊各放一只箱子，各贴一台打包机。往仓库的箱子里放一根木棍，给打包机一个红石脉冲。包裹先自己拎过去，右键点磨坊那台打包机，看看木棍进没进箱子。再给两头接上锁链和货物蛙港。仓库叫 Dock，磨坊叫 Mill。挨着仓库的打包机放块告示牌，写上 Mill。往箱子里再补一根木棍，给个红石脉冲。写着 Mill 的包裹能自己跑到磨坊，这才算路通了。"
 		"{image:kubejs:textures/quests/atlas/jd_dispatch.png width:200 height:113 align:center fit:true}"
-		"最后给仓库打包机装仓储链接站，把仓储发报机连进来。你在磨坊下单，仓库负责发货。等第一根木棍送到，再想自动补货、配料和开店的事。"
+		"仓库里再放几根木棍，给打包机装仓储链接站，把仓储发报机连进来。你在磨坊下单，仓库负责发货。等订的木棍送到，再想自动补货、配料和开店的事。"
 	]
 	quest.094D58277DD958E3.title: "进阶物流"
 	quest.098B2C65DDD98688.quest_desc: [
 		"木材可以用于制作许多方块，有些需要木板的配合"
 		"{image:kubejs:textures/quests/atlas/ui_kit_lumber_zh_cn.png width:200 height:113 align:center fit:true}"
-		"把其中 4 块摆成 2×2，才是一整块「橡木木板」。要做工作台，就锯两根原木，凑 4 块木板。木板做多了还可以用锯拆回 4 块木材。"
+		"拿橡木打个比方，从锯好的木材里取 4 块摆成 2×2，才是一整块「橡木木板」。要做工作台，就锯两根同种原木，凑 4 块同种木板。木板做多了还可以用锯拆回 4 块木材。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_plank_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.098B2C65DDD98688.title: "木材"
 	quest.099A619313B81629.quest_desc: [
 		"在入手它的那一刻，你应该就知道这是群峦传说mod的攻略书了——毕竟他上面就写着群峦传说四个字。"
 		""
-		"手持这本书右击，或者直接点物品栏旁边那本书的图标都能打开。"
+		"手持这本书右击，或者直接点物品栏右侧温度计下方的棕色书本图标都能打开。"
 		""
 		"你可以在书中搜索条目，只要在任意篇章下打字搜索即可。"
 		""
@@ -537,7 +537,7 @@
 	quest.0AD32C7C666A7387.quest_desc: [
 		"手持 5 份耐火黏土右键，掏空中间三列，最底下那行别动。"
 		"{image:kubejs:textures/quests/atlas/ui_crucible_zh_cn.png width:200 height:113 align:center fit:true}"
-		"头一个坩埚拿去合高炉了，记得再烧一个放在高炉下面接铁水。"
+		"坩埚烧好才算数。头一个拿去合高炉了，记得再烧一个放在高炉下面接铁水。"
 		""
 		"坩埚是群峦原版最高阶的冶金方块，需要被放置在木炭炉上以使用。坩埚有九个冶炼槽，能够储存4000mb熔融金属。它的温度继承自其下方木炭炉的温度，也同样可以通过风箱加热到炽白。"
 		"{image:kubejs:textures/quests/atlas/melt_pot.png width:200 height:113 align:center fit:true}"
@@ -603,18 +603,18 @@
 		"{image:kubejs:textures/quests/atlas/kb_burp.png width:200 height:113 align:center fit:true}"
 		"要想使饱嗝花工作，只需要将硫磺（粉状）放置在饱嗝花后面（比较宽的那一面），之后它会缓慢进行充能。在充能完毕之后它会发出一声饱嗝声并尝试转化它面前的方块。"
 		"{image:kubejs:textures/quests/atlas/kb_burp_coal.png width:200 height:113 align:center fit:true}"
-		"饱嗝花可以将木炭堆转化成诅咒煤堆，将下界砖转化成狱岩砖，以及增加灵魂耕地的“腐烂”营养值。"
+		"饱嗝花可以将木炭堆转化成诅咒煤堆，将下界砖块转化成狱岩砖，以及增加灵魂耕地的“腐烂”营养值。"
 	]
 	quest.0BF37DE9318ADB2A.quest_desc: [
 		"将钢、镍和铬按照一定比例混合就可以得到不锈钢。"
 		""
-		"做温室或太阳能干燥器，可以先熔这一炉。五锭钢、两锭铬、一锭镍，够浇八锭不锈钢。"
+		"做不锈钢温室或太阳能干燥器，可以先熔这一炉。五锭钢、两锭铬、一锭镍，够浇八锭不锈钢。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_stainless_steel_grid_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_avg_stainless_steel_mix_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.0CF4459CAC90B58C.quest_desc: [
 		"吹制玻璃和玻璃板比较简单，但吹制其他的玻璃制品就很复杂了，需要按顺序执行特定的工序，具体的工序可以通过EMI查询。"
-		"拿二氧化硅玻璃瓶举个例子。吹管装上二氧化硅玻璃配料，加热到 480°C 以上。接下来主手一直拿着吹管，换副手就行。"
+		"拿二氧化硅玻璃瓶举个例子。吹管装上二氧化硅玻璃配料，加热到超过 480°C。接下来主手一直拿着吹管，换副手就行。"
 		"&6吹&r　副手清空，平视前方，按住右键完成一次。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_blow_zh_cn.png width:200 height:113 align:center fit:true}"
 		"&6挤压&r　副手换群峦的「夹钳」，再按住右键做一步。"
@@ -628,7 +628,7 @@
 		"可以把以后打算养的动物先圈在家附近，省得要养了又满世界去找。"
 		""
 		"可驯化的动物在你潜行看向它时会显示亲密度，哺乳动物需要至少两格高来困住，禽类则需要四格。"
-		"{image:kubejs:textures/quests/atlas/barn_wool.png width:200 height:113 align:center fit:true}"
+		"{image:kubejs:textures/quests/atlas/tfcr_barn_wool_for_10_4.png width:200 height:113 align:center fit:true}"
 		"完成该任务以解锁“畜牧指南”支线章节。"
 	]
 	quest.0CFD282963A88F95.quest_subtitle: "此乃可持续发展"
@@ -636,15 +636,15 @@
 	quest.0D2A81C985754D33.quest_desc: [
 		"醋由酒和水果在大桶中密封得到，每个水果对应250mb的酒。"
 		"{image:kubejs:textures/quests/atlas/ui_liquid_sour_zh_cn.png width:200 height:113 align:center fit:true}"
-		"如下图，一个苹果泡在250mB群峦啤酒里，密封7200刻就能得到醋。要装满一木桶就放4个苹果，倒一木桶啤酒。"
-		"酿好记得用空木桶舀一桶醋出来交任务。调卤水也得用醋，可以多酿点。"
-		"上一步卤渍好的8个马铃薯正好用一木桶醋。放进大桶里，密封3600刻，每个消耗125mB醋。"
+		"如上图，一个苹果泡在250mB群峦啤酒里，密封7200刻就能得到醋。要装满一木桶就放4个苹果，倒一木桶啤酒。"
+		"酿好了用空木桶舀一桶醋出来。照书里整桶兑卤水的做法，8个马铃薯从卤渍做到浸醋保存得备三木桶醋，调卤水、酸渍、浸醋各一桶。最后一桶不会用掉。"
+		"卤渍好的8个马铃薯正好用一木桶醋。放进大桶里，密封3600刻，每个消耗125mB醋。"
 		"{image:kubejs:textures/quests/atlas/ui_liquid_acid_zh_cn.png width:200 height:113 align:center fit:true}"
 		"左边是醋，右边写着&6酸渍&r。等你取出来，马铃薯上会多一个「酸渍」，腐坏速度减半。新鲜的肉、鱼、水果和蔬菜也可以这么做。要是泡进醋里没反应，看看漏没漏掉卤渍这一步。"
 	]
 	quest.0D2A81C985754D33.title: "酸渍"
 	quest.0D35BFD32CAB74BD.quest_desc: [
-		"是的，还是砧，要想加工金属就离不开砧，所以再准备14个铁锭吧。"
+		"是的，还是砧，要想加工金属就离不开砧，所以再准备14个锻铁锭吧。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_anvil_wrought_zh_cn.png width:200 height:113 align:center fit:true}"
 		"换上新砧。要做鼓风口和锻铁薄板，青铜砧都差一级。"
 	]
@@ -652,7 +652,7 @@
 	quest.0E650687F02D8523.quest_desc: [
 		"魂火灯能够有效抵挡高温，帮助你在地狱畅行无阻。"
 		"{image:kubejs:textures/quests/atlas/hut_soul.png width:200 height:113 align:center fit:true}"
-		"魂火灯需要消耗燃料，其燃料为在地狱生长的灵魂豆芽。环境越热消耗燃料越多。"
+		"在地狱里找这种顶上泛蓝的植物，采下来的灵魂豆芽就是魂火灯的燃料。环境越热消耗燃料越多。"
 		"{image:kubejs:textures/quests/atlas/hut_lamp.png width:200 height:113 align:center fit:true}"
 		"将魂火灯放在主或副手将提供一个9*9的光环，最多能把光环内的实体温度降低至过热上限低一度。"
 		"{image:kubejs:textures/quests/atlas/ui_lay_flask_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -703,20 +703,20 @@
 	]
 	quest.0F5B2728A7868BC3.title: "动力设备"
 	quest.0F66B28732EAA8C5.quest_desc: [
-		"拿到青铜、铋铜或黑铜的制品就能解锁这一章。90 mB铜加10 mB锡正好够炼一锭青铜。"
+		"青铜、铋铜、黑铜任选一种，拿到一锭就能解锁这一章。薄板、双锭和工具也算。90 mB铜加10 mB锡正好够炼一锭青铜。"
 		"{image:kubejs:textures/quests/atlas/ui_bronze_pour46_zh_cn.png width:200 height:113 align:center fit:true}"
 		"黄铜不算，留着做机械动力的东西吧。"
 	]
 	quest.0F66B28732EAA8C5.title: "三种青铜，挑一种"
 	quest.0F97AEAD57E3CC06.quest_desc: [
-		"&6第一次过门&r　先在主世界装满水袋，放进冰箱，用雪球或冰制冷。临走取出放进快捷栏，盯住体温。水袋渐渐回温，趁还能降温就往回走。合成时沿工作台左下到右上的斜线放皮革、皮革、线，一次做两只。"
+		"作为一个充满熔岩的地方，下界理所当然地非常炎热。如果在没有任何准备的情况下进入下界，极高的气温会让你在短时间内中暑、脱水，最后死亡。第一次去可以带上&6水袋&r。"
 		"{image:kubejs:textures/quests/atlas/kb_heat.png width:200 height:113 align:center fit:true}"
-		"左边的水袋用来降温，中间是魂火灯，右边是它的燃料灵魂豆芽。第一次遇上豆芽，记得带些回家。"
-		"&6做盏灯&r　蓝冰外围满 8 颗宝石，做成海洋之心。把它放在工作台正中，左右放铁锭，上放金粒，下放锁链。"
-		"&6加燃料&r　在物品栏用鼠标拿起灵魂豆芽，右键点灯。每次添 4 点，上限 64。把灯拿在副手，热得超过耐受上限才会启动。灯能降温，还得另带水喝。"
+		"在工作台上从左下到右上依次放皮革、皮革和线，一次能做两只。装满水放进冰箱，用雪球或冰降温，临走再拿出来放在快捷栏里。水会慢慢回温，记得给回程留点时间。"
+		"左边是水袋，中间是&6魂火灯&r，右边是给灯用的灵魂豆芽。用 8 颗宝石围着蓝冰合成海洋之心，把它放在工作台正中，左右放铁锭，上面放金粒，下面放锁链。"
+		"在物品栏里拿起灵魂豆芽右键魂火灯，每次加 4 点燃料，最多 64 点。灯拿在&6副手&r，体温超过耐受上限才会起作用。喝的水还得另外带。"
 	]
 	quest.0F97AEAD57E3CC06.quest_subtitle: "一失足成火男"
-	quest.0F97AEAD57E3CC06.title: "过门前先降温"
+	quest.0F97AEAD57E3CC06.title: "事先准备：温度"
 	quest.0F9D093B94BB5654.quest_desc: [
 		"制作陶器需要用到黏土。河边看着跟普通草地没什么区别，等你在旁边铲掉一格就知道下面藏着什么了。"
 		"{image:kubejs:textures/quests/atlas/clay_finder.png width:200 height:113 align:center fit:true}"
@@ -748,9 +748,9 @@
 	]
 	quest.1005BE3C28B3739A.quest_subtitle: "绝不漏水"
 	quest.10177654911AEBF1.quest_desc: [
-		"最强大的燃料之一，燃烧温度高的同时燃烧时间也不错，由铁器时代后将两种煤炭放进焦炉制得。"
+		"最强大的燃料之一，燃烧温度高的同时燃烧时间也不错。到了铁器时代，往焦炉里放 16 份烟煤或 16 份褐煤就能制得。"
 		"{image:kubejs:textures/quests/atlas/heat_coke.png width:200 height:113 align:center fit:true}"
-		"左边是焦炭，中间是焦炭块。放进木炭炉都能烧到 1550 ℃。块能烧得久，炉子却不会更热。右边那份得下界才有。"
+		"左边是任务要的焦煤，中间是焦炭块。放进木炭炉都能烧到 1550 ℃。块能烧得久，炉子却不会更热。右边那份得下界才有。"
 		"熔点够不着就装风箱。群峦高炉的燃料格仍然只认木炭。"
 	]
 	quest.102E427D31CED155.quest_desc: [
@@ -771,9 +771,9 @@
 	quest.1059656A3A30BD26.title: "寻找高岭土"
 	quest.105AB4CF8D7237F4.quest_desc: [
 		"传送带能够以掉落物的形式运送物品，有水平、竖直、抽取、卸货和分流的形态。"
-		"这条是沉浸工程的传送带，不用接轴。先铺三格，让箭头朝同一边。"
+		"沉浸工程的传送带既不用电也不用接轴，缺点是物流速度太慢且掉落物形式的物流一言难尽。"
 		"{image:kubejs:textures/quests/atlas/net_conveyor.png width:200 height:113 align:center fit:true}"
-		"在起点丢一块石头，跟着它走一遍。倒着走就查箭头，到了头掉地上就查接货的箱子。先别整组往上扔，停在地上的东西放久了会消失。"
+		"任务只要一条普通的水平传送带。想看看它怎么送货，可以铺上三格试试，箭头都朝着收货的箱子。扔块石头上去，看看能不能进箱子。要是掉在地上，放久了一样会消失。"
 	]
 	quest.1061F636FD641E92.quest_desc: [
 		"锻造锻铁需要大量的木炭作为支持，如果你的木炭太少，我建议你先去多准备一些。"
@@ -787,7 +787,7 @@
 		"{image:kubejs:textures/quests/atlas/stock.png width:200 height:113 align:center fit:true}"
 		"图中从左到右分别堆了4根、8根和16根原木。泥上面放不了原木堆。"
 	]
-	quest.10C0DBCBA961CB05.title: "原木怎么堆"
+	quest.10C0DBCBA961CB05.title: "原木的储存"
 	quest.10E7BA2131CC0264.quest_desc: [
 		"时钟轴承能同时识别其前方的两个粘连区域，并将其视作时针和分针。"
 		"时钟轴承朝外，紧贴它的短针当时针。沿同一根轴线往外再接一根长针当分针。两根针分别粘，千万别让两个胶框重叠。"
@@ -796,7 +796,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_minute.png width:200 height:113 align:center fit:true}"
 	]
 	quest.119CEDE0A8B2E7F2.quest_desc: [
-		"从左往右，冰、浮冰、蓝冰。冬天可以去河上找第一种。只捡到雪块也有办法。"
+		"从左往右，冰、浮冰、蓝冰。想把河面的冰整块带回来，镐上得有精准采集。浮冰和蓝冰拿钢镐就能挖。等不到冬天就用雪块做。"
 		"{image:kubejs:textures/quests/atlas/hut_drift.png width:200 height:113 align:center fit:true}"
 		"&b搅拌&r　4 个雪块加 1,000 mB 淡水，放进工作盆里搅出 4 块冰。"
 		"&b冲压&r　没有搅拌器，用动力冲压机把工作盆里 9 个雪块压成 1 块冰。"
@@ -839,7 +839,7 @@
 		"四份原生铜粉末能合成一个矿块，四个矿块又能合成一个团矿。"
 		"{image:kubejs:textures/quests/atlas/ui_box_com_pel_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_box_com_bri_zh_cn.png width:200 height:113 align:center fit:true}"
-		"这么一来，一锭铜就只占两个格子了，一个团矿80 mB加一个矿块20 mB。"
+		"往小缸里放一个团矿（80 mB）和一个矿块（20 mB），正好够浇一锭铜。"
 	]
 	quest.13FE245B80FF492C.title: "压缩铜粉"
 	quest.140CA6C75C16C942.quest_desc: [
@@ -863,11 +863,11 @@
 	quest.144A45B3C280CA58.quest_desc: [
 		"卤水由咸水与醋混合得到，混合比例为9:1。"
 		""
-		"往大桶里倒9木桶咸水，再倒一木桶醋。拿空木桶舀一桶&6卤水&r出来。"
+		"还没酿醋的话，往群峦大桶里倒一木桶群峦啤酒，放4个新鲜苹果，密封7200刻。拿木桶舀出醋，倒进另一个装了9木桶咸水的大桶里。这样能兑出10木桶&6卤水&r，先舀一木桶出来。"
 		"{image:kubejs:textures/quests/atlas/ui_liquid_brine_zh_cn.png width:200 height:113 align:center fit:true}"
 		"每卤渍一份食物消耗125mB卤水，刚才舀出来的这一桶正好够8个马铃薯。另找个空大桶把卤水和马铃薯放进去，密封3600刻。"
 		"卤渍好拿出来一看，保质期怎么没变？还差一步，接下来该泡醋了。"
-		"要做熏肉的话，把马铃薯换成新鲜的生肉，卤渍好就可以挂到羊毛线上。拿盐和生肉合成只能得到「抹盐」的肉，这样挂不上去。"
+		"要做熏肉的话，把马铃薯换成新鲜的生肉，卤渍好就可以挂到羊毛纱上了。拿盐和生肉合成只能得到「抹盐」的肉，这样挂不上去。"
 	]
 	quest.144A45B3C280CA58.title: "卤水和卤渍"
 	quest.1450C76C168E8678.quest_desc: [
@@ -937,15 +937,15 @@
 		"装好谷粒，把槽摆在牲口身边。木槽各方向够得着 5 格，单槽喂食上限能调到 8，三个并排接成大槽能调到 32。打开界面，看看「今日已喂」。"
 		"{image:kubejs:textures/quests/atlas/ka_trough.png width:200 height:113 align:center fit:true}"
 		"&6留种要看开关&r　想添小羊，打开「允许繁殖」。关掉只管以后从这个槽吃的饭，已经怀上的照生。「照顾幼崽」开着，小家伙吃饭就不占喂食名额。"
-		"喂过羊，别忘了把木喂食槽放进背包，再回来打个勾。"
+		"把木喂食槽放进背包，读完这页再打个勾。"
 	]
 	quest.14B2CA889CED1685.title: "喂食"
 	quest.14B52DDE8430672C.quest_desc: [
-		"木材在配方上代替了木板，由原木与锯合成得到四个。"
+		"木材在配方上代替了木板，由原木与锯合成得到八个。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_lumber_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1597FFAC1D8851E8.quest_desc: [
-		"从滚筒背面接木轴。停转才能装料和取肥，装完就让它一直转。半路停下来，已经等的时间要重算。"
+		"从滚筒背面接木轴。停转才能装料和取肥。可以在轴上接个木离合器，给它红石信号就能停。装完撤掉信号，让滚筒一直转。半路停下来，已经等的时间要重算。"
 		"{image:kubejs:textures/quests/atlas/jd_tumbler.png width:200 height:113 align:center fit:true}"
 		"头一锅用 8 单位绿料、8 单位褐料就够了。看的是单位数，一件原料可能算好几份。两种料差到 10 单位就会腐烂，鱼和骨头也别一股脑往里塞。"
 		"装够 16 单位出 1 份，24 单位出 2 份，装满 32 单位出 3 份。少于 16 单位，转得再快也白搭。"
@@ -958,7 +958,7 @@
 	]
 	quest.15D5737B671A7F2A.title: "矿车"
 	quest.15E83F8A71435163.quest_desc: [
-		"先断电。电源的一头接开关，开关接灯泡，灯泡空着的那头再接回电源。"
+		"先量量电源两端的电压，太高容易烧坏灯泡。断电后再接线。电源的一头接开关，开关接灯泡，灯泡空着的那头再接回电源。"
 		"{image:kubejs:textures/quests/atlas/ee_switch_off.png width:200 height:113 align:center fit:true}"
 		"合闸。图里黄点绕了一整圈，灯也亮了。要是你的灯没反应，就顺着这圈线找，尤其看看最后那根回线接了没有。"
 		"{image:kubejs:textures/quests/atlas/ee_switch_on.png width:200 height:113 align:center fit:true}"
@@ -1028,7 +1028,7 @@
 		""
 		"把鼠标移到任务目标上就可以看到具体的要求。"
 		"{image:kubejs:textures/quests/atlas/ui_mouse_grape_zh_cn.png width:200 height:113 align:center fit:true}"
-		"例如图中这个任务，四种葡萄汁随便装满一木桶就可以了，得有1000 mB。"
+		"例如图中这个任务，四种葡萄汁任选一种，往木桶里装 1000 mB 就行了。"
 	]
 	quest.17B4BC82A921F900.quest_subtitle: "常回来看看"
 	quest.17B4BC82A921F900.title: "任务书"
@@ -1063,12 +1063,12 @@
 	]
 	quest.183EEF139E3C4BCC.quest_subtitle: "给厨锅提供热源"
 	quest.18653925561A463A.quest_desc: [
-		"脱粒机是一种将谷物穗加工成谷物粒和干草的机器，其产量是小刀脱粒的两倍。"
-		"整穗小麦先别拿小刀划。照手册搭好 3×3×3 的脱粒机，工程师锤敲正面中间的轻型工程块。"
+		"脱粒机是一种将谷物穗加工成谷物粒和干草的机器，其谷粒产量是小刀脱粒的两倍，还具有能够自动化的输入和输出接口。"
+		"搭建方式详见工程师手册。这个 3×3×3 的结构搭好以后，用工程师锤右键正面中间的轻型工程块。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_thresher_layout.png width:200 height:113 align:center fit:true}"
-		"插上电，往顶部接漏斗、滑道或卸货传送带。试投一穗没腐烂的小麦，80 刻花 6,400 FE，能收 2 份小麦粒和 4 份干草。"
+		"顶部可以接漏斗、滑道或卸货传送带。以小麦为例，接上电，放入一穗没腐烂的小麦，80 刻后就能得到 2 份小麦粒和 4 份干草，耗电 6,400 FE。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_thresher_feed.png width:200 height:113 align:center fit:true}"
-		"已经脱过粒的直接送磨粉机。谷粒还会腐烂，别让它堵在路上。"
+		"脱下来的谷粒还是会腐烂的，接到磨粉机上就省得自己搬了。"
 	]
 	quest.18653925561A463A.quest_subtitle: "摇 摇 晃 摇"
 	quest.18653925561A463A.title: "脱粒机"
@@ -1098,7 +1098,7 @@
 		"如前文所述，齿轮箱用于延长传动杆的连接距离，同时它还可以将动力分散到其他三个面上。"
 		"拿群峦锤右键要接杆的那一面。来力的面敲一下，出力的面也得敲一下。够不着背面？潜行敲正面就能改背面。"
 		"{image:kubejs:textures/quests/atlas/jd_holes.png width:200 height:113 align:center fit:true}"
-		"直角转弯就开相邻两面。想再接一根往上走，得看箱子里还有没有位置。东西、南北、上下这三条轴线，一个箱子只能用其中两条。"
+		"直角转弯就开相邻两面。比如从西面进、北面出，想再往上接就得另加一个齿轮箱。东西、南北、上下这三条轴线，一个箱子只能用其中两条。"
 		"{image:kubejs:textures/quests/atlas/jd_elbow.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1920E4FABD8DC5AD.title: "齿轮箱"
@@ -1120,7 +1120,7 @@
 	quest.19908A9AD562B70D.quest_subtitle: "便宜也有便宜的道理"
 	quest.19908A9AD562B70D.title: "铜质机动装具"
 	quest.19D7E7F1F554DB6E.quest_desc: [
-		"钢的下一级金属是黑钢，这需要镍和黑铜，也就是镍、铜、银、金四种金属的参与。"
+		"钢的下一级金属是黑钢，这需要镍和黑铜，也就是镍、铜、银、金四种金属的参与。三锭铜、一锭金、一锭银，刚好配五锭黑铜。镍留着下一炉配脆钢。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_black_bronze_grid_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.19D7E7F1F554DB6E.title: "镍和黑铜"
@@ -1144,7 +1144,7 @@
 	quest.1A55D63A9A97B3C0.quest_desc: [
 		"将生石灰与淡水在大桶中混合即可得到石灰水，两原材料比例为 1 份比 500 mB。直接用助焊剂也可以。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_lime_vol_zh_cn.png width:200 height:113 align:center fit:true}"
-		"一木桶淡水配两份，调好以后拿空木桶舀出来。"
+		"一木桶淡水配两份，调好以后拿空木桶舀满，等任务亮了再把石灰水倒回大桶。"
 		"放 1 张大块兽皮，密封 7,200 刻，得到「大块浸泡皮革」。还余下 500 mB 石灰水，正好再泡一张大的。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_soak_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
@@ -1162,18 +1162,18 @@
 	quest.1A8A48BED6032904.title: "孔雀石"
 	quest.1AA27925AD62B190.quest_desc: [
 		"火成喷出岩由地表的熔岩冷却形成，一般在一片区域的岩层顶部或海床中出现。世界上分布着四种火成喷出岩：分别是流纹岩、玄武岩、安山岩、英安岩。"
+		"{image:kubejs:textures/quests/atlas/extrusive.png width:200 height:113 align:center fit:true}"
 		""
 		"火成侵入岩由地壳内的熔岩冷却形成，一般在地底深处出现。世界上分布着三种火成侵入岩，分别是花岗岩、闪长岩和辉长岩。"
 		"{image:kubejs:textures/quests/atlas/intrusive.png width:200 height:113 align:center fit:true}"
 		"沉积岩是由地表物质堆积或沉积形成的，一般为一块区域岩层的最顶层。世界上分布着七种沉积岩，分别是页岩、黏土岩、石灰岩、砾岩、白云岩、燧石岩、白垩岩。"
-		"{image:kubejs:textures/quests/atlas/extrusive.png width:200 height:113 align:center fit:true}"
 		"变质岩是由上述三种岩石经过一种名为变质作用的过程形成的，一般在每种岩石所对应的上述三种岩石的下方出现。世界上分布着六种变质岩，分别是石英岩、板岩、千枚岩、片岩、片麻岩、大理岩。"
 		""
 		"不同的岩石中包含着不同的矿石，有些矿石甚至只会在特定的岩石中生成，要想快速的挖到想要的矿物，就需要记住矿物和岩石的关系，后面的任务中也会标注出矿石与岩石种类之间的关系。"
 	]
-	quest.1AA27925AD62B190.title: "捡块石头认地层"
+	quest.1AA27925AD62B190.title: "地质"
 	quest.1AB737C31EDC08D5.quest_desc: [
-		"曲轴需要钢才能使用，用于驱动另外的一些设备。曲轴的工作需要手持钢棒对曲轴右键，动力从曲轴的背面输入，从曲轴的左面由钢棒输出，连接曲轴的设备需要放置在曲轴左侧距离曲轴一格的位置。"
+		"曲轴需要钢才能使用。手持钢棒右键曲轴，动力从背面的木轴传进来。照图这个方向看，钢棒往右伸出一格，风箱或钢泵就贴着钢棒的另一头放。"
 		"{image:kubejs:textures/quests/atlas/jd_crank.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/jd_rod.png width:200 height:113 align:center fit:true}"
 	]
@@ -1186,7 +1186,7 @@
 	quest.1AE74184E202E553.title: "任务类型与阶段"
 	quest.1AF92C46694147BF.quest_desc: [
 		"手推磨磨碎碱化玉米就可以得到玛萨面粉了，它跟其他面粉一样需要制成面团。"
-		"一份碱化玉米能磨四份粉。这四份粉分四格放，加一桶淡水合成八份面团，只用掉 100 mB 水。"
+		"一份碱化玉米能磨四份粉。这四份粉分四格放，再放一只装了淡水的陶壶，合成八份面团要 100 mB 水。用木桶也行，不过哪怕装满一桶，拿回来的也是空桶。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_masa_jug_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1B05E693BBFE6443.quest_desc: [
@@ -1199,7 +1199,7 @@
 	quest.1B29C064B62C5CCE.quest_desc: [
 		"群峦动力的动力源十分简易：水车和风车。"
 		""
-		"水车和叶片是可选目标。找个合适的地方，选一种试转，再回来打勾。"
+		"水车和叶片是可选目标。试转要用木轴。拿两根同种去皮原木，左右夹一份群峦胶水就能做出 4 根。找个合适的地方，选一种试转，再回来打勾。"
 		"&6住在河边&r　木轴横着伸到河面上方，离水面一两格。把水车装到轴头，给轮子留一整片 5×5 的位置。让河水顺着轮子下沿流，别把轴心淹了。"
 		"{image:kubejs:textures/quests/atlas/jd_river.png width:200 height:113 align:center fit:true}"
 		"自己倒桶水挖条沟，群峦木水车吃不上劲。找有流向的天然河水，水流横过叶片才有用。"
@@ -1209,7 +1209,7 @@
 	]
 	quest.1B29C064B62C5CCE.title: "动力源"
 	quest.1B4770643123E26F.quest_desc: [
-		"骑乘动物有马、驴和骡子三种，三种都吃谷物和水果，但不会吃腐烂的。"
+		"马、驴和骡子都能骑，也都吃谷物和水果，但不会吃腐烂的。"
 		"成年后亲密度超过 15% 就可以空手右键骑上去认主了。想自己控制方向还得装个鞍。"
 		"{image:kubejs:textures/quests/atlas/barn_rides.png width:200 height:113 align:center fit:true}"
 		"&6剪一张鞍&r　拿皮革打开裁剪界面，上下两排各只留正中一格，中间三排全留。驴和骡子还能驮木箱或群峦大桶。"
@@ -1224,22 +1224,22 @@
 	quest.1B4D5C533AA2E5AF.title: "勘探石墨"
 	quest.1BEFEAB3F8B3817A.quest_desc: [
 		"西红柿可以用来制作番茄酱和莎莎酱。"
-		"蒜留给番茄酱，香菜留给莎莎酱。两样都得加盐。"
+		"蒜留给番茄酱，香菜留给莎莎酱。两样都得加盐。拿陶碗对着空气右键，放进熟米饭和西红柿，还能拌碗沙拉。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_vegetable_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1BFBC2F00C7974E8.quest_desc: [
-		"破坏果树叶方块即可得到果树叶子，果树叶子只能用来做干燥垫。"
+		"空手打掉红苹果树的树叶，每格有一半的机会掉果树叶子，做干燥垫用得上。拿剪刀剪或者用精准采集，反倒拿不到做垫子的叶子。"
 		"{image:kubejs:textures/quests/atlas/farm_branch.png width:200 height:113 align:center fit:true}"
 		"拿 3 片果树叶子横着摆一排，做一张干燥垫。想要树苗就得换斧头去砍侧枝了。"
 	]
 	quest.1C1BC469151DF73C.quest_desc: [
-		"在水边挖条小水沟，装水车时让轴朝着作坊。先别接机器，看看水往哪儿流。"
+		"水车和大水车是最便宜的应力源，但它们对放置环境很挑剔。"
 		"{image:kubejs:textures/quests/atlas/drv_stream.png width:200 height:113 align:center fit:true}"
-		"水从轮子底下流过去就能带它转。要是两边的水往相反方向推，先堵掉一边试试。"
+		"在水边挖一条小沟，轴朝着作坊，水从轮子底下流过去就能带着水车转。要是两边的水往相反的方向推，堵掉一边试试。"
 		"{image:kubejs:textures/quests/atlas/drv_wheel.png width:200 height:113 align:center fit:true}"
 		"在轮轴上接转速表，戴护目镜对着表看。这条小水沟只带出 3 转/分。在 64 格范围内，水车要找到 512 格水源才算大水体。流过来的水不算水源。"
 		"{image:kubejs:textures/quests/atlas/ui_mech_water_speedometer_zh_cn.png width:200 height:113 align:center fit:true}"
-		"大水车占的地方更大，基础转速只有小水车的一半。看实际读数再决定怎么配齿轮。"
+		"大水车占的地方大些，基础转速只有小水车的一半。"
 	]
 	quest.1C1BC469151DF73C.quest_subtitle: "动力磨坊"
 	quest.1C1BC469151DF73C.title: "水车"
@@ -1271,27 +1271,27 @@
 		"{image:kubejs:textures/quests/atlas/ui_pickaxe_head_mold_zh_cn.png width:200 height:113 align:center fit:true}"
 		"目前推荐制作的模具有：镐、斧、锭、锯、凿、勘矿镐"
 	]
-	quest.1D8A3B061E9F7EA8.title: "给铜留个模子"
+	quest.1D8A3B061E9F7EA8.title: "继续制陶"
 	quest.1D8D0D09087A335F.quest_desc: [
 		"木桶的容量为 1000 mB。拿三块木材摆成 V 字就可以做一个。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_bucket_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6换种液体先倒空&r　用空木桶右键森罗酒馆的果盆也能取汁。要交葡萄汁那页，先踩足 8 份同色葡萄，舀满一木桶再去交。"
-		"别指望拿木桶在地上倒出新水源，搬熔岩也另找耐热容器。"
+		"木桶还可以用来舀森罗酒馆果盆里的果汁。8 份同色葡萄刚好能装满一桶。换种果汁之前，得先把木桶里的果汁&6倒干净&r。"
+		"木桶倒不出新的水源，也装不了熔岩。要把水带到下界去，可以装进群峦大桶里密封。"
 	]
 	quest.1DAD44FCD6E74DC0.quest_desc: [
 		"群峦传说的伤害类型分为三种：穿刺、斩击和打击。"
 		""
-		"穿刺伤害由尖锐的物品造成，如长矛、刀和箭矢，蜘蛛也会造成穿刺伤害。僵尸对穿刺伤害的抗性较低，而骷髅完全免疫穿刺伤害。"
-		"{image:kubejs:textures/quests/atlas/ui_card_hammer_wide_zh_cn.png width:200 height:113 align:center fit:true}"
+		"穿刺伤害由尖锐的物品造成，如标枪、刀和箭矢，蜘蛛也会造成穿刺伤害。僵尸对穿刺伤害的抗性较低，而骷髅完全免疫穿刺伤害。石标枪换成红钢标枪，扎在没穿甲的靶子上，伤害从3涨到了13.5。扎骷髅？还是0。"
 		"斩击伤害由锋利的物品造成，如剑和斧头，大型掠食者也会造成斩击伤害。苦力怕对斩击伤害的抗性较低。"
 		""
-		"打击伤害由钝器造成，如锤子和狼牙棒，僵尸的攻击造成打击伤害且他们对打击伤害有抗性，不过骷髅更容易受到打击伤害。"
+		"打击伤害由钝器造成，如锤子和狼牙棒，僵尸的攻击造成打击伤害且他们对打击伤害有抗性，不过骷髅更容易受到打击伤害。拿铜锤试试，等攻击蓄满了再敲，一下就能打掉骷髅7点血。"
+		"{image:kubejs:textures/quests/atlas/ui_card_hammer_wide_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1DAD44FCD6E74DC0.title: "伤害类型"
 	quest.1DD8C59B7FC94A8A.quest_desc: [
 		"温室中种植作物需要用到种植盆，不同种植盆能够种植的作物不同，种子自己会告诉你对应的种植盆。"
 		""
-		"图里的五种盆都得做。喷壶是选做，温室里装好了洒水器就省了。做大号种植盆用5块红砖和1份堆肥，下排摆满砖，上排两头放砖，中间放堆肥。喷壶用空木桶、装有一木桶淡水的容器和一块木材合成。"
+		"大号、四槽、盆栽、格子和悬挂这五种盆各做一个，水培种植盆另算。喷壶是选做，温室里装好了洒水器就省了。做大号种植盆用5块红砖和1份堆肥，下排摆满砖，上排两头放砖，中间放堆肥。喷壶用空木桶、装有一木桶淡水的容器和一块木材合成。"
 		"{image:kubejs:textures/quests/atlas/ka_potswide.png width:200 height:113 align:center fit:true}"
 		"&6从左数&r　大号种植盆种番茄或小麦，四槽种植盆种胡萝卜、大蒜、大豆，盆栽种植盆养苹果树或可可树。格子种植盆种葡萄或黑莓，悬挂的种植盆种香蕉、西瓜或南瓜。"
 		"&6水稻和蔓越莓另算&r　图里的水培种植盆得在正下方接通供水管，光靠喷壶可不行。"
@@ -1316,8 +1316,8 @@
 	]
 	quest.1DFF940337685C7D.title: "泡水"
 	quest.1E66BAB348387E16.quest_desc: [
-		"如果你在用普通堆肥桶堆肥的时候放入了肉、骨头或骨粉就会生成腐烂的堆肥，这会立刻杀死你的农作物。"
-		"空手潜行右键就可以清出来。"
+		"如果你在用普通堆肥桶堆肥的时候放入了肉、骨头或骨粉就会生成腐烂的堆肥，拿它右键点作物，作物就会立刻枯死。"
+		"空手潜行右键堆肥桶就可以清出来。"
 		"真想拿它留种，挑一株已经长熟的小麦。让它枯死，再打掉，能得 1–3 粒种子。未熟就弄死可就白等了。"
 		"{image:kubejs:textures/quests/atlas/farm_spoiled.png width:200 height:113 align:center fit:true}"
 	]
@@ -1362,14 +1362,14 @@
 		"{image:kubejs:textures/quests/atlas/ui_calendar_zh_cn.png width:200 height:113 align:center fit:true}"
 		"这里的一天是24分钟，而且日出日落的时间会随季节和纬度变化：夏天日长夜短，冬天日短夜长；越靠近极地变化越夸张，极地夏天甚至有极昼，冬天则是漫漫长夜。"
 	]
-	quest.1F58485DED80F718.title: "今天几号？"
+	quest.1F58485DED80F718.title: "认识世界：历法"
 	quest.1F67CB96F0EF37A2.quest_desc: [
 		"找块平地搭辆空车，装配好，看看重心在哪儿。学会停稳、扶正、拆回方块，再往车上加推力和浮力。零件有「思索」提示时，按住提示的键看演示，默认是 W。"
 		"{image:kubejs:textures/quests/atlas/jd_firstcar.png width:200 height:113 align:center fit:true}"
-		"车轮和履带在左边，引擎和升力在中间，右边是操纵与连接。铁把手、铜把手、染色把手都能做，也能改色。"
+		"这章的任务图上，车轮和履带在左边，引擎和升力在中间，右边是操纵与连接。铁把手、铜把手、染色把手都能做，也能改色。"
 		"&6飞艇能飞到月球吗？&r　只靠热气球和普通螺旋桨飞不到。主世界升到 Y 1800，空气给的升力和推力都没了。想进深空，去「宇航学」找能在真空里工作的推进器。"
 		"{image:kubejs:textures/quests/atlas/jd_pressure.png width:200 height:113 align:center fit:true}"
-		"想再造一艘，先把手头这艘停稳，往物理组装器右边看。"
+		"想再造一艘，先把手头这艘停稳，在任务图上找「物理组装器」右边的「航空蓝图 ①」。"
 		"{\"text\":\"已装配的载具？点此查看航空蓝图\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6A11B10000000001/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"XeKr 的中文示范"
 		"{\"text\":\"↗ 看 XeKr 的演示\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1y8dZBVEEX\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -1381,7 +1381,7 @@
 		"{image:kubejs:textures/quests/atlas/pipe_hose.png width:200 height:113 align:center fit:true}"
 		"转轴负责把软管放下去，转反了就往回收。旁边的管道接动力泵，泵才负责把液体送到罐子里。"
 		"{image:kubejs:textures/quests/atlas/pipe_hosework.png width:200 height:113 align:center fit:true}"
-		"抽水时，末端尽量放低。只把管头搭在水皮上，水位一降就够不着了。"
+		"抽水时，末端尽量放低。只把管头搭在水皮上，水位一降就够不着了。往池里灌水时，把水泵进滑轮，水会从下往上填到管头所在的那一层。"
 		"{image:kubejs:textures/quests/atlas/pipe_depth.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1FD35953ED9DE026.quest_subtitle: "大批量转移"
@@ -1394,7 +1394,7 @@
 	quest.207021C554EEE032.title: "工具箱"
 	quest.208B4424B11148AF.quest_desc: [
 		"将黑钢、钢、黄铜和玫瑰金按照一定比例混合就可以得到脆红钢。"
-		"四锭黑钢、两锭钢、一锭黄铜、一锭玫瑰金。"
+		"四锭黑钢、两锭钢、一锭黄铜、一锭玫瑰金。这一炉能浇八锭脆红钢。要是全拿去焊，还得另备八锭黑钢。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_weak_red_steel_grid_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_avg_weak_red_steel_mix_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
@@ -1406,7 +1406,7 @@
 	]
 	quest.20CAEFF29E12B9CC.quest_desc: [
 		"按照可可粉、可可脂的配比你可以在搅拌碗中制作出三种巧克力糊："
-		"记得先倒一桶牛奶进去。"
+		"先拿勺子右键搅拌碗，把勺子装上，再倒一桶牛奶进去。"
 		"2粉+1甜味剂=黑巧克力"
 		"2脂+1甜味剂=白巧克力"
 		"1粉+1脂+1甜味剂=牛奶巧克力"
@@ -1421,9 +1421,9 @@
 	]
 	quest.2121C8FA109E1C34.quest_desc: [
 		"制作蓝钢需要先制作脆蓝钢，一种黑钢、钢、铋铜和纹银的合金。"
-		"第一炉做纹银。三锭银加一锭铜，浇出来的才是纹银，千万别顺手就把银锭扔进蓝钢那炉。"
+		"第一炉做纹银。三锭银加一锭铜，能浇四锭纹银。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_sterling_silver_grid_zh_cn.png width:200 height:113 align:center fit:true}"
-		"另一炉做铋铜。五锭铜、两锭锌、一锭铋。"
+		"另一炉做铋铜。五锭铜、两锭锌、一锭铋，能浇八锭铋铜。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_bismuth_bronze_grid_zh_cn.png width:200 height:113 align:center fit:true}"
 		"纹银和铋铜各取一锭，剩下的以后还用得上。"
 	]
@@ -1498,7 +1498,7 @@
 		"{image:kubejs:textures/quests/atlas/blast_warm.png width:200 height:113 align:center fit:true}"
 	]
 	quest.224F7F841626C5E1.quest_subtitle: "这将是一场漫长的征程"
-	quest.224F7F841626C5E1.title: "先把高炉搭起来"
+	quest.224F7F841626C5E1.title: "第五章-章节目标"
 	quest.23024DC07BA44C91.quest_desc: [
 		"群峦传说内大部分锻造配方都以金属为原料，这需要将它们加热至可加工及以上的温度。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_pick_rule_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -1557,8 +1557,8 @@
 		"&6水果派&r　改用 1,000 mB 淡水、黄油、面粉、糖各 1 份来搅面团。黑莓果酱先开盖，连罐子一起配面团和烤盘合成。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_fruit_zh_cn.png width:200 height:113 align:center fit:true}"
 		"两种都放在烤炉上层，400°C 烤 1000 刻，烤熟其中一种就能交任务了。"
-		"{image:kubejs:textures/quests/atlas/ka_wok.png width:200 height:113 align:center fit:true}"
 		"用炒锅做翻糖派的话，烧热后先抹油脂，放烤好的南瓜派和三份糖。拿锅铲右键翻三下，用木碗盛出来。"
+		"{image:kubejs:textures/quests/atlas/ka_wok.png width:200 height:113 align:center fit:true}"
 		"烤盘会回到背包里，仰望星空派的也是。"
 	]
 	quest.2544550FCC093678.quest_desc: [
@@ -1567,7 +1567,7 @@
 		"这种木箱有 18 格，大缸有 9 格。木棍、碎石都好收，斧、镐和整根原木却塞不进这两样。斧镐挂工具架，原木在地上码成堆。"
 		"大缸封口以后，往里塞、从里拿都得先开封。"
 	]
-	quest.2544550FCC093678.title: "箱子还没满，怎么放不下？"
+	quest.2544550FCC093678.title: "群峦原版的存储方块"
 	quest.25E42DD7011EAE24.quest_desc: [
 		"红石请求器需要首先连接到存储网络，在被红石信号激活后会向仓储网络发送信号，请求将设定好的物品发送到特定地址。"
 		"磨坊每次只想要一组木棍？拿着红石请求器先右键仓储链接站，再把它装在磨坊，选木棍、设数量、填地址 Mill。"
@@ -1576,18 +1576,18 @@
 		"{image:kubejs:textures/quests/atlas/jd_orders.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2643DF4CC466346D.quest_desc: [
-		"下界的岩浆海省掉了自己灌池子的工夫。把软管伸进连成一片的大湖，等滑轮查完周围的岩浆。"
+		"接法和抽水一样。到下界找片岩浆海，自己放个软管滑轮。软管一直放到湖底，停稳了，开泵往空罐里抽。"
 		"{image:kubejs:textures/quests/atlas/pipe_sea.png width:200 height:113 align:center fit:true}"
-		"戴护目镜看滑轮。等它认出无限供应，再把泵接到长线上。自己挖池子，按一万格的门槛多留些余量，别把中间的石头也算进去。"
+		"戴上护目镜看滑轮。还没显示「无限供应」就再等等。软管只往四周和上面找，要连着一万格岩浆才够。你把管子搁在湖面上，底下再深也白搭。"
 		"这条规则受液体种类限制。别看油湖大就把原油当成无限的。"
 	]
-	quest.2643DF4CC466346D.quest_subtitle: "一个群峦地下岩浆湖即可解决"
+	quest.2643DF4CC466346D.quest_subtitle: "这湖有一万格吗？"
 	quest.2643DF4CC466346D.title: "无限岩浆"
 	quest.269CABDFE57142E2.quest_desc: [
 		"先把钛合金喷管拿进背包。动力合成器要把它吃进去，做成一整台火箭发动机。两件都让任务认过，就省得回头再做一个。"
 		"&6单体发动机&r　动力合成图样宽 3 格、高 4 格。喷管放在从上数第三排正中。成品喷口朝下，背后留出供油位置。内部只能装 1,000 mB，先固定好机体，关好供油再接管。"
 		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
-		"&6模块化发动机&r　这台要分三格装。上面是发动机支架，中间是发动机循环管路，最下面叫「发动机喷管」。"
+		"&6模块化发动机&r　这三件从左到右排开，装机时按这个顺序从上往下叠。上面是发动机支架，中间是发动机循环管路，最下面叫「发动机喷管」。"
 		"{image:kubejs:textures/quests/workshop/table.png width:200 height:113 align:center fit:true}"
 		"两种喷管名字相近。「钛合金喷管」用来合成单体、固体发动机和喷气背包，装不到模块化管路底下。"
 	]
@@ -1597,7 +1597,7 @@
 		"一种鞘翅的替代用装备，其滑翔性能与鞘翅相差不大，但耐久度极低且不能附魔。虽能修复，但难以承受高速带来的损害，在高速俯冲和使用烟花时，其耐久度消耗将会更快。"
 		"{image:kubejs:textures/quests/atlas/jd_cloth.png width:200 height:113 align:center fit:true}"
 		"先找个有缓坡的地方试。下落时按一次跳跃展开，抬头一点，看看能滑多远。"
-		"这副翅膀不能附魔。俯冲太快、用烟花加速都会加快磨损。随身带点坚韧布料，趁没坏透先修一修。"
+		"随身带点坚韧布料，趁没坏透先修一修。"
 	]
 	quest.26BC95484D4DDCEF.quest_subtitle: "丐版鞘翅"
 	quest.26D1B97DFE73847E.quest_desc: [
@@ -1606,8 +1606,8 @@
 		"先摆两只置物台，动力臂留在手里。右键第一只，标成蓝色输入。右键第二只，点到黄色输出。选错了就左键取消。"
 		"{image:kubejs:textures/quests/atlas/jd_armio.png width:200 height:113 align:center fit:true}"
 		"选完再放动力臂，手臂离两边都别超过 5 格。接上动力，第一只上放块石头，看它会不会挪到第二只。"
-		"{image:kubejs:textures/quests/atlas/jd_armsort.png width:200 height:113 align:center fit:true}"
 		"有些箱子没法直接选。给箱子装个漏斗，把漏斗选成目标。黄铜漏斗还会把过滤条件告诉动力臂，没地方放的东西它就不拿。"
+		"{image:kubejs:textures/quests/atlas/jd_armsort.png width:200 height:113 align:center fit:true}"
 		"给动力臂红石信号，它会先把手里这趟送完再停。旁边有好几个出口，底座面板能改轮流送还是优先送第一个。"
 	]
 	quest.26D1B97DFE73847E.quest_subtitle: "聪明臂"
@@ -1635,7 +1635,7 @@
 		"抽屉能够存储大量同种物品，容纳物品的种类由其正面的格子数来决定。"
 		"{image:kubejs:textures/quests/workshop/drawers.png width:200 height:113 align:center fit:true}"
 		"从左往右数，前三个是单格、双格、四格。第四个是存储控制器。最右边的抽屉装液体。"
-		"想做滴液升级，没找到滴水石锥也没事。把机械动力的喷嘴放在炼药锅上面，下面垫玄武岩岩浆块。左右两列都放石头。"
+		"想做滴液升级，没找到滴水石锥也没事。工作台中间一列从上往下放机械动力的喷嘴、炼药锅和玄武岩岩浆块。左右两列都放石头。"
 		"{image:kubejs:textures/quests/atlas/ui_box_drip_zh_cn.png width:200 height:113 align:center fit:true}"
 		"包裹要拆开，里头的砖石取出来再入柜。"
 	]
@@ -1653,18 +1653,18 @@
 	quest.27042E3F6BBBCAD8.quest_subtitle: "顶配金属"
 	quest.27042E3F6BBBCAD8.title: "钛合金"
 	quest.273C77FEE01501F3.quest_desc: [
-		"当锻铁炉烧炼完毕后，内部的熔融物将会被转变为生铁方坯，投入的原材料每含100mb铁就会生成一个，不足的部分会被舍去。使用镐子将其挖掉之后，你需要到你的铜合金砧里再去锻打两遍，第一遍锻打成精铁方坯，第二遍锻打成锻铁锭。"
+		"当锻铁炉烧炼完毕后，内部的熔融物将会被转变为生铁方坯，投入的原材料每含100 mB铁就会生成一个，不足的部分会被舍去。使用镐子将其挖掉之后，你需要到你的铜合金砧里再去锻打两遍，第一遍锻打成精铁方坯，第二遍锻打成锻铁锭。生铁方坯和精铁方坯各有一个任务，记得中途把精铁方坯拿出来一次。"
 		"{image:kubejs:textures/quests/atlas/ui_bloom_rule_zh_cn.png width:200 height:113 align:center fit:true}"
-		"精铁方坯这一步，先把进度往右推一点，给最后三下往左退留些余地。敲着敲着冷了就放回木炭炉里，再烧到「可锻造」就行。"
+		"看下图，绿标已经跑到红标右边去了。别急着敲回来，这儿正好多了 18 格，三下中击就能对齐。敲着敲着冷了就放回木炭炉里，再烧到「可加工」就行。"
 		"{image:kubejs:textures/quests/atlas/ui_bloom_last_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.273C77FEE01501F3.quest_subtitle: "锻打出其中的碳"
 	quest.276F1852697AE589.quest_desc: [
-		"黄铜是铜 88%-92%，锌 8%-12%的铜合金。它和前面三种铜合金不同，只用于制作机器。"
+		"黄铜是铜 88%~92%、锌 8%~12% 的铜合金。做机器少不了它，往后炼脆红钢还得留一锭。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_brass_grid_zh_cn.png width:200 height:113 align:center fit:true}"
 		"坩埚里放8锭铜和1锭锌，正好一炉9锭黄铜。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_brass_mix_zh_cn.png width:200 height:113 align:center fit:true}"
-		"任务认群峦黄铜锭。手里是机械动力的？拆成 9 粒再合回去就行。做黄铜溜槽和空风扇触媒时，两种锭都能用。"
+		"任务认群峦黄铜锭。手里是机械动力的？拆成 9 粒再合回去就行。做黄铜溜槽和空风扇触媒时，两种锭都能用。用沉浸工程的剪线钳，还能把一张群峦黄铜薄板剪成两张机械动力的黄铜板。"
 		"{image:kubejs:textures/quests/atlas/ui_box_rejoin_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_kit_cut_brass_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
@@ -1704,7 +1704,7 @@
 		"{image:kubejs:textures/quests/atlas/fab_craft.png width:200 height:113 align:center fit:true}"
 		"想象你是其中一件材料，沿着箭头一直走，最后得跟别的材料到同一个出口。绕回原处了？改一个箭头试试。"
 		"{image:kubejs:textures/quests/atlas/fab_craft_back.png width:200 height:113 align:center fit:true}"
-		"背面能看到合成器是怎么连的。给墙边上接个小齿轮，再从齿轮引出轴。墙底下留个箱子接成品。"
+		"给墙边上接个小齿轮，再从齿轮引出轴。墙底下留个箱子接成品。手持材料右键放进对应的合成器。全部放满就会开工，配方里有空格就给个红石信号。"
 		"{image:kubejs:textures/quests/atlas/fab_supply.png width:200 height:113 align:center fit:true}"
 		"第一面墙就想做粉碎轮，直接看下一张图，四个角可以空着。"
 		"{image:kubejs:textures/quests/atlas/fab_packed.png width:200 height:113 align:center fit:true}"
@@ -1726,7 +1726,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_gear.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2949C7D752F14BA5.quest_desc: [
-		"&6从右往左接&r　水泵站放在淡水源正上方，用传动轴带动它。泵顶叠灌溉水箱，从水箱侧面接出铜制管道，末端装朝下的洒水器。图里拆了外墙和传动轴，好让你看清水路。实际用时，洒水器得在有效的温室里。"
+		"&6从右往左接&r　把水泵操作站放在淡水源正上方，用传动轴带动它。泵顶叠灌溉水箱，从水箱接出铜制管道，末端装朝下的洒水器。图里拆了外墙和传动轴，好让你看清水路。实际用时，洒水器得在有效的温室里。"
 		"{image:kubejs:textures/quests/workshop/waterrow.png width:200 height:113 align:center fit:true}"
 		"&6接上动力再看&r　右边的轴带动最底下的水泵，上面两格都是水箱。左边的管子从墙上的接口进温室。"
 		"{image:kubejs:textures/quests/atlas/kb_wet_supply.png width:200 height:113 align:center fit:true}"
@@ -1735,7 +1735,7 @@
 		"铜制管道和氧化的铜制管道接不上。穿墙用温室接口或嵌墙的灌溉水箱。管路搜索最多走 64 步，绕路也算。"
 		"&6进去抬头看&r　管子从左边进来，洒水器就在横管末端，喷口朝下。"
 		"{image:kubejs:textures/quests/atlas/kb_wet_up.png width:200 height:113 align:center fit:true}"
-		"朝下的洒水器从上面接管，下方第 1 到第 6 层每层覆盖 5×5 格。拿个没浇满的大型种植盆试水，看到水滴再看盆里水量。想朝上喷就从下面接管，覆盖范围也翻到上面。"
+		"朝下的洒水器从上面接管，下方第 1 到第 6 层每层覆盖 5×5 格。拿个没浇满的大号种植盆试水，看到水滴再看盆里水量。想朝上喷就从下面接管，覆盖范围也翻到上面。"
 		"{image:kubejs:textures/quests/atlas/kb_wet_aisle.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2949C7D752F14BA5.quest_subtitle: "现在又不用天天浇水了"
@@ -1746,7 +1746,7 @@
 	quest.2968899F318BFF88.quest_subtitle: "为什么要探索下界？因为下界就在那里"
 	quest.2968899F318BFF88.title: "群峦之下"
 	quest.29868E685B95DCE5.quest_desc: [
-		"石灰是建筑方块的一个核心材料，除了制作砂浆以外，混凝土也需要用到石灰。"
+		"石灰是建筑方块的一个核心材料，除了制作砂浆以外，混凝土也需要用到石灰。把助焊剂加热到 840 °C 就能得到生石灰。要是只想配石灰水，往大桶里每 500 mB 淡水加一份助焊剂或生石灰都行。"
 		"{image:kubejs:textures/quests/atlas/ui_card_lime_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.29868E685B95DCE5.quest_subtitle: "CaO"
@@ -1796,7 +1796,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_driver.png width:200 height:113 align:center fit:true}"
 		"拿时刻表右键，先填两座站的名字，每站等几秒，设成循环。想原路折返，检查反向驾驶台和信号方向。"
 		"{image:kubejs:textures/quests/atlas/jd_schedule.png width:200 height:113 align:center fit:true}"
-		"用拴绳把动物领到驾驶台旁的坐垫上，让它面向驾驶台，再把时刻表交给它。图里先用烈焰人燃烧室示范，也能当司机。"
+		"用拴绳把动物领到驾驶台旁的坐垫上，让它面向驾驶台，再把时刻表交给它。用图里的烈焰人燃烧室当司机也行，不过交任务还得有一个坐垫，什么颜色都算。"
 		"{image:kubejs:textures/quests/atlas/jd_seats.png width:200 height:113 align:center fit:true}"
 		"普通列车空着油箱也能开。给车上的箱子备点能烧的燃料，它还会跑得快些。"
 	]
@@ -1812,7 +1812,7 @@
 		"手持绳索右击绳索绞盘和绳索连接器，就能把两个物理结构用绳子连起来。热气球吊着吊篮、飞艇拖着货舱，都靠它。"
 		"绞盘装在船上，连接器装在吊篮上。要收放绳索就给绞盘接动力。"
 		"{image:kubejs:textures/quests/atlas/jd_reel.png width:200 height:113 align:center fit:true}"
-		"固定长度用两个连接器也行。两台绞盘不能直接互连，留一头给连接器。"
+		"固定长度用两个连接器也行，不过交任务还得有绳索绞盘和绳索。两台绞盘不能直接互连，留一头给连接器。"
 		"{image:kubejs:textures/quests/atlas/jd_ropepair.png width:200 height:113 align:center fit:true}"
 		"手持扳手右键绳索，可以顺绳滑下去。要拆绳用剪刀，先确认篮子已经落地。"
 	]
@@ -1836,9 +1836,9 @@
 	quest.2B91688E20CE8A18.quest_desc: [
 		"移动式存储接口能够实现动态结构的物流。"
 		""
-		"做两个移动式存储接口。一个粘在带箱子的臂上，另一个固定在地面。让两个口转到对面时正好同高，面对面，&6中间空 1 格或 2 格&r。"
+		"任务要移动式存储接口和移动式流体接口各一个。实际对接得用一对同类接口，先做两个移动式存储接口来卸货。一个粘在带箱子的臂上，另一个固定在地面。让两个口转到对面时正好同高，面对面，&6中间空 1 格或 2 格&r。"
 		"{image:kubejs:textures/quests/atlas/jd_portin.png width:200 height:113 align:center fit:true}"
-		"臂转过来，两个口伸长接上。现在固定那头能访问车上的库存，接黄铜漏斗就能卸货。最后一件货过去，闲一会儿，它们就会松开。"
+		"臂转过来，两个口伸长接上。现在固定那头能访问车上的库存，上面的普通漏斗往车里装货。要卸货，在固定接口上装个朝外输出的黄铜漏斗。最后一件货过去，闲一会儿，它们就会松开。"
 		"{image:kubejs:textures/quests/atlas/jd_portout.png width:200 height:113 align:center fit:true}"
 		"对得很准，怎么也不肯伸头？固定接口吃到红石信号就拒绝对接。要给机械手留树苗，记得给卸货漏斗装过滤。"
 		"换成流体，车上粘储罐，两边各换一个移动式流体接口，从固定那头接管和泵。"
@@ -1867,7 +1867,7 @@
 	quest.2BD6562746D0B990.quest_desc: [
 		"禽类有鸡、鸭和鹌鹑，它们能够吃水果、蔬菜、谷粒、种子和面包，其中只有鸭子不能吃腐烂的食物。"
 		"{image:kubejs:textures/quests/atlas/barn_eggs.png width:200 height:113 align:center fit:true}"
-		"&6有母鸡就能吃鸡蛋&r　成年母禽亲密度达到 15%，有空巢箱能走到，就能下蛋。两枚蛋之间鹌鹑至少隔 28,000 刻，鸡 30,000 刻，鸭 32,000 刻。到点了还得等它自己进窝。"
+		"&6有母鸡就能吃鸡蛋&r　成年母禽亲密度达到 15%，能走到巢箱，箱里又有空位，就能下蛋。两枚蛋之间鹌鹑至少隔 28,000 刻，鸡 30,000 刻，鸭 32,000 刻。到点了还得等它自己进窝。"
 		"{image:kubejs:textures/quests/atlas/barn_nest.png width:200 height:113 align:center fit:true}"
 		"&6要小鸡才找公鸡&r　让公母都达到繁殖条件，配对后下一枚蛋就能孵。打开巢箱，把要吃的和要留种的分开。"
 	]
@@ -1881,11 +1881,11 @@
 	quest.2C8CA898AC4C8DFE.quest_desc: [
 		"安山合金有两条入门路线。手搓路线：把锻铁锭一锭拆成九粒，用4个铁粒、4块松散安山岩和1个石英即可合成2个安山合金，省心但费铁。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_andesite_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6省铁的做法。&r坩埚里分批放 19 份岩浆岩粉和 1 颗赤铁矿粒。磨一块石头有 20 份粉，记得留一份在外面。等矿粒也熔了才够浇一锭，得烧到 1535 ℃。"
+		"&6省铁的做法。&r坩埚里分批放 19 份岩浆岩粉和 1 颗赤铁矿粒。磨一块石头有 20 份粉，记得留一份在外面。烧到 1535 ℃，等矿粒也熔了，就能用锭模浇出一锭。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_mag_one_mix_zh_cn.png width:200 height:113 align:center fit:true}"
 		"想一次浇五锭？换成一块普通赤铁矿，配 96 份粉。这一炉用坩埚，分批加料。小缸放一块矿就只剩三格，最多再装 48 份粉，炼出来会是未知金属。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_mag_five_mix_zh_cn.png width:200 height:113 align:center fit:true}"
-		"有动力搅拌器以后，一块松散安山岩加一粒铁或锌，在工作盆里搅出一块。"
+		"有动力搅拌器以后，一块松散安山岩加一粒铁或锌，在工作盆里搅出一块，盆底不用放烈焰人燃烧室。"
 		"{image:kubejs:textures/quests/atlas/cr_mix.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2C8CA898AC4C8DFE.title: "安山合金"
@@ -1934,7 +1934,7 @@
 	quest.2D68D0EECF694474.quest_subtitle: "黏住你的野心"
 	quest.2D68D0EECF694474.title: "蜂蜜胶"
 	quest.2D7441C2B65BA37F.quest_desc: [
-		"将木材放进有杂酚油的大桶内密封 7200 刻变成防腐木材。每根木材消耗 50 mB 杂酚油，刚好一木桶泡 20 根。"
+		"将木材放进有杂酚油的大桶内密封 7200 刻，就能得到防腐木板材。每根木材消耗 50 mB 杂酚油，刚好一木桶泡 20 根。"
 		"{image:kubejs:textures/quests/atlas/jd_creosote.png width:200 height:113 align:center fit:true}"
 		"中间那根叫「防腐木板材」。拿四根排成 2×2，才是右边任务要的「防腐木板」。这样一桶油能做 5 块。"
 		"&6想快点出料？&r　动力搅拌器带工作盆也行。倒一桶杂酚油，丢 8 根橡木木材，64 RPM 不用加热就能收 8 根防腐木板材。只丢 7 根它还会等你。论省油，还是用大桶。"
@@ -1957,21 +1957,21 @@
 	quest.2ECCA5AE179FFA0C.quest_desc: [
 		"灵魂土现在可以用锄头锄成灵魂耕地，其上可以种植下界的作物。与主世界不同的是，下界的营养物质有五种：死亡、毁灭、火焰、腐烂、悲伤。以某种营养物质为主的作物不会消耗该物质，而是消耗其他物质以增加该物质。你可以用硫磺、火药等物品对耕地施肥，或者在战利品宝箱中开出来特定营养物质的肥料。"
 		"{image:kubejs:textures/quests/atlas/kb_plants.png width:200 height:113 align:center fit:true}"
-		"目前的版本，下界的可收获作物只有三种：用作蔬菜的鬼魂椒、用作光源的微光花、以及用于酿药的下界疣。另外两种不可收获的作物：绯红根和诡异根，则用来改变土壤的营养物质。"
+		"下界的五种作物得有至少 12 级光照，熟了都能收。鬼魂椒拿来当菜，微光花拿来照明，下界疣拿来酿药。绯红根和诡异根可以轮着种，给地里补养分。要塞的下界疣等长熟了再打，绯红和诡异菌索就空手多薅几株，拿着小刀去可就只有干草了。"
 		"{image:kubejs:textures/quests/atlas/kb_bucket.png width:200 height:113 align:center fit:true}"
 		"你还可以在下界种植蘑菇，只要将一种名叫施肥桶的方块放置在蘑菇附近，并用蘑菇、恶魂之泪或下界作物将其填充，便可在附近长出蘑菇。"
 	]
-	quest.2ECCA5AE179FFA0C.title: "下界农田和蘑菇"
+	quest.2ECCA5AE179FFA0C.title: "下界植物"
 	quest.2EFC30C54F4F811C.quest_desc: [
 		"地上零零散散的碎矿，是给你自己下井用的线索。矿物钻井找的是另一种矿脉，拿&6探矿杖&r去找。"
 		"打开区块边界显示，把井架放在探矿杖报矿的区块里。放好钻头，侧面接动力，给产物留出路。"
 		"{image:kubejs:textures/quests/atlas/fuel_drill.png width:200 height:113 align:center fit:true}"
-		"这个包的钻井配方没要求接水。用煤脉试机，一轮能出 2 份烟煤和 2 份褐煤。开机就全厂停转的话，先把钻井单独接出来。"
+		"这个包的钻井配方没要求接水，左边的泵和铜管可以省了。用煤脉试机，一轮能出 2 份烟煤和 2 份褐煤。开机就全厂停转的话，先把钻井单独接出来。"
 		"{image:kubejs:textures/quests/atlas/fuel_bore.png width:200 height:113 align:center fit:true}"
 	]
 	quest.2EFC30C54F4F811C.title: "塌方是什么？"
 	quest.2F2D53888136A19E.quest_desc: [
-		"工程师装配台能够制造冲压模板，各种子弹还有电子元件。它需要蓝图才能制作物品，蓝图可以自行合成。"
+		"工程师装配台能够制造冲压模具，各种子弹还有电子元件。它需要蓝图才能制作物品，蓝图可以自行合成。"
 		"先做工程师工作台，拿起来让任务记一下。做工程师装配台还要用掉这张工作台。想像图里这样摆两张，就得多做一张。"
 		"{image:kubejs:textures/quests/atlas/jd_benches.png width:200 height:113 align:center fit:true}"
 		"窄的能合成、存材料，宽的能装工具、看蓝图。要做冲压模具，蓝图最下排放三张纸，中间一排蓝色染料，顶排正中放铁板。把图放进装配台，右边就能选模具。"
@@ -2032,7 +2032,7 @@
 		""
 		"拿着仓储发报机，右键点仓储链接站，再拿到磨坊去放。发报机前面摆个坐垫，找个生物坐上去当仓库管理员。烈焰人燃烧室也能值这班。"
 		"{image:kubejs:textures/quests/atlas/jd_keeper.png width:200 height:113 align:center fit:true}"
-		"下单要右键点管理员。选一根木棍，把收件地址填成 Mill，确认后去仓库看打包机。已经吐出包裹，就沿着运输线找货。"
+		"下单要右键点管理员。选一根木棍，把收件地址填成 Mill，确认后去仓库看打包机。还没接运输线，就从打包机正面取包裹。已经发走了，就沿着运输线找货。"
 		"{image:kubejs:textures/quests/atlas/jd_shop.png width:200 height:113 align:center fit:true}"
 		"想把矿石和木材分开看，右键发报机本身，放列表过滤器或属性过滤器。蓝图加农炮印好的材料清单，也可以直接交给管理员。"
 		"{image:kubejs:textures/quests/atlas/jd_supply.png width:200 height:113 align:center fit:true}"
@@ -2053,7 +2053,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_copper_pour46_zh_cn.png width:200 height:113 align:center fit:true}"
 		"如果你看完这段话才想起来拿小缸，那里面的铜大概已经凝固了。没关系，连缸一起再烧一次就行。"
 	]
-	quest.314A4FFC942A2557.title: "趁热浇铜"
+	quest.314A4FFC942A2557.title: "浇筑"
 	quest.31854FA6B7ED3C26.quest_desc: [
 		"由于工具的耐久限制，第一把石质工具选择石刀最为推荐。你需要把树枝或木棍与石刀刃在一起合成以制作石刀。"
 		"{image:kubejs:textures/quests/atlas/ui_knife_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -2079,7 +2079,7 @@
 	quest.31DC9CC3F6C92B9A.quest_subtitle: "火……温暖的火"
 	quest.31DC9CC3F6C92B9A.title: "&eBONEFIRE LIT"
 	quest.3216401F1B6C669A.quest_desc: [
-		"炼钢是沉浸工程进阶工业的材料基础，没有钢就无法搭建沉浸工程的多方块机器。"
+		"焦炉还用不着钢，到了金属冲压机这儿，就得先炼钢做脚手架了。"
 		"钢锭三枚摆满顶排，中间放一根钢棒，底下左右各一根钢棒，一次出 6 块钢脚手架。认准格子架，旁边那种实心的钢块另有用处。"
 		"{image:kubejs:textures/quests/atlas/jd_steel.png width:200 height:113 align:center fit:true}"
 	]
@@ -2139,7 +2139,7 @@
 	quest.32DDD057F12B1AC5.quest_desc: [
 		"正常运行一段时间后，熔融生铁就会出现在高炉方块内，如果其下方有坩埚，生铁就会随着流入坩埚内。这些生铁温度太低时也会凝固，因此你还需要一个木炭炉加热坩埚。"
 		""
-		"生铁锭需要锻打两次。第一遍做高碳钢，第二遍才是钢。"
+		"把锭模放进坩埚最右边的格子里，灌满生铁，等它凝固后再脱模。生铁锭需要锻打两次。第一遍做高碳钢，第二遍才是钢。"
 		"{image:kubejs:textures/quests/atlas/ui_carbon_last_zh_cn.png width:200 height:113 align:center fit:true}"
 		"第一遍会多出一份矿渣。背包满了，到砧脚边找找。"
 		"{image:kubejs:textures/quests/workshop/carbon.png width:200 height:113 align:center fit:true}"
@@ -2153,7 +2153,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_pack.png width:200 height:113 align:center fit:true}"
 		"给另一只箱子也装一台。送包裹进去，这台就会拆包。要是死活不肯收，看看箱子还装不装得下整包货。"
 		"{image:kubejs:textures/quests/atlas/jd_unpack.png width:200 height:113 align:center fit:true}"
-		"想让每批货都去磨坊，给发货这台紧挨着放块告示牌，写上 Mill，再按一下按钮。拿起新包裹看看收件地址。"
+		"想让每批货都去磨坊，紧挨着发货的打包机放块告示牌，写上 Mill。往发货箱里再放一根木棍，再给打包机一个红石脉冲。拿起新包裹看看收件地址。"
 		"{image:kubejs:textures/quests/atlas/jd_address.png width:200 height:113 align:center fit:true}"
 	]
 	quest.3334A1823AF502AF.quest_desc: [
@@ -2184,10 +2184,10 @@
 		"之后碎葡萄需要在大桶里密封 5 天来发酵。四份碎葡萄配 400 mB 淡水。"
 	]
 	quest.3384CC87F75CE3D8.quest_desc: [
-		"高炉方块由坩埚和锻铁薄板制成，是高炉多方块结构的核心。高炉的搭建方法可以通过群峦攻略书得知。"
-		"第一个坩埚放在工作台正中，周围摆一圈锻铁双层薄板。"
+		"高炉方块由坩埚和锻铁双层薄板制成，是高炉多方块结构的核心。高炉的搭建方法可以通过群峦攻略书得知。"
+		"第一个坩埚放在工作台正中，周围摆 8 张锻铁双层薄板。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_blast_zh_cn.png width:200 height:113 align:center fit:true}"
-		"第二个坩埚坐在木炭炉上接铁水，高炉紧贴它的正上方。风箱的出风口对着高炉。"
+		"第二个坩埚坐在木炭炉上接铁水，高炉紧贴它的正上方。右上方那个风箱的出风口对着高炉。"
 		"{image:kubejs:textures/quests/atlas/blast_next.png width:200 height:113 align:center fit:true}"
 		"先砌一层。用 8 块强化耐火砖在高炉上围成这样，正中留一个洞。"
 		"{image:kubejs:textures/quests/workshop/blastone.png width:200 height:113 align:center fit:true}"
@@ -2195,7 +2195,7 @@
 		"{image:kubejs:textures/quests/workshop/blasttop.png width:200 height:113 align:center fit:true}"
 		"用保温板也能搭。每层只在洞的前后左右各放一块耐火砖块，再拿保温板挨个右键，四角空着就行。"
 		"&6拆下来的保温板怎么办？&r"
-		"一块能熔回 600 mB 铸铁。木炭炉右侧放能盛下这些铁水的空小缸，用焦炭，多拉几下风箱。要等板子自己到 1535°C。我们从冷板开始一直鼓风，足足等了约 11 分钟。"
+		"一块能熔回 600 mB 铸铁。木炭炉界面右侧的槽里放能盛下这些铁水的空小缸，用焦炭，多拉几下风箱。要等板子自己到 1535°C。我们从冷板开始一直鼓风，足足等了约 11 分钟。"
 	]
 	quest.3384CC87F75CE3D8.quest_subtitle: "先试一层烟囱"
 	quest.33A7DF6877E1156F.quest_desc: [
@@ -2211,7 +2211,7 @@
 	quest.33AA8BC85792D78B.quest_desc: [
 		"蒸汽笛的用法类似蒸汽引擎，将其贴在流体储罐上，下方用烈焰人燃烧室加热，向流体储罐通入水即可。"
 		"{image:kubejs:textures/quests/atlas/pipe_note.png width:200 height:113 align:center fit:true}"
-		"准备好之后用红石信号激活蒸汽笛即可使其发声，蒸汽笛的高度越高声调越高。"
+		"准备好之后用红石信号激活蒸汽笛即可使其发声，同样粗的蒸汽笛，接得越长，声调越低。"
 		"{image:kubejs:textures/quests/atlas/pipe_whistle.png width:200 height:113 align:center fit:true}"
 	]
 	quest.33AA8BC85792D78B.quest_subtitle: "另类红石音乐"
@@ -2250,7 +2250,7 @@
 		""
 		"手持第二台仓储链接站右键第一台，再放到另一只打包机上就可以接入同一个网络。"
 		"{image:kubejs:textures/quests/atlas/jd_stock.png width:200 height:113 align:center fit:true}"
-		"想检查两头有没有连对，往两个库各放一根木棍，打开仓库管理员的清单，应该能看到两根。要是只看到一根，很可能第二台另开了个网。"
+		"等发报机前有了仓库管理员，再试试两头有没有连对。往两个空仓库各放一根木棍，打开仓库管理员的清单，应该能看到两根。要是只看到一根，很可能第二台另开了个网。"
 		"{image:kubejs:textures/quests/atlas/jd_stocked.png width:200 height:113 align:center fit:true}"
 		"链接站隔得远也能接单，实物得靠你自己铺好路。想优先用一号库的货，就给二号库的链接站一点红石信号。信号满 15，这台就不再上报库存了。"
 	]
@@ -2268,7 +2268,7 @@
 		"你可以把矿粉四合一得到矿块。"
 		"{image:kubejs:textures/quests/atlas/ui_box_com_pel_zh_cn.png width:200 height:113 align:center fit:true}"
 		"上了流水线，就往工作盆里送 4 份粉和 250 mB 淡水，交给动力搅拌器。两种做法都只出 1 块。"
-		"别攒出第一块就送去电弧炉。每块只有 20 mB 铜，要 5 块凑一炉才有 1 锭。"
+		"别攒出第一块就送去电弧炉。拿原生铜来说，一个矿块只有 20 mB 铜，要 5 块凑一炉才有 1 锭。"
 		"{\"text\":\"↗ 电弧炉怎么进料\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7E668B651B6954CB/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.346251D17EE4D23C.title: "矿块"
@@ -2276,7 +2276,7 @@
 		"给白羊毛换个颜色，先摘一朵群峦的虞美人、玫瑰或红色郁金香。放进手推磨，磨出 2 份红色染料。"
 		"&6从粉末到染液&r　取其中 1 份，放进装有 1,000 mB 淡水的群峦陶锅。锅温保持高于 600°C，煮约 2 分 5 秒，用空木桶舀出 1,000 mB 红色染液。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_red_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6从白到红&r　把染液倒进群峦大桶，每块白色羊毛配 25 mB。密封 1,200 刻，开盖拿红色羊毛。白床也能这样染，记得先交白床的任务。"
+		"&6从白到红&r　把染液倒进群峦大桶，每块白色羊毛配 25 mB。密封 1,200 刻，开盖拿红色羊毛。白床也能这样染。不过「温暖的床」只认白床，记得做完那页再染。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_dye_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.34968B0E98E0361B.title: "染料工艺"
@@ -2320,7 +2320,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_bronze_lead_ore_zh_cn.png width:200 height:113 align:center fit:true}"
 		"挑一炉自己能配出来的，看好比例就可以打勾了。上面五种矿不用全找齐。"
 	]
-	quest.3501024A6D495590.title: "附近的矿能炼哪种铜合金？"
+	quest.3501024A6D495590.title: "合金用金属"
 	quest.353810193654E546.quest_desc: [
 		"转速与机器的运作速度成正相关，所有机器都是转速越快效率越高，转速不够有些机器甚至不会工作。但是转速越快机器消耗的应力也就越多，当消耗的应力大于产生的应力时整个系统就会超载而停止工作。"
 		"{image:kubejs:textures/quests/atlas/drv_ratio.png width:200 height:113 align:center fit:true}"
@@ -2328,7 +2328,7 @@
 	]
 	quest.353810193654E546.title: "转速与机器效率"
 	quest.354C40286C33986F.quest_desc: [
-		"将砂浆和砖合成就可以得到砖块了。砖可以是红砖、石子和凿子合成的石砖、以及石膏和凿子合成的雪花石砖。"
+		"将砂浆和砖合成就可以得到砖块了。砖可以是红砖、石子和凿子合成的石砖、以及石膏和凿子合成的雪花石砖。交任务要用其中的石砖块，红砖和雪花石砖都不算。"
 		"{image:kubejs:textures/quests/atlas/lay_brick.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/home_stonewall.png width:200 height:113 align:center fit:true}"
 	]
@@ -2341,7 +2341,7 @@
 	]
 	quest.35761A414FD15CF7.quest_subtitle: "秘制小烧烤"
 	quest.35B744A70CF5346E.quest_desc: [
-		"红石累加器存储可以随时间增减的模拟信号。背面输入加，侧面输入减。图里两边各装了一个按钮，按几下就明白了。"
+		"红石累加器存储可以随时间增减的模拟信号。背面输入加，侧面输入减。背面和侧面各接一个拉杆，轮流拨动，看看读数怎么变。"
 		"{image:kubejs:textures/quests/atlas/jd_grow.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/jd_fall.png width:200 height:113 align:center fit:true}"
 		"想让油门别一下子从零跳到满格，换红石自感器。它的输出会慢慢追上输入，收油时也得等它降下来。"
@@ -2383,7 +2383,7 @@
 	quest.3606AB504297B1DA.quest_desc: [
 		"流体阀门能够控制流体是否通过，通过输入方向不同的动力可以改变流体阀门的开关状态。"
 		"{image:kubejs:textures/quests/atlas/pipe_valve.png width:200 height:113 align:center fit:true}"
-		"关完阀还有水出来？看看这段管道和下游的机器里还剩多少。"
+		"关完阀还有水出来？看看阀门下游的机器里还存着多少水。"
 	]
 	quest.362650C4D6EE8386.quest_desc: [
 		"木制螺旋桨和安山螺旋桨各做一只。两种小桨背面都能直接接传动杆。让桨叶前方空出来，先低速试推。"
@@ -2401,10 +2401,10 @@
 		"{image:kubejs:textures/quests/atlas/jf_close_olive.png width:200 height:113 align:center fit:true}"
 	]
 	quest.36541C2252B8E3CF.quest_desc: [
-		"动力锯执行锯割配方，比如如将原木去皮，或将去皮原木转化为木板。加工物品始终会随着机器转动方向的反方向移动。动力锯上有一个配方过滤槽，你可以放入目标产物以防止配方混淆。"
+		"把动力锯的锯片朝上。橡木原木锯一遍去皮，再锯一遍就能得到 12 份橡木木材。加工物品始终会随着机器转动方向的反方向移动。动力锯上有一个配方过滤槽，你可以放入目标产物以防止配方混淆。"
 		"{image:kubejs:textures/quests/atlas/fac_bark.png width:200 height:113 align:center fit:true}"
-		"木头往错误的方向飞，反转动力。原料有好几种切法时，把想要的成品放进锯子的过滤槽。"
-		"想把树锯倒？这回把锯片转过来，对准树干。"
+		"木头往错误的方向飞，反转动力。"
+		"想把树锯倒？这回把锯片转过来，对准树干，就能连锁砍树。动力锯也能装在移动结构上。"
 		"{image:kubejs:textures/quests/atlas/fac_log.png width:200 height:113 align:center fit:true}"
 	]
 	quest.36541C2252B8E3CF.quest_subtitle: "这玩意容易无视护甲秒人"
@@ -2435,7 +2435,7 @@
 		"{image:kubejs:textures/quests/atlas/kb_loot.png width:200 height:113 align:center fit:true}"
 		"剩下的东西并没有改变，你仍可以与猪灵进行交易，击败烈焰人获得烈焰棒以制作酿造台，甚至刷取凋零骷髅头来挑战凋灵。"
 	]
-	quest.37121B8A35C25813.title: "要塞与堡垒里的卷册"
+	quest.37121B8A35C25813.title: "下界要塞与猪灵堡垒"
 	quest.3719F7703554F320.quest_desc: [
 		"嫁接是能让你在同一格内种植多个树苗的技术。"
 		"&6先在地上试&r　种下一棵红苹果树苗。主手再拿一棵红苹果树苗，副手放小刀，右键点地上那棵。图里左边一棵，中间接成两棵，右边接满四棵。接得多，长成后树冠也有机会更大。"
@@ -2453,7 +2453,7 @@
 	quest.380699080752117C.quest_subtitle: "这些在高中地理课本中也有记载"
 	quest.380699080752117C.title: "地理"
 	quest.3868F993DA506EFB.quest_desc: [
-		"先拿几块木板试打一个角。圈好建筑，在蓝图桌写入空白蓝图，选好落点和朝向。"
+		"先搭个墙角试打，打算用的群峦方块每种放一块。圈好墙角，在蓝图桌把它写进空白蓝图，选好落点和朝向。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_cannon_zh_cn.png width:200 height:113 align:center fit:true}"
 		"把蓝图放进炮里，旁边贴个材料箱，备好火药。开工前看清&6替换模式&r，先清掉场地上的杂物。家底下那层石头可别拿来试炮。"
 		"服务器会校验上传的蓝图。群峦的方块有可能被过滤，先核对小样再备料。作物、容器和正在工作的设备，留着自己摆。"
@@ -2510,11 +2510,11 @@
 		""
 		"在前期你只能通过浇筑法来制造铜器，因此你还需要一些黏土模具。而铜原料可以通过一种名叫淘金盘的物品来获取。"
 	]
-	quest.3A42F619D5B43142.title: "把铜料装进小缸"
+	quest.3A42F619D5B43142.title: "金属冶炼"
 	quest.3A55B82F4CB9279F.quest_desc: [
 		"众所周知，生的食物可以用火烤熟，烤熟的食物可以延长保质期。"
+		"今晚吃的可以直接烤。要做熏肉的话，先留几块生的，放进大桶里用卤水密封。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_meat_vol_zh_cn.png width:200 height:113 align:center fit:true}"
-		"今晚吃的可以直接烤。要做熏肉的话，先留几块生的。"
 	]
 	quest.3A55B82F4CB9279F.quest_subtitle: "食物一定要吃熟的"
 	quest.3A55B82F4CB9279F.title: "烹饪"
@@ -2523,12 +2523,12 @@
 		"{image:kubejs:textures/quests/atlas/ui_jf_net_zh_cn.png width:200 height:113 align:center fit:true}"
 		"一木桶毛橄榄油倒进大桶，&6一次放四张网&r，滤出 200 mB 橄榄油。一张网滤不了这么多。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_filter_vol_zh_cn.png width:200 height:113 align:center fit:true}"
-		"脏网别扔，每张配 100 mB 淡水洗了接着用。来回滤五次才够装一木桶。"
+		"脏网别扔，每张配 100 mB 淡水洗了接着用。每次滤完先把油倒进另一个大桶，攒够五次就能装满一木桶。"
 	]
 	quest.3A78004CF696FED3.quest_desc: [
 		"试试去完成群峦传说那些有挑战性的进度吧"
 		"{image:kubejs:textures/quests/atlas/ui_ach_page_zh_cn.png width:200 height:113 align:center fit:true}"
-		"按默认的&6L&r键可以查看进度。"
+		"按默认的&6L&r键可以查看进度。任务名和进度名不一定一样，比如做「神农氏」要找「植物学家」。"
 		"{\"text\":\"↗ 翻翻矿业大亨的三张清单\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"075F00263E56C723/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.3A78004CF696FED3.title: "有些成就没完成？"
@@ -2543,7 +2543,7 @@
 		""
 		"拿三块木板，贴着动力轴承排成一条短臂。把木板粘好，给轴承接上慢速动力，看看是不是三块都跟着走。"
 		"{image:kubejs:textures/quests/atlas/cr_move.png width:200 height:113 align:center fit:true}"
-		"停机前看看它要落回哪几格。旋转时扫得过去，落成方块时却可能撞掉别的东西。第一次试，别在仓库里转。"
+		"木板落回格子里、重新变成方块，这就叫“方块化”。停机前先看看它们会落在哪几格。旋转时扫得过去，落成方块时却可能撞掉别的东西。第一次试，别在仓库里转。"
 	]
 	quest.3AE900D7D541CE10.title: "动态结构"
 	quest.3B2B3B973F81A152.quest_desc: [
@@ -2560,7 +2560,7 @@
 	]
 	quest.3B59AE17DFC0A2FD.title: "玫瑰金和黄铜"
 	quest.3B8708B845F3F428.quest_desc: [
-		"当一个可调节链式传动箱位于一个链式传动箱组内并被红石激活时，所有链式传动箱的转速都会变成它的两倍。"
+		"右边装着拉杆的是可调节链式传动箱。拉杆关着，整排传动箱转得一样快。"
 		"{image:kubejs:textures/quests/atlas/drv_drive.png width:200 height:113 align:center fit:true}"
 		"动力从它这边进，拉杆打开，旁边的普通传动箱就快一倍。"
 		"{image:kubejs:textures/quests/atlas/drv_drive_on.png width:200 height:113 align:center fit:true}"
@@ -2600,7 +2600,7 @@
 		"牲畜的亲密度到了 15% 就可以挤奶、剪毛或下蛋。想要繁殖的话，公母两只都得成年，亲密度也都得达到 30%。"
 		"{image:kubejs:textures/quests/atlas/barn_pair.png width:200 height:113 align:center fit:true}"
 		"两只放在一起，饿了都喂饱，等它们自己配对。要是用槽喂，记得允许繁殖。母畜怀孕后，潜行靠近能看到提示。禽类配对后下的下一枚蛋会受精。"
-		"反复繁殖、挤奶、剪毛和下蛋都会让牲口变老。毛色发灰、看不出神采的时候，该让下一代接班了。趁幼崽还小就开始喂。"
+		"反复繁殖、挤奶、剪毛和下蛋都会让牲口变老。毛色发灰、看不出神采的时候，该让下一代接班了。等牲口彻底老了，就没奶可挤、没毛可剪，也不再下蛋了。趁幼崽还小就开始喂。"
 	]
 	quest.3C11714A5B52041C.title: "动物的产出"
 	quest.3C199CD2E93E3A39.quest_desc: [
@@ -2619,7 +2619,7 @@
 	quest.3C2EB8929EB21826.quest_subtitle: "旅行的意义"
 	quest.3C2EB8929EB21826.title: "&e挑战：探索的时光"
 	quest.3C5338C73A49C6E7.quest_desc: [
-		"如果你的谷物用来做面包还有剩，就可以用来做酒了。谷物酒比起淡水能够恢复更多口渴值，还能够赋予药水效果。"
+		"如果你的谷物用来做面包还有剩，就可以用来做酒了。拿啤酒来说，往大桶里倒一木桶淡水，放两份没坏的大麦面粉，密封 72,000 刻。酒也能解渴，喝多了会醉就是了。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_brew_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 		"每 500 mB 淡水配 1 份没坏的面粉。换成小麦粉出威士忌，大米粉出清酒，玉米粉和黑麦粉各有自己的威士忌。燕麦粉留给面包吧。"
 		"馋陈年啤酒的，备足十木桶同一种酒，再翻下一页。"
@@ -2665,7 +2665,7 @@
 		"{image:kubejs:textures/quests/atlas/fab_stages.png width:200 height:113 align:center fit:true}"
 		"第一张金板放左边。第一只手装完小齿轮，你把半成品挪到中间，再到右边。三只手都加工过一遍，这才算&6一轮&r。"
 		"{image:kubejs:textures/quests/atlas/fab_half.png width:200 height:113 align:center fit:true}"
-		"右边出来的还是半成品？拿回左边接着跑。一共要做 5 轮，三样零件各备 5 个。最后有两成概率出杂件，别把别的东西也扔回去。"
+		"右边出来的还是半成品？拿回左边接着跑。每张金板要跑 5 轮，三样零件各用 5 个。最后有两成概率出杂件，别把别的东西也扔回去。"
 		"{image:kubejs:textures/quests/atlas/fab_end.png width:200 height:113 align:center fit:true}"
 		"想让它自己跑，就用过滤器单独挑出半成品送回开头。金板不够，用工程师剪线钳剪一张冷的群峦金薄板，能剪出两张。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_cut_gold_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -2683,7 +2683,7 @@
 	]
 	quest.3D4A2683955E9A3E.quest_desc: [
 		"&6做马苏里拉&r　先给群峦大桶装 9 木桶普通牛奶，共 9,000 mB。留出最后一桶的位置倒醋。装满牛奶就加不进去了，先舀出一桶。"
-		"看见「醋奶」，就按每 1,000 mB 配 1 块奶酪布，密封 1,000 刻。想先试一份，用空木桶把 1,000 mB 醋奶移到另一个大桶，配一块布就好。"
+		"看见「醋奶」，就按每 1,000 mB 配 1 块奶酪布，密封 1,000 刻。想先做一份，放一块布就行。奶酪布用一块少一块。要是多放了，先取出马苏里拉，再从同一格拿回剩下的布。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_mozz_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 		"&6做奶酪轮&r　另取 2,000 mB 同种鲜奶加 1 份凝乳酶，密封 4,000 刻。这次出来的是凝乳。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_rennet_vol_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -2701,7 +2701,7 @@
 	quest.3DA307C6BE5C30E9.quest_desc: [
 		"焊接脆红钢锭和黑钢锭得到高碳红钢锭，锻打高碳红钢锭得到红钢锭。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_redjoin_before_zh_cn.png width:200 height:113 align:center fit:true}"
-		"红钢是最高级的六级金属，可以制造最高等级的装备和武器，并拥有一些新配方。性能与蓝钢并太大差别。但配方相比蓝钢略少。"
+		"红钢是最高级的六级金属，可以制造最高等级的装备和武器，并拥有一些新配方。性能与蓝钢并无太大差别，但配方比蓝钢略少。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_red_rule_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.3DA307C6BE5C30E9.quest_subtitle: "&c红色是毁灭"
@@ -2743,7 +2743,7 @@
 	quest.3EC674D6F7C27E47.quest_subtitle: "地铁方案"
 	quest.3EC674D6F7C27E47.title: "第三轨供电"
 	quest.3EDEBC9A4690B413.quest_desc: [
-		"集料由沙子、石灰和砂砾制成，这是所有种类混凝土的原材料。"
+		"四块沙子和四块砂砾可以合成八份集料，用来做各色混凝土粉末。"
 		"{image:kubejs:textures/quests/atlas/lay_mix.png width:200 height:113 align:center fit:true}"
 	]
 	quest.3EE9FAE53AF76B68.quest_desc: [
@@ -2785,19 +2785,19 @@
 	quest.3FAFD4C71152501D.quest_desc: [
 		"用于炼钢，以木炭作为燃料，可以一直投入木炭来保证不熄灭。"
 		"{image:kubejs:textures/quests/workshop/blastone.png width:200 height:113 align:center fit:true}"
-		"图中左侧风箱对准中间的高炉方块。下方的坩埚接生铁。"
-		"{image:kubejs:textures/quests/atlas/blast_next.png width:200 height:113 align:center fit:true}"
+		"图中左侧风箱对准中间的鼓风炉（也叫群峦高炉）。下方的坩埚接生铁。"
+		"{image:kubejs:textures/quests/atlas/tfcr_blast_next_for_8_5.png width:200 height:113 align:center fit:true}"
 		"烟囱里要留一道从上通到底的空格。"
-		"先搭一层烟囱试火。从顶部投入 4 份能熔成铸铁的矿石和 4 份助焊剂，再加木炭点火。看炉内的矿料和燃料表，接近木炭温度上限时再鼓风。"
 		"{image:kubejs:textures/quests/atlas/blast_input.png width:200 height:113 align:center fit:true}"
+		"先搭一层烟囱试火。从顶部投入 4 份能熔成铸铁的矿石和 4 份助焊剂，再加木炭点火。看炉内的矿料和燃料表，接近木炭温度上限时再鼓风。"
 		"没收料就先看烟道有没有堵，再看矿石和助焊剂数量是否相等。接到的是生铁，还需在砧上继续加工。"
 	]
 	quest.4073B1CE55962375.quest_desc: [
 		"主手持玻璃吹管，副手持玻璃压板将执行压平，羊毛布则是翻转。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_paddle_zh_cn.png width:200 height:113 align:center fit:true}"
-		"做灯罩依次吹、挤压、压平、吹、锯割。做空罐则是吹、挤压、翻转、锯割，用二氧化硅或赤铁矿玻璃配料。"
+		"做灯罩依次吹、挤压、压平、吹、锯割。压浇筑台上的玻璃就用不着吹管了，主手拿玻璃压板直接右键。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_flatten_zh_cn.png width:200 height:113 align:center fit:true}"
-		"压浇筑台上的玻璃就用不着吹管了，主手拿玻璃压板直接右键。"
+		"做空罐用二氧化硅或赤铁矿玻璃配料，依次吹、挤压、翻转、锯割。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_roll_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.4073B1CE55962375.title: "玻璃压板和羊毛布"
@@ -2836,7 +2836,7 @@
 	quest.412838D43D7696DE.title: "蓄电池"
 	quest.4138359FFA31C5AA.quest_desc: [
 		"列车能够兼容许多用于移动结构的设备，比如保险库、压路机等。列车上的座椅可以用坐垫，而列车门可以用于自动开关门。"
-		"给列车粘一个原版箱子，再给车厢侧面装移动式存储接口。先把车停准，站台那头隔一格装一只迎面的接口，再接漏斗。"
+		"给列车粘一个原版箱子，再给车厢侧面装移动式存储接口。先把车停准，站台那头隔一格装一只迎面的接口。漏斗装在站台接口上面是装车。要卸货，把漏斗装在接口下面，出口对准站台箱子。"
 		"{image:kubejs:textures/quests/atlas/jd_portout.png width:200 height:113 align:center fit:true}"
 		"车没停准，门开了也卸不出货。时刻表先多等几秒，确认第一批货能进站台箱子，再把等待条件改成装卸完成。"
 		"想用列车铺路，先只装一台动力压路机试一小段。记得人得跟上，空区块里开得动的车，车头机器却干不了活。"
@@ -2854,7 +2854,7 @@
 		"当产奶动物的好感度足够时即可挤奶。用陶罐装奶喝可以增加乳制品营养值。"
 		"图里能挤奶的是中间那头。左边的小牛还没长大，右边那头是公牛。"
 		"{image:kubejs:textures/quests/atlas/barn_mother.png width:200 height:113 align:center fit:true}"
-		"成年母牛亲密度达到15%就可以挤奶了。拿空木桶右键，一次能挤一桶，两次间隔一天。母牛不用怀孕，老了就挤不出来了。"
+		"成年母牛亲密度达到15%就可以挤奶了。拿空木桶右键，一次能挤一桶，再挤就得等 20 分钟（24,000 刻）了。母牛不用怀孕，老了就挤不出来了。"
 	]
 	quest.425D15D6FDA4B24F.quest_subtitle: "牛也没说它有意见"
 	quest.425D15D6FDA4B24F.title: "牛口夺奶"
@@ -2896,7 +2896,7 @@
 	]
 	quest.436CFC57235037BF.title: "动力收割"
 	quest.436FA5779CCC1FE4.quest_desc: [
-		"窑是一种可以批量烧制物品的多方块结构：核心是一台火箱，外壁用黏土砖或耐火砖包裹（黏土砖的成本明显更低），火箱必须被完全包围，顶部还要留一个格栅让热量向上传入。"
+		"窑是一种可以批量烧制物品的多方块结构：核心是一台火箱，外壁用黏土砖或耐火砖包裹（黏土砖的成本明显更低），火箱四周都要砌上砖，正上方放格栅让热量传进窑里。"
 		""
 		"火箱做好记得先拿到背包里，再勾选任务。图中这座窑里面长宽各3格，高2格，一共18格。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_fire_box_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -2912,12 +2912,12 @@
 		"从下面给火箱添燃料、点火。屋里没升温，先查门、屋顶和墙。外墙要是用的玄武岩砖，火倒是点得着，窑烧不了。"
 		"低于亮红时最多认 64 格，到了亮红能认 128 格。数的是窑内空间，一格上摆几件陶坯得另算。"
 	]
-	quest.436FA5779CCC1FE4.quest_subtitle: "批量烧制，一次一百二十八件"
+	quest.436FA5779CCC1FE4.quest_subtitle: "烧到亮红，窑内空间上限是128格"
 	quest.436FA5779CCC1FE4.title: "窑与火箱"
 	quest.43C440FC3D7E1296.quest_desc: [
 		"将面粉与装有酵种的木桶、甜味剂（糖或原蜜）合成即可获得面团。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_bread_100_zh_cn.png width:200 height:113 align:center fit:true}"
-		"一份面粉只需100mB酵种，可以做四份面团。合成时就算放进去满满一桶，拿回来的也是空桶。照上一页用陶罐养好100mB，再拿空木桶舀出来就行。"
+		"一份面粉只需100mB酵种，可以做四份面团。合成时就算放进去满满一桶，拿回来的也是空桶。只做一批的话，拿一个晒干的水果和100mB淡水在大桶里密封三天，再用空木桶舀出酵种。"
 		"换成机械动力的工作盆，原料还是这些，100mB酵种直接往盆里倒。搅拌一次只能做两份面团。记得先把盆里的淡水排干净。"
 		"烤面包加热到200°C即可。烤出来是粗饼的话，看看和面的时候是不是加的淡水。"
 	]
@@ -2933,9 +2933,9 @@
 		"你在探索下界结构时能从战利品宝箱中开出一种叫失落残页的物品。要想使用这种物品，你需要进行一场名为“牺牲仪式”的祭祀。"
 		"{image:kubejs:textures/quests/atlas/ui_box_altar_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/kb_page.png width:200 height:113 align:center fit:true}"
-		"用黑石和金子制作远古祭坛。将失落残页摆在祭坛上，手持切制宝石对其右键即可解开其封印。失落残页中一般会包含三种内容：成本、奖励和惩罚。使用解开了封印的失落残页搭配其要求的成本能够进行更高级的仪式。"
+		"每座远古祭坛要六块黑石、一枚金锭和两块黑沙。先做两座，摆在同一高度。把失落残页放在一座上，拿切制紫水晶右键解封。等光效散了，空手取回残页，对空右键看消耗、奖励和惩罚。看见「贪婪」就收手，免得连残页带祭品一起赔进去。"
 		""
-		"成本和奖励是固定对应的：粗粘液对富集绿镍矿，圆石对黑石，诅咒皮革对大块皮革。而惩罚则完全随机，从没有惩罚，到使你头晕目眩，甚至会出现凋灵！当然，你也可以利用惩罚机制来刷怪，至少它们会掉落经验。"
+		"粗粘液能换富集绿镍矿，也能换切制钻石，得看你手里这张残页写了什么。把残页放回去，照上面的数把祭品摆到旁边的祭坛上，前后左右各别超过五格。再拿一颗切制紫水晶点放残页的祭坛。主世界的奖励减半，零头舍去，最少一件。拿 48 块圆石来换，能拿到 24 块黑石，原岩可不行。至于惩罚，有时只是头晕目眩，有时旁边就多了几只凋灵骷髅。"
 	]
 	quest.43ED67D161B4D11E.quest_desc: [
 		"强力胶是建造动态结构的最简便方法。"
@@ -2967,11 +2967,11 @@
 	quest.4477187C54E7FC6A.title: "应力"
 	quest.44B6DA3984A355EC.quest_desc: [
 		"一个满级锅炉能让你应力自由。"
-		"看这套接法，左边的泵把河水送到右边的锅炉，泵自己也得有动力。"
+		"看这套接法，左边的泵把池里的水送到右边的锅炉，泵自己也得有动力。"
 		"{image:kubejs:textures/quests/atlas/pipe_river.png width:200 height:113 align:center fit:true}"
 		"左边的水到了，右边的机器却不动？戴护目镜看锅炉。这一台的水量只有 8 / 10 mB，火烧得再旺也补不上这 2 mB。"
 		"{image:kubejs:textures/quests/atlas/ui_mech_low_zh_cn.png width:200 height:113 align:center fit:true}"
-		"把供水提到每刻 10 mB，四个储罐加一座普通加热的燃烧室，一台引擎就带起了 64 转/分的轴。"
+		"把供水提到每刻 10 mB，四个储罐加一座普通加热的燃烧室，一台引擎就带起了 64 转/分的轴。交任务用不着这么快。自己装好引擎，连上动力轴，能出力就行。"
 		"{image:kubejs:textures/quests/atlas/ui_mech_fresh_zh_cn.png width:200 height:113 align:center fit:true}"
 		"取水口放在淡水湖或河里。咸水和温泉水也能抽进普通罐，但锅炉不收。"
 	]
@@ -3046,7 +3046,7 @@
 		""
 		"红条:生命值，群峦出生时默认的850血，只相当于原版的八颗半心，你受到的伤害也会成倍增加。血条空了会当场去世。"
 		""
-		"蓝条:水分值，会不断下降，空了会跑不动，对水源方块右键或喝水罐中的水补充。"
+		"蓝条:水分值，会不断下降，空了会跑不动，对淡水水源右键或喝水罐中的水补充。"
 		""
 		"绿条:饥饿值，会不断下降，空了会掉血，吃食物补充。"
 		""
@@ -3063,7 +3063,7 @@
 		"屏幕上方弹出小提示时，按 &6F7&r 能直接翻到对应任务。错过了就按 &6Shift + F7&r，还能在里面关掉提示。"
 	]
 	quest.4621165AE02945E7.quest_subtitle: "了解自己，才能更好地生存"
-	quest.4621165AE02945E7.title: "血条、背包和提示"
+	quest.4621165AE02945E7.title: "认识世界：了解自身"
 	quest.4644474B31278A94.quest_desc: [
 		"褐铁矿和磁铁矿生成的岩石种类和高度都一样。在洞口探到的铁矿和地上捡的不一样，有可能这两种都在附近。"
 		"&6Y 10～250&r  白垩岩、硅质岩、黏土岩、砾岩、白云岩、石灰岩、页岩、凝灰岩"
@@ -3120,7 +3120,7 @@
 	quest.47B95BC50C5BF469.quest_desc: [
 		"如果说铜向玩家开放了群峦传说的绝大部分内容，那么铜合金就让玩家能够真正体验到这些内容。如果你还没体验过那些支线章节，那么我强烈建议你先停下来。那些内容远比主线有趣得多。"
 		""
-		"砧要14锭，锻铁炉门另外要32锭。可别把做砧的那份也算到炉门里去了。"
+		"这章要用锻铁炉炼出生铁方坯，再用铜合金砧把它打成锻铁锭。做砧用的14锭得是同一种青铜，锻铁炉门另外要32锭。可别把做砧的那份也算到炉门里去了。"
 		"{image:kubejs:textures/quests/atlas/ui_card_mass_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.47D557DEACB82596.quest_desc: [
@@ -3168,7 +3168,7 @@
 		"在本章的任务中，你需要学会基本的石工具的制作方法。收集必要的资源，并寻找一个能够支持后期生存的基地。"
 	]
 	quest.486E1B9CF4D2EFB9.quest_subtitle: "以保障自己的生存为优先"
-	quest.486E1B9CF4D2EFB9.title: "第一晚"
+	quest.486E1B9CF4D2EFB9.title: "第一章-章节目标"
 	quest.489B226BA26DF7F0.quest_desc: [
 		"整合包使用的小地图为Journeymap，与群峦传说模组存在一定的联动，你可以按J来打开大地图。"
 		"{image:kubejs:textures/quests/atlas/ui_journey_map_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -3202,14 +3202,14 @@
 	quest.49545DEE6C45E26B.quest_desc: [
 		"科技模组最不可缺少的物流系统，机械动力做得丰富多样且具有足够的美观性。"
 		"{image:kubejs:textures/quests/atlas/cr_train.png width:200 height:113 align:center fit:true}"
-		"完成该任务将解锁“物流系统与列车”支线章节。"
+		"完成该任务将解锁“物流运输与列车”支线章节。"
 	]
 	quest.49545DEE6C45E26B.title: "物流运输与列车"
 	quest.497C472062AAA77F.quest_desc: [
 		"&6瓶子&r　选赤铁矿、橄榄石或火山岩玻璃配料，吹两次，换夹钳挤压一次，最后用宝石锯锯割。成品要写着「空的……玻璃葡萄酒瓶」。酒馆空瓶放不进去。"
 		"&6瓶塞&r　1 块防腐木材配 1,000 mB 石灰水，在群峦大桶密封 24,000 刻，取出 8 个软木。想给酒留个名字，纸、蜂蜡和刀能做 16 张酒瓶标签，先去抄写台改名。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_label_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6装瓶&r　压榨盆最右上格放软木，下面可放标签。压完后拿空葡萄酒瓶站着右键盆，或把空瓶放在软木左边那格，到下方取成品。每瓶消耗 1 个软木。"
+		"&6装瓶&r　压榨盆最右上格放软木，下面可放标签。压完后拿空葡萄酒瓶站着右键盆，或把空瓶放在软木左边那格，到下方取成品。每瓶消耗 1 个软木。装好酒别忘了拿一瓶出来。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_press_zh_cn.png width:200 height:113 align:center fit:true}"
 		"葡萄酒在装瓶之后会立刻开始陈化，不过这除了用来装逼之外没什么用。"
 		"同样，葡萄种植的土壤、气候、以及你的命名也会被记录在酒瓶上，同样只能用来装逼。"
@@ -3218,7 +3218,7 @@
 	]
 	quest.497C472062AAA77F.title: "装瓶"
 	quest.498C0678E848015F.quest_desc: [
-		"物品保险库和流体储罐拥有许多共同点：可多方块放置，不能直接手动存取。不过物品保险库只能向水平方向拓展长度，而流体储罐是竖直方向。"
+		"物品保险库和流体储罐都能拼成多方块结构。保险库横着接，储罐往上垒。储罐还能直接拿桶装液、取液。"
 		"{image:kubejs:textures/quests/atlas/jd_vaultsize.png width:200 height:113 align:center fit:true}"
 		"保险库没法直接开盖翻，用漏斗、溜槽或接口往里送、往外取。第一批少送点，先看另一头出不出货。"
 		"{image:kubejs:textures/quests/atlas/jd_vault.png width:200 height:113 align:center fit:true}"
@@ -3251,7 +3251,7 @@
 	quest.4A7ADAB0AB733D4B.quest_desc: [
 		"两种矿物燃料，其中烟煤的燃烧温度比褐煤高。具体生成岩层可以在“矿工指南”支线章节中找到。"
 		"{image:kubejs:textures/quests/atlas/heat_coal.png width:200 height:113 align:center fit:true}"
-		"褐煤能烧到 1350 ℃，和木炭一样，烧得还久些。烟煤能到 1415 ℃。两种煤都能给烈焰人燃烧室提供普通加热。"
+		"从左往右是木炭、褐煤和烟煤。褐煤能烧到 1350 ℃，和木炭一样，烧得还久些。烟煤能到 1415 ℃。两种煤都能给烈焰人燃烧室提供普通加热。"
 		"攒够同一种的 16 份，才够焦炉开一炉。各放 8 份可凑不出来。"
 	]
 	quest.4A7ADAB0AB733D4B.title: "煤炭"
@@ -3274,7 +3274,7 @@
 		"在物品栏中把鼠标移到物品上，按&6R&r可以查询该物品的合成配方，按&6U&r可以查询这个物品能做些什么。"
 		"{image:kubejs:textures/quests/atlas/ui_finder_search_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_finder_saw_center_zh_cn.png width:200 height:113 align:center fit:true}"
-		"比如图中这把铜锯，想知道铜锯怎么做就按R，想知道铜锯能锯些什么就按U。"
+		"比如图中这把铜锯，想知道铜锯怎么做就按R，想知道快捷栏第二格的矿石能做些什么，就把鼠标移到矿石上按U。"
 		"{image:kubejs:textures/quests/atlas/ui_finder_uses_center_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.4AF0C372CFFE8D7C.quest_subtitle: "应该不会有人不会用这玩意吧？"
@@ -3314,15 +3314,15 @@
 	quest.4B9C11A6C3097BD9.quest_desc: [
 		"进行系统的食物保存之前，食物的保质期一般都不算长。如果强行吃腐烂的食物，就会获得debuff。"
 		"同一棵树上摘的苹果，过几天又摘一批，你会发现它们堆不到一块了。打开物品栏，鼠标放在没满的那一堆上，按「堆叠同种食物」（按键设置里可以查）。坏掉的苹果会留下。"
-		"{image:kubejs:textures/quests/atlas/store_lids.png width:200 height:113 align:center fit:true}"
 		"合起来的苹果按&6最早过期的那份&r算保质期。新摘的准备留着慢慢吃，就别合了。用合成格合的时候还得挑掉坏果，不然一块烂。"
-		"手头只有陶缸？先把大缸封上。碰上大晴天就把果子摊出去晒。"
+		"手头只有陶缸？像左边那样给大缸封上盖，右边这个还开着。碰上大晴天就把果子摊出去晒。"
+		"{image:kubejs:textures/quests/atlas/store_lids.png width:200 height:113 align:center fit:true}"
 		"海边舀来的是咸水，九份咸水兑一份醋才是卤水。食物在卤水里密封会标「卤渍」，换醋密封才有「酸渍」。接着还能浸醋保存。肉直接加盐做的是「抹盐」。"
 	]
 	quest.4B9C11A6C3097BD9.quest_subtitle: "你也不想整天吃腐烂的食物，对吧？"
 	quest.4B9C11A6C3097BD9.title: "食物保存"
 	quest.4BADFA04EF810F23.quest_desc: [
-		"&6先认零件&r　图中从左到右是发动机支架、发动机循环管路、发动机喷管。本任务检查管路和喷管，装机还要前面做的支架。"
+		"&6先认零件&r　图中从左到右是发动机支架、发动机循环管路、发动机喷管。本任务检查管路和喷管，装机还要一个发动机支架。做过「固体助推器」的话，那个支架就能用。"
 		"{image:kubejs:textures/quests/workshop/table.png width:200 height:113 align:center fit:true}"
 		"要的是「发动机喷管」。合成格左右两列各排满 3 张钛合金板，顶排正中放坚固板。中间那节管路另用 6 根机械动力流体管道和 2 张钛板。"
 		"&6装机&r　图中并排展示，实际要竖着装。支架朝上，紧贴下方放管路，再往下放喷管。中间不留空，喷口下方留空。"
@@ -3330,7 +3330,7 @@
 		"&6供液&r　竖装时从支架东、西两侧各接一路。一路供柴油或高十六烷值生物柴油，另一路供淡水做氧化剂。两格内罐各装 1,000 mB，长途要接外部储罐。普通生物柴油需要先升级。"
 		"{image:kubejs:textures/quests/workshop/motorfront.png width:200 height:113 align:center fit:true}"
 		"图中两台泵各接一个储罐，都朝支架送液。示例省略了传动，接入动力前请再次确认流向。"
-		"&6试车&r　用扳手右键管路切换循环。戴护目镜检查两种液体，固定机体后调低推力试车。喷管发热时先停机冷却。"
+		"&6试车&r　用扳手右键管路切换循环。戴护目镜检查两种液体，确认机体已经固定，再从 0 往上调一点推力。喷管发热时先停机冷却。"
 		"用电脑也得留个关泵的开关。这种支架不响应 setActive(false)，收推力、断供液得先在地面试过。"
 	]
 	quest.4BADFA04EF810F23.quest_subtitle: "火箭工程师大进阶"
@@ -3341,7 +3341,7 @@
 		"一块石灰岩石子和锤子能合成两份助焊剂，一份放砧里，一份留在背包里过任务。"
 		"{image:kubejs:textures/quests/atlas/ui_joining_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_joined_zh_cn.png width:200 height:113 align:center fit:true}"
-		"以铜双锭为例，将两块可焊接的铜锭放入石砧，放入锤子和一份助焊剂。点击右侧焊接按钮即可焊接。助焊剂由锤子和一些含碳酸钙物品——如石灰岩、白云岩、白垩岩石子——合成得到。"
+		"以铜双锭为例，将两块可焊接的铜锭放入石砧，放入锤子和一份助焊剂。点击左边助焊剂槽下方的焊接按钮即可焊接。助焊剂由锤子和一些含碳酸钙物品——如石灰岩、白云岩、白垩岩石子——合成得到。"
 	]
 	quest.4BFBFADA2F05761D.quest_subtitle: "“锻造指南”支线章节中有同名任务"
 	quest.4BFBFADA2F05761D.title: "焊接"
@@ -3422,7 +3422,7 @@
 	quest.4D519734EF3819FC.quest_desc: [
 		"在mc中，大部分模组的流体以B（Bucket），也就是桶为单位，这个单位是以铁桶为标准的，所以铁桶和群峦传说中的木桶都是1B的容量。"
 		"{image:kubejs:textures/quests/atlas/ui_liquid_brine_zh_cn.png width:200 height:113 align:center fit:true}"
-		"之后，跟现实中升和毫升的关系一样，流体又发展出了毫桶mb（注意是小写）单位，1B=1000mb。这是目前最常用的单位，在你后续制作流体参与的配方时，它会非常有用。"
+		"之后，跟现实中升和毫升的关系一样，流体又发展出了毫桶（mB，m 小写，B 大写）这个单位，1 B = 1000 mB。这是目前最常用的单位，在你后续制作流体参与的配方时，它会非常有用。"
 		"{\"text\":\"↗ 先做个木桶\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1D8D0D09087A335F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"{\"text\":\"↗ 咸水怎么调成卤水\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"144A45B3C280CA58/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
@@ -3444,7 +3444,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_redgate.png width:200 height:113 align:center fit:true}"
 		"给漏斗红石信号就停。想从上面的箱子直接送进下面的箱子，中间换溜槽。两个封闭容器间隔着一个漏斗可走不通。"
 	]
-	quest.4DC9620F74CF73F0.title: "安山漏斗看箭头"
+	quest.4DC9620F74CF73F0.title: "安山漏斗"
 	quest.4DECDC947436829D.quest_desc: [
 		"铬锭要在钢砧上才能锻造。高炉那一圈强化耐火砖用锻铁薄板或钢薄板，铬薄板用不上。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_plate_wall_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -3452,15 +3452,15 @@
 	quest.4DECDC947436829D.title: "铬锭"
 	quest.4E1DA53A0BC4CEF5.quest_desc: [
 		"水无法以方块的形式在下界存在，但是你仍然需要喝水。"
-		"&6要喝的水先封好&r　出发前把淡水装进木桶，封口后带走。进了下界还在桶里，倒到地上却会蒸发。想轻装走远一点，另做一只取水袋。"
+		"出发前用&6大桶&r装好淡水，密封后就可以带到下界去了。水在桶里不会消失，一倒出来就蒸发了。嫌大桶太重就做个取水袋。这页任务也得有它才能完成，别拿成降温用的水袋。"
 		"{image:kubejs:textures/quests/atlas/ui_box_juicer_zh_cn.png width:200 height:113 align:center fit:true}"
-		"&6先装料&r　3 张皮革、1 根木棍和 1 把小刀就够。拿空取水袋对空右键，把新鲜蘑菇或水果放进唯一的格子。绯红菌、诡异菌也行。"
+		"取水袋需要 3 张皮革、1 根木棍和 1 把小刀。手持&6空的取水袋&r对空右键，往里面放新鲜的蘑菇或水果，绯红菌和诡异菌也行。"
 		"{image:kubejs:textures/quests/atlas/kb_shrooms.png width:200 height:113 align:center fit:true}"
-		"图里从左到右是洋菇、平菇、香菇、阳伞菇、硫磺菇。都能挤水，不用冒险生吃。每个出 50 mB，放 5 个就能装满 250 mB。"
-		"&6再喝水&r　关掉界面，拿取水袋按住右键喝。只装进一朵就关了？有水时右键会喝水，喝空才能重新装料。"
+		"从左到右是洋菇、平菇、香菇、阳伞菇和硫磺菇。一个能挤出 50 mB 水，放 5 个刚好装满一袋，也就是 250 mB。"
+		"要放几朵就一次放够。袋子里有水以后，再按住右键就会&6喝水&r，得喝完才能继续往里放蘑菇。"
 	]
 	quest.4E1DA53A0BC4CEF5.quest_subtitle: "看到这些蘑菇了吗？殴打它吧。"
-	quest.4E1DA53A0BC4CEF5.title: "下界里的饮用水"
+	quest.4E1DA53A0BC4CEF5.title: "事先准备：水资源"
 	quest.4E73C5BC16FA0E74.quest_desc: [
 		"锡石生成的位置比较高，同样是花岗岩，山上的就比海边的合适。"
 		"&6Y 80～300&r  闪长岩、辉长岩、花岗岩"
@@ -3490,7 +3490,7 @@
 	quest.4F69388DB45DEB39.quest_desc: [
 		"淋溶土泥巴和干草各一份，合成四块湿泥砖。"
 		"{image:kubejs:textures/quests/atlas/home_drying.png width:200 height:113 align:center fit:true}"
-		"等上一个晴天，收齐四块干砖，摆成两行两列。背包里有了泥砖块，任务才算完成。"
+		"挑个晴天，把四块湿泥砖放在地上晒。晒干后收起来，摆成两行两列。背包里有了泥砖块，任务才算完成。"
 		"{image:kubejs:textures/quests/atlas/lay_wall.png width:200 height:113 align:center fit:true}"
 		"老下雨也有办法。湿砖可以放进烟熏炉烘，或让鼓风机隔着火焰往砖上吹。"
 	]
@@ -3502,30 +3502,30 @@
 		"{image:kubejs:textures/quests/atlas/pit_lay.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5034E5C35DD76F0F.quest_subtitle: "学习铜的冶炼，进入铜器时代"
-	quest.5034E5C35DD76F0F.title: "第二章 · 在家门口炼铜"
+	quest.5034E5C35DD76F0F.title: "第二章-章节目标"
 	quest.5088AD0665847EE1.quest_desc: [
 		"原生铜粉末以及原生铜、孔雀石、黝铜矿这三种矿粒的铜含量均为5 mB，一个镐头需要100 mB，也就是20份。"
 		"{image:kubejs:textures/quests/atlas/out_piece.png width:200 height:113 align:center fit:true}"
 		"想压粉的请等任务完成了再压。"
 		"{image:kubejs:textures/quests/atlas/ui_copper_ore_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
-	quest.5088AD0665847EE1.title: "一把镐要攒多少铜？"
+	quest.5088AD0665847EE1.title: "一点粉末"
 	quest.50B4DD5D3C3AE184.quest_desc: [
 		"是的，水车的制作和使用都很简单，非常容易堆很多出来。但注意，巨量水车非常吃渲染，小心电脑爆炸。"
 		"{image:kubejs:textures/quests/atlas/drive_giant.png width:200 height:113 align:center fit:true}"
 	]
 	quest.50B4DD5D3C3AE184.quest_subtitle: "显卡的香气"
-	quest.50B4DD5D3C3AE184.title: "又添一台水车"
+	quest.50B4DD5D3C3AE184.title: "堆水车"
 	quest.50C66853953ED13E.quest_desc: [
 		"玩家的营养值是一个由五种营养共同决定的值，这五种营养值分别为：谷物、水果、蔬菜、蛋白质、乳制品。五种营养值分别按照各自的比例决定玩家的生命值上限，在满营养值下玩家的最大生命值为三千。"
 		"{image:kubejs:textures/quests/atlas/ui_nutrition_zh_cn.png width:200 height:113 align:center fit:true}"
-		"每种营养值都可以通过食用对应的食物来增长，但是只有最近吃过的20次食物的营养值会被保存，因此想要获得最大生命值上限就需要尽可能食用营养值高或种类多的食物。"
+		"吃了多少顿倒不打紧，得看吃下去的东西一共能回多少饥饿值。吃饱时，从最近吃的往回算 80 点。想把血量上限吃上去，看看哪一项低，下一顿就补哪一项。"
 	]
 	quest.50C66853953ED13E.title: "营养值"
 	quest.50CACCF2DA505DBE.quest_desc: [
 		"木炭是一种高效燃料，燃烧时最高温度可达到&e黄白**&f。"
 		"{image:kubejs:textures/quests/atlas/char_top.png width:200 height:113 align:center fit:true}"
-		"要获得木炭需要搭建木炭坑，放置一些原木堆并把它们密封，留一格在外面，点燃那一格的原木堆并封住，如果有烟雾往外飘出就是成功。"
+		"要获得木炭需要搭建木炭坑，放置一些原木堆并把它们密封，留一格在外面，点着原木堆就把最后一格封上。封好以后还有烟冒出来就成了。"
 		"{image:kubejs:textures/quests/atlas/char_fire.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/char_seal.png width:200 height:113 align:center fit:true}"
 		"如果封顶的方块受重力影响，木炭烧好的那一瞬间它就会塌下来砸坏木炭堆。前期可以使用黏土块或者泥砖封顶。"
@@ -3533,7 +3533,7 @@
 	quest.5105F3A8FA8B8991.quest_desc: [
 		"机械动力：电力工学附属模组提供了将机械动力的应力高效率地转化为其他科技模组通用的电力的方法，使其能够与沉浸工程模组接轨。"
 		"{image:kubejs:textures/quests/atlas/ee_converter.png width:200 height:113 align:center fit:true}"
-		"完成该任务将解锁“机械动力：电力工学”支线章节。"
+		"完成该任务将解锁“电力工学”支线章节。"
 	]
 	quest.5105F3A8FA8B8991.title: "机械动力：电力工学"
 	quest.51119806AB5BC1FB.quest_desc: [
@@ -3586,7 +3586,7 @@
 	]
 	quest.52AAAE7D38BCC11B.quest_subtitle: "你后面每个阶段都要做一个"
 	quest.52B6A3277A603A50.quest_desc: [
-		"果酱是水果加工的产物，将水果和糖水在陶锅中煮沸得到，之后使用有盖子的玻璃罐将其盛出。"
+		"用陶锅煮果酱，水果、糖和淡水一起下锅就行。煮好用带盖的玻璃罐盛出来，等任务亮了再开盖。"
 		"先备两个带盖空罐。砧上一锭锡能打16个罐盖，拿来和空罐合成就行。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_jar_zh_cn.png width:200 height:113 align:center fit:true}"
 		"给陶锅倒100mB淡水，放两颗新鲜黑莓、一份糖，各占一格。锅温超过300°C后再等约半分钟。"
@@ -3620,7 +3620,7 @@
 	]
 	quest.52E9D69037FA9CC6.title: "石器塑形"
 	quest.53072FE9D8040846.quest_desc: [
-		"磨制玫瑰石英是智能机器的基础，用石英和红石合成玫瑰石英后副手持砂纸按住即可。"
+		"磨制玫瑰石英是智能机器的基础，用石英和红石合成玫瑰石英后，主手拿玫瑰石英，副手持机械动力的砂纸，按住右键即可。"
 		"{image:kubejs:textures/quests/atlas/fab_depot.png width:200 height:113 align:center fit:true}"
 		"注意群峦传说的砂纸和机械动力的砂纸不共享配方。"
 	]
@@ -3657,7 +3657,7 @@
 		"粉末碰到水会硬化，想在高处用，先在岸边把它变成整块。修路要浇的湿混凝土另有配方，别把这包粉倒回大桶。"
 	]
 	quest.540385BF2750046C.quest_desc: [
-		"把蜂箱挪到田边，往上下、东西、南北各数 5 格。这个范围里的耕地才有机会沾光。"
+		"先把木制蜂箱收进背包，再放到田边。以蜂箱为中心，往上下、东西、南北各数 5 格。这个范围里的耕地才有机会沾光。"
 		"{image:kubejs:textures/quests/atlas/farm_bee.png width:200 height:113 align:center fit:true}"
 		"作物亲和力至少 1 级，检查到一格耕地时才有 1/10 的机会，随机挑氮、磷、钾里的一种补一点。等级越高，能补到的上限越高。满级也只能补到 50%。"
 		"缺氮的话还是种点大豆轮作吧，或者直接施肥。指望蜜蜂补上就不知道要等到什么时候了。"
@@ -3701,12 +3701,12 @@
 	]
 	quest.54427CE3F2BA4109.title: "动态结构上的存储"
 	quest.5497D68A7D7C8F81.quest_desc: [
-		"大部分铜工具以及铜锭的铜含量都为100mb，因此模具的容量也为100mb。想要浇筑出一个铜器，就需要至少100mb的铜原料。"
+		"大部分铜工具以及铜锭的铜含量都为100 mB。要浇铜剑刃或者铜狼牙棒头就得准备200 mB了。"
 		"{image:kubejs:textures/quests/workshop/moldpairs.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5497D68A7D7C8F81.title: "烧制铸模"
 	quest.549EF07E17716D0C.quest_desc: [
-		"把保险丝拿在主手，按住 &eAlt&r 滚动滚轮来调电流。数值跳得太快，就再按住 &eCtrl&r，一次调 1 A。"
+		"电流超过设定值，保险丝就会熔断。把保险丝拿在主手，按住 &eAlt&r 滚动滚轮来调这个值。数值跳得太快，就再按住 &eCtrl&r，一次调 1 A。"
 		"{image:kubejs:textures/quests/atlas/ee_fuse.png width:200 height:113 align:center fit:true}"
 		"把保险丝座串入电路，装上调好的保险丝即可。刚合闸就烧了的话，还是先看看有没有短路吧。"
 	]
@@ -3736,14 +3736,14 @@
 		"想要制作正经的面包需要酵种使其进行发酵。获取酵种需要把晒干水果与淡水在大桶中密封，每一个水果能生成100mb酵种。后续将面粉和酵种密封就可使其成倍增殖。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_starter_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_jf_feed_vol_zh_cn.png width:200 height:113 align:center fit:true}"
-		"十个同种晒干水果和一木桶淡水密封三天就有一木桶酵种。拿去和面之前，往大桶里留 100 mB，加一份面粉再封半天就又有 600 mB 了。"
+		"十个同种晒干水果和一木桶淡水密封三天就有一木桶酵种。木桶舀满交了任务，先把酵种倒回大桶。和面时按用量取，留 100 mB 在桶底，加一份面粉再封半天，酵种就多了 600 mB，连桶底那点一共 700 mB。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_feed_out_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.54DE12BD51525A1F.quest_subtitle: "发酵"
 	quest.54DE12BD51525A1F.title: "酵种"
 	quest.551595D5332986B2.quest_desc: [
 		"将黑钢、钢、铋铜和纹银按照一定比例混合就可以得到脆蓝钢"
-		"四锭黑钢、两锭钢、一锭铋铜、一锭&b纹银&r。下料前瞄一眼最后那锭，拿成纯银就白忙活了。"
+		"四锭黑钢、两锭钢、一锭铋铜、一锭&b纹银&r。下料前瞄一眼最后那锭，拿成纯银就白忙活了。这一炉能浇八锭脆蓝钢，全焊完还得另备八锭黑钢。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_weak_blue_steel_grid_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_avg_weak_blue_steel_mix_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
@@ -3792,10 +3792,10 @@
 	quest.55A61A306BAB68A8.quest_subtitle: "还是有点硌脚"
 	quest.55A61A306BAB68A8.title: "基础道路"
 	quest.55AC70FCD93F2F64.quest_desc: [
-		"留 3 根黄铜棒。两根加热到焊接温度，上砧加助焊剂焊成群峦的「夹钳」。剩下一根和宝石粉合成宝石锯。两样工具都收进背包。"
+		"把两根黄铜棒加热到焊接温度，上砧加助焊剂焊成群峦的「夹钳」。收玻璃用的宝石锯还能接着用。手头没有，就另拿一根黄铜棒和宝石粉合成。两样工具都收进背包。"
 		"主手持玻璃吹管副手持宝石锯将执行锯割，夹钳则是挤压。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_pinch_zh_cn.png width:200 height:113 align:center fit:true}"
-		"吹瓶子只要吹、挤压、锯割。第一步空着副手，之后分别换夹钳和宝石锯。"
+		"吹二氧化硅玻璃瓶只要吹、挤压、锯割。第一步空着副手，之后分别换夹钳和宝石锯。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_sawtip_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.55AC70FCD93F2F64.title: "宝石锯和夹钳"
@@ -3808,7 +3808,7 @@
 	quest.55CD54B87E4D036C.quest_desc: [
 		"把大豆和咸水煮一下以获得大豆混合物。"
 		"{image:kubejs:textures/quests/atlas/jf_soyview.png width:200 height:113 align:center fit:true}"
-		"一份大豆配一木桶咸水，用不锈钢大锅，潜行空手右键盖上盖子。锅温得高于 300°C。"
+		"把不锈钢大锅架在烤炉底上，放一份新鲜大豆，倒一木桶咸水，潜行空手右键盖上盖子。锅温得高于 300°C。"
 	]
 	quest.55F5B1391DA681D5.quest_desc: [
 		"动力锯在动态结构上不能执行配方，只能破坏木质方块。但是不消耗应力。"
@@ -3827,14 +3827,14 @@
 	quest.5635F6BCFB5B4838.title: "紫水晶"
 	quest.566687685C6612A2.quest_desc: [
 		"木炭炉是一个贯穿游戏中后期的设施，适合用于加热热量需求高的物品，例如陶器、金属，但不适合用于加热食物。其中间十个格子用于放置燃料和材料，右侧则是用于放置容器。"
-		"{image:kubejs:textures/quests/atlas/heat_bowl.png width:200 height:113 align:center fit:true}"
 		"木炭炉刚需炭类物品，如木炭、煤炭，在你拥有大量燃料之前不要使用木炭炉。"
 		""
-		"坑底放一块群峦的圆石，上一层的前后左右各放一块，四个角可以不管。图中围了一圈玄武岩石砖。"
-		"{image:kubejs:textures/quests/atlas/heat_in.png width:200 height:113 align:center fit:true}"
+		"坑底放一块群峦的圆石，上一层的前后左右各放一块，四个角可以不管。图里用的是玄武岩石砖。"
+		"{image:kubejs:textures/quests/atlas/heat_bowl.png width:200 height:113 align:center fit:true}"
 		"潜行往中间放&67层或8层&r木炭，再用起火器点燃。搭好以后还得点着才算完成任务。"
-		"{image:kubejs:textures/quests/atlas/heat_mouth.png width:200 height:113 align:center fit:true}"
+		"{image:kubejs:textures/quests/atlas/heat_in.png width:200 height:113 align:center fit:true}"
 		"要熔更难化的金属，把风箱搁在坑沿上，风口对准炉子正上方。每拉一下都费炭，别光顾着鼓风。"
+		"{image:kubejs:textures/quests/atlas/heat_mouth.png width:200 height:113 align:center fit:true}"
 		"打算给铁匠铺封顶？从炉子正上方起，或往东、西、南、北任一方向数一两格，留一格直通天空。"
 		"{\"text\":\"↗ 炉子右边的格子放什么\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5825DCEF4C80B843/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
@@ -3844,7 +3844,7 @@
 		"{image:kubejs:textures/quests/atlas/drv_output.png width:200 height:113 align:center fit:true}"
 		"所谓传动，就是将应力源和机器的这些地方用传动装置连接在一起。你只需要负责正确的连接就行了，此外只需要注意别让应力网络过载。"
 	]
-	quest.56688B070F76C2CF.title: "轴接在哪一面？"
+	quest.56688B070F76C2CF.title: "传动"
 	quest.568E34E1A29A4085.quest_desc: [
 		"三明治由上下两片面包，中间的一到三样夹心和一把刀合成而成，其会保留面包67.5%的营养值，夹心80%的营养值，且拥有独立的保质期。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_sandwich_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -3867,9 +3867,9 @@
 		"类似的底层机制还有很多，如果你想进行详细的了解，可以去书中查阅，或者阅读以下几个任务中的长篇大论。当然，你也可以晚些再来看，这几条任务会一直在这里等着你。"
 	]
 	quest.56EF78C5DC998A39.quest_subtitle: "认识世界是改造世界的基础"
-	quest.56EF78C5DC998A39.title: "土会往下掉"
+	quest.56EF78C5DC998A39.title: "认识世界"
 	quest.56F3357472C284D4.quest_desc: [
-		"最泛用的高热值燃料，木炭炉、锻铁炉、高炉都需要它。把任何能放进原木堆的物品放在木炭坑中燃烧，或者在铁器时代后将这些物品放进焦炉可以制得。"
+		"最泛用的高热值燃料，木炭炉、锻铁炉、高炉都能用它。把任何能放进原木堆的物品放在木炭坑中燃烧，或者在铁器时代后将这些物品放进焦炉可以制得。"
 		"{image:kubejs:textures/quests/atlas/char_fire.png width:200 height:113 align:center fit:true}"
 	]
 	quest.574AFF66679FF027.quest_desc: [
@@ -3892,7 +3892,7 @@
 		"锅炉、冰箱和烟囱最好做齐了再放下去，省得又得拆下来交任务。"
 	]
 	quest.57848BD26ABF0A51.quest_desc: [
-		"将浸泡兽皮右键放置在原木上，手持小刀右键直到其表面全部变色。下图还有几格没刮完。"
+		"将浸泡兽皮右键放置在原木上，手持小刀右键直到其表面全部变色。哪一格还透着粉色，就再刮那一格。"
 		"{image:kubejs:textures/quests/atlas/ka_hide.png width:200 height:113 align:center fit:true}"
 		"把刮好的皮打下来，放在淡水中再浸泡一遍即可获得预制皮革。这之后，你需要用到鞣酸。"
 		"{image:kubejs:textures/quests/atlas/ka_scrape.png width:200 height:113 align:center fit:true}"
@@ -3920,7 +3920,7 @@
 	quest.57E5109A0CB2FC03.quest_desc: [
 		"烈焰蛋糕能使烈焰人燃烧室以超级燃烧状态工作一段较长的时间。"
 		"{image:kubejs:textures/quests/atlas/cr_compact.png width:200 height:113 align:center fit:true}"
-		"接下来这一步千万别拿家里的烤炉试。把蛋糕胚送到注液器底下，浇上 250 mB 岩浆。"
+		"接下来这一步千万别拿家里的烤炉试。把蛋糕胚送到注液器底下，浇上 250 mB 岩浆。蛋糕胚和成品都得拿过一次。要是直接在传送带上做完了，看看左边还缺哪个。"
 		"{image:kubejs:textures/quests/atlas/pipe_spout.png width:200 height:113 align:center fit:true}"
 		"用蛋糕喂燃烧室，看见蓝火再做需要超级加热的配方。"
 		"{image:kubejs:textures/quests/atlas/fac_heat.png width:200 height:113 align:center fit:true}"
@@ -3942,7 +3942,7 @@
 	quest.5897ED90F5479263.quest_desc: [
 		"未硬化的烤炉方块需要加热。在烤炉底里放置几根原木并点火，一段时间后，烤炉方块就会硬化，表面的材质从黏土砖变成红砖。"
 		""
-		"第一次烧让炉温超过 600°C，没柴就添，等它烧成红砖再往里放吃的。烧不热就看看炉子的左右和后面有没有漏放隔热砖。"
+		"第一次烧让炉温超过 600°C，没柴就添，等中间的炉底和上层都烧成红砖再往里放吃的。烧不热就看看炉子的左右和后面有没有漏放隔热砖。"
 		"{image:kubejs:textures/quests/atlas/jf_ignition.png width:200 height:113 align:center fit:true}"
 		"&6再烤面包&r　拿面团右键上层。趁它还没熟，把木碗放在木棍正上方合成烤炉铲。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_peel_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -3968,7 +3968,7 @@
 	]
 	quest.58CA9F3CFFBF9F48.quest_subtitle: "你该学会预判了"
 	quest.58FC62BF4D2DF3B1.quest_desc: [
-		"朱砂生成的高度分为两段。如果你在石英岩山头挖到朱砂，把这条矿脉挖完就可以了。要再往下挖很深才有下一层。"
+		"朱砂生成的高度分为两段。石英岩山头的朱砂挖完了，不用顺着这条矿脉往下追。深处的朱砂要到 Y 10 及以下才有可能碰上。"
 		"&6Y 120～280  /  Y -70～10&r  片麻岩、千枚岩、石英岩、片岩"
 		"{image:kubejs:textures/quests/atlas/sample_cinnabar.png width:200 height:113 align:center fit:true}"
 		"&7左边是石英岩，右边是矿。&r"
@@ -4035,7 +4035,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_layer2.png width:200 height:113 align:center fit:true}"
 		"照手册装好活塞和钢栅栏。站到有红石工程块的一边，拿工程师锤右键正中的木桶。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_layout.png width:200 height:113 align:center fit:true}"
-		"接电后，从背面两个蓝点口送种子。橙点口出物品，要接油就往下看一格。"
+		"接电后，从蓝点口送种子。两个口在同一个拐角的两侧。橙点口出物品，要接油就往下看一格。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_ports.png width:200 height:113 align:center fit:true}"
 		"一粒种子出 80 mB 植物油，花 6,400 FE，刚好配一批生物柴油。接根管子通往炼油厂，另一边留给乙醇。"
 	]
@@ -4050,9 +4050,9 @@
 	]
 	quest.5A71C0B2E9D34F01.quest_desc: [
 		"轮胎走不了的烂路和陡坡，交给履带。"
-		"准备履带底座、小型悬挂履带、小型履带驱动轮和悬挂调节钥匙。这里用的是小型配件。把一排底座正面都朝向你，手里拿零件挨个右键装上去。"
+		"交任务每样带一个就够了。想照图搭，得拿 5 个履带底座、2 个小型履带驱动轮、3 个小型悬挂履带，再带把悬挂调节钥匙。"
 		"{image:kubejs:textures/quests/atlas/jd_trackrig.png width:200 height:113 align:center fit:true}"
-		"最左端这只带齿的是驱动轮。给它接旋转动力，看相邻的履带有没有跟着动。另一边照着镜像搭，先空车跑一小段。"
+		"底座排成一行，正面朝自己。两头右键装带齿的驱动轮，中间三格装悬挂。只给左边那只驱动轮接动力，看看右边转没转。车身另一侧照着搭，先空车跑一段。"
 		"拿钥匙对空气右键切模式，潜行时反着切。选好再点底座。试着先改抓地力，跑同一段坡。位置模式从点到的那面挪动，重置悬挂参数会保留位置偏移，挪过头了要自己调回来。"
 	]
 	quest.5A71C0B2E9D34F01.quest_subtitle: "轮子走不了的，履带能走"
@@ -4060,7 +4060,7 @@
 	quest.5AA66C0488CCD153.quest_desc: [
 		"最强大的应力源，具体使用方法查询“应力与传动设备”支线章节。"
 		"{image:kubejs:textures/quests/atlas/drv_edge_side.png width:200 height:113 align:center fit:true}"
-		"想知道锅炉底下放什么、泵要多快，翻到「应力与传动装置」里的蒸汽引擎。"
+		"想知道锅炉底下放什么、泵要多快，去讲应力与传动的支线里找蒸汽引擎那一页。"
 		"{image:kubejs:textures/quests/atlas/drv_hot.png width:200 height:113 align:center fit:true}"
 	]
 	quest.5AACBBDDE7A39F4C.quest_desc: [
@@ -4075,7 +4075,7 @@
 		"{image:kubejs:textures/quests/atlas/drive_belt.png width:200 height:113 align:center fit:true}"
 		"旋转方向不同的设备无法连接，若强行连接必定导致某一部分的连接强行断开。"
 	]
-	quest.5ABB6D4AA0F9C3E4.title: "先看转向"
+	quest.5ABB6D4AA0F9C3E4.title: "应力的方向"
 	quest.5AC7E0544016909D.quest_desc: [
 		"群峦传说中你是无法空手撸树的，因此制作工作台和木工具也就成了不可能的事情。"
 		"{image:kubejs:textures/quests/atlas/forager.png width:200 height:113 align:center fit:true}"
@@ -4138,7 +4138,7 @@
 	]
 	quest.5B6105124524CE66.title: "炼钢要诀"
 	quest.5B63FF0A83E0373D.quest_desc: [
-		"&6从左到右清点材料&r　21 块狱岩砖、4 个黑石引水桥、63 块诅咒煤。再带上起火器和从外面引熔岩的材料。任务只检测 1 块诅咒煤，开炉可得备足 63 块。"
+		"&6从左到右清点材料&r　21 块狱岩砖、4 个黑石引水桥、63 块诅咒煤。再带上起火器和从外面引熔岩的材料。先完成饱嗝花任务。这页只检测 1 块诅咒煤，开炉可得备足 63 块。"
 		"{image:kubejs:textures/quests/atlas/kb_stock.png width:200 height:113 align:center fit:true}"
 		"一块下界砖块、一团岩浆膏和一份硫磺能合成一块狱岩砖。想省岩浆膏就让饱嗝花帮忙。黑石石子用凿子加工成黑石砖，3 块黑石砖配 2 份砂浆做一个黑石引水桥。"
 		"&6第一层&r　9 块狱岩砖铺满 3×3。浅色地面只标范围。"
@@ -4160,10 +4160,10 @@
 	quest.5BB4AB2A25BFA739.quest_desc: [
 		"作为墨西哥地区的传统食材，玉米可以被制成玉米饼来做墨西哥菜。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_maize_zh_cn.png width:200 height:113 align:center fit:true}"
-		"收回来的玉米和刀合成玉米粒。打算吃玉米饼的就先别磨成粉，后面还有一道工序。"
+		"玉米和刀合成就能得到玉米粒。要做玉米饼，得把玉米粒放进石灰水里煮，碱化以后再磨粉。"
 	]
 	quest.5BB99D08032A6CD3.quest_desc: [
-		"将竖直传动杆与手推磨顶端连接即可使其自动磨碎物品，你只需要把物品放进去就可以了。"
+		"将竖直传动杆与手推磨顶端连接即可使其自动磨碎物品，你只需要把物品放进去就可以了。木轴从河边横着接过来的话，在竖杆顶上装个木齿轮箱，开侧面和底面。"
 		"{image:kubejs:textures/quests/atlas/jd_headstone.png width:200 height:113 align:center fit:true}"
 		"放一份没坏的黑麦粒试试。磨盘自己转起来，取到黑麦面粉就成了。接着轴的时候手摇不动，真要自己磨，把上面那根杆拆了。"
 	]
@@ -4204,7 +4204,7 @@
 	]
 	quest.5D23F7FDFBBEEA0F.title: "动态结构控制"
 	quest.5D2476EFA33AE63A.quest_desc: [
-		"地窖适合大批量保存食物，温度越低，保鲜越久。交任务只要一扇密封砖门，照图盖的话还得多备一扇门。做密封砖门时，三根黄铜棒竖着摆一列，旁边竖着摆三块密封砖。密封砖、食物架、悬挂架也各留一个。"
+		"地窖适合大批量保存食物，温度越低，保鲜越久。交任务要有密封砖、密封砖门、食物架和悬挂架各一个。照图盖的话还得多备一扇门。做密封砖门时，三根黄铜棒竖着摆一列，旁边竖着摆三块密封砖。"
 		"地窖的双门是&6里外各一扇&r。开门，往前走一步，还得再开一扇。两扇门紧挨着，中间不留空格。"
 		"{image:kubejs:textures/quests/workshop/doorline.png width:200 height:113 align:center fit:true}"
 		"&2绿毯&r这边，门的热阻能按4倍算。想省黄铜就把密封砖门装在里面，外面装普通橡木门。装反了、两扇都用橡木门，或者像&c红毯&r这边左右并排装，都能关严，但都吃不到这个加成。"
@@ -4226,7 +4226,7 @@
 		"{image:kubejs:textures/quests/atlas/support2.png width:200 height:113 align:center fit:true}"
 		"真正起到支撑作用的是&6横梁&r。每一截横梁的支撑范围都是向四周各4格，上下各2格。光插两根柱子是没用的。"
 		"{image:kubejs:textures/quests/atlas/support3.png width:200 height:113 align:center fit:true}"
-		"往前掘的时候，站在撑好的范围里搭下一架，再接着挖。顶上还有松动的岩石，就用稳固的方块补好。"
+		"往前掘的时候，站在撑好的范围里搭下一架，再接着挖。顶上还有松动的岩石，就用木板补好。平滑石虽然不会自己掉下来，可挡不住塌方。"
 	]
 	quest.5D6BE2A315BFBD2A.quest_subtitle: "当你发现你在坑里了，就别再挖了。——维尔 罗格"
 	quest.5D6BE2A315BFBD2A.title: "&c挖矿要诀"
@@ -4235,8 +4235,8 @@
 		"{image:kubejs:textures/quests/workshop/orbit.png width:200 height:113 align:center fit:true}"
 		"到 Y 1800，主世界的气压已经降为零。航空器可能凭惯性继续上冲，但气囊和普通旋翼已无法继续提供升力。要留足推进剂跨越余下的高度。"
 		"飞艇冲过 Y 1,800 也别急着庆祝。一次无人试飞里，气球凭惯性冲到了 Y 2,093 左右，最后还是落回 Y 1,377 附近。换船、换载荷，数字也会变。"
-		"物理结构上升越过 Y 20000 才能进入深空。转场后检查姿态和轨迹，再分离卫星、修正轨道。确认卫星稳定运行后手动勾选。"
-		"刚好停在 Y 20,000 还在主世界。坐好后越过这条线，再看斯普特尼克的 inDeepSpace。变成 true，才是进了深空。"
+		"物理结构上升越过 Y 20000 才能进入深空。转场后检查姿态和轨迹，再分离卫星、修正轨道。"
+		"刚好停在 Y 20,000 还在主世界。坐好后越过这条线，再看斯普特尼克的 inDeepSpace。变成 true 只说明进了深空。再看一阵卫星的轨迹，确认轨道稳定后手动勾选。"
 		"进入深空后如果满眼斜纹，先收油门。镜头靠近飞行区域边界 8 格内时，宇航学会画出警示网格。留意惯性，向网格反方向轻推，让飞船回到区域内侧。"
 	]
 	quest.5D95BC05FB558E94.quest_subtitle: "太空资产加一"
@@ -4289,7 +4289,7 @@
 	quest.5E38466ECBAE7D75.quest_desc: [
 		"手杖能够减轻雪和草的减速，木手杖能抵消八分之七，精制铁手杖可以完全抵消。"
 		"{image:kubejs:textures/quests/workshop/cane.png width:200 height:113 align:center fit:true}"
-		"拿在主手和副手都行。"
+		"两种手杖拿在主手或副手都行。任务只检测木制手杖。"
 	]
 	quest.5E48820D1D48EF38.quest_desc: [
 		"沉浸工程中的绝大部分机器和部分工具都需要消耗电。沉浸工程的电网包括发电机，电线和蓄电池。"
@@ -4298,7 +4298,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_mains.png width:200 height:113 align:center fit:true}"
 		"要拐弯或分线，像图中间这样架个同电压的继电器。一段线点两头，下一段从继电器另起。继电器只负责转接，直接安在机器上也送不进电。"
 		"{image:kubejs:textures/quests/atlas/jd_relay.png width:200 height:113 align:center fit:true}"
-		"低压线圈绕铜线，中压线圈绕琥珀金线，高压线圈绕钢线。低、中压一段最远 16 格，高压 32 格。中间有墙就绕开。裸线会电人，过道上方把线架高，能用绝缘线就用绝缘线。"
+		"低压用铜线，中压用琥珀金线。绕高压线圈，木棍插中间，上下放钢线，左右放铝线。四边全摆钢线也能合成，出来的「钢线圈」可不通电。低、中压一段最远 16 格，高压 32 格。中间有墙就绕开。裸线会电人，过道上方把线架高，能用绝缘线就用绝缘线。"
 		"想接「电力工学」的电网，去那一章找转换器。这边用 FE。"
 		"三种线圈拿一种就行。给第一台机器接线，用低压的最省料。"
 	]
@@ -4323,8 +4323,8 @@
 		"任务需要固体火箭发动机和发动机支架。用动力冲压机在工作盆里压九份烟煤或九份褐煤就可以得到煤炭块。"
 		"喷口朝下放，煤炭块就贴在发动机正上方，中间不要垫支架。"
 		"{image:kubejs:textures/quests/workshop/solid.png width:200 height:113 align:center fit:true}"
-		"图中两侧各有一个助推器，黑色的两格都是煤炭块。中间的单独喷口用液体，图中未接油路。这是安装示意，别在地面贴着方块点火。"
-		"启动前设好推力。红石或电脑可以点火。&c切断点火信号也不会立刻停机。&r先用一块煤试，烧完再靠近。"
+		"图中左右两个助推器上方各叠了两个煤炭块。中间的单独喷口用液体，图中未接油路。这是安装示意，别在地面贴着方块点火。"
+		"启动前设好推力。红石或电脑可以点火。&c切断点火信号也不会立刻停机。&r先用一个煤炭块试，烧完再靠近。"
 		"背面的燃料要连续，别让两层煤之间空一层。正式起飞时把助推器对称安装，两边装同样多的煤。发动机支架另用于后面的模块化发动机。"
 	]
 	quest.5EC0DE11FE000002.quest_subtitle: "大力出奇迹"
@@ -4339,7 +4339,7 @@
 		"给普通耕地施一份堆肥可以补 20 点氮和 20 点钾。缺少的磷可以用骨粉来补，一份补 10 点。"
 		"图里右边那桶能下地。左边这一桶已经坏了，别往苗上撒。"
 		"{image:kubejs:textures/quests/atlas/farm_feed.png width:200 height:113 align:center fit:true}"
-		"手头只有一份，打算做种植盆，就先别撒。大号种植盆中间也要用一份堆肥。"
+		"做大号种植盆也得留一份堆肥，夹在上排两块红砖中间。"
 	]
 	quest.5EDC9490C9358F90.quest_desc: [
 		"铸铁双层薄板能够被锻造成铸铁烤架，它需要被放置在篝火上。"
@@ -4408,7 +4408,7 @@
 	quest.6072E13DC350724C.quest_subtitle: "如果你没在书里看过的话"
 	quest.6072E13DC350724C.title: "群峦传说中的矿物"
 	quest.6095779F2D508420.quest_desc: [
-		"完成这个任务就可以直接解锁第二章了，或者你可以先完成下面的几个任务。"
+		"勾上这项，第二章就解锁了，下面的石标枪和石斧任务也一块儿解锁。"
 		"{image:kubejs:textures/quests/atlas/clay_finder.png width:200 height:113 align:center fit:true}"
 	]
 	quest.6095779F2D508420.title: "第二章"
@@ -4441,7 +4441,7 @@
 	quest.6151CB58369CF50C.quest_desc: [
 		"锤造成打击伤害，常用于需要“砸”的配方。不过其主要用途在于配合砧进行锻造或焊接配方。"
 		"{image:kubejs:textures/quests/atlas/ui_hammer_zh_cn.png width:200 height:113 align:center fit:true}"
-		"你需要一块天然岩石作为自己的第一个砧，这块岩石必须是喷出岩或者侵入岩。如果你家附近找不到，完成本任务会送你几个。"
+		"你需要一块天然岩石作为自己的第一个砧，这块岩石必须是喷出岩或者侵入岩。上面留空，拿石锤右击岩石的顶面就行。如果你家附近找不到，完成本任务会送你几个。"
 		""
 		"完成本任务还将解锁“锻造指南”支线章节。"
 	]
@@ -4467,17 +4467,17 @@
 		"黄铜隧道是安山隧道的升级版，能够自由调节分流量并对物品进行过滤。"
 		""
 		"同一排上的黄铜隧道会连接成一个整体，此时它们会具有多种分流逻辑，比如将输入的物品平均分流。其上方的配置面板可以修改它的分流逻辑，详细可以查阅思索。"
-		"{image:kubejs:textures/quests/atlas/jd_branched.png width:200 height:113 align:center fit:true}"
-		"要给几台机器平分一组货，在顶部面板选拆分。普通拆分会跳过塞满的出口，强制拆分会留下来等它。"
 		"{image:kubejs:textures/quests/atlas/jd_sync.png width:200 height:113 align:center fit:true}"
+		"要给几台机器平分一组货，在顶部面板选拆分。普通拆分会跳过塞满的出口，强制拆分会留下来等它。"
+		"{image:kubejs:textures/quests/atlas/jd_branched.png width:200 height:113 align:center fit:true}"
 	]
 	quest.61A70898D44DA38E.quest_desc: [
 		"群峦世界的生物群系足有上百种，有一些没什么好说的，另外一些则格外重要，下文着重讲几个比较重要的群系。"
 		"平原：主要在温带出现，会有一些果树分布。"
-		"位于热带的高原、山脉、山地：位于热带的这三个群系会产出高岭土（尤其重要！）。此外盾状火山也是寻高岭土的好去处，认准成群盛开的血百合准没错。"
+		"位于热带的高原、山脉、山地：位于热带的这三个群系会产出高岭土（尤其重要！）。此外盾状火山也是寻高岭土的好去处，认准成群盛开的火球花准没错。"
+		"{image:kubejs:textures/quests/atlas/sample_kaolin.png width:200 height:113 align:center fit:true}"
 		"大部分高山：会产出温泉水。"
 		"峡谷：露天矿物较多，可能通向洞窟。要是看到大地被雕琢成千奇百怪的造型，那多半是喀斯特地貌，那里的洞穴也比别处更多。"
-		"{image:kubejs:textures/quests/atlas/sample_kaolin.png width:200 height:113 align:center fit:true}"
 		"海洋：产出咸水，海岸会产出一些只有海岸才有的独特资源，海中产出墨囊、鲸脂和海带。各地的海岸长相千差万别，从沙滩到海蚀崖应有尽有。"
 		"若是走到了天寒地冻的尽头，还能见到一望无际的冰盖与冰川——那里除了壮观一无所有，出发前请备足干粮。"
 	]
@@ -4495,10 +4495,10 @@
 		"{image:kubejs:textures/quests/atlas/pit_straw.png width:200 height:113 align:center fit:true}"
 		"放好陶坯后右击铺上8份干草和8根原木，在上面点火即可。如果放出来的是原木堆，看看陶坯放进去了没。"
 		"{image:kubejs:textures/quests/atlas/pit_logs.png width:200 height:113 align:center fit:true}"
-		"你说你手上没有陶器？那就去快做石铲那条线的任务。"
+		"你说你手上没有陶器？那就快去做石铲那条线的任务。"
 		"{image:kubejs:textures/quests/workshop/kilns.png width:200 height:113 align:center fit:true}"
 	]
-	quest.61B12BA8F0C66BF5.title: "装窑，点火"
+	quest.61B12BA8F0C66BF5.title: "坑窑"
 	quest.61EB56B64769566A.quest_desc: [
 		"当你死亡时，你的营养值不会清空，但你身上的物品都会保存在死亡地点处的一个尸体上，这个尸体在你回收其中的物品之前不会消失。"
 		"{image:kubejs:textures/quests/atlas/left_behind.png width:200 height:113 align:center fit:true}"
@@ -4521,14 +4521,14 @@
 	quest.623782A2AD073C26.quest_desc: [
 		"找两格高的群峦甘蔗，等它成熟，打掉下半截，把收来的新鲜甘蔗放进背包。只拿到种子就再找一株，没长熟的先留着。"
 		"{image:kubejs:textures/quests/atlas/jf_cane.png width:200 height:113 align:center fit:true}"
-		"回家种在气温 16 到 31°C、水分至少 25% 的耕地上。想制糖，第一根先别吃掉，趁新鲜送进群峦大桶。"
+		"甘蔗适宜的气温是 16 到 31°C，耕地水分至少要有 25%。要制糖，趁甘蔗新鲜，拿一根配 600 mB 淡水，放进群峦大桶密封 7,200 刻。"
 	]
 	quest.623782A2AD073C26.quest_subtitle: "先留一根新鲜的"
 	quest.623782A2AD073C26.title: "收获甘蔗"
 	quest.623B724AD16ACB18.quest_desc: [
-		"冲压机底下留一格空，正下方摆置物台。接上动力，放一块普通品质的原生铜试试。"
+		"动力冲压机可以代替锤子。把置物台摆在冲压机正下方，两者之间空一格。接上动力，在台上放一块普通品质的原生铜矿试试。"
 		"{image:kubejs:textures/quests/atlas/ore_press.png width:200 height:113 align:center fit:true}"
-		"压头落一次，台上就有 5 份夹着石头的粗块。接下来送去洗，别再往下压了。"
+		"压头落一次，台上就有 5 份多石矿物粗块。接下来送去洗，别再往下压了。"
 		"{image:kubejs:textures/quests/atlas/ore_done.png width:200 height:113 align:center fit:true}"
 		"注意：机器无法处理带温度的金属，热金属请先冷却后再送上产线。"
 	]
@@ -4541,7 +4541,7 @@
 	quest.632844FAC1275EE7.title: "电线杆"
 	quest.633574148FBB5CBF.quest_desc: [
 		"发酵机是制作乙醇的途径（不能喝）。"
-		"挤压机旁边再空出 3×3 格。发酵机底层跟它一样，第二层的四只木桶换成四口炼药锅。"
+		"挤压机旁边再空出 3×3 格。发酵机底层跟挤压机一样，也要两节沉浸工程的流体管道，第二层的四只木桶换成四口炼药锅。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_fermenter_layer2.png width:200 height:113 align:center fit:true}"
 		"顶上盖四块铁板金属。站到红石工程块这边，拿工程师锤敲中间那口锅。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_fermenter_layout.png width:200 height:113 align:center fit:true}"
@@ -4621,7 +4621,7 @@
 	quest.65EA9C50849C6157.quest_desc: [
 		"焊接脆蓝钢锭和黑钢得到高碳蓝钢锭，锻打高碳蓝钢锭得到蓝钢锭。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_bluejoin_before_zh_cn.png width:200 height:113 align:center fit:true}"
-		"蓝钢是最高级的六级金属，可以制造最高等级的装备和武器，并拥有一些新配方。性能与红钢并太大差别。但配方相比红钢略多。"
+		"蓝钢是最高级的六级金属，可以制造最高等级的装备和武器，并拥有一些新配方。性能与红钢并无太大差别，但配方比红钢略多。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_blue_rule_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.65EA9C50849C6157.quest_subtitle: "&b蓝色是冷漠"
@@ -4635,7 +4635,7 @@
 	quest.66407ACF80A57EDE.title: "披萨上应该加菠萝吗？"
 	quest.6641709BEA5CB4AB.quest_desc: [
 		"群峦世界中拥有着跟地球一样的气候，并直接影响到玩家的生活。与地球一样，气候也是受季节和地理位置影响的。"
-		"具体的时间与气候可以在物品栏右侧第二个选项得知。"
+		"打开物品栏，点右侧的日历看时间，点气候看当地的气温和降雨量。"
 		"{image:kubejs:textures/quests/atlas/ui_climate_zh_cn.png width:200 height:113 align:center fit:true}"
 		"温度：由季节、地理位置和一天中的时间影响，夏天最热、冬天最冷；越往南越热、越往北越冷；中午最热、半夜最冷。注意南北半球的季节是相反的——当你在北半球裹棉袄的时候，南半球的居民正在吃西瓜。"
 		"湿度（降雨量）：与地理位置相关，一般来说南方比北方湿润，离水近的地方湿润，海拔低的地方湿润。如今各地还分雨季和旱季：雨季的降雨可以远超年平均，旱季则可能滴雨不下，什么时候是雨季、差别有多大，每个地方都不一样，种田前最好先摸清老家的脾气。"
@@ -4668,16 +4668,16 @@
 		"{image:kubejs:textures/quests/atlas/drv_turn.png width:200 height:113 align:center fit:true}"
 		"转得太慢，去看「齿轮换挡」。一接机器就全停了，去看「应力」。要是倒着转，往下翻「反转齿轮箱」。"
 	]
-	quest.66A9DD15750C952E.title: "从水车接到作坊"
+	quest.66A9DD15750C952E.title: "动力与传动装置"
 	quest.66E91517B379FE16.quest_desc: [
 		"漏斗是木漏斗的升级，它的存储空间变成了五格，物流速度也变成了一秒两个。"
 		"{image:kubejs:textures/quests/atlas/hopper_neck.png width:200 height:113 align:center fit:true}"
-		"还没接上游机器时，先从最上面的箱子放一颗石子。要是找不着它，顺着漏斗一个个打开看。别忘了红石信号会把漏斗锁住。"
+		"还没接上游机器时，先往最上面的箱子里放一颗石子。要是底下的箱子没收到，就挨个打开漏斗，看看石子停在了哪儿。别忘了红石信号会把漏斗锁住。"
 	]
 	quest.66E91517B379FE16.title: "漏斗"
 	quest.673484CC693D61F0.quest_desc: [
 		"一时半会你还去不了末地，先杀这个泄泄愤吧。"
-		"四块灵魂沙和三颗凋灵骷髅头，最后再放中间那颗。"
+		"用四块灵魂沙摆个大写的 T，顶上并排放三颗凋灵骷髅头，中间那颗最后放。"
 		"{image:kubejs:textures/quests/atlas/three_skulls.png width:200 height:113 align:center fit:true}"
 		"凋灵得自己杀。"
 	]
@@ -4747,13 +4747,13 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_squeezer_ready.png width:200 height:113 align:center fit:true}"
 		"用木炭粉也可以，不过得 32 份才能压出一份。粉从橙点的物品口出来。"
 		"做三根石墨电极一共要压 12 份。"
-		"炼油厂的那份一直留在催化格里，另外 12 份带去灌装机。"
+		"把这 12 份带去灌装机。要炼高十六烷值生物柴油，就多压一份，放进炼油厂的催化格里，替掉硝石粉。"
 	]
 	quest.68B1EFDD124CFF4F.quest_desc: [
 		"气球蒙皮在本包用布料制作，粗麻布、羊毛布、丝绸都可以。布的上下各放一根木棍，一次做四块。换成机械手拿一根木棍往布上装，同一块布能做六块。"
 		"任务要没染色的气球蒙皮和热空气燃烧室。"
 		"{image:kubejs:textures/quests/atlas/jd_envelope.png width:200 height:113 align:center fit:true}"
-		"热空气从顶往下填。先封住顶和四周，里面留空。要让传动杆穿过气囊，拿蒙皮包住穿墙那一段。想换颜色，再拿染料右键。"
+		"热空气从顶往下填。先封住顶和四周，里面留空。前三张图里敞开的那一面也得封上。要让传动杆穿过气囊，拿蒙皮包住穿墙那一段。想换颜色，再拿染料右键。"
 		"{image:kubejs:textures/quests/atlas/jd_wrap.png width:200 height:113 align:center fit:true}"
 		"把热空气燃烧室放在气囊正下方，面板先定最大出气量，再给红石信号。信号越强，出气越多。想换个火焰颜色，还可以试试缠魂物品。"
 		"{image:kubejs:textures/quests/atlas/jd_burner.png width:200 height:113 align:center fit:true}"
@@ -4785,16 +4785,16 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_layout.png width:200 height:113 align:center fit:true}"
 		"金属罐这边接杂酚油，对面顶上接电。往带上送一块金属棒模具和 4 份高定向热解石墨粉，机器会用掉 1,000 mB 油，送出一根石墨电极，模具也会跟着出来。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_ready.png width:200 height:113 align:center fit:true}"
-		"把模具捡回来再跑两遍，三根齐了。用粉就行，不用先烧成锭。电弧炉开工会磨损电极，做条线接着补货也值。"
+		"模具再用两回，三根电极就齐了。粉直接上带，省得烧锭。电极用久了会磨损，想多做几根的话，记得给进料端加个满仓停机。出料箱塞满了，机器可不会等你，东西全掉地上。"
 	]
 	quest.69A8552ABEA84FCD.quest_desc: [
-		"熔炼合金需要将几种金属材料按比例混合在一起，例如青铜，就可以用18个5mb的原生铜粉和2个5mb的锡石粉熔炼成100mb的青铜（铜占90%，恰好在88%~92%的区间内）。"
+		"熔炼合金需要将几种金属材料按比例混合在一起。例如青铜，用18颗原生铜粒和2颗锡石粒，每颗5 mB，正好熔出100 mB青铜（铜占90%，恰好在88%~92%的区间内）。"
 		"{image:kubejs:textures/quests/atlas/ui_bronze_ore_zh_cn.png width:200 height:113 align:center fit:true}"
-		"图中用了18颗原生铜粒和2颗锡石粒，两格装铜，一格装锡。铜90 mB，锡10 mB。"
+		"原生铜粒一格装不下，分成16颗和2颗，再拿一格放锡石粒。下图已经往模具里浇了一会儿，小缸里还剩64 mB。"
 		"{image:kubejs:textures/quests/atlas/ui_bronze_pour46_zh_cn.png width:200 height:113 align:center fit:true}"
 		"如果你弄错了比例，就只能炼成未知合金。你可以尝试将其放入木炭炉中补救，只要将比例调整正确即可。可如果将它倒进了模具，倒出来的这一部分金属就全废掉了。"
 	]
-	quest.69A8552ABEA84FCD.title: "十八颗铜，两颗锡"
+	quest.69A8552ABEA84FCD.title: "合金"
 	quest.69D9F9E88DEDCC2E.quest_desc: [
 		"教堂的彩绘玻璃？不在话下。"
 		"{image:kubejs:textures/quests/atlas/award_glass_colors.png width:200 height:113 align:center fit:true}"
@@ -4814,7 +4814,7 @@
 		"{image:kubejs:textures/quests/workshop/dial.png width:200 height:113 align:center fit:true}"
 		"&6选量程&r　打开高度传感器。近地用 Y 320，飞艇用 Y 2000，远航用 Y 20000。切档会保留两个触发高度。要缩小量程，先把两端都拖进较小的范围。"
 		"{image:kubejs:textures/quests/workshop/flightwide.png width:200 height:113 align:center fit:true}"
-		"图中选中的是第三档。左边的 4953 是输出 0 的高度，右边的 19999 是输出 15 的高度。这两个数字是开关点，飞行时照自己的路线设。"
+		"图中选中的是第三档。左边的 4953 是输出 0 的高度，右边的 19999 是输出 15 的高度。按图里的设置，在这两个高度之间飞得越高，信号越强。实际飞行时照自己的路线设。"
 		"&6试接线&r　左滑块设信号 0，右滑块设信号 15。试着把左侧调到 Y 200、右侧调到 Y 600。在 Y 400 附近应该能读到约 8 级。调换左右端点的高度，越高信号就越弱。"
 		"&6微调&r　按 0 或 15 旁的减号、加号，每次调 1 格，按住 Shift 每次调 10 格。关掉界面后再打开核对。先在地上用灯试接，确认后再接动力控制。"
 		"&6再看速度&r　速度传感器只量朝向这根轴上的速度，默认从运动方向的反面输出信号。横着装在车上，往前开也可能一直读到零。"
@@ -4826,7 +4826,7 @@
 	quest.6A199E4C85A3D13F.quest_subtitle: "仪表飞行"
 	quest.6A199E4C85A3D13F.title: "飞行传感器"
 	quest.6A4F03F6CAE9D73E.quest_desc: [
-		"放好高压开关，看清闸刀倒向哪边。朝那头空一格，再放连接器。合闸时正好搭上。手动和红石都能控制。"
+		"放好高压开关，看清闸刀倒向哪边。朝那头空一格，把连接器对着开关放，合闸时闸刀正好搭上去。手动和红石都能控制。"
 		"{image:kubejs:textures/quests/atlas/ee_hv.png width:200 height:113 align:center fit:true}"
 		"六氟化硫断路器负责在故障时安全切断大电流：输入接顶端，输出接底端，默认接通，通入红石信号即断开。"
 		"{image:kubejs:textures/quests/atlas/ee_breaker.png width:200 height:113 align:center fit:true}"
@@ -4834,7 +4834,7 @@
 	quest.6A4F03F6CAE9D73E.quest_subtitle: "拉闸限电"
 	quest.6A4F03F6CAE9D73E.title: "高压开关与断路器"
 	quest.6A64F6EBAE7BFD8B.quest_desc: [
-		"使用流体泵长距离运输流体需要流体管道的协助，该管道没有运输距离的限制。"
+		"流体泵得配上流体管道才能往远处送。管子拉得太长，岔路又多，末端就有可能抽不到了。"
 		"从流体泵下半截的橙口往外接流体管道。管子挨到能连的口会自己接上，到了收料桶那头，检查桶顶有没有开输入。"
 		"{image:kubejs:textures/quests/atlas/jd_pipes.png width:200 height:113 align:center fit:true}"
 		"最怕两排管子并着走，半道偷偷牵了手。拿工程师锤右键多出来的连接就能断开。给管子染上不同颜色再并排铺，炼油厂的油和乙醇就各走各的了。"
@@ -4859,7 +4859,7 @@
 	quest.6ACB2CD1D0982CA2.quest_desc: [
 		"注液器能将流体注入物品，不需要接入动力，需要在其下方第二格放置置物台或传送带作辅助。"
 		""
-		"供液的机械泵需要动力。"
+		"供液的动力泵需要动力。"
 		"{image:kubejs:textures/quests/atlas/pipe_spout.png width:200 height:113 align:center fit:true}"
 		"试做纸浆。用动力冲压机把一根木棉原木压成未完成的纸浆，送到注液器下方。每份注入 200 mB 淡水，成品才是纸浆。"
 		"棕榈、橡胶树和橡皮树的原木也可以。河水能用，咸水和温泉水不能用。先看注液器里的液体，再看半成品是否已经冲压。"
@@ -4893,12 +4893,12 @@
 		"炼铜需要收集可用的铜原料，你可以使用淘金盘，它与其他陶器一样由黏土塑形且需要加热硬化。手持淘金盘右键任意一种砂砾，站在水中按住右键就有几率收集原生铜粉。"
 		"{image:kubejs:textures/quests/atlas/ui_pan_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/gravel_spots.png width:200 height:113 align:center fit:true}"
-		"你也可以在地面上寻找随机生成的铜矿粒，原生铜粒、孔雀石粒、黝铜矿粒是三种可用的铜矿粒。"
+		"你也可以在地面上寻找随机生成的铜矿粒，原生铜粒、孔雀石粒、黝铜矿粒是三种可用的铜矿粒。就算捡够了，也得把空淘金盘拿到背包里，才能解锁「一点粉末」。"
 		"{image:kubejs:textures/quests/atlas/ore_loose.png width:200 height:113 align:center fit:true}"
 	]
 	quest.6B58C0FBF30A5BFD.title: "寻找铜原料"
 	quest.6B782E8668D1B1DC.quest_desc: [
-		"做到 20 张锻铁薄板的时候先别焊，拿在身上交一下任务。"
+		"做到 20 张锻铁薄板的时候先别焊，放进背包，等薄板那一项打了勾再焊。"
 		"高炉要八张双层薄板，鼓风口要一张，光这两个就用掉了十八张单板。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_tu_join_before_zh_cn.png width:200 height:113 align:center fit:true}"
 		"普通烟囱每层还得加八张。搭一层一共要 &626 张&r，五层要 58 张。"
@@ -4960,9 +4960,9 @@
 		"奶酪是一种能够有效提升乳制品营养值的食物。"
 		"把 2,000 mB 同种奶和 1 份凝乳酶放入群峦大桶，密封 4,000 刻。再用每 1,000 mB 凝乳液配 1 块奶酪布，密封 1,000 刻。收取凝乳后排出乳清，再开下一批。"
 		"{image:kubejs:textures/quests/workshop/wheel.png width:200 height:113 align:center fit:true}"
-		"有了 3 份同种新鲜凝乳，在工作台中排摆满凝乳，上下各摆 3 份盐。用牛、山羊、牦牛的奶会做出不同的奶酪。牛奶凝乳还可以把上排中间的盐换成蓝霉菌。"
+		"有了 3 份同种新鲜凝乳，在工作台中排摆满凝乳，上下各摆 3 份盐。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_cheddar_zh_cn.png width:200 height:113 align:center fit:true}"
-		"也可以用 750 mB 咸水和 3 份同种新鲜凝乳密封 16,000 刻。这里用海边舀的咸水，别加醋调成卤水。拿到任意一种完整奶酪轮，等任务识别后再放下用刀切。"
+		"用牛、山羊、牦牛的奶会做出不同的奶酪。牛奶凝乳还可以把上排中间的盐换成蓝霉菌。也可以用 750 mB 咸水和 3 份同种新鲜凝乳密封 16,000 刻。这里用海边舀的咸水，别加醋调成卤水。拿到任意一种完整奶酪轮，等任务识别后再放下用刀切。"
 	]
 	quest.6DFA1AB53E305B80.title: "奶酪"
 	quest.6DFB6BDC60580B5E.quest_desc: [
@@ -4975,7 +4975,7 @@
 	quest.6E0D1DF72B94ADC9.quest_desc: [
 		"动力搅拌器具有多种配方，需要其下方第二格有工作盆配合。"
 		"{image:kubejs:textures/quests/atlas/drv_mixer.png width:200 height:113 align:center fit:true}"
-		"从上面看，旁边的小齿轮要跟搅拌器顶上的齿轮咬住。要是齿轮在转、搅拌头却不肯下来，先把转速提到 32 转/分。"
+		"从上面看，斜对角的大齿轮要跟搅拌器里的齿轮咬住。要是齿轮在转、搅拌头却不肯下来，先把转速提到 32 转/分。"
 		"{image:kubejs:textures/quests/atlas/drv_mixup.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/workshop/mini.png width:200 height:113 align:center fit:true}"
 		"有些无序合成可以在盆里完成。用凿子制砖这类要返还工具、扣耐久的高级无序合成，请用工作台。先在配方查看器里找搅拌图标。"
@@ -5003,9 +5003,9 @@
 		"用篝火上的陶锅就把三样分开放，再倒100mB淡水。锅温超过300°C后再煮约1分45秒。"
 		"一格一份，正好3份。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_tomato_out_zh_cn.png width:200 height:113 align:center fit:true}"
-		"有不锈钢大锅的话，先把这三样合成5份番茄酱混合物，一起下锅。倒一木桶淡水，盖好锅盖，锅温超过300°C再煮约半分钟。"
+		"用不锈钢大锅就把锅架在烤炉底上，三样材料先合成 5 份番茄酱混合物，再一起下锅。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_sauce_zh_cn.png width:200 height:113 align:center fit:true}"
-		"这回能收5份番茄酱。做披萨就用它了。"
+		"倒一木桶淡水，盖好锅盖，锅温超过300°C再煮约半分钟。这回能收5份番茄酱。做披萨就用它了。"
 	]
 	quest.6FC10036FFFE31D7.quest_desc: [
 		"用石灰水煮玉米粒，然后把产物和水密封一会可以得到碱化玉米。"
@@ -5019,7 +5019,7 @@
 	]
 	quest.6FD979AE52D97E48.title: "生火"
 	quest.70295CA9D4E03DDA.quest_desc: [
-		"车轮悬架有正反。把一对装在车架两边，轮子朝外，传动杆从背面接进去。先让车架离地一点，方便装轮。"
+		"车轮悬架有正反。先在车架一侧装前后两只，另一侧对称装，轮子朝外，传动杆从背面接进去。先让车架离地一点，方便装轮。"
 		"{image:kubejs:textures/quests/atlas/jd_mounts.png width:200 height:113 align:center fit:true}"
 		"上面来的红石信号会增加摩擦，用来刹车。侧面有信号，轮子就往那一侧转。先让前轮转向，后轮跑直线。第一次上路前，架空试试两边是不是一起往前转。"
 	]
@@ -5032,10 +5032,10 @@
 		""
 		"2.临近森林，但附近最好有大片空地。"
 		""
-		"3.岩石类型（可以由地面上的石子判断）最好是钙质沉积岩，例如白云岩、白垩岩、大理岩。"
+		"3.岩石类型（可以由地面上的石子判断）最好是钙质岩石，从左到右依次是石灰岩、白云岩、白垩岩和大理岩。"
+		"{image:kubejs:textures/quests/atlas/carbonate.png width:200 height:113 align:center fit:true}"
 		""
 		"4.年平均温度在15-25度，以20-22度为最佳。"
-		"{image:kubejs:textures/quests/atlas/carbonate.png width:200 height:113 align:center fit:true}"
 		"5.地面泥土为“壤土”而非“壤泥”"
 		""
 		"对于新手来说，最好在完成该任务后再开始第二章的任务，即使它其实早就解锁了。"
@@ -5048,7 +5048,7 @@
 	]
 	quest.70513B8852F6B525.title: "巧克力"
 	quest.706A3B314141D990.quest_desc: [
-		"可可豆可以用来制作巧克力。"
+		"可可豆可以用来制作巧克力。先看看当地的年平均温度和地下水，20～35°C、220～400 毫米。别光往密林里钻，草地上也能长可可树。"
 		"{image:kubejs:textures/quests/atlas/ka_cocoa.png width:200 height:113 align:center fit:true}"
 		"等树结果，空手右键挂果的叶子，采下群峦生活的可可豆。原版可可豆和树苗都交不了。"
 		"想带回树苗，先采豆，再用斧头砍上方还连着树枝的成熟可可树枝。树叶不掉树苗。"
@@ -5056,14 +5056,14 @@
 	quest.7080738BD3CA6DEA.quest_desc: [
 		"一开始提到的工具箱是可以被识别为存储方块的，但是你不能在动态结构上打开它。"
 		"{image:kubejs:textures/quests/atlas/jd_toolboxes.png width:200 height:113 align:center fit:true}"
-		"它能跟着结构走，里面的东西也能给结构用。麻烦在于，组装后你没法直接打开它。要是每趟都得自己翻找工具，另粘一个原版箱子更顺手。"
+		"结构能用箱里的东西。这项任务只认机械动力的棕色工具箱。要是每趟都得自己翻找工具，另粘一个原版箱子更顺手。"
 	]
 	quest.70858B757E28F524.quest_desc: [
 		"皮革加工程师护目镜，做出飞行员护目镜。戴上看动力零件的应力和容量。桨没转起来，先看应力表有没有过载。"
-		"{image:kubejs:textures/quests/atlas/jd_cannon.png width:200 height:113 align:center fit:true}"
-		"固定式土豆加农炮吃手持土豆炮用的弹药。先装一发，接上旋转动力蓄力，再给一次红石信号。等这发打出去了，再试自动装填。"
+		"固定式土豆加农炮吃手持土豆炮用的弹药。先装一发，接上旋转动力蓄力，再给一次红石信号。"
 		"{image:kubejs:textures/quests/atlas/jd_ammo.png width:200 height:113 align:center fit:true}"
-		"一直通电会连续开火。空港试机的时候，把炮口转到外面去，别把刚来送货的朋友当靶子。"
+		"等这发打出去了，再试自动装填。一直通电会连续开火。空港试机的时候，把炮口转到外面去，别把刚来送货的朋友当靶子。"
+		"{image:kubejs:textures/quests/atlas/jd_cannon.png width:200 height:113 align:center fit:true}"
 	]
 	quest.70858B757E28F524.quest_subtitle: "土豆炮塔是防空刚需"
 	quest.70858B757E28F524.title: "飞行员的浪漫"
@@ -5079,9 +5079,9 @@
 	quest.7089417845BA2E11.title: "畜牧业"
 	quest.70B1AC12C3B73185.quest_desc: [
 		"十字齿轮箱能连接四个方向的直线应力，其相对的两个面转动方向是相反的。"
-		"{image:kubejs:textures/quests/atlas/drv_elbow.png width:200 height:113 align:center fit:true}"
-		"十字齿轮箱有竖直的版本，能够通过扳手旋转或者十字齿轮箱合成获得。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_gearcase_zh_cn.png width:200 height:113 align:center fit:true}"
+		"十字齿轮箱有竖直的版本，能够通过扳手旋转或者十字齿轮箱合成获得。"
+		"{image:kubejs:textures/quests/atlas/drv_elbow.png width:200 height:113 align:center fit:true}"
 	]
 	quest.70B1AC12C3B73185.quest_subtitle: "内部结构很有趣"
 	quest.70DFA9BB33B8B524.quest_desc: [
@@ -5119,7 +5119,7 @@
 	quest.7182903ED2EA8F35.quest_desc: [
 		"蒸汽锅炉能产出巨量的应力，但是搭建极其麻烦。"
 		""
-		"先试最小的一层。竖着叠四个流体储罐，正下方紧贴烈焰人燃烧室，记得喂燃料。"
+		"先搭个一级锅炉。竖着叠四个流体储罐，正下方紧贴烈焰人燃烧室，记得喂燃料。"
 		"{image:kubejs:textures/quests/atlas/drv_heating.png width:200 height:113 align:center fit:true}"
 		"引擎贴在罐壁上。看活塞伸出去的方向，隔一格放一根横过来的传动杆。轴放对了，活塞就会连上去。"
 		"{image:kubejs:textures/quests/atlas/drv_edge.png width:200 height:113 align:center fit:true}"
@@ -5142,7 +5142,7 @@
 		"{image:kubejs:textures/quests/atlas/ka_rack.png width:200 height:113 align:center fit:true}"
 		"&6摆酒&r　工作台左右两列各摆 3 根同种原木，中间竖排 3 块防腐木材，做出 4 个葡萄酒架。每架有 4 个瓶位，拿酒瓶右键想放的位置，空手右键同一处取回。"
 		"想留着慢慢陈化就连瓶放上架。开瓶的酒可以另倒进空大桶。2×2×2 的大酒桶也能存酒，但它顶替不了本页的大锅。"
-		"这里还要做一口不锈钢大锅，前面煮鸡蛋用的那口就行。"
+		"把前面煮鸡蛋用的那口不锈钢大锅收回背包就行。"
 	]
 	quest.71B0E775AAEE1B13.title: "葡萄酒的储藏方式"
 	quest.71DE0C4DC2E26005.quest_desc: [
@@ -5166,7 +5166,7 @@
 	quest.7346528C14F14C00.quest_desc: [
 		"群峦传说的机械动力没有机械动力模组那样具有创造性，不过它也能在一定程度上改善生活。"
 		"{image:kubejs:textures/quests/atlas/jd_grind.png width:200 height:113 align:center fit:true}"
-		"对于大部分玩家来说，他可能只是用来辅助进行矿物处理的。所以现在，它现在被提前到在铜时代就可以制作了。"
+		"对于大部分玩家来说，它可能只是用来辅助进行矿物处理的。所以现在，到了铜时代就可以做了。"
 	]
 	quest.7346528C14F14C00.title: "群峦传说的机械动力"
 	quest.73B1158E0411628B.quest_desc: [
@@ -5191,7 +5191,7 @@
 		""
 		"一个动力泵最多带动流体移动16格，其传输速度受转动速度影响。"
 		"{image:kubejs:textures/quests/atlas/cr_pump.png width:200 height:113 align:center fit:true}"
-		"同样一套装置，只把泵调个头，水就从池子进了罐。别光盯着齿轮看。"
+		"抽水时，只把泵调个头，水就从池子进了罐。别光盯着齿轮看。"
 		"{image:kubejs:textures/quests/atlas/wet_output.png width:200 height:113 align:center fit:true}"
 		"泵的作用距离是 16 格。远处没动静，就在半道上再接一台，箭头顺着同一个方向。"
 		"{image:kubejs:textures/quests/atlas/pipe_boost.png width:200 height:113 align:center fit:true}"
@@ -5202,7 +5202,7 @@
 		""
 		"需要耐心——有的时候找矿要找上好几个小时。"
 		""
-		"需要运气——运气不好可能找了几个小时都也没找到。"
+		"需要运气——运气不好可能找了几个小时都没找到。"
 		"{image:kubejs:textures/quests/atlas/intrusive.png width:200 height:113 align:center fit:true}"
 		"比如锡石，先认清花岗岩、闪长岩、辉长岩，再去 Y 80 以上的山腰探。"
 		"矿物页里的样品是特意摆在一起给你认的。同一种矿换一块底石，底色也会跟着变。"
@@ -5226,7 +5226,7 @@
 	quest.743AA1D336A9629C.title: "无处可逃"
 	quest.7462F6172057CEDB.quest_desc: [
 		"吃下冰激凌可以降低体温，附带些微营养价值。你还可以将三种冰激凌与水果合成香蕉圣代。"
-		"&6先做香草味&r　打掉普通冰块就能拿到刨冰，工具别带精准采集。采来的香草先放干燥垫晒干。搅拌碗里倒 1,000 mB 奶油，刨冰、晒干的香草、糖各加 1 份，一搅就是两份香草冰激凌。"
+		"&6先做香草味&r　拿铜镐去挖普通冰，能刨下来一份刨冰。别用带精准采集的，会整块带回来。采来的香草先放干燥垫晒干。搅拌碗里倒 1,000 mB 奶油，刨冰、晒干的香草、糖各加 1 份，一搅就是两份香草冰激凌。想吃香蕉圣代就再做一批，先留一份香草味。"
 		"&6草莓味&r　拿 1 份香草冰激凌和 2 颗新鲜草莓再搅一次，碗里别留奶油。"
 		"&6巧克力味&r　陶锅里放一块巧克力、1 份糖和 1,000 mB 牛奶，锅温保持高于 300°C，煮约 1 分 45 秒。取 1,000 mB 融化巧克力，和 1 份香草冰激凌一起搅。"
 		"三种口味各留一份，加两根香蕉、一份菠萝和一颗樱桃就可以做圣代了。"
@@ -5239,7 +5239,7 @@
 		"{image:kubejs:textures/quests/workshop/glass.png width:200 height:113 align:center fit:true}"
 		"普通或染色玻璃块、群峦浇筑玻璃、温室专用屋顶都可用。玻璃板和墙板不算玻璃顶。树冠、上层建筑挡住天空时，先清掉遮挡再检查。"
 		"举个例子，头顶有 16 格屋顶，8 块玻璃能见天就够，7 块就少了。见天的合格玻璃占比为 p 时，基准温度是 4 + 40p（°C）。半顶 24°C，满顶 44°C。"
-		"玻璃铺满也可能把作物热坏。实际温度还要看室外气温和围护材料的平均热阻，先拿锄头看看作物的反应。"
+		"同一块耕地，露天20°C，黄麻长得好好的。温室一封，31.6°C，黄麻给热死了。它最多只耐得住25°C。屋外多热、墙用什么砌都会影响室温。拿锄头看看，太热就把几块玻璃换掉，记得留够半个顶。"
 	]
 	quest.746A9E679F0E48FA.title: "温室"
 	quest.7499A6AE4621A389.quest_desc: [
@@ -5258,15 +5258,15 @@
 	]
 	quest.75045CB20541CA03.quest_desc: [
 		"黄铜漏斗是安山漏斗的升级，一次输出量变成一组。且可自由调节输入输出量和进行物品过滤。"
-		"洗好的孔雀石矿块攒在箱里，出口换个黄铜漏斗。往过滤格点一下矿块，按住数量面板，把提取数量调成「等于」5 个。"
-		"{image:kubejs:textures/quests/atlas/jd_brassfunnel.png width:200 height:113 align:center fit:true}"
+		"做好的孔雀石矿块先攒在箱里，出口换个黄铜漏斗。往过滤格点一下矿块，按住数量面板，把提取数量调成「等于」5 个。"
+		"{image:kubejs:textures/quests/atlas/tfcr_jd_brassfunnel_for_4_38.png width:200 height:113 align:center fit:true}"
 		"先只丢 4 个进去。这时候不出料才对。再加 1 个，五块一起上带子，刚好够电弧炉开一炉。"
 		"{image:kubejs:textures/quests/atlas/jd_brassline.png width:200 height:113 align:center fit:true}"
 	]
 	quest.75045CB20541CA03.quest_subtitle: "五个一批，少一个也等"
 	quest.75045CB20541CA03.title: "黄铜漏斗"
 	quest.752983EAD0DDBF03.quest_desc: [
-		"弹射置物台能够远距离移动物品，在放置之前需要被设置弹射的目的地。"
+		"拿着弹射置物台，先潜行右键点一下想把东西弹到哪儿。再往后退，跟落点对齐了再把置物台放下。"
 		""
 		"接入动力后，它就能够弹射其上方的实体和物品。但弹射路径上如果被其他方块阻挡会无法到达目的地。"
 		"{image:kubejs:textures/quests/atlas/jd_launcher.png width:200 height:113 align:center fit:true}"
@@ -5275,9 +5275,9 @@
 	]
 	quest.752983EAD0DDBF03.quest_subtitle: "弹不走鱼尾纹"
 	quest.7529C31878D646B6.quest_desc: [
-		"传送带可以沿垂直于传功杆的方向传递应力，这个方向可以是水平，竖直或者45°角的。"
+		"传送带可以沿垂直于传动杆的方向传递应力，这个方向可以是水平，竖直或者45°角的。"
 		""
-		"通过右键平行的两个传动杆在其之间安装，它能同时带动安装在其内部的所有传动杆。"
+		"手持传送带，依次右键两根平行的传动杆，就能把带子装上去。它能同时带动安装在其内部的所有传动杆。"
 		"{image:kubejs:textures/quests/atlas/drv_belt_before.png width:200 height:113 align:center fit:true}"
 		"接好以后，两头都能带动机器，平放的带子还能顺便运东西。"
 		"{image:kubejs:textures/quests/atlas/drv_belt_after.png width:200 height:113 align:center fit:true}"
@@ -5296,7 +5296,7 @@
 		""
 		"降温到熔点以下的模具就可以拿出内容物了，你可以手持其潜行右键，或者在合成栏里合成。"
 		""
-		"铜工具头部需要和石工具头部一样与木棍或树枝合成，不过金属工具不需要额外的材料来加固。"
+		"铜工具头部需要和石工具头部一样与木棍或树枝合成，不过金属工具不需要额外的材料来加固。光拿着铜镐头还不算，得装上柄做成铜镐。浇个铜锭也行。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_pick_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.753C2B6BEDE760E6.title: "第一块铜"
@@ -5308,7 +5308,7 @@
 		"下界的岩浆海会发生剧烈的爆炸，最好不要靠得太近。"
 	]
 	quest.7543C21A5ED4064D.quest_subtitle: "本mod内容处于早期开发状态，新增内容并不丰富，请谅解"
-	quest.7543C21A5ED4064D.title: "认清脚下的硫磺"
+	quest.7543C21A5ED4064D.title: "与原版下界的异同"
 	quest.75513C79E446A03F.quest_desc: [
 		"绿豆和西红柿需要插木棍才可以正常生长。苗上方空一格，拿木棍右键就行。"
 		"{image:kubejs:textures/quests/atlas/ka_stakes.png width:200 height:113 align:center fit:true}"
@@ -5345,12 +5345,12 @@
 	quest.75A6E4F55999EF2B.quest_subtitle: "看起来没那么精致"
 	quest.75ADB32D28D01951.quest_desc: [
 		"传动杆用于直线，也就是沿着传动杆的方向传输应力。"
+		"{image:kubejs:textures/quests/atlas/ui_sm_andesite_rule_zh_cn.png width:200 height:113 align:center fit:true}"
 		""
 		"齿轮除直线以外，也可以横向，也就是垂直于传动杆的方向传输应力。两个小齿轮可以横着相互连接。"
-		"{image:kubejs:textures/quests/atlas/ui_sm_andesite_rule_zh_cn.png width:200 height:113 align:center fit:true}"
-		"齿轮和传动杆可以用安山机壳包裹。"
 		"{image:kubejs:textures/quests/atlas/drive_gears.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_kit_small_zh_cn.png width:200 height:113 align:center fit:true}"
+		"齿轮和传动杆可以用安山机壳包裹。"
 	]
 	quest.75ADB32D28D01951.title: "横向连接与直线连接"
 	quest.761A2980CF36CC0E.quest_desc: [
@@ -5370,7 +5370,7 @@
 		"{image:kubejs:textures/quests/atlas/pit_empty.png width:200 height:113 align:center fit:true}"
 		"坑只挖一格深。图里用石砖围了一圈，方便看清坑的大小。在硬地上挖个四面不塌的坑一样能用。"
 	]
-	quest.763725046017AABA.title: "备好一窑的柴草"
+	quest.763725046017AABA.title: "坑窑的材料"
 	quest.764432C063391A2C.quest_desc: [
 		"反馈BUG时麻烦带上整合包版本，说明是单人还是联机，出问题之前做了什么。配方有问题的话把材料和配方页一起截个图。"
 		"比如同样是卡，帧数低和人能走动但开不了箱子、捡不了东西是两回事。"
@@ -5428,7 +5428,7 @@
 	quest.77D3DFE790706C4E.quest_desc: [
 		"线和布够用的话，做件羊毛衬衫。四角放线，领口留空，剩下四格铺羊毛布。"
 		"{image:kubejs:textures/quests/atlas/ui_lay_jumper_zh_cn.png width:200 height:113 align:center fit:true}"
-		"手里攒了八张山羊毛皮？照胸甲的样子摆一圈，也能做件毛皮大衣。"
+		"手里攒了八张山羊毛皮？照胸甲的样子摆，只空出上排中间那一格，也能做件毛皮大衣。"
 		"{image:kubejs:textures/quests/atlas/ui_lay_coat_zh_cn.png width:200 height:113 align:center fit:true}"
 		"两件挑一件做就行。都在工作台上做，别满屋子找缝纫台了。"
 	]
@@ -5470,7 +5470,7 @@
 	]
 	quest.78F298F669A621AE.title: "工具架"
 	quest.78FFB948EC6DF56A.quest_desc: [
-		"蓄电池背包能够为携带的耗电设备供电，使用前需要先在工程师装配台上装配一个蓄电池。"
+		"蓄电池背包能够为携带的耗电设备供电，使用前需要先在带红色台钳的工程师装配台上装配一个蓄电池。"
 		"{image:kubejs:textures/quests/atlas/jd_benches.png width:200 height:113 align:center fit:true}"
 		"穿在胸甲位，手里和身上的用电装备就能慢慢补电。想给物品栏里的工具也充上，得装感应充电升级。"
 		"还能把它跟胸甲合在一起穿。合上以后没法整件塞进充电站，出门前记得看一眼电量。"
@@ -5480,7 +5480,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_cartdock.png width:200 height:113 align:center fit:true}"
 		"给装配站红石信号，让空矿车开过来。车斗装上车，再开过一座没信号的装配站就会卸下来。"
 		"{image:kubejs:textures/quests/atlas/jd_cartglue.png width:200 height:113 align:center fit:true}"
-		"装配站侧面箭头认车头，想让车斗过弯也不转就选锁定旋转。"
+		"看装配站顶面的白箭头认车头，想让车斗过弯也不转就选“旋转锁定”。"
 		"{image:kubejs:textures/quests/atlas/jd_cartturn.png width:200 height:113 align:center fit:true}"
 		"本包生存模式允许拿扳手收起结构矿车。点矿车本身，背包先空一格。装着结构的矿车不能再往容器物品里套。"
 	]
@@ -5488,7 +5488,7 @@
 	quest.791B4E8780BEA31C.quest_desc: [
 		"管路固定接头的做法是中间一个流体阀，上面和左右各一张钛板，下面一枚钛锭。"
 		"蒸馏塔中层取柴油，顶层取汽油。没有油井时，用炼油厂升级出高十六烷值生物柴油。这三种都可用作火箭燃料。普通生物柴油和熔岩无法点这台火箭。"
-		"箭体上装储罐，用机械泵往发动机里送油。图里两只罐用来试泵的方向，接上动力，液面升高的那边就是出口。"
+		"箭体上装储罐，用机械泵往发动机里送油。图里两只罐用来试泵的方向。先往两只罐里各加一点同种液体，再接上动力。液面升高的那边就是出口。"
 		"{image:kubejs:textures/quests/atlas/jd_port.png width:200 height:113 align:center fit:true}"
 		"单体发动机只接油。模块化支架还要另接一路淡水作氧化剂。先固定，推力调零，分别试送一点，戴上护目镜看两只槽里的液体名称。"
 	]
@@ -5561,7 +5561,7 @@
 	quest.79A04CC6D7668085.quest_desc: [
 		"往注液器里送 500 mB 岩浆，下面放一份黑曜石粉末。离得近点儿看，粉末会变成一张还没压好的板。"
 		"{image:kubejs:textures/quests/atlas/fab_lava.png width:200 height:113 align:center fit:true}"
-		"接下来要&6压两次&r。图里为了看得清摆了两台冲压机，家里只有一台，就拿起来再放回去压第二遍。"
+		"接下来要&6压两次&r。图里为了看得清摆了两台冲压机，家里只有一台，压完第一遍把板拿起来，再放回去压第二遍。"
 		"{image:kubejs:textures/quests/atlas/fab_second.png width:200 height:113 align:center fit:true}"
 		"看见物品名变成「坚固板」，才算能拿去做列车零件。"
 		"{image:kubejs:textures/quests/atlas/fab_sturdy.png width:200 height:113 align:center fit:true}"
@@ -5570,11 +5570,11 @@
 	quest.79A04CC6D7668085.title: "这块板得压两次"
 	quest.79A6AFA8ADE287D0.quest_desc: [
 		"外置加热器是一种使用电力来进行加热的设备。能够与坩埚进行联动。"
-		"外置加热器上放一只群峦坩埚，接电的那面留出来。拿充过电的蓄电池试，橙色输出面贴着加热器的电口，先别接红石。"
+		"把坩埚放在外置加热器上面。用蓄电池的话，把橙色的输出面贴在加热器的电口上。"
 		"{image:kubejs:textures/quests/atlas/jd_heater.png width:200 height:113 align:center fit:true}"
-		"加热器自己得先攒到 3,200 FE 以上，坩埚才开始升温。每只坩埚要 20 FE/t，目标温度 2,000°C。刚通电时多等一会儿，开坩埚看温度有没有往上走。"
+		"加热器里存的电超过 3,200 FE，坩埚才会开始升温。每只坩埚消耗 20 FE/t，目标温度为 2,000°C。"
 		"{image:kubejs:textures/quests/atlas/jd_wired.png width:200 height:113 align:center fit:true}"
-		"升温需要时间。通了电却一直不热，就查接电面、蓄电池余量，还有旁边那根忘了关的拉杆。"
+		"电够了还不热，看看加热器有没有收到红石信号。需要高温熔炼金属时推荐用它，比守着木炭炉拉风箱省心得多。"
 	]
 	quest.79A6AFA8ADE287D0.quest_subtitle: "木炭炉是什么?"
 	quest.7A4DA3A53A991C89.quest_desc: [
@@ -5592,11 +5592,11 @@
 	]
 	quest.7A6BEFCF3EC358AC.title: "锯子"
 	quest.7AB085673037FF4A.quest_desc: [
-		"想让横杆转到一定角度就停？在传动中间加扭力弹簧，面板先调 90°，给点动力看它转到哪儿。轴承记得设成停转仍保持组装。"
+		"扭力弹簧在设定的角度范围内传递旋转，输入停止后会自动回弹到起始角度。角度限制可以在数值面板配置，红石比较器能读取当前角度。"
 		"{image:kubejs:textures/quests/atlas/jd_torsion.png width:200 height:113 align:center fit:true}"
-		"停掉输入，横杆会弹回起点。想让它先别回来，就给弹簧红石信号。"
+		"把角度调到 90°，轴承设为停转时仍保持组装。横杆转过去以后，要让它停在那儿，就给扭力弹簧接上红石信号。"
 		"{image:kubejs:textures/quests/atlas/jd_twist.png width:200 height:113 align:center fit:true}"
-		"比较器能把当前角度读出来。自动回位的门、悬挂，还有最要紧的用途……投石机。"
+		"用它做回弹机构、悬挂，或者投石机——后者显然是更重要的用途。"
 		"{image:kubejs:textures/quests/atlas/jd_torque.png width:200 height:113 align:center fit:true}"
 	]
 	quest.7AB085673037FF4A.quest_subtitle: "物理学的浪漫"
@@ -5604,13 +5604,13 @@
 	quest.7AB3B0971A26532F.quest_desc: [
 		"某些物品在放进一些被称作“热源”的方块中时，若热源正在工作，则会慢慢上升温度直至与热源同温，这就叫做加热。这些物品通常在加热到特定温度时会转化成其他物品或流体。"
 		""
-		"在群峦传说中，温度的等级由颜色来区分，从低到高粗略来说分别是灰-红-橙-黄-白。"
-		"{image:kubejs:textures/quests/atlas/ui_sm_rod_rule_zh_cn.png width:200 height:113 align:center fit:true}"
+		"在群峦传说中，温度的等级由颜色来区分，从低到高粗略来说分别是灰-红-橙-黄-白。比如要打根铜棒，等铜锭上写着「可加工」就能拿去打了，别等到它化了。"
+		"{image:kubejs:textures/quests/atlas/tfcr_ui_sm_rod_rule_zh_cn_for_8_15.png width:200 height:113 align:center fit:true}"
 		"热源的工作需要某些物品的参与，这些物品通常标注了“可燃烧至某一温度，持续一段时间”，这些物品统称燃料。"
 	]
 	quest.7AB3B0971A26532F.title: "加热与燃料"
 	quest.7AC9CE65945FF732.quest_desc: [
-		"木龙头要用一块锻铁薄板在锻铁砧或更好的砧上锻造（最后一步击打，倒数二三步都是镦粗）。把它装在三格高的同种树干中段，正下方放一个开口朝上的大桶。"
+		"木龙头要用一块锻铁薄板在锻铁砧或更好的砧上锻造（最后一步击打，倒数二三步都是镦锻）。把三根同种原木都竖着摞起来，龙头装在中间那根的侧面，正下方放一个开口朝上的大桶。"
 		"{image:kubejs:textures/quests/atlas/ka_tree_tap.png width:200 height:113 align:center fit:true}"
 		"&6接树液&r　枫木和桦木看当地时节和当时气温。北半球可以从二月到六月试，南半球错开半年。−4 到 6°C 才滴，早晚多看几眼。1,000 mB 枫树液配一根木棍，放进陶锅，锅温高于 100°C 时煮约 1 分 20 秒，得 50 mB 枫糖浆。"
 		"&6接胶乳&r　橡胶木 14–50°C，橡皮树 6–50°C，木棉木 14–50°C。后两种每次只有橡胶木的一半。硫粉 1 份加 200 mB 胶乳，在加热的工作盆里搅拌出橡胶棒。"
@@ -5621,7 +5621,7 @@
 	quest.7AD5BC6414AFE439.quest_desc: [
 		"刚鞣好一张大块预制皮革，手里正好有 3 张皮革。确认前面的皮革任务已经亮了，把 3 张皮革横排在工作台中间，上下两排各放 3 块木材，取出风箱。"
 		"{image:kubejs:textures/quests/workshop/bellows.png width:200 height:113 align:center fit:true}"
-		"风箱能让木炭炉和篝火的温度突破燃料的上限，带孔的那一面需要正对木炭炉上方一格的空气或者篝火自身。"
+		"风箱能让木炭炉和篝火的温度突破燃料的上限，带孔的那一面需要正对木炭炉正上方那一格或者篝火自身。"
 		"{image:kubejs:textures/quests/workshop/bellows_close.png width:200 height:113 align:center fit:true}"
 		"右键鼓风可暂时提高温度上限，但也会加快燃料消耗。想保持高温，等风箱回弹后再按。"
 	]
@@ -5677,20 +5677,20 @@
 	]
 	quest.7B2E000000000004.title: "开摘！"
 	quest.7B2E000000000005.quest_desc: [
-		"五块木材摆成 U 形做森罗酒馆的果盆。图中酒桶旁边那只矮方盆就是。"
+		"图里酒桶旁边那只矮矮的木盆就是森罗酒馆的果盆，五块木材摆成 U 形就能做一个。"
 		"{image:kubejs:textures/quests/workshop/tub.png width:200 height:113 align:center fit:true}"
-		"拿着同一种新鲜葡萄右键果盆，再站到盆里跳。没看错，真得自己进去踩。一颗能踩出 125 mB，八颗刚好一木桶。"
+		"手持同一种新鲜葡萄右键放进果盆，自己站进去跳几下就能把汁踩出来。一颗葡萄出 125 mB 同色果汁，八颗刚好一木桶。"
 		"果汁可以直接喝，也能用木桶装走或灌进大桶储存。"
-		"要换颜色就先取空。没找到藤也能用群峦蓝莓练手，甜浆果酒那条支线正用得上。"
+		"踩完一种记得把汁舀干净。没有葡萄的话也可以用群峦的蓝莓，踩出来的是甜浆果汁。"
 	]
-	quest.7B2E000000000005.title: "踩出第一桶汁"
+	quest.7B2E000000000005.title: "果盆"
 	quest.7B2E000000000006.quest_desc: [
 		"手持空木桶右键果盆，把榨好的果汁舀出来。四色果汁各装各的桶，可别串了味儿。"
 		"{image:kubejs:textures/quests/workshop/grape_tubs.png width:200 height:113 align:center fit:true}"
-		"八份同色葡萄正好出 1,000 mB。装满一桶交任务就行，别急着往酒桶里倒。"
+		"八颗同色葡萄正好出一木桶果汁（1,000 mB）。等任务完成了再往酒桶里倒。"
 		"图上从左往右是紫、青、红、白葡萄汁。甜浆果汁不算。"
 	]
-	quest.7B2E000000000006.title: "一桶葡萄汁"
+	quest.7B2E000000000006.title: "桶装果汁"
 	quest.7B2E000000000007.quest_desc: [
 		"找森罗酒馆的「空瓶子」。二氧化硅、赤铁矿、橄榄石和火山岩玻璃配料都能用。配料装上吹管，加热到超过 480°C。"
 		"平视吹一次，副手拿夹钳挤压一次。腾空副手再吹一次，最后换宝石锯锯断。凉了就回炉加热。"
@@ -5700,51 +5700,51 @@
 	]
 	quest.7B2E000000000007.title: "酒馆空瓶"
 	quest.7B2E000000000008.quest_desc: [
-		"&6做酒桶&r　手工合成要用 4 个空的群峦大桶、2 根原木和 2 块木材。大桶可以混木种，别装东西，也别改名。四个都会用掉。"
+		"做一个森罗酒馆的酒桶要用掉 4 个&6空的群峦大桶&r、2 根原木和 2 块木材。大桶可以混用不同木种，改过名字的不行。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_bar_zh_cn.png width:200 height:113 align:center fit:true}"
-		"站在准备接酒的一侧放下酒桶。打开顶盖，朝开口倒入 4 木桶同色果汁，共 4,000 mB。"
+		"放下酒桶的时候，自己站的这一边就是以后接酒的地方。打开顶盖，从上面倒入 4 木桶同色果汁，共 4,000 mB。"
 		"{image:kubejs:textures/quests/workshop/barreltap.png width:200 height:113 align:center fit:true}"
-		"&6合盖前数一遍&r　紫、红、白葡萄汁各自单酿就行。青提汁要加 16 份糖才够做 16 瓶雷司令。只加 1 份糖也会用光果汁，却只出 1 瓶。酿甜浆果酒，要给甜浆果汁补 16 份新鲜浆果。"
+		"紫、红、白葡萄汁倒满就能酿。用青提汁酿雷司令得在合盖前加 &616 份糖&r。只放 1 份糖也能酿，结果整整一桶果汁只出 1 瓶，放足了才有 16 瓶。酿甜浆果酒要往甜浆果汁里加 16 份新鲜浆果。"
 		"空手右键开口旁的桶沿合盖。配方不对就成了醋。空瓶留在外面等着接酒。"
 	]
 	quest.7B2E000000000008.quest_subtitle: "四桶同种果汁，共 4000 mB"
-	quest.7B2E000000000008.title: "装满再封桶"
+	quest.7B2E000000000008.title: "酒桶"
 	quest.7B2E000000000009.quest_desc: [
-		"合盖后看桶身。开始酿造就可以接第一瓶。把酒馆空瓶放在龙头正下方，右键龙头，等空瓶变成酒再收。"
+		"桶身显示正在酿造就可以接酒了。把酒馆空瓶放在龙头正下方，右键龙头，装好一瓶收一瓶。"
 		"{image:kubejs:textures/quests/workshop/tap.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ka_tapempty.png width:200 height:113 align:center fit:true}"
-		"满批接走一瓶，桶里还剩 15 份。想等酒熟一点，就让剩下的留在桶里，最高从 1 级升到 6 级。"
-		"任务认紫、红、白葡萄原酒、雷司令干白或甜浆果酒。花酿和冰酒留到下一桶。"
+		"料放足了，一桶能接 16 瓶。酒留在桶里会从 1 级慢慢升到 6 级。"
+		"紫、红、白葡萄原酒，雷司令干白和甜浆果酒都可以交。花酿和冰酒另有任务。"
 	]
-	quest.7B2E000000000009.title: "龙头下的第一瓶酒"
+	quest.7B2E000000000009.title: "第一桶金"
 	quest.7B2E00000000000A.quest_desc: [
-		"这回试试红葡萄。酒桶里倒满 4,000 mB 红葡萄汁，开着盖子放 16 朵同种的花，合盖就能酿花酒。想酿冰酒？下一桶把花换成 16 块普通冰。"
+		"往酒桶里倒满 4,000 mB 红葡萄汁，合盖以前放入 16 朵同种的花，出的是花酿红葡萄酒。把花换成 16 块普通冰就能酿冰红葡萄酒。"
 		"{image:kubejs:textures/quests/atlas/jf_winepair.png width:200 height:113 align:center fit:true}"
-		"这两种做法也能用紫葡萄汁或白葡萄汁。青提汁留着配糖。瓶子照旧从龙头底下接，试过一种就可以勾选。"
+		"红葡萄汁也可以换成紫葡萄汁或白葡萄汁，青提汁不行。还是在龙头底下接酒，做过其中一种就可以打勾了。"
 	]
 	quest.7B2E00000000000A.quest_subtitle: "花酿和冰酒"
-	quest.7B2E00000000000A.title: "第二桶换个配方"
+	quest.7B2E00000000000A.title: "花样酒香"
 	quest.7B2E00000000000B.quest_desc: [
-		"把一段野藤捆上罗盘，它就能帮你定位附近还没发现的野生葡萄藤（配方：罗盘 + 任意一段野葡萄藤）。"
+		"一段野葡萄藤和一个罗盘就能合成。拿在手上右键，聊天栏里就有最近的葡萄藤或藤架的坐标。前后、左右、上下各找 64 格。只找已经加载的地方。地形还没出来，等一等再点。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_compass_zh_cn.png width:200 height:113 align:center fit:true}"
 		"怎么又指回家了？种过葡萄的藤架也会被找到。想找别的品种，走远些再试，记得给自家留一段藤。"
 	]
 	quest.7B2E00000000000B.title: "寻藤罗盘"
 	quest.7B2E00000000000C.quest_desc: [
 		"吧台、吧凳、沙发、酒柜、酒杯架、黑板菜单、暖光灯串……森罗酒馆带了一整套开店家具，全是木质小件。"
-		"野藤还有剩？上排摆两块木板，下排放两段野藤，做个吧台。装好的酒往台上一摆，就等朋友上门了。"
+		"野藤还有剩？上排摆两块木板，下排放两段野藤，做个吧台。"
 		"{image:kubejs:textures/quests/atlas/ka_tavern.png width:200 height:113 align:center fit:true}"
 		"搭一间属于自己的小酒馆，把酿好的酒摆上酒架，招待远道而来的朋友吧。"
 	]
 	quest.7B2E00000000000C.title: "开个酒馆吧"
 	quest.7DA4ADB609684513.quest_desc: [
-		"四块木板排成十字，中心放一根树枝，做出一个木车轮。再用八块木板围住它就能得到大型木车轮。"
+		"四块木板排成十字，中心放一根树枝，做出一个木车轮。先把普通木车轮拿进背包，等任务亮了，再用八块木板围住它做大型木车轮。"
 		"先做两个一样大的。拿着车轮往地上点，怎么也放不出来？把它留在手里，下一页做车轴，轮子装在轴头上。"
 		"{image:kubejs:textures/quests/atlas/jd_cartmounts.png width:200 height:113 align:center fit:true}"
 	]
 	quest.7DA4ADB609684513.title: "木轮起步"
 	quest.7176EDDBC906BB72.quest_desc: [
-		"原木左右各放一块木板，正上方放一根树枝。把刚性车轴装在车架侧面，使轴头朝外。"
+		"原木左右各放一块木板，正上方放一根树枝。把刚性车轴装在车架侧面，使轴头朝外。给车配轮子，木车轮和铁箍车轮都能用。"
 		"{image:kubejs:textures/quests/workshop/harness.png width:200 height:113 align:center fit:true}"
 		"手持车轮右键轴头。每个车轴只装一个车轮，左右对称，记得给轮子留出空间。"
 		"{image:kubejs:textures/quests/atlas/jd_wheelpair.png width:200 height:113 align:center fit:true}"
@@ -5787,8 +5787,8 @@
 	quest.7B2E000000000026.quest_desc: [
 		"乐谱是音乐制作的核心：一张纸、一个墨囊、一根羽毛就能合成。手持乐谱右键打开作曲界面——横向是节拍、纵向是音高，左键点格子即可落下音符，再点一下取消。"
 		"{image:kubejs:textures/quests/atlas/net_songs.png width:200 height:113 align:center fit:true}"
-		"&6署名前再听一遍&r　快捷栏里挨着放的谱子，可以用界面上的 N 切换邻谱显示。小锁锁定试听用的乐器。想继续改，就先别署名。"
-		"定稿后点「署名」，取个名字，再点「署名并关闭」。署名后不能再改。拿原稿配一张空白乐谱合成副本，原稿自己收好。拿到乐谱、试过编辑，再勾这一页。"
+		"快捷栏里挨着放的谱子，可以用界面上的 &6N&r 切换邻谱显示。小锁用来锁定试听的乐器。"
+		"写好以后点「署名」，取个名字，再点「署名并关闭」。署了名的谱子就不能改了。拿原稿和一张空白乐谱合成可以得到副本。这页试过编辑就可以打勾了。"
 		"{\"text\":\"↗ 用手里的乐器照谱演奏\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7B2E000000000027/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"{\"text\":\"▶ B站视频教程：Music Maker 使用教学\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.bilibili.com/video/BV1FA411r7GX/\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
@@ -5806,7 +5806,7 @@
 	quest.7B2E000000000027.quest_subtitle: "十五般乐器，样样能响"
 	quest.7B2E000000000027.title: "乐器工坊"
 	quest.7B2E000000000028.quest_desc: [
-		"正中放群峦金锭，下面放红石粉，剩下七格摆木板就可以做个音乐盒。图里另一个是节拍器。"
+		"正中放群峦金锭，下面放红石粉，剩下七格摆木板就可以做个音乐盒。左边是音乐盒，右边带白色摆针的是节拍器。"
 		"{image:kubejs:textures/quests/atlas/net_music.png width:200 height:113 align:center fit:true}"
 		"先拿写好并保存过的乐谱右键音乐盒，再拿长笛右键装进去。给音乐盒接个按钮，按一下开演，播放时再按一下停下。只锁了谱子里的预览音色，盒子里还少一支真长笛。"
 		"要换谱，空手右键盒顶。要换乐器，空手右键盒子背面。让两台盒子一起开演，分别装好谱子和乐器，用同一个按钮带两台。"
@@ -5875,7 +5875,7 @@
 		"&em.clear()&r"
 		"&em.setCursorPos(1,2)&r"
 		"&em.write(\"TFCR 2\")&r"
-		"如果 m 是 nil，先检查显示器和电脑有没有面贴面，再从第一句重试。想换彩色触屏，把外圈换成 8 个金锭，一次做出 4 块高级显示器。看见招牌就勾上。"
+		"如果 m 是 nil，先检查显示器和电脑有没有面贴面，再从第一句重试。想换彩色触屏，把外圈换成 8 个金锭，一次做出 4 块高级显示器。把两块同种显示器朝同一个方向并排放，拼成一块大屏幕再勾上。"
 		"{\"text\":\"↗ 让机械动力也能读写文字\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7B2E000000000048/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.7B2E000000000042.quest_subtitle: "把屏幕做大"
@@ -5897,7 +5897,7 @@
 		"把电脑缩到巴掌大，随时随地掏出来用。"
 		"金薄板放正中，下面放玻璃板，余下七格填平滑玄武岩。右键开机，输入 id 看看它的编号。"
 		"{image:kubejs:textures/quests/atlas/net_pocket.png width:200 height:113 align:center fit:true}"
-		"&6配件竖着装&r　想把它带去机场收消息，拿无线调制解调器紧挨着放在电脑正上方。要装扬声器也用这个位置，两样选一件。图里的有线款留给固定电脑。"
+		"&6配件竖着装&r　想把它带去机场收消息，在合成栏里，把无线调制解调器放到口袋电脑正上方那一格。要装扬声器也用这个位置，两样选一件。图里的有线款留给固定电脑。"
 		"&6换金边&r　普通机居中，正下方留空，余下 7 格放金锭。升级后再输一次 &6id&r，编号和名称都能保留。程序也跟着走。"
 		"{\"text\":\"↗ 收到第一条无线消息\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7B2E000000000047/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
@@ -5908,11 +5908,11 @@
 		"&6先认右边那只&r　它是任务要的普通海龟。把普通计算机放正中，下面放木箱，其余 7 格摆锻铁锭。左边那只是高级海龟。"
 		"{image:kubejs:textures/quests/workshop/benchline.png width:200 height:113 align:center fit:true}"
 		"&6横着装&r　把中间的群峦工作台紧贴海龟左边或右边合成，就有了巧匠海龟。每侧装一件，扬声器、无线调制解调器也能装。想装工具，用全新的红钢或蓝钢镐、斧、铲、锄或剑。掉过耐久的先换掉。"
-		"{image:kubejs:textures/quests/atlas/net_turtle.png width:200 height:113 align:center fit:true}"
 		"&6先让它原地转身&r　右键海龟输入 &6lua&r，逐行试下面两句。看它转过去又转回来。"
 		"&eturtle.turnLeft()&r"
 		"&eturtle.turnRight()&r"
-		"输入 &6exit()&r 回到命令行。想走一步，先往海龟里放一块木炭，输入 &6refuel 1&r。前方留空，再输入 &6go forward 1&r。做出普通机、试过转身就能勾上。"
+		"{image:kubejs:textures/quests/atlas/net_turtle.png width:200 height:113 align:center fit:true}"
+		"输入 &6exit()&r 回到命令行。往普通海龟里放一块木炭，输入 &6refuel 1&r。加好油就能勾上。想让它走一步，前方留空，再输入 &6go forward 1&r。"
 		"&6升级&r　普通海龟放正中，下方放金块，上排和中排两侧一共放 5 个金锭，下面两角留空。编号、名称和燃料都会保留。"
 		"{\"text\":\"↗ 便携式计算机的配件往哪放\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7B2E000000000044/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
@@ -6017,7 +6017,7 @@
 		""
 		"面对炉口，先记住左右。左手边接红石，烧热料。右手边接红石，用冷料。接线看的是你面前这台炉子的朝向。"
 		"{image:kubejs:textures/quests/atlas/hut_heat_left.png width:200 height:113 align:center fit:true}"
-		"换到另一侧，冰才派上用场。正面要留着开炉，想把线藏起来，供暖也能接背后，制冷也能接底下。"
+		"右边通了红石，冰就派上用场了。正面要留着开炉。想把线藏起来，供暖也能接背后，制冷也能接底下。"
 		"{image:kubejs:textures/quests/atlas/hut_cool_right.png width:200 height:113 align:center fit:true}"
 		"把屋子围好再试。壁炉要花约一分钟才能热透，开关刚拨完别急着拆。房子特别大，先把常住的房间隔出来。"
 		"{image:kubejs:textures/quests/atlas/ui_lay_hearth_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -6057,7 +6057,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_fire_brick_zh_cn.png width:200 height:113 align:center fit:true}"
 		"把砖坯烧好，再拿 5 块耐火砖和 4 份砂浆交错着摆，四角和正中都是砖。一次能合出 4 个耐火砖块。捡起来，任务就亮了。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_brick_wall_zh_cn.png width:200 height:113 align:center fit:true}"
-		"要围一圈普通烟囱，照这样再来一次。接着给这 8 块砖包上金属。"
+		"要围一圈普通烟囱，照这样再来一次。每个耐火砖块配一张锻铁薄板，正好合出 8 块强化耐火砖。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_plate_wall_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.7BF9BE06D63A303D.quest_subtitle: "不耐火的那80%都已经不在了"
@@ -6078,16 +6078,16 @@
 		"一张垫子晒一份，满速得等 10 分钟。露天的垫子一淋雨就得从头来。"
 		"&6有了不锈钢&r，试试带玻璃罩的太阳能干燥器。同一个苹果，晴天 50 秒就能晒好。"
 		"{image:kubejs:textures/quests/atlas/ui_solar_apple_zh_cn.png width:200 height:113 align:center fit:true}"
-		"图里还差 41 秒就下雨了。玻璃罩能保住这段进度，雨停了接着晒。对准它就能看剩余时间，别把苹果摘下来。"
+		"苹果还差 41 秒就晒好了，这时下起了雨。玻璃罩能保住这段进度，雨停了接着晒。对准它就能看剩余时间，别把苹果摘下来。"
 	]
 	quest.7C0FA3B0CBA1DA56.title: "水果"
 	quest.7D0409D7EA05406D.quest_desc: [
-		"只用来冶炼锻铁。投料比是每100mb铁配两个木炭。"
+		"只用来冶炼锻铁。投料比是每 100 mB 铸铁配 2 份木炭。"
 		"{image:kubejs:textures/quests/atlas/bloom_no_fuel.png width:200 height:113 align:center fit:true}"
-		"先凑出能熔 100 mB 铸铁的原料，再把 2 份木炭叠在一起丢进去。看炉底，出现这一层灰就收到了。"
+		"往锻铁炉里丢5块普通赤铁矿，再把2份木炭叠在一起扔进去。先丢木炭也行。只丢矿石，等到天黑它也不会自己变成灰。"
 		"{image:kubejs:textures/quests/atlas/bloom_plus_coal.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/workshop/bloom.png width:200 height:113 align:center fit:true}"
-		"加量时照这个比例来。矿石看金属量，别按块数算。木炭一份一份扔，炉子可不认。"
+		"炉底有灰，说明收了料。只扔1块普通赤铁矿配2份木炭，也有灰，也能点火，可那点矿只有20 mB，烧完连一块生铁方坯都拿不到。换别的矿，凑够100 mB再点火。"
 	]
 	quest.7D3E4A5B6C7D8E9F.quest_desc: [
 		"本整合包搭载了 TFC: Real World 模组，群峦星的大陆、海洋、海拔和气候带都用到了真实的地理数据。"
@@ -6140,7 +6140,7 @@
 	quest.7E07F5E0C5A3983A.quest_subtitle: "在喷出岩里找铁"
 	quest.7E07F5E0C5A3983A.title: "赤铁矿"
 	quest.7E16777BC2F51A44.quest_desc: [
-		"3x3x3摆放27个焦炉砖，用工程师锤右键任何一个面的正中心，就搭建出了焦炉。焦炉可以将原木变成木炭，生成250mb的杂酚油。也可以将烟煤、褐煤变成焦煤，同时生成500mb杂酚油。"
+		"拿 27 块焦炉砖摆个实心的 3×3×3，工程师锤右键任一侧面正中的那块砖。烧一根原木，出木炭和 250 mB 杂酚油。换成一块烟煤或褐煤，出焦煤和 500 mB 杂酚油。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_coke_oven_layout.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/jd_ie_coke_oven_ready.png width:200 height:113 align:center fit:true}"
 		"一次最多烧 8 根原木或 16 块同种煤。油满了炉子就停，放空桶接油，或者从炉壁往外抽。"
@@ -6154,7 +6154,7 @@
 	quest.7E4A47E018C581AD.quest_desc: [
 		"应力是机械动力的机器赖以工作的能源，它为机械动力独有，因此也需要独特的设备来传输。"
 		"{image:kubejs:textures/quests/atlas/cr_meter.png width:200 height:113 align:center fit:true}"
-		"完成该任务奖解锁“应力与传动装置”支线章节。"
+		"完成该任务将解锁“应力与传动装置”支线章节。"
 	]
 	quest.7E4A47E018C581AD.title: "应力与传动装置"
 	quest.7E668B651B6954CB.quest_desc: [
@@ -6202,7 +6202,7 @@
 		"饱食度下方的蓝条为水分，可以通过饮用淡水或饮品回复，在前期你可以右键点击淡水水源喝水，但喝到咸水不会回复水分，还会获得口渴debuff。"
 		""
 		"当你身上有极大且非常重的物品时，你的饱食度和水分都会加速下降。"
-		"{image:kubejs:textures/quests/atlas/ui_card_fast_zh_cn.png width:200 height:113 align:center fit:true}"
+		"{image:kubejs:textures/quests/atlas/tfcr_drink_hud.png width:200 height:113 align:center fit:true}"
 	]
 	quest.7F29BD740D749BDB.title: "食物和水"
 	quest.7F3BD13A6D3468CF.quest_desc: [
@@ -6212,7 +6212,7 @@
 		"把普通电脑紧贴它放好。在电脑上输入 lua，回车后分两行试读。"
 		"s = peripheral.find(\"sputnik\")"
 		"print(textutils.serialize(s.getGlobalPos()))"
-		"第一行得到 nil？检查两者是否相邻，再用 peripheral.getNames() 查连接。读到坐标后试 s.getPhysics()。"
+		"第二行报错说 s 是 nil？检查电脑和斯普特尼克是否贴紧，用 peripheral.getNames() 查连接。接好后重新输入上面两行。读到坐标后试 s.getPhysics()。"
 		"s.getDeepSpaceData() 会返回一张表。先看 inDeepSpace，进入深空后再读 period 和 distanceToPlanet。地面看到 NaN 很正常。"
 		"print(s.getDeepSpaceData().inDeepSpace)"
 		"地面先读到 false，过界后再看它有没有变成 true。想知道船还在不在转，可以比较两次 s.getPhysics() 里的 euler。"
@@ -6227,11 +6227,11 @@
 		"在本章中，你需要运用铜工具制作多种新方块和装备，挖掘更多矿物，最终制作出三种铜合金——铋铜、青铜和黑铜——其中的至少一种。"
 	]
 	quest.7F5295A9A2EBF122.quest_subtitle: "来学习冶炼合金吧"
-	quest.7F5295A9A2EBF122.title: "第三章 · 先浇锯，还是先浇镐？"
+	quest.7F5295A9A2EBF122.title: "第三章-章节目标"
 	quest.7F53EF08F17732CE.quest_desc: [
 		"导线有电阻，长途输电时电流越大、损耗越大（损耗=电阻乘电流的平方）。解决办法和现实一样：升压输电，降压用电。"
 		"{image:kubejs:textures/quests/atlas/ee_turns.png width:200 height:113 align:center fit:true}"
-		"看铁芯两侧的线圈。输出侧的匝数是输入侧的一半，电压也就跟着减半。两边各接各的回路。"
+		"看铁芯两侧的线圈，哪边匝数多，哪边电压就高。比如输出侧的匝数只有输入侧的一半，电压也就跟着减半。两边各接各的回路。"
 		"{image:kubejs:textures/quests/workshop/windings.png width:200 height:113 align:center fit:true}"
 		"&6先制油&r　在加热的工作盆里搅拌 250 mB 植物油和 250 mB 水，得到 125 mB 变压器油。做 8 次，每种液体共用 2,000 mB。"
 		"&6再装桶&r　用空木桶盛满 1,000 mB 变压器油，放在合成格正中。半桶不够，水也不行。取出变压器，记得拿回空木桶。"
@@ -6248,7 +6248,7 @@
 	]
 	quest.7FB7DE2F975A4095.title: "Simurail 物理转向架"
 	quest.7FD6A364CBAA7533.quest_desc: [
-		"动力织布机是一种能够自动织布的机器。其运作方式略微有些复杂，我们详细讲解。"
+		"动力织机是一种能够自动织布的机器。其运作方式略微有些复杂，我们详细讲解。"
 		"这回搭的是接电的多方块动力织机。去工程师手册看模型。群峦那台接木轴的「动力织布机」，留给另一间工坊。"
 		"做第一批羊毛布，先分三堆羊毛纱，8 份、16 份、32 份。动力织机占地 3×5，高 3 格。底层短边中央放群峦镀钢块。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_power_loom_layer1.png width:200 height:113 align:center fit:true}"
@@ -6515,7 +6515,7 @@
 	task.5DB6B6297663947C.title: "任意踩踏盆"
 	task.5E7C50E161269BF7.title: "请在阅读以下内容后点击确认"
 	task.5EA01C3913088725.title: "任意坐垫"
-	task.5EA5954CF8CE4890.title: "石锤或燧石锤"
+	task.5EA5954CF8CE4890.title: "石锤"
 	task.5EFC4438AADDCB1E.title: "请在阅读以下内容后点击确认"
 	task.60199870E9A976CE.title: "请在阅读以下内容后点击确认"
 	task.603637B38A489B25.title: "请在阅读以下内容后点击确认"
@@ -6548,7 +6548,7 @@
 	task.6A2E4C1F0B9D3E71.title: "任意种植盆"
 	task.6AA62F26098A9C60.title: "毛皮大衣或羊毛衬衫"
 	task.6AE1200E2E3764EE.title: "任意原木"
-	task.6C1783FD7340862E.title: "编辑模式"
+	task.6C1783FD7340862E.title: "我已阅读（勾选不切换 Voxy）"
 	task.6C9DD46DFC2AB990.title: "请在阅读以下内容后点击确认"
 	task.6D0275C3F7FE72FC.title: "任意铜合金双锭"
 	task.6D3C1B0CBAE5981C.title: "请在阅读以下内容后点击确认"
@@ -6582,7 +6582,7 @@
 	task.755BE53D46803F34.title: "请在阅读以下内容后点击确认"
 	task.75BB3B93F34D1F5B.title: "任意种子"
 	task.75CC1846D1069291.title: "请在阅读以下内容后点击确认"
-	task.75F90780E2F05ED6.title: "任意铜物品"
+	task.75F90780E2F05ED6.title: "铜锭、薄板、双锭或铜工具"
 	task.764DBB3E91DCC25F.title: "请在阅读以下内容后点击确认"
 	task.7755EE68DCFD0C03.title: "任意灌木"
 	task.77A113D116A793AA.title: "任意悬挂架"
@@ -6631,11 +6631,11 @@
 	task.7FC5162E3BED094B.title: "请在阅读以下内容后点击确认"
 	quest.7B2E00000000004A.quest_desc: [
 		"&6飞机停着也能试&r　把普通计算机固定在机身上，顶面装无线调制解调器。用物理组装器把机身、电脑和调制解调器一起框进去。人站在甲板上，手里拿着便携式计算机，未必就能读到脚下这架飞机。先让装在机身上的电脑读数。"
+		"{image:kubejs:textures/quests/atlas/net_mass.png width:200 height:113 align:center fit:true}"
 		"{\"text\":\"↗ 把电脑和机身装到一起\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0E9454F2656BBB89/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"&6先看第一句&r　开机输入 &6lua&r，再输这一行。"
 		"&eprint(sublevel.isInPlotGrid())&r"
 		"如果是 false，回头查装配范围，看电脑是不是还落在地面上。看到 true 再逐行试。第一行取质量，第二行取速度。停着不动时速度接近零很正常。"
-		"{image:kubejs:textures/quests/atlas/net_mass.png width:200 height:113 align:center fit:true}"
 		"&eprint(sublevel.getMass())&r"
 		"&eprint(sublevel.getVelocity())&r"
 		"&6发回地面&r　按无线那页接通两台机子。重新组装后，机载机要是回到了命令行，先输入 &6lua&r，再执行 &erednet.open(\"top\")&r。让地面机先等消息，机载机把下面的 7 换成地面机编号再发。"
@@ -6668,7 +6668,7 @@
 	quest.6A11B10000000001.title: "航空蓝图 ① 拍下物理结构"
 	quest.6A11B10000000001.quest_desc: [
 		"要照着飞船再造一艘，先把它组装成物理结构。第一张蓝图挑辆空车试，收起箱子里的货，也别把旁边的船一起拍进去。"
-		"{image:kubejs:textures/quests/flight/camera.png width:174 height:104 align:center fit:true}"
+		"{image:kubejs:textures/quests/flight/camera.png width:174 height:98 align:center fit:true}"
 		"拿的是 Sable 的照相机。做一台要 1 个精密构件、3 张黄铜板、2 块边框玻璃板和 1 颗恶魂之泪。长按右键取景，滚轮调远近。对准车，等轮廓亮起来，再按左键拍。"
 		"这时候照片还暂存在相机里。拿着它按 Tab，点 Save camera cache，起个新名字，点 Confirm。再拍下一张前，先在本地蓝图列表里找找刚取的名字。"
 		"看不全时先后退或换个角度。这版取景距离上限 128 格，一张蓝图最多选 128 个物理体。一整块车架可以只算一个，另外装配的活动部件也可能各算一个。"
@@ -6679,7 +6679,7 @@
 	quest.6A11B10000000002.quest_desc: [
 		"把机械动力的空白蓝图放中间，四边各放 1 张纸，做出蓝图手稿。手持手稿右键，选刚才保存在本地的蓝图，点左上角箭头确认。关掉窗口，看看手稿上是不是那艘船的名字。"
 		"{image:kubejs:textures/quests/flight/manuscript.png width:174 height:134 align:center fit:true}"
-		"再拿 6 张纸铺满上下两排，中排两张金板夹一颗磨制玫瑰石英，得到 8 卷空胶卷。"
+		"再拿 6 张纸铺满上下两排，中排两张金板夹一颗磨制玫瑰石英，得到 8 卷空胶卷。手稿和空胶卷都拿去找胶卷打印机。蓝图桌上可塞不进这本手稿。"
 		"手稿能反复打印，别当废纸扔了。投放成功一次才消耗一卷成片。打印新船还得按清单备齐材料，原船箱里的东西不会凭空多出一份。"
 	]
 	quest.6A11B10000000003.title: "航空蓝图 ③ 报价与打印"
@@ -6711,7 +6711,7 @@
 		"把成片放进胶卷放映机，核对名字和物理体数。先退到侧面看净空，连船头、桅杆和伸出去的桨都要算进去。点投放后别动放映机、幕布和胶卷。"
 		"{image:kubejs:textures/quests/atlas/jd_level.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/flight/failed.png width:174 height:77 align:center fit:true}"
-		"&6FAILED，计划投放的物理体与世界地形相交&r　先别重印。地形检查没过，胶卷还在。清掉幕布和镜头之间的铁轨、台阶等障碍。船有可能竖着出来，头顶也要留足空间。"
+		"&6FAILED，计划投放的物理体与世界地形相交&r　先别重印。地形检查没过，胶卷还在。清掉幕布和镜头之间的铁轨、台阶等障碍。车和船都有可能竖着出来，头顶也要留足空间。"
 		"{image:kubejs:textures/quests/flight/cleared.png width:185 height:46 align:center fit:true}"
 		"如果提示跟物理体相交，先挪开旁边的船。确认人也让开了，再投放。成功后绕一圈，检查朝向、连接处和活动零件，再勾选。"
 		"{image:kubejs:textures/quests/flight/deployed.png width:185 height:67 align:center fit:true}"
@@ -6734,7 +6734,7 @@
 	quest.72AAB10000000001.title: "用蜂篮接蜂"
 	quest.72AAB10000000001.quest_subtitle: "六把干草，两根木棍"
 	quest.72AAB10000000001.quest_desc: [
-		"工作台左右两列摆满干草，中间一列只在上下各放一根木棍。带上做好的蜂篮，找还在滴蜜的野生蜂箱。"
+		"工作台左右两列摆满干草，中间一列只在上下各放一根木棍。找不到滴蜜的野生蜂箱，也能用这个蜂篮放诱饵，见「没有野蜂怎么办」。"
 		"{image:kubejs:textures/quests/atlas/ui_ka_skep_zh_cn.png width:200 height:113 align:center fit:true}"
 		"在滴蜜的野生蜂箱附近放下蜂篮，两者相距不要超过 15 格。等蜂箱和蜂篮之间出现一串粒子，蜜蜂就开始搬家了。"
 		"{image:kubejs:textures/quests/atlas/ka_huntbees.png width:200 height:113 align:center fit:true}"
@@ -6763,7 +6763,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_ka_hive_zh_cn.png width:200 height:113 align:center fit:true}"
 		"右键打开箱盖，再手持空巢脾右键蜂箱就能放进去。空手潜行右键可以关上箱盖。"
 		"{image:kubejs:textures/quests/atlas/ka_transfer.png width:200 height:113 align:center fit:true}"
-		"天气暖和时蜂王会带着蜂群搬进木制蜂箱，原来的蜂篮也就空了。拿锄头看一眼，确认蜂王已经搬过去就可以把篮子收起来。"
+		"天气暖和时蜂王会带着蜂群搬进木制蜂箱，原来的蜂篮也就空了。拿锄头看一眼，确认蜂王已经搬过去就可以把篮子收起来。要搬家，趁蜂王还在蜂篮里搬。木制蜂箱可别照着拆，拆下来再摆好，蜂王就没了。"
 	]
 	quest.72AAB10000000005.title: "第一张充满的巢脾"
 	quest.72AAB10000000005.quest_subtitle: "空着的格子放不了蜜"
@@ -6771,7 +6771,7 @@
 		"木制蜂箱有了蜂王，气温也高于蜂群的耐寒下限，还得在附近种花。和用诱饵时一样，前后、左右、上下各算 5 格，不过这回有 10 朵有效的花就够了。手持锄头可以查看。"
 		"蜜蜂把蜜存在空巢脾里，箱子里光有空位没用。"
 		"{image:kubejs:textures/quests/atlas/ka_frames.png width:200 height:113 align:center fit:true}"
-		"到了晚上打开箱盖，不要潜行，空手右键就能一张张取出巢脾。拿走「充满的巢脾」，剩下的放回去，再补上空巢脾。记得给蜜蜂留些吃的。如果打算分蜂，暂时不要收蜜。"
+		"到了晚上打开箱盖，不要潜行，空手右键就能一张张取出巢脾。拿走「充满的巢脾」，剩下的放回去，再补上空巢脾。给蜜蜂过冬的口粮可以用涂蜜的巢脾或加糖的巢脾，详见「蜂箱过冬」。如果打算分蜂，暂时不要收蜜。"
 	]
 	quest.72AAB10000000006.title: "先刮蜡"
 	quest.72AAB10000000006.quest_subtitle: "保留刮过的巢脾"
@@ -6809,7 +6809,7 @@
 	quest.72AAB1000000000A.title: "从一箱分成两箱"
 	quest.72AAB1000000000A.quest_subtitle: "给新蜂群留位置"
 	quest.72AAB1000000000A.quest_desc: [
-		"等天暖，把老箱的四个位置都留给蜜蜂攒蜜。保温巢脾先撤掉。离它 5 格以内放一个没蜂王的木箱，装好空巢脾，箱子之间别贴紧。"
+		"等天暖，把老箱的四个位置都留给蜜蜂攒蜜。保温巢脾先撤掉。在老蜂箱 5 格以内放一个没有蜂王的木制蜂箱，装好空巢脾，箱子之间别贴紧。"
 		"{image:kubejs:textures/quests/atlas/ka_split.png width:200 height:113 align:center fit:true}"
 		"四份蜜都攒齐，还要等蜂王长到能分蜂的年纪。生育力高的蜂王会早些分蜂，有遗传病的分不了。"
 		"看到粒子就让两箱都待在原地。用锄头看新箱，等有了蜂王再收老箱的蜜。"
@@ -6826,7 +6826,7 @@
 	quest.72AAB20000000001.quest_subtitle: "先留出接瓶的位置"
 	quest.72AAB20000000001.quest_desc: [
 		"用二级或更高的砧，把 1 块铸铁薄板锻成森罗酒馆的龙头。收尾三步要有弯曲和拉伸，最后击打。"
-		"酒桶占 3×3×3 格。站在放桶时面对的那一面，找正中间这一格装龙头。"
+		"酒桶占 3×3×3 格。放桶时你站的这一边就是正面，龙头装在这一面正中间的一格。"
 		"{image:kubejs:textures/quests/atlas/ka_tapfront.png width:200 height:113 align:center fit:true}"
 		"龙头下面空一格给酒瓶，瓶底要有支撑。装不上就换到正面试，别拿锤子敲桶壁。拆旧桶前先取空。"
 	]
@@ -6836,14 +6836,14 @@
 		"摘 48 份新鲜群峦蓝莓。先把 16 份放到一边，千万别一口气全踩了。每次拿 8 份放进酒馆果盆，跳着踩出 1,000 mB 甜浆果汁。"
 		"{image:kubejs:textures/quests/atlas/ka_berryjuice.png width:200 height:113 align:center fit:true}"
 		"空木桶右键舀走，倒进敞开的酒桶。这样做 4 次，酒桶就满了。再放入留好的 16 份蓝莓。树莓、草莓也行。"
-		"这条路可以跳过葡萄园。「一桶葡萄汁」只认葡萄，做完这一批浆果汁就在这里勾选。"
+		"没有葡萄园也能酿甜浆果酒。隔壁的「桶装果汁」只认装满葡萄汁的木桶，做甜浆果汁的在这里打勾就行。"
 	]
 	quest.72AAB20000000003.title: "林间酒馆"
 	quest.72AAB20000000003.quest_subtitle: "亲手装一瓶甜浆果酒"
 	quest.72AAB20000000003.quest_desc: [
-		"酒桶里有 4,000 mB 甜浆果汁和 16 份新鲜浆果了？空手右键桶沿合盖。等桶身显示正在酿造，再把酒馆空瓶放到龙头下面，右键龙头。"
+		"酒桶里放好 4,000 mB 甜浆果汁和 16 份新鲜浆果，空手右键桶沿合盖。等桶身显示正在酿造，把酒馆空瓶放在龙头下面，右键龙头接酒。"
 		"{image:kubejs:textures/quests/atlas/ka_berrybottle.png width:200 height:113 align:center fit:true}"
-		"等空瓶变成甜浆果酒，收进背包。甜浆果酒也能完成「龙头下的第一瓶酒」。"
+		"「酒桶」「酒馆空瓶」和「装上龙头」都做完的话，把甜浆果酒收进背包，还能顺便完成「第一桶金」。"
 	]
 	quest.72AAB20000000004.title: "群峦大桶的陈酿"
 	quest.72AAB20000000004.quest_subtitle: "另一个酒窖"
@@ -6855,10 +6855,10 @@
 		"留在酒桶里升到 6 级，也不会做出群峦的陈酿啤酒。苹果酒、清酒和威士忌也各有大桶陈酿配方。"
 	]
 	quest.72AAB30000000001.title: "水路启程"
-	quest.72AAB30000000001.quest_subtitle: "沿岸找一块船台"
+	quest.72AAB30000000001.quest_subtitle: "找块方便下水的地方"
 	quest.72AAB30000000001.quest_desc: [
 		"本整合包禁用了五块木板合成的小船、箱船和竹筏。走水路可以用以下几种船。"
-		"有了锯和斧子，找三根松木就可以做一条&6独木舟&r，用来沿河跑图很方便。"
+		"带上锯、斧子和起火器，找三根松木原木或三根木棉原木就可以做一条&6独木舟&r，用来沿河跑图很方便。"
 		"{image:kubejs:textures/quests/atlas/bay_bow.png width:200 height:113 align:center fit:true}"
 		"赶路时要是经常得翻山，&6皮艇&r就方便多了。上岸以后可以把它收起来带走，划的时候得用双头桨。"
 		"{image:kubejs:textures/quests/atlas/bay_kayak.png width:200 height:113 align:center fit:true}"
@@ -6869,7 +6869,7 @@
 	quest.72AAB30000000002.title: "第一把桨"
 	quest.72AAB30000000002.quest_subtitle: "独木舟从松木开始"
 	quest.72AAB30000000002.quest_desc: [
-		"一根木棍和一根锯出来的木材斜着摆放，可以合成独木舟桨。船身需要三根松木原木，切面挨着切面横放在水边，没有松木就用三根木棉原木。"
+		"一根木棍和一根锯出来的木材斜着摆放，可以合成独木舟短桨。船身需要三根松木原木，切面挨着切面横放在水边，没有松木就用三根木棉原木。"
 		"{image:kubejs:textures/quests/atlas/ui_box_paddle_zh_cn.png width:200 height:113 align:center fit:true}"
 		"确认三根原木的木纹都顺着船身，手持斧子分别右键&6去皮&r。"
 		"{image:kubejs:textures/quests/atlas/bay_stripped.png width:200 height:113 align:center fit:true}"
@@ -6893,7 +6893,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_jf_hide_olive_vol_zh_cn.png width:200 height:113 align:center fit:true}"
 		"两张皮配 4 根线和 3 根木材。造好先拿进背包，再往水面放。"
 		"{image:kubejs:textures/quests/atlas/ui_box_kayak_zh_cn.png width:200 height:113 align:center fit:true}"
-		"独木舟桨只有一头。皮艇要用两头都有桨叶的那把，配方里木棍两端各放一根木材。"
+		"独木舟短桨只有一头有桨叶。皮艇要用两头都有桨叶的那把，配方里木棍两端各放一根木材。"
 		"{image:kubejs:textures/quests/atlas/ui_box_row_zh_cn.png width:200 height:113 align:center fit:true}"
 		"上岸把皮艇收起来，背过去再下水。"
 		"{\"text\":\"↗ 做防水皮用哪一步的皮\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5F3C3C090807C218/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -6925,8 +6925,8 @@
 	quest.72AAB30000000007.title: "驶向远海"
 	quest.72AAB30000000007.quest_subtitle: "钢器时代的单桅帆船"
 	quest.72AAB30000000007.quest_desc: [
-		"任务只检测中型三角帆。真要造船还得多做一面小三角帆。"
-		"图中船头在左边。船底长&67 格&r，最宽 4 格。金色的位置放斜船架，一共 18 个，绿色的位置放平船架，一共 6 个。带蓝点的格子也要放斜船架，系缆桩等铺好船底再装在上面。"
+		"任务只检测中三角帆。真要造船还得多做一面小三角帆。"
+		"前两张图里船头朝左，装好系缆桩的那张船头朝右。船底长&67 格&r，最宽 4 格。金色的位置放斜船架，一共 18 个，绿色的位置放平船架，一共 6 个。带蓝点的格子也要放斜船架，系缆桩等铺好船底再装在上面。"
 		"{image:kubejs:textures/quests/workshop/hull.png width:200 height:113 align:center fit:true}"
 		"从船头数，前两排各宽 2 格，第三排宽 4 格。容易放错的是&6第三排中间的两个斜船架&r，要分别朝着船身两侧的水面。如果两个朝向一样，船壳看起来没有区别，最后却组装不了。"
 		"{image:kubejs:textures/quests/atlas/rig_map.png width:200 height:113 align:center fit:true}"
@@ -6940,9 +6940,9 @@
 	quest.72AAB40004000001.title: "首次进入"
 	quest.72AAB40004000001.quest_subtitle: "在地图上选一个起点"
 	quest.72AAB40004000001.quest_desc: [
-		"右上角可以搜索城市的中文名和英文名。和朋友在同一个服玩的，记得选同一个地方。"
+		"第一次进世界时，你有十分钟选出生地。右上角可以搜索城市的中文名和英文名。和朋友在同一个服玩的，记得选同一个地方。"
 		"{image:kubejs:textures/quests/atlas/ui_world_zh_cn.png width:200 height:113 align:center fit:true}"
-		"有些小岛上实在找不到能站人的地方，选城界面会重新弹出来，换个地方就行了。十分钟还是从第一次进来开始算。"
+		"有些小岛上实在找不到能站人的地方，选城界面会重新弹出来，换个地方就行了。倒计时不会重置。"
 		"选好以后会设置个人重生点。单人和服务器都是第一次进来才可以选，不需要管理员权限。选留在原地、中途退出或超时都算你选过了。"
 	]
 	quest.72AAB40005000001.title: "顺着碎矿找矿脉"
@@ -6967,7 +6967,7 @@
 	quest.72AAB40006000001.title: "记住一套锤法"
 	quest.72AAB40006000001.quest_subtitle: "下一件试着照做"
 	quest.72AAB40006000001.quest_desc: [
-		"锻完一把镐，把镐头拿走，换上一锭热铜，再选同样的配方。"
+		"把锻好的铜镐头拿走，换上一锭热铜，再选同样的配方。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_silver_rule_zh_cn.png width:200 height:113 align:center fit:true}"
 		"如果锤法按钮上出现了黄框，说明上次的锤法已经记下来了。按黄框提示敲就行，每敲一步会提示下一步。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_silver_second_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -6984,9 +6984,9 @@
 		"{image:kubejs:textures/quests/atlas/ui_desk_choices_zh_cn.png width:200 height:113 align:center fit:true}"
 		"在蓝条上方排锤法。工作值到了目标，收尾三格也都变绿，再点下面的勾存草稿。"
 		"{image:kubejs:textures/quests/atlas/ui_desk_steps_zh_cn.png width:200 height:113 align:center fit:true}"
-		"点勾旁边的「制作蓝图」，右边拿成品。花掉一张纸，样品还给你。"
+		"勾右边那张蓝白色的纸就是「制作蓝图」。点一下，从左上角纸格的正下方拿成品。花掉一张纸，样品还给你。"
 		"{image:kubejs:textures/quests/atlas/ui_desk_complete_zh_cn.png width:200 height:113 align:center fit:true}"
-		"拿在手里右键就能看。换个世界，先核对目标值，免得跟着敲到最后才发现差了一格。"
+		"拿在手里右键就能看。这套锤法有十步，向下拨动鼠标滚轮就能看到最后两步。换个世界，先核对目标值，免得跟着敲到最后才发现差了一格。"
 		"{image:kubejs:textures/quests/atlas/ui_desk_read_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.72AAB40007000001.title: "第一套钓组"
@@ -7020,7 +7020,7 @@
 	quest.72AAB40008000001.title: "秋日打果"
 	quest.72AAB40008000001.quest_subtitle: "找对树种和季节"
 	quest.72AAB40008000001.quest_desc: [
-		"&6做把长修枝剪&r　工作台上排两头各放一把小刀，中间格放黄铜机件，右边紧挨着放一块木板，底排两头再各放一块木板。"
+		"&6做把长修枝剪&r　工作台上排两头各放一把小刀。中排正中放黄铜机件，右边放一块木板。底排两头再各放一块木板。"
 		"&6入秋再来&r　北半球 9 到 11 月，南半球 3 到 5 月，拿长修枝剪右键橡树、栗树、山核桃或棕榈的树叶。黑橡木、槲树、耐寒栗木和矮山核桃也行。松树和白雪松就别试了。"
 		"{image:kubejs:textures/quests/atlas/farm_nuts.png width:200 height:113 align:center fit:true}"
 		"每次有 30% 的机会打下果子，失手后等 20 刻，成功后等 70 刻再剪。橡果、栗子和山核桃可以烤。"
@@ -7084,7 +7084,7 @@
 	quest.72AAB4000E000001.quest_desc: [
 		"工作台正中放木板，四边各贴一张钢薄板，右上角放锤子。一次做出 8 块镀钢块。按 F3+H 看高级提示，认准 tfc:metal/block/steel。"
 		"{image:kubejs:textures/quests/atlas/jd_steel.png width:200 height:113 align:center fit:true}"
-		"从左往右是镀钢块、钢板金属、钢脚手架。投影里要钢块的格子，才放第一种。磨粉机、织布机各用 1 块，电弧炉用 6 块，正好分完。斗轮另备 9 块。"
+		"从左往右是镀钢块、钢板金属、钢脚手架。投影里要钢块的格子，才放第一种。磨粉机、动力织机各用 1 块，电弧炉用 6 块，正好分完。斗轮另备 9 块。"
 		"新装的这四台机器拆开时会记得原来放的钢块。拆旧机器还可能拿到沉浸工程钢块。"
 	]
 	quest.72AAB4000C000001.title: "第一次往返"
@@ -7196,7 +7196,7 @@
 	quest.72AAB4000C00000D.quest_desc: [
 		"从左到右是远程摄像机、摄像机连接器、摄像机终端。用最右边这件看画面。"
 		"{image:kubejs:textures/quests/atlas/jd_terminal.png width:200 height:113 align:center fit:true}"
-		"右键摄像机终端，从列表点选刚登记的镜头。给它起个看得懂的名字，像「船尾看码头」。点 Watch 进入画面，第一回先别让船动。"
+		"右键摄像机终端，在列表里选中刚登记的镜头，点 Watch 就能看到画面。船停着的时候把镜头的名字改好，譬如「船尾看码头」，以后找起来方便些。"
 		"默认左右方向键切镜头，R 复位，退格键 Backspace 退出。改过键，到按键设置里搜 Aeronautics Camera。没带无线红石遥控器也能看。"
 		"列表空白先回去确认登记。最远看 512 格，不能跨维度。目标没加载、镜头被拆或自己受伤，都可能退出画面。靠港时让同伴先看着舵。"
 	]
@@ -7218,8 +7218,8 @@
 	quest.72AAB4000C00000F.quest_subtitle: "查询运行中的航线"
 	quest.72AAB4000C00000F.quest_desc: [
 		"先让录好的航线开始运行。聊天栏输入 &6/airships&r 看正在跑的班次。想看 Mill 站接下来有谁到，输入 &6/airships at Mill&r。换了站名，就把最后的 Mill 换成实际站名。"
-		"{image:kubejs:textures/quests/atlas/jd_airroute.png width:200 height:113 align:center fit:true}"
 		"列表空的？录完航线还要点回放。再看看这班船下一站是不是你要查的地方。想从上面看，物流终端能看自己和队伍的站点、线路和运行中的载具。"
+		"{image:kubejs:textures/quests/atlas/jd_airroute.png width:200 height:113 align:center fit:true}"
 		"这包按队伍合计，最多同时运行 8 辆自动载具。开不了下一班，先问问同伴有几艘还在跑。读完勾选。"
 	]
 	quest.72AAB4000C000010.title: "载具故障如何求助"
@@ -7282,7 +7282,7 @@
 	quest.72AAB4000D000005.title: "码头加油机"
 	quest.72AAB4000D000005.quest_subtitle: "先看箭头，再拿油枪"
 	quest.72AAB4000D000005.quest_desc: [
-		"下图用两个储罐演示一下怎么加油，其中一个罐子里装了两桶汽油。"
+		"咱们用两个储罐演示一下怎么加油，其中一个罐子里装了两桶汽油。"
 		"{image:kubejs:textures/quests/atlas/ui_box_industrial_zh_cn.png width:200 height:113 align:center fit:true}"
 		"加油机放在有油的储罐上方，侧面有个小齿轮，旁边再放一个轴朝上的小齿轮与它啮合，就能接入动力。图里紫色的方块是演示用的，实际使用时接你的传动轴即可。"
 		"{image:kubejs:textures/quests/atlas/fuel2_shaft.png width:200 height:113 align:center fit:true}"
@@ -7301,7 +7301,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_box_couple_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/wharf_coupled.png width:200 height:113 align:center fit:true}"
 		"两头能移动的软管需要留长一些，绷得太紧会断。需要经常收放软管的话还有软管卷盘。第一次接好最好用水试试，省得漏油。"
-		"经常接接拆拆的话，可以做个&6流体快接头&r。用一根电子管、一条橡胶和一个软管接头合成。比如装在船上，靠岸时接上就能加油。"
+		"这页要做一个&6流体快接头&r，常拆装软管时用得上。用一根电子管、一条橡胶和一个软管接头合成。比如装在船上，靠岸时接上就能加油。"
 		"{image:kubejs:textures/quests/atlas/ui_box_quick_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.72AAB4000F000001.title: "外挂油箱"
@@ -7309,7 +7309,7 @@
 	quest.72AAB4000F000001.quest_desc: [
 		"下图左边是红色的便携式引擎，传动轴朝外。航空油箱紧挨着引擎放，上面装一个油箱加注口。"
 		"{image:kubejs:textures/quests/atlas/jd_tank.png width:200 height:113 align:center fit:true}"
-		"拿一桶生物柴油往加注口里倒，也可以从这里接管。油箱装得下 16,000 mB，每次得凑够 1,000 mB 才给引擎送一次油。"
+		"试供油时，先往加注口里倒两桶生物柴油，也可以从这里接管。油箱装得下 16,000 mB，每次得凑够 1,000 mB 才给引擎送一次油。"
 		"{image:kubejs:textures/quests/workshop/flight.png width:200 height:113 align:center fit:true}"
 		"图里每行用一桶，依次是生物柴油、汽油、高十六烷值生物柴油。20 刻约合 1 秒。外挂油箱和直接加注的续航一致。"
 		"引擎里的上一桶油用完了才会再加，油面一直不动可以检查一下停机信号。熔岩只能直接加到引擎里，航空油箱不收。"
@@ -7320,7 +7320,7 @@
 		"贴在油箱右边的是低油量报警器。油量剩下两成或更少时，报警器会亮起并发出强度 15 的红石信号。能装 16,000 mB 的油箱，剩 3,200 mB 的时候就会报警。"
 		"{image:kubejs:textures/quests/atlas/jd_alarm.png width:200 height:113 align:center fit:true}"
 		"油箱也能接比较器，用来显示剩余的油量。把发动机停机拉杆装在引擎旁就能控制引擎的启停。头一次试还是在地上试比较好。"
-		"驾驶位离得远，就换无线停机接收器贴着引擎，驾驶位放无线停机发射器。空手潜行右键分别调到同一频道，两端在同一维度、相距不超过 64 格，沿途都得保持加载。"
+		"驾驶位离得远，就换无线停机接收器贴着引擎，驾驶位放无线停机发射器。空手潜行右键分别调到同一频道，两头得在同一维度，相隔别超过 64 格。发射器和接收器所在的区块都得加载。"
 	]
 	quest.72AAB40010000001.title: "水线两边"
 	quest.72AAB40010000001.quest_subtitle: "给物理船体加浮子"
@@ -7333,7 +7333,7 @@
 	quest.72AAB40010000002.title: "让吊臂伸缩"
 	quest.72AAB40010000002.quest_subtitle: "连接两只气压连接头"
 	quest.72AAB40010000002.quest_desc: [
-		"先把基座和能活动的吊臂分开组装，各安一只气压连接头。两头隔 2 到 15 格，手持气压杆，依次右键两头。"
+		"先把基座和吊臂分开组装，用铰链把吊臂的一端连到基座上。再在基座和吊臂上各安一只气压连接头。两头隔 2 到 15 格，手持气压杆，依次右键两头。"
 		"{image:kubejs:textures/quests/atlas/jd_ram.png width:200 height:113 align:center fit:true}"
 		"空手右键接好的气压连接头可以调整两端的距离。把目标长度调大一点就能看到吊臂转动，转动的方向取决于铰链的位置。"
 		"{image:kubejs:textures/quests/atlas/jd_extend.png width:200 height:113 align:center fit:true}"
@@ -7348,8 +7348,8 @@
 		"四个锻铁锭、两块木板、一份红石粉，先做一块控制面板。坐到驾驶位上看看够不够得着，嫌窄还可以并排铺。"
 		"{image:kubejs:textures/quests/atlas/jd_dashboard.png width:200 height:113 align:center fit:true}"
 		"主手拿开关对准面板，预览合适了再装。旁边留个位子给指示灯泡，顺手贴上标签，省得半空中猜这是哪一路。"
-		"{image:kubejs:textures/quests/atlas/jd_switchparts.png width:200 height:113 align:center fit:true}"
 		"拿面板扳手右键开关来设置，潜行右键把它取下来。还得另做控制线缆和剥线钳。拿钳子右键线缆剥皮，再右键剥好的那段设置输入输出。"
+		"{image:kubejs:textures/quests/atlas/jd_switchparts.png width:200 height:113 align:center fit:true}"
 		"开关多的话最好在地面上一个个试过去，看看动的是不是你想让它动的那台机器。"
 	]
 	quest.72AAB40011000001.title: "一锭还是两锭"
@@ -7388,7 +7388,7 @@
 	quest.72AAB60001000003.quest_desc: [
 		"沉浸工程炼油厂的两根进料管要分开接。一边泵入 80 mB 植物油，另一边泵入刚才发酵出来的 80 mB 乙醇，刚好够炼 &6160 mB&r 生物柴油。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_refinery_ports.png width:200 height:113 align:center fit:true}"
-		"催化剂格里放一份硝石粉。80 mB 在槽里看上去只有薄薄一层，把鼠标移到两边的刻度条上，各有 80 mB 即可通电。"
+		"催化剂格里放一份硝石粉。80 mB 在槽里看上去只有薄薄一层，把鼠标分别移到左边两条刻度上，各有 80 mB 即可通电。"
 		"{image:kubejs:textures/quests/atlas/ui_ingot_ie_bio_zh_cn.png width:200 height:113 align:center fit:true}"
 		"每次消耗 1,600 FE，产出 160 mB 生物柴油。硝石粉可以接着用。"
 		"{image:kubejs:textures/quests/atlas/ui_ingot_ie_bio_end_zh_cn.png width:200 height:113 align:center fit:true}"
@@ -7399,7 +7399,7 @@
 	quest.633574148FBB5CBF.quest_subtitle: "甘蔗收成好时先用甘蔗"
 	quest.621EBB2650EAE6B1.quest_subtitle: "两端各进一种液体，中间收成品"
 	quest.689E0B54747D7F59.title: "一份粉，两条产线"
-	quest.689E0B54747D7F59.quest_subtitle: "给炼油厂留一份"
+	quest.689E0B54747D7F59.quest_subtitle: "炼高十六烷值生物柴油再多压一份"
 	quest.308C74C2017D7D52.quest_subtitle: "远行之前，先标出回程点"
 	quest.72AAB60002000001.title: "旅行饭盒"
 	quest.72AAB60002000001.quest_subtitle: "给下一次上线留四份口粮"
@@ -7472,9 +7472,9 @@
 	quest.0B94A6058F1333A5.quest_subtitle: "先看年龄，再看亲密度"
 	quest.0B94A6058F1333A5.quest_desc: [
 		"带一只空木桶去找成年母牛、母山羊或母牦牛。持续喂它爱吃的食物，等亲密度达到 15% 后，拿木桶右键挤奶。每次收 1,000 mB。"
-		"{image:kubejs:textures/quests/workshop/dairy.png width:200 height:113 align:center fit:true}"
 		"没接到奶？先看它是不是刚挤过。山羊要等 72,000 刻，奶牛 24,000 刻，牦牛 23,500 刻。换一头试试，把不同的奶分开存。"
 		"想做奶酪就先收两桶同种奶，留一块凝乳酶和两块奶酪布。准备好后勾选本页。"
+		"{image:kubejs:textures/quests/workshop/dairy.png width:200 height:113 align:center fit:true}"
 	]
 	quest.6DFA1AB53E305B80.quest_subtitle: "三份新鲜凝乳，七种成品任选一种"
 	quest.566687685C6612A2.quest_subtitle: "炉底也要垫石头"
@@ -7531,7 +7531,7 @@
 	quest.72AABA0000000003.title: "三面挡风"
 	quest.72AABA0000000003.quest_subtitle: "守住炉火 30 秒"
 	quest.72AABA0000000003.quest_desc: [
-		"下图这间小屋里面有 5×5 格，高 3 格。正面没砌墙，留着进出。营地有&6三面墙&r就够了。浅色地砖是人站的位置，篝火就在旁边。"
+		"下图这间小屋里面有 5×5 格，高 3 格。正面没砌墙，留着进出。营地有&6三面墙&r就够了。浅色地砖是人站的位置，在旁边那一格生火。"
 		"{image:kubejs:textures/quests/atlas/kb_shelter.png width:200 height:113 align:center fit:true}"
 		"检查墙的位置时，从&6你站的那一格&r往前后左右看。至少有三个方向能在 4 格内碰到墙，脚和头这两格都得挡住。关着的门也算墙，打开就不算了。"
 		"&6屋顶&r得盖在脚往上数第 2 到第 5 格之间。除了自己头顶这一格，前后左右相邻的四格也得有至少三格盖上顶。"
@@ -7558,7 +7558,7 @@
 	quest.72AABA0000000006.title: "零度线"
 	quest.72AABA0000000006.quest_subtitle: "离开母站至少 512 格"
 	quest.72AABA0000000006.quest_desc: [
-		"爬山确实凉快些，不过离母站的 512 格算的是&6水平直线距离&r，高度不算在内。两件冬衣照旧穿着，温度计和点火工具都要带，图里剩下的 4 份口粮放在 1 只旅行饭盒里。"
+		"爬山确实凉快些，不过离母站的 512 格算的是&6水平直线距离&r，高度不算在内。两件冬衣照旧穿着，温度计和点火工具都要带，身上还得有 4 份新鲜食物。这 4 份用 1 只旅行饭盒就装得下。"
 		"{image:kubejs:textures/quests/atlas/kb_meal.png width:200 height:113 align:center fit:true}"
 		"找个露天的地方，在地上站稳，别骑着马、坐在船上或泡在水里，拿手记对空右键。看手记右上角的&6当地气温&r，降到 0°C 或以下就可以了。地图上写的是年均温。"
 		"手记只显示一位小数，有时显示 0.0°C，实际还在零上。碰到这种情况再往山上走一点，或者等寒潮来了再测。"
@@ -7567,9 +7567,9 @@
 	quest.72AABA0000000007.title: "把灯留在山口"
 	quest.72AABA0000000007.quest_subtitle: "在第二座火堆前值守 45 秒"
 	quest.72AABA0000000007.quest_desc: [
-		"第二间小屋的搭法和家里一样，三面墙、屋顶，再生一堆火。离手记第七页的&6测温点&r别超过 64 格，火旁边给自己留块站的地方。"
+		"第二间小屋的搭法和家里一样，三面墙、屋顶，再生一堆火。小屋到手记第七页&6测温点&r的水平距离别超过 64 格，火旁边给自己留块站的地方。"
 		"{image:kubejs:textures/quests/atlas/kb_watch.png width:200 height:113 align:center fit:true}"
-		"从晚上 20 时到次日 5 时以前，带着手记在屋里的火边连续站满&645 秒&r。两件冬衣得穿着。这回不查温度计和四份口粮，不过回家时记得给自己留一份吃的。"
+		"从晚上 20 时到次日 5 时以前，带着手记在屋里的火边连续站满&645 秒&r。两件冬衣得穿着。这回不查温度计和四份口粮，不过回到母站盖章时，身上还得有一份吃的。"
 		"到第二天 5 时就算天亮了。如果还没站够 45 秒，只好等下个晚上。中途火灭了、走远了、脱了冬衣或下线也会重新计时，前面盖过的章不会丢。"
 	]
 	quest.72AABA0000000008.title: "带一份晚饭回来"
@@ -7578,7 +7578,7 @@
 		"该回家了。手记最后一页写着母站的坐标。回到出发前生火的那间小屋就行。原来的屋子拆了，在母站水平 64 格内另搭一间有屋顶、三面挡风的也可以。"
 		"生好火，站在火边，手持手记对空&6潜行右键&r。白天也能交，只要身上还剩一份没坏、能填肚子的食物。放在旅行饭盒里同样算数。"
 		"{image:kubejs:textures/quests/atlas/ui_box_lunch_zh_cn.png width:200 height:113 align:center fit:true}"
-		"这份晚饭是留给你自己吃的。手记末页还会记下这次往返花了几个日历日、山口那天有多冷。同伴要去你搭好的第二座营地，把第七页的坐标给他就行。"
+		"这份晚饭是留给你自己吃的。手记末页还会记下这次往返花了几个日历日、山口那天有多冷。第七页的测温坐标可以给同伴指路。他想借你的小屋值夜，得先盖上零度线的章，自己的测温点到小屋的水平距离也不能超过 64 格。"
 	]
 	quest.081423E323406D0D.title: "不锈钢大锅"
 	quest.081423E323406D0D.quest_subtitle: "先用一颗蛋试火"
@@ -7620,12 +7620,12 @@
 	quest.72843FF131D446B7.quest_subtitle: "先走个十字"
 	quest.72AAB40006000003.title: "这把镐还能用"
 	quest.72AAB40006000003.quest_desc: [
-		"快用坏的金属工具可以在砧上焊修。以铜镐为例，石砧就够了。左下格放铜镐，左上格放一锭加热到「可焊接」的铜。这种修法不用加热镐。"
+		"快用坏的金属工具可以在砧上焊修。拿铜镐来说，石砧就够了。左下格放铜镐，左上格放烧到「可焊接」的铜棒。手里只有铜锭也能修，照样烧热了放上去。镐不用加热。"
 		"{image:kubejs:textures/quests/atlas/ui_repair_zh_cn.png width:200 height:113 align:center fit:true}"
-		"一颗石灰岩石子和锤子合成两份助焊剂，分一份放到铜锭正下方的小格，锤子放右下格。鼠标移到焊接按钮上就能看到能修多少，点一下即可。"
+		"一颗石灰岩石子和锤子合成两份助焊剂，分一份放进左边的助焊剂小格，锤子放右下格。鼠标移到焊接按钮上就能看到能修多少，点一下即可。"
 		"{image:kubejs:textures/quests/atlas/ui_gain_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_mended_zh_cn.png width:200 height:113 align:center fit:true}"
-		"有铜砧的话，一锭铜能打成两根铜棒。只掉了少许耐久，用一根铜棒修就省下了半锭铜。其他金属同理，用能焊接相应双锭的砧即可。"
+		"有铜砧的话，一锭铜能打成两根铜棒。镐只掉了些许耐久，用一根就够了，另一根留着下回修。其他金属同理，用能焊接相应双锭的砧即可。"
 		"铜、锻铁和钢还可以分别拿铜粒、铁粒和钢粒修。这回要烧到「可焊接」的是&6装备本身&r。"
 		"每次用掉一整份补料和一份助焊剂。用锭、棒、粒时，补量减半的概率分别是 5%、7%、9%。如果半份也够补满，预览就只显示一个数。已有的耐久和锻造品质都保留。"
 	]
@@ -7751,10 +7751,52 @@
 	quest.55B61AF8ADD0794C.title: "换一批大箱子"
 	quest.2A8A8C83490EFD87.title: "能搬走的储物箱"
 	quest.756262F78A02A4B8.title: "篮口朝哪边？"
-	quest.105AB4CF8D7237F4.title: "先丢一块石头试车"
+	quest.105AB4CF8D7237F4.title: "沉浸工程的传送带"
 	quest.0BDCE830FD82089F.title: "饱嗝花"
-	quest.0BDCE830FD82089F.quest_subtitle: "硫磺在花后，砖和木炭在花前"
+	quest.0BDCE830FD82089F.quest_subtitle: "花后放硫磺粉，花前摆木炭堆或下界砖块"
 	quest.43DF7C319557F1D5.title: "远古祭坛与失落残页"
 	quest.43DF7C319557F1D5.quest_subtitle: "先读惩罚，再摆祭品"
 	quest.5E38466ECBAE7D75.title: "手杖要拿在手里"
+	task.00007B2E10000003.title: "请在阅读以下内容后点击确认"
+	task.00007B2E1000000A.title: "做一桶花酿葡萄酒或冰葡萄酒"
+	task.00007B2E10000025.title: "请在阅读以下内容后点击确认"
+	task.104E9657C1D1C6D5.title: "请在阅读以下内容后点击确认"
+	task.1160C45EE4DFAC91.title: "请在阅读以下内容后点击确认"
+	task.1C09A11E0000ED02.title: "请在阅读以下内容后点击确认"
+	task.1DFA57F00DCEED02.title: "请在阅读以下内容后点击确认"
+	task.25FB27DDF4B8848B.title: "卫星轨道稳定"
+	task.2D69DDA83E9A48C4.title: "请在阅读以下内容后点击确认"
+	task.455B3B995FE65295.title: "火箱已拿到手"
+	task.470733337596D4D4.title: "请在阅读以下内容后点击确认"
+	task.49F578CAD4D5BD06.title: "试过前进、刹车和倒车"
+	task.5E1A2B3C4D5E6F71.title: "请在阅读以下内容后点击确认"
+	task.72AAB10000010002.title: "请在阅读以下内容后点击确认"
+	task.72AAB10000010009.title: "请在阅读以下内容后点击确认"
+	task.72AAB1000001000A.title: "新蜂箱里有了蜂王"
+	task.72AAB20000010002.title: "踩出甜浆果汁"
+	task.72AAB20000010004.title: "桶里有了陈酿啤酒"
+	task.72AAB30000010001.title: "请在阅读以下内容后点击确认"
+	task.72AAB30000010003.title: "划独木舟试一圈"
+	task.72AAB40004010001.title: "请在阅读以下内容后点击确认"
+	task.72AAB40005010001.title: "请在阅读以下内容后点击确认"
+	task.72AAB40006010001.title: "请在阅读以下内容后点击确认"
+	task.72AAB40007010002.title: "钓上一条鱼"
+	task.72AAB40009010001.title: "请在阅读以下内容后点击确认"
+	task.72AAB4000A010001.title: "记下第一种动物"
+	task.72AAB4000A010002.title: "剥下一张整皮"
+	task.72AAB4000A010003.title: "分割完一头猎物"
+	task.72AAB4000B010001.title: "收到试寄的信"
+	task.72AAB4000B010002.title: "把地图寄出去"
+	task.72AAB4000C01000F.title: "请在阅读以下内容后点击确认"
+	task.72AAB4000C010010.title: "请在阅读以下内容后点击确认"
+	task.72AAB40011010001.title: "请在阅读以下内容后点击确认"
+	task.72AAB60001010003.title: "请在阅读以下内容后点击确认"
+	task.72AAB60003010001.title: "记下第一种植物"
+	task.72AAB60004010001.title: "靠岸后点过苹果"
+	task.72AAB60004010002.title: "在山谷车站卸了货"
+	task.72AAB60004010003.title: "把苹果送到山上营地"
+	task.7A104A11B00C0003.title: "转弯时船身稳了"
+	task.7B2E000000000153.title: "地面收到机载机发来的质量读数"
+	task.7B2E000000000162.title: "请在阅读以下内容后点击确认"
+	task.7D3E4A5B6C7D8EA0.title: "请在阅读以下内容后点击确认"
 }

@@ -33,7 +33,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:projector_screen_locator",
-      "text": "无幕布或超出锥角？定位块正面垂直于幕布朝外，镜头等高直射中心。超限则缩小：最多 4096 块，射线最远 256 格。"
+      "text": "无幕布或超出锥角？定位块的标记面朝向放映机，镜头等高正对定位块。超限则缩小：最多 4096 块，射线最远 256 格。"
     },
     {
       "type": "patchouli:spotlight",

@@ -55,7 +55,7 @@
     {
       "type": "patchouli:text",
       "anchor": "wooly_animals",
-      "text": "$(thing)Шерсть$()$(br2)$(l:food/animal_husbandry#sheep)Овцы$(), $(l:food/animal_husbandry#alpaca)альпаки$(), $(l:food/animal_husbandry#musk_ox)овцебыки$() и $(l:food/animal_husbandry#bactrian_camel)двугорбые верблюды$() — $(l:food/animal_husbandry#mammals)млекопитающие$(), которых можно стричь. Доведите привязанность выше 15%. Когда животное повзрослеет и обрастёт шерстью, возьмите ножницы.$(br2)При привязанности выше 99% овца даёт две порции шерсти."
+      "text": "$(thing)Шерсть$()$(br2)$(l:food/animal_husbandry#sheep)Овцы$(), $(l:food/animal_husbandry#alpaca)альпаки$(), $(l:food/animal_husbandry#musk_ox)овцебыки$() и $(l:food/animal_husbandry#bactrian_camel)двугорбые верблюды$() — $(l:food/animal_husbandry#mammals)млекопитающие$(), которых можно стричь. Доведите привязанность до 15%. Когда животное повзрослеет и обрастёт шерстью, возьмите ножницы.$(br2)При привязанности выше 99% овца даёт две порции шерсти."
     },
     {
       "type": "tfc:welding_recipe",
@@ -65,14 +65,14 @@
     {
       "type": "patchouli:text",
       "anchor": "dairy_animals",
-      "text": "$(thing)Молоко$()$(br2)Выберите взрослую $(l:food/animal_husbandry#cow)корову$(), $(l:food/animal_husbandry#goat)козу$() или самку $(l:food/animal_husbandry#yak)яка$() с привязанностью выше 15%. Возьмите пустое деревянное ведро и нажмите $(item)$(k:key.use)$(), чтобы надоить 1 000 мВ молока. Беременность не нужна.$(br2)До следующей дойки козе нужно 72 000 тактов, гораздо больше, чем корове."
+      "text": "$(thing)Молоко$()$(br2)Выберите взрослую $(l:food/animal_husbandry#cow)корову$(), $(l:food/animal_husbandry#goat)козу$() или самку $(l:food/animal_husbandry#yak)яка$() с привязанностью не ниже 15%. Возьмите пустое деревянное ведро и нажмите $(item)$(k:key.use)$(), чтобы надоить 1 000 мВ молока. Беременность не нужна.$(br2)До следующей дойки козе нужно 72 000 тактов, гораздо больше, чем корове."
     },
     {
       "type": "patchouli:crafting",
       "anchor": "oviparous_animals",
       "recipe": "tfc:crafting/nest_box",
       "title": "Гнездо",
-      "text": "$(l:food/animal_husbandry#chicken)Куры$(), $(l:food/animal_husbandry#duck)утки$() и $(l:food/animal_husbandry#quail)перепела$(), в отличие от $(l:food/animal_husbandry#mammals)зверей$(), несут яйца. Взрослой самке нужны привязанность выше 15% и доступ к гнезду со свободной ячейкой."
+      "text": "$(l:food/animal_husbandry#chicken)Куры$(), $(l:food/animal_husbandry#duck)утки$() и $(l:food/animal_husbandry#quail)перепела$(), в отличие от $(l:food/animal_husbandry#mammals)зверей$(), несут яйца. Взрослой самке нужны привязанность не ниже 15% и доступ к гнезду со свободной ячейкой."
     },
     {
       "type": "tfc:heat_recipe",
@@ -193,7 +193,7 @@
     {
       "type": "patchouli:entity",
       "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
-      "scale": 0.75,
+      "scale": 0.66,
       "name": " ",
       "text": "Шерсть овцебыка отрастает всего за 96 000 тактов."
     },

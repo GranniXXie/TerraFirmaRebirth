@@ -1,0 +1,76 @@
+{
+  "name": "Curtido de pieles",
+  "category": "tfc:crafting",
+  "icon": "minecraft:leather",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)cuero$() es resistente. Lo necesitas para hacer $(l:mechanics/armor)armaduras$(), $(thing)monturas$() y $(l:metalworking/bellows)fuelles$(). Las $()pieles en bruto$() pasan por el $(l:crafting/leather_making#soaking)remojo$(), el $(l:crafting/leather_making#scraping)raspado$(), la $(l:crafting/leather_making#preparing)preparación$() y el $(l:crafting/leather_making#tanning)curtido$() hasta convertirse en $(thing)cuero$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:small_raw_hide,tfc:medium_raw_hide,tfc:large_raw_hide",
+      "title": "Piel en bruto",
+      "link_recipes": true,
+      "text": "Puedes obtener $(thing)piel en bruto$() de muchas especies de $(l:the_world/wild_animals)animales$(). El tamaño de la $(thing)piel en bruto$() depende de la especie. Cuando abatas un ciervo, quítale la piel con el cuchillo de desollar de cobre y luego corta la carne con el cuchillo de carnicero de cobre."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Reúne los materiales.$(br)$(li)$(l:crafting/barrels#limewater)Agua de cal$() - disuelve $(l:metalworking/flux)fundente$() en $(thing)agua$().$(li)Agua$(li)$(l:crafting/barrels#tannin)Tanino$() - solución ácida que se obtiene de la corteza de ciertos árboles.$(li)$(thing)Pieles en bruto$()$(br2)Ya puedes empezar a curtir."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "soaking",
+      "recipe": "tfc:barrel/medium_soaked_hide",
+      "text": "El $(thing)remojo$() limpia las pieles y ablanda los restos adheridos. Sella las $(thing)pieles en bruto$() en un $(l:crafting/barrels#limewater)barril de agua de cal$() durante al menos seis horas."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "scraping",
+      "item": "tfc:small_scraped_hide,tfc:medium_scraped_hide,tfc:large_scraped_hide",
+      "title": "Raspado",
+      "link_recipes": true,
+      "text": "Raspa las $(thing)pieles remojadas$() para quitar los restos. Coloca cada piel en un lateral de un $(thing)tronco$(). Con un $(thing)cuchillo$() en la mano, pulsa $(item)$(k:key.use)$() en cada zona de la piel. Verás que cambia de textura."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/soaked_hide_1.png",
+        "tfc:textures/gui/book/tutorial/soaked_hide_2.png",
+        "tfc:textures/gui/book/tutorial/soaked_hide_3.png",
+        "tfc:textures/gui/book/tutorial/soaked_hide_4.png"
+      ],
+      "text": "Una vez raspada toda la piel, rómpela y recoge la $(thing)piel raspada$().",
+      "border": true
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "preparing",
+      "recipe": "tfc:barrel/medium_prepared_hide",
+      "text": "Sella las $(thing)pieles raspadas$() en un $(l:crafting/barrels)barril$() de $(thing)agua$() durante al menos seis horas. Es el último lavado antes del curtido."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "tanning",
+      "recipe": "tfc:barrel/medium_leather",
+      "text": "Sella las $(thing)pieles preparadas$() en un $(l:crafting/barrels#tannin)barril de tanino$(). La acidez del tanino ayuda a convertirlas en $(thing)cuero$(). Pasadas otras seis horas, saca el $(thing)cuero$() del barril."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "tfc:small_raw_hide": 1,
+    "tfc:medium_raw_hide": 1,
+    "tfc:large_raw_hide": 1,
+    "tfc:small_soaked_hide": 3,
+    "tfc:medium_soaked_hide": 3,
+    "tfc:large_soaked_hide": 3,
+    "tfc:small_scraped_hide": 4,
+    "tfc:medium_scraped_hide": 4,
+    "tfc:large_scraped_hide": 4,
+    "tfc:small_prepared_hide": 6,
+    "tfc:medium_prepared_hide": 6,
+    "tfc:large_prepared_hide": 6,
+    "minecraft:leather": 7
+  }
+}

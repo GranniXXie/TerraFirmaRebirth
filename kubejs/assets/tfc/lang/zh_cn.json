@@ -653,5 +653,8 @@
   "block.tfc.firebox": "火箱",
   "tfc.tooltip.firebox.time_to_heat": "正在加热 %s 个方块，还需 %s",
   "tfc.tooltip.firebox.heated": "已加热 %s 个方块",
-  "tfc.tooltip.firebox.no_heat": "上方没有可以加热的空间"
+  "tfc.tooltip.firebox.no_heat": "上方没有可以加热的空间",
+  "tfc.tooltip.climate_temperature_average": "平均: %s",
+  "tfc.tooltip.legend": "图例",
+  "tfc.enum.forgestep.hit_medium": "中击"
 }

@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Para hacer $(thing)tortillas$(), cuece una porción de $(thing)grano de maíz$() en una olla con 100 mB de $(thing)agua de cal$() a 300 °C durante 3.000 ticks. Sella el maíz tratado en un barril con 100 mB de agua dulce durante 1.000 ticks.$(br2)Muele el $(thing)nixtamal$() en el $(thing)molino de mano$() para obtener 4 porciones de $(thing)harina nixtamalizada$()."
+      "text": "Para hacer $(thing)tortillas$(), cuece una porción de $(thing)grano de maíz$() en una olla con 100 mB de $(thing)agua de cal$() a más de 300 °C durante 3.000 ticks. Sella el maíz tratado en un barril con 100 mB de agua dulce durante 1.000 ticks.$(br2)Muele el $(thing)nixtamal$() en el $(thing)molino de mano$() para obtener 4 porciones de $(thing)harina nixtamalizada$()."
     },
     {
       "type": "patchouli:text",

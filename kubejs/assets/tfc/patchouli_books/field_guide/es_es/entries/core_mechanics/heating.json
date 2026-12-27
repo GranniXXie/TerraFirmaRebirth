@@ -1,0 +1,17 @@
+{
+  "name": "Calentamiento",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:textures/gui/book/icons/heating.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Al calentar un objeto puedes transformarlo en otro o fundirlo para obtener un líquido. Prueba con una $(l:getting_started/firepit)hoguera$(), un $(l:getting_started/pit_kiln)horno de fosa$() o una $(l:metalworking/charcoal_forge)forja de carbón$(). En todos los casos, el objeto se calienta poco a poco. Pasa el cursor sobre él para ver su temperatura."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El color indica la temperatura del objeto:$(br2)$(7)$(bold)Calentándose$(): $(cfg:heat:1) - $(cfg:heat:80)$(br)$(7)$(bold)Caliente$(): $(cfg:heat:80) - $(cfg:heat:210)$(br)$(7)$(bold)Muy caliente$(): $(cfg:heat:210) - $(cfg:heat:480)$(br)$(4)$(bold)Rojo tenue$(): $(cfg:heat:480) - $(cfg:heat:580)$(br)$(bold)$(4)Rojo oscuro$(): $(cfg:heat:580) - $(cfg:heat:730)$(br)$(c)$(bold)Rojo vivo$(): $(cfg:heat:730) - $(cfg:heat:930)$(br)$(6)$(bold)Naranja$(): $(cfg:heat:930) - $(cfg:heat:1100)$(br)$(#FFDD00)$(bold)$(t:Yellow)Amarillo$(): $(cfg:heat:1100) - $(cfg:heat:1300)$(br)$(#FFDD00)$(t:Yellow White)$(bold)Amarillo blanquecino$(): $(cfg:heat:1300) - $(cfg:heat:1400)$(br)$(d)$(bold)$(t:White)Blanco$(): $(cfg:heat:1400) - $(cfg:heat:1500)$(br)$(d)$(bold)$(t:Brilliant White)Blanco brillante$(): >$(cfg:heat:1500)"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

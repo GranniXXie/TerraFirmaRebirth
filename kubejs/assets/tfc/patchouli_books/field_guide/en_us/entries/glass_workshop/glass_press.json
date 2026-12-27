@@ -1,0 +1,21 @@
+{
+  "name": "Glass Press",
+  "category": "tfc:glass_workshop",
+  "sortnum": 0,
+  "icon": "tfc_glass_workshop:glass_press",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc_glass_workshop:crafting/glass_press",
+      "text": "Connect a turning $(l:tfc:mechanics/mechanical_power)axle or gear box$() to the top. The four sheets in this recipe can be wrought iron or steel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For windows, fit a $(l:tfc:glass_workshop/molds)plate mold$(). Take a $(l:tfc:crafting/glassworking)silica glass batch$(), $(l:tfc:core_mechanics/heating)heat it$() and put it in the input slot. Keep it at or above $(cfg:heat:480)$() until the press finishes. You get 16 panes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Short on jars for jam? Switch to a jar mold. The same batch now makes four empty jars.$(br2)For colored panes, check EMI and put the powders in the top three slots. If the glass cools before the press finishes, take it out to reheat it. The press has no heater."
+    }
+  ]
+}

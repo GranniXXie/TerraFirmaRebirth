@@ -1,0 +1,18 @@
+{
+  "name": "悬挂架",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:wood/hanger/pine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)悬挂架$()是用于存放肉类或大蒜的设备。只有在有效的$(l:firmalife/cellar)地窖$()中才有保鲜效果。悬挂架可以容纳整整一组的单一物品。通过$(item)$(k:key.use)$()可以放入或取出物品。默认情况下，悬挂架比小缸更保鲜。和食物架相比，一、二级地窖里悬挂架更好，三级地窖里两者一样。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/hanger/acacia",
+      "text": "悬挂架由木板和线制成。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

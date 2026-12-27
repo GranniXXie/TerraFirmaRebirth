@@ -94,7 +94,7 @@
     {
       "type": "patchouli:text",
       "anchor": "fig",
-      "text": "Can be found in regions with:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperature$(): $(cfg:temperature:20) - $(cfg:temperature:35)$(br)$(bold)$(l:core_mechanics/climate#rainfall)Rainfall$(): 125 - 215mm$(br2)Conditions required for growth:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperature$(): $(flcfg:climate.fig.temperature)$(br)$(bold)$(l:food/hydration)Hydration$(): $(flcfg:climate.fig.hydration)%$(br2)They fruit in May.",
+      "text": "野外分布：$(br)$(bold)$(l:core_mechanics/climate#temperature)平均气温$()：$(cfg:temperature:20) - $(cfg:temperature:35)$(br)$(bold)$(l:core_mechanics/climate#rainfall)平均降雨量$()加基础地下水：125–215$(br2)生长条件：$(br)$(bold)$(l:core_mechanics/climate#temperature)气温$()：$(flcfg:climate.fig.temperature)$(br)$(bold)$(l:food/hydration)水分$()：$(flcfg:climate.fig.hydration)%$(br2)五月结果。",
       "title": "无花果树"
     },
     {

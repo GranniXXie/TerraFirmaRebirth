@@ -1,0 +1,21 @@
+{
+  "name": "Пресс для стекла",
+  "category": "tfc:glass_workshop",
+  "sortnum": 0,
+  "icon": "tfc_glass_workshop:glass_press",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc_glass_workshop:crafting/glass_press",
+      "text": "Сначала подключите $(l:tfc:mechanics/mechanical_power)вал или редуктор$() сверху. Проверьте, что вал вращается. Для корпуса подойдут листы ковкого железа или стали."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для окон установите $(l:tfc:glass_workshop/molds)форму для панелей$(). $(l:tfc:core_mechanics/heating)Нагрейте$() порцию $(l:tfc:crafting/glassworking)кварцевой шихты$() заранее. Переложите её в пресс. Пока идёт работа, держите температуру не ниже $(cfg:heat:480)$(). На выходе будет 16 панелей."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Нужны банки для варенья? Поставьте форму для банок и подайте ещё одну такую же порцию. Получится 4 банки.$(br2)Для цветных панелей сверьте порошки в EMI и разложите их по верхним ячейкам. Если шихта остыла, её придётся снова нагреть вне пресса."
+    }
+  ]
+}

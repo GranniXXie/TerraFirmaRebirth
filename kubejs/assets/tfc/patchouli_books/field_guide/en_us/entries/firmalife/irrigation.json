@@ -46,7 +46,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Put the pumping station directly over a water source and connect mechanical power. It holds 500 mB plus 500 mB per irrigation tank stacked immediately above it (up to 3 tanks). When rotation stops, stored water can still flow if pressure allows."
+      "text": "Put the pumping station directly over a fresh water source and connect mechanical power. It holds 500 mB plus 500 mB per irrigation tank stacked immediately above it (up to 3 tanks). When rotation stops, stored water can still flow if pressure allows."
     },
     {
       "type": "patchouli:crafting",

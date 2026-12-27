@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Haz una primera visita breve. Da la vuelta mientras la cantimplora siga fría y te quede agua para beber.$(br2)Busca una $(thing)flor eructante$() inclinada hacia un lado. En casa convertirá el carbón vegetal en carbón maldito para la forja."
+      "text": "Haz una primera visita breve. Da la vuelta mientras la cantimplora siga fría y te quede agua para beber.$(br2)Busca una $(thing)flor eructante$() inclinada hacia un lado. Llévatela a casa. Pon azufre detrás de la flor y una pila de carbón vegetal delante para obtener carbón maldito para la forja."
     }
   ],
   "read_by_default": true

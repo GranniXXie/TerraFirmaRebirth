@@ -55,7 +55,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Press a brick, flagstone or smooth stone into the wet surface to leave a pattern. Those blocks also act as joints. Wait for the concrete to harden before chiselling slabs or stairs."
+      "text": "Press a stone brick, a flagstone (except sandstone) or smooth stone into the wet surface to leave a pattern. Those blocks also act as joints. Once it hardens, use a mattock to shape slabs or stairs."
     },
     {
       "type": "patchouli:image",

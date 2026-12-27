@@ -1,0 +1,688 @@
+{
+  "name": "Wild Crops",
+  "category": "tfc:the_world",
+  "icon": "tfc:textures/gui/book/icons/wild_crops.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Wild Crops$() can be found scattered around the world, growing in small patches. They can be harvested for food and seeds, which can then be cultivated themselves in the not-wild form.$(br2)Harvesting wild crops can be done with your fists, or with a $(thing)Knife$() or other sharp tool. When broken, they will drop $(thing)Seeds$() and some $(thing)Products$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:wild_crop/wheat[mature=true]"
+        }
+      },
+      "name": "Wild Wheat",
+      "text": "An example of a wild crop, in this case $(l:food/crops#wheat)Wheat$().",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wild $(l:food/crops)crops$() hide among the grass. Look for ripe plants from June to October in the Northern Hemisphere, or December to April in the Southern Hemisphere. Out of season they look dead. Mark the spot and come back next year."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "All different varieties of wild crop",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/barley"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/oat"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/rye"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/maize[part=top]",
+            "Y": "tfc:wild_crop/maize[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/barley"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/rice[fluid=water]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/beet"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/cabbage"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/carrot"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/garlic"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/green_bean[part=top]",
+            "Y": "tfc:wild_crop/green_bean[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/potato"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/onion"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/soybean"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/squash"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/sugarcane[part=top]",
+            "Y": "tfc:wild_crop/sugarcane[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/tomato[part=top]",
+            "Y": "tfc:wild_crop/tomato[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/jute[part=top]",
+            "Y": "tfc:wild_crop/jute[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/pumpkin"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/melon"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Your $(l:food/crops)crops$() need the right temperature and soil $(l:food/hydration)moisture$(). To find wild ones, check the annual mean temperature and groundwater (mm) in these tables. Groundwater can exceed annual rainfall near a river.",
+      "title": "Finding Wild Crops"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The next pages show a table of the environments where wild crops can be found."
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Crop",
+          "bold": true
+        },
+        {
+          "text": "Temperature",
+          "bold": true
+        },
+        {
+          "text": "Groundwater",
+          "bold": true
+        },
+        {
+          "text": "Cassava"
+        },
+        {
+          "text": "$(cfg:temperature:10.4) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "260 - 500"
+        },
+        {
+          "text": "Green Bean"
+        },
+        {
+          "text": "$(cfg:temperature:-4) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": "150 - 410"
+        },
+        {
+          "text": "Lentil"
+        },
+        {
+          "text": "$(cfg:temperature:-7.6) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": " 75 - 190"
+        },
+        {
+          "text": "Peanut"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "130 - 360"
+        },
+        {
+          "text": "Soybean"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "160 - 410"
+        },
+        {
+          "text": "Barley"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:17.6)"
+        },
+        {
+          "text": " 70 - 310"
+        },
+        {
+          "text": "Oat"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "140 - 400"
+        },
+        {
+          "text": "Rye"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:8.6)"
+        },
+        {
+          "text": "100 - 350"
+        },
+        {
+          "text": "Maize"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": "300 - 500"
+        },
+        {
+          "text": "Wheat"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "100 - 400"
+        },
+        {
+          "text": "Rice"
+        },
+        {
+          "text": "$(cfg:temperature:8.6) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "200 - 500"
+        },
+        {
+          "text": "Beet"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": " 70 - 300"
+        }
+      ],
+      "text": "",
+      "title": "Wild Crop Requirements",
+      "legend": [],
+      "columns": 2,
+      "first_column_width": 80,
+      "column_width": 70,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Crop",
+          "bold": true
+        },
+        {
+          "text": "Temperature",
+          "bold": true
+        },
+        {
+          "text": "Groundwater",
+          "bold": true
+        },
+        {
+          "text": "Cabbage"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": " 60 - 280"
+        },
+        {
+          "text": "Carrot"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": "100 - 400"
+        },
+        {
+          "text": "Garlic"
+        },
+        {
+          "text": "$(cfg:temperature:-5.8) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": " 60 - 310"
+        },
+        {
+          "text": "Onion"
+        },
+        {
+          "text": "$(cfg:temperature:-7.6) - $(cfg:temperature:21.2)"
+        },
+        {
+          "text": "100 - 390"
+        },
+        {
+          "text": "Potato"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "200 - 420"
+        },
+        {
+          "text": "Squash"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": " 90 - 390"
+        },
+        {
+          "text": "Tomato"
+        },
+        {
+          "text": "$(cfg:temperature:1.4) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "120 - 390"
+        },
+        {
+          "text": "Red Bell Pepper"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "190 - 450"
+        },
+        {
+          "text": "Yellow Bell Pepper"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "190 - 450"
+        },
+        {
+          "text": "Pumpkin"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": "120 - 390"
+        },
+        {
+          "text": "Melon"
+        },
+        {
+          "text": "$(cfg:temperature:5) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "200 - 500"
+        },
+        {
+          "text": "Canola"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:3.2)"
+        },
+        {
+          "text": "120 - 320"
+        }
+      ],
+      "text": "",
+      "title": "Wild Crop Requirements",
+      "legend": [],
+      "columns": 2,
+      "first_column_width": 80,
+      "column_width": 70,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Crop",
+          "bold": true
+        },
+        {
+          "text": "Temperature",
+          "bold": true
+        },
+        {
+          "text": "Groundwater",
+          "bold": true
+        },
+        {
+          "text": "Radish"
+        },
+        {
+          "text": "$(cfg:temperature:-11.2) - $(cfg:temperature:6.8)"
+        },
+        {
+          "text": "190 - 410"
+        },
+        {
+          "text": "Alfalfa"
+        },
+        {
+          "text": "$(cfg:temperature:-14.8) - $(cfg:temperature:5)"
+        },
+        {
+          "text": "240 - 480"
+        },
+        {
+          "text": "Jute"
+        },
+        {
+          "text": "$(cfg:temperature:1.4) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": "100 - 410"
+        },
+        {
+          "text": "Papyrus"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "310 - 500"
+        },
+        {
+          "text": "Sugarcane"
+        },
+        {
+          "text": "$(cfg:temperature:17.6) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "160 - 500"
+        }
+      ],
+      "text": "",
+      "title": "Wild Crop Requirements",
+      "legend": [],
+      "columns": 2,
+      "first_column_width": 80,
+      "column_width": 70,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "tag:tfc:wild_crops": 0
+  }
+}

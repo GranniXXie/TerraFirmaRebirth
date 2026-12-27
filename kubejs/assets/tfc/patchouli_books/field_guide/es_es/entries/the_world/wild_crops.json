@@ -1,0 +1,688 @@
+{
+  "name": "Cultivos silvestres",
+  "category": "tfc:the_world",
+  "icon": "tfc:textures/gui/book/icons/wild_crops.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)cultivos silvestres$() crecen en pequeños grupos por todo el mundo. Dan alimento y semillas que puedes sembrar en tu huerto.$(br2)Recógelos a mano, con un $(thing)cuchillo$() u otra herramienta afilada. Al romperlos, sueltan $(thing)semillas$() y algunos $(thing)productos$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:wild_crop/wheat[mature=true]"
+        }
+      },
+      "name": "Trigo silvestre",
+      "text": "El $(l:food/crops#wheat)trigo$() es un ejemplo de cultivo silvestre.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(l:food/crops)cultivos$() silvestres se esconden entre la hierba. Maduran de junio a octubre en el hemisferio norte y de diciembre a abril en el sur. Fuera de temporada parecen secos. Marca el sitio y vuelve al año siguiente."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Todas las variedades silvestres",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/barley"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/oat"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/rye"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/maize[part=top]",
+            "Y": "tfc:wild_crop/maize[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/barley"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/rice[fluid=water]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/beet"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/cabbage"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/carrot"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/garlic"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/green_bean[part=top]",
+            "Y": "tfc:wild_crop/green_bean[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/potato"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/onion"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/soybean"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/squash"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/sugarcane[part=top]",
+            "Y": "tfc:wild_crop/sugarcane[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/tomato[part=top]",
+            "Y": "tfc:wild_crop/tomato[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/jute[part=top]",
+            "Y": "tfc:wild_crop/jute[part=bottom]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/pumpkin"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:wild_crop/melon"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para tus $(l:food/crops)cultivos$(), mira la temperatura actual y la $(l:food/hydration)humedad del suelo$(). Para buscar plantas silvestres, consulta la temperatura media anual y el agua subterránea (mm) de las tablas. Cerca de los ríos, este valor puede superar la lluvia media anual.",
+      "title": "Dónde encontrarlos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La tabla de las páginas siguientes indica dónde crece cada variedad silvestre."
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "Temperatura",
+          "bold": true
+        },
+        {
+          "text": "Agua subt.",
+          "bold": true
+        },
+        {
+          "text": "Yuca"
+        },
+        {
+          "text": "$(cfg:temperature:10.4) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "260 - 500"
+        },
+        {
+          "text": "Judía verde"
+        },
+        {
+          "text": "$(cfg:temperature:-4) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": "150 - 410"
+        },
+        {
+          "text": "Lenteja"
+        },
+        {
+          "text": "$(cfg:temperature:-7.6) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": " 75 - 190"
+        },
+        {
+          "text": "Cacahuete"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "130 - 360"
+        },
+        {
+          "text": "Soja"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "160 - 410"
+        },
+        {
+          "text": "Cebada"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:17.6)"
+        },
+        {
+          "text": " 70 - 310"
+        },
+        {
+          "text": "Avena"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "140 - 400"
+        },
+        {
+          "text": "Centeno"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:8.6)"
+        },
+        {
+          "text": "100 - 350"
+        },
+        {
+          "text": "Maíz"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": "300 - 500"
+        },
+        {
+          "text": "Trigo"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "100 - 400"
+        },
+        {
+          "text": "Arroz"
+        },
+        {
+          "text": "$(cfg:temperature:8.6) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "200 - 500"
+        },
+        {
+          "text": "Remolacha"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": " 70 - 300"
+        }
+      ],
+      "text": "",
+      "title": "Requisitos de cultivos silvestres",
+      "legend": [],
+      "columns": 2,
+      "first_column_width": 80,
+      "column_width": 70,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "Temperatura",
+          "bold": true
+        },
+        {
+          "text": "Agua subt.",
+          "bold": true
+        },
+        {
+          "text": "Col"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": " 60 - 280"
+        },
+        {
+          "text": "Zanahoria"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": "100 - 400"
+        },
+        {
+          "text": "Ajo"
+        },
+        {
+          "text": "$(cfg:temperature:-5.8) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": " 60 - 310"
+        },
+        {
+          "text": "Cebolla"
+        },
+        {
+          "text": "$(cfg:temperature:-7.6) - $(cfg:temperature:21.2)"
+        },
+        {
+          "text": "100 - 390"
+        },
+        {
+          "text": "Patata"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:15.8)"
+        },
+        {
+          "text": "200 - 420"
+        },
+        {
+          "text": "Calabacín"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": " 90 - 390"
+        },
+        {
+          "text": "Tomate"
+        },
+        {
+          "text": "$(cfg:temperature:1.4) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "120 - 390"
+        },
+        {
+          "text": "Pimiento rojo"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "190 - 450"
+        },
+        {
+          "text": "Pimiento amarillo"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "190 - 450"
+        },
+        {
+          "text": "Calabaza"
+        },
+        {
+          "text": "$(cfg:temperature:-9.4) - $(cfg:temperature:23.0)"
+        },
+        {
+          "text": "120 - 390"
+        },
+        {
+          "text": "Sandía"
+        },
+        {
+          "text": "$(cfg:temperature:5) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "200 - 500"
+        },
+        {
+          "text": "Colza"
+        },
+        {
+          "text": "$(cfg:temperature:-13) - $(cfg:temperature:3.2)"
+        },
+        {
+          "text": "120 - 320"
+        }
+      ],
+      "text": "",
+      "title": "Requisitos de cultivos silvestres",
+      "legend": [],
+      "columns": 2,
+      "first_column_width": 80,
+      "column_width": 70,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:table",
+      "strings": [
+        {
+          "text": "Cultivo",
+          "bold": true
+        },
+        {
+          "text": "Temperatura",
+          "bold": true
+        },
+        {
+          "text": "Agua subt.",
+          "bold": true
+        },
+        {
+          "text": "Rábano"
+        },
+        {
+          "text": "$(cfg:temperature:-11.2) - $(cfg:temperature:6.8)"
+        },
+        {
+          "text": "190 - 410"
+        },
+        {
+          "text": "Alfalfa"
+        },
+        {
+          "text": "$(cfg:temperature:-14.8) - $(cfg:temperature:5)"
+        },
+        {
+          "text": "240 - 480"
+        },
+        {
+          "text": "Yute"
+        },
+        {
+          "text": "$(cfg:temperature:1.4) - $(cfg:temperature:19.4)"
+        },
+        {
+          "text": "100 - 410"
+        },
+        {
+          "text": "Papiro"
+        },
+        {
+          "text": "$(cfg:temperature:12.2) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "310 - 500"
+        },
+        {
+          "text": "Caña de azúcar"
+        },
+        {
+          "text": "$(cfg:temperature:17.6) - $(cfg:temperature:40)"
+        },
+        {
+          "text": "160 - 500"
+        }
+      ],
+      "text": "",
+      "title": "Requisitos de cultivos silvestres",
+      "legend": [],
+      "columns": 2,
+      "first_column_width": 80,
+      "column_width": 70,
+      "row_height": 10,
+      "left_buffer": 2,
+      "top_buffer": 12,
+      "draw_background": false
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "tag:tfc:wild_crops": 0
+  }
+}

@@ -95,7 +95,7 @@
       "type": "patchouli:text",
       "anchor": "fig",
       "title": "Higuera",
-      "text": "Busca higueras con una temperatura media de $(cfg:temperature:20) a $(cfg:temperature:35) y una precipitación de 125 a 215 mm.$(br2)Cultivo: $(flcfg:climate.fig.temperature) y $(flcfg:climate.fig.hydration)% de humedad. Producen higos en mayo."
+      "text": "Busca higueras con una temperatura media de $(cfg:temperature:20) a $(cfg:temperature:35) y un nivel de agua subterránea de 125 a 215.$(br2)Cultivo: $(flcfg:climate.fig.temperature) y $(flcfg:climate.fig.hydration)% de humedad. Producen higos en mayo."
     },
     {
       "type": "tfc:multimultiblock",

@@ -1,0 +1,67 @@
+{
+  "name": "Forja de carbón",
+  "category": "tfc:metalworking",
+  "icon": "tfc:textures/block/molten_lit.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)forja de carbón$() sirve para $(l:core_mechanics/heating)calentar$() y fundir objetos. El $(l:metalworking/crucible)crisol$() necesita una forja para funcionar. Lo habitual es calentar las piezas antes de trabajarlas en el $(l:metalworking/anvils)yunque$(). $(br)Rodea con 5 bloques de $(thing)piedra$() una $(l:metalworking/charcoal_pit#charcoal_pile)pila de carbón vegetal$() de 7 u 8 capas y enciéndela."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:charcoal_forge",
+      "name": "Fragua de carbón vegetal",
+      "text": "La fragua ya está montada y lista para encenderla.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La fragua necesita chimenea. Justo encima solo puede haber aire o un $(l:metalworking/crucible)crisol$(). Ese espacio o uno de los ocho que lo rodean debe quedar a cielo abierto. El cristal tintado de azul de la derecha marca esas posiciones.$(br2)Coloca un $(l:metalworking/bellows)fuelle$() junto a la fragua, un bloque más arriba, para aumentar su temperatura máxima."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "  G  ",
+            "  G  ",
+            "GGCGG",
+            "  G  ",
+            "  G  "
+          ],
+          [
+            "XXXXX",
+            "XXXXX",
+            "XX0XX",
+            "XXBXX",
+            "XXXXX"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:rock/smooth/gabbro",
+          "G": "minecraft:light_blue_stained_glass",
+          "0": "tfc:charcoal_forge[heat_level=7]",
+          "C": "tfc:crucible",
+          "B": "tfc:bellows"
+        }
+      },
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/charcoal_forge.png"
+      ],
+      "text": "Interfaz de la fragua.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las cinco ranuras inferiores son para el combustible. Mientras funciona, la fragua consume periódicamente $(thing)carbón vegetal$() o $(l:the_world/ores_and_minerals#bituminous_coal)carbón$(). En las cinco superiores, los objetos se calientan hasta la temperatura que marca el indicador de la izquierda. Coloca a la derecha $(thing)recipientes$() o $(thing)moldes$() para recoger el metal a medida que se funde."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

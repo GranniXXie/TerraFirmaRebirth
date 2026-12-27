@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "ingredients": [
+    {"item": "tfc:silica_glass_bottle"},
+    [
+      {"tag": "minecraft:wooden_buttons"},
+      {"item": "afc:wood/button/araucaria"},
+      {"item": "afc:wood/button/baobab"},
+      {"item": "afc:wood/button/beech"},
+      {"item": "afc:wood/button/cypress"},
+      {"item": "afc:wood/button/eucalyptus"},
+      {"item": "afc:wood/button/fig"},
+      {"item": "afc:wood/button/ginkgo"},
+      {"item": "afc:wood/button/hevea"},
+      {"item": "afc:wood/button/ipe"},
+      {"item": "afc:wood/button/ironwood"},
+      {"item": "afc:wood/button/mahoe"},
+      {"item": "afc:wood/button/mahogany"},
+      {"item": "afc:wood/button/teak"},
+      {"item": "afc:wood/button/tualang"}
+    ]
+  ]
+}

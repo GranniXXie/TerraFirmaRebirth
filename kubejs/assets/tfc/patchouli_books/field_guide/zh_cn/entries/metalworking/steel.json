@@ -23,7 +23,7 @@
       "item": "tfc:metal/ingot/weak_steel",
       "title": "脆钢",
       "link_recipes": false,
-      "text": "$(br)$(bold)条件：$()$(br)$(li)$(thing)钢$()：50 - 70 % $(li)$(thing)镍$()：15 - 25 % $(li)$(thing)黑青铜$()：15 - 25 % $(br2)可用铸锭模具将熔融$(thing)脆钢$()制成锭。"
+      "text": "$(br)$(bold)条件：$()$(br)$(li)$(thing)钢$()：50 - 70 % $(li)$(thing)镍$()：15 - 25 % $(li)$(thing)黑铜$()：15 - 25 % $(br2)可用铸锭模具将熔融$(thing)脆钢$()制成锭。"
     },
     {
       "type": "tfc:welding_recipe",

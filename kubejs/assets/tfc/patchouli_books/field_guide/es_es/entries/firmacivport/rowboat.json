@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Con hierro construye un bote de tres plazas. Deja espacio para subir, cargar y girar. Se rema de cara a popa. Instala ambos remos."
+      "text": "El bote de tres plazas lleva dos toletes. Forja cada uno con un lingote doble de hierro forjado en un yunque de nivel 3. Deja espacio para subir, cargar y girar. Se rema de cara a popa. Instala ambos remos."
     },
     {
       "type": "patchouli:image",
@@ -43,7 +43,7 @@
       },
       "name": "Armazón del bote",
       "enable_visualize": true,
-      "text": "Usa 6 cuadernas inclinadas. Pon las dos centrales espalda con espalda y orienta cada extremo hacia fuera."
+      "text": "Usa 6 gradas inclinadas como cuadernas. Pon las dos centrales espalda con espalda y orienta cada extremo hacia fuera."
     },
     {
       "type": "patchouli:multiblock",
@@ -61,12 +61,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=3]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=3]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=3]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=3]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=3]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=3]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=3]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=3]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
       "name": "Tablas del casco",
@@ -89,12 +89,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
       "name": "Pernos de cobre",
@@ -117,24 +117,24 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]",
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
           "L": "alekiships:oarlock[facing=north]",
           "R": "alekiships:oarlock[facing=south]"
         }
       },
-      "name": "Chumaceras",
+      "name": "Toletes",
       "enable_visualize": true,
       "text": "Pon un tolete en cada cuaderna central, hacia fuera. Al colocar el segundo se bota el barco."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "alekiships:crafting/oar",
-      "text": "Acopla los remos a las chumaceras."
+      "text": "A flote, haz clic derecho en el casco con cada remo."
     }
   ],
   "read_by_default": true,

@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Plan a three-seat rowboat once you have iron. Leave room to board, load and turn. The rower faces aft. Fit the oars on both sides."
+      "text": "For a three-seat rowboat, forge two oarlocks on a tier 3 anvil, one wrought iron double ingot each. Leave room to board, load and turn. The rower faces aft. Fit the oars on both sides."
     },
     {
       "type": "patchouli:image",
@@ -61,12 +61,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=3]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=3]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=3]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=3]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=3]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=3]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=3]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=3]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=3]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=3]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
       "name": "Fit the planks",
@@ -89,12 +89,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
       "name": "Copper bolts",
@@ -117,12 +117,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmacivport:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmacivport:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmacivport:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmacivport:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]",
+          "1": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmacivport:wood/watercraft_frame/angled/oak[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmacivport:wood/watercraft_frame/angled/oak[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmacivport:wood/watercraft_frame/angled/oak[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmacivport:wood/watercraft_frame/angled/oak[facing=east,shape=inner_right,frame_processed=7]",
           "L": "alekiships:oarlock[facing=north]",
           "R": "alekiships:oarlock[facing=south]"
         }
@@ -134,7 +134,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "alekiships:crafting/oar",
-      "text": "Attach the oars to the oarlocks."
+      "text": "Once afloat, right-click the hull with each oar."
     }
   ],
   "read_by_default": true,

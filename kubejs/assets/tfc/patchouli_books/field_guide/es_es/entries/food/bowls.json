@@ -1,0 +1,47 @@
+{
+  "name": "Cuencos",
+  "category": "tfc:food",
+  "icon": "tfc:ceramic/bowl",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con los $(thing)cuencos$() puedes preparar $(l:food/salad)ensaladas$() y $(l:food/pot)sopas$(), $(l:food/decay#salting)salar$() carne o aplicar $(thing)polvo$() al $(l:crafting/glassworking_applications#coloring)cristal$() para teñirlo.$(br2)Para hacer cuencos de $(thing)cerámica$(), moldea la arcilla y cuécela."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_bowl_1",
+      "text": "Puedes moldear varios cuencos sin cocer de una vez."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:bowl",
+      "title": "Cuencos de madera",
+      "text": "También puedes hacer cuencos con madera y $(thing)pegamento$().$(br2)Para obtener $(thing)pegamento$(), deja $(thing)polvo de hueso$() en remojo en un barril de $(l:crafting/barrels#limewater)agua de cal$()."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/glue",
+      "text": "Coloca un cuenco en el suelo como un bloque y llénalo con cualquier $(thing)polvo$() que obtengas al moler menas, minerales o gemas en el $(l:crafting/quern)molino de mano$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:bowl_powders",
+      "title": "Polvos",
+      "link_recipes": false,
+      "text": "En el cuenco caben hasta 16 unidades del mismo polvo. Para añadirlo, pulsa $(item)$(k:key.use)$() con el polvo en la mano. Para sacarlo, pulsa $(item)$(k:key.use)$() con la mano vacía.$(br2)Mantén pulsada $(item)$(k:key.sneak)$() para sacarlo todo de una vez."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:powder/salt",
+      "link_recipes": false,
+      "text": "Con carne cruda sin salar en la mano, haz clic en un cuenco con sal. La carne se salará igual que si la combinaras con sal en el inventario."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 13,
+  "extra_recipe_mappings": {
+    "tfc:ceramic/unfired_bowl": 1,
+    "tfc:ceramic/bowl": 1,
+    "minecraft:bowl": 2
+  }
+}

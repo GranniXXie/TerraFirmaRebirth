@@ -1,0 +1,50 @@
+{
+  "name": "洗矿槽",
+  "category": "tfc:metalworking",
+  "icon": "tfc:textures/gui/book/icons/sluice.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用$(thing)洗矿槽$()洗$(thing)矿石沉积物$()，产物和$(l:mechanics/panning)淘金$()一样，概率不同。多石粗块和肮脏矿粉也能洗。洗过的粗块不能再洗。小撮脏矿粉要凑齐同种的四小撮，合成一份再洗。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/sluice/sequoia",
+      "text": "使用木棍和木材制作洗矿槽。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "洗矿槽被放置后会占据两个方块。为了让它正常工作，水必须流过洗矿槽的顶部并从底部流出。如果水看起来流过了整个洗矿槽，就表示它在正常工作。流进洗矿槽的水必须是水流的最后一格水，且在洗矿槽的出口处必须有一个空方块让水能够流进去。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/sluice_cross.png"
+      ],
+      "text": "一个正确安装的洗矿槽。",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把原料丢进上游水流，等水把它冲进洗矿槽。过一会儿，低端就有可能冲出产物。把漏斗放在低端出水那格的正下方，细嘴接箱子。只埋箱子，东西会留在水里。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/sluice_in_use.png"
+      ],
+      "text": "一个正常工作的、里面有沉积物的洗矿槽。",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "洗矿石沉积物可能得到$(thing)矿石$()、$(thing)石子$()和$(l:mechanics/gems)宝石$()。以下概率只适用于沉积物。$(br)$(li)矿石：55%%$(li)石子：22.5%%$(li)宝石：0.9%%$()每种岩石都有自己独有的宝石。洗多石粗块和脏矿粉时，副产物随矿种而变。",
+      "title": "洗矿槽产物"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "tag:tfc:sluices": 0
+  }
+}

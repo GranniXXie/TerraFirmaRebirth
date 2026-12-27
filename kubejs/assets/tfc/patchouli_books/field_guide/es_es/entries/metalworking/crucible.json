@@ -1,0 +1,74 @@
+{
+  "name": "Crisol",
+  "category": "tfc:metalworking",
+  "icon": "tfc:crucible",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con el $(thing)crisol$() preparas $(l:metalworking/crucible#advanced_alloying)aleaciones$() con más precisión que con un $(l:getting_started/primitive_alloys)recipiente pequeño$().$(br2)Primero consigue $(l:metalworking/fire_clay)arcilla de fuego$(), más resistente que la arcilla común. Dale forma para obtener un $()crisol sin cocer$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_crucible",
+      "text": "Cómo moldear un $(thing)crisol sin cocer$()."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/crucible",
+      "text": "Tras darle forma al crisol, debes $(thing)cocerlo$() como cualquier pieza de cerámica. Usa un $(l:getting_started/pit_kiln)horno de fosa$() o una $(l:metalworking/charcoal_forge)forja de carbón vegetal$().$(br2)Para usar el crisol, colócalo sobre un bloque que puedas calentar, como una $(l:metalworking/charcoal_forge)forja de carbón vegetal$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " C ",
+            "   "
+          ],
+          [
+            "GGG",
+            "G0G",
+            "GGG"
+          ]
+        ],
+        "mapping": {
+          "C": "tfc:crucible",
+          "0": "tfc:charcoal_forge[heat_level=7]",
+          "G": "tfc:rock/bricks/granite"
+        }
+      },
+      "name": "",
+      "text": "Una forja de carbón vegetal calienta el crisol desde abajo.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "advanced_alloying",
+      "text": "Al usar el crisol, verás la $(thing)interfaz del crisol$() que se muestra a la derecha. Arriba aparecen los metales. El primero es el que obtendrías si lo extrajeras ahora. Los demás indican la composición de la aleación.",
+      "title": "Aleaciones avanzadas"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/crucible.png"
+      ],
+      "text": "Interfaz del crisol",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon lo que quieras fundir en las nueve casillas. El metal fundido pasa directamente al crisol. También puedes poner $(l:getting_started/pottery#mold)moldes$() con metal fundido. Se vacían poco a poco para que ajustes con precisión las proporciones de la aleación. Para acelerar el vaciado, mantén pulsada $(item)$(k:key.sneak)$() con el cursor sobre el molde o recipiente. $(br2)En la casilla de salida, los moldes y otros recipientes para líquidos se llenan poco a poco con el contenido del crisol."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El indicador de temperatura de la izquierda sube con el calor de una $(l:metalworking/charcoal_forge)forja de carbón vegetal$() situada debajo o de un $(l:metalworking/blast_furnace)alto horno$() situado encima. Puedes extraer el metal mientras siga fundido.$(br2)El crisol conserva su contenido al romperlo. Así puedes llevarte la aleación dentro."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9,
+  "extra_recipe_mappings": {
+    "tfc:ceramic/unfired_crucible": 1,
+    "tfc:crucible": 2
+  }
+}

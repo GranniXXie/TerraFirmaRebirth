@@ -1,0 +1,40 @@
+{
+  "name": "Arbustos de bayas",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:plant/pineapple_bush",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Firmalife añade varios arbustos de bayas. Para las vides silvestres, consulta $(l:firmalife/wine)Vinificación$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:food/nightshade_berry",
+      "link_recipes": false,
+      "text": "Las bayas de belladona son venenosas. Si las añades a una sopa, obtendrás $(thing)sopa apestosa$(), también venenosa. La belladona crece en bosques con 200-400mm de lluvia y temperaturas de $(cfg:temperature:7) a $(cfg:temperature:24). Da fruto en $(thing)agosto$() y florece el mes anterior.$(br2)Cultivo:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperatura$(): $(flcfg:climate.nightshade.temperature)$(br)$(bold)$(l:food/hydration)Hidratación$(): $(flcfg:climate.nightshade.hydration)%"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:food/pineapple",
+      "link_recipes": false,
+      "text": "La piña crece en bosques con 250-500mm de lluvia y temperaturas de $(cfg:temperature:20) a $(cfg:temperature:32). Da fruto en $(thing)septiembre$() y florece los dos meses anteriores.$(br2)Cultivo:$(br)$(bold)$(l:core_mechanics/climate#temperature)Temperatura$(): $(flcfg:climate.pineapple.temperature)$(br)$(bold)$(l:food/hydration)Hidratación$(): $(flcfg:climate.pineapple.hydration)% Con las piñas puedes hacer $(thing)cuero de piña$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pineapple_fiber",
+      "text": "Usa piñas $(l:firmalife/drying)secas$() para obtener fibra de piña."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pineapple_yarn",
+      "text": "Combina un $(thing)husillo$() con la fibra para hacer hilo de piña."
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "recipe": "firmalife:loom/pineapple_leather",
+      "text": "Teje el hilo de piña en un $(l:tfc:mechanics/weaving)telar$(). El cuero vegetal que obtienes sustituye al cuero normal en la talla, la fabricación y otros usos."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 23
+}

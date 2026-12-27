@@ -1,0 +1,18 @@
+{
+  "name": "Colgadores",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:wood/hanger/pine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Guarda carne o ajo en el $(thing)colgador$(). Solo retrasa el deterioro en una $(l:firmalife/cellar)bodega$() válida. Cabe una pila completa de un solo alimento. Pulsa $(item)$(k:key.use)$() para colgarlo o retirarlo. Por defecto, la comida dura más en el colgador que en una vasija pequeña. En las bodegas de nivel 1 y 2 también dura más que en un estante. En el nivel 3, ambos conservan igual de bien."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/wood/hanger/acacia",
+      "text": "Fabrica el colgador con tablones e hilo."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

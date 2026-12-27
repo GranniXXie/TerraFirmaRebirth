@@ -1,0 +1,411 @@
+{
+  "name": "Cristalería",
+  "category": "tfc:crafting",
+  "icon": "minecraft:glass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lo más fácil es hacer $(thing)paneles$() y $(thing)bloques de cristal$(). Carga la $(l:crafting/glassworking#blowpipe)caña de soplar$() con $(thing)mezcla de cristal$() y haz un $(thing)vertido$().$(br)$(li)$(bold)En mesa$() para hacer $(thing)paneles de cristal$()$(li)$(bold)En cuenca$() para hacer $(thing)bloques de cristal$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puedes $(thing)teñir$() el cristal antes de verterlo. El color depende de la mezcla y de los polvos que añadas.$(br2)Cada $(thing)mezcla de cristal$() tiene un color natural. La de $(thing)sílice$() admite muchos colores. Las de $(thing)olivino$() y de origen $(thing)volcánico$() admiten pocos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Haz los $(thing)paneles de cristal$() por $(thing)vertido en mesa$(). Junta hasta dieciséis $(thing)bloques revestidos de latón$() para formar la mesa.$(br2) 1. Pon la $(l:crafting/glassworking)mezcla$() en la $(thing)caña$().$(br) 2. Caliéntala al $(4)$(bold)rojo tenue$().$(br) 3. Pulsa $()$(item)$(k:key.use)$() con la $(thing)caña$() sobre la mesa.$(br) 4. Pulsa $(item)$(k:key.use)$() con la $(l:crafting/glassworking#paddle)paleta$() para aplanar el cristal.",
+      "title": "Vertido en mesa"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/glass_panes_1.png",
+        "tfc:textures/gui/book/tutorial/glass_panes_2.png",
+        "tfc:textures/gui/book/tutorial/glass_panes_3.png"
+      ],
+      "text": "Una vez frío, recoge el cristal con la $(l:crafting/glassworking#saw)sierra de gemas$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Haz los $(thing)bloques de cristal$() por $(thing)vertido en cuenca$(). Rodea un hueco de un bloque con $(thing)bloques revestidos de latón$(). Deja solo la cara superior abierta.$(br2) 1. Pon la $(l:crafting/glassworking)mezcla$() en la $(thing)caña$().$(br) 2. Caliéntala al $(4)$(bold)rojo tenue$().$(br) 3. Pulsa $(item)$(k:key.use)$() con la $(thing)caña$() apuntando al fondo de la cuenca.",
+      "title": "Vertido en cuenca"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/glass_block_1.png",
+        "tfc:textures/gui/book/tutorial/glass_block_2.png",
+        "tfc:textures/gui/book/tutorial/glass_block_3.png"
+      ],
+      "text": "Una vez frío, recoge el cristal con la $(l:crafting/glassworking#saw)sierra de gemas$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "coloring",
+      "text": "La $(l:crafting/glassworking)mezcla de cristal$() determina su color natural. Para cambiarlo, usa un $(l:food/bowls)cuenco$().$(br2)Pon el $(l:food/bowls)cuenco$() en el suelo y pulsa $(item)$(k:key.use)$() con el $(thing)polvo$() adecuado. Antes de $(thing)verter$(), usa la $(thing)caña$() en el cuenco para añadir el polvo a la mezcla.",
+      "title": "Teñir cristal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br2)En las páginas siguientes verás qué cristal y qué polvos usar para cada color."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)$(7)Blanco$(): de sílice o hematítico + $(thing)carbonato sódico$()$(li)$(bold)$(0)Negro$(): cualquier cristal + $(thing)grafito$()$(li)$(bold)$(8)Gris$(): cualq. + $(thing)grafito$() + $(thing)carbonato sódico$()$(li)$(bold)$(7)Gris claro$(): cualq. + $(thing)grafito$() + 2x $(thing)carbonato sódico$()$(li)$(bold)$(5)Morado$(): cualq. + $(thing)hierro$() + $(thing)cobre$()$(li)$(bold)$(#964b00)Marrón$(): cualq. + $(thing)níquel$()$(li)$(bold)$(3)Cian$(): no volcánico + $(thing)cobre$() + $(thing)zafiro$()$(li)$(bold)$(2)Verde$(): de sílice o hematítico + $(thing)hierro$()",
+      "title": "Colores"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)$(a)Verde lima$(): de sílice o hematítico + $(thing)hierro$() + $(thing)carbonato sódico$()$(li)$(bold)$(b)Azul claro$(): de sílice + $(thing)lapislázuli$()$(li)$(bold)$(1)Azul$(): de sílice + $(thing)cobre$()$(li)$(bold)$(4)Rojo$(): de sílice o hematítico + $(thing)estaño$()$(li)$(bold)$(6)Amarillo$(): de sílice o hematítico + $(thing)plata$()$(li)$(bold)$(#ef8e38)Naranja$(): de sílice + $(thing)pirita$()$(li)$(bold)$(5)Magenta$(): de sílice o hematítico + $(thing)rubí$()$(li)$(bold)$(d)Rosa$(): de sílice + $(thing)oro$()$(li)$(bold)$(0)Tintado$(): cualq. salvo el de sílice + $(thing)amatista$()"
+    },
+    {
+      "type": "tfc:table_small",
+      "strings": [
+        {
+          "text": ""
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "T"
+        },
+        {
+          "fill": "0xff42f2"
+        },
+        {
+          "fill": "0x8af3ff"
+        },
+        {
+          "fill": "0x526cff"
+        },
+        {
+          "fill": "0xe3e3e3"
+        },
+        {
+          "fill": "0xe69407"
+        },
+        {
+          "fill": "0xc738c9"
+        },
+        {
+          "fill": "0xffe81c"
+        },
+        {
+          "fill": "0x48ff1f"
+        },
+        {
+          "fill": "0xe01414"
+        },
+        {
+          "fill": "0x0c9400"
+        },
+        {
+          "fill": "0x188a9e"
+        },
+        {
+          "fill": "0x7d4f00"
+        },
+        {
+          "fill": "0x6e059c"
+        },
+        {
+          "fill": "0x7d7d7d"
+        },
+        {
+          "fill": "0xbdbdbd"
+        },
+        {
+          "fill": "0x000000"
+        },
+        {
+          "text": "Sílice"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "Hematítico"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "Olivino"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "Volcánico"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        }
+      ],
+      "text": "Los colores disponibles dependen de la mezcla de cristal. «C» indica claro y «T», tintado.",
+      "title": "Colores por cristal",
+      "legend": [
+        {
+          "text": "Fabricable",
+          "color": "0x3eb340"
+        },
+        {
+          "text": "No fabricable",
+          "color": "0xb33e3e"
+        },
+        {
+          "text": "Color base",
+          "color": "0x3d42a8"
+        }
+      ],
+      "columns": 18,
+      "first_column_width": 55,
+      "column_width": 9,
+      "row_height": 10,
+      "left_buffer": 5,
+      "top_buffer": 15,
+      "draw_background": true
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "lamp_glass",
+      "recipe": "tfc:glassworking/lamp_glass",
+      "text": "Necesitas $(thing)cristal de lámpara$() para fabricar $(l:mechanics/lamps)lámparas$()."
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "jar",
+      "recipe": "tfc:glassworking/empty_jar",
+      "text": "Los $(l:food/jarring)tarros$() también se soplan, pero solo con cristal de sílice o hematítico."
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "glass_bottle",
+      "recipe": "tfc:glassworking/silica_glass_bottle",
+      "text": "También puedes soplar $(thing)botellas de cristal$(). Su calidad depende del tipo de cristal."
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "recipe": "tfc:glassworking/lens",
+      "text": "La $(thing)lente$() sirve para fabricar catalejos, brújulas y sensores de luz diurna."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "tag:tfc:glass_batches": 1,
+    "tag:c:glass_panes": 2,
+    "tag:c:glass_blocks": 4
+  }
+}

@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Menas ricas$()$(br)Baba en bruto → garnierita$(br)Trozo de oro → oro nativo$(br)Fragmento de netherrack → casiterita$(br)Piel maldita → esfalerita$(br2)$(thing)Carbón maldito$()$(br)Da carbón bituminoso o azufre."
+      "text": "$(thing)Menas ricas$()$(br)Baba en bruto → garnierita$(br)Trozo de oro → oro nativo$(br)Fragmento de netherrack → casiterita$(br)Piel maldita → esfalerita$(br2)$(thing)Carbón maldito$()$(br)Da carbón bituminoso o azufre en polvo."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,26 @@
+{
+  "name": "Chocolate",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/dark_chocolate.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Hacer chocolate$() lleva varios pasos y rinde poco. En Firmalife, olvídate de sacar el máximo partido a cada ingrediente y disfruta del oficio de chocolatero."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Primero, $(thing)tuesta$() las semillas de cacao en un $(l:firmalife/ovens)horno$() para obtener $(thing)semillas de cacao tostadas$(). Combínalas con un $(thing)cuchillo$() para separar el $(thing)cacao en polvo$() de la $(thing)manteca de cacao$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En el $(l:firmalife/mixing_bowl)cuenco para mezclar$(), combina cacao en polvo, manteca de cacao y edulcorante (azúcar o miel) para preparar $(thing)mezclas de chocolate$(). Las proporciones determinan el tipo:$(br)$(li)1 de polvo, 1 de manteca, 1 de edulcorante: con leche$()$(li)2 de polvo, 1 de edulcorante: negro$()$(li)2 de manteca, 1 de edulcorante: blanco$()"
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmalife:drying/food/dark_chocolate",
+      "text": "Seca la mezcla en una $(l:firmalife/drying)esterilla de secado$() para obtener $(thing)chocolate$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 24
+}

@@ -1,0 +1,37 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/mineral_prospector/bismuth_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/black_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/black_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/blue_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/copper": 1,
+    "precisionprospecting:metal/mineral_prospector/red_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/steel": 1,
+    "precisionprospecting:metal/mineral_prospector/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/mineral_prospector/steel",
+  "name": "Prospector de minerales",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/mineral_prospector/black_bronze",
+      "link_recipe": false,
+      "text": "El $(thing)prospector de minerales$() solo detecta menas no metálicas en un área de 45x45x45 centrada en el bloque donde haces clic.",
+      "title": "Prospector de minerales"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/mineral_prospector_head_mold",
+      "text": "Con arcilla, $(l:getting_started/pottery)da forma$() al molde de la cabeza como en la imagen. Úsalo para $(l:getting_started/finding_ores#casting)colar$() metales de nivel bajo."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/mineral_prospector/black_steel",
+      "text": "La $(thing)cabeza del prospector de minerales$() también se puede $(l:mechanics/anvils#working)forjar$() con un $(thing)lingote doble$() de cualquier metal apto para herramientas. Combínala con un palo para hacer el prospector."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

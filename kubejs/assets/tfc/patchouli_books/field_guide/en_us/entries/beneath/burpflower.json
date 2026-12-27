@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Stand where you plan to put the bricks. Plant a $(thing)burpflower$() on flat netherrack. It faces you.$(br2)Go behind it and use $(thing)sulfur$() on the ground directly beside the flower. Leave the space in front for your material."
+      "text": "Stand where you plan to put the bricks. Plant a $(thing)burpflower$() on flat netherrack. It faces you.$(br2)Go behind it and use $(thing)powdered sulfur$() on the ground directly beside the flower. Leave the space in front for your material."
     },
     {
       "type": "patchouli:text",

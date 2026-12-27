@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Busca arcilla bajo la hierba. Es más abundante en lugares con una precipitación anual superior a 175 mm. Algunas plantas delatan las vetas ocultas. También puedes encontrar depósitos pequeños junto a ríos, lagos y estanques."
+      "text": "Busca arcilla bajo la hierba. Los depósitos grandes requieren un nivel medio de agua subterránea de al menos 175. La lluvia también cuenta, así que empieza por zonas con 175 mm o más de precipitación anual. Algunas plantas delatan las vetas ocultas. También puedes encontrar depósitos pequeños junto a ríos, lagos y estanques."
     },
     {
       "type": "patchouli:multiblock",
@@ -81,7 +81,7 @@
       "type": "patchouli:text",
       "anchor": "mold",
       "title": "Moldes",
-      "text": "Los moldes sirven para colar lingotes o cabezas de herramientas. Cuécelos primero, vierte el metal y deja que se solidifique. Con el molde frío en la mano, pulsa $(k:key.use) para sacar la pieza."
+      "text": "Los moldes sirven para colar lingotes o cabezas de herramientas. Cuécelos primero, vierte el metal y deja que se solidifique. Con el molde en la mano, agáchate y pulsa $(k:key.use) para sacar la pieza."
     },
     {
       "type": "tfc:knapping_recipe",

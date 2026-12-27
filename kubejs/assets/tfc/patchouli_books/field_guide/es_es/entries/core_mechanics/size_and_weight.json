@@ -1,0 +1,37 @@
+{
+  "name": "Tamaño y peso",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:textures/gui/book/icons/size_and_weight.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cada objeto tiene un $(thing)tamaño ⇲$() y un $(thing)peso ⚖$(). Pasa el cursor sobre él para verlos en la $(thing)descripción$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El tamaño determina dónde cabe un objeto.$(br)$(li)$(thing)Diminuto$(). Cabe en todo.$(li)$(thing)Muy pequeño$(). Cabe en todo.$(li)$(thing)Pequeño$(). Tamaño máximo para $(l:food/decay#small_vessels)recipientes pequeños$()$().$(li)$(thing)Normal$(). Tamaño máximo para $(l:food/decay#small_vessels)recipientes grandes$().",
+      "title": "Tamaño ⇲"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)Grande$(). Tamaño máximo para cofres. En un $(l:getting_started/pit_kiln)horno de fosa$() caben cuatro.$(li)$(thing)Muy grande$(). Solo uno por horno de fosa.$(li)$(thing)Enorme$(). No cabe en contenedores normales y cuenta para la sobrecarga."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Máximo por pila según el peso.$(br)$(li)$(thing)Muy ligero$(): 64$(li)$(thing)Ligero$(): 32$(li)$(thing)Medio$(): 16$(li)$(thing)Pesado$(): 4$(li)$(thing)Muy pesado$(): 1$(br2)Lo habitual es un peso $(thing)muy ligero$() en objetos y $(thing)medio$() en bloques.",
+      "title": "Peso ⚖"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sufres $(thing)sobrecarga$() si llevas objetos que son a la vez $(thing)enormes$() y $(thing)muy pesados$(). Un solo objeto $(thing)enorme y muy pesado$() te agota y te da hambre antes. Con dos o más, el efecto $(thing)Sobrecarga$() te hace caminar muy despacio."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "overburdening",
+      "text": "Los $(thing)yunques$(), $(thing)barriles sellados$() y $(thing)crisoles$() con contenido cuentan para la sobrecarga.$(br2)Los $(l:food/animal_husbandry#horses)caballos$() también pueden sufrirla.",
+      "title": "Sobrecarga"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

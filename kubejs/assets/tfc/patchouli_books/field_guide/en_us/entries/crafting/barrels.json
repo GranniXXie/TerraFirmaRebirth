@@ -36,7 +36,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "If the contents of a barrel does not match the ratio required for the recipe, any excess fluid or items will be lost. If the recipe is one which converts instantly, however, you will always need at least enough items to fully convert the fluid, according to the recipe."
+      "text": "A large raw hide uses 500 mB of limewater. You can reuse the rest. Recipes that change the fluid must use it all. If the recipe is one which converts instantly, however, you will always need at least enough items to fully convert the fluid, according to the recipe."
     },
     {
       "type": "tfc:instant_barrel_recipe",
@@ -48,7 +48,7 @@
       "type": "tfc:sealed_barrel_recipe",
       "anchor": "tannin",
       "recipe": "tfc:barrel/tannin",
-      "text": "$(bold)Tannin$() is an acidic fluid, made by dissolving bark from certain $(thing)Logs$() in a barrel of $(thing)Water$(). $(thing)Oak$(), $(thing)Birch$(), $(thing)Chestnut$(), $(thing)Douglas Fir$(), $(thing)Hickory$(), $(thing)Maple$(), and $(thing)Sequoia$() are all able to be used to create $(thing)Tannin$()."
+      "text": "To make $(bold)Tannin$(), seal one of these $(thing)Logs$() in a barrel with 1000 mB of $(thing)Water$(). $(thing)Oak$(), $(thing)Birch$(), $(thing)Chestnut$(), $(thing)Douglas Fir$(), $(thing)Hickory$(), $(thing)Maple$(), and $(thing)Sequoia$() are all able to be used to create $(thing)Tannin$()."
     },
     {
       "type": "patchouli:text",
@@ -64,7 +64,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Barrels can preserve items in $(thing)Vinegar$(). Vinegar is made by sealing $(thing)Fruit$() in a barrel of $(thing)Alcohol$(). For information on how that process works, see the relevant $(l:food/decay#vinegar)page$()."
+      "text": "Brine food first, then pickle it in $(thing)Vinegar$(). Seal it in more vinegar to keep it longer. Make vinegar by sealing fresh $(thing)Fruit$() in $(thing)Alcohol$(). For information on how that process works, see the relevant $(l:food/decay#vinegar)page$()."
     },
     {
       "type": "patchouli:crafting",

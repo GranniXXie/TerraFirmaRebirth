@@ -1,0 +1,28 @@
+{
+  "name": "Diferencias con TFC",
+  "category": "tfc:firmalife",
+  "icon": "tfc:textures/item/food/wheat_bread.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Firmalife cambia algunas mecánicas de TFC. En este capítulo encontrarás los cambios más importantes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Elaborar $(l:firmalife/cheese)queso$() lleva más pasos. Puedes colocarlo en el mundo y dejarlo madurar en una $(l:firmalife/cellar)bodega$().",
+      "title": "Maduración del queso"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer $(l:firmalife/bread)pan$() ahora necesitas levadura y un edulcorante. Con la receta de TFC obtendrás pan plano, menos nutritivo.",
+      "title": "Cómo hacer pan"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En Firmalife se usa más azúcar. Puedes obtenerlo de la caña o de la remolacha. ¡También puedes endulzar con miel de abeja!",
+      "title": "Edulcorantes"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

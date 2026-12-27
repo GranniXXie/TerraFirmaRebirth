@@ -1,0 +1,59 @@
+{
+  "name": "Prospección",
+  "category": "tfc:metalworking",
+  "icon": "tfc:metal/propick/wrought_iron",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Recuerdas dónde recogiste las $(l:getting_started/finding_ores)pepitas de metal pequeñas$()? Para hallar más menas quizá te toque explorar y cavar mucho. Familiarízate con $(l:the_world/ores_and_minerals)Menas y minerales$(). Si buscas un recurso concreto, localiza el tipo de roca en el que aparece. Puede estar bajo tus pies o al otro lado del mundo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cuando ya no te baste con recoger pepitas, busca vetas.$(br)$(li)Las pepitas aparecen a un máximo de 15 bloques en horizontal y 35 en vertical de la mena. Si te sitúas en el centro de un grupo de pepitas, es probable que la veta esté debajo.$(li)En acantilados y masas de agua puedes ver menas expuestas desde lejos."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "propick",
+      "item": "tfc:metal/propick/copper",
+      "title": "Pico de prospección",
+      "link_recipes": false,
+      "text": "Si no localizas a ojo una veta de mena metálica o de minerales (estos no dejan pepitas), usa el $(thing)pico de prospección$(). Examina un cubo de 25x25x25 bloques centrado en el bloque que pulses. La barra de acción indica el tipo y la cantidad de mena."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_propick_head_mold",
+      "text": "Para hacer un pico de prospección, $(l:getting_started/pottery)modela$() en arcilla el molde sin cocer de la imagen."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/ceramic/propick_head_mold",
+      "text": "Una vez $(l:getting_started/pottery)modelado$() el molde, debes $(l:core_mechanics/heating)cocerlo$() para obtener un $(thing)Molde de cabeza Propick.$()$(br2)Para hacer la cabeza del pico, $(l:getting_started/finding_ores#casting)vierte$() metal fundido en el molde."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/metal/propick_head/wrought_iron",
+      "text": "También puedes $(l:metalworking/anvils#working)forjar$() la cabeza con un $(thing)lingote$() de cualquier metal apto para herramientas en un $(l:metalworking/anvils)yunque$().$(br2)Combina la cabeza con un palo para hacer el pico de prospección."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si el pico detecta mena, seguro que la hay. A veces pasa por alto una veta a su alcance. Los picos de mayor nivel reducen o eliminan estos fallos.$(br2)En un mismo bloque, los picos del mismo nivel dan idéntico resultado salvo que se haya extraído mena.$(br2)Si detecta varios tipos de mena, solo indica uno."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Haz clic derecho en un bloque con el pico de prospección para ver uno de estos resultados.$(br)$(li)Nada (puede fallar)$(li)Rastros$(li)Una muestra pequeña$(li)Una muestra mediana$(li)Una muestra grande$(li)Una muestra muy grande$(br2)Una muestra muy grande indica al menos ochenta bloques de mena. Puede haber muchos más."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "tfc:metal/propick/bismuth_bronze": 2,
+    "tfc:metal/propick/black_bronze": 2,
+    "tfc:metal/propick/bronze": 2,
+    "tfc:metal/propick/copper": 2,
+    "tfc:metal/propick/wrought_iron": 2,
+    "tfc:metal/propick/steel": 2,
+    "tfc:metal/propick/black_steel": 2,
+    "tfc:metal/propick/blue_steel": 2,
+    "tfc:metal/propick/red_steel": 2
+  }
+}

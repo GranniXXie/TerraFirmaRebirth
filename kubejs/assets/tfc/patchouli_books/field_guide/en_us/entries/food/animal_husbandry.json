@@ -55,7 +55,7 @@
     {
       "type": "patchouli:text",
       "anchor": "wooly_animals",
-      "text": "$(thing)Wool$()$(br2)$(l:food/animal_husbandry#sheep)Sheep$(), $(l:food/animal_husbandry#alpaca)alpacas$(), $(l:food/animal_husbandry#musk_ox)musk oxen$() and $(l:food/animal_husbandry#bactrian_camel)Bactrian camels$() are $(l:food/animal_husbandry#mammals)mammals$() you can shear. Raise familiarity past 15%. Wait until the animal is an adult with a full coat, then use shears.$(br2)A sheep raised past 99% familiarity yields two pieces of wool."
+      "text": "$(thing)Wool$()$(br2)$(l:food/animal_husbandry#sheep)Sheep$(), $(l:food/animal_husbandry#alpaca)alpacas$(), $(l:food/animal_husbandry#musk_ox)musk oxen$() and $(l:food/animal_husbandry#bactrian_camel)Bactrian camels$() are $(l:food/animal_husbandry#mammals)mammals$() you can shear. Raise familiarity to at least 15%. Wait until the animal is an adult with a full coat, then use shears.$(br2)A sheep raised past 99% familiarity yields two pieces of wool."
     },
     {
       "type": "tfc:welding_recipe",
@@ -65,14 +65,14 @@
     {
       "type": "patchouli:text",
       "anchor": "dairy_animals",
-      "text": "$(thing)Milk$()$(br2)Look for an adult female $(l:food/animal_husbandry#cow)cow$(), $(l:food/animal_husbandry#goat)goat$() or $(l:food/animal_husbandry#yak)yak$() with over 15% familiarity. Hold an empty wooden bucket and press $(item)$(k:key.use)$() on her for 1,000 mB of milk. She doesn’t have to be pregnant.$(br2)Give her time between milkings. A goat needs 72,000 ticks, much longer than a cow."
+      "text": "$(thing)Milk$()$(br2)Look for an adult female $(l:food/animal_husbandry#cow)cow$(), $(l:food/animal_husbandry#goat)goat$() or $(l:food/animal_husbandry#yak)yak$() with at least 15% familiarity. Hold an empty wooden bucket and press $(item)$(k:key.use)$() on her for 1,000 mB of milk. She doesn’t have to be pregnant.$(br2)Give her time between milkings. A goat needs 72,000 ticks, much longer than a cow."
     },
     {
       "type": "patchouli:crafting",
       "anchor": "oviparous_animals",
       "recipe": "tfc:crafting/nest_box",
       "title": "Nest Box",
-      "text": "$(l:food/animal_husbandry#chicken)Chickens$(), $(l:food/animal_husbandry#duck)ducks$() and $(l:food/animal_husbandry#quail)quail$() lay eggs, unlike $(l:food/animal_husbandry#mammals)mammals$(). Adult hens need over 15% familiarity and a clear path to a free nest slot."
+      "text": "$(l:food/animal_husbandry#chicken)Chickens$(), $(l:food/animal_husbandry#duck)ducks$() and $(l:food/animal_husbandry#quail)quail$() lay eggs, unlike $(l:food/animal_husbandry#mammals)mammals$(). Adult hens need at least 15% familiarity and a clear path to a free nest slot."
     },
     {
       "type": "tfc:heat_recipe",
@@ -193,7 +193,7 @@
     {
       "type": "patchouli:entity",
       "entity": "tfc:musk_ox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
-      "scale": 0.75,
+      "scale": 0.66,
       "name": " ",
       "text": "Musk oxen regrow their coats in just 96,000 ticks."
     },

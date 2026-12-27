@@ -27,7 +27,7 @@
     {
       "type": "tfc:instant_barrel_recipe",
       "recipe": "tfc:barrel/clean_jar",
-      "text": "空出不用的罐子，洗净后重新灌装。",
+      "text": "一罐果酱用 100 mB 淡水在大桶里洗掉，只剩空罐。",
       "anchor": "jar"
     }
   ],

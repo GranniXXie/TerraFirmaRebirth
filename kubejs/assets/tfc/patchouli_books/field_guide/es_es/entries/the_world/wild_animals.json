@@ -1,0 +1,463 @@
+{
+  "name": "Animales salvajes",
+  "category": "tfc:the_world",
+  "icon": "tfc:medium_raw_hide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En TFC abundan los animales. Algunos te ayudan y otros son muy peligrosos. Para saber qué puedes obtener del ganado, consulta $(l:food/animal_husbandry)Ganadería$().$(br2)Para encontrar animales salvajes, fíjate en la $(l:core_mechanics/climate#temperature)temperatura$() media anual ajustada a la altitud. Los intervalos incluyen ambos extremos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hay $(l:the_world/wild_animals#predators)depredadores$(), $(l:the_world/wild_animals#prey)presas$() y $(l:the_world/wild_animals#aquatic)animales acuáticos$().$(br2)Suma la $(l:core_mechanics/climate#rainfall)lluvia$() media anual al agua subterránea de base. Los ríos pueden aumentar la base. El total de agua subterránea no supera los 500 mm.$(br2)La densidad forestal va de 0 a 4 por chunk. En el borde del bosque es 2."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "predators",
+      "text": "Los $(thing)depredadores$() pueden atacarte. Los $(thing)nocturnos$() solo cazan de noche y los $(thing)diurnos$(), solo de día. Pueden ser neutrales u hostiles según hayan matado o no a una presa hace poco. Defienden su territorio. Si te alejas lo suficiente, dejarán de perseguirte y volverán a él.",
+      "title": "Depredadores"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:polar_bear",
+      "scale": 0.49,
+      "name": "Oso polar",
+      "text": "El oso polar solo aparece en las regiones más frías, con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:-10) y al menos 100 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grizzly_bear",
+      "scale": 0.55,
+      "name": "Oso pardo",
+      "text": "El oso grizzly aparece en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-15) a $(cfg:temperature:15) y al menos 200 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:black_bear",
+      "scale": 0.55,
+      "name": "Oso negro",
+      "text": "El oso negro aparece en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:5) a $(cfg:temperature:20) y al menos 250 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cougar",
+      "scale": 0.49,
+      "name": "Puma",
+      "text": "El puma prefiere los climas templados, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-10) a $(cfg:temperature:21) y al menos 150 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:panther",
+      "scale": 0.49,
+      "name": "Pantera",
+      "text": "La pantera prefiere los climas templados, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-10) a $(cfg:temperature:21) y al menos 150 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lion",
+      "scale": 0.46,
+      "name": "León",
+      "text": "Busca al león en zonas abiertas o al borde del bosque (densidad de 0 a 2). Necesita una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:16) y de 50 a 300 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tiger",
+      "scale": 0.4,
+      "name": "Tigre",
+      "text": "El tigre aparece en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:13) y al menos 100 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sabertooth",
+      "scale": 0.54,
+      "name": "Tigre dientes de sable",
+      "text": "El tigre dientes de sable aparece con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:0) y al menos 250 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wolf",
+      "scale": 0.6,
+      "text": "El lobo caza en manada. Densidad forestal de 0 a 3, $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-12) a $(cfg:temperature:17) y de 150 a 420 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$(). Si lo alimentas a menudo, se convierte en $(l:food/pets)perro$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:direwolf",
+      "scale": 0.5,
+      "text": "El lobo terrible es más grande que el común. Caza en manada. No se domestica. Densidad forestal de 0 a 3, $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:-5) y de 150 a 420 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:hyena",
+      "scale": 0.49,
+      "text": "La hiena caza en manada y no se puede domesticar. Aparece con una densidad forestal de 0 a 3, una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:15) y de 80 a 380 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crocodile",
+      "scale": 0.46,
+      "name": "Cocodrilo",
+      "text": "El cocodrilo aparece a nivel del mar o por debajo, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:15), sin importar la $(l:core_mechanics/climate#rainfall)lluvia$(). Es nocturno y resulta más peligroso en el agua."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:ocelot",
+      "scale": 0.43,
+      "text": "El ocelote caza presas pequeñas. Bosques de densidad 2 a 4, $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:15) a $(cfg:temperature:30) y de 300 a 500 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$(). Dale pescado crudo hasta que sea un $(l:food/pets)gato$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "ramming_prey",
+      "text": "Los animales que $(thing)embisten$() a veces cargan contra otras criaturas cercanas, incluso contra ti. Golpean fuerte, pero puedes esquivarlos. Si los atacas, embestirán más a menudo.",
+      "title": "Embestidas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:boar",
+      "scale": 0.52,
+      "name": "Jabalí",
+      "text": "El jabalí aparece con una densidad forestal de 0 a 3, una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-5) a $(cfg:temperature:25) y de 130 a 400 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:moose",
+      "scale": 0.54,
+      "text": "El alce aparece en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-15) a $(cfg:temperature:10) y de 150 a 300 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wildebeest",
+      "scale": 0.7,
+      "text": "Busca al ñu en zonas abiertas o al borde del bosque (densidad de 0 a 2). Necesita una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:13) y de 90 a 380 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bison",
+      "scale": 0.6,
+      "name": "Bisonte",
+      "text": "El bisonte aparece en zonas abiertas y lindes de bosque (densidad de 0 a 2), con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-10) a $(cfg:temperature:15) y de 160 a 420 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "prey",
+      "text": "Las $(thing)presas$() temen a los jugadores y a los depredadores. Se les da bien huir, pero pocas pueden defenderse. Algunas se comen tus cultivos.",
+      "title": "Presas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:fox",
+      "scale": 0.42,
+      "name": "Zorro",
+      "text": "Al zorro le gusta comer bayas de los arbustos. Búscalo en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:25) y de 130 a 400 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:deer",
+      "scale": 0.57,
+      "text": "El ciervo aparece en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-12) a $(cfg:temperature:16) y de 160 a 500 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:caribou",
+      "scale": 0.29,
+      "name": "Caribú",
+      "text": "El caribú aparece con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:-9) y de 110 a 500 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:gazelle",
+      "scale": 0.7,
+      "text": "La gacela aparece en zonas abiertas y lindes de bosque (densidad de 0 a 2), con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:12) y de 90 a 380 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bongo",
+      "scale": 0.53,
+      "name": "Bongo",
+      "text": "El bongo aparece en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:15) y de 230 a 500 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grouse",
+      "scale": 0.7,
+      "text": "El urogallo aparece con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-12) a $(cfg:temperature:13) y de 150 a 400 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pheasant",
+      "scale": 0.7,
+      "text": "El faisán aparece en bosques de densidad 2 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-5) a $(cfg:temperature:17) y de 100 a 300 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turkey",
+      "scale": 0.38,
+      "text": "El pavo aparece incluso en campo abierto. Necesita una densidad forestal de 0 a 3, una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:0) a $(cfg:temperature:17) y de 250 a 450 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peafowl",
+      "scale": 0.28,
+      "name": "Pavo real",
+      "text": "El pavo real aparece en bosques de densidad 3 a 4, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:14) y de 190 a 500 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:armadillo",
+      "scale": 0.7,
+      "name": "Armadillo",
+      "text": "El armadillo suelta escamas cada 30 horas. Búscalo donde la $(l:core_mechanics/climate#temperature)temperatura$() sea de al menos $(cfg:temperature:12) y haya de 100 a 400 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aquatic",
+      "text": "Los $(thing)animales acuáticos$() tienen hábitos muy variados. Hay $(thing)habitantes de la orilla$(), $(thing)peces$(), $(thing)mariscos$() y $(thing)grandes criaturas acuáticas$().",
+      "title": "Animales acuáticos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)animales costeros$() alternan el baño con paseos por la playa. Algunos también aparecen sobre el hielo marino. Son curiosos y te siguen, pero no puedes domesticarlos."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:penguin",
+      "scale": 0.7,
+      "name": "Pingüino",
+      "text": "Búscalo en playas frías, en los bordes de los casquetes polares y sobre el hielo marino. Necesita una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:-11) y al menos 75 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:leopard_seal",
+      "scale": 0.32,
+      "name": "Foca leopardo",
+      "text": "Aparece en playas frías, en los bordes de los casquetes polares y sobre el hielo marino, con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:-9) y al menos 105 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turtle",
+      "scale": 0.43,
+      "name": "Tortuga marina",
+      "text": "Prefiere el agua cálida. Aparece con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:21) y al menos 250 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)peces$() viven en mares, ríos o lagos. Puedes $(l:food/fishing)pescar$() la mayoría de las especies.$(br2)Los de agua dulce solo aparecen de forma natural de mayo a octubre en el hemisferio norte y de noviembre a abril en el sur. Si se indica la $(l:core_mechanics/climate#rainfall)lluvia$(), cuenta la media anual.",
+      "title": "Peces"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cod",
+      "scale": 0.7,
+      "name": "Bacalao",
+      "text": "Prefiere océanos fríos, con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:18). Aparece al menos 5 bloques por debajo del nivel del mar. Puedes pescarlo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pufferfish",
+      "scale": 0.7,
+      "name": "Pez globo",
+      "text": "El pez globo aparece en el océano, al menos 3 bloques por debajo del nivel del mar, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:10)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:jellyfish",
+      "scale": 0.7,
+      "name": "Medusa",
+      "text": "Vive en océanos cálidos, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:18). Aparece al menos 3 bloques por debajo del nivel del mar."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tropical_fish",
+      "scale": 0.7,
+      "name": "Pez tropical",
+      "text": "Prefiere océanos cálidos, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:18). Aparece al menos 3 bloques por debajo del nivel del mar."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:salmon",
+      "scale": 0.43,
+      "name": "Salmón",
+      "text": "Aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-8) a $(cfg:temperature:12) y de 250 a 500 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rainbow_trout",
+      "scale": 0.7,
+      "name": "Trucha arcoíris",
+      "text": "Aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-12) a $(cfg:temperature:10) y al menos 150 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lake_trout",
+      "scale": 0.7,
+      "name": "Trucha de lago",
+      "text": "Aparece en lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-5) a $(cfg:temperature:15) y al menos 250 mm de $(l:core_mechanics/climate#rainfall)lluvia$(). No la busques en los ríos."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:largemouth_bass",
+      "scale": 0.7,
+      "name": "Perca americana",
+      "text": "La perca de boca grande aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-14) a $(cfg:temperature:16) y de 200 a 500 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:smallmouth_bass",
+      "scale": 0.7,
+      "name": "Perca de boca pequeña",
+      "text": "La perca de boca pequeña aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-14) a $(cfg:temperature:16) y de 0 a 300 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crappie",
+      "scale": 0.7,
+      "name": "Robaleta",
+      "text": "La robaleta aparece en cualquier río o lago con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-10) a $(cfg:temperature:20)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bluegill",
+      "scale": 0.7,
+      "name": "Pez sol de agallas azules",
+      "text": "El pez sol de agallas azules aparece en cualquier río o lago con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-10) a $(cfg:temperature:15)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:northern_pike",
+      "scale": 0.6,
+      "name": "Lucio común",
+      "text": "El lucio común aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-14) a $(cfg:temperature:-5) y de 150 a 400 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peacock_bass",
+      "scale": 0.7,
+      "name": "Tucunaré",
+      "text": "El tucunaré aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:12) a $(cfg:temperature:25) y de 200 a 400 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:arctic_char",
+      "scale": 0.7,
+      "name": "Salvelino ártico",
+      "text": "El salvelino ártico aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-20) a $(cfg:temperature:-8) y de 150 a 400 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:muksun",
+      "scale": 0.7,
+      "name": "Muksún",
+      "text": "El muksún aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-20) a $(cfg:temperature:-10) y de 250 a 500 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:burbot",
+      "scale": 0.7,
+      "name": "Lota",
+      "text": "La lota aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:-16) a $(cfg:temperature:-9) y de 0 a 350 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tilapia",
+      "scale": 0.7,
+      "name": "Tilapia",
+      "text": "La tilapia aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:10) a $(cfg:temperature:32) y de 0 a 300 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:spotted_gudgeon",
+      "scale": 0.7,
+      "name": "Gobio moteado",
+      "text": "El gobio moteado aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:6) a $(cfg:temperature:24) y de 0 a 250 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pacu",
+      "scale": 0.7,
+      "name": "Pacú",
+      "text": "El pacú aparece en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:20) a $(cfg:temperature:35) y de 200 a 500 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:red_piranha",
+      "scale": 0.7,
+      "name": "Piraña roja",
+      "text": "Las pirañas rojas aparecen en ríos y lagos con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:22) a $(cfg:temperature:35) y de 300 a 500 mm de $(l:core_mechanics/climate#rainfall)lluvia$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "shellfish",
+      "text": "Los $(thing)mariscos$() son pequeños animales que viven en el fondo del agua. No se pueden pescar. Sueltan conchas que puedes comer o convertir en $(l:metalworking/flux)fundente$(). El marisco sirve de $(l:food/fishing)cebo$() para peces.",
+      "title": "Mariscos"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:isopod",
+      "scale": 0.7,
+      "name": "Isópodo",
+      "text": "Los isópodos aparecen en el océano, al menos 20 bloques por debajo del nivel del mar, con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:14)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lobster",
+      "scale": 0.7,
+      "name": "Langosta",
+      "text": "Las langostas aparecen en el océano, al menos 1 bloque por debajo del nivel del mar, con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:21)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crayfish",
+      "scale": 0.7,
+      "name": "Cangrejo de río",
+      "text": "Se parecen a las langostas. Búscalos en ríos y lagos, al menos 2 bloques bajo el nivel del mar, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:5) y al menos 125 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horseshoe_crab",
+      "scale": 0.7,
+      "name": "Cangrejo herradura",
+      "text": "Los cangrejos herradura aparecen en el océano, al menos 1 bloque por debajo del nivel del mar, con una $(l:core_mechanics/climate#temperature)temperatura$() de $(cfg:temperature:10) a $(cfg:temperature:21) y hasta 400 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)grandes criaturas acuáticas$() viven en masas de agua extensas. Algunas cazan peces. Sueltan $(l:mechanics/lamps#tallow)grasa$() con la que puedes hacer combustible para lámparas.",
+      "title": "Grandes criaturas acuáticas"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:orca",
+      "scale": 0.21,
+      "name": "Orca",
+      "text": "Las orcas aparecen en el océano, al menos 6 bloques por debajo del nivel del mar, con una $(l:core_mechanics/climate#temperature)temperatura$() máxima de $(cfg:temperature:19) y al menos 100 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dolphin",
+      "scale": 0.4,
+      "name": "Delfín",
+      "text": "Los delfines aparecen en el océano, al menos 6 bloques por debajo del nivel del mar, con una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:10) y al menos 200 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:manatee",
+      "scale": 0.25,
+      "name": "Manatí",
+      "text": "Busca a los manatíes en lagos cálidos, al menos 3 bloques bajo el nivel del mar. Necesitan una $(l:core_mechanics/climate#temperature)temperatura$() mínima de $(cfg:temperature:20) y al menos 300 mm de $(l:core_mechanics/climate#rainfall)agua subterránea$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los calamares comunes aparecen en el océano, al menos 15 bloques por debajo del nivel del mar. Sueltan $(thing)sacos de tinta$() y te lanzan tinta si te acercas demasiado. Dicen que los de las cuevas profundas e inexploradas tienen propiedades extrañas.",
+      "title": "Calamar"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

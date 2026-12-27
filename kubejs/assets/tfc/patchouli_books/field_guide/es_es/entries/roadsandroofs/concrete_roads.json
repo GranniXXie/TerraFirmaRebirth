@@ -55,7 +55,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Presiona un ladrillo, una loseta o una piedra lisa sobre la superficie húmeda para dejar un dibujo. Esos bloques también sirven de juntas. Espera a que endurezca antes de tallar losas o escaleras."
+      "text": "Presiona un ladrillo de piedra, una loseta (salvo las de arenisca) o una piedra lisa sobre la superficie húmeda para dejar un dibujo. Esos bloques también sirven de juntas. Espera a que endurezca y forma losas o escaleras con la azada de pico."
     },
     {
       "type": "patchouli:image",

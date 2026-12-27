@@ -1,0 +1,143 @@
+{
+  "name": "Hornos",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:brick_oven_top",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)hornos$() cocinan mucha comida a la vez y alargan su conservación. La comida horneada se estropea a un $(flcfg:trait.oven_baked) de la velocidad normal. Necesitas la $(thing)base del horno$(), la $(thing)parte superior del horno$() y, si quieres, $(thing)chimeneas$(). Para $(thing)curar$() estos bloques de arcilla, mantenlos a la temperatura necesaria el tiempo suficiente.$(br)Los $(l:firmalife/oven_appliances)accesorios$() dan más usos al horno."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "firmalife:knapping/clay_oven_top",
+      "text": "Receta del horno superior."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "firmalife:knapping/clay_oven_bottom",
+      "text": "Receta del horno inferior."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "firmalife:knapping/clay_oven_chimney",
+      "text": "Receta de la chimenea del horno."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/bricks",
+      "text": "Para aislar el horno, usa $(thing)ladrillos$(), otros bloques de horno o cualquier material que sirva para aislar una forja. ¡Hasta valen los bloques de piedra!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/peel",
+      "text": "La $(thing)pala de horno$() es la única forma segura de sacar objetos calientes. Con la pala en la mano, pulsa $(item)$(k:key.use)$() sobre el horno. ¡Sin ella puedes quemarte!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca el horno superior sobre el inferior. Con los materiales que viste dos páginas atrás, aísla todas las caras de ambos bloques salvo las frontales. Las $(thing)chimeneas de horno$() también aíslan. Apílalas justo detrás del horno para que el humo suba y salga por ellas. Si no lo haces, la casa se llenará de humo enseguida. ¡Menudo incordio!"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Un horno antes y después del curado.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "     ",
+              "  C  "
+            ],
+            [
+              "     ",
+              "  C  "
+            ],
+            [
+              "WT0TW",
+              "WWCWW"
+            ],
+            [
+              "WBBBW",
+              "WWCWW"
+            ]
+          ],
+          "mapping": {
+            "0": "firmalife:brick_oven_top[facing=west]",
+            "T": "firmalife:brick_oven_top[facing=west]",
+            "B": "firmalife:brick_oven_bottom[facing=west]",
+            "W": "minecraft:bricks",
+            "C": "firmalife:brick_oven_chimney"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "     ",
+              "  C  "
+            ],
+            [
+              "     ",
+              "  C  "
+            ],
+            [
+              "WT0TW",
+              "WWCWW"
+            ],
+            [
+              "WBBBW",
+              "WWCWW"
+            ]
+          ],
+          "mapping": {
+            "0": "firmalife:clay_oven_top[facing=west]",
+            "T": "firmalife:clay_oven_top[facing=west]",
+            "B": "firmalife:clay_oven_bottom[facing=west]",
+            "W": "minecraft:bricks",
+            "C": "firmalife:clay_oven_chimney"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El horno inferior solo admite troncos como combustible. Pulsa $(item)$(k:key.use)$() para meterlos o sacarlos. Enciéndelo con un $(thing)iniciador de fuego$() u otra herramienta. El calor pasa al horno superior."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El horno superior recibe calor del inferior y lo pierde poco a poco. Así sigue funcionando un rato aunque se agote el combustible. Pulsa $(item)$(k:key.use)$() para meter lo que quieras hornear. Sácalo con una $(thing)pala de horno$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Enciende el horno inferior como de costumbre y espera. Si un bloque del horno se mantiene por encima de $(flcfg:ovenCureTemperature) durante unos $(flcfg:ovenCureTicks), se cura junto con los bloques de horno adyacentes. El curado llega hasta lo alto de las chimeneas cercanas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/oven_insulation",
+      "text": "Fabrica aislante para el horno superior o inferior y no tendrás que aislarlo con bloques. Seguirás necesitando la chimenea. Pulsa $(item)$(k:key.use)$() para aplicarlo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/brick_countertop",
+      "text": "Las encimeras sirven de aislante para el horno y combinan con sus bloques. Quedan bien en la cocina."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)acabados$() solo cambian el aspecto del horno. Puedes combinarlos a tu gusto. Aplícalos a las piezas de ladrillo básico del horno o a los propios bloques de ladrillo con $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/rustic_bricks",
+      "recipe2": "firmalife:crafting/rustic_finish"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/stone_finish",
+      "recipe2": "firmalife:crafting/tile_brick"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/tile_bricks",
+      "recipe2": "firmalife:crafting/tile_finish"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 16
+}

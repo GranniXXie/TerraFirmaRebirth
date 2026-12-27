@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Apila dos postes. Desplázate dos bloques hacia un lado y repite. Con $(thing)fibra de yute$() en la mano, pulsa $(item)$(k:key.use)$() en el lateral de los postes superiores e inferiores para tender cuerdas entre las dos columnas. Repite en horizontal para formar una hilera."
+      "text": "Apila dos postes. Desplázate dos bloques hacia un lado y repite. Con $(thing)fibra de yute$() en la mano, pulsa $(item)$(k:key.use)$() en la cara interior de una columna, arriba y abajo. Deja tierra o un bloque de césped justo debajo de la cuerda inferior y usa las semillas de uva en esa cuerda. Repite en horizontal para formar una hilera."
     },
     {
       "type": "tfc:multimultiblock",
@@ -99,7 +99,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Para obtener 8 $(thing)corchos$(), sella una pieza de $(l:firmalife/greenhouse#treated_lumber)madera tratada$() con 1000 mB de $(thing)agua de cal$() en un barril durante un día.$(br2)Para embotellar, usa la ranura de la botella o pulsa $(item)$(k:key.use)$() con una botella de vino vacía en la mano."
+      "text": "Para obtener 8 $(thing)corchos$(), sella una pieza de $(l:firmalife/greenhouse#treated_lumber)madera tratada$() con 1000 mB de $(thing)agua de cal$() en un barril durante un día.$(br2)Pon el corcho arriba a la derecha de la prensa. Coloca la botella vacía a su izquierda o, de pie, pulsa $(item)$(k:key.use)$() con ella sobre la prensa."
     }
   ],
   "read_by_default": true,

@@ -1,0 +1,34 @@
+{
+  "name": "Un lugar para dormir",
+  "category": "tfc:getting_started",
+  "icon": "tfc:medium_raw_hide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¡Era broma! La $(thing)cama de paja$() te permite fijar tu punto de reaparición, pero no dormir hasta el amanecer. Pon dos bloques de $(thing)paja$() uno junto al otro y haz clic derecho con una $(thing)piel sin procesar grande$(). La sueltan animales grandes como los $(thing)osos$() y las $(thing)vacas$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " D ",
+            " 0 "
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:thatch_bed[part=head,facing=east]",
+          "D": "tfc:thatch_bed[part=foot,facing=east]"
+        }
+      },
+      "name": "Cama de paja",
+      "text": "Una cama de paja ya montada.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9,
+  "extra_recipe_mappings": {
+    "tfc:thatch_bed": 0
+  }
+}

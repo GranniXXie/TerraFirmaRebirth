@@ -1,0 +1,61 @@
+{
+  "name": "Bateo",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/gui/book/icons/panning.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con el $(thing)bateo$() puedes sacar pequeños trozos de ciertos minerales nativos de ríos y otros cursos de agua.$(br2)Busca $(thing)depósitos de mineral$() en la grava del fondo de lagos y ríos.$(br2)Para empezar, necesitas una bandeja vacía."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_pan",
+      "text": "Para hacer una bandeja, $(l:getting_started/pottery)moldea$() la arcilla como en la imagen."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/pan/empty",
+      "text": "Una vez $(thing)moldeada$() la bandeja, $(l:core_mechanics/heating)cuécela$() para obtener una $(thing)bandeja de cerámica$().$(br2)Busca un $(thing)depósito de mineral$(). Puede ser de cobre nativo, plata nativa, oro nativo o casiterita."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:deposit/native_gold/slate"
+        }
+      },
+      "name": "Ejemplo",
+      "text": "Depósito de oro nativo en pizarra.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "¡Ya puedes batear!$(br2)$(bold)1.$() Con la bandeja en la mano, $(thing)úsala$() sobre el bloque del depósito.$(br2)$(bold)2.$() Métete en el agua con la bandeja en la mano y mantén pulsado $(item)$(k:key.use)$() para batear.$(br2)$(bold)3.$() Al cabo de unos instantes, con suerte, verás un trocito de mineral en el inventario."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/panning.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al batear puedes obtener $(thing)mineral$(), $(thing)piedras sueltas$() o $(l:mechanics/gems)gemas$(). Probabilidades:$(br)$(li)Mineral: 50%% $(li)Piedra suelta: 25%% $(li)Gema: 1%% $(br) $()Cada tipo de roca da una gema exclusiva.",
+      "title": "Resultados del bateo"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "tag:tfc:ore_deposits": 0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Secado",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:drying_mat",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para secar objetos, haz una $(thing)esterilla de secado$() con $(thing)hojas de frutal$(). Las obtienes al romper las hojas de los $(thing)árboles frutales$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/drying_mat",
+      "text": "Receta de la esterilla de secado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon la esterilla al sol y pulsa $(item)$(k:key.use)$() con el objeto en la mano. Se secará en $(flcfg:dryingTicks). Si llueve sobre la esterilla, el secado vuelve a empezar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/solar_drier",
+      "text": "El secador solar seca $(flcfg:solarDrierSpeedup) veces más rápido que la esterilla. Solo tarda $(flcfg:solarDryingTicks). Si llueve sobre la cubierta de cristal, el temporizador se pausa. Cuando deja de llover, continúa donde se quedó. Solo se reinicia si cambias el objeto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para automatizar el secado, deja caer el objeto sobre la esterilla. Para sacarlo, extiende un pistón contra ella."
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmalife:drying/dry_fruits",
+      "text": "La esterilla suele usarse para secar fruta. La fruta deshidratada dura más y sirve para varias recetas."
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmalife:drying/food/tofu",
+      "text": "El tofu se prepara en la esterilla de secado."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14
+}

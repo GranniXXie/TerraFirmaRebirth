@@ -1,0 +1,36 @@
+{
+  "name": "Parrilla de Hierro Fundido",
+  "category": "tfc:castirongrill",
+  "icon": "castirongrill:cast_iron_grill",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)Parrilla de Hierro Fundido$() es como la $(l:tfc:mechanics/grill)Parrilla de Hierro Forjado$().$(br2)Solo cambia la capacidad. La $(thing)Parrilla de Hierro Fundido$() cocina $(item)dos$() alimentos a la vez en lugar de cinco."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "castirongrill:cast_iron_grill_firepit"
+        }
+      },
+      "name": "Parrilla de Hierro Fundido",
+      "text": "",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "castirongrill:cast_iron_grill": 0,
+    "castirongrill:cast_iron_grill_firepit": 0
+  }
+}

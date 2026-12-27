@@ -1,0 +1,1326 @@
+{
+  "name": "Menas y minerales",
+  "category": "tfc:the_world",
+  "icon": "tfc:ore/normal_hematite",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En TFC escasean las menas y los minerales. A diferencia del juego base, las vetas son enormes, pero hay pocas y están muy dispersas. Para dar con ellas, recurre a la $(l:metalworking/prospecting)prospección$(). Cada mena aparece en ciertas rocas y a determinadas alturas. Busca donde coincidan ambas condiciones."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Algunas menas se clasifican por su $(thing)riqueza$(). La mena de cada bloque puede ser pobre, normal o rica. La proporción de cada tipo varía según la veta. Las vetas $(thing)más ricas$() dan más metal.$(br2)En las páginas siguientes verás cómo es cada mena y dónde encontrarla."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "native_copper",
+      "text": "El cobre nativo es una mena de $(thing)cobre$(). Búscalo en rocas $(l:the_world/geology#igneous_extrusive)ígneas extrusivas$() por encima de y=40.$(br2)En los $(thing)ríos$() también puedes obtenerlo al $(l:getting_started/panning)lavar sedimentos con una batea$().",
+      "title": "Cobre nativo"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de cobre nativo en dacita.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_native_copper/dacite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_native_copper/dacite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_native_copper/dacite"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "native_gold",
+      "text": "El oro nativo es una mena de $(thing)oro$(). Aparece por debajo de y=70. Las vetas más profundas son más grandes y ricas. Búscalo en rocas $(l:the_world/geology#igneous_extrusive)ígneas extrusivas$() e $(l:the_world/geology#igneous_intrusive)ígneas intrusivas$().$(br2)En los $(thing)ríos$() también puedes obtenerlo al $(l:getting_started/panning)lavar sedimentos con una batea$().",
+      "title": "Oro nativo"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de oro nativo en diorita.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_native_gold/diorite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_native_gold/diorite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_native_gold/diorite"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "native_silver",
+      "text": "La plata nativa es una mena de $(thing)plata$(). En zonas de levantamiento hay vetas pequeñas y pobres en $(thing)granito$() o $(thing)diorita$() por encima de y=90. Busca vetas más grandes y ricas en $(thing)granito$(), $(thing)diorita$(), $(thing)esquisto$() y $(thing)gneis$() por debajo de y=20.$(br2)En los $(thing)ríos$() también puedes obtenerla al $(l:getting_started/panning)lavar sedimentos con una batea$().",
+      "title": "Plata nativa"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de plata nativa en granito.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_native_silver/granite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_native_silver/granite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_native_silver/granite"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tetrahedrite",
+      "text": "La tetraedrita es una mena de $(thing)cobre$(). Aparece a cualquier altura, aunque las vetas más profundas suelen ser más ricas. Búscala en rocas $(l:the_world/geology#metamorphic)metamórficas$().",
+      "title": "Tetraedrita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de tetraedrita en esquisto.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_tetrahedrite/schist"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_tetrahedrite/schist"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_tetrahedrite/schist"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "malachite",
+      "text": "La malaquita es una mena de $(thing)cobre$(). Búscala sobre todo en $(thing)mármol$(), $(thing)caliza$(), $(thing)creta$() y $(thing)dolomita$(). Aparece a casi cualquier altura, pero las vetas profundas suelen ser más grandes y ricas.",
+      "title": "Malaquita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Malaquita en mármol.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_malachite/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_malachite/marble"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_malachite/marble"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "cassiterite",
+      "text": "La casiterita es una mena de $(thing)estaño$(). Búscala en rocas $(l:the_world/geology#igneous_intrusive)ígneas intrusivas$() por encima de y=80, en zonas de levantamiento o en diques.$(br2)También hay depósitos en los $(thing)ríos$() que puedes $(l:getting_started/panning)batear$().",
+      "title": "Casiterita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Casiterita en diorita.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_cassiterite/diorite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_cassiterite/diorite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_cassiterite/diorite"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "bismuthinite",
+      "text": "La bismutinita es una mena de $(thing)bismuto$(). Aparece cerca de la superficie en rocas $(l:the_world/geology#sedimentary)sedimentarias$(). A gran profundidad, en rocas $(l:the_world/geology#igneous_intrusive)ígneas intrusivas$(), las vetas son más grandes y ricas.",
+      "title": "Bismutinita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Bismutinita en lutita.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_bismuthinite/shale"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_bismuthinite/shale"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_bismuthinite/shale"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "garnierite",
+      "text": "La garnierita es una mena de $(thing)níquel$(). Búscala por debajo de y=0, sobre todo a gran profundidad en el $(thing)gabro$(). En cualquier roca $(l:the_world/geology#igneous_intrusive)ígnea intrusiva$() también puedes encontrar vetas más pequeñas y escasas.",
+      "title": "Garnierita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Garnierita en gabro.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_garnierite/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_garnierite/gabbro"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_garnierite/gabbro"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "hematite",
+      "text": "La hematita es una mena de $(thing)hierro$(). Forma grandes vetas cerca de la superficie en cualquier roca $(l:the_world/geology#igneous_extrusive)ígnea extrusiva$().",
+      "title": "Hematita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Hematita en andesita.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_hematite/andesite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_hematite/andesite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_hematite/andesite"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "magnetite",
+      "text": "La magnetita es una mena de $(thing)hierro$(). Forma grandes vetas cerca de la superficie en cualquier roca $(l:the_world/geology#sedimentary)sedimentaria$().",
+      "title": "Magnetita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Magnetita en caliza.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_magnetite/limestone"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_magnetite/limestone"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_magnetite/limestone"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "limonite",
+      "text": "La limonita es una mena de $(thing)hierro$(). Forma grandes vetas cerca de la superficie en cualquier roca $(l:the_world/geology#sedimentary)sedimentaria$().",
+      "title": "Limonita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Limonita en creta.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_limonite/chalk"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_limonite/chalk"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_limonite/chalk"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "sphalerite",
+      "text": "La esfalerita es una mena de $(thing)zinc$(). Cerca de la superficie forma vetas pequeñas y pobres en rocas $(l:the_world/geology#igneous_extrusive)ígneas extrusivas$(). Para encontrar vetas grandes y más ricas, busca en rocas $(l:the_world/geology#igneous_intrusive)ígneas intrusivas$() a gran profundidad.",
+      "title": "Esfalerita"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Menas de esfalerita en cuarcita.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/poor_sphalerite/quartzite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/normal_sphalerite/quartzite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:ore/rich_sphalerite/quartzite"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "lignite",
+      "item": "tfc:ore/lignite",
+      "title": "Lignito",
+      "link_recipes": false,
+      "text": "El lignito es un tipo de $(thing)carbón$() de baja calidad. Forma capas muy extensas cerca de la superficie en rocas $(l:the_world/geology#sedimentary)sedimentarias$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:lignite"
+        }
+      },
+      "name": "",
+      "text": "Lignito.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "bituminous_coal",
+      "item": "tfc:ore/bituminous_coal",
+      "title": "Carbón bituminoso",
+      "link_recipes": false,
+      "text": "El carbón bituminoso es un tipo de $(thing)carbón$() de calidad media. Forma capas muy extensas cerca de la superficie en rocas $(l:the_world/geology#sedimentary)sedimentarias$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:bituminous_coal"
+        }
+      },
+      "name": "",
+      "text": "Carbón bituminoso.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "kaolinite",
+      "item": "tfc:kaolin_clay",
+      "title": "Caolinita",
+      "link_recipes": false,
+      "text": "La caolinita es un $(thing)mineral$() blando que sirve para hacer $(l:metalworking/fire_clay)arcilla de fuego$(). Búscala a gran altitud en mesetas, montañas antiguas, colinas onduladas y tierras altas, con una $(l:core_mechanics/climate#temperature)temperatura$() de al menos $(cfg:temperature:18) y unas $(l:core_mechanics/climate#rainfall)precipitaciones$() de al menos 300mm. El $(thing)lirio de sangre$() crece sobre la arcilla de caolín."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Variedades de arcilla de caolín.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:plant/blood_lily",
+            "Y": "tfc:kaolin_clay_grass"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:plant/blood_lily",
+            "Y": "tfc:red_kaolin_clay"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:plant/blood_lily",
+            "Y": "tfc:white_kaolin_clay"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "Y"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:plant/blood_lily",
+            "Y": "tfc:pink_kaolin_clay"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "graphite",
+      "item": "tfc:ore/graphite",
+      "title": "Grafito",
+      "link_recipes": false,
+      "text": "El grafito es un $(thing)mineral$() que sirve para hacer $(l:metalworking/fire_clay)arcilla de fuego$(). Búscalo en $(thing)gneis$(), $(thing)mármol$(), $(thing)cuarcita$() y $(thing)esquisto$(), por debajo de y=60."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/graphite/gneiss"
+        }
+      },
+      "name": "",
+      "text": "Grafito en gneis.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "cinnabar",
+      "item": "tfc:ore/cinnabar",
+      "title": "Cinabrio",
+      "link_recipes": false,
+      "text": "Muele este $(thing)mineral$() en el $(l:crafting/quern)molino de mano$() para obtener $(thing)polvo de redstone$(). Busca vetas a gran profundidad o en lo alto de las montañas, en $(thing)cuarcita$(), $(thing)granito$(), $(thing)filita$(), $(thing)esquisto$() y $(thing)gneis$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/cinnabar/quartzite"
+        }
+      },
+      "name": "",
+      "text": "Cinabrio en cuarcita.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "cryolite",
+      "item": "tfc:ore/cryolite",
+      "title": "Criolita",
+      "link_recipes": false,
+      "text": "Muele este $(thing)mineral$() en el $(l:crafting/quern)molino de mano$() para obtener $(thing)polvo de redstone$(). Busca vetas a gran profundidad en $(thing)granito$() y $(thing)diorita$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/cryolite/granite"
+        }
+      },
+      "name": "",
+      "text": "Criolita en granito.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "saltpeter",
+      "item": "tfc:ore/saltpeter",
+      "title": "Salitre",
+      "link_recipes": false,
+      "text": "Muele este $(thing)mineral$() en el $(l:crafting/quern)molino de mano$() y úsalo para fabricar $(thing)pólvora$(). Forma capas muy extensas cerca de la superficie en rocas $(l:the_world/geology#sedimentary)sedimentarias$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/saltpeter/shale"
+        }
+      },
+      "name": "",
+      "text": "Salitre en lutita.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "sulfur",
+      "item": "tfc:ore/sulfur",
+      "title": "Azufre",
+      "link_recipes": false,
+      "text": "El azufre es un $(thing)mineral$(). Muélelo en el $(l:crafting/quern)molino de mano$() para fabricar $(thing)pólvora$(). A gran profundidad, a la altura de la lava, forma vetas grandes y abundantes de baja densidad en cualquier roca $(l:the_world/geology#metamorphic)metamórfica$() o $(l:the_world/geology#igneous_intrusive)ígnea intrusiva$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/sulfur/gabbro"
+        }
+      },
+      "name": "",
+      "text": "Azufre en gabro.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "sylvite",
+      "item": "tfc:ore/sylvite",
+      "title": "Silvita",
+      "link_recipes": false,
+      "text": "La silvina es un $(thing)mineral$(). Muélela en el $(l:crafting/quern)molino de mano$() y úsala como $(l:food/fertilizers)fertilizante$(). Cerca de la superficie forma depósitos planos muy extensos en $(thing)lutita$(), $(thing)arcillita$() y $(thing)sílex$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/sylvite/chert"
+        }
+      },
+      "name": "",
+      "text": "Silvina en sílex.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "borax",
+      "item": "tfc:ore/borax",
+      "title": "Bórax",
+      "link_recipes": false,
+      "text": "El bórax es un $(thing)mineral$(). Muélelo en el $(l:crafting/quern)molino de mano$() para obtener $(l:metalworking/flux)fundente$(). Cerca de la superficie forma depósitos planos muy extensos en $(thing)arcillita$(), $(thing)caliza$() y $(thing)lutita$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/borax/shale"
+        }
+      },
+      "name": "",
+      "text": "Bórax en lutita.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "gypsum",
+      "item": "tfc:ore/gypsum",
+      "title": "Yeso",
+      "link_recipes": false,
+      "text": "El yeso es un $(thing)mineral$() decorativo que sirve para hacer $(l:mechanics/advanced_building_materials#plaster)escayola$(). Cerca de la superficie forma depósitos planos muy extensos en rocas $(l:the_world/geology#sedimentary)sedimentarias$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/gypsum/chalk"
+        }
+      },
+      "name": "",
+      "text": "Yeso en creta.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "halite",
+      "item": "tfc:ore/halite",
+      "title": "Halita",
+      "link_recipes": false,
+      "text": "La halita es un $(thing)mineral$(). Muélela en el $(l:crafting/quern)molino de mano$() para obtener $(thing)sal$(), un $(l:food/decay#salting)conservante$() muy útil. Cerca de la superficie forma depósitos planos muy extensos en rocas $(l:the_world/geology#sedimentary)sedimentarias$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:halite"
+        }
+      },
+      "name": "",
+      "text": "Halita.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "emerald",
+      "item": "tfc:ore/emerald",
+      "title": "Esmeralda",
+      "link_recipes": false,
+      "text": "La esmeralda es una $(l:mechanics/gems)gema$() muy bonita. Si encontraras a alguien en este mundo tan solitario, quizá podrías cambiársela por algo...$(br2)Forma vetas verticales finas de hasta cien bloques de altura. Búscala en rocas $(l:the_world/geology#igneous_intrusive)ígneas intrusivas$() o junto a fuentes termales."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/emerald/diorite"
+        }
+      },
+      "name": "",
+      "text": "Esmeralda en diorita.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "diamond",
+      "item": "tfc:ore/diamond",
+      "title": "Kimberlita",
+      "link_recipes": false,
+      "text": "La kimberlita es una $(l:mechanics/gems)gema$() ornamental de valor incalculable. Forma $(l:https://en.wikipedia.org/wiki/Volcanic_pipe)chimeneas de kimberlita$(), vetas finas y verticales de hasta cien bloques de altura, solo en $(thing)gabro$(). Rara vez aparece en fisuras volcánicas."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/diamond/gabbro"
+        }
+      },
+      "name": "",
+      "text": "Kimberlita en gabro.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "lapis_lazuli",
+      "item": "tfc:ore/lapis_lazuli",
+      "title": "Lapislázuli",
+      "link_recipes": false,
+      "text": "El lapislázuli es una $(l:mechanics/gems)gema$() ornamental que sirve para hacer $(l:mechanics/dye)tinte azul$(). Forma vetas grandes y poco densas en $(thing)caliza$() y $(thing)mármol$(), desde y=-20 hasta y=80."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/lapis_lazuli/marble"
+        }
+      },
+      "name": "",
+      "text": "Lapislázuli en mármol.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "amethyst",
+      "item": "tfc:ore/amethyst",
+      "title": "Amatista",
+      "link_recipes": false,
+      "text": "La amatista es una $(l:mechanics/gems)gema$() ornamental que sirve para hacer $(l:crafting/glassworking)cristal$(). Búscala en rocas $(thing)sedimentarias$() y $(thing)metamórficas$() bajo los ríos por encima de y=40, o en geodas por debajo de y=30."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/amethyst/marble"
+        }
+      },
+      "name": "",
+      "text": "Amatista en mármol.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "opal",
+      "item": "tfc:ore/opal",
+      "title": "Ópalo",
+      "link_recipes": false,
+      "text": "El ópalo es una $(l:mechanics/gems)gema$() ornamental. Búscalo en rocas $(thing)sedimentarias$() e $(thing)ígneas extrusivas$() bajo los ríos por encima de y=40."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/opal/basalt"
+        }
+      },
+      "name": "",
+      "text": "Ópalo en basalto.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "pyrite",
+      "item": "tfc:ore/pyrite",
+      "title": "Pirita",
+      "link_recipes": false,
+      "text": "La pirita u oro de los tontos es una $(l:mechanics/gems)gema$() ornamental. Aparece en rocas $(thing)ígneas intrusivas$() e $(thing)ígneas extrusivas$() por debajo de y=70."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/pyrite/granite"
+        }
+      },
+      "name": "",
+      "text": "Pirita en granito.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "ruby",
+      "item": "tfc:ore/ruby",
+      "title": "Rubí",
+      "link_recipes": false,
+      "text": "El rubí es una $(l:mechanics/gems)gema$() ornamental. Es raro en el $(thing)mármol$() por debajo de y=-10 y más común en las vetas de $(thing)mármol$() de las montañas de colisión."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/ruby/marble"
+        }
+      },
+      "name": "",
+      "text": "Rubí en mármol.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "sapphire",
+      "item": "tfc:ore/sapphire",
+      "title": "Zafiro",
+      "link_recipes": false,
+      "text": "El zafiro es una $(l:mechanics/gems)gema$() ornamental. Búscalo en las fisuras de las $(thing)fuentes termales$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/sapphire/gabbro"
+        }
+      },
+      "name": "",
+      "text": "Zafiro en gabro.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "topaz",
+      "item": "tfc:ore/topaz",
+      "title": "Topacio",
+      "link_recipes": false,
+      "text": "El topacio es una $(l:mechanics/gems)gema$() ornamental. Búscalo en las fisuras de los volcanes."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:ore/topaz/schist"
+        }
+      },
+      "name": "",
+      "text": "Topacio en esquisto.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "tfc:ore/small_native_copper": 2,
+    "tfc:ore/poor_native_copper": 2,
+    "tfc:ore/normal_native_copper": 2,
+    "tfc:ore/rich_native_copper": 2,
+    "tfc:ore/small_native_gold": 4,
+    "tfc:ore/poor_native_gold": 4,
+    "tfc:ore/normal_native_gold": 4,
+    "tfc:ore/rich_native_gold": 4,
+    "tfc:ore/small_native_silver": 6,
+    "tfc:ore/poor_native_silver": 6,
+    "tfc:ore/normal_native_silver": 6,
+    "tfc:ore/rich_native_silver": 6,
+    "tfc:ore/small_tetrahedrite": 8,
+    "tfc:ore/poor_tetrahedrite": 8,
+    "tfc:ore/normal_tetrahedrite": 8,
+    "tfc:ore/rich_tetrahedrite": 8,
+    "tfc:ore/small_malachite": 10,
+    "tfc:ore/poor_malachite": 10,
+    "tfc:ore/normal_malachite": 10,
+    "tfc:ore/rich_malachite": 10,
+    "tfc:ore/small_cassiterite": 12,
+    "tfc:ore/poor_cassiterite": 12,
+    "tfc:ore/normal_cassiterite": 12,
+    "tfc:ore/rich_cassiterite": 12,
+    "tfc:ore/small_bismuthinite": 14,
+    "tfc:ore/poor_bismuthinite": 14,
+    "tfc:ore/normal_bismuthinite": 14,
+    "tfc:ore/rich_bismuthinite": 14,
+    "tfc:ore/small_garnierite": 16,
+    "tfc:ore/poor_garnierite": 16,
+    "tfc:ore/normal_garnierite": 16,
+    "tfc:ore/rich_garnierite": 16,
+    "tfc:ore/small_hematite": 18,
+    "tfc:ore/poor_hematite": 18,
+    "tfc:ore/normal_hematite": 18,
+    "tfc:ore/rich_hematite": 18,
+    "tfc:ore/small_magnetite": 20,
+    "tfc:ore/poor_magnetite": 20,
+    "tfc:ore/normal_magnetite": 20,
+    "tfc:ore/rich_magnetite": 20,
+    "tfc:ore/small_limonite": 22,
+    "tfc:ore/poor_limonite": 22,
+    "tfc:ore/normal_limonite": 22,
+    "tfc:ore/rich_limonite": 22,
+    "tfc:ore/small_sphalerite": 24,
+    "tfc:ore/poor_sphalerite": 24,
+    "tfc:ore/normal_sphalerite": 24,
+    "tfc:ore/rich_sphalerite": 24,
+    "tfc:ore/lignite": 26,
+    "tfc:ore/bituminous_coal": 28,
+    "tfc:red_kaolin_clay": 30,
+    "tfc:pink_kaolin_clay": 30,
+    "tfc:white_kaolin_clay": 30,
+    "tfc:kaolin_clay_grass": 30,
+    "tfc:kaolin_clay": 30,
+    "tfc:ore/graphite": 32,
+    "tfc:ore/cinnabar": 34,
+    "tfc:ore/cryolite": 36,
+    "tfc:ore/saltpeter": 38,
+    "tfc:ore/sulfur": 40,
+    "tfc:ore/sylvite": 42,
+    "tfc:ore/borax": 44,
+    "tfc:ore/gypsum": 46,
+    "tfc:ore/halite": 48,
+    "tfc:ore/emerald": 50,
+    "tfc:ore/diamond": 52,
+    "tfc:ore/lapis_lazuli": 54,
+    "tfc:ore/amethyst": 56,
+    "tfc:ore/opal": 58,
+    "tfc:ore/pyrite": 60,
+    "tfc:ore/ruby": 62,
+    "tfc:ore/sapphire": 64,
+    "tfc:ore/topaz": 66
+  }
+}

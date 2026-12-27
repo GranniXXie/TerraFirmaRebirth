@@ -1,0 +1,37 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/mineral_prospector/bismuth_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/black_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/black_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/blue_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/copper": 1,
+    "precisionprospecting:metal/mineral_prospector/red_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/steel": 1,
+    "precisionprospecting:metal/mineral_prospector/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/mineral_prospector/steel",
+  "name": "Искатель минералов",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/mineral_prospector/black_bronze",
+      "link_recipe": false,
+      "text": "$(thing)Искатель минералов$() ищет только неметаллические руды в кубе 45x45x45 с центром в блоке, по которому вы щёлкнули.",
+      "title": "Искатель минералов"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/mineral_prospector_head_mold",
+      "text": "Форму для головки $(l:getting_started/pottery)слепите$() из глины по схеме выше. В ней можно $(l:getting_started/finding_ores#casting)отлить$() головку из металлов низких уровней."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/mineral_prospector/black_steel",
+      "text": "$(thing)Головку искателя минералов$() можно и $(l:mechanics/anvils#working)выковать$() из $(thing)двойного слитка$() любого инструментального металла. Соедините головку с палкой, и искатель готов."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

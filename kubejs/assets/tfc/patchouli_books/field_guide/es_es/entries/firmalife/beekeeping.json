@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Busca un panal que gotee miel. Deja el árbol en pie y mira el panal con una azada.$(br2)$(li)$(l:firmalife/beekeeping#bait)¿Sin colmenas silvestres?$()$(li)$(l:firmalife/beekeeping#beeswax)Primero la cera$()$(li)$(l:firmalife/beekeeping#winter)Reservas de invierno$()$(li)$(l:firmalife/beekeeping_reference)Especies y salud$()"
+      "text": "Busca una colmena silvestre que gotee miel. Deja el árbol en pie y examínala con una azada.$(br2)$(li)$(l:firmalife/beekeeping#bait)¿Sin colmenas silvestres?$()$(li)$(l:firmalife/beekeeping#beeswax)Primero la cera$()$(li)$(l:firmalife/beekeeping#winter)Reservas de invierno$()$(li)$(l:firmalife/beekeeping_reference)Especies y salud$()"
     },
     {
       "type": "patchouli:multiblock",
@@ -78,7 +78,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Al anochecer abre la tapa y retira cuadros con la mano vacía para reducir las picaduras. Deja alimento y repón los cuadros. Para fomentar la división, deja que llenen los cuatro huecos."
+      "text": "De noche pican menos. Abre la tapa y saca los cuadros de pie, con clic derecho y la mano vacía. Deja alimento y repón los cuadros. Para fomentar la división, deja que llenen los cuatro huecos."
     },
     {
       "type": "patchouli:crafting",
@@ -97,7 +97,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Introduce el cuadro raspado en la centrífuga. Gírala a mano con el botón de usar o conecta un eje arriba. Recoge la miel cruda al lado y reutiliza el cuadro vacío.",
+      "text": "Pon el cuadro raspado en la centrífuga. Haz clic derecho con la mano vacía sin agacharte para girarla o conecta un eje de TFC arriba. La miel cruda sale por delante o, si se obstruye, por arriba. Recupera el cuadro vacío con la mano vacía y reutilízalo.",
       "title": "Extrae la miel"
     },
     {

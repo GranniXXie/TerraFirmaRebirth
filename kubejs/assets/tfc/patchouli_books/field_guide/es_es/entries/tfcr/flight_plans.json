@@ -33,7 +33,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:projector_screen_locator",
-      "text": "¿Sin pantalla o fuera del cono? Orienta el localizador perpendicular a la pantalla. Apunta al centro a la misma altura. Máximo: 4096 bloques de pantalla y 256 de alcance."
+      "text": "¿Sin pantalla o fuera del cono? Pon la marca del localizador de cara al proyector. Apunta al localizador a la misma altura. Máximo: 4096 bloques de pantalla y 256 de alcance."
     },
     {
       "type": "patchouli:spotlight",

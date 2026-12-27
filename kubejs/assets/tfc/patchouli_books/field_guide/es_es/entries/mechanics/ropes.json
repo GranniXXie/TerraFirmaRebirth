@@ -1,0 +1,25 @@
+{
+  "name": "Cuerdas",
+  "category": "tfc:mechanics",
+  "icon": "tfc:rope",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con una $(thing)cuerda$() puedes bajar por riscos y pozos. Con la cuerda en la mano, pulsa $(item)$(k:key.use)$() en la punta de una $(thing)aguja de roca$() o en un $(thing)anclaje de acero para cuerdas$(). Así atas un extremo de la cuerda al bloque."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Vuelve a pulsar $(item)$(k:key.use)$() con la cuerda para lanzarla hacia donde miras. Ya puedes trepar por ella. Para recogerla, pulsa $(item)$(k:key.use)$() en el anclaje con la mano vacía. Recuperas la cuerda y la aguja de roca recobra su punta. El anclaje de acero se queda en su sitio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/steel_rope_anchor",
+      "text": "No puedes recoger las $(thing)agujas de roca$(). Fabrica un $(thing)anclaje de acero para cuerdas$() y colócalo donde lo necesites."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tfc:rope": 0,
+    "tfc:steel_rope_anchor": 0
+  }
+}

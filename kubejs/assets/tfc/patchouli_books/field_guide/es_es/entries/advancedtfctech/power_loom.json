@@ -1,0 +1,65 @@
+{
+  "name": "Telar mecánico",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:power_loom",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "SM ",
+            "SM ",
+            "SM ",
+            "   "
+          ],
+          [
+            " L ",
+            "SMS",
+            " F ",
+            "SMS",
+            " L "
+          ],
+          [
+            " L ",
+            "SHS",
+            "S0S",
+            "SHS",
+            "RT "
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "T": "immersiveengineering:storage_steel",
+          "F": "immersiveengineering:steel_fence",
+          "L": "immersiveengineering:light_engineering",
+          "H": "immersiveengineering:heavy_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "immersiveengineering:heavy_engineering"
+        }
+      },
+      "name": "Telar mecánico industrial",
+      "text": "Para montarlo, haz $(item)clic derecho$() con el martillo del ingeniero en el $(thing)bloque de ingeniería ligera$() sobre el de acero.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)telar mecánico industrial$() funciona con electricidad y no necesita un eje de madera.$(br2)Una lanzadera con una canilla de hilo va y viene a gran velocidad entre dos grupos perpendiculares de hilos tensos que suben y bajan por turnos.$(br2)Pon las $(thing)canillas con el hilo o la fibra que elijas$() en el soporte del $(thing)lateral$() de la máquina."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para preparar el telar, coloca $(thing)16 unidades del hilo o la fibra que elegiste$() con $(item)clic derecho$() en la rejilla del $(thing)centro$().$(br2)Añade el $(thing)hilo o la fibra de entrada$() del mismo modo en la $(thing)viga inferior del lado corto$().$(br2)Recoge la tela con un contenedor en el $(thing)centro de la cara de salida$() o haz $(item)Mayús + clic derecho$() en la parte trasera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Por defecto consume 80IF/t."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "advancedtfctech:power_loom": 0
+  }
+}

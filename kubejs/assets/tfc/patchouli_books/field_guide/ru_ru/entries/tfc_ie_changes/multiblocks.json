@@ -1,0 +1,78 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Мультиблоки",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:fire_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для $(thing)дуговой печи$() возьмите 27 $(thing)огнеупорных кирпичей$() из TFC вместо кирпичей доменной печи. На схеме 6 обитых сталью блоков из TFC, 5 блоков стальных лесов, 8 блоков стального листового металла и 14 плит из него.$(br)В TFC есть доменная печь и можно делать сплавы. Доменную печь и печь для сплавов из Immersive Engineering можно не строить."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/fire_bricks"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "S    ",
+            "LLL  ",
+            "S    ",
+            "     "
+          ],
+          [
+            "     ",
+            "SBBB ",
+            "LBBB ",
+            "SBBB ",
+            "     "
+          ],
+          [
+            "M T  ",
+            "LBBBB",
+            "LBBBB",
+            "LBBBB",
+            "M T  "
+          ],
+          [
+            "HHT  ",
+            "LBB  ",
+            "LBB  ",
+            "LBB  ",
+            "HHT R"
+          ],
+          [
+            "MMTmm",
+            "Mmmmm",
+            "Hmmm0",
+            "Mmmmm",
+            "MMTmS"
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "T": "tfc:metal/block/steel",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "m": "immersiveengineering:slab_sheetmetal_steel",
+          "B": "tfc:fire_bricks",
+          "L": "immersiveengineering:light_engineering",
+          "H": "immersiveengineering:heavy_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "minecraft:cauldron"
+        }
+      },
+      "name": "Дуговая печь",
+      "text": "",
+      "enable_visualize": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "immersiveengineering:cokebrick": 0,
+    "immersiveengineering:blastbrick": 0
+  }
+}

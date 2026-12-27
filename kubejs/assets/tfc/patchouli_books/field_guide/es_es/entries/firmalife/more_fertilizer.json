@@ -1,0 +1,39 @@
+{
+  "name": "Más fertilizantes",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:compost_tumbler",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En Firmalife necesitas más $(l:mechanics/fertilizers)fertilizantes$() y tienes más formas de conseguirlos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con el $(thing)compostador giratorio$() produces más abono. Necesita energía mecánica, pero solo puedes manipularlo cuando está parado. ¡Conéctalo a un embrague!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/compost_tumbler",
+      "text": "El compostador giratorio admite más materiales y no exige proporciones exactas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Admite restos verdes y marrones como un compostador normal. También acepta pequeñas cantidades de fragmentos de cerámica, carbón vegetal, pescado y huesos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pottery_sherd",
+      "text": "Rompe piezas de cerámica con un martillo para obtener fragmentos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada resto verde o marrón aporta 1-4 unidades. Los extras, como el pescado, siempre aportan 1. El abono se pudre si la mezcla lleva más de un quince por ciento de huesos, pescado o cerámica, o más de un veinte por ciento de carbón vegetal. También se pudre si hay al menos 10 unidades verdes más que marrones. ¡Y solo lo sabrás al final!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Según la cantidad, algunos ingredientes aceleran o retrasan el proceso. Prueba distintas mezclas. Una tanda suele tardar $(flcfg:compostTumblerTicks).$(br)Con 32 unidades obtienes 3 de abono. Con al menos 24, obtienes 2. Con 16 o más, 1. Con menos, nada."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 19
+}

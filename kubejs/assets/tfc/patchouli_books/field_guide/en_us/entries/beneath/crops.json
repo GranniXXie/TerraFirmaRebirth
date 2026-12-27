@@ -13,7 +13,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)Per application$()$(br2)Sulfur adds 20% Decay and 10% Flame.$(br)Gunpowder adds 60% Destruction, 40% Death and 10% Flame.$(br)A ghast tear adds 30% Sorrow.$(br)Blaze powder adds 20% Flame."
+      "text": "$(thing)Per application$()$(br2)Powdered sulfur adds 20% Decay and 10% Flame.$(br)Gunpowder adds 60% Destruction, 40% Death and 10% Flame.$(br)A ghast tear adds 30% Sorrow.$(br)Blaze powder adds 20% Flame."
     },
     {
       "type": "patchouli:text",
@@ -21,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Gather wild roots without shears for a chance at seeds. Fortress wart also drops seeds.$(br2)Crimson roots restore Decay, warped roots restore Destruction and nether wart restores Death. Both root crops yield roots and seeds."
+      "text": "Break wild roots by hand for a chance at seeds. A knife gives straw and shears give roots. In a fortress, wait for nether wart on soul sand to mature. Each ripe plant drops one seed along with the wart.$(br2)Crimson roots restore Decay, warped roots restore Destruction and nether wart restores Death. Both root crops yield roots and seeds."
     },
     {
       "type": "patchouli:multiblock",

@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)N / P / K$() indica el consumo de $(l:food/fertilizers)nitrógeno, fósforo y potasio$() durante el crecimiento.$(br2)Las $(l:firmalife/herbs_and_spices)hierbas aromáticas$() comparten necesidades y figuran en una sola fila."
+      "text": "$(thing)N / P / K$() indica los cambios de $(l:food/fertilizers)nitrógeno, fósforo y potasio$(). Con +, la planta repone nutrientes. Sin +, los consume.$(br2)Las $(l:firmalife/herbs_and_spices)hierbas aromáticas$() comparten necesidades y figuran en una sola fila."
     },
     {
       "type": "tfc:table",

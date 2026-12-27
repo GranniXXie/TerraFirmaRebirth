@@ -1,0 +1,65 @@
+{
+  "name": "Ткацкий станок",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:power_loom",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "SM ",
+            "SM ",
+            "SM ",
+            "   "
+          ],
+          [
+            " L ",
+            "SMS",
+            " F ",
+            "SMS",
+            " L "
+          ],
+          [
+            " L ",
+            "SHS",
+            "S0S",
+            "SHS",
+            "RT "
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "T": "immersiveengineering:storage_steel",
+          "F": "immersiveengineering:steel_fence",
+          "L": "immersiveengineering:light_engineering",
+          "H": "immersiveengineering:heavy_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "immersiveengineering:heavy_engineering"
+        }
+      },
+      "name": "Промышленный ткацкий станок",
+      "text": "Нажмите $(item)$(k:key.use)$() молотком инженера по $(thing)лёгкому инженерному блоку$() над блоком стали.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Промышленный ткацкий станок$() работает от электричества. Деревянный вал ему не нужен.$(br2)Челнок со шпулькой быстро движется между двумя группами натянутых нитей, которые поочерёдно поднимаются и опускаются."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Установите $(thing)шпульки с выбранной нитью или волокном$() на держатель $(thing)сбоку$() промышленного станка.$(br2)Перед запуском возьмите $(thing)16 единиц той же нити или волокна$() и нажмите $(item)$(k:key.use)$() по решётке в $(thing)центре$() станка.$(br2)Затем так же подайте $(thing)нити или волокно$() на $(thing)нижнюю балку$() с $(thing)короткой стороны$() станка."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ткань можно забрать с помощью хранилища, установленного в $(thing)центре стороны с выходом$() или нажав $(item)$(k:key.sneak)$() + $(item)$(k:key.use)$() по задней части машины.$(br2)По умолчанию потребляет 80 IF/тик."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "advancedtfctech:power_loom": 0
+  }
+}

@@ -97,6 +97,7 @@ const tfc_stone_types = [
     "basalt",
     "andesite",
     "dacite",
+    "tuff",
     "quartzite",
     "slate",
     "phyllite",

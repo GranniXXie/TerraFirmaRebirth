@@ -1,0 +1,58 @@
+{
+  "name": "Almacenamiento",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:wood/chest/oak",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Si te falta espacio en el inventario, guarda y ordena tus cosas en $(thing)cofres$(), $(thing)cajas$(), $(thing)soportes para herramientas$(), $(thing)estantes$() y $(thing)cestas$().$(br2)El $(l:core_mechanics/size_and_weight)tamaño ⇲$() de cada objeto determina dónde cabe."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/chest/oak",
+      "text": "El $(thing)cofre$() es lo más básico. Fabrícalo con un solo tipo de $(thing)madera aserrada$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un $(thing)cofre$() tiene 18 huecos. $(br2)Admite objetos de hasta tamaño $(thing)grande$(). Los de tamaño $(thing)muy grande$(), como los $(thing)troncos$(), tendrás que guardarlos en otro sitio.",
+      "title": "Cofres"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/trapped_chest/oak",
+      "text": "Un $(thing)cofre trampa$() funciona como uno normal y emite una señal de $(thing)redstone$() mientras está abierto."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/crate/oak",
+      "text": "Una $(thing)caja$() admite hasta 36 pilas de un mismo tipo de objeto de tamaño $(thing)grande$() o menor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pulsa $(item)$(k:key.use)$() en la caja para guardar lo que llevas en la mano. Con la mano vacía, $(item)$(k:key.use)$() saca una pila. Si además mantienes pulsada $(item)$(k:key.sneak)$(), vacías la caja.",
+      "title": "Cajas"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/tool_rack/oak",
+      "text": "Fija el $(thing)soporte para herramientas$() al lateral de un bloque sólido. Solo admite herramientas. Ponlas o quítalas con $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/shelf/oak",
+      "text": "Fija los $(thing)estantes$() a paredes sólidas. Para colocar objetos encima, incluidos los tarros, úsalos en el estante o justo debajo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para guardar $(thing)alimentos$() y retrasar su $(l:food/decay)deterioro$(), usa un $(thing)recipiente$(). Más detalles en$(br)$(li)$(l:food/decay#small_vessels)Recipientes pequeños$()$(li)$(l:food/decay#large_vessels)Recipientes grandes$()",
+      "title": "Recipientes"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/basket",
+      "text": "En las $(thing)cestas$() caben hasta 64 objetos. Pulsa $(item)$(k:key.use)$() sobre la cesta para meterlos o sacarlos. Los más grandes ocupan más espacio."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

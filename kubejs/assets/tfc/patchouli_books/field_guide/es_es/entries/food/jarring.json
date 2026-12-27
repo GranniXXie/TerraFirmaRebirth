@@ -1,0 +1,35 @@
+{
+  "name": "Mermelada en conserva",
+  "category": "tfc:food",
+  "icon": "tfc:jar/plum",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)tarros$() conservan la fruta más tiempo. Para hacer $(thing)tarros vacíos$(), consulta $(l:crafting/glassworking_applications#jar)Trabajo del vidrio$(). Forja una $(thing)tapa de tarro$() de $(thing)estaño$() y combínala con un tarro para obtener un $(thing)tarro vacío con tapa$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para la mermelada de moras, reparte una porción de $(thing)azúcar$() y dos $(thing)moras frescas$() en tres casillas de la olla de cerámica. Añade 100 mB de agua dulce y mantén la olla a más de 300°C. Cuando esté lista, pulsa $(item)$(k:key.use)$() en la olla una vez con cada uno de los dos tarros vacíos con tapa. Obtendrás dos $(thing)tarros de mermelada sellados$(). Con un $(thing)tarro vacío$() sin tapa puedes recogerla, pero no $(thing)ponerla en conserva$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hierve el tarro de mermelada sellado en una olla con $(thing)agua$(). Así adquiere el rasgo $(thing)En conserva$() y dura mucho tiempo, hasta que lo abras."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/jar/plum_unsealed",
+      "text": "Abre el tarro en la cuadrícula de fabricación. La tapa se pierde. ¡Una vez abierto, solo dura unos días!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/rye_bread_jam_sandwich_sjs_jar",
+      "text": "Los sándwiches de mermelada admiten lácteos, carne cocinada y mermelada. Recuperas un $(thing)tarro vacío$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca los tarros sobre superficies sólidas con $(item)$(k:key.use)$(). En un bloque caben cuatro tarros de cualquier tipo."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 15
+}

@@ -1,0 +1,42 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/prospector_drill/bismuth_bronze": 1,
+    "precisionprospecting:metal/prospector_drill/black_bronze": 1,
+    "precisionprospecting:metal/prospector_drill/black_steel": 1,
+    "precisionprospecting:metal/prospector_drill/blue_steel": 1,
+    "precisionprospecting:metal/prospector_drill/bronze": 1,
+    "precisionprospecting:metal/prospector_drill/copper": 1,
+    "precisionprospecting:metal/prospector_drill/red_steel": 1,
+    "precisionprospecting:metal/prospector_drill/steel": 1,
+    "precisionprospecting:metal/prospector_drill/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/prospector_drill/steel",
+  "name": "Taladro de prospección",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/prospector_drill/bismuth_bronze",
+      "link_recipe": false,
+      "text": "El $(thing)taladro de prospección$() explora una zona que no es cúbica ni está centrada en el bloque que pulsas.$(br)La zona mide 7x25x7 bloques. Sus caras cuadradas son paralelas a la cara que pulsas y toda la zona se desplaza 10 bloques alejándose de esa cara.",
+      "title": "Taladro de prospección"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/prospector_drill_head_mold",
+      "text": "Puedes $(l:getting_started/pottery)modelar$() en arcilla un molde para la broca, como ves arriba. Úsalo para $(l:getting_started/finding_ores#casting)colar$() metales de nivel bajo."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/prospector_drill/blue_steel",
+      "text": "La $(thing)broca de prospección$() también se puede $(l:mechanics/anvils#working)forjar$() a partir de una $(thing)tobera$() de cualquier metal apto para herramientas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "precisionprospecting:crafting/metal/prospector_drill/bismuth_bronze",
+      "text": "Combina la broca con dos palos para hacer un taladro de prospección."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

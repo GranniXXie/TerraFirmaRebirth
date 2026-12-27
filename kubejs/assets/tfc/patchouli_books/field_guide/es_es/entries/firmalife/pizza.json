@@ -1,0 +1,29 @@
+{
+  "name": "Pizza",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:textures/item/food/cooked_pizza.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para la $(thing)pizza$(), mezcla masa, sal, hojas de albahaca y 100 mB de aceite en un $(l:firmalife/mixing_bowl)cuenco para mezclar$(). Usa aceite de oliva o de soja. Para el de soja, sella pasta de soja en un barril con agua."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "shredded_cheese",
+      "recipe": "firmalife:crafting/food/shredded_cheese",
+      "text": "Para empezar, necesitas queso rallado."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tomato_sauce",
+      "text": "Para 3 raciones de $(thing)salsa de tomate$(), hierve un tomate fresco, ajo y sal con 100 mB de agua dulce en una olla de cerámica. Para la $(l:firmalife/oven_appliances#vat)cuba$(), prepara 5 raciones de $(thing)mezcla para salsa de tomate$() con esos tres ingredientes. Añade 200 mB de agua dulce por ración (1000 mB en total), tapa y hierve para obtener 5 raciones de salsa."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/pizza_with_ingredients_2",
+      "text": "Elige 1-3 ingredientes entre verduras, carnes cocinadas y frutas. Añade una porción de queso rallado y otra de salsa de tomate."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 28
+}

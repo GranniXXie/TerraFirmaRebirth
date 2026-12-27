@@ -1,0 +1,34 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Materiales",
+  "category": "tfc:waterflasks",
+  "icon": "waterflasks:bladder",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para guardar agua, reutiliza algo que ya contenía agua (o casi).$(br2)$(bold)       ¡Vejigas!$()$(br)Solo sirven las de ciertos animales. En unas especies son más fáciles de extraer que en otras.$(br2)La tabla muestra las probabilidades del mod original. En este pack no se han comprobado ni esas cifras ni el efecto del daño del arma."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Animal____________Prob.$(br)$()Oveja___________________10%$(br)Alpaca__________________10%$(br)Cabra____________________10%$(br)Ciervo____________________10%$(br)Gacela_________________10%$(br)Cerdos____________________10%$(br)Bongo___________________10%$(br)Equinos_________________20%$(br)Osos___________________20%$(br)Caribú_________________20%$(br)Ñu______________20%$(br)Bovinos_________________50%$(br)Alce___________________50%$(br)Camellos__________________50%$(br)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "waterflasks:leather_side",
+      "title": "Mitad de cantimplora de cuero",
+      "link_recipes": false,
+      "text": "Usa los laterales para hacer cantimploras."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "waterflasks:leather_knapping/leather_side",
+      "text": "Recorta los laterales en cuero para que no se pinche la vejiga."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "waterflasks:bladder": 0,
+    "waterflasks:leather_side": 2
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "name": "草药和香料",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:spice/basil_leaves",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在群峦生活模组中，有许多小型植物可供采集和种植，其中一些可用于烹饪。这些被称为草药。这些植物收获后，可以在$(thing)温室$()中栽培，它们会消耗20点氮、磷、钾。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "翻开下一页查看所有草药的生成地点及其用途信息。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/basil"
+        }
+      },
+      "name": "",
+      "text": "罗勒生长在气温为 $(cfg:temperature:0)-$(cfg:temperature:32)、地下水量为 100-500mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/basil_leaves",
+      "text": "由罗勒制成的罗勒叶，用于披萨。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/bay_laurel"
+        }
+      },
+      "name": "",
+      "text": "月桂生长在气温为 $(cfg:temperature:10)-$(cfg:temperature:32)、地下水量为 100-300mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/bay_leaves",
+      "text": "月桂可以切碎成月桂叶，并与香菜一起在锅中用于制作风味米饭。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/cardamom"
+        }
+      },
+      "name": "",
+      "text": "豆蔻生长在气温为 $(cfg:temperature:17)-$(cfg:temperature:24)、地下水量为 330-500mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmalife:quern/spice/ground_cardamom",
+      "text": "豆蔻粉由豆蔻植株研磨而成，用于制作抓饭。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/cilantro"
+        }
+      },
+      "name": "",
+      "text": "香菜生长在气温为 $(cfg:temperature:10)-$(cfg:temperature:24)、地下水量为 90-300mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/spice/chopped_cilantro",
+      "text": "香菜可以切碎后用于制作莎莎酱，也可以与月桂叶一起在锅中用于制作风味米饭。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/cumin"
+        }
+      },
+      "name": "",
+      "text": "孜然芹生长在气温为 $(cfg:temperature:16)-$(cfg:temperature:27)、地下水量为 100-300mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmalife:quern/spice/ground_cumin",
+      "text": "孜然粉由孜然植株研磨而成，用于制作墨西哥烤牛肉。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/oregano"
+        }
+      },
+      "name": "",
+      "text": "滇香薷生长在气温为 $(cfg:temperature:20)-$(cfg:temperature:27)、地下水量为 90-350mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/food/raw_lasagna",
+      "text": "牛至用于制作千层面。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/pimento"
+        }
+      },
+      "name": "",
+      "text": "全香子生长在气温为 $(cfg:temperature:18)-$(cfg:temperature:24)、地下水量为 200-400mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmalife:quern/spice/allspice",
+      "text": "多香果粉由甜椒植株研磨而成，用于制作南瓜馅饼的香料面粉。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:plant/vanilla"
+        }
+      },
+      "name": "",
+      "text": "香草生长在气温为 $(cfg:temperature:22)-$(cfg:temperature:30)、地下水量为 350-500mm 的地方。",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmalife:drying/spice/vanilla",
+      "text": "香草需要经过干燥，然后可以用来制作冰淇淋。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 21
+}

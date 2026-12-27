@@ -1,0 +1,130 @@
+{
+  "name": "Hogueras",
+  "category": "tfc:getting_started",
+  "icon": "tfc:firepit",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "firestarter",
+      "text": "Dominar el $(thing)fuego$() es un gran avance. Para encenderlo, apunta al suelo con un $(thing)iniciador de fuego$() y mantén pulsado $(item)$(k:key.use)$(). Al cabo de unos instantes saldrá humo y luego prenderá el fuego. Quizá necesites varios intentos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/firestarter",
+      "text": "Combina dos palos para fabricar un iniciador de fuego."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para encender una $(thing)hoguera$() con el iniciador necesitas un $(thing)tronco$() y tres $(thing)palos$(). Puedes añadir hasta cinco piezas de $(thing)yesca$(), como objetos de papel, paja o piñas. Cada pieza aumenta un 10 % la probabilidad de que prenda. Tíralo todo ($(item)$(k:key.drop)$()) sobre un mismo bloque del suelo. Usa el iniciador en el bloque sobre el que flotan los objetos.",
+      "title": "Hoguera"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:firepit[lit=true]"
+        }
+      },
+      "name": "",
+      "text": "Si prende, tendrás una hoguera.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa la hoguera para abrir su interfaz. A la izquierda hay cuatro ranuras para $(thing)combustible$(). Mete troncos, turba o paquetes de palos en la de arriba. Primero se quema lo que haya en la de abajo. Para ahumar carne sobre la hoguera, usa solo troncos. Si aún arde turba, arruinará el ahumado aunque las ranuras estén vacías. El indicador muestra la $(thing)temperatura$() de la hoguera. A la derecha tienes una ranura para $(l:core_mechanics/heating)calentar$() objetos."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/firepit.png"
+      ],
+      "text": "Interfaz de la hoguera",
+      "border": false
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/torch_from_stick",
+      "text": "En la hoguera puedes calentar materiales para fabricar objetos útiles. Por cada palo que calientes obtendrás dos $(thing)antorchas$(). Con el tiempo se apagan. Para volver a encenderlas, usa un $(thing)iniciador de fuego$() u otra $(thing)antorcha$() encendida."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/food/cooked_cod",
+      "text": "La hoguera también sirve para $(thing)cocinar alimentos$(). Puedes cocinar en ella todo tipo de carnes crudas y masas para que se conserven más tiempo. (Más información $(l:food/decay)aquí$())"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puedes apagar la hoguera en cualquier momento con una $(thing)pala$().$(br2)También puedes equiparla para cocinar. Coloca una $(thing)parrilla de hierro forjado$() para convertirla en una $(l:food/grill)parrilla$() o una $(thing)olla de cerámica$() para convertirla en una $(l:food/pot)olla$(). Para retirar cualquiera de las dos, pulsa $(item)$(k:key.use)$() mientras mantienes pulsado $(item)$(k:key.sneak)$(). ¡Espera a que se enfríe antes de quitarla!"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Hoguera con parrilla o con olla.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:firepit"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:grill"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:pot"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cuantas más impurezas tenga el combustible, más humo saldrá de la hoguera. Si tiene muchas, el humo subirá muy alto. Los troncos son el combustible más puro, aunque entre ellos el de pino es el menos puro. Las piñas y las hojas caídas tienen muchas impurezas y apenas dan calor para cocinar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/flint_and_pyrite",
+      "text": "Para fabricar un iniciador de fuego más avanzado, combina pedernal con pirita o, más adelante, con acero."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "tfc:firepit": 0,
+    "tfc:torch": 6,
+    "minecraft:torch": 6,
+    "tfc:flint_and_pyrite": 11,
+    "tfc:ore/pyrite": 11
+  }
+}

@@ -74,5 +74,22 @@
   "sable_schematic_api.projector.status.ticket_failed": "Не удалось удержать тело опоры загруженным.",
   "sable_schematic_api.projector.status.film_changed": "Плёнка изменилась во время работы.",
   "sable_schematic_api.projector.status.protection_failed": "Защита новых тел не удалась, размещение отменено.",
-  "sable_schematic_api.projector.status.place_failed": "Не удалось разместить чертёж."
+  "sable_schematic_api.projector.status.place_failed": "Не удалось разместить чертёж.",
+  "tooltip.sable_schematic_api.honey_welder.fuel": "Топливо %s / %s",
+  "tooltip.sable_schematic_api.honey_welder.consumer": "Режим  %s",
+  "tooltip.sable_schematic_api.honey_welder.consumer_none": "Не выбран",
+  "tooltip.sable_schematic_api.honey_welder.consumer_missing": "Недоступен (%s)",
+  "tooltip.sable_schematic_api.honey_welder.open": "Присядь и нажми ПКМ, чтобы залить мёд и выбрать режим",
+  "gui.sable_schematic_api.honey_welder.fuel": "Мёд %s / %s",
+  "gui.sable_schematic_api.honey_welder.consumer": "Режим",
+  "gui.sable_schematic_api.honey_welder.select_consumer": "Выбери сварку в списке сверху.",
+  "gui.sable_schematic_api.honey_welder.consumer_unavailable": "Этот режим недоступен.",
+  "message.sable_schematic_api.honey_welder.unavailable": "Присядь, нажми ПКМ со сварочником в руке и выбери сварку в списке сверху.",
+  "message.sable_schematic_api.honey_welder.consumer_missing": "Этот режим недоступен. Присядь и нажми ПКМ, чтобы выбрать другой.",
+  "message.sable_schematic_api.honey_welder.consumer_rejected": "В этом режиме так не получится.",
+  "message.sable_schematic_api.honey_welder.consumer_error": "Сварка не удалась.",
+  "message.sable_schematic_api.honey_welder.session_active": "Сначала закончи предыдущую сварку.",
+  "message.sable_schematic_api.honey_welder.fuel_empty": "Мёд кончился. Присядь, нажми ПКМ и положи бутылочку мёда в левый верхний слот.",
+  "message.sable_schematic_api.honey_welder.insufficient_fuel": "На эту сварку не хватит мёда.",
+  "message.sable_schematic_api.honey_welder.consumer_busy": "Дождись окончания сварки."
 }

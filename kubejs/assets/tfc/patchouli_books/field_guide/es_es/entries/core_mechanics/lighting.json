@@ -1,0 +1,82 @@
+{
+  "name": "Fuentes de luz",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:candle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En TFC puedes alumbrarte con $(l:mechanics/lamps)lámparas$(), que gastan combustible. Para otras fuentes de luz basta una chispa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br) 1. $(l:core_mechanics/lighting#torches)Antorchas$()$(br) 2. $(l:core_mechanics/lighting#candles)Velas$()$(br) 3. $(l:core_mechanics/lighting#jack_o_lanterns)Calabazas iluminadas$()",
+      "title": "Índice"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "anchor": "torches",
+      "recipe": "tfc:heating/torch_from_stick",
+      "text": "Para hacer antorchas, calienta palos sueltos o en haces en una $(l:getting_started/firepit)hoguera$() u otra fuente de calor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las antorchas duran $(cfg:torchTicks). Para volver a encender las $(thing)antorchas apagadas$(), usa otra antorcha o un encendedor. Usa un palo en una antorcha para prenderlo. Si caen al agua, las antorchas se convierten en $(thing)ceniza de madera$() y $(thing)palos$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "candles",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:candle[candles=3,lit=true]"
+        }
+      },
+      "name": "Velas",
+      "text": "Las velas duran $(cfg:candleTicks) y puedes volver a encenderlas.",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/candle",
+      "text": "Para hacer velas, mete $(thing)hilo$() en un $(l:crafting/barrels)barril$() con $(l:mechanics/lamps#tallow)sebo$() y séllalo."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "jack_o_lanterns",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:jack_o_lantern"
+        }
+      },
+      "name": "Calabazas iluminadas",
+      "text": "Las calabazas iluminadas son $(thing)calabazas talladas$() que dan luz durante $(cfg:jackOLanternTicks). Después vuelven a ser calabazas talladas.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer una $(thing)calabaza tallada$(), pulsa $(item)$(k:key.use)$() con unas $(thing)tijeras$() o un $(thing)cuchillo$() sobre una $(l:food/crops#pumpkin)calabaza$() fresca. Una vez tallada, no se pudre y puedes ponértela en la cabeza."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "tfc:candle": 4,
+    "tag:tfc:colored_candles": 4,
+    "tfc:jack_o_lantern": 6
+  }
+}

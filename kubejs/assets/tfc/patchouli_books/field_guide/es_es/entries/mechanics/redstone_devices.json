@@ -1,0 +1,55 @@
+{
+  "name": "Dispositivos de redstone",
+  "category": "tfc:mechanics",
+  "icon": "tfc:calendar_clock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Quieres medir la velocidad del viento o saber qué hora es? A medida que avances, podrás fabricar varios dispositivos para ello."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/redstone_devices.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/calendar_clock",
+      "text": "El $(thing)reloj de precisión$() indica la hora. Pulsa $(item)$(k:key.use)$() para alternar entre la hora y el mes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El reloj emite una señal analógica fuerte. En modo horario, 0 indica medianoche o mediodía y 11 indica las 11:00 o las 23:00. En modo mensual, 0 indica enero y 11 indica diciembre. Puedes leer la intensidad de la señal sin comparador."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/thermometer",
+      "text": "El $(thing)termómetro$() mide la temperatura ambiente o la del dispositivo sobre el que lo coloques."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al medir el ambiente, emite una señal analógica fuerte. El nivel 0 equivale a $(cfg:temperature:-40) y el 15 a $(cfg:temperature:40). Al medir un dispositivo, emite una señal analógica débil. El nivel 0 indica que no hay calor y el 15 corresponde al blanco brillante. Puedes leer la intensidad sin comparador."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/anemometer",
+      "title": ""
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)anemómetro$() mide la velocidad del viento. Emite una señal analógica fuerte. El nivel 0 equivale a 0kmh y el 15 a 115 kmh. Puedes leer la intensidad sin comparador."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vane",
+      "title": ""
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)veleta$() indica la dirección del viento. Emite una señal analógica fuerte. El nivel 0 indica el norte y el 8, el sur. La intensidad aumenta al girar en el sentido de las agujas del reloj. Puedes leerla sin comparador."
+    }
+  ],
+  "read_by_default": true
+}

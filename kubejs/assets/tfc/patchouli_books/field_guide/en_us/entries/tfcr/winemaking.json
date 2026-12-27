@@ -8,7 +8,7 @@
     {
       "type": "patchouli:text",
       "title": "Start with berries",
-      "text": "Gather 48 fresh blueberries, a wooden bucket, a pressing tub, a tavern barrel, a tap and empty tavern bottles. Set 16 berries aside.$(br2)Stomp 8 berries in the tub for 1000 mB of juice. Use $(k:key.use) on the tub with an empty wooden bucket. Drain each batch before pressing the next. Repeat for four buckets."
+      "text": "Gather 48 fresh blueberries, a wooden bucket, a pressing tub, a tavern barrel, a tap and empty tavern bottles. Set 16 berries aside.$(br2)Put 8 berries in the tub and jump on them for 1000 mB of juice. Use $(k:key.use) on the tub with an empty wooden bucket. Drain each batch before pressing the next. Repeat for four buckets."
     },
     {
       "type": "patchouli:text",
@@ -34,7 +34,7 @@
       "type": "patchouli:text",
       "title": "Bottling TFC drinks",
       "anchor": "base_drinks",
-      "text": "TFC beer, cider, rum, sake, vodka and all three whiskeys can go into Tavern bottles.$(br2)Fill an empty Tavern barrel with four buckets of one base drink (4000 mB). Close the lid without adding anything. Use the tap and empty wine bottles.$(br2)For the aged beer quest, seal a separate 10000 mB of beer in a TFC barrel."
+      "text": "TFC beer, cider, rum, sake, vodka and all three whiskeys can go into Tavern bottles.$(br2)Fill an empty Tavern barrel with four buckets of one base drink (4000 mB). Close the lid without adding anything. Use the tap and empty Tavern bottles.$(br2)For the aged beer quest, seal a separate 10000 mB of beer in a TFC barrel."
     }
   ]
 }

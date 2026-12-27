@@ -1,7 +1,7 @@
 {
   "block.tfcblacksmithsblueprint.blacksmith_design_desk": "Чертёжный стол кузнеца",
   "item.tfcblacksmithsblueprint.blueprint": "Чертёж кузнеца",
-  "container.tfcblacksmithsblueprint.design_desk": "Стол кузнеца",
+  "container.tfcblacksmithsblueprint.design_desk": "Чертёж",
   "container.tfcblacksmithsblueprint.sample": "Образец",
   "gui.tfcblacksmithsblueprint.select_recipe": "Выбрать рецепт",
   "gui.tfcblacksmithsblueprint.recipe_page": "%s / %s",
@@ -12,7 +12,7 @@
   "gui.tfcblacksmithsblueprint.save": "Сохранить эскиз",
   "gui.tfcblacksmithsblueprint.make": "Создать чертёж",
   "gui.tfcblacksmithsblueprint.copy": "Копировать",
-  "gui.tfcblacksmithsblueprint.steps": "Шаги ковки",
+  "gui.tfcblacksmithsblueprint.steps": "Шаги",
   "gui.tfcblacksmithsblueprint.step_count": "Шагов %s",
   "gui.tfcblacksmithsblueprint.target": "Цель %s",
   "gui.tfcblacksmithsblueprint.work": "Сделано %s",

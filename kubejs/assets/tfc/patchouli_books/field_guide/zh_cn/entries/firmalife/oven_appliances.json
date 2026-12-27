@@ -1,0 +1,77 @@
+{
+  "name": "烤炉配件",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:vat",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/ovens)烤炉$()有多种设备可以与其交互，从而扩展其功能。这是因为烤炉在现实中本就是模块化的。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/clay_oven_hopper",
+      "text": "$(thing)烤炉漏斗$()会向其朝向的任何$(thing)烤炉底$()输入原木。它最多可容纳16根原木（4组，每组4根，类似一个原木堆），通过从顶部丢入物品来填充其物品栏，也可以通过其他模组的自动化设备输入。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/ashtray",
+      "text": "$(thing)炉灰收集器$()放置在$(thing)烤炉底$()下方时，会收集$(thing)草木灰$()。当燃料消耗时，有50%的几率获得草木灰。通过$(item)$(k:key.use)$()可以取出草木灰，通过攻击（左键点击）可以放入草木灰。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "vat",
+      "recipe": "firmalife:crafting/vat",
+      "text": "$(thing)不锈钢锅$()能够批量制作某些特定的煮沸配方。它有一个物品槽位和10,000mB的流体存储空间，类似于一个大木桶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "例如，不锈钢锅可以用1份橄榄酱与200mB水的比例制作$(thing)橄榄油/水$()。要使用不锈钢锅，手持流体与物品对其$(item)$(k:key.use)$()，将其添加到锅中。空手并按住$(item)$(k:key.sneak)$()点击，可以密封或解封不锈钢锅。不锈钢锅在被密封之前不会沸腾。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不锈钢锅应放置在$(thing)烤炉底$()上方。如果配方完成时锅中的流体会溢出，则会停止沸腾，因此请确保不要装得太满——尤其是那些产出流体多于消耗的配方！不锈钢锅可以用$(thing)红石$()控制打开或关闭。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "firmalife:vat",
+          "Y": "firmalife:brick_oven_bottom"
+        }
+      },
+      "name": "",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/jarring_station",
+      "text": "$(thing)装罐台$()能把不锈钢大锅里的果酱装进罐子。把装罐台紧挨着大锅放，侧面的注嘴朝向大锅。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在不锈钢大锅里给水加甜味剂，盖锅煮成$(thing)糖水$()。变色后，每 500 mB 糖水加一颗新鲜黑莓。再盖好锅盖，保持锅温高于 300°C。煮成果酱后，手持$(thing)带盖空罐$()右键大锅装罐。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用$(item)$(k:key.use)$()把带盖空罐放到装罐台上。锅里的$(thing)果酱$()煮好后，装罐台会自动装罐并密封。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "群峦传说的陶锅和烤架可以放置在$(thing)烤炉底$()上方。这些设备会自动从下方的烤炉获取热量。除了接收热量的方式不同外，它们的工作方式与普通的陶锅和烤架完全一样。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 17
+}

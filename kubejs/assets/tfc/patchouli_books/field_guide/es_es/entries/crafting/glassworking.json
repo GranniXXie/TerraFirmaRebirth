@@ -1,0 +1,80 @@
+{
+  "name": "Trabajo del cristal",
+  "category": "tfc:crafting",
+  "icon": "tfc:silica_glass_bottle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer cristal con arena, prepara una $(thing)mezcla de vidrio$() (Glass Batch). Hay cuatro tipos:$(br)$(br) 1. $(thing)De sílice$(), con arena blanca.$(br) 2. $(thing)Hematítica$(), con arena amarilla, roja o rosa.$(br) 3. $(thing)De olivino$(), con arena verde o marrón.$(br) 4. $(thing)Volcánica$(), con arena negra."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/silica_glass_batch",
+      "text": "Combina la arena del color elegido con $(l:crafting/glassworking#lime)cal viva$() y un tipo de $(l:crafting/glassworking#potash)potasa$()."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "anchor": "lime",
+      "recipe": "tfc:heating/powder/lime",
+      "text": "La $(thing)cal viva$() es un polvo que necesitas para la mezcla. Se obtiene al $(l:core_mechanics/heating)calentar$() $(l:metalworking/flux)fundente$()."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "anchor": "potash",
+      "recipe": "tfc:heating/powder/soda_ash_from_seaweed",
+      "text": "También necesitas $(thing)potasa$() o un sustituto. El $(thing)carbonato de sodio$() es un polvo que obtienes al calentar $(thing)algas secas$() o $(thing)quelpo$(). También sirve el $(l:the_world/ores_and_minerals#saltpeter)salitre$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Partes de una mezcla para cristal. Según los pasos de la receta, necesitarás estas herramientas:$(br)$(li)Un $(l:crafting/glassworking#blowpipe)tubo de soplado$() (Blowpipe) para $(thing)soplar$() y $(thing)estirar$()$(li)Una $(l:crafting/glassworking#paddle)paleta$() (Paddle) para $(thing)aplanar$()$(li)$(l:crafting/glassworking#jacks)Pinzas$() (Jacks) para $(thing)pellizcar$()$(li)Una $(l:crafting/glassworking#saw)sierra de gemas$() (Gem Saw) para $(thing)serrar$()",
+      "title": "Herramientas"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "anchor": "blowpipe",
+      "recipe": "tfc:knapping/ceramic/unfired_blowpipe",
+      "text": "La $(thing)caña de soplar$(), o tubo de soplado, es la herramienta principal. $(thing)Moldéala$() con arcilla y cuécela para obtener una $(thing)caña de soplar de cerámica$() (Ceramic Blowpipe)."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/blowpipe",
+      "text": "Los tubos de cerámica pueden romperse al usarlos. Para hacer uno más resistente, $(l:metalworking/anvils#working)forja$() una $(thing)varilla de latón$() en el yunque."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "paddle",
+      "recipe": "tfc:crafting/paddle",
+      "text": "Para $(thing)aplanar$() el cristal, fabrica una $(thing)pala$() de madera."
+    },
+    {
+      "type": "tfc:welding_recipe",
+      "anchor": "jacks",
+      "recipe": "tfc:welding/jacks",
+      "text": "Para $(thing)pinzar$() el cristal, usa unas $(thing)pinzas$(). Hazlas soldando dos varas de latón."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "saw",
+      "recipe": "tfc:crafting/gem_saw",
+      "text": "Para $(thing)serrar$(), usa una $(thing)sierra de gemas$(). También sirve para romper y recoger $(thing)bloques de cristal$() y $(thing)paneles de cristal$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Calienta el cristal del tubo hasta el $(4)$(bold)rojo tenue$(). Con el tubo en la mano, mantén pulsado $(item)$(k:key.use)$() en cada paso$().$(br2)$(bold)Soplar$()$(br)Usa el $(thing)tubo$() mirando al frente.$(br2)$(bold)Estirar$()$(br)Usa el $(thing)tubo$() mirando justo hacia abajo.",
+      "title": "Trabajar el cristal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Aplanar$()$(br)Usa el $(thing)tubo$() con la $(l:crafting/glassworking#paddle)paleta$() en la mano secundaria.$(br2)$(bold)Pinzar$()$(br)Usa el $(thing)tubo$() con las $(l:crafting/glassworking#jacks)pinzas$() en la mano secundaria.$(br2)$(bold)Serrar$()$(br)Usa el $(thing)tubo$() con la $(l:crafting/glassworking#saw)sierra de gemas$() en la mano secundaria.$(br2)$(bold)Hacer rodar$()$(br)Usa el $(thing)tubo$() con un $(l:crafting/weaving#wool_cloth)paño de lana$() en la mano secundaria."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "tfc:powder/lime": 2,
+    "tfc:powder/soda_ash": 3,
+    "tfc:paddle": 7,
+    "tfc:jacks": 8,
+    "tfc:gem_saw": 9
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "New Molds",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc_ie_addon:mold_sheet",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc_ie_addon:mold_sheet",
+      "title": "Sheet Mold",
+      "link_recipes": false,
+      "text": "You can make the $(thing)Sheet Mold$() with an $(thing)Engineer's Blueprint$() at the $(thing)Engineer's Workbench$(). Check the $(thing)Metal Press$() recipe for your mold. TFC sheets and industrial plates are different items."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc_ie_addon:mold_block",
+      "title": "Block Mold",
+      "link_recipes": false,
+      "text": "The $(thing)Block Mold$() is created in the same way. You can create $(thing)Block of Steel$() and $(thing)Block of Uranium$() with it."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

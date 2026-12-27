@@ -1,0 +1,57 @@
+{
+  "name": "Формы для пресса",
+  "category": "tfc:glass_workshop",
+  "icon": "tfc_glass_workshop:plate_mold",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для нескольких окон хватит глиняной формы. После лепки обожгите её. Керамика иногда трескается при работе. Если будете часто пользоваться прессом, окуётся металлическая форма.$(br2)$(l:tfc:glass_workshop/glass_press)К прессу$()"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/plate_mold",
+      "text": "Стеклянные панели"
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc_glass_workshop:heating/plate_mold",
+      "text": "Обожгите заготовку до установки."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/jar_mold",
+      "text": "Банки"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/block_mold",
+      "text": "Блоки стекла"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/bottle_mold",
+      "text": "Бутылки"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/lamp_glass_mold",
+      "text": "Стекло для лампы"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc_glass_workshop:clay_knapping/lens_mold",
+      "text": "Линзы"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc_glass_workshop:anvil/wrought_iron_plate_mold",
+      "text": "Из листа ковкого железа."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc_glass_workshop:anvil/steel_plate_mold",
+      "text": "Вариант из стали."
+    }
+  ]
+}

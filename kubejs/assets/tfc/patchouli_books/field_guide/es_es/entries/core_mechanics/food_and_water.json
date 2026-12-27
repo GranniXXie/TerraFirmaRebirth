@@ -1,0 +1,85 @@
+{
+  "name": "Comida y agua",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:textures/item/food/orange.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En TerraFirmaCraft debes vigilar el hambre y la sed. El hambre funciona como en Minecraft. Casi todos los alimentos rellenan una quinta parte de la barra de hambre. Algunos, como las $(thing)raíces de totora$(), rellenan algo menos. Al comer también recuperas $(thing)saturación$(), que indica lo lleno que estás."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con algunos alimentos tardas más en volver a tener hambre. Otros sacian poco tiempo.$(br2)La barra de hambre baja al jugar. Baja más deprisa si corres, nadas o llevas $(l:core_mechanics/size_and_weight#overburdening)demasiado peso$(). Pasa el cursor sobre un alimento en el inventario para ver su aporte de $(thing)saturación$(), $(thing)agua$() y $(thing)nutrientes$(). Mantén pulsada la tecla $(item)$(k:key.sneak)$() para ver todos los datos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La descripción de cada alimento incluye su $(l:food/decay)fecha de caducidad$(). Las técnicas de conservación permiten retrasarla. No todo lo comestible alimenta. La $(l:food/bread)masa$(), por ejemplo, no aporta nutrientes, saturación ni agua. De poco te servirá comerla."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ejemplo de descripción$(br2)$(bold)Naranja$()$(br)  $(2)$(bold)Caduca a las 11:59 del 6 de julio de 1004 (en 1 mes y 1 día)$()$(br)  $(8)Nutrición:$(br)  - Saturación: 2%$(br)  - Agua: 10%$(br)$(a)  - Fruta: 0.5"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/nutrition.png"
+      ],
+      "text": "En la pantalla de nutrición, cada barra indica el nivel de un nutriente.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "nutrients",
+      "text": "Los alimentos aportan cinco tipos de nutrientes: $(l)$(a)fruta$()$(), $(l)$(2)verduras$()$(), $(l)$(c)proteínas$()$(), $(l)$(6)cereales$()$() y $(l)$(5)lácteos$()$(). Si mantienes altos los cinco niveles, aumenta tu salud máxima. Una dieta pobre la reduce. Cada comida te aporta sus nutrientes. Platos como la $(l:food/pot#soup)sopa$() combinan varios a la vez. Te conviene porque las comidas más antiguas dejan de contar.",
+      "title": "Nutrientes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)$(a)Fruta$()$(): La aportan las $(l:the_world/wild_fruits)plantas frutales$(), como los arbustos de bayas y los árboles frutales. Las $(l:food/crops#pumpkin)calabazas$() y las $(l:food/crops#pumpkin)sandías$() también cuentan como fruta.$(br2)$(l)$(2)Verduras$()$(): Las aportan casi todos los $(l:food/crops)cultivos$().$(br2)$(l)$(c)Proteínas$()$(): Las obtienes de la carne de los $(l:the_world/wild_animals)animales$() y de la $(l:food/crops#soybean)soja$(), que también cuenta como verdura."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)$(6)Cereales$()$(): Cultiva cereales como la $(l:food/crops#barley)cebada$(). En $(l:food/bread)Pan$() verás cómo procesar el grano. Las raíces de $(thing)totora$() y de $(thing)taro$() también cuentan como cereales.$(br2)$(l)$(5)Lácteos$()$(): Todos proceden de la $(thing)leche$() de los $(l:food/animal_husbandry#dairy_animals)animales lecheros$(). Para saber cómo procesarla y beberla, consulta $(l:food/dairy)Lácteos$().$(br2)De poco sirve la comida si se pudre. Consulta $(l:food/decay)Conservación$() para evitarlo."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "thirst",
+      "text": "La barra de sed indica tu hidratación. Baja a un ritmo similar al del hambre y más deprisa si hace calor o gastas mucha energía. Para recuperarla, bebe $(thing)agua dulce$() pulsando $(item)$(k:key.use)$() sobre un bloque de agua. El agua salada te deshidrata y puede darte el efecto $(thing)Sed$(), que te deshidrata aún más.",
+      "title": "Sed"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "minecraft:air",
+          "Y": "tfc:plant/cattail[part=lower,fluid=water]"
+        }
+      },
+      "name": "Agua potable",
+      "text": "Para evitar el agua salada, busca ríos, lagos y plantas de agua dulce como las $(thing)totoras$().",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_jug",
+      "text": "Para llevar agua, $(l:getting_started/pottery)moldea$() y cuece una $(l:getting_started/pottery#jug)jarra$(). Llénala como un cubo con $(item)$(k:key.use)$(). Mantén pulsado $(item)$(k:key.use)$() para beber."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si se vacía la barra de hambre o de sed, caminas y minas más despacio y empiezas a sufrir daño. Al morir se reinician tus niveles de nutrición."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0
+}

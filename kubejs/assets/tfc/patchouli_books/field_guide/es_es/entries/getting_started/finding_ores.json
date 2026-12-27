@@ -1,0 +1,93 @@
+{
+  "name": "Menas, metales y colada",
+  "category": "tfc:getting_started",
+  "icon": "tfc:ore/normal_native_copper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Entre los palos, ramitas y piedras del suelo también encontrarás trocitos de mena. Hasta que tengas un pico, serán una de tus pocas fuentes de mena y metal."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "    ",
+            "  0 ",
+            "    "
+          ],
+          [
+            "ABCD",
+            "EFGH",
+            "IJKL"
+          ],
+          [
+            "XXXX",
+            "XXXX",
+            "XXXX"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:grass/entisol",
+          "A": "tfc:ore/small_native_copper",
+          "B": "tfc:ore/small_native_gold",
+          "C": "tfc:ore/small_hematite",
+          "D": "tfc:ore/small_native_silver",
+          "E": "tfc:ore/small_cassiterite",
+          "F": "tfc:ore/small_bismuthinite",
+          "G": "tfc:ore/small_garnierite",
+          "H": "tfc:ore/small_malachite",
+          "I": "tfc:ore/small_magnetite",
+          "J": "tfc:ore/small_limonite",
+          "K": "tfc:ore/small_sphalerite",
+          "L": "tfc:ore/small_tetrahedrite"
+        }
+      },
+      "name": "",
+      "text": "Todos los tipos de mena pequeña",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Estos trozos dan metal y, sobre todo, indican que hay una veta más grande cerca, probablemente a poca profundidad. Anota dónde los encuentras. Te servirá para la $(l:metalworking/prospecting)prospección$().$(br2)En la página siguiente verás los doce tipos de mena pequeña y el metal que se obtiene al fundir cada uno."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Cobre nativo ($(thing)Cobre$())$(li)Oro nativo ($(thing)Oro$())$(li)Hematita ($(thing)Hierro fundido$())$(li)Plata nativa ($(thing)Plata$())$(li)Casiterita ($(thing)Estaño$())$(li)Bismutinita ($(thing)Bismuto$())$(li)Garnierita ($(thing)Níquel$())$(li)Malaquita ($(thing)Cobre$())$(li)Magnetita ($(thing)Hierro fundido$())$(li)Limonita ($(thing)Hierro fundido$())$(li)Esfalerita ($(thing)Zinc$())$(li)Tetraedrita ($(thing)Cobre$())",
+      "title": "Menas pequeñas"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "casting",
+      "text": "En TerraFirmaCraft, el metal que puedes extraer de cada mena se mide en $(thing)unidades$() o $(thing)mB (milicubos)$(). Por ejemplo, cada trozo pequeño de cobre nativo que encuentras en la superficie da $(thing)5 mB$() de cobre. Con 20 trozos obtienes un lingote (100 mB). Para hacer herramientas, primero debes $(thing)fundir$() el metal y luego verterlo en moldes. Este último paso se llama $(thing)colada$().",
+      "title": "Colada"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Necesitas$(br)$(li)Un $(l:getting_started/pottery#vessel)recipiente pequeño$().$(li)Material para un $(l:getting_started/pit_kiln)horno de fosa$().$(li)Uno o varios $(l:getting_started/pottery#mold)moldes$() para el metal fundido.$(li)Al menos 100 mB de $(thing)cobre$() en total, de uno o varios de sus tres tipos de mena.$(br2)$(br)$(italic)También puedes hacer la colada con algunas $(l:getting_started/primitive_alloys)aleaciones$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Abre el $(thing)recipiente pequeño$() y mete las menas. ¡Suma bien el metal que contienen! Monta un $(l:getting_started/pit_kiln)horno de fosa$() con el recipiente lleno dentro. Al calentarse, las menas se fundirán y quedará el metal líquido.$(br2)Saca el recipiente y pulsa $(item)$(k:key.use)$() para abrir la interfaz de $(thing)colada$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/casting.png"
+      ],
+      "text": "Interfaz de colada.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon el molde vacío y ya cocido en la ranura central de la interfaz de colada. Se llenará mientras el metal siga líquido. Si se solidifica, vuelve a calentar el recipiente en otro horno de fosa. Cuando el molde esté lleno, sácalo y deja que se enfríe. Luego úsalo o ponlo en la cuadrícula de fabricación para separar la pieza del molde."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/pickaxe/copper",
+      "text": "¡Ya puedes hacer tu primer pico! Reúne cobre suficiente para la cabeza, cuece un molde de pico y funde la mena en un horno de fosa. Vierte el cobre en el molde, saca la cabeza y únela a un palo. ¡Listo!"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

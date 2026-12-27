@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "准备八束干草、八根原木和一个$(l:getting_started/firepit#firestarter)取火器$()。$(br2)手持陶坯，对准坑底按 $(k:tfc.key.place_block)。移动准星，分开放好其余陶坯。"
+      "text": "准备八束干草、八根原木和一个$(l:getting_started/firepit#firestarter)起火器$()。$(br2)手持陶坯，对准坑底按 $(k:tfc.key.place_block)。移动准星，分开放好其余陶坯。"
     },
     {
       "type": "patchouli:text",

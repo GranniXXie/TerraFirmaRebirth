@@ -12,7 +12,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "firmapost:roman_mailbox/marble",
-      "text": "六块同种石砖和一锭青铜制作石制收信箱。和木制收信箱共用上限。铜牌升起时记得取件。"
+      "text": "把同种石子凿成六块石砖，加一锭青铜做石制收信箱。和木制收信箱共用上限。铜牌升起时记得取件。"
     },
     {
       "type": "patchouli:crafting",
@@ -21,7 +21,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "firmapost:roman_post_box/marble",
-      "text": "七块同种石砖加一张青铜薄板做石制寄信箱。适合放在火车站或港口。寄件规则和木制寄信箱相同。"
+      "text": "把同种石子凿成七块石砖，加一张青铜薄板做石制寄信箱。适合放在火车站或港口。寄件规则和木制寄信箱相同。"
     },
     {
       "type": "patchouli:crafting",

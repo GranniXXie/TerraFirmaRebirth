@@ -1,0 +1,25 @@
+{
+  "name": "Humedad del suelo",
+  "category": "tfc:food",
+  "icon": "tfc:textures/gui/book/icons/hydrated.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(l:core_mechanics/climate#rainfall)lluvia$() de la zona aporta humedad al suelo. Puede que no baste para los cultivos que necesitan mucha agua o que sea excesiva para otros.$(br2)Para ver la humedad de un bloque, lleva una $(thing)azada$() en la mano."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Apunta a un bloque de $(thing)tierra labrada$() o a un cultivo que necesite agua. Verás la humedad actual, del 0% al 100%. En la tierra labrada y los cultivos también verás el mínimo y el máximo anuales. Entre ambos pasan seis meses y la humedad cambia poco a poco."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A diferencia de los cultivos, los $(l:the_world/wild_fruits#fruit_trees)árboles frutales$() y los $(l:the_world/wild_fruits#tall_bushes)arbustos de bayas$() crecen si la humedad media anual es adecuada.$(br2)Además de la lluvia, el $(thing)agua dulce$() a cuatro bloques o menos de la tierra labrada aporta un 40% fijo de humedad."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "También puedes cambiar el bloque bajo la tierra, labrada o no, donde plantes cultivos o frutales. La $(thing)arena$() y la $(thing)grava$() mejoran el drenaje y reducen la humedad total un 50%. Los $(thing)bloques de arcilla$() retienen el agua y duplican la humedad hasta un máximo del 100%."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

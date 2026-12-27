@@ -1,0 +1,16 @@
+{
+  "category": "tfc:precisionprospecting",
+  "icon": "precisionprospecting:metal/mineral_prospector_head/blue_steel",
+  "name": "Точная разведка месторождений",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Не удаётся найти руду обычным $(l:mechanics/prospecting#propick)геологическим молотком$()? Попробуйте другой инструмент.$(br)Precision Prospecting добавляет три инструмента для поиска месторождений. У каждого своя дальность поиска."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:precisionprospecting/prospector_hammer)Молот искателя$() работает как обычный $(thing)геологический молоток$(), но радиус поиска меньше.$(li)$(l:precisionprospecting/prospector_drill)Бур искателя$() ищет руду в заданном направлении. Область поиска смещена от центра и не имеет формы куба.$(li)$(l:precisionprospecting/mineral_prospector)Искатель минералов$() охватывает большую область, но обнаруживает только $(thing)неметаллические руды$()."
+    }
+  ],
+  "read_by_default": true
+}

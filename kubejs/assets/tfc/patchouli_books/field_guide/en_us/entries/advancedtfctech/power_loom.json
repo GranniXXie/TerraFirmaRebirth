@@ -1,0 +1,65 @@
+{
+  "name": "Power Loom",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:power_loom",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "SM ",
+            "SM ",
+            "SM ",
+            "   "
+          ],
+          [
+            " L ",
+            "SMS",
+            " F ",
+            "SMS",
+            " L "
+          ],
+          [
+            " L ",
+            "SHS",
+            "S0S",
+            "SHS",
+            "RT "
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "T": "immersiveengineering:storage_steel",
+          "F": "immersiveengineering:steel_fence",
+          "L": "immersiveengineering:light_engineering",
+          "H": "immersiveengineering:heavy_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "0": "immersiveengineering:heavy_engineering"
+        }
+      },
+      "name": "Industrial Power Loom",
+      "text": "To form the structure, $(item)right click$() the $(thing)Light Engineering Block$() above the Block of Steel with an Engineer's Hammer.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(thing)Industrial Power Loom$() runs on electricity. It needs no wooden axle.$(br2)To automate the weaving process, a shuttle containing a pirn spooled with yarn is rapidly sent back and forth between two perpendicular sets of strung yarn alternating between high and low positions.$(br2)To operate the loom, place $(thing)pirns spooled with a selected yarn/fiber$() on the holder at the $(thing)side$() of the machine."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Before the loom can operate, it must be primed with $(thing)16 of the selected yarn/fiber$() by $(item)rightclicking$() with the yarn/fiber on the \"grill\" in the $(thing)center$() of the machine.$(br2)Then, $(thing)input yarn/fiber$() can be put with the same method on the $(thing)lower beam on the machine's shorter side$().$(br2)Output may be retrieved by a storage device placed in the $(thing)center of the output side$(), or by $(item)shift-rightclicking$() on the back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "By default, it consumes 80IF/t."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "advancedtfctech:power_loom": 0
+  }
+}

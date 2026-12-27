@@ -1,0 +1,21 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Cabezales de taladro avanzados",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc_ie_addon:drillhead_black_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿El taladro va lento incluso con el cabezal de acero?$(br)Ya puedes fabricar cabezales de aceros de colores. Pican más rápido, abarcan más bloques y duran más."
+    },
+    {
+      "type": "tfc:tri_anvil_recipe",
+      "header": "Cabezales de taladro",
+      "recipe": "tfc_ie_addon:anvil/drillhead_black_steel",
+      "recipe2": "tfc_ie_addon:anvil/drillhead_blue_steel",
+      "recipe3": "tfc_ie_addon:anvil/drillhead_red_steel"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 12
+}

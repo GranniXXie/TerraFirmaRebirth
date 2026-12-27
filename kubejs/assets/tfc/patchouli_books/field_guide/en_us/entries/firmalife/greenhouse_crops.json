@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)N / P / K$() shows the $(l:food/fertilizers)nitrogen, phosphorus and potassium$() consumed during growth.$(br2)All $(l:firmalife/herbs_and_spices)herbs$() share the same requirements, so they are listed together."
+      "text": "$(thing)N / P / K$() stands for $(l:food/fertilizers)nitrogen, phosphorus and potassium$(). A + marks nutrients returned to the planter. Other values show consumption.$(br2)All $(l:firmalife/herbs_and_spices)herbs$() share the same requirements, so they are listed together."
     },
     {
       "type": "tfc:table",

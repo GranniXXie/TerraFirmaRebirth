@@ -1,0 +1,39 @@
+{
+  "name": "Colada por canales",
+  "category": "tfc:mechanics",
+  "icon": "tfc:channel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Desde un $(l:metalworking/crucible)crisol$() puedes llenar varios moldes a la vez con $(thing)canales$() y $(thing)mesas de moldes$(). Une las $(thing)mesas de moldes$() al $(thing)crisol$() con $(thing)canales$() y haz clic derecho en el $(thing)canal$() junto al $(thing)crisol$(). Agáchate y haz clic derecho en la $(thing)mesa de moldes$() con un $(l:getting_started/pottery#mold)molde$() para ponerlo o quitarlo."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_channel_2",
+      "text": "$(l:getting_started/pottery#knapping)Modela$() varios $(thing)canales sin cocer$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_mold_table",
+      "text": "$(l:getting_started/pottery#knapping)Modela$() una $(thing)mesa de moldes sin cocer$()."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/channel",
+      "text": "Tras modelar los canales y la mesa de moldes, debes $(thing)cocerlos$() como cualquier pieza de alfarería."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:channel_casting",
+      "name": "Montaje para la colada",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Usa un $(l:metalworking/bellows)fuelle$() en una $(thing)mesa de moldes$() para enfriar el metal más rápido.$()$(li)Activa un $(thing)canal$() con un pulso de redstone para iniciar la colada.$()$(li)$(thing)Las mesas de moldes$() emiten una señal que puedes leer con un comparador.",
+      "title": "Automatización"
+    }
+  ],
+  "read_by_default": true
+}

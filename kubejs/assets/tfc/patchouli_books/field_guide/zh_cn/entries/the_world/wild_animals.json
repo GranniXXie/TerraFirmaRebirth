@@ -1,0 +1,463 @@
+{
+  "name": "野生动物",
+  "category": "tfc:the_world",
+  "icon": "tfc:medium_raw_hide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "群峦星充满了各种各样的动物。有些动物对你的生存大有助益，有些动物却非常危险。这一章节是关于野生动物的。有关牲畜的信息，请参阅$(l:mechanics/animal_husbandry)畜牧业$()章节。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "动物大致分为$(l:the_world/wild_animals#predators)捕食者$()、$(l:the_world/wild_animals#prey)猎物$()和$(l:the_world/wild_animals#aquatic)水生生物$()。$(br2)找动物看当地的年均温，海拔的影响已经算在里头了。$(br)下文的地下水是年平均降雨量加上基础地下水，最高算 500mm。河边的基础地下水往往更高。$(br)书里写的范围，两头都算。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "predators",
+      "text": "$(thing)捕食者$()会攻击玩家。$(thing)夜行性$()动物只会在晚上狩猎，而$(thing)日行性$()动物只会在白天狩猎。捕食者一般都处于敌对状态，但若最近刚刚杀死了一个生物，它们便会变成中立生物。捕食者拥有$(thing)领地意识$()。只要你跑得够远，它们便不会追出它们的领地。",
+      "title": "捕食者"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:polar_bear",
+      "scale": 0.49,
+      "name": "北极熊",
+      "text": "北极熊生活在$(l:the_world/climate#temperature)温度$()不高于 -10°C、$(l:the_world/climate#rainfall)地下水$()至少 100mm 的寒冷地区。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grizzly_bear",
+      "scale": 0.55,
+      "name": "灰熊",
+      "text": "灰熊生活在林子里，林缘也能见到。$(l:the_world/climate#temperature)温度$()在 -15 到 15°C，$(l:the_world/climate#rainfall)地下水$()至少 200mm。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:black_bear",
+      "scale": 0.55,
+      "name": "黑熊",
+      "text": "黑熊喜欢温暖潮湿的森林，林缘也能见到。$(l:the_world/climate#temperature)温度$()在 5 到 20°C，$(l:the_world/climate#rainfall)地下水$()至少 250mm。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cougar",
+      "scale": 0.49,
+      "name": "山狮",
+      "text": "山狮生活在$(l:the_world/climate#temperature)温度$()为 -10 到 21°C、$(l:the_world/climate#rainfall)地下水$()至少 150mm 的地区。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:panther",
+      "scale": 0.49,
+      "name": "黑豹",
+      "text": "黑豹生活在$(l:the_world/climate#temperature)温度$()为 -10 到 21°C、$(l:the_world/climate#rainfall)地下水$()至少 150mm 的地区。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lion",
+      "scale": 0.46,
+      "name": "狮",
+      "text": "狮子生活在开阔地和林缘。$(l:the_world/climate#temperature)温度$()不低于 16°C，$(l:the_world/climate#rainfall)地下水$()在 50 到 300mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tiger",
+      "scale": 0.4,
+      "name": "老虎",
+      "text": "老虎栖息在林中和林缘。$(l:the_world/climate#temperature)温度$()不低于 13°C，$(l:the_world/climate#rainfall)地下水$()至少 100mm。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:sabertooth",
+      "scale": 0.54,
+      "name": "剑齿虎",
+      "text": "剑齿虎生活在$(l:the_world/climate#temperature)温度$()不高于 0°C、$(l:the_world/climate#rainfall)地下水$()至少 250mm 的寒冷地区。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wolf",
+      "scale": 0.6,
+      "text": "狼成群狩猎，在最密的树林里不会生成。$(l:the_world/climate#temperature)温度$()在 -12 到 17°C，$(l:the_world/climate#rainfall)地下水$()在 150 到 420mm 之间。多喂几次，有机会把狼驯化成$(l:food/pets)狗$()。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:direwolf",
+      "scale": 0.5,
+      "text": "冰原狼比普通狼大，也成群狩猎，但驯不服。$(l:the_world/climate#temperature)温度$()不高于 -5°C，$(l:the_world/climate#rainfall)地下水$()在 150 到 420mm 之间。最密的树林里不会生成冰原狼。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:hyena",
+      "scale": 0.49,
+      "text": "鬣狗有集群狩猎的习性，无法驯服。$(l:the_world/climate#temperature)温度$()不低于 15°C，$(l:the_world/climate#rainfall)地下水$()在 80 到 380mm 之间。找鬣狗可以跳过最密的树林。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crocodile",
+      "scale": 0.46,
+      "name": "鳄鱼",
+      "text": "在河流、湖泊和沼泽旁当心鳄鱼。它们在海平面或更低处生成，$(l:the_world/climate#temperature)温度$()不低于 15°C，$(l:the_world/climate#rainfall)降雨量$()不限。鳄鱼夜里活动，在水里尤其危险。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:ocelot",
+      "scale": 0.43,
+      "text": "豹猫会攻击小动物。去林中或林缘找，$(l:the_world/climate#temperature)温度$()在 15 到 30°C，$(l:the_world/climate#rainfall)地下水$()在 300 到 500mm 之间。豹猫吃生鱼，多喂几次能驯化成$(l:food/pets)猫$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "ramming_prey",
+      "text": "可以$(thing)冲撞$()的动物偶尔会试图向附近的生物发起冲锋，包括玩家。他们的攻击力虽然强，但玩家可以躲避。这些动物在被攻击后会更频繁地进行冲撞。",
+      "title": "冲撞！"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:boar",
+      "scale": 0.52,
+      "name": "野猪",
+      "text": "野猪生活在$(l:the_world/climate#temperature)温度$()为 -5 到 25°C、$(l:the_world/climate#rainfall)地下水$()在 130 到 400mm 之间的地区。开阔地和林子里都能找到，最密的树林除外。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:moose",
+      "scale": 0.54,
+      "text": "麋鹿生活在林中和林缘。$(l:the_world/climate#temperature)温度$()在 -15 到 10°C，$(l:the_world/climate#rainfall)地下水$()在 150 到 300mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:wildebeest",
+      "scale": 0.7,
+      "text": "牛羚栖息在开阔地和林缘。$(l:the_world/climate#temperature)温度$()不低于 13°C，$(l:the_world/climate#rainfall)地下水$()在 90 到 380mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bison",
+      "scale": 0.6,
+      "name": "野牛",
+      "text": "野牛栖息在开阔地和林缘。$(l:the_world/climate#temperature)温度$()在 -10 到 15°C，$(l:the_world/climate#rainfall)地下水$()在 160 到 420mm 之间。"
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "prey",
+      "text": "$(thing)猎物$()害怕玩家和捕食者。他们擅长逃离危险，但通常无法反击。一些猎物喜欢偷吃农作物。",
+      "title": "猎物"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:fox",
+      "scale": 0.42,
+      "name": "狐狸",
+      "text": "狐狸喜欢啃灌木上的莓果。林中和林缘都能见到，$(l:the_world/climate#temperature)温度$()不高于 25°C，$(l:the_world/climate#rainfall)地下水$()在 130 到 400mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:deer",
+      "scale": 0.57,
+      "text": "鹿生活在林中和林缘。$(l:the_world/climate#temperature)温度$()在 -12 到 16°C，$(l:the_world/climate#rainfall)地下水$()在 160 到 500mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:caribou",
+      "scale": 0.29,
+      "name": "驯鹿",
+      "text": "驯鹿栖息在$(l:the_world/climate#temperature)温度$()不高于 -9°C、$(l:the_world/climate#rainfall)地下水$()在 110 到 500mm 之间的地区。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:gazelle",
+      "scale": 0.7,
+      "text": "瞪羚栖息在开阔地和林缘。$(l:the_world/climate#temperature)温度$()不低于 12°C，$(l:the_world/climate#rainfall)地下水$()在 90 到 380mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bongo",
+      "scale": 0.53,
+      "name": "紫羚",
+      "text": "紫羚栖息在林中和林缘。$(l:the_world/climate#temperature)温度$()不低于 15°C，$(l:the_world/climate#rainfall)地下水$()在 230 到 500mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:grouse",
+      "scale": 0.7,
+      "text": "松鸡生活在$(l:the_world/climate#temperature)温度$()为 -12 到 13°C、$(l:the_world/climate#rainfall)地下水$()在 150 到 400mm 之间的地区。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pheasant",
+      "scale": 0.7,
+      "text": "在林缘或林子里找雉鸡。$(l:the_world/climate#temperature)温度$()在 -5 到 17°C，$(l:the_world/climate#rainfall)地下水$()在 100 到 300mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turkey",
+      "scale": 0.38,
+      "text": "火鸡在开阔地和林子里都能找到，最密的树林除外。$(l:the_world/climate#temperature)温度$()在 0 到 17°C，$(l:the_world/climate#rainfall)地下水$()在 250 到 450mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peafowl",
+      "scale": 0.28,
+      "name": "孔雀",
+      "text": "找孔雀得往林子里走，光在林缘转悠可不够。$(l:the_world/climate#temperature)温度$()不低于 14°C，$(l:the_world/climate#rainfall)地下水$()在 190 到 500mm 之间。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:armadillo",
+      "scale": 0.7,
+      "name": "犰狳",
+      "text": "犰狳每 30 小时脱落一次鳞甲。它可以在$(l:core_mechanics/climate#temperature)温度$()不低于 12°C、$(l:core_mechanics/climate#rainfall)地下水$()在 100 到 400mm 之间的地区找到。"
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aquatic",
+      "text": "$(thing)水生生物$()是一大类包含了多种习性迥异的生物的类别。可以大致分为几小类：$(thing)滩涂动物$()、$(thing)鱼类$()、$(thing)贝壳类$()、或$(thing)大型海洋生物$()。",
+      "title": "海洋生物"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)滩涂动物$()常在海岸边出没。它们有时下水游泳，有时上岸闲逛。它们天性好奇，会跟着玩家走，但无法驯服。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:penguin",
+      "scale": 0.7,
+      "name": "企鹅",
+      "text": "在海滩、冰盖边缘和海冰上找企鹅。$(l:the_world/climate#temperature)温度$()不高于 -11°C，$(l:the_world/climate#rainfall)地下水$()至少 75mm。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:leopard_seal",
+      "scale": 0.32,
+      "name": "豹斑海豹",
+      "text": "豹斑海豹常在海滩、冰盖边缘和海冰上出没。$(l:the_world/climate#temperature)温度$()不高于 -9°C，$(l:the_world/climate#rainfall)地下水$()至少 105mm。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:turtle",
+      "scale": 0.43,
+      "name": "海龟",
+      "text": "海龟喜欢暖和的海岸。$(l:the_world/climate#temperature)温度$()不低于 21°C，$(l:the_world/climate#rainfall)地下水$()至少 250mm。"
+    },
+    {
+      "type": "patchouli:empty"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "大多数$(thing)鱼$()都能$(l:food/fishing)钓起来$()。$(br2)从三文鱼到红腹食人鱼，这些淡水鱼只在北半球的 5 到 10 月、南半球的 11 月到次年 4 月自然生成。$(br)下文提到的降雨量都看年平均值，不加基础地下水。",
+      "title": "鱼类"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:cod",
+      "scale": 0.7,
+      "name": "鳕鱼",
+      "text": "鳕鱼生活在$(l:the_world/climate#temperature)温度$()不高于 18°C 的寒冷海洋中，生成处至少比海平面低 5 格。它们可以被钓起来。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pufferfish",
+      "scale": 0.7,
+      "name": "河豚",
+      "text": "河豚生活在$(l:the_world/climate#temperature)温度$()不低于 10°C 的海洋中，生成处至少比海平面低 3 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:jellyfish",
+      "scale": 0.7,
+      "name": "水母",
+      "text": "水母生活在$(l:the_world/climate#temperature)温度$()不低于 18°C 的温暖海洋中，生成处至少比海平面低 3 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tropical_fish",
+      "scale": 0.7,
+      "name": "热带鱼",
+      "text": "热带鱼生活在$(l:the_world/climate#temperature)温度$()不低于 18°C 的温暖海洋中，生成处至少比海平面低 3 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:salmon",
+      "scale": 0.43,
+      "name": "三文鱼",
+      "text": "三文鱼生活在$(l:the_world/climate#temperature)温度$()为 -8 到 12°C、降雨量在 250 到 500mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:rainbow_trout",
+      "scale": 0.7,
+      "name": "虹鳟",
+      "text": "虹鳟生活在$(l:core_mechanics/climate#temperature)温度$()不低于 -12°C 且不高于 10°C、降雨量至少 150mm的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lake_trout",
+      "scale": 0.7,
+      "name": "湖鳟",
+      "text": "湖鳟生活在$(l:core_mechanics/climate#temperature)温度$()不低于 -5°C 且不高于 15°C、降雨量至少 250mm的湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:largemouth_bass",
+      "scale": 0.7,
+      "name": "大嘴鲈鱼",
+      "text": "大嘴鲈鱼生活在$(l:core_mechanics/climate#temperature)温度$()为 -14 到 16°C、降雨量在 200 到 500mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:smallmouth_bass",
+      "scale": 0.7,
+      "name": "小口黑鲈",
+      "text": "小口黑鲈生活在$(l:core_mechanics/climate#temperature)温度$()为 -14 到 16°C、降雨量不超过 300mm 的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crappie",
+      "scale": 0.7,
+      "name": "莓鲈",
+      "text": "莓鲈生活在$(l:core_mechanics/climate#temperature)温度$()不低于 -10°C 且不高于 20°C的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:bluegill",
+      "scale": 0.7,
+      "name": "蓝鳃鱼",
+      "text": "蓝鳃鱼生活在$(l:the_world/climate#temperature)温度$()为 -10 到 15°C 的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:northern_pike",
+      "scale": 0.6,
+      "name": "白斑狗鱼",
+      "text": "白斑狗鱼生活在$(l:core_mechanics/climate#temperature)温度$()为 -14 到 -5°C、降雨量在 150 到 400mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:peacock_bass",
+      "scale": 0.7,
+      "name": "眼斑孔雀鲈",
+      "text": "眼斑孔雀鲈生活在$(l:core_mechanics/climate#temperature)温度$()不低于 12°C 且不高于 25°C、降雨量在 200 到 400mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:arctic_char",
+      "scale": 0.7,
+      "name": "北极红点鲑",
+      "text": "北极红点鲑生活在$(l:core_mechanics/climate#temperature)温度$()不低于 -20°C 且不高于 -8°C、降雨量在 150 到 400mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:muksun",
+      "scale": 0.7,
+      "name": "宽鼻白鲑",
+      "text": "宽鼻白鲑生活在$(l:core_mechanics/climate#temperature)温度$()为 -20 到 -10°C、降雨量在 250 到 500mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:burbot",
+      "scale": 0.7,
+      "name": "江鳕",
+      "text": "江鳕生活在$(l:core_mechanics/climate#temperature)温度$()为 -16 到 -9°C、降雨量不超过 350mm 的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:tilapia",
+      "scale": 0.7,
+      "name": "罗非鱼",
+      "text": "罗非鱼生活在$(l:core_mechanics/climate#temperature)温度$()为 10 到 32°C、降雨量不超过 300mm 的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:spotted_gudgeon",
+      "scale": 0.7,
+      "name": "斑点鮈",
+      "text": "斑点鮈生活在$(l:core_mechanics/climate#temperature)温度$()为 6 到 24°C、降雨量不超过 250mm 的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:pacu",
+      "scale": 0.7,
+      "name": "巨脂鲤",
+      "text": "巨脂鲤生活在$(l:core_mechanics/climate#temperature)温度$()为 20 到 35°C、降雨量在 200 到 500mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:red_piranha",
+      "scale": 0.7,
+      "name": "红腹食人鱼",
+      "text": "红腹食人鱼生活在$(l:core_mechanics/climate#temperature)温度$()为 22 到 35°C、降雨量在 300 到 500mm 之间的河流或湖泊中。"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "shellfish",
+      "text": "$(thing)贝类$()是生活在水底的小动物。它们不能被钓起来，但会掉落可以食用或制成$(l:metalworking/flux)助焊剂$()的壳。贝类可以作为钓鱼所需的$(l:food/fishing)诱饵$()。",
+      "title": "贝类"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:isopod",
+      "scale": 0.7,
+      "name": "等足虫",
+      "text": "等足虫生活在$(l:the_world/climate#temperature)温度$()不高于 14°C 的深海中，生成处至少比海平面低 20 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:lobster",
+      "scale": 0.7,
+      "name": "龙虾",
+      "text": "龙虾生活在$(l:the_world/climate#temperature)温度$()不高于 21°C 的海洋中，生成处至少比海平面低 1 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:crayfish",
+      "scale": 0.7,
+      "name": "小龙虾",
+      "text": "小龙虾和龙虾类似，不过它们生活在河流和湖泊中。$(l:the_world/climate#temperature)温度$()不低于 5°C，$(l:the_world/climate#rainfall)地下水$()至少 125mm，生成处至少比海平面低 2 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:horseshoe_crab",
+      "scale": 0.7,
+      "name": "马蹄蟹",
+      "text": "马蹄蟹生活在$(l:the_world/climate#temperature)温度$()为 10 到 21°C、$(l:the_world/climate#rainfall)地下水$()不超过 400mm 的海洋中，生成处至少比海平面低 1 格。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)大型海洋生物$()只生活在巨大水体中。它们中的有些会捕猎其他鱼类。它们会掉落能制作成灯油的$(l:mechanics/lamps#tallow)鲸脂$()。",
+      "title": "大型海洋生物"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:orca",
+      "scale": 0.21,
+      "name": "逆戟鲸",
+      "text": "逆戟鲸生活在$(l:the_world/climate#temperature)温度$()不高于 19°C、$(l:the_world/climate#rainfall)地下水$()至少 100mm 的海洋中，生成处至少比海平面低 6 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:dolphin",
+      "scale": 0.4,
+      "name": "海豚",
+      "text": "海豚生活在$(l:the_world/climate#temperature)温度$()不低于 10°C、$(l:the_world/climate#rainfall)地下水$()至少 200mm 的海洋中，生成处至少比海平面低 6 格。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "tfc:manatee",
+      "scale": 0.25,
+      "name": "海牛",
+      "text": "海牛生活在$(l:the_world/climate#temperature)温度$()不低于 20°C、$(l:the_world/climate#rainfall)地下水$()至少 300mm 的温暖湖泊中。它们生成的位置至少要比海平面低 3 格。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "鱿鱼在海里生成，至少要比海平面低 15 格。它们会掉落$(thing)墨囊$()，并给靠得太近的玩家喷上一脸墨水。传言，那些在地下洞穴湖中生活的鱿鱼有一些奇怪的特性。",
+      "title": "鱿鱼"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

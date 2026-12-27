@@ -1,0 +1,48 @@
+{
+  "name": "Trilladora",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:thresher",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            "MHM",
+            "   "
+          ],
+          [
+            "MMM",
+            "LLR",
+            "MLM"
+          ],
+          [
+            "MLM",
+            "M0M",
+            "MMM"
+          ]
+        ],
+        "mapping": {
+          "M": "immersiveengineering:sheetmetal_steel",
+          "L": "immersiveengineering:light_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "H": "minecraft:hopper",
+          "0": "immersiveengineering:light_engineering"
+        }
+      },
+      "name": "Trilladora",
+      "text": "Con el martillo del ingeniero, $(item)haz clic derecho$() en el $(thing)bloque de ingeniería ligera$() de la capa central, en el lado opuesto a la chapa de acero.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)trilladora$() usa energía mecánica para girar los cilindros que separan el grano de la paja.$(br2)Cárgala por arriba con una tolva, un ducto o una cinta transportadora de descarga.$(br2)Consumo por defecto: 80IF/t."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "advancedtfctech:thresher": 0
+  }
+}

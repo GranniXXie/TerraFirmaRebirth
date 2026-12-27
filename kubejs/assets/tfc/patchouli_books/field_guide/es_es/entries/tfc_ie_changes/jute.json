@@ -1,0 +1,22 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Yute",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:jute_fiber",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:jute_fiber",
+      "title": "Yute",
+      "link_recipes": false,
+      "text": "El cáñamo industrial tiene sus ventajas, pero hoy toca hablar del $(thing)yute$(). Sus semillas sirven para producir $(thing)biodiésel$(). Con la $(thing)fibra de yute$() puedes tejer $(thing)arpillera$(), que sustituye a la tela resistente. Cosecha $(l:the_world/wild_crops)yute salvaje$() para conseguir semillas."
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "recipe": "tfc:loom/burlap_cloth",
+      "text": "La $(thing)arpillera$() es un tejido resistente de $(thing)fibra de yute$(). Con ella puedes fabricar $(thing)molinos de viento mejorados$(), $(thing)globos$() o un $(thing)cojín de salto$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

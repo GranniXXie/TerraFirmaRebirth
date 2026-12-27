@@ -1,0 +1,52 @@
+{
+  "name": "Mesa de costura",
+  "category": "tfc:crafting",
+  "icon": "tfc:wood/sewing_table/oak",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En la $(thing)mesa de costura$() haces diseños de estandarte y plantillas de herrería. Usa $(l:crafting/weaving#wool_cloth)paño de lana$(), $(l:crafting/weaving#burlap_cloth)arpillera$(), hilo o hilo de lana y una aguja."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/bone_needle",
+      "text": "Haz una aguja de coser con un hueso."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/sewing_table/oak",
+      "text": "Haz la mesa de costura con madera, cuero y tijeras."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La mesa de costura funciona como la de trabajo. Si te equivocas, cierra la interfaz y recuperarás los materiales. Abre el recetario y elige una receta. En la superficie de trabajo verás pequeñas marcas que indican los pasos que debes seguir."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/sewing_table.png"
+      ],
+      "text": "Pantalla de costura.",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A la izquierda van el hilo y la aguja. En las dos casillas inferiores puedes poner arpillera y paño de lana en cualquier combinación. Cuando aparezca el resultado a la derecha, recógelo para terminar la labor y gastar los materiales."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada paño te da 8 cuadrados de esa tela y cada hilo de lana, 16 puntadas. Elige una receta y usa los botones de arriba a la derecha para colocar los cuadrados y coserlos según la guía. Para deshacer puntadas o quitar cuadrados de tela, selecciona la «X» roja y haz clic donde quieras corregir la labor. Deshacer una puntada gasta tanto hilo como darla."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:loom",
+      "text": "Fabrica un telar para aplicar los diseños a los estandartes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para saber cómo usar las plantillas de herrería, consulta $(l:mechanics/armor_trims)Adornos de armadura$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8
+}

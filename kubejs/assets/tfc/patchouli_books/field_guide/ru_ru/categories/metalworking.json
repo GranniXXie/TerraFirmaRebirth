@@ -1,0 +1,6 @@
+{
+  "name": "Обработка металлов",
+  "description": "Обработка металлов и сплавов от бронзы до стали.",
+  "icon": "tfc:metal/anvil/bronze",
+  "sortnum": 3
+}

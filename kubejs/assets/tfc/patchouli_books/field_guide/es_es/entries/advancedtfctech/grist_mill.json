@@ -1,0 +1,54 @@
+{
+  "name": "Molino de grano",
+  "category": "tfc:advancedtfctech",
+  "icon": "advancedtfctech:grist_mill",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " H ",
+            "   ",
+            "   "
+          ],
+          [
+            " L ",
+            "RLM",
+            "mTm",
+            "mLm"
+          ],
+          [
+            "SMS",
+            "S0L",
+            "SSS",
+            "SMS"
+          ]
+        ],
+        "mapping": {
+          "S": "immersiveengineering:steel_scaffolding_standard",
+          "M": "immersiveengineering:sheetmetal_steel",
+          "m": "immersiveengineering:slab_sheetmetal_steel",
+          "T": "immersiveengineering:storage_steel",
+          "L": "immersiveengineering:light_engineering",
+          "R": "immersiveengineering:rs_engineering",
+          "H": "minecraft:hopper",
+          "0": "immersiveengineering:steel_scaffolding_standard"
+        }
+      },
+      "name": "Molino de grano",
+      "text": "Con el martillo del ingeniero, $(item)haz clic derecho$() en el $(thing)bloque de acero$() desde el lado opuesto al bloque de ingeniería de redstone.",
+      "enable_visualize": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)molino de grano$() muele el grano crudo para obtener harina.$(br2)Introduce el grano por arriba con una tolva, un ducto o una cinta transportadora de descarga.$(br2)Consumo por defecto: 80IF/t."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "advancedtfctech:grist_mill": 0
+  }
+}

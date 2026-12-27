@@ -18,7 +18,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "firmalife:crafting/spice/allspice",
-      "text": "Busca $(l:firmalife/herbs_and_spices)pimienta de Jamaica$() en zonas cálidas y húmedas. Córtala con un cuchillo y combina la especia con harina para obtener $(thing)harina especiada$()."
+      "text": "Busca $(l:firmalife/herbs_and_spices)la planta de pimienta de Jamaica (Pimento)$() en zonas cálidas y húmedas. Córtala con un cuchillo y combina la especia resultante (Allspice) con harina para obtener $(thing)harina especiada$()."
     },
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,111 @@
+{
+  "name": "Yunques",
+  "category": "tfc:metalworking",
+  "icon": "tfc:metal/anvil/copper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En el yunque puedes dar forma a los lingotes y soldarlos.$(br2)Al $(l:metalworking/anvils#working)forjar$(), transformas una pieza de metal en otra. Al $(l:metalworking/anvils#welding)soldar$(), unes dos piezas de metal en una sola."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "#tfc:anvils"
+        }
+      },
+      "name": "",
+      "text": "Todos los tipos de yunques metálicos.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/anvil/copper",
+      "text": "Cada yunque metálico se fabrica con $(thing)lingotes dobles$() de ese metal. Para obtener los de tu primer yunque, tendrás que $(l:metalworking/anvils#welding)soldar$() lingotes de dos en dos en un $(l:getting_started/primitive_anvils)yunque de piedra$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "tiers",
+      "text": "El $(thing)nivel$() del yunque determina qué metales admite. Puedes forjar los de su nivel y soldar incluso los del nivel siguiente.$(br)$(li)$(bold)Nivel 0$(): Yunque de piedra$(li)$(bold)Nivel I$(): Cobre$(li)$(bold)Nivel II$(): Bronce de bismuto, bronce negro, bronce$(li)$(bold)Nivel III$(): Hierro forjado$(li)$(bold)Nivel IV$(): Acero$(li)$(bold)Nivel V$(): Acero negro$(li)$(bold)Nivel VI$(): Acero rojo, acero azul"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "working",
+      "text": "Usa el yunque para abrir la interfaz que ves a la derecha. A la izquierda hay dos ranuras de entrada. Para forjar, coloca la pieza en la ranura derecha de esas dos. Pon el martillo en su ranura, a la derecha del yunque, $(bold)o$() sujétalo en la mano principal. El martillo se desgasta al forjar.",
+      "title": "Forja"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/anvil_empty.png"
+      ],
+      "text": "Interfaz del yunque.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Elige el $(thing)plano$() de la pieza que quieres fabricar. Pulsa $(item)$(k:key.attack)$() sobre el botón del pergamino y elige una pieza. Volverás a la pantalla del yunque. El pergamino mostrará la pieza elegida y aparecerán las $(thing)reglas$() y el $(thing)objetivo$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/anvil_in_use.png"
+      ],
+      "text": "Tras elegir el plano de un pico.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En la barra central, la flecha $(2)verde$() indica tu progreso y la $(4)roja$() marca el objetivo. Haz que coincidan.$(br2)Usa los botones de acción $(2)verdes$() y $(4)rojos$(). Cada acción desplaza la flecha de progreso una distancia distinta.",
+      "title": "Objetivos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las acciones $(2)verdes$() siempre mueven el indicador a la $(bold)derecha$() y las $(4)rojas$(), a la $(bold)izquierda$(). Si el indicador se sale de la barra de progreso, habrás trabajado la pieza en exceso y perderás el lingote. Además, debes cumplir las $(thing)reglas$()..."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)reglas$() son los dos o tres iconos de la parte superior del menú del yunque. Indican qué acciones debes realizar y cuándo. Por ejemplo, si ves $(2)Doblar en penúltimo lugar$(), tu penúltima acción $(bold)debe$() ser $(2)Doblar$().",
+      "title": "Reglas de forja"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bajo las reglas verás tus tres últimas acciones. Cuando cumples una regla, su borde se vuelve verde. Cumple todas para terminar la pieza.$(br2)Vigila también la $(l:core_mechanics/heating)temperatura$() de la pieza. Solo puedes trabajar el metal cuando esté lo bastante caliente y la descripción indique «Se puede trabajar». Puedes sacar la pieza y recalentarla en plena forja."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dar forma a una pieza puede llevar muchos pasos, pero ahorrarlos tiene premio. Algunas piezas, como las cabezas de herramientas, reciben una bonificación de forja si las terminas en pocos pasos. Cuantos menos necesites, mayor será la bonificación. La herramienta que fabriques la hereda. Por ejemplo, el pico recibe la de su cabeza.",
+      "title": "Bonificaciones de forja"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/pickaxe/wrought_iron[tfc:forging_bonus={type:\"perfect\"}]",
+      "title": "Forja perfecta",
+      "link_recipes": false,
+      "text": "Hay cuatro niveles de bonificación de forja:$(li)Forja deficiente$(li)Buena forja$(li)Forja experta$(li)Forja perfecta$(br2)Según la herramienta, puede durar más, minar más rápido, infligir más daño en combate o combinar varias de estas ventajas."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "welding",
+      "text": "Al soldar, unes dos piezas para crear una nueva. El proceso es el mismo en un $(l:getting_started/primitive_anvils)yunque de piedra$() que en uno de metal.$(br2)Primero, coloca ambas piezas en el yunque. Úsalas directamente sobre él o abre su menú y ponlas en las dos ranuras del extremo izquierdo.",
+      "title": "Soldadura"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon también al menos una unidad de $(l:metalworking/flux)fundente$() en el yunque. Cuando ambas piezas estén $(l:core_mechanics/heating)lo bastante calientes$() y su descripción indique «Se puede soldar», usa cualquier $(thing)martillo$() sobre el yunque. Oirás un martillazo y las piezas quedarán soldadas. Para retirar la pieza, pulsa $(item)$(k:key.use)$() sobre el yunque con la mano vacía."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "tag:tfc:anvils": 0
+  }
+}

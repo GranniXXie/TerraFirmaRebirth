@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Cut papyrus into strips, soak them in a barrel of fresh water and weave them. Check the recipe viewer for finishing unrefined paper. Parchment is an alternative."
+      "text": "Cut papyrus into strips and seal them in a barrel of fresh water. Weave four soaked strips into unrefined paper, then scrape it to make paper. Parchment is an alternative."
     },
     {
       "type": "patchouli:crafting",
@@ -34,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Use pumice, a hammer and scraped hide, then lime powder, flour and a fresh egg. Take paper to a $(l:firmapost/post_box)post box$() to mail letters.",
+      "text": "Use pumice, a hammer and scraped hide, then lime, fresh flour and a fresh egg. Take paper to a $(l:firmapost/post_box)post box$() to mail letters.",
       "anchor": "parchment"
     },
     {

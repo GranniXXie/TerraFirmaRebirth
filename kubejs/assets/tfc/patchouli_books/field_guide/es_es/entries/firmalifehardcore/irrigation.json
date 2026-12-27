@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "La $(thing)estación de bombeo$() almacena agua. Colócala sobre una fuente de agua y conecta el eje. A más velocidad, antes se llena.$(br2)Parte de 500 mB. Cada $(thing)depósito de riego$() apilado justo encima añade 500 mB, hasta 3 depósitos y 2000 mB en total.$(br2)Comprueba la reserva antes de revisar $(l:firmalife/irrigation)tubos y aspersores$()."
+      "text": "La $(thing)estación de bombeo$() almacena agua. Colócala justo sobre una fuente de agua dulce y conecta el eje. A más velocidad, antes se llena.$(br2)Parte de 500 mB. Cada $(thing)depósito de riego$() apilado justo encima añade 500 mB, hasta 3 depósitos y 2000 mB en total.$(br2)Comprueba la reserva antes de revisar $(l:firmalife/irrigation)tubos y aspersores$()."
     },
     {
       "type": "patchouli:text",

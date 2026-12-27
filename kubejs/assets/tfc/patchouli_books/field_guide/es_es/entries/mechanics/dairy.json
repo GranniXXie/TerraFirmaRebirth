@@ -1,0 +1,13 @@
+{
+  "name": "Productos lácteos",
+  "category": "tfc:mechanics",
+  "icon": "tfc:textures/item/food/cheese.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/cheese)Consulta la entrada de Firmalife para ver la información correcta.$()",
+      "title": "Lácteos"
+    }
+  ],
+  "read_by_default": true
+}

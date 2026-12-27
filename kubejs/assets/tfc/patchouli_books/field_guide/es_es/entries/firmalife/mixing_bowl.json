@@ -1,0 +1,18 @@
+{
+  "name": "Cuenco para mezclar",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:mixing_bowl",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mezcla objetos y líquidos en el cuenco. Pulsa $(item)$(k:key.use)$() sobre él con una $(thing)cuchara$() en la mano para colocarla y poder usarlo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmalife:crafting/mixing_bowl",
+      "text": "Necesitas una $(thing)cuchara$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 20
+}

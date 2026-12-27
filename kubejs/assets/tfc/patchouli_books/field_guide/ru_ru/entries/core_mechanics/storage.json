@@ -1,0 +1,58 @@
+{
+  "name": "Хранение",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:wood/chest/oak",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Место в инвентаре ограничено. Хранить вещи в порядке помогут $(thing)сундуки$(), $(thing)ящики$(), $(thing)стеллажи для инструментов$(), $(thing)полки$() и $(thing)корзины$().$(br2)От $(l:core_mechanics/size_and_weight)размера предмета ⇲$() зависит, в какие контейнеры он поместится."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/chest/oak",
+      "text": "$(thing)Сундук$() — простейший блок для хранения вещей. Сделайте его из $(thing)пиломатериалов$() одной породы."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В $(thing)сундуке$() 18 ячеек. $(br2)В него помещаются предметы размером до «$(thing)Большой$()» включительно. Предметы размера «$(thing)Очень большой$()», например $(thing)брёвна$(), придётся хранить иначе.",
+      "title": "Сундуки"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/trapped_chest/oak",
+      "text": "$(thing)Сундук-ловушка$() хранит вещи как обычный сундук, но, пока он открыт, подаёт сигнал $(thing)редстоуна$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/crate/oak",
+      "text": "$(thing)Ящик$() вмещает до 36 стопок предметов одного вида. Максимальный размер предмета — «$(thing)Большой$()»."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Возьмите предметы в руку и нажмите $(item)$(k:key.use)$() на ящике, чтобы положить их внутрь. С пустой рукой нажмите $(item)$(k:key.use)$(), чтобы забрать одну стопку. Если при этом удерживать $(item)$(k:key.sneak)$(), вы заберёте всё сразу.",
+      "title": "Ящики"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/tool_rack/oak",
+      "text": "Закрепите $(thing)стеллаж для инструментов$() на боковой грани твёрдого блока. Чтобы повесить или снять инструмент, нажмите $(item)$(k:key.use)$(). На стеллаж можно вешать только инструменты."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/shelf/oak",
+      "text": "$(thing)Полки$() крепятся к сплошным стенам. Чтобы поставить на полку предмет, в том числе банку, щёлкните им по полке. Это можно сделать и снизу."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы $(thing)еда$() медленнее $(l:food/decay)портилась$(), храните её в $(thing)сосудах$(). Подробнее в разделах$(br)$(li)$(l:food/decay#small_vessels)Малые сосуды$()$(li)$(l:food/decay#large_vessels)Большие сосуды$()",
+      "title": "Сосуды"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/basket",
+      "text": "$(thing)Корзины$() вмещают до 64 предметов. Чтобы положить или вынуть предмет, наведите его на корзину и нажмите $(item)$(k:key.use)$(). Крупные предметы занимают больше места."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6
+}

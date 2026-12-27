@@ -1,0 +1,86 @@
+{
+  "name": "Tejido",
+  "category": "tfc:crafting",
+  "icon": "tfc:spindle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Tejer$() consiste en entrelazar distintos tipos de hilo para hacer $(thing)tela$(). El último paso se hace en un $(thing)telar$(). Para tejer la $(thing)lana$() de los $(l:food/animal_husbandry#wooly_animals)animales lanudos$(), primero necesitas un $(thing)husillo$() para obtener $(thing)hilo de lana$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:knapping/ceramic/unfired_spindle_head",
+      "text": "Moldea la $(thing)cabeza de husillo sin cocer$() con arcilla. Al $(l:core_mechanics/heating)cocerla$() obtendrás una $(thing)cabeza de husillo$(). Combínala con un $(thing)palo$() para montar el husillo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wool_yarn",
+      "text": "Combina $(thing)lana$() con un husillo para obtener $(thing)hilo de lana$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/loom/acacia",
+      "text": "Para hacer un telar solo necesitas $(thing)madera aserrada$() y un $(thing)palo$()."
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "anchor": "wool_cloth",
+      "recipe": "tfc:loom/wool_cloth",
+      "text": "Para un $(thing)paño de lana$() necesitas 16 $(thing)hilos de lana$(). Pulsa $(item)$(k:key.use)$() para añadirlos al telar. Mantén pulsado $(item)$(k:key.use)$() para tejer. Al terminar, pulsa $(item)$(k:key.use)$() para recoger el paño."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/loom_empty.png",
+        "tfc:textures/gui/book/tutorial/loom_full.png",
+        "tfc:textures/gui/book/tutorial/loom_working.png",
+        "tfc:textures/gui/book/tutorial/loom_done.png"
+      ],
+      "text": "Fases del tejido en el telar.",
+      "border": true
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "recipe": "tfc:loom/white_wool",
+      "text": "Vuelve a tejer el $(thing)paño de lana$() para hacer $(thing)bloques de lana$(). Puedes $(l:mechanics/dye)teñirlos$()."
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "recipe": "tfc:loom/silk_cloth",
+      "text": "Teje $(thing)paño de seda$() en el telar con $(thing)hilo$(). A veces puede sustituir al paño de lana."
+    },
+    {
+      "type": "tfc:loom_recipe",
+      "anchor": "burlap_cloth",
+      "recipe": "tfc:loom/burlap_cloth",
+      "text": "La $(thing)arpillera$() se teje con $(l:food/crops#jute)fibra de yute$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:light_blue_bed",
+      "recipe2": "minecraft:painting"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "power_loom",
+      "recipe": "tfc:crafting/power_loom",
+      "text": "Puedes automatizar el tejido con $(l:mechanics/mechanical_power#quern)energía mecánica$() y un $(thing)telar de eje de madera$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tanto en el telar normal como en el mecánico puedes poner tolvas a los lados para introducir material y debajo para extraer el producto. Conecta un $(thing)eje$() de madera al lado derecho del telar mecánico. Cárgalo como de costumbre y tejerá poco a poco. No se puede accionar a mano."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "tfc:spindle": 1,
+    "tfc:wool": 2,
+    "tag:tfc:looms": 3,
+    "tfc:wool_cloth": 4,
+    "minecraft:white_wool": 6,
+    "tfc:silk_cloth": 7,
+    "tfc:burlap_cloth": 8,
+    "tfc:power_loom": 10
+  }
+}

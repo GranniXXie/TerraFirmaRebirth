@@ -53,7 +53,7 @@
     {
       "type": "patchouli:text",
       "anchor": "tallow",
-      "text": "想用$(thing)蜡脂$()点灯？往$(l:food/pot)陶锅$()里倒 1000 mB 淡水，加 5 份鲸脂，烧到 600°C。煮好能舀出 1000 mB 蜡脂。$(br2)同样多的橄榄油能亮三倍久。蜡脂还可以做$(l:core_mechanics/lighting#candles)蜡烛$()。"
+      "text": "想用$(thing)蜡脂$()点灯？往$(l:food/pot)陶锅$()里倒 1000 mB 淡水，加 5 份鲸脂，锅温保持高于 600°C。煮好能舀出 1000 mB 蜡脂。$(br2)同样多的橄榄油能亮三倍久。蜡脂还可以做$(l:core_mechanics/lighting#candles)蜡烛$()。"
     },
     {
       "type": "tfc:multimultiblock",

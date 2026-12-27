@@ -5,12 +5,12 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(thing)FirmaLife HardCore$() detects enclosed rooms. $(l)No Climate Station needed.$() A cellar's base is 4°C. Avoid a large skylight or the $(l:firmalifehardcore/greenhouse)greenhouse$() base may apply.$(br2)Indoor = base + (outdoor − base) × (1 − average resistance).$(br2)Higher resistance brings the room closer to its base, not always colder."
+      "text": "$(thing)FirmaLife HardCore$() detects enclosed rooms. $(l)No Climate Station needed.$() A cellar's base is 4°C. Avoid a large skylight or the $(l:firmalifehardcore/greenhouse)greenhouse$() base may apply.$(br2)Indoor = base + (outdoor − base) × (1 − average resistance) − cooling from blue ice.$(br2)Higher resistance brings the room closer to its base, not always colder."
     },
     {
       "type": "patchouli:text",
       "title": "Thermal Resistance",
-      "text": "$(thing)0.75$() Sealed bricks.$(br)$(thing)0.55$() Mud bricks, reinforced soil, stone, cobble, dirt, grass, planks, logs.$(br)$(thing)0.25$() Glass, panes, metal blocks, irrigation tanks.$(br2)A Sealed Brick Door rates 0.55. $(l:firmalife/cellar)Two in a row$() give ×4 door resistance. Wooden doors add none."
+      "text": "$(thing)0.75$() Sealed bricks.$(br)$(thing)0.55$() Mud bricks, reinforced soil, stone, cobble, dirt, grass, planks, logs.$(br)$(thing)0.25$() Glass, panes, metal blocks, irrigation tanks.$(br2)A Sealed Brick Door rates 0.55. $(l:firmalife/cellar)Two doors placed directly one behind the other$() give ×4 door resistance. Wooden doors add none."
     },
     {
       "type": "patchouli:text",

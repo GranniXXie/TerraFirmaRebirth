@@ -79,7 +79,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "¿Sin $(l:firmalife/beekeeping)cera$()? Usa tablones, piedra o adobe. La puerta de roble cierra la bodega, pero no aísla.$(br2)Pon la $(thing)puerta de ladrillos sellados$() por dentro y la de roble justo detrás, por fuera. En paralelo no hay mejora.$(br2)Aquí puedes $(l:firmalife/cheese#aging)madurar queso$()."
+      "text": "¿Sin $(l:firmalife/beekeeping)cera$()? Usa tablones, piedra o adobe. La puerta de roble cierra la bodega, pero no aísla.$(br2)Pon la $(thing)puerta de ladrillos sellados$() por dentro y la de roble justo detrás, por fuera. Así se cuadruplica la resistencia de la puerta. Una al lado de otra, no.$(br2)Aquí puedes $(l:firmalife/cheese#aging)madurar queso$()."
     },
     {
       "type": "patchouli:text",

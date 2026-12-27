@@ -1,0 +1,14 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "¿Qué mueve la dinamo?",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:dynamo",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Conecta la dinamo a un molino de viento o a una rueda hidráulica de TFC para generar electricidad.$(br)Cuestan menos que los de IE, pero dan menos potencia."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 13
+}

@@ -18,13 +18,13 @@
     {
       "type": "patchouli:crafting",
       "title": "El aparejo",
-      "text": "Hueso y pedernal dan dos anzuelos. Agáchate y haz clic derecho. Pon sedal, flotador y anzuelo. Lleva semillas de trigo en la otra mano. Ponte de pie, pulsa el botón derecho y suelta.",
+      "text": "Hueso y pedernal dan dos anzuelos. Agáchate y haz clic derecho. Pon sedal, flotador y anzuelo. Lleva semillas de trigo en la otra mano. De pie, mantén pulsado el botón derecho y suéltalo para lanzar.",
       "recipe": "handson_tfc_fishing:cork_float"
     },
     {
       "type": "patchouli:text",
       "title": "La picada",
-      "text": "Pulsa $(k:key.use) al hundirse el flotador. Si tira a la izquierda, mueve a la derecha. Afloja en rojo y tira de nuevo.$(br2)Combina la caña con fibra de yute o directamente con madera de sauce. Para cebo grande usa un anzuelo de hierro forjado o mejor."
+      "text": "Pulsa $(k:key.use) al hundirse el flotador. Si el pez tira a la izquierda, mueve el ratón a la derecha. Mantén pulsado el botón derecho para recoger el sedal. Si el sedal se pone rojo, suelta el botón y vuelve a recoger cuando recupere su color.$(br2)Combina la caña con fibra de yute o directamente con madera de sauce. Para cebo grande usa un anzuelo de hierro forjado o mejor."
     },
     {
       "type": "patchouli:spotlight",

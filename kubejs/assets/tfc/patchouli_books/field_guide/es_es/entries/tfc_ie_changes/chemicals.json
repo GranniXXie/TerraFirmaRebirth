@@ -17,7 +17,7 @@
     },
     {
       "type": "patchouli:spotlight",
-      "text": "El molino de Create da cuatro polvos por mena de TFC. Muele los trozos de Ore Washing y lava el polvo sucio. Consulta los demás usos en las recetas.",
+      "text": "El molino de Create da cuatro polvos por mena de TFC. Muele los trozos de Ore Washing en el molino manual (Quern) y lava el polvo sucio. Consulta los demás usos en las recetas.",
       "anchor": "sulfur",
       "item": "tfc:powder/sulfur"
     },

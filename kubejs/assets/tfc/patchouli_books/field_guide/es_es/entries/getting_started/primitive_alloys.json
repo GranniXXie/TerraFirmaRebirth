@@ -1,0 +1,75 @@
+{
+  "name": "Aleaciones básicas",
+  "category": "tfc:getting_started",
+  "icon": "tfc:ceramic/ingot_mold[tfc:fluid={id:\"tfc:metal/bronze\",amount:100}]",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)aleaciones$() combinan dos o más metales para obtener otro más resistente. El cobre sirve para las primeras herramientas. El siguiente paso es elegir uno de los tres tipos de $(thing)bronce$(). Cada $(thing)metal$() debe aportar un porcentaje concreto de la mezcla."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al principio puedes hacer aleaciones en un $(thing)recipiente pequeño$(). Sigue los pasos de la $(l:getting_started/finding_ores#casting)fundición$(), pero en vez de usar un solo metal, mete suficientes trozos de cada mineral en la proporción que pide la receta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para obtener 1000 mB de $(thing)bronce$() (a la derecha), necesitas entre 880 y 920 mB de $(thing)cobre$() y entre 80 y 120 mB de $(thing)estaño$().$(br2)Las tres páginas siguientes muestran las recetas de los tres bronces. Todos sirven para hacer herramientas, $(l:mechanics/armor)armaduras$() y otros objetos metálicos. La durabilidad, la eficiencia y el daño de ataque de las herramientas varían un poco según el bronce."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/bronze",
+      "title": "Bronce",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requisitos:$()$(br)$(li)88 - 92 % : $(thing)Cobre$()$(li)8 - 12 % : $(thing)Estaño$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/bismuth_bronze",
+      "title": "Bronce de bismuto",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requisitos:$()$(br)$(li)20 - 30 % : $(thing)Zinc$()$(li)50 - 65 % : $(thing)Cobre$()$(li)10 - 20 % : $(thing)Bismuto$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/black_bronze",
+      "title": "Bronce negro",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requisitos:$()$(br)$(li)50 - 70 % : $(thing)Cobre$()$(li)10 - 25 % : $(thing)Plata$()$(li)10 - 25 % : $(thing)Oro$()$(br2)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)latón$(), el $(thing)oro rosa$() y la $(thing)plata de ley$() no sirven para hacer herramientas.$(br2)Usa $(thing)latón$() en todo tipo de mecanismos, incluidos los de $(l:mechanics/mechanical_power)energía mecánica$().$(br2)El $(thing)oro rosa$() y la $(thing)plata de ley$() se usan para fabricar $(l:metalworking/steel#red_steel)acero rojo$() y $(l:metalworking/steel#blue_steel)acero azul$().",
+      "title": "Otras aleaciones"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "brass",
+      "item": "tfc:metal/ingot/brass",
+      "title": "Latón",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requisitos:$()$(br)$(li)88 - 92 % : $(thing)Cobre$()$(li)8 - 12 % : $(thing)Zinc$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/rose_gold",
+      "title": "Oro rosa",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requisitos:$()$(br)$(li)15 - 30 % : $(thing)Cobre$()$(li)70 - 85 % : $(thing)Oro$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/sterling_silver",
+      "title": "Plata de ley",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requisitos:$()$(br)$(li)20 - 40 % : $(thing)Cobre$()$(li)60 - 80 % : $(thing)Plata$()$(br2)"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "tfc:metal/ingot/bronze": 3,
+    "tfc:metal/ingot/bismuth_bronze": 4,
+    "tfc:metal/ingot/black_bronze": 5,
+    "tfc:metal/ingot/brass": 7
+  }
+}

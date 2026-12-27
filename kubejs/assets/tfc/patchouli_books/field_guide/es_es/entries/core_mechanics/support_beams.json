@@ -1,0 +1,240 @@
+{
+  "name": "Vigas y derrumbes",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:wood/support/oak",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En TerraFirmaCraft, la roca en bruto es inestable y puede $(thing)derrumbarse$(). La $(thing)roca en bruto$(), las $(thing)menas$(), la $(thing)roca lisa$() y las $(thing)agujas de roca$() pueden caerte encima.$(br2)Usa $(thing)vigas de soporte$() para evitar derrumbes.",
+      "title": "Vigas de soporte"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si $(thing)picas roca en bruto$() cerca de $(thing)roca en bruto sin apoyo$(), puedes provocar un derrumbe que arrastre incluso roca que tenía $(thing)apoyo$().$(br2)El techo de las cuevas tiene $(thing)apoyo natural$(). La roca en bruto tiene $(thing)apoyo$() si debajo hay un bloque sólido que no puede derrumbarse. Las $(thing)vigas de soporte$() sostienen zonas amplias."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si se derrumba una $(l:the_world/ores_and_minerals)mena$() con grados de riqueza, pierde un grado. La rica pasa a normal, la normal a pobre y la pobre se convierte en adoquines. Las menas sin grados pasan directamente a adoquines."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Aquí la tierra, el césped, la arcilla, la grava, los adoquines y la arena caen y se deslizan cuesta abajo. Solo puedes apilarlos con apoyo lateral. Los $(l:metalworking/sluices)depósitos de mena$() también se deslizan, pero no pierden calidad."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/support/oak",
+      "title": "Vigas de soporte",
+      "text": "Fabrica $(thing)vigas de soporte$() con una $(thing)sierra$() y $(thing)troncos$() de cualquier tipo.$(br2)Coloca una $(thing)viga$() sobre un bloque sólido para levantar una columna de hasta tres bloques. Sin esa base, se cae."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Usa vigas $(thing)horizontales$() para unir dos $(thing)verticales$() separadas hasta cinco bloques, como en el esquema.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "   ",
+              "CRD",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "GGG",
+              "G0G",
+              "GGG"
+            ],
+            [
+              "   ",
+              "   ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "R": "air",
+            "C": "air",
+            "D": "air",
+            "V": "air",
+            "W": "air",
+            "0": "tfc:rock/raw/andesite",
+            "G": "tfc:rock/raw/andesite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "CRD",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "GGG",
+              "G0G",
+              "GGG"
+            ],
+            [
+              "   ",
+              "   ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "R": "air",
+            "C": "tfc:wood/vertical_support/oak",
+            "D": "air",
+            "V": "tfc:wood/vertical_support/oak",
+            "W": "air",
+            "0": "tfc:rock/raw/andesite",
+            "G": "tfc:rock/raw/andesite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "CRD",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "GGG",
+              "G0G",
+              "GGG"
+            ],
+            [
+              "   ",
+              "   ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "R": "air",
+            "C": "tfc:wood/vertical_support/oak",
+            "D": "tfc:wood/vertical_support/oak",
+            "V": "tfc:wood/vertical_support/oak",
+            "W": "tfc:wood/vertical_support/oak",
+            "0": "tfc:rock/raw/andesite",
+            "G": "tfc:rock/raw/andesite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "CRD",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "GGG",
+              "G0G",
+              "GGG"
+            ],
+            [
+              "   ",
+              "   ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "R": "tfc:wood/horizontal_support/oak[north=true,south=true]",
+            "C": "tfc:wood/vertical_support/oak[south=true]",
+            "D": "tfc:wood/vertical_support/oak[north=true]",
+            "V": "tfc:wood/vertical_support/oak",
+            "W": "tfc:wood/vertical_support/oak",
+            "0": "tfc:rock/raw/andesite",
+            "G": "tfc:rock/raw/andesite"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "   ",
+              "CRD",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "   ",
+              "V W",
+              "   "
+            ],
+            [
+              "GGG",
+              "G0G",
+              "GGG"
+            ],
+            [
+              "   ",
+              "   ",
+              "   "
+            ]
+          ],
+          "mapping": {
+            "R": "tfc:wood/horizontal_support/oak[north=true,south=true]",
+            "C": "tfc:wood/vertical_support/oak[south=true]",
+            "D": "tfc:wood/vertical_support/oak[north=true]",
+            "V": "tfc:wood/vertical_support/oak",
+            "W": "tfc:wood/vertical_support/oak",
+            "0": "tfc:rock/raw/andesite",
+            "G": "tfc:rock/raw/andesite"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Solo las $(thing)vigas horizontales$() dan $(thing)apoyo$() a los bloques cercanos. Todo bloque en un área de $(bold)9 x 5 x 9$() centrada en una de ellas tiene $(thing)apoyo$().$(br2)También sirve un bloque sólido debajo de la roca, como otra roca. Los $(thing)bloques no sólidos$(), como las $(thing)escaleras$() y las $(thing)losas$(), y la $(thing)piedra lisa$() $(bold)no$() sirven de apoyo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al $(l:metalworking/chisel)cincelar$() la $(thing)roca en bruto$(), corres el mismo riesgo de provocar un derrumbe que al picarla.$(br2)$(br2)¡Ojo, chaval! ¡Pica con cuidado!",
+      "title": "Cincelado"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "tag:tfc:support_beams": 0
+  }
+}

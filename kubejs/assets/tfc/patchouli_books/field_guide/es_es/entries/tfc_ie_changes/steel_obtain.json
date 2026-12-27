@@ -1,0 +1,23 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Cómo obtener acero",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "tfc:metal/ingot/steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En TerraFirmaCraft, para obtener un $(l:mechanics/steel)lingote de acero$() tienes que completar todas las etapas de forja, del $(thing)arrabio$() al $(thing)acero$(). Más adelante podrás simplificar el proceso."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersiveengineering:slag",
+      "link_recipes": false,
+      "text": "Puedes obtener $(thing)escoria$() al forjar un $(thing)lingote de arrabio$() para hacer un $(thing)lingote de acero con alto contenido de carbono$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9,
+  "extra_recipe_mappings": {
+    "immersiveengineering:slag": 0
+  }
+}

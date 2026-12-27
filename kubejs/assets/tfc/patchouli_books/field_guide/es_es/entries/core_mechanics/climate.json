@@ -1,0 +1,72 @@
+{
+  "name": "Calendario y clima",
+  "category": "tfc:core_mechanics",
+  "icon": "tfc:textures/gui/book/icons/thermometer.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "calendar",
+      "text": "En TerraFirmaCraft importan tanto el clima como el paso del tiempo. Empecemos por el $(thing)calendario$().$(br2)Pulsa $(item)$(k:key.inventory)$() y abre la pestaña del calendario para consultar la $(thing)estación$(), el $(thing)día$() y la $(thing)fecha$() en cualquier momento."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/calendar.png"
+      ],
+      "text": "Pantalla del calendario",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada estación dura tres meses. Las fechas de abajo corresponden al hemisferio norte. En el sur las estaciones se desplazan seis meses. Allí el invierno empieza en junio.$(br)$(li)$(bold)Primavera$(): marzo - mayo$(li)$(bold)Verano$(): junio - agosto$(li)$(bold)Otoño$(): septiembre - noviembre$(li)$(bold)Invierno$(): diciembre - febrero"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Empiezas el 1 de junio. Cada mes tiene 15 días y el año, 180. Si nadie se salta la noche, un día completo dura unos 24 minutos reales.$(br2)Mira el calendario al cruzar el ecuador. La fecha sigue siendo la misma, pero cambia la estación."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "climate",
+      "text": "La pestaña de $(thing)clima$() del inventario muestra los datos de la zona en la que estás.$(br2)De arriba abajo verás el $(l:https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification)clima local$(), la $(thing)temperatura media anual$(), la temperatura actual, la $(thing)precipitación media anual$(), la precipitación actual, la máxima y el mes en que se alcanza.",
+      "title": "Clima"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/climate.png"
+      ],
+      "text": "Pantalla del clima",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "temperature",
+      "text": "Dos pueblos a la misma latitud pueden tener temperaturas medias distintas. Fíjate al subir una montaña. Cuanto más alto estés, más frío suele hacer.$(br2)Cerca del ecuador hay menos diferencia entre verano e invierno. La temperatura también cambia a lo largo del día.",
+      "title": "Temperatura"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Consulta la temperatura actual en la pestaña de clima. Para medirla en el huerto, apunta al cultivo con una azada.$(br2)En la Edad de hielo, a partir de Y=63 hace 16 °C menos en la superficie. Un día de cada seis llega una ola de frío y la diferencia total es de 22 °C. El efecto disminuye bajo tierra. La media anual se mantiene."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rainfall",
+      "text": "Compara la precipitación media anual en la pestaña de clima. Ir hacia el este no siempre te llevará a un lugar más húmedo.$(br2)El agua subterránea de las tablas suma la lluvia media anual y el aporte local del subsuelo, hasta un máximo de 500 mm. Junto a grandes ríos puede superar la lluvia media anual.",
+      "title": "Precipitaciones"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Junto al máximo verás enero o julio. Compara la precipitación actual con la media anual para saber si estás en la época húmeda o en la seca. En algunos lugares apenas cambia durante el año."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La precipitación media anual va de 0 a 500 mm. El valor actual cambia con las estaciones y puede llegar a 1000 mm incluso en un día despejado. Describe el clima de esta época del año.$(br2)Las precipitaciones influyen en la flora, la fauna y la frecuencia de la lluvia y la nieve."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La lluvia aporta gran parte de la $(l:food/hydration)humedad$() del suelo. Este valor mide con precisión lo húmeda que está la tierra y determina si allí pueden crecer los $(l:food/crops)cultivos$(), los $(l:the_world/wild_fruits#fruit_trees)árboles frutales$() y los $(l:the_world/wild_fruits#tall_bushes)arbustos de bayas$()."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Mesa de escritura",
+  "category": "tfc:crafting",
+  "icon": "minecraft:black_dye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Usa la $(thing)mesa de escritura$() para cambiar el nombre de los objetos. Necesitas $(l:mechanics/dye)tinte negro$(), en su forma habitual o en un cubo de tinte líquido."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:wood/scribing_table/kapok"
+        }
+      },
+      "name": "",
+      "text": "La mesa de escritura.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/scribing_table/birch",
+      "text": "Receta de la mesa de escritura."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/scribing.png"
+      ],
+      "text": "Escribe el nombre arriba. Pon el objeto a la izquierda y el tinte en el centro. Recoge el resultado a la derecha. Si es posible, la mesa solo gasta 250mb de tinte líquido en vez de 1000mb.",
+      "border": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "tag:tfc:scribing_tables": 2
+  }
+}

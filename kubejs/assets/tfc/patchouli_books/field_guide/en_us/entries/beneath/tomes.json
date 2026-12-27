@@ -27,7 +27,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(thing)One offering per use$()$(br2)16–36 cursecoal, raw slime, cursed hide or bones.$(br)3–10 blaze powder, magma cream, quartz, ender pearls or sulfur.$(br)8–13 ghast tears, crying obsidian or blaze rods.$(br)1 wither skull, nether star or red or blue steel ingot."
+      "text": "$(thing)One offering per use$()$(br2)16–36 cursecoal, raw slime, cursed hide or bones.$(br)3–10 blaze powder, magma cream, quartz, ender pearls or sulfur powder.$(br)8–13 ghast tears, crying obsidian or blaze rods.$(br)1 wither skull, nether star or red or blue steel ingot."
     },
     {
       "type": "patchouli:text",

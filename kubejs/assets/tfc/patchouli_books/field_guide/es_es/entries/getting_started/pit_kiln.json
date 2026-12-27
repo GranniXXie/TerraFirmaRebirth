@@ -9,7 +9,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Reúne ocho haces de paja, ocho troncos y un $(l:getting_started/firepit#firestarter)encendedor$().$(br2)Con la arcilla cruda en la mano, apunta al fondo y pulsa $(k:tfc.key.place_block). Coloca las otras piezas a su lado."
+      "text": "Reúne ocho haces de paja, ocho troncos y un $(l:getting_started/firepit#firestarter)iniciador de fuego$().$(br2)Con una pieza sin cocer en la mano, apunta al fondo y pulsa $(k:tfc.key.place_block). Coloca las otras piezas a su lado."
     },
     {
       "type": "patchouli:text",

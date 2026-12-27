@@ -1,0 +1,31 @@
+{
+  "name": "Acero inoxidable",
+  "category": "tfc:firmalife",
+  "icon": "firmalife:metal/ingot/stainless_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)acero inoxidable$() y el $(thing)cromo$() de Firmalife son metales $(thing)del nivel del acero$(). Sirven para construir $(l:firmalife/greenhouse)invernaderos de acero inoxidable$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:metal/ingot/stainless_steel",
+      "title": "Acero inoxidable",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Proporciones:$()$(br)$(li)20 - 30 % : $(thing)Cromo$()$(li)10 - 20 % : $(thing)Níquel$()$(li)60 - 80 % : $(thing)Acero$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmalife:ore/small_chromite",
+      "link_recipes": false,
+      "text": "Funde cromita para obtener cromo. Busca la cromita en rocas $(thing)ígneas intrusivas$() y $(thing)metamórficas$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Granito$()$(li)Diorita$()$(li)Gabro$()$(li)Pizarra$()$(li)Filita$()$(li)Esquisto$()$(li)Gneis$()$(li)Mármol$()",
+      "title": "Rocas con cromo"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 13
+}

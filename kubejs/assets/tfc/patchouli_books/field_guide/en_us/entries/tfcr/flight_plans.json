@@ -33,7 +33,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:projector_screen_locator",
-      "text": "No screen or outside cone? Face the locator straight out of the screen. Aim level at its center. Shrink oversized screens: at most 4096 blocks, ray range 256 blocks."
+      "text": "No screen or outside cone? Face the locator’s mark toward the projector. Aim straight at it from the same height. Shrink oversized screens: at most 4096 blocks, ray range 256 blocks."
     },
     {
       "type": "patchouli:spotlight",

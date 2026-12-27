@@ -1,0 +1,140 @@
+{
+  "name": "Compostador",
+  "category": "tfc:food",
+  "icon": "tfc:textures/gui/book/icons/composter.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para hacer abono, echa al compostador materiales $(2)verdes$() y $(4)marrones$(). Unos aportan más que otros. Pulsa $(item)$(k:key.use)$() para añadir lo que tengas en la mano. En las páginas siguientes verás qué materiales sirven."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/composter",
+      "text": "Para fabricar un compostador solo necesitas $(thing)madera aserrada$() y $(thing)tierra$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con menos de 150mm o más de 350mm de lluvia, el compostador va mucho más despacio. Cuanto más se acerca la lluvia al mínimo o al máximo, más tarda. También tarda más si está en contacto con otro compostador.",
+      "title": "Condiciones de uso"
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "El compostador vacío, en marcha y con el abono listo.",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:composter[stage=0,type=normal]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:composter[stage=8,type=normal]"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:composter[stage=8,type=ready]"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En condiciones normales, el abono tarda $(cfg:composterTicks) en estar listo. Lo sabrás por su color terroso y las partículas grises que salen por arriba. Para recogerlo, con la mano vacía pulsa $(item)$(k:key.use)$() mientras mantienes pulsada la tecla $(item)$(k:key.sneak)$(). Si añades $(c)carne$() o $(c)huesos$(), el abono se pudre, se vuelve rojizo y suelta partículas pestilentes. Se recoge igual, pero si lo aplicas a un cultivo, lo matas al instante."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:composter[stage=8,type=rotten]"
+        }
+      },
+      "name": "Abono podrido",
+      "text": "Un compostador con abono podrido.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:compost_greens/low",
+      "title": "Materiales verdes",
+      "link_recipes": false,
+      "text": "Las plantas aportan poco material $(2)verde$(). Necesitas 16 para completar la parte verde."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:compost_greens/medium",
+      "title": "Materiales verdes",
+      "link_recipes": false,
+      "text": "Los granos de cereal aportan una cantidad intermedia de material $(2)verde$(). Con 8 completas la parte verde."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:compost_greens/high",
+      "title": "Materiales verdes",
+      "link_recipes": false,
+      "text": "Las frutas y verduras aportan mucho material $(2)verde$(). Con 4 completas la parte verde."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:compost_browns/low",
+      "title": "Materiales marrones",
+      "link_recipes": false,
+      "text": "Las plantas altas como el carrizo seco, los helechos arborescentes y las enredaderas aportan poco material $(4)marrón$(), al igual que las hojas caídas. Necesitas 16 para completar la parte marrón."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:compost_browns/medium",
+      "title": "Materiales marrones",
+      "link_recipes": false,
+      "text": "La ceniza de madera y el yute aportan una cantidad intermedia de material $(4)marrón$(). Con 8 completas la parte marrón."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:compost_browns/high",
+      "title": "Materiales marrones",
+      "link_recipes": false,
+      "text": "La hierba muerta, las piñas de pino, el humus y la madera a la deriva aportan mucho material $(4)marrón$(). Con 4 completas la parte marrón."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:compost_poisons",
+      "title": "Qué pudre el abono",
+      "link_recipes": false,
+      "text": "Algunos ingredientes $(c)envenenan$() el abono, entre ellos la $(c)carne$() y los $(c)huesos$(). Si aplicas abono podrido a un cultivo, lo matas al instante."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}

@@ -1,0 +1,37 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/prospector_hammer/bismuth_bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/black_bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/black_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/blue_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/copper": 1,
+    "precisionprospecting:metal/prospector_hammer/red_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/steel": 1,
+    "precisionprospecting:metal/prospector_hammer/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/prospector_hammer/steel",
+  "name": "Молот искателя",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/prospector_hammer/bismuth_bronze",
+      "link_recipe": false,
+      "text": "$(thing)Молот искателя$() работает почти как геологический молоток, но ищет руду лишь в области 13x13x13 с центром в блоке, по которому вы щёлкнули.",
+      "title": "Молот искателя"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/prospector_hammer_head_mold",
+      "text": "Форму для головки можно $(l:getting_started/pottery)вылепить$() из глины по схеме выше. В ней можно $(l:getting_started/finding_ores#casting)отливать$() головки из металлов низких уровней."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/prospector_hammer/wrought_iron",
+      "text": "$(thing)Головку молота искателя$() можно также $(l:mechanics/anvils#working)выковать$() из $(thing)двойного слитка$() любого металла, пригодного для инструментов. Соедините головку с палкой, чтобы получить молот искателя."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}
