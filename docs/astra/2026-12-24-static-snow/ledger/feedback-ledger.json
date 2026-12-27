@@ -61,9 +61,10 @@
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "单机空转、单机供料各 10 分钟，八机各 3 分钟，均未出现持续掉 TPS。无法排除官服线路、容器或规模影响。"
+      "resolution_or_next_step": "八台机器的三段各五分钟离线对照，MSPT 第 95 百分位均低于 6 ms。堵住输出会产生额外掉落，未在短样本复现官服 TPS 暴跌。保留实景复核。"
     },
     {
       "id": "F001",
@@ -74,14 +75,15 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/flat.md"
+        "../../codex/2026-12-27/flat.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "离线超平坦存档测试补了五次冷启动，覆盖升级、回退和再次升级。船的标识、位置、部件和箱中 7 个红石均保留。稳定版玩家所报的重进失败仍未复现。"
+      "resolution_or_next_step": "同一个离线超平坦存档，约 5 GiB 堆。四次靠岸各停留 6,300 刻。三次远离约 1,536 格后保存退出，重新进档再返回码头。读回位置、船体、方块和货物都能对上。只覆盖这艘停泊船，未覆盖旧官服。"
     },
     {
       "id": "F002",
@@ -684,7 +686,7 @@
         "F021"
       ],
       "code_status": "committed_partial_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "eef62aa0929dc971c9618f7ffa0df21970ecc89d",
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
@@ -702,9 +704,10 @@
         "RESULT-FB-02R.md#f023",
         "RESULT-QUEST-MANUAL-1_1.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/verification.md"
+        "../../codex/2026-12-27/verification.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "石头路用花岗岩砖和安山岩石子分别通过，整块安山岩砖不算。基础道路另用板岩砂砾填充料。路面施工见道路记录。EMI 里能否搜出每种方块尚未逐个确认。"
+      "resolution_or_next_step": "此前做石头路用花岗岩砖、安山岩石子均通过，整块安山岩砖不算，基础道路另用了板岩砂砾填充料。这次补查 EMI，红砖路方块、路基碎石、安山岩砂砾填充料和石板在四语里都能用显示名搜到。中文简写“填料”“路用混凝土”“水泥”没搜到。"
     },
     {
       "id": "F024",
@@ -762,7 +765,7 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "committed_static_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1",
         "71cd86f32d4019e11a45c9ddc29d0328d128ffa1"
@@ -770,9 +773,10 @@
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/ground-bags.md"
+        "../../codex/2026-12-27/ground-bags.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "MakeUp 下空场、近看 12 个装满的包、走远再回来为 176.8 / 176.0 / 177.3 FPS。无光影 下空场、近看 12 个装满的包、走远再回来为 180.8 / 181.0 / 181.0 FPS。MakeUp 升级包 下空场、近看 12 个装满的包、走远再回来为 174.4 / 174.8 / 177.1 FPS。这三组未复现持续掉帧。装满带大量自定义数据的物品、连续自动分拣和多人基地仍待同场景对照。"
+      "resolution_or_next_step": "分 5088 MiB，开野火光影。把普通物品、带锻造和耐久数据的装备分开测，分别让背包静置和整理。靠近背包的四组 P99 在 9.66–10.14 ms，近处没测到超过 50 ms 的帧。远处有一帧超时。只代表这台机器的短测。"
     },
     {
       "id": "F027",
@@ -877,13 +881,14 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "16 种模具各取 1 和 4 个，烧成后继续处理 400 次均无损失。另搭四条岩浆风道，128 转每分，第 1049 刻烧成，至 1600 刻地面与置物台数量不变。未还原玩家输送与清理环境。"
+      "resolution_or_next_step": "八批模具烧成后都没有无法解释的缺件。另测八条单件传送带，四条现场烧，四条放已烧成品。记录到出带的物品另行计数。不能推断任意摆放都安全。"
     },
     {
       "id": "F032",
@@ -1137,14 +1142,15 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_partial_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/kitchen.md"
+        "../../codex/2026-12-27/kitchen.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "汤锅动态菜保留实际陶碗，已取 8 碗。整锅腐坏的 10 组都能取回原料和水。菜肴的营养和同料选择仍按具体菜谱核对。"
+      "resolution_or_next_step": "原先鱼香肉丝 60 次和辣椒炒肉撞方。把鱼香肉丝的一份椒换成胡萝卜，鱼香肉丝 36 次和辣椒炒肉 210 次都端出了目标菜。另测 20 顿混合餐，第 15 顿营养、进度和任务同时达标，20 顿单一对照没触发。"
     },
     {
       "id": "F044",
@@ -1222,13 +1228,14 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "读作物位置实际温度，地图均值不能作唯一判据。已测跨季温室。"
+      "resolution_or_next_step": "同一块低地耕地，年均 13.86°C。黄麻露天约 20°C 能长，封闭后 31.59°C 热死，开口后另种的对照能长。黄麻、西瓜和甘蔗共 108 个短窗口，18 组有无篝火对照的温差为零。没有把地图年均当作当前作物温度。"
     },
     {
       "id": "F048",
@@ -1295,15 +1302,16 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_queued",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "6 层不成炉，九格各 7 或 8 层均成。完全熄火后可用木炭或诅咒煤重燃。拆掉侧块仍能开界面取物，但不能点燃。任务补底层、四角和煤堆实机图。"
+      "resolution_or_next_step": "7、8 层初燃熄灭后，两种燃料均可复燃。拆南侧一格后不能点火，中央菜单能取回原物。两轮关窗 25 刻后无缺失或重复。未拆角，未核对重启后状态。"
     },
     {
       "id": "F052",
@@ -1342,9 +1350,10 @@
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/wildfire.md"
+        "../../codex/2026-12-27/wildfire.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "野火两套光影均覆盖河水、咸水、淡水、温泉。河水各命中 272 个状态。原反馈的高处水面与显卡未能原样复现。"
+      "resolution_or_next_step": "地形抬升后河面仍与海平面齐平。相同 50 根水柱，原图全部 Y62，保岸试验段依次 Y66、65、64、63、62。仅在离线样段测试，未改世界生成或旧地图。"
     },
     {
       "id": "F054",
@@ -1488,15 +1497,16 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "防腐木的杂酚油注液已通过，单块消耗 125 mB。搅拌路线另列。"
+      "resolution_or_next_step": "搅拌盆原本会把八根成品再做一遍，白费 1,000 mB 杂酚油。现在八格都拒收这种防腐木材。三十六种普通木材仍匹配，橡木和南洋杉做了实物对照。蜂蜡路线和大桶配方没改。"
     },
     {
       "id": "F061",
@@ -1542,9 +1552,10 @@
         "../../../config/tfc-server.toml",
         "RESULT-FB-02.md#f062",
         "RESULT-ENV-AUDIT.md#f062",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "常规食物与液体引导使用木桶，熔岩使用钢桶。未恢复通用铁桶。"
+      "resolution_or_next_step": "专用服模拟生存取液全部 24 次命中。三种桶取三种水共 18 次均装入 1,000 mB，河水转普通水。两种钢桶可取熔岩，木桶不可。铁桶已注册，原版同名配方缺席。第一人称命中反馈及机器灌装未验。"
     },
     {
       "id": "F063",
@@ -1572,7 +1583,7 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_static_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "eb719326de5fecaf24e6a56547ab70ef9f01d5cd",
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
@@ -1594,9 +1605,10 @@
         "../../../config/ftbquests/quests/chapters/5ECD77B1CFE80E47.snbt",
         "../../../config/tfc-server.toml",
         "RESULT-QUEST-MANUAL-1_1.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "保留板材收集目标，分开说明炉体、鼓风口及额外高度的实际用量。"
+      "resolution_or_next_step": "一层锻铁方案核账通过。收集目标 20 张，炉体和锻铁鼓风口折 18 张，强化砖墙另 8 张、保温板墙另 12 张，整炉分别为 26、30 张。仅核加载配方及一层出铁，未手工锻焊或搭五层。"
     },
     {
       "id": "F065",
@@ -1607,13 +1619,14 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "生存蓝图需按具体来源查。摄影投放与蜂蜜焊枪分开记录。"
+      "resolution_or_next_step": "旧生存蓝图没有常规配方。台子能读旧图，不能拿手稿或空白机械动力蓝图去抄。做新船用手稿和空胶卷，见「胶卷打印机」。另用普通玩家分别试了中、英、俄、西四种界面，空模式提示已经改正。选中焊接后每次消耗五份燃料，固定一对结构。"
     },
     {
       "id": "F066",
@@ -1660,15 +1673,16 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "committed_partial_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "本版采用节气视觉雪。热源旁的旧实体雪层、掉落物与视觉覆盖分开测试。"
+      "resolution_or_next_step": "两地各 48 个照明样格，改前自然触发时捡到 28 个雪球，14 格雪下铜矿不见了。改后自然触发 23 格，0 个雪球，9 格小铜矿都露出来了。铲雪对照仍正常。另拿一粒铜矿在生存模式反复铺雪融雪，八次都只拿回这一粒。限上方空着、矿本身无流体的单格小矿。"
     },
     {
       "id": "F101",
@@ -1699,15 +1713,16 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_queued",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "已补炉体、顶部及装料实景。无法检测时记录投入物、鼓风口与结构。"
+      "resolution_or_next_step": "两座一层群峦高炉都在安装鼓风口前收进普通、富赤铁矿各 2 块及助焊剂、木炭各 4 份，送风后各出 100 mB 生铁。原反馈无炉种、物料 ID 和界面，无法还原当时未识别的条件。"
     },
     {
       "id": "F103",
@@ -1718,7 +1733,7 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_static_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "5ada88bdaf57ddcee728a8d2662d4f4cade2cb12",
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
@@ -1736,9 +1751,10 @@
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/metalworking/bloomery.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/metalworking/bloomery.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/metalworking/bloomery.json",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "锻铁炉同时准备木炭与铁料，配合实景说明。"
+      "resolution_or_next_step": "bloom31A 九组对照通过。单投矿或炭未见灰，先后补齐或同投均收料。1 块普通赤铁矿配同叠 2 炭也出灰、能点火，结算无坯。5 块配 2 炭同投取出 1 坯。隔离服推进日历，未逐刻测首次出灰。"
     },
     {
       "id": "F104",
@@ -1775,16 +1791,17 @@
         "F037"
       ],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../../kubejs/server_scripts/const/tfc.js",
         "../../../kubejs/server_scripts/recipes/tfc/stone_processing.js",
         "RESULT-FB-02.md#f111",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "保留按工序分配的石料与砂砾标签。研磨冲突单独处理。"
+      "resolution_or_next_step": "核对配方与实际机器。石材组 86 项，补测凝灰岩 12 项。群峦安山岩圆石磨粉改用石磨，避免撞上粉碎轮另一项主产物。只覆盖清单内的材料与加工方式。"
     },
     {
       "id": "F112",
@@ -1906,13 +1923,14 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_failed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "投影时给出地形碰撞提示。创造模式主动移动结构需单独复测。"
+      "resolution_or_next_step": "同一台结构拖过 12 格，8 刻拖完撞墙，两次各坏一块铁和一块石。分 16、32 或 64 刻拖，六次都停在墙前且没坏块。实测能区分这次碰撞的两面，仍未覆盖两车相撞与多人操作。自由落下另测，不把观察值当安全高度。"
     },
     {
       "id": "F071",
@@ -1959,15 +1977,16 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_partial_fix",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "群峦只注册了染色砖的台阶和楼梯。实测 16 色共 32 条及未染色两项。任务更正为石膏矿配 100 mB 石灰水，做砖后每块密封 25 mB 染液，白色也需先染。"
+      "resolution_or_next_step": "一块石膏配黑钢凿得四个小砖。五个小砖摆四角和正中，四格填砂浆，做出四块砖。未染色的还不能直接凿。每块在桶里用 25 mB 白色染液密封染白，24 mB 不够。从两个桶取出成品，黑钢凿配黑钢锤做出台阶和楼梯各一。"
     },
     {
       "id": "F074",
@@ -2090,13 +2109,14 @@
       "current_audit_status": "not_a_bug_or_question_only",
       "related_ids": [],
       "code_status": "no_change_by_design",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "保留种子和原蜜原产量。植物油现在也是早期燃料。"
+      "resolution_or_next_step": "原蜜进加热搅拌盆，先前每份就出了 1,000 mB。修后放四份才出 1,000 mB。少放、腐烂、未加热都不扣料，后点火、后供动力也各只出一批。没有调整种子压榨或发酵机的基础产量。"
     },
     {
       "id": "F081",
@@ -2107,13 +2127,14 @@
       "current_audit_status": "evidence_insufficient",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "缺树种和树形，未扩大连锁砍伐范围。"
+      "resolution_or_next_step": "直干橡树、斜棕榈、分枝橡树、橡胶榕和黄山松的五个固定模板都未留下悬空原木，掉物与移除数吻合。未覆盖跨区块、多根树和树冠交叠。"
     },
     {
       "id": "F082",
@@ -2142,13 +2163,14 @@
       "current_audit_status": "not_a_bug_or_question_only",
       "related_ids": [],
       "code_status": "no_change_by_design",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "请按具体玉米成品查，暂不统一强制碱化。"
+      "resolution_or_next_step": "51 个对照通过。一份玉米粒用 100 mB 石灰水煮过，再配 100 mB 淡水，在大桶密封 1,000 刻。生玉米粒直接磨出的是玉米粉。测试包含厨具与配方方法，密封时间按配方核对。"
     },
     {
       "id": "F084",
@@ -2270,15 +2292,16 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "在畜牧与食材任务展示需求。检索时优先找对应品种和材料。"
+      "resolution_or_next_step": "切回物品列表，用四种语言的物品名能找到苜蓿、御膳橘和鹅莓。旧搜法“苜蓿饲料”“山茱萸”“醋栗”无结果。空搜索栏默认只看可合成物品。"
     },
     {
       "id": "F090",
@@ -2328,13 +2351,14 @@
       "current_audit_status": "evidence_insufficient",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "整理、按钮、时运及残留配方分拆跟踪。它们没有共同的全局开关。"
+      "resolution_or_next_step": "十四种 AFC 木按钮原本都没法给硅玻璃瓶做塞子，现在都能换出原版玻璃瓶。只给这条合成列明按钮，不改公共标签。箱子整理、时运和其他配方另查。"
     },
     {
       "id": "F099",
@@ -2366,13 +2390,14 @@
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "Voxy 保留手动开关及首次设置。外部世界的导入仍需具体文件格式和日志。"
+      "resolution_or_next_step": "隔离存档里通过 E33 聊天框按回车。只输 /voxy import world 提示命令不完整。补上源存档文件夹名，关闭 Voxy 时提示先开启，开启后收到导入完成消息。四次回车后输入框都没自动关闭。本轮只用了无空格的英文目录。"
     },
     {
       "id": "F107",
@@ -2383,7 +2408,7 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_static_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "5ada88bdaf57ddcee728a8d2662d4f4cade2cb12",
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
@@ -2401,9 +2426,10 @@
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/firmalife/fruit_trees.json",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/firmalife/fruit_trees.json",
         "RESULT-QUEST-MANUAL-1_1.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "补可可树暖湿气候、地下水和新区域寻找方式。"
+      "resolution_or_next_step": "在两个候选点找到一棵自然生成的可可树。缩短开花冷却后，正常结果、收获豆子并砍枝取得树苗各一次。验证可得，未测种群密度和实际等待时间。"
     },
     {
       "id": "F109",
@@ -2431,13 +2457,14 @@
       "current_audit_status": "not_a_bug_or_question_only",
       "related_ids": [],
       "code_status": "no_change_by_design",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "保留黄铁矿用途。未按显示名把所有含铁矿物加入炼铁。"
+      "resolution_or_next_step": "黄铁矿没有直接炼铁的配方。对 13 个生成项做 78 组比较，其中 9 组有条件落在同一种岩石的同一格。在受控放置中后生成的矿无法改写已有矿石。单格会竞争，不能据此断言一整条铁矿脉被替掉，也没测全图占比。"
     },
     {
       "id": "F118",
@@ -2563,7 +2590,7 @@
         "F128"
       ],
       "code_status": "committed_static_fix",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "da9cda256f19601e149737fd42da78c58d527538",
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
@@ -2572,9 +2599,10 @@
         "context/feedback/1.1.0-feedback.md",
         "RESULT-QUEST-MANUAL-1_1.md",
         "../../../kubejs/client_scripts/sputnik_tooltip.js",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "四语动态提示已覆盖硬编码行。任务改为当前 CC 外设方法和节点编辑器。"
+      "resolution_or_next_step": "查看斯普特尼克 1 号，四种语言都能读到右键操作，按住 Shift 才有额外的技术摘要，松开后物品说明及颜色恢复。中文首帧末尾另有一行来源模组名，之后消失。只测了提示，没有接电脑。"
     },
     {
       "id": "F093",
@@ -2602,13 +2630,14 @@
       "current_audit_status": "design_decision_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "未把所有菜统一改成投入生蛋。需考虑生熟状态和腐败。"
+      "resolution_or_next_step": "两个模组各有一盘番茄炒蛋。森罗炒锅用三份番茄配三份群峦熟蛋、水煮蛋或森罗煎蛋能出菜，生鸡蛋做成了可疑小炒。料理乐事用生鸡蛋和番茄能出菜。两套配方各自保留。"
     },
     {
       "id": "F095",
@@ -2619,15 +2648,16 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_queued",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "坑窑按当前 8 小时说明。冰掉落、资源和敌对生物另看平衡。"
+      "resolution_or_next_step": "普通冰的掉落表确实失效。修后铜镐挖九块得九份刨冰，精准采集铜镐取回九块冰。浮冰和蓝冰换钢镐。84 次采集、9 条加工路径及融化对照通过。坑窑和敌对生物另计。"
     },
     {
       "id": "F096",
@@ -2638,14 +2668,15 @@
       "current_audit_status": "design_decision_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_queued",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/book-kitchen.md"
+        "../../codex/2026-12-27/book-kitchen.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "本轮补充工序、皮革和养蜂说明。架子批量操作与倒计时后续评估。"
+      "resolution_or_next_step": "空手按住潜行取走食物架上八个苹果，相邻架子没动。主手拿食物再潜行没有批量取出。吊架单独核对。其余加工建议分开处理。"
     },
     {
       "id": "F097",
@@ -2675,13 +2706,14 @@
       "current_audit_status": "design_decision_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "未改法拉第套装。先测满套触电场景及单件损耗。"
+      "resolution_or_next_step": "高功率特斯拉线圈击中法拉第服会报空指针，四件单穿和全套共五组。改后同一套 117 次命中没有异常或未判定项。全套低功率时不掉血，高功率时每件损失 2 点耐久，伤害仍会放大。没有给套装降价。"
     },
     {
       "id": "F106",
@@ -2760,13 +2792,14 @@
       "current_audit_status": "not_a_bug_or_question_only",
       "related_ids": [],
       "code_status": "no_change_by_design",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "不跳过现有引蜂与分蜂。新增迁箱、花源和越冬提示。"
+      "resolution_or_next_step": "191 个养蜂检查中，有王蜂篮可以拆下异地重放，蜂王随篮保留。木箱掉落物不保留蜂群，搬巢脾也不会迁王。现有做法已实测，未增设手拿蜂王的操作。"
     },
     {
       "id": "F117",
@@ -2777,13 +2810,14 @@
       "current_audit_status": "design_decision_required",
       "related_ids": [],
       "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "产卵巢脾、储蜜巢脾和隔王板作为玩法拓展保留。"
+      "resolution_or_next_step": "成熟、温暖的来源箱分蜂后还有蜂王，接收箱出现第二群。巢脾没有一并转移。只核实已有分蜂机制，隔王板和巢脾分工仍是设计建议。"
     },
     {
       "id": "F124",
@@ -2881,7 +2915,7 @@
       "current_audit_status": "evidence_insufficient",
       "related_ids": [],
       "code_status": "no_repo_change_possible",
-      "runtime_status": "test_blocked",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -2892,9 +2926,10 @@
         "../../../config/tfcastikorcarts-common.toml",
         "../../../config/towed-server.toml",
         "../../../kubejs/server_scripts/cleaner_360.js",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "马匹卸载、拴绳、鞍具与载具座位分别计数。还缺原物品 ID。"
+      "resolution_or_next_step": "两个无管理权限的测试角色，其中一个重开后没再登录。九组分别查了同区块、跨区块、未拴、套在静止 Sable 平台上的马和玩家离线，重开后拴绳和装备没有缺件。反馈中的座椅型号还未知，没覆盖长时间离线。"
     },
     {
       "id": "D03",
@@ -2961,7 +2996,7 @@
         "F049"
       ],
       "code_status": "committed_partial_fix",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -2974,9 +3009,10 @@
         "../../../kubejs/data/oei/replacements/tfc_unification.json",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/metals.md"
+        "../../codex/2026-12-27/metals.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "安山合金两种配比已实测，分别出 100 和 500 mB，锻铁回熔另列验证。"
+      "resolution_or_next_step": "实测锻铁锭和铸铁锭分别回熔为同名铁液。各取 100 mB 配 1,900 mB 岩浆岩料液，锻铁得到未知金属，铸铁得到安山合金。只验锭回熔和浇模，未改两种铁液的兼容性。黄铜溜槽沿用此前专项验收。"
     },
     {
       "id": "D06",
@@ -3189,7 +3225,7 @@
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "no_change_by_design",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [
         "adacd34d1f8fac75d569797eb80a571b05c33ba1"
       ],
@@ -3199,9 +3235,10 @@
         "RESULT-FB-04.md#d14",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
         "../../../config/create-server.toml",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "动力锯先设产物过滤。用轴杆或仅放行轴杆的过滤器。"
+      "resolution_or_next_step": "两台动力锯各喂了 37 件。过滤槽空着时，五种产物会轮换，拆掉重放就从头排起。放一根传动杆当样品，或把传动杆加入列表过滤器的白名单，两台锯各连投五次都只出传动杆。"
     },
     {
       "id": "D15",
@@ -3291,9 +3328,10 @@
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-04.md#d18",
         "../../../config/roxy-compat.json",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "近景裸枝、秋叶与远景雪层分开核对。未替换所有树叶纹理。"
+      "resolution_or_next_step": "大幅跳时后近处枫树、橡树留着上个季节的颜色，关闭 Voxy 也能复现。1.8.18 分批刷新含树叶的区段，复测一月枫树和橡树与强制重建后的画面差异各为 0.01%。尚未确认玩家原图的混绿来自哪种纹理。"
     },
     {
       "id": "D19",
@@ -3307,7 +3345,7 @@
         "F105"
       ],
       "code_status": "no_change_by_design",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -3317,9 +3355,10 @@
         "../../../config/voxy-config.json",
         "../../../config/roxy-compat.json",
         "context/HANDOFF-KIMI-20261223.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "继续用 Voxy、Roxy 和节气适配，避免同时装两个远景渲染器。"
+      "resolution_or_next_step": "Voxy、Roxy 和节气适配一起开，远处同一批树叶从夏到冬再回夏。取样窗里有积雪出现和退去，七月与一月的树叶颜色不同。没有引入第二套远景模组。这次不评价玩家已有的旧缓存。"
     },
     {
       "id": "D20",
@@ -3351,7 +3390,7 @@
       "current_audit_status": "design_decision_required",
       "related_ids": [],
       "code_status": "no_change_by_design",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
@@ -3359,9 +3398,10 @@
         "RESULT-FB-04.md#d21",
         "../../../kubejs/server_scripts/recipes/create/create.js",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "铁坯自动加工需保留工具损耗和冶金阶段，未全局放开。"
+      "resolution_or_next_step": "真实动力设备、工序间手动转运。两只机械手各装同材质的锤，锻铁三圈共锤六下，钢五圈共锤十下。各自都收回一锭。钢锤向下兼容锻铁是平衡建议，测试未更改规则。"
     },
     {
       "id": "D22",
@@ -3406,9 +3446,10 @@
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-04.md#d23",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "保留风扇降温和飞艇补水的实验想法，未新增逐帧扫描。"
+      "resolution_or_next_step": "锻炉温度稳定在 1,350°C。风扇对人吹时有两次短暂降温，稳定读数与停转对照相差约 0.001°C。还不能让玩家指望风扇持续降温。移动中的飞艇另测。"
     },
     {
       "id": "D24",
@@ -3504,16 +3545,17 @@
       "current_audit_status": "not_a_bug_or_question_only",
       "related_ids": [],
       "code_status": "no_change_by_design",
-      "runtime_status": "not_tested",
+      "runtime_status": "test_passed",
       "commit_shas": [],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-04.md#d28",
         "context/feedback/discord-feedback-assets/discord-sep12-27.txt",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "保留奶酪密封过程中的材料消耗。进食动画另评。"
+      "resolution_or_next_step": "醋奶做马苏里拉，一块奶酪消耗一块奶酪布。多给的一块布在取出成品后能收回。整批 10 份消耗 10 块布，木桶作为掉落物取回。保留配方耗材。"
     },
     {
       "id": "D29",
@@ -3557,9 +3599,10 @@
         "tools/check-not-rotten.py",
         "evidence/memory-jar-ab-20261224.json",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/food-display.md"
+        "../../codex/2026-12-27/food-display.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "已检查 EMI 食物显示样本。物品表内存与收藏搜索需在反馈环境中另测，不能用保质期显示推算内存。"
+      "resolution_or_next_step": "同一场景、5088 MiB，空闲和翻配方各跑一次。刚关界面时存活堆增量相差 42.58 MiB，下次访问时只差 0.11 MiB。观察窗口未捕捉到目标缓存路径，不能据此认定长期泄漏已修复。"
     },
     {
       "id": "F132",
@@ -3586,9 +3629,10 @@
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-CREATE-FPS-SPARK.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/profile.md"
+        "../../codex/2026-12-27/profile.md",
+        "../../codex/2026-12-27/lab-tests.md"
       ],
-      "resolution_or_next_step": "视距 6、模拟 5，分离器方块缓存三轮总分配中位数 7063 降到 4217 MiB。机械密集区继续等待实际存档。"
+      "resolution_or_next_step": "5088 MiB，野火光影，视距 6，模拟 5，1920×1061。空场、停机、开机分别往返 368 格，三趟各记录到一次中心区块卸载和重载，每趟回程后 220 个位置都符合预期，自动保存一次。短测验证了路线，不能证明换到玩家原档也没有慢帧。"
     },
     {
       "id": "F133",
