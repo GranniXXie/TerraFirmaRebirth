@@ -261,15 +261,6 @@
     "url": "https://www.curseforge.com/minecraft/mc-mods/create-cablecars/files/9849211"
   },
   {
-    "name": "cacophony-0.1.0-1.21.1.jar",
-    "sha256": "a326f58e49915ef1a22e859b4ddcf46cc0a101bdcb2cad6f95b14f9f5701440c",
-    "shared": true,
-    "origin": "curseforge",
-    "project": 1629976,
-    "id": 8566679,
-    "url": "https://www.curseforge.com/minecraft/mc-mods/cacophony-tfc/files/8566679"
-  },
-  {
     "name": "carryon-neoforge-1.21.1-2.2.8.jar",
     "sha256": "de96ef570ae18bdc32d9a9a02e5ff90dfffaf1e04fe3dbe4c8989d7cdb3285b8",
     "shared": true,
