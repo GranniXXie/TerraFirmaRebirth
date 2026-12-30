@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 164,
+  "count": 165,
   "items": [
     {
       "id": "F121",
@@ -3728,6 +3728,22 @@
         "../../codex/2026-12-27/smoking.md"
       ],
       "resolution_or_next_step": "羊毛纱同步后刷新客户端配方。分别提示火源位置和温度。手册、任务统一写正上方 1 至 6 格。"
+    },
+    {
+      "id": "F136",
+      "source": "烧结矿附属升级兼容复查",
+      "priority_section": "P1 方块显示",
+      "title": "金属大桶上架显示紫黑缺失模型",
+      "codex_evidence_status": "4.2.17 和社区版 1.0.1 隔离客户端复现，44 只金属桶同机位复拍。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [],
+      "evidence_links": [
+        "../RESULT-CE-RACK-20261230.md"
+      ],
+      "resolution_or_next_step": "客户端拆分金属桶壳与桶架模型。704 个缺失状态恢复，另外 1,776 个状态通过对照。随 4.2.17 和社区版一起应用。"
     }
   ]
 }

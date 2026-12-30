@@ -1,0 +1,109 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "up",
+        "sealed": "true"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel_sealed/aluminum"
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "sealed": "false"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel/aluminum"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "sealed": "true"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel_sealed/aluminum_side"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "sealed": "false"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel/aluminum_side"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "sealed": "true"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel_sealed/aluminum_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "sealed": "false"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel/aluminum_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "sealed": "true"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel_sealed/aluminum_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "sealed": "false"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel/aluminum_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "sealed": "true"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel_sealed/aluminum_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "sealed": "false"
+      },
+      "apply": {
+        "model": "tfcoreprocessing_ce:block/metal/barrel/aluminum_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north|east|south|west",
+        "rack": "true"
+      },
+      "apply": {
+        "model": "tfc:block/barrel_rack"
+      }
+    }
+  ]
+}
