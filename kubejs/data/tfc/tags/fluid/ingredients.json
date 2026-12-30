@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "tfcoreprocessing_ce:slurry_bismuthinite",
+    "tfcoreprocessing_ce:slurry_cassiterite",
+    "tfcoreprocessing_ce:slurry_garnierite",
+    "tfcoreprocessing_ce:slurry_hematite",
+    "tfcoreprocessing_ce:slurry_limonite",
+    "tfcoreprocessing_ce:slurry_magnetite",
+    "tfcoreprocessing_ce:slurry_malachite",
+    "tfcoreprocessing_ce:slurry_native_copper",
+    "tfcoreprocessing_ce:slurry_native_gold",
+    "tfcoreprocessing_ce:slurry_native_silver",
+    "tfcoreprocessing_ce:slurry_sphalerite",
+    "tfcoreprocessing_ce:slurry_tetrahedrite"
+  ]
+}

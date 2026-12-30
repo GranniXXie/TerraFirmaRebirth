@@ -38,3 +38,26 @@ ServerEvents.tags('item', event => {
         event.remove('tfcsbu:forge_tools', 'touhou_little_maid:smart_slab_has_maid')
     }
 })
+
+// Ore Processing CE 1.0.1 引用了两个可选附属的流体。缺一个就会连木桶能盛的水一起丢掉。
+ServerEvents.tags('fluid', event => {
+    const fluids = Registry.of('minecraft:fluid')
+    const optional = [
+        'artisanal:hydrochloric_acid',
+        'artisanal:nitric_acid',
+        'artisanal:sulfuric_acid',
+        'artisanal:aqua_regia',
+        'artisanal:caustic_soda',
+        'artisanal:hydrofluoric_acid',
+        'artisanal:sulfurous_acid',
+        'beneath_purgatory:molten_ancient_debris_gold',
+        'beneath_purgatory:molten_netherite',
+        'beneath_purgatory:gold_solution',
+        'artisanal:ammonia_water',
+        'artisanal:carbon_dioxide',
+        'artisanal:caustic_potash'
+    ]
+    optional.forEach(id => {
+        if (!fluids.contains(id)) event.remove('tfc:usable_in_barrel', id)
+    })
+})
