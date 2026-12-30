@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 172,
+  "count": 173,
   "items": [
     {
       "id": "F121",
@@ -3820,18 +3820,19 @@
       "source": "玩家反馈",
       "priority_section": "P1 物品检索",
       "title": "醋栗与鹅莓的搜寻结果不一致",
-      "codex_evidence_status": "EMI 与 JEI 桥接均核过两种拼法，各返回五种目标。",
+      "codex_evidence_status": "EMI 与 JEI 桥接均核过两种拼法，各返回五种目标。 图鉴未记录时两个名字均无结果，记录后两者均命中同一条灌木。",
       "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
       "code_status": "committed_static_fix",
       "runtime_status": "test_passed",
       "commit_shas": [
-        "c9203ce3632813b091069d02739bb6cba00c548e"
+        "c9203ce3632813b091069d02739bb6cba00c548e",
+        "ef86dddc33ab157cab0e20096c56074eb5208374"
       ],
       "evidence_links": [
         "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "名称统一为醋栗，手册首处标明旧名。网页、图鉴检索单独验收。"
+      "resolution_or_next_step": "名称统一为醋栗，手册首处标明旧名。图鉴保留旧名检索，公开任务书另验。"
     },
     {
       "id": "F141",
@@ -3886,6 +3887,24 @@
         "../../codex/2026-12-30/regression.md"
       ],
       "resolution_or_next_step": "陶锅每份压缩矿粉出 1 块砖，原有时长、热量与每锅用水要求不变。搅拌器另行验证。"
+    },
+    {
+      "id": "F144",
+      "source": "狩猎多人回归",
+      "priority_section": "P1 野外狩猎",
+      "title": "足迹过多时检查新蹄印却收到旧鹿血",
+      "codex_evidence_status": "隔离专服双角色构造收取回执，15 次检查中 5 次鹿血、6 次野猪印、4 次无匹配。另用一个真实客户端检查受控路线上的鹿蹄印和血迹。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "ef86dddc33ab157cab0e20096c56074eb5208374"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "只在当前玩家已确认、同维且仍有效的痕迹中判断。保留 160 条上限与血迹优先，双人异机网络另验。"
     }
   ]
 }
