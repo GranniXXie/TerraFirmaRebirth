@@ -1,0 +1,16 @@
+{
+  "name": "Металлические бочки",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:metal/barrel/gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для первого $(l:mechanics/ore_processing)рудного брикета$() можно приготовить пульпу в $(l:crafting/barrels)деревянной бочке$(). Приберегите семь стальных листов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:metal/barrel/steel_barrel",
+      "text": "Для стальной бочки разложите семь листов по схеме."
+    }
+  ]
+}

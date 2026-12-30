@@ -1,0 +1,16 @@
+{
+  "name": "Metal barrels",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:metal/barrel/gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Making your first $(l:mechanics/ore_processing)sintered brick$()? You can mix the slurry in a $(l:crafting/barrels)wooden barrel$(). Save those seven steel sheets for later."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:metal/barrel/steel_barrel",
+      "text": "When you want a steel barrel, arrange seven sheets as shown."
+    }
+  ]
+}

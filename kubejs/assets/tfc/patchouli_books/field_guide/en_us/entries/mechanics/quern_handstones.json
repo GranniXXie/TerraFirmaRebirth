@@ -1,0 +1,37 @@
+{
+  "name": "Metal handstones",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:black_steel_handstone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Did the handstone break halfway through a batch? Fit a metal one to the same $(l:crafting/quern)quern$(). You can keep the base."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:cast_iron_handstone",
+      "title": "Cast or wrought iron",
+      "text": "Use whichever you have. Line up three matching double ingots and put a stick above the one on the left.",
+      "anchor": "cast_iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:steel_handstone",
+      "title": "Steel and black steel",
+      "text": "The same pattern works for steel and black steel.",
+      "anchor": "steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:blue_steel_handstone",
+      "title": "Blue and red steel",
+      "text": "You can also fit a blue or red steel handstone once you can make the double ingots.",
+      "anchor": "blue_red"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:steel_handstone",
+      "text": ""
+    }
+  ]
+}

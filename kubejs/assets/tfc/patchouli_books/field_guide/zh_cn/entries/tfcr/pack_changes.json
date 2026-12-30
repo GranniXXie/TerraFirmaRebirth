@@ -104,6 +104,18 @@
       "type": "patchouli:text",
       "title": "抽屉显示",
       "text": "抽屉物品的显示距离可以单独调。旧版客户端可退出游戏，打开下列配置，把数值改到 10。已有更低的值可以保留。$(br2)config/functionalstorage$(br)functionalstorage-client.toml$(br2)DRAWER_RENDER_RANGE = 10"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "找石英晶洞",
+      "text": "浇个铜非金属勘矿镐头要 200 mB 铜，安上木棍就能用。$(br2)副手拿木炭粉，蹲下右键敲地。粉不用添，镐照样掉耐久。",
+      "item": "precisionprospecting:metal/mineral_prospector/copper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "往哪儿挖？",
+      "text": "16 格说的是平着走多远。脚下离晶洞还有多深，得看后面报的 Y。$(br2)挖长成的石英簇能拿到两颗下界石英。晶洞里的石英块也用得上，搁砧板上拿镐一敲，拆出四颗。",
+      "item": "tfc_ie_addon:mineral/quartz_cluster"
     }
   ]
 }

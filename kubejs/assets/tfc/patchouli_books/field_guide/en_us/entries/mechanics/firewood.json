@@ -1,0 +1,26 @@
+{
+  "name": "Pellets and firelogs",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/firelog",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grind lumber, leaves or thatch in a $(l:crafting/quern)quern$() for sawdust. A bit of leftover thatch can finish a batch."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/wood_pellets",
+      "text": "Four sawdust make one wood pellet.",
+      "anchor": "wood_pellets"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/firelog",
+      "text": "Eight wood pellets and a piece of glue make two firelogs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A firelog burns for as long as five pellets at the same temperature."
+    }
+  ]
+}

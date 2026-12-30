@@ -1,0 +1,16 @@
+{
+  "name": "金属大桶",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:metal/barrel/gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "做$(l:mechanics/ore_processing)烧结矿砖$()，手头的$(l:crafting/barrels)木制大桶$()就能调浆液。别为了试第一锅先去敲七张钢板。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:metal/barrel/steel_barrel",
+      "text": "真要换钢桶，七张钢板照上面这样摆就行。"
+    }
+  ]
+}

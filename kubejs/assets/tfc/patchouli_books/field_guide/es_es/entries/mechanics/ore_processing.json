@@ -1,0 +1,50 @@
+{
+  "name": "Ladrillos de mineral",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:roasted_brick/native_copper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Te han salido cuatro porciones del mismo polvo? Prueba a hacer un ladrillo.$(br2)Si fundes cuatro porciones de polvo de cobre nativo obtendrás 20 mB. Si haces un ladrillo, sacarás 50 mB. Con dos llenas un molde de cabeza de pico."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:powder/native_copper",
+      "title": "Cuatro porciones",
+      "text": "Usaremos cobre nativo. Si el polvo sigue sucio, pásalo otra vez por el $(l:metalworking/sluices)canal de lavado$(). Al barril va el polvo suelto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sella cuatro porciones con 1000 mB de agua dulce en un $(l:crafting/barrels)barril$().$(br2)Cada porción necesita 250 mB. Puedes preparar una sola, pero para la olla tendrás que juntar cuatro.",
+      "title": "Prepara la pulpa"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:pan/empty",
+      "title": "La batea va dentro",
+      "text": "Vierte 1000 mB de pulpa en una $(l:food/pot)olla$(). Añade una $(l:getting_started/panning)bandeja vacía$() y calienta a 300 °C.$(br2)Saca las cuatro porciones de polvo refinado. Guarda la bandeja para la próxima tanda."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/compressed_native_copper",
+      "text": "Junta las cuatro porciones de polvo refinado. Ya tienes 40 mB de cobre. Deja el fuego encendido para hacer el ladrillo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon una porción de polvo comprimido y 100 mB de agua dulce en la olla. Calienta otra vez a 300 °C.$(br2)Si has dejado la bandeja dentro, sácala.",
+      "title": "Cambia el agua",
+      "anchor": "roasting"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:roasted_brick/native_copper",
+      "title": "Medio lingote",
+      "text": "Un ladrillo de cobre nativo da 50 mB de cobre. Si necesitas menos para una aleación, rómpelo con un martillo. Obtendrás cinco porciones de polvo tostado de 10 mB cada una."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con una mezcladora y una cubeta calentada puedes preparar la pulpa, refinarla y tostar el polvo comprimido. Sigue haciendo falta la bandeja para refinar.$(br2)Si quieres hacer gránulos o briquetas, reserva algo de polvo sin refinar.",
+      "title": "Mezcladora"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Гранулы и поленья",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/firelog",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Перемелите доски, листву или солому на $(l:crafting/quern)ручной мельнице$(), чтобы получить опилки. Если немного не хватает, поищите остатки соломы."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/wood_pellets",
+      "text": "Четыре порции опилок дают одну древесную гранулу.",
+      "anchor": "wood_pellets"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/firelog",
+      "text": "Из восьми гранул и клея выйдут два полена."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Одно полено горит столько же, сколько пять гранул. Температура та же."
+    }
+  ]
+}

@@ -104,6 +104,18 @@
       "type": "patchouli:text",
       "title": "Drawer labels",
       "text": "Exit the game before changing the distance for items on drawer fronts. Older clients can set it to 10. A lower value is fine too.$(br2)config/functionalstorage$(br)functionalstorage-client.toml$(br2)DRAWER_RENDER_RANGE = 10"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Quartz geodes",
+      "text": "Cast a copper Mineral Prospector head with 200 mB of copper and fit a stick.$(br2)Hold Charcoal Powder in your off hand. Sneak and right-click the ground. The pick wears out, but you keep the powder.",
+      "item": "precisionprospecting:metal/mineral_prospector/copper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "How far down?",
+      "text": "The 16-block reading is horizontal. Check the Y range for depth.$(br2)Mine a mature cluster for two Nether Quartz. A solid block of quartz from the geode gives four if you put it on a cutting board and use a pickaxe.",
+      "item": "tfc_ie_addon:mineral/quartz_cluster"
     }
   ]
 }

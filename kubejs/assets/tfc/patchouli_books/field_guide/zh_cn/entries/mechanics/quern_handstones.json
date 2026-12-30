@@ -1,0 +1,37 @@
+{
+  "name": "金属磨盘",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:black_steel_handstone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "磨矿磨到一半，磨盘没了？$(br2)给$(l:crafting/quern)手推磨$()换个金属磨盘就行，底下那块不用重做。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:cast_iron_handstone",
+      "title": "铸铁与锻铁",
+      "text": "手里有哪种就用哪种。三个同种金属的双层锭排成一行，左上角再放根木棍。",
+      "anchor": "cast_iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:steel_handstone",
+      "title": "钢与黑钢",
+      "text": "钢和黑钢也能做磨盘，摆法一样。",
+      "anchor": "steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:blue_steel_handstone",
+      "title": "蓝钢与红钢",
+      "text": "已经做到蓝钢或红钢，可以再换一次。",
+      "anchor": "blue_red"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:steel_handstone",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Barriles de metal",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:metal/barrel/gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para el primer $(l:mechanics/ore_processing)ladrillo de mineral$() basta con preparar la pulpa en un $(l:crafting/barrels)barril de madera$(). Guarda las siete láminas de acero para más adelante."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:metal/barrel/steel_barrel",
+      "text": "Para el barril de acero coloca las siete láminas como se ve arriba."
+    }
+  ]
+}

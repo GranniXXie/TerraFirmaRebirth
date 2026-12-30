@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "tfcoreprocessing_ce:refined/bauxite",
+    "tfcoreprocessing_ce:refined/bismuthinite",
+    "tfcoreprocessing_ce:refined/cassiterite",
+    "tfcoreprocessing_ce:refined/galena",
+    "tfcoreprocessing_ce:refined/garnierite",
+    "tfcoreprocessing_ce:refined/hematite",
+    "tfcoreprocessing_ce:refined/limonite",
+    "tfcoreprocessing_ce:refined/magnetite",
+    "tfcoreprocessing_ce:refined/malachite",
+    "tfcoreprocessing_ce:refined/native_copper",
+    "tfcoreprocessing_ce:refined/native_gold",
+    "tfcoreprocessing_ce:refined/native_silver",
+    "tfcoreprocessing_ce:refined/sphalerite",
+    "tfcoreprocessing_ce:refined/tetrahedrite",
+    "tfcoreprocessing_ce:refined/uraninite"
+  ]
+}

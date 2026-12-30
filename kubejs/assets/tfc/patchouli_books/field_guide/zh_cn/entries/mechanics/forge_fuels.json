@@ -1,0 +1,27 @@
+{
+  "name": "锻造炉燃料",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/coke_briquette",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_pellets",
+      "text": "$(l:metalworking/charcoal_forge)锻造炉$()也吃燃料球。手里攒了木炭粉，可以拿四份搓一个木炭球。",
+      "anchor": "charcoal_pellets"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把沉浸工程的焦炭放进$(l:crafting/quern)手推磨$()，一块能磨五份焦炭粉。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/coke_pellets",
+      "text": "四份焦炭粉搓一个焦炭球。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_briquette",
+      "text": "八个木炭球加一份胶，能做两块木炭砖。"
+    }
+  ]
+}

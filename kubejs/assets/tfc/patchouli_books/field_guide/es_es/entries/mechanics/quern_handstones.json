@@ -1,0 +1,37 @@
+{
+  "name": "Muelas de metal",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:black_steel_handstone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Se rompió la muela a mitad de la molienda? Pon una de metal en el mismo $(l:crafting/quern)molino$(). Conserva la base."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:cast_iron_handstone",
+      "title": "Fundido o forjado",
+      "text": "Usa el hierro que tengas. Alinea tres lingotes dobles iguales y pon un palo encima del de la izquierda.",
+      "anchor": "cast_iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:steel_handstone",
+      "title": "Acero y acero negro",
+      "text": "La misma receta sirve para el acero y el acero negro.",
+      "anchor": "steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:blue_steel_handstone",
+      "title": "Acero azul y rojo",
+      "text": "También puedes usar acero azul o rojo cuando tengas los lingotes dobles.",
+      "anchor": "blue_red"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:steel_handstone",
+      "text": ""
+    }
+  ]
+}

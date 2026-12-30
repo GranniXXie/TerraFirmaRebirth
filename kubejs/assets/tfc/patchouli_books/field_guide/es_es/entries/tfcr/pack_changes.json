@@ -104,6 +104,18 @@
       "type": "patchouli:text",
       "title": "Cajones",
       "text": "La distancia de los objetos en el frontal se ajusta por separado. Cierra el juego. En clientes antiguos usa 10 en el archivo de abajo. Si el valor es menor, déjalo.$(br2)config/functionalstorage$(br)functionalstorage-client.toml$(br2)DRAWER_RENDER_RANGE = 10"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Geodas de cuarzo",
+      "text": "Funde 200 mB de cobre para la cabeza del prospector y ponle un palo.$(br2)Con polvo de carbón en la otra mano, agáchate y haz clic derecho en el suelo. Se gasta la herramienta, el polvo no.",
+      "item": "precisionprospecting:metal/mineral_prospector/copper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "¿A qué altura?",
+      "text": "Los 16 bloques se miden en horizontal. Fíjate en la Y para saber hasta dónde bajar.$(br2)Un cúmulo maduro da dos unidades de cuarzo del Nether. Pon un bloque de cuarzo de la geoda sobre la tabla de cortar y usa un pico para obtener cuatro.",
+      "item": "tfc_ie_addon:mineral/quartz_cluster"
     }
   ]
 }

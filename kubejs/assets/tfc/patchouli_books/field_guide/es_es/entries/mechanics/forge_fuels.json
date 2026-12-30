@@ -1,0 +1,27 @@
+{
+  "name": "Combustible de forja",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/coke_briquette",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_pellets",
+      "text": "La $(l:metalworking/charcoal_forge)forja$() también admite pélets. Con cuatro porciones de polvo de carbón vegetal haces un pélet.",
+      "anchor": "charcoal_pellets"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Muele una pieza de coque de Immersive Engineering en el $(l:crafting/quern)molino$() para sacar cinco porciones de polvo de coque."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/coke_pellets",
+      "text": "Cuatro porciones de polvo de coque dan un pélet."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_briquette",
+      "text": "Ocho pélets de carbón vegetal y pegamento dan dos briquetas."
+    }
+  ]
+}

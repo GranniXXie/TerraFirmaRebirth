@@ -1,0 +1,27 @@
+{
+  "name": "Forge fuels",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/coke_briquette",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_pellets",
+      "text": "The $(l:metalworking/charcoal_forge)charcoal forge$() also takes fuel pellets. Four charcoal powders make a charcoal pellet.",
+      "anchor": "charcoal_pellets"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Grind one piece of Immersive Engineering coal coke in a $(l:crafting/quern)quern$() for five coke dust."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/coke_pellets",
+      "text": "Four coke dust make a coke pellet."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_briquette",
+      "text": "Eight charcoal pellets and glue make two charcoal briquettes."
+    }
+  ]
+}

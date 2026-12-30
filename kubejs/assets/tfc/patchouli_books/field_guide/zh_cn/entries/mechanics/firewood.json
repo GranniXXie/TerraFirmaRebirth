@@ -1,0 +1,26 @@
+{
+  "name": "燃料球与燃料块",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/firelog",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "木材、树叶和茅草都能放进$(l:crafting/quern)手推磨$()磨成锯末。差一两份，翻翻箱子里有没有剩下的茅草。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/wood_pellets",
+      "text": "四份锯末搓成一个燃料球。",
+      "anchor": "wood_pellets"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/firelog",
+      "text": "八个燃料球加一份胶，能压成两块。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一块顶五个燃料球，烧得久些，火温还是一样的。"
+    }
+  ]
+}

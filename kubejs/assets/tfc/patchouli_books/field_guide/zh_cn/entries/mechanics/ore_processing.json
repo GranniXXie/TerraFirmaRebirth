@@ -1,0 +1,50 @@
+{
+  "name": "烧结矿砖",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:roasted_brick/native_copper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "洗完矿，先数数有几份一样的矿粉。够四份就能试试烧砖了。$(br2)拿原生铜来说，四份粉直接熔了有 20 mB 铜。做成烧结原生铜砖再熔，有 50 mB。两块砖刚好够浇个镐头。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:powder/native_copper",
+      "title": "留四份粉",
+      "text": "下面用原生铜举例。要是手里还有肮脏矿粉，扔回$(l:metalworking/sluices)洗矿槽$()再洗一遍。别拿矿块来，桶里要放的是粉。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "往$(l:crafting/barrels)大桶$()里倒 1 000 mB 淡水，放四份原生铜粉，密封。$(br2)一份粉配 250 mB 水。只放一份也能做，出来的浆液不够下一锅。",
+      "title": "大桶里兑水"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:pan/empty",
+      "title": "淘金盘也要下锅",
+      "text": "把 1 000 mB 原生铜浆液倒进$(l:food/pot)锅$()里，放一个$(l:getting_started/panning)空淘金盘$()，烧到 300 ℃。$(br2)捞出四份精制原生铜粉，记得把盘子也拿走。下回还用得上。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/compressed_native_copper",
+      "text": "四份精制矿粉合成一份压缩矿粉。这时候拿去炼有 40 mB 铜。锅还热着，顺便把砖也烧了吧。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这回只要 100 mB 淡水和一份压缩矿粉，还是烧到 300 ℃。$(br2)要是锅里还搁着淘金盘，先拿出来。",
+      "title": "换一锅淡水",
+      "anchor": "roasting"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:roasted_brick/native_copper",
+      "title": "一块砖有多少铜",
+      "text": "一块烧结原生铜砖含 50 mB 铜。配合金嫌一整块太多，拿锤子敲开，能分成五份烧结原生铜粉，每份 10 mB。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "有加热的工作盆，制浆、淘粉、烧砖都能交给动力搅拌机。淘粉还是得放盘子。$(br2)想做普通矿块，就把粉另外留一份。矿块、团矿走的是另一条路。",
+      "title": "用动力搅拌机"
+    }
+  ]
+}

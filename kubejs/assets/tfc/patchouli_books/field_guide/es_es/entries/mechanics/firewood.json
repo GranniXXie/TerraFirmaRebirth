@@ -1,0 +1,26 @@
+{
+  "name": "Pélets y leños",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/firelog",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Muele madera aserrada, hojas o paja en el $(l:crafting/quern)molino manual$() para conseguir serrín. Si te falta un poco, aprovecha la paja que te sobre."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/wood_pellets",
+      "text": "Cuatro porciones de serrín dan un pélet.",
+      "anchor": "wood_pellets"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/firelog",
+      "text": "Ocho pélets de madera y pegamento dan dos leños."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un leño arde tanto tiempo como cinco pélets y a la misma temperatura."
+    }
+  ]
+}

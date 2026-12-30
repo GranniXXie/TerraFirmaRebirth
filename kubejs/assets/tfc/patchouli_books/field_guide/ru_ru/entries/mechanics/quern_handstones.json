@@ -1,0 +1,37 @@
+{
+  "name": "Металлические жернова",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:black_steel_handstone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Жёрнов сломался на полпути? Замените его металлическим. Основание $(l:crafting/quern)мельницы$() можно оставить."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:cast_iron_handstone",
+      "title": "Чугун и железо",
+      "text": "Подойдут чугун или кованое железо. Положите в ряд три одинаковых двойных слитка. Над левым положите палку.",
+      "anchor": "cast_iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:steel_handstone",
+      "title": "Сталь и чёрная сталь",
+      "text": "Для стали и чёрной стали схема та же.",
+      "anchor": "steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfcoreprocessing_ce:blue_steel_handstone",
+      "title": "Синяя и красная сталь",
+      "text": "Позже можно сделать жёрнов из синей или красной стали.",
+      "anchor": "blue_red"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:steel_handstone",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Топливо для горна",
+  "category": "tfc:mechanics",
+  "icon": "tfcoreprocessing_ce:kindle/coke_briquette",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_pellets",
+      "text": "$(l:metalworking/charcoal_forge)Горн$() работает и на гранулах. Из четырёх порций порошка древесного угля получается одна гранула.",
+      "anchor": "charcoal_pellets"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Измельчите кокс из Immersive Engineering на $(l:crafting/quern)ручной мельнице$(). Получится пять порций коксовой пыли."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/coke_pellets",
+      "text": "Четыре порции коксовой пыли дают одну гранулу."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcoreprocessing_ce:compress/charcoal_briquette",
+      "text": "Восемь гранул древесного угля и клей дают два брикета."
+    }
+  ]
+}
