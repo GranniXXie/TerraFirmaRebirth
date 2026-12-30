@@ -2103,91 +2103,91 @@
     "sha256": "2be09576add3959f305bee2f47a81f8116c95d9661a3f06b4273da1fad647577",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-expeditions-1.1.8.jar",
     "sha256": "5abcafa11de294929dd44f2d872b81009c2cdc80bb0c42f104845c0c762cc523",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/expeditions"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/expeditions"
   },
   {
-    "name": "tfcr-field-notes-1.0.0.jar",
-    "sha256": "9d5f1627204893b7d647802edbc164afadb1f570e036966d32e2c045828daed0",
+    "name": "tfcr-field-notes-1.0.1.jar",
+    "sha256": "6990e1748adbedd9d4f83f7e964a4468386b3b68d065a2758bdbe44b7c91dd90",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e"
   },
   {
     "name": "tfcr-fixes-1.8.20.jar",
     "sha256": "591eaa75cfcf3a8576d78f8d7df06566ae339dc8901e09950bcbccb8167d634a",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e"
   },
   {
     "name": "tfcr-jei-cache-1.0.0.jar",
     "sha256": "9d49e6b219bf206bb91e9db261c5e6ccdd241e4dccaaf8b5b9b41f2fe40a2f54",
     "shared": false,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-leaf-1.0.0.jar",
     "sha256": "44326d41d5caf3e41f2105e9a0033bd983f53ab4cf29650acfbc5616c467c2c4",
     "shared": false,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-leaf-tint-1.0.2.jar",
     "sha256": "e7dd70c6929bc35ae65dd3408bf42daf1d8643713fe0c44728d73f9a604810f2",
     "shared": false,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-snowguard-1.0.0.jar",
     "sha256": "7e6a61fa09ec13d09e1df6fb4d7f3ef7747c85b306fe57e8513b1e3bfa4919d2",
     "shared": false,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-timepage-0.1.0.jar",
     "sha256": "fe9af91bce368ef48fc9db21eb39779be9ceb51df5c38e17075567c3bc381e63",
     "shared": false,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
-    "name": "tfcr-trails-0.1.1-neoforge-1.21.1.jar",
-    "sha256": "d5752ab02ed1bd09df773443376dc5b7470772f90d85d249954021bbd548f05a",
+    "name": "tfcr-trails-0.1.2-neoforge-1.21.1.jar",
+    "sha256": "db1c68463a3bf9f2f7d625aebcc07835da387a8d429f01f291522bdf158b3ee8",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-valve-guard-1.0.0.jar",
     "sha256": "76ff02f434b4d7ae29c53a7fc5f95bbeb94055c6b4e5bb90eca7cb71becc3a8d",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-whistle-0.1.1-neoforge-1.21.1.jar",
     "sha256": "88a4961d3e9cf0d3db7cc63e922934dd6a8c737f50e1f8ae8b0828e811e49df7",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "tfcr-wok-fix-1.0.0.jar",
     "sha256": "2501c6183c92f4f1b1b865ee83413202295d220f7eeb2f76197c9ef99929a40c",
     "shared": true,
     "origin": "build",
-    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules"
+    "url": "https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules"
   },
   {
     "name": "TFCRegistryAPI-1.21.x-1.2.jar",
