@@ -1,0 +1,6 @@
+{
+  "button.power_switch.tooltip": "电池升级没有生存配方。开关亮了也不代表有电。",
+  "item.tfcsbu.fridge_upgrade.tooltip": "把吃的放进冰箱格，没电也能多放一阵。保质期约为原来的 2.5 倍。",
+  "tfcsbu.tooltip.food_trait.fridge_preserved": "冰箱封存",
+  "tfcsbu.tooltip.food_trait.electricity_fridge_preserved": "冰箱冷藏"
+}

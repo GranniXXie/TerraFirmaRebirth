@@ -84,5 +84,7 @@
   "rso.options.undo_button_overlay.name": "撤销按钮悬浮显示",
   "rso.options.undo_button_overlay.tooltip": "在已修改的选项上显示撤销按钮，用于恢复其已应用的值。",
   "rso.options.value.milliseconds": "%s 毫秒",
-  "rso.options.value.results": "%s 个结果"
+  "rso.options.value.results": "%s 个结果",
+  "rso.options.other_projects.name": "查看我的其他项目",
+  "rso.options.other_projects.tooltip": "在浏览器中打开 https://flashyreese.me/projects"
 }

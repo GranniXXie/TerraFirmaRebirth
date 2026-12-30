@@ -25,5 +25,11 @@
   "block.immersiveengineering.plantoil_fluid_block": "Растительное масло",
   "fluid_type.immersiveengineering.potion": "Зелье",
   "fluid_type.immersiveengineering.redstone_acid": "Редстоуновая кислота",
-  "block.immersiveengineering.redstone_acid_fluid_block": "Редстоуновая кислота"
+  "block.immersiveengineering.redstone_acid_fluid_block": "Редстоуновая кислота",
+  "block.immersiveengineering.concrete_pillar": "Бетонная колонна",
+  "block.immersiveengineering.concrete_reinforced": "Железобетон",
+  "block.immersiveengineering.concrete_reinforced_tile": "Железобетонная плитка",
+  "block.immersiveengineering.reinforced_window": "Бронированное окно",
+  "block.immersiveengineering.slab_concrete_reinforced": "Железобетонная плита",
+  "block.immersiveengineering.slab_concrete_reinforced_tile": "Плита из железобетонной плитки"
 }

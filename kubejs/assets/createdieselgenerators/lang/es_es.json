@@ -7,5 +7,7 @@
   "block.createdieselgenerators.pumpjack_head": "Cabezal de bomba de balancín",
   "block.createdieselgenerators.pumpjack_bearing": "Cojinete de bomba de balancín",
   "block.createdieselgenerators.pumpjack_bearing_b": "Cojinete secundario de bomba de balancín",
-  "block.createdieselgenerators.pumpjack_crank": "Manivela de bomba de balancín"
+  "block.createdieselgenerators.pumpjack_crank": "Manivela de bomba de balancín",
+  "block.createdieselgenerators.andesite_girder": "Viga de andesita",
+  "block.createdieselgenerators.andesite_girder_encased_shaft": "Eje encastrado en viga de andesita"
 }

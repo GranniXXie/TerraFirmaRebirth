@@ -1,0 +1,6 @@
+{
+  "button.power_switch.tooltip": "The Battery Upgrade has no survival recipe here. ON does not mean the pack has power.",
+  "item.tfcsbu.fridge_upgrade.tooltip": "Food in the fridge slots lasts about 2.5 times as long without power.",
+  "tfcsbu.tooltip.food_trait.fridge_preserved": "Fridge storage",
+  "tfcsbu.tooltip.food_trait.electricity_fridge_preserved": "Powered refrigeration"
+}

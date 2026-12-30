@@ -3,5 +3,21 @@
   "item.tfc_ie_addon.mold_sheet": "Molde para láminas",
   "tfc.recipe.barrel.tfc_ie_addon.barrel.treated_wood_lumber": "Madera tratada",
   "block.tfc_ie_addon.ore.small_galena": "Galena pequeña",
-  "item.tfc_ie_addon.ore.small_galena": "Galena pequeña"
+  "item.tfc_ie_addon.ore.small_galena": "Galena pequeña",
+  "block.tfc_ie_addon.mineral.budding_quartz": "Cuarzo en ciernes",
+  "block.tfc_ie_addon.mineral.budding_quartz.prospected": "Cuarzo",
+  "block.tfc_ie_addon.mineral.quartz_block": "Bloque de cuarzo",
+  "block.tfc_ie_addon.mineral.quartz_block.prospected": "Cuarzo",
+  "block.tfc_ie_addon.mineral.quartz_cluster": "Cúmulo de cuarzo",
+  "block.tfc_ie_addon.mineral.quartz_cluster.prospected": "Cuarzo",
+  "block.tfc_ie_addon.mineral.small_quartz_bud": "Brote de cuarzo pequeño",
+  "block.tfc_ie_addon.mineral.small_quartz_bud.prospected": "Cuarzo",
+  "block.tfc_ie_addon.mineral.medium_quartz_bud": "Brote de cuarzo mediano",
+  "block.tfc_ie_addon.mineral.medium_quartz_bud.prospected": "Cuarzo",
+  "block.tfc_ie_addon.mineral.large_quartz_bud": "Brote de cuarzo grande",
+  "block.tfc_ie_addon.mineral.large_quartz_bud.prospected": "Cuarzo",
+  "item.tfc_ie_addon.mineral.quartz_shard": "Fragmento de cuarzo",
+  "block.tfc_ie_addon.metal.block.aluminum": "Bloque revestido de aluminio",
+  "block.tfc_ie_addon.metal.block.aluminum_slab": "Losa revestida de aluminio",
+  "block.tfc_ie_addon.metal.block.aluminum_stairs": "Escaleras revestidas de aluminio"
 }

@@ -1,0 +1,11 @@
+{
+  "button.power_switch.tooltip": "В выживании аккумулятор для рюкзака не скрафтить. Включённый тумблер ещё не означает, что есть ток.",
+  "item.tfcsbu.fridge_upgrade.tooltip": "В ячейках холодильника еда хранится примерно в 2,5 раза дольше даже без питания.",
+  "tfcsbu.tooltip.food_trait.fridge_preserved": "Хранение в холодильнике",
+  "tfcsbu.tooltip.food_trait.electricity_fridge_preserved": "Охлаждение с питанием",
+  "item.tfcsbu.fridge_upgrade": "Улучшение «Холодильник»",
+  "upgrade.tab.fridge": "Холодильник",
+  "button.power_switch": "Питание",
+  "button.power_switch.true": "Вкл.",
+  "button.power_switch.false": "Выкл."
+}

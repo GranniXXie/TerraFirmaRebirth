@@ -1,0 +1,11 @@
+{
+  "button.power_switch.tooltip": "La mejora de batería no se puede fabricar en supervivencia. Encender el interruptor no da corriente.",
+  "item.tfcsbu.fridge_upgrade.tooltip": "En las casillas de la nevera, la comida dura unas 2,5 veces más sin corriente.",
+  "tfcsbu.tooltip.food_trait.fridge_preserved": "Conservación en nevera",
+  "tfcsbu.tooltip.food_trait.electricity_fridge_preserved": "Refrigeración eléctrica",
+  "item.tfcsbu.fridge_upgrade": "Mejora de nevera",
+  "upgrade.tab.fridge": "Nevera",
+  "button.power_switch": "Interruptor",
+  "button.power_switch.true": "Encendido",
+  "button.power_switch.false": "Apagado"
+}

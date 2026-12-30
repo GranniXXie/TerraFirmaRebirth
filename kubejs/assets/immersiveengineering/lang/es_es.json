@@ -26,5 +26,11 @@
   "fluid_type.immersiveengineering.potion": "Poción",
   "fluid_type.immersiveengineering.redstone_acid": "Ácido de redstone",
   "block.immersiveengineering.redstone_acid_fluid_block": "Ácido de redstone",
-  "item.immersiveengineering.redstone_acid_bucket": "Cubo de ácido de redstone"
+  "item.immersiveengineering.redstone_acid_bucket": "Cubo de ácido de redstone",
+  "block.immersiveengineering.concrete_pillar": "Pilar de hormigón",
+  "block.immersiveengineering.concrete_reinforced": "Hormigón armado",
+  "block.immersiveengineering.concrete_reinforced_tile": "Baldosa de hormigón armado",
+  "block.immersiveengineering.reinforced_window": "Ventana blindada",
+  "block.immersiveengineering.slab_concrete_reinforced": "Losa de hormigón armado",
+  "block.immersiveengineering.slab_concrete_reinforced_tile": "Losa de baldosas de hormigón armado"
 }

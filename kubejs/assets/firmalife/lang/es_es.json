@@ -118,5 +118,8 @@
   "firmalife.block_entity.drying_mat": "Esterilla de secado",
   "firmalife.block_entity.solar_drier": "Secador solar",
   "config.jade.plugin_firmalife.drying_mat": "Esterilla de secado",
-  "config.jade.plugin_firmalife.solar_drier": "Secador solar"
+  "config.jade.plugin_firmalife.solar_drier": "Secador solar",
+  "block.firmalife.metal.block.stainless_steel": "Bloque revestido de acero inoxidable",
+  "block.firmalife.metal.block.stainless_steel_slab": "Losa revestida de acero inoxidable",
+  "block.firmalife.metal.block.stainless_steel_stairs": "Escaleras revestidas de acero inoxidable"
 }

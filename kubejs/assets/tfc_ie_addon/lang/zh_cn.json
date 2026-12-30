@@ -32,5 +32,18 @@
   "item.tfc_ie_addon.treated_wood_lumber": "防腐木板材",
   "tfc_ie_addon.creative_tab.main": "TFC + IE 兼容",
   "manual.tfc_ie_addon.tfc_ie_changes": "群峦世界中的变化",
-  "tfc.recipe.barrel.tfc_ie_addon.barrel.treated_wood_lumber": "防腐木板材"
+  "tfc.recipe.barrel.tfc_ie_addon.barrel.treated_wood_lumber": "防腐木板材",
+  "block.tfc_ie_addon.mineral.budding_quartz": "石英母岩",
+  "block.tfc_ie_addon.mineral.budding_quartz.prospected": "石英",
+  "block.tfc_ie_addon.mineral.quartz_block": "石英块",
+  "block.tfc_ie_addon.mineral.quartz_block.prospected": "石英",
+  "block.tfc_ie_addon.mineral.quartz_cluster": "石英簇",
+  "block.tfc_ie_addon.mineral.quartz_cluster.prospected": "石英",
+  "block.tfc_ie_addon.mineral.small_quartz_bud": "小型石英芽",
+  "block.tfc_ie_addon.mineral.small_quartz_bud.prospected": "石英",
+  "block.tfc_ie_addon.mineral.medium_quartz_bud": "中型石英芽",
+  "block.tfc_ie_addon.mineral.medium_quartz_bud.prospected": "石英",
+  "block.tfc_ie_addon.mineral.large_quartz_bud": "大型石英芽",
+  "block.tfc_ie_addon.mineral.large_quartz_bud.prospected": "石英",
+  "item.tfc_ie_addon.mineral.quartz_shard": "石英碎片"
 }
