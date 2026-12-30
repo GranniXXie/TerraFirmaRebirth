@@ -1,0 +1,14 @@
+{
+  "aliases": [
+    {
+      "stacks": [
+        "item:tfc:food/gooseberry{\"tfc:food\":{creation_date:-2L}}",
+        "item:tfc:gooseberry_jam{\"tfc:food\":{creation_date:-2L}}",
+        "item:tfc:jar/gooseberry{\"tfc:food\":{creation_date:-2L}}",
+        "item:tfc:jar/gooseberry_unsealed{\"tfc:food\":{creation_date:-2L}}",
+        "item:tfc:plant/gooseberry_bush"
+      ],
+      "text": "alias.tfcr.gooseberry.old"
+    }
+  ]
+}

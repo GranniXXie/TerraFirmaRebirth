@@ -3098,7 +3098,7 @@
     {
       "type": "patchouli:text",
       "anchor": "gooseberry",
-      "text": "分布区域：$(br)$(bold)$(l:the_world/climate#temperature)温度$(): -7 - 12.2 °C$(br)$(bold)$(l:the_world/climate#rainfall)地下水$(): 200 - 500mm$(br2)生长需求：$(br)$(bold)$(l:the_world/climate#temperature)温度$(): -8.2 - 13.4 °C$(br)$(bold)$(l:mechanics/hydration)湿度$(): 17 - 100%$(br2)醋栗灌木在4~7月生长，8~9月开始开花，10月结果。$(br2)他们可在森林中寻得。",
+      "text": "分布区域：$(br)$(bold)$(l:the_world/climate#temperature)温度$(): -7 - 12.2 °C$(br)$(bold)$(l:the_world/climate#rainfall)地下水$(): 200 - 500mm$(br2)生长需求：$(br)$(bold)$(l:the_world/climate#temperature)温度$(): -8.2 - 13.4 °C$(br)$(bold)$(l:mechanics/hydration)湿度$(): 17 - 100%$(br2)醋栗（鹅莓）的灌木长在森林里。4~7月生长，8~9月开花，10月结果。",
       "title": "醋栗灌木"
     },
     {

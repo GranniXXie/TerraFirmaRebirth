@@ -656,5 +656,22 @@
   "tfc.tooltip.firebox.no_heat": "上方没有可以加热的空间",
   "tfc.tooltip.climate_temperature_average": "平均: %s",
   "tfc.tooltip.legend": "图例",
-  "tfc.enum.forgestep.hit_medium": "中击"
+  "tfc.enum.forgestep.hit_medium": "中击",
+  "block.tfc.metal.block.bronze": "镀青铜块",
+  "block.tfc.metal.block.bronze_slab": "镀青铜半砖",
+  "block.tfc.metal.block.bronze_stairs": "镀青铜楼梯",
+  "block.tfc.metal.exposed_block.bronze": "斑驳的镀青铜块",
+  "block.tfc.metal.exposed_block.bronze_slab": "斑驳的镀青铜半砖",
+  "block.tfc.metal.exposed_block.bronze_stairs": "斑驳的镀青铜楼梯",
+  "block.tfc.metal.weathered_block.bronze": "锈蚀的镀青铜块",
+  "block.tfc.metal.weathered_block.bronze_slab": "锈蚀的镀青铜半砖",
+  "block.tfc.metal.weathered_block.bronze_stairs": "锈蚀的镀青铜楼梯",
+  "block.tfc.metal.oxidized_block.bronze": "氧化的镀青铜块",
+  "block.tfc.metal.oxidized_block.bronze_slab": "氧化的镀青铜半砖",
+  "block.tfc.metal.oxidized_block.bronze_stairs": "氧化的镀青铜楼梯",
+  "item.tfc.food.gooseberry": "醋栗",
+  "item.tfc.jar.gooseberry": "醋栗果酱罐头",
+  "item.tfc.jar.gooseberry_unsealed": "醋栗果酱罐头",
+  "item.tfc.gooseberry_jam": "醋栗果酱",
+  "block.tfc.plant.gooseberry_bush": "醋栗灌木"
 }

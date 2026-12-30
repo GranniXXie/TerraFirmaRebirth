@@ -13,5 +13,6 @@
     "item.tfcr.super_hardtack": "TerraFirma Employee Energy Bar",
     "item.tfcr.powdered_meat": "Non-Perishable Meat Paste",
     "item.tfcr.powdered_vegetable": "Non-Perishable Vegetable Mash",
-    "item.tfcr.powdered_fruit": "Non-Perishable Fruit Puree"
+    "item.tfcr.powdered_fruit": "Non-Perishable Fruit Puree",
+    "alias.tfcr.gooseberry.old": "Gooseberry"
 }

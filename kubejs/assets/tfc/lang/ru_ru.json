@@ -19,5 +19,6 @@
   "block.tfc.fluid.curdled_milk": "Свернувшееся молоко",
   "item.tfc.bucket.milk_vinegar": "Ведро молока с уксусом",
   "item.tfc.bucket.curdled_milk": "Ведро свернувшегося молока",
-  "block.tfc.groundcover.obsidian_shard": "Осколок обсидиана"
+  "block.tfc.groundcover.obsidian_shard": "Осколок обсидиана",
+  "biome.tfc.ocean_atolls": "Океанические атоллы"
 }
