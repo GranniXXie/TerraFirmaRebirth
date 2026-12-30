@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 174,
+  "count": 175,
   "items": [
     {
       "id": "F121",
@@ -3925,6 +3925,28 @@
         "../../codex/2026-12-30/regression.md"
       ],
       "resolution_or_next_step": "补了工作盆侧面白框的实机图。保留矿块和浆液两条配方，换工序时清空过滤。"
+    },
+    {
+      "id": "F146",
+      "source": "烧结矿加工链复查",
+      "priority_section": "P1 金属加工",
+      "title": "动力搅拌器整批扣除压缩矿粉，只给一块烧结矿砖",
+      "codex_evidence_status": "专服复现 90 批，240 份出 90 砖。修正 60 条多份配方后 150 批，450 份出 450 砖。每批耗 100 mB 淡水，过滤开关不影响结果。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F143",
+        "F145"
+      ],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "28bbd7f7c5351a263217067e1971469802027713"
+      ],
+      "evidence_links": [
+        "../RESULT-CE-MIXING-20261231.md",
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "同种压粉一次投入一至五份，按份出砖。单份配方、热源、陶锅及熔炼数值不动。连续供料与混矿另验。"
     }
   ]
 }
