@@ -1,21 +1,10 @@
 # Additional dependencies · 1.1.0 development branch
 
-Use the [current inventory](../docs/codex/2026-12-26/sources.json) for
-every file. The `shared` flag selects the common subset for the dedicated
-server. The manifest covers only CurseForge. Keep any renamed downloads
-under the exact target name in the inventory and verify SHA-256. A matching
-file does not grant permission to redistribute it.
+Match names, SHA-256 digests and sides against the [current inventory](../docs/codex/2026-12-30/sources.json). The CurseForge manifest covers only CurseForge files. Obtain the other files from their authorized sources. A matching hash grants no redistribution rights.
 
-Build these three projects from the [same revision](https://github.com/GranniXXie/tfcr-fixes/tree/f4cc1dd3c3253e63265f83c0e34943b0eab49d2e) and install them on both sides.
+Use [these sources](https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2) with Java 21. Install TFCR Fixes 1.8.20, TFCR Field Notes 1.0.0, TFCR Expeditions 1.1.8, Trails 0.1.1, the bone whistle, the wok fix and the switch and valve guards on both sides. The calendar page, both leaf patches, the attachment guard and the JEI compatibility patch are client-only. See the [module table and build instructions](https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2/pack-modules) for exact filenames and dependencies.
 
-- TFCR Fixes 1.8.13 in the root project
-- TFCR Field Notes 1.0.0 in `field-notes`
-- TFCR Expeditions 1.0.0 in `expeditions`
-
-Follow the build notes in that revision. Verify independently rebuilt jars
-before changing the recorded hashes. Use the pack scripts, quests and configs
-from the same pack commit. Remove the previous TFCR Fixes jar. This branch
-also removes World Border and Collective. Test removed content on a backup.
+Use the scripts, data, translations, resources and configuration at the same pack revision. Replace the old binaries and start a new world. The client includes MakeUp. Leave it off when using Voxy to avoid heavy fog over distant trees. The dedicated server has no shader packs.
 
 - Install [Firma Civilization Unofficial Port 1.0.4](https://www.curseforge.com/minecraft/mc-mods/firma-civilization-unofficial-port/files/10458119) from project 1860146, file 10458119. SHA-256 `e0ee57c3e2c1b40647d27ccef1fb971806850d2cd320b0c24de541f469556ab1`. AlekiShips is embedded. The CurseForge entry is in the manifest.
 - Apply the matching KubeJS assets, data and scripts, FirmaCiv server config and FTB quest files. Keep an independent save backup before adding registry content. See the [test notes](../docs/codex/2026-12-25/arrival-and-progression.md).

@@ -4,18 +4,15 @@ A hardcore, progression-driven **TerraFirmaCraft** total-conversion modpack for
 **Minecraft 1.21.1 · NeoForge**, extended all the way from the stone age to
 **aeronautics and a crewed Moon landing**.
 
-> Development snapshot for **1.1.0** on Minecraft **1.21.1** with
-> **NeoForge 21.1.268** and Java 21. This branch is undergoing migration
-> tests. Back up worlds, players, teams and configuration before testing.
-> Removed vehicles do not migrate automatically.
+> Testing 1.1.0 with Minecraft 1.21.1, NeoForge 21.1.268, Java 21 and TFC 4.2.17.
+> Start a new world. This build changes world generation and the dimension height.
+> Keep previous saves in their original installation.
 
-[Read the quest book](https://tfcr2-fieldbook.happylavender512.chatgpt.site/) · [图文任务书与反馈](docs/codex/2026-12-27/fieldbook.md)
+[Online quests and feedback](https://tfcr2-fieldbook.happylavender512.chatgpt.site/) · [Build notes and limitations](docs/codex/2026-12-30/README.md)
 
-Open any quest to copy a direct link or report an issue on that page. The
-reader follows the 1.1.0 development build. In-game progress stays in the save.
+Choose the world mode during creation. To play with normal TFC seasons, turn story mode off. In a story world open the inventory calendar to see how many of the 360 days remain. Chapter 0 links to the controls. Only the singleplayer owner or a server operator can change the mode after creation. Switching off pauses the countdown and extra cooling. Switching back on resumes the same clock.
 
-See [the testing index and player guide](docs/codex/2026-12-26/README.md)
-for changes, known limitations, and the release checklist.
+The website shows the quests in four languages. Players can copy page links and send feedback. Quest progress stays in the game.
 
 This repository tracks the pack development files.
 
@@ -34,7 +31,7 @@ This repository tracks the pack development files.
 
 Use the current branch and an authorized set of local files. The
 manifest covers only the CurseForge subset. Match file versions and hashes
-against [the source register](docs/codex/2026-12-26/sources.json) and
+against [the source register](docs/codex/2026-12-30/sources.json) and
 [the additional build notes](local-mods/README.md). Keep your existing
 installation intact. Prepare new, empty destinations with Python 3.11+
 from the repository root.
@@ -51,7 +48,7 @@ Input directories contain `mods/` and, for the client, `shaderpacks/`.
 The tool copies the listed files and checks their hashes. Supply a loader
 installation separately. Keep personal options, operator lists, secrets,
 logs and worlds outside release files. Check the KubeJS and game logs
-after launch and test on a separate copy of the world.
+after launch and test with a new world.
 
 ## Contributing
 
@@ -67,7 +64,7 @@ balance feedback, and bug reports. Please read
 
 | Mod | Repository |
 |---|---|
-| TFCR Fixes, Field Notes and Expeditions | https://github.com/GranniXXie/tfcr-fixes |
+| TFCR Fixes, Field Notes and pack modules | [Pinned sources](https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2) |
 | woodencog TFCR fork (TFC × Create compat) | https://github.com/GranniXXie/woodencog-TFCR |
 | electroenergetics TFCR build | https://github.com/GranniXXie/electroenergetics-TFCR |
 | TFCBetterBlastFurnace TFCR build | https://github.com/GranniXXie/tfcbetterbf-TFCR |
@@ -76,7 +73,7 @@ balance feedback, and bug reports. Please read
 | tfc-ability-fix | https://github.com/GranniXXie/tfc-ability-fix |
 | cosmo-return-clamp | https://github.com/GranniXXie/cosmo-return-clamp |
 
-See [the tested source revision](https://github.com/GranniXXie/tfcr-fixes/tree/f4cc1dd3c3253e63265f83c0e34943b0eab49d2e) for the three TFCR projects. Some builds require local dependencies.
+Use the [same source revision](https://github.com/GranniXXie/tfcr-fixes/tree/dd6a7b52c4b5e68049f8488ee729faca91191ee2) for the TFCR modules. Some builds require local dependencies.
 
 ## License
 

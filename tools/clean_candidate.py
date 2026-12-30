@@ -14,7 +14,7 @@ import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCKS = ROOT / "docs/codex/2026-12-27"
+LOCKS = ROOT / "docs/codex/2026-12-30"
 
 
 def safe_checker(path: Path) -> None:
