@@ -7540,8 +7540,14 @@
 	]
 	quest.4DD2379CAC620588.quest_desc: [
 		"Set aside four identical powders before you make pellets."
-		"Seal four Native Copper Powder with 1,000 mB of fresh water in a barrel. Pour the slurry into a pot and put in an empty gold pan."
-		"Keep the pot at 300 °C or hotter. You get four refined powders and your pan back."
+		"Seal four Native Copper Powder with 1,000 mB of fresh water in a barrel. Pour the slurry into a pot and put in an empty pan."
+		"Keep the pot above 300 °C. You get four refined powders and your pan back."
+		""
+		"&6Got a pellet instead of slurry?&r"
+		"A mixer needs only four powders and 250 mB of water to make a pellet. More water won't change its choice. For the filter, mix one extra Native Copper Powder with 250 mB of fresh water in a heated basin."
+		"Scoop up the slurry with a wooden bucket. Right-click the white square on the side of the basin. The bucket appears in the square and you keep the sample."
+		"{image:kubejs:textures/quests/atlas/ore_filter.png width:200 height:113 align:center fit:true}"
+		"Now mix four powders with 1,000 mB of fresh water for a full bucket of slurry. To refine it in the same basin, right-click the square with an empty hand to clear the filter, then add an empty pan."
 	]
 	quest.4DD2379CAC620588.title: "Refined powder"
 	task.32E41F9F69DB5220.title: "Any refined ore powder"
@@ -7552,9 +7558,9 @@
 	quest.5D06EA3B48B40C83.title: "Compressed powder"
 	task.0908CB9D0D874E08.title: "Any compressed ore powder"
 	quest.113A4B9527F59D59.quest_desc: [
-		"Put one compressed powder and 100 mB of fresh water in the pot. Bring it to 300 °C. Leave the pan out this time."
+		"Take the pan out. Add 100 mB of fresh water and heat the pot above 300 °C. Use one slot per compressed powder. Five of the same kind give you five bricks."
 		"One roasted native copper brick melts down to 50 mB of copper. Two will fill a pickaxe head mold."
-		"A mechanical mixer over a heated basin can make the slurry, refine it and roast the compressed powder. You still need an empty pan to refine the slurry."
+		"Using a mixer? Take out the pan and the refined powder. Heat one compressed powder with 100 mB of fresh water in the basin."
 	]
 	quest.113A4B9527F59D59.title: "Roasted ore bricks"
 	task.34D0D89F492ED505.title: "Any roasted ore brick"

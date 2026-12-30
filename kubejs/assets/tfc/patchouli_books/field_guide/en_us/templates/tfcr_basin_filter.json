@@ -1,0 +1,23 @@
+{
+  "components": [
+    {
+      "type": "patchouli:image",
+      "x": 6,
+      "y": 4,
+      "image": "kubejs:textures/quests/atlas/ore_filter.png",
+      "u": 0,
+      "v": 0,
+      "width": 704,
+      "height": 396,
+      "texture_width": 704,
+      "texture_height": 396,
+      "scale": 0.14204545
+    },
+    {
+      "type": "patchouli:text",
+      "x": 0,
+      "y": 67,
+      "text": "#caption"
+    }
+  ]
+}

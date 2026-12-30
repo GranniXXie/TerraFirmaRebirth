@@ -7539,9 +7539,15 @@
 		"El revestimiento de la nave aguanta el golpe. El del muelle sí puede romperse. Afloja el acelerador al atracar."
 	]
 	quest.4DD2379CAC620588.quest_desc: [
-		"Antes de hacer gránulos, aparta cuatro porciones del mismo polvo."
-		"Sella cuatro porciones de polvo de cobre nativo y 1000 mB de agua dulce en un barril. Vierte la pulpa en una olla y añade una batea vacía."
-		"Mantén la olla a 300 °C o más. Sacarás cuatro porciones de polvo refinado y recuperarás la batea."
+		"Antes de hacer bolitas, aparta cuatro porciones del mismo polvo."
+		"Sella cuatro porciones de polvo de cobre nativo y 1000 mB de agua dulce en un barril. Vierte la pulpa en una olla y añade una bandeja vacía."
+		"Mantén la olla por encima de 300 °C. Sacarás cuatro porciones de polvo refinado y recuperarás la bandeja."
+		""
+		"&6¿Te salió una bolita en vez de pulpa?&r"
+		"Con cuatro porciones y 250 mB de agua ya sale una bolita. Echar más agua no cambia la receta. Para el filtro, mezcla una porción extra de polvo de cobre nativo y 250 mB de agua dulce en una cuenca con calor por debajo."
+		"Recoge la pulpa con un cubo de madera y haz clic derecho con él en el recuadro blanco de la cuenca. Aparecerá el icono del cubo y conservarás la pulpa."
+		"{image:kubejs:textures/quests/atlas/ore_filter.png width:200 height:113 align:center fit:true}"
+		"Ahora mezcla cuatro porciones con 1000 mB de agua dulce. Si vas a refinar la pulpa en la misma cuenca, haz clic derecho en el recuadro con la mano vacía para quitar el filtro y añade una bandeja vacía."
 	]
 	quest.4DD2379CAC620588.title: "Polvo refinado"
 	task.32E41F9F69DB5220.title: "Cualquier polvo de mineral refinado"
@@ -7552,9 +7558,9 @@
 	quest.5D06EA3B48B40C83.title: "Polvo comprimido"
 	task.0908CB9D0D874E08.title: "Cualquier polvo de mineral comprimido"
 	quest.113A4B9527F59D59.quest_desc: [
-		"Pon una porción de polvo comprimido y 100 mB de agua dulce en la olla. Caliéntala a 300 °C. Esta vez no hace falta la batea."
+		"Retira la bandeja. Pon 100 mB de agua dulce en la olla y caliéntala a más de 300 °C. Pon una porción de polvo comprimido del mismo tipo en cada hueco. Con cinco porciones salen cinco ladrillos."
 		"Un ladrillo de cobre nativo tostado da 50 mB de cobre al fundirlo. Con dos llenas un molde de cabeza de pico."
-		"También puedes preparar la pulpa, refinarla y tostar el polvo comprimido con una mezcladora mecánica y una cubeta calentada. Para refinar la pulpa necesitas la batea vacía."
+		"Si usas la mezcladora, retira la bandeja y el polvo refinado. Calienta en la cuenca una porción de polvo comprimido con 100 mB de agua dulce cada vez."
 	]
 	quest.113A4B9527F59D59.title: "Ladrillo de mineral tostado"
 	task.34D0D89F492ED505.title: "Cualquier ladrillo de mineral tostado"

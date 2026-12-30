@@ -22,7 +22,7 @@
       "type": "patchouli:spotlight",
       "item": "tfc:pan/empty",
       "title": "Put the pan in",
-      "text": "Pour 1,000 mB of slurry into a $(l:food/pot)pot$(). Add an $(l:getting_started/panning)empty pan$() and heat to 300 °C.$(br2)Take out the four refined powders and save the pan for your next batch."
+      "text": "Pour 1,000 mB of slurry into a $(l:food/pot)pot$(). Add an $(l:getting_started/panning)empty pan$() and heat above 300 °C.$(br2)Take out the four refined powders and save the pan for your next batch."
     },
     {
       "type": "patchouli:crafting",
@@ -31,7 +31,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Use one compressed powder and 100 mB of fresh water in the pot. Heat to 300 °C again.$(br2)This time, leave the pan out.",
+      "text": "Take the pan out. Add 100 mB of fresh water. Put one compressed powder in each slot and heat the pot above 300 °C. Five of the same kind give five bricks.",
       "title": "Fresh water again",
       "anchor": "roasting"
     },
@@ -43,8 +43,17 @@
     },
     {
       "type": "patchouli:text",
-      "text": "A heated basin under a mechanical mixer can make the slurry, refine it and roast the compressed powder. Refining still takes an empty pan.$(br2)Set aside some plain powder if you also want pellets or briquettes.",
-      "title": "Mechanical mixer"
+      "text": "Four powders and 250 mB of water make a pellet, even if you pour in more water.$(br2)For a filter sample, mix one extra Native Copper Powder with 250 mB of fresh water in a heated basin. Scoop it up with a wooden bucket.",
+      "title": "Got a pellet?"
+    },
+    {
+      "type": "tfc:tfcr_basin_filter",
+      "caption": "Right-click the white square with the slurry. Your bucket keeps its contents."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Refining the slurry",
+      "text": "Mix four powders with 1,000 mB of fresh water. Clear the filter with an empty hand and add an empty pan.$(br2)Take out the pan and powder. Heat one compressed powder with 100 mB of fresh water per brick."
     }
   ]
 }
