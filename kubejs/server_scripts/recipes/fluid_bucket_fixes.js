@@ -204,18 +204,7 @@ ServerEvents.recipes(event => {
         }]
     }).id('kubejs:filling/wooden_bucket_water')
 
-    // ===== 14. 封禁"木桶注岩浆" =====
-    // Create 注液器对流体容器物品有通用灌注行为（不走配方），会把岩浆灌进木桶。
-    // 利用"配方优先于通用灌注"的机制：加一条吃 1000mB 岩浆但只返还空木桶的配方，
-    // 抢占匹配后注岩浆=什么都没发生，木桶岩浆桶无法产出。
-    event.custom({
-        type: 'create:filling',
-        ingredients: [
-            emptyWoodenBucket,
-            { type: 'neoforge:tag', amount: 1000, tag: 'minecraft:lava' }
-        ],
-        results: [{ id: 'tfc:wooden_bucket' }]
-    }).id('kubejs:filling/wooden_bucket_lava_ban')
+    // 木桶能否接液交给 TFC 容器判断。给熔岩配一个空桶产出也会扣掉一整桶熔岩。
 
     // ===== 15. 电力学油类：木桶 ⇄ 变压器油/植物油 =====
     // 玩家反馈：变压器油不能用木桶装、不能进大桶、注液器灌不了。
