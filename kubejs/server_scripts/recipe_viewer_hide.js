@@ -10,8 +10,8 @@ RecipeViewerEvents.removeEntries('item', event => {
     ]
     const items = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
     const before = entries.length
-    items.forEach(item => {
-        const id = String(items.getKey(item))
+    items.keySet().forEach(key => {
+        const id = String(key)
         if (id.indexOf('woodencog:') === 0 && id.indexOf('unfinished') !== -1) {
             entries.push(id)
         }

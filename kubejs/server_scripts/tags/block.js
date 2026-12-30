@@ -71,10 +71,10 @@ ServerEvents.tags('block', event => {
     if (IEMultiblockPart != null) {
         var IEBuiltInBlocks = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').BLOCK
         var ieMultiblockBlocks = []
-        IEBuiltInBlocks.forEach(block => {
-            if (block instanceof IEMultiblockPart) {
-                ieMultiblockBlocks.push(String(IEBuiltInBlocks.getKey(block)))
-            }
+        // 在 Java 端按类型筛选，保留其他模组的子类，避免 Rhino 反射无关方块的客户端方法。
+        var iePartTest = Java.loadClass('com.google.common.base.Predicates').instanceOf(IEMultiblockPart)
+        IEBuiltInBlocks.stream().filter(iePartTest).forEach(block => {
+            ieMultiblockBlocks.push(String(IEBuiltInBlocks.getKey(block)))
         })
         if (ieMultiblockBlocks.length > 0) {
             event.add('create:non_movable', ieMultiblockBlocks)
