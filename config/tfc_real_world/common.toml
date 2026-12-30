@@ -41,15 +41,6 @@
 	#Generate continents from map or procedurally
 	continent_from_map = true
 	#
-	#Generate base land height and ocean depth from altitude map or procedurally
-	altitude_from_map = true
-	#
-	#Generate hotspots from map or procedurally
-	hotspots_from_map = true
-	#
-	#Generate climate parameters (temperature, rainfall, rainfall variance) from Köppen climate map or procedurally
-	koppen_from_map = true
-	#
 	#Horizontal map radius in blocks
 	# Default: 40000
 	# Range: 256 ~ 100000
@@ -59,6 +50,21 @@
 	# Default: 20000
 	# Range: 256 ~ 100000
 	vertical_scale = 20000
+	#
+	#Place the lakes of the continent map (needs continents from map) or generate lakes procedurally
+	lakes_from_map = true
+	#
+	#Generate relief, plate boundaries and volcanism from tectonics map or procedurally
+	tectonics_from_map = true
+	#
+	#Place hotspot volcanoes where the tectonics map has them (needs tectonics from map) or procedurally
+	volcanoes_from_map = true
+	#
+	#Place the real rivers of the profile (needs continents from map) or generate rivers procedurally
+	rivers_from_map = true
+	#
+	#Read climate parameters (temperature, rainfall, rainfall variance) from the climate maps or generate them procedurally
+	climate_from_map = true
 
 [biome_modifications]
 	#
@@ -72,24 +78,24 @@
 	spawn_mode = "GEOGRAPHIC"
 	#
 	#Geographic longitude for the center position around which the spawn position is chosen (used in GEOGRAPHIC mode)
-	# Default: 12.4964
+	# Default: 12.51133
 	# Range: -360.0 ~ 360.0
 	spawn_center_longitude = 116.4074
 	#
 	#Geographic latitude for the center position around which the spawn position is chosen (used in GEOGRAPHIC mode)
-	# Default: 41.9028
+	# Default: 41.89193
 	# Range: -90.0 ~ 90.0
 	spawn_center_latitude = 39.9042
 
 [tfc_spawn_settings]
 	#
 	#TFC option. The center X position around which the spawn position is chosen (used in CLASSIC mode)
-	# Default: 486
+	# Default: 489
 	# Range: -100000 ~ 100000
 	spawn_center_x = -9000
 	#
 	#TFC option. The center Z position around which the spawn position is chosen (used in CLASSIC mode)
-	# Default: -12262
+	# Default: -12259
 	# Range: -100000 ~ 100000
 	spawn_center_z = -3000
 	#

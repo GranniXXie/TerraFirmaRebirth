@@ -74,8 +74,8 @@
 		# [Requires MC Restart] If snow will slow players that move on top of it similar to soul sand or honey.
 		enableSnowSlowEntities = true
 		#
-		# [Requires MC Restart] The maximum number of snow blocks that can be placed when entering an unloaded chunk. Lower values = matches nearby loaded chunks better, but more lag when entering these chunks.
-		# Default: 64
+		# [Requires MC Restart] The maximum number of snow blocks that can be placed when entering an unloaded chunk. Higher values = matches nearby loaded chunks better, but more lag when entering these chunks.
+		# Default: 256
 		# Range: 0 ~ 256
 		snowMaxAccumulationOnUpdate = 64
 		#
@@ -88,6 +88,11 @@
 		# Default: 3
 		# Range: > 1
 		snowMeltMultiplier = 3
+		#
+		# The maximum number of chunks per tick that can run the weather catchup simulation.
+		# Default: 4
+		# Range: 1 ~ 16
+		snowMaxCatchUpChunksPerTick = 4
 
 	[blocks.plants]
 		#
@@ -578,7 +583,7 @@
 		# Range: > 0
 		bananaSaplingGrowthTicks = 144000
 		#
-		# Ticks required between berry bush growth steps
+		# Ticks required between banana tree growth steps
 		# Default: 115200
 		# Range: > 0
 		bananaPlantGrowthTicks = 96000
@@ -587,6 +592,11 @@
 		# Default: 288000
 		# Range: > 0
 		fruitPickBloomDelayTicks = 240000
+		#
+		# Ticks required between berry bush growth steps
+		# Default: 115200
+		# Range: > 0
+		berryBushGrowthTicks = 115200
 
 	[blocks.crops]
 		#
