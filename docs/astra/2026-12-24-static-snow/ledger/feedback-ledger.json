@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 169,
+  "count": 172,
   "items": [
     {
       "id": "F121",
@@ -3832,6 +3832,60 @@
         "../../codex/2026-12-30/regression.md"
       ],
       "resolution_or_next_step": "名称统一为醋栗，手册首处标明旧名。网页、图鉴检索单独验收。"
+    },
+    {
+      "id": "F141",
+      "source": "烧结矿加工链复查",
+      "priority_section": "P1 金属加工",
+      "title": "手推磨同矿同档有两种出粉量",
+      "codex_evidence_status": "隔离服实测 60 项原矿。配方匹配数从 72 变为 60，12 项消除重叠，另外 48 项不变。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "0695de3bdb570b26e97cd3da43ab8b8c40378694"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "铝土矿、方铅矿、沥青铀矿的小块、贫、普通、富矿各出 1、2、4、6 份粉。"
+    },
+    {
+      "id": "F142",
+      "source": "烧结矿加工链复查",
+      "priority_section": "P1 金属加工",
+      "title": "部分精炼金属能重复提纯",
+      "codex_evidence_status": "专服配方管理器实测，五类金属不再命中多余加工入口，拆分、熔值与模具对照保持一致。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "afee28f0791e4f9126f0374a6fab694e21e93efa"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "保留正常采矿与精炼。回归覆盖配方选择、模具填充与铸造预览。"
+    },
+    {
+      "id": "F143",
+      "source": "烧结矿加工链复查",
+      "priority_section": "P1 金属加工",
+      "title": "陶锅同时烧多份压缩矿粉时少给矿砖",
+      "codex_evidence_status": "15 种矿物各从 1 份至 5 份，实测 75 组。修前 225 份出 75 砖，修后出 225 砖。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "032d50302db30237b4123b74999aba4e4d438d45"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "陶锅每份压缩矿粉出 1 块砖，原有时长、热量与每锅用水要求不变。搅拌器另行验证。"
     }
   ]
 }
