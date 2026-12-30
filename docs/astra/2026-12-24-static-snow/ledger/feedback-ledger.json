@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 175,
+  "count": 176,
   "items": [
     {
       "id": "F121",
@@ -3940,13 +3940,34 @@
       "code_status": "committed_static_fix",
       "runtime_status": "test_passed",
       "commit_shas": [
-        "28bbd7f7c5351a263217067e1971469802027713"
+        "28bbd7f7c5351a263217067e1971469802027713",
+        "1029cf27dae5003b840d6ff1ed445c5b73583b8f"
       ],
       "evidence_links": [
         "../RESULT-CE-MIXING-20261231.md",
+        "../RESULT-QUEST-PHOTOS-20261231.md",
         "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "同种压粉一次投入一至五份，按份出砖。单份配方、热源、陶锅及熔炼数值不动。连续供料与混矿另验。"
+      "resolution_or_next_step": "同矿一至五份按份出砖，整批 100 mB 淡水。四语任务及手册已同步，中文实机检查通过。连续供料与混矿另验。"
+    },
+    {
+      "id": "F147",
+      "source": "任务书走读与猎迹、唤马实测",
+      "priority_section": "P1 畜牧与驯马",
+      "title": "畜牧任务只教观察活鹿，驯马任务缺少骨哨的用法",
+      "codex_evidence_status": "四语正文与资源静态核对，中文 wpages26_a、wpages26_c 打开任务并检查滚动后的两张实拍。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "1029cf27dae5003b840d6ff1ed445c5b73583b8f"
+      ],
+      "evidence_links": [
+        "../RESULT-QUEST-PHOTOS-20261231.md",
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "只验收教学和中文显示。近处唤马有一场未在观察时限内到达，其他语言的游戏内版面也需继续核对。"
     }
   ]
 }
