@@ -309,7 +309,8 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_layout.png width:200 height:113 align:center fit:true}"
 		"The sockets share a total of 4,096 FE/t. Run a wire to an accumulator with room to charge before piping in fuel. With nowhere to send the power the generator shuts off to save fuel."
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_ports.png width:200 height:113 align:center fit:true}"
-		"A bucket of ordinary biodiesel lasts 250 ticks. Leave some starting charge for the squeezer and fermenter so you can make the next batch. For shaft power, look for the Create diesel engine."
+		"A fresh generator puts about 987,000 FE into storage on its first bucket of biodiesel. Got a distillation tower? Diesel from the middle tank works too. The first bucket gives about 1,151,000 FE. Leave some starting charge for the squeezer and fermenter so you can make the next batch. For shaft power, look for the Create diesel engine."
+		"{\"text\":\"↗ The three-tank distillation tower\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"72AAB4000D000003/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.057BFABF2D5AED4C.quest_subtitle: "Three sockets share 4,096 FE/t"
 	quest.057BFABF2D5AED4C.title: "Fuel to electricity"
@@ -699,6 +700,7 @@
 		"{image:kubejs:textures/quests/atlas/clay_finder.png width:200 height:113 align:center fit:true}"
 		"The grass hides the clay from above. Dig out the block next to it to see the layer from the side."
 		"No goldenrod? Keep checking the bank or try damp ground inland. Annual rainfall alone won’t tell you what’s by the river."
+		"As soon as you dig up one clay ball, click the reward on the right for another 32."
 	]
 	quest.0F9D093B94BB5654.title: "Gathering Clay"
 	quest.0FE8624158DB509E.quest_desc: [
@@ -714,6 +716,8 @@
 		"{image:kubejs:textures/quests/atlas/ui_propick_head_mold_en_us.png width:200 height:113 align:center fit:true}"
 		"Right-click rock to sample 12 blocks each way from the block you hit. That’s a 25×25×25 cube. Each reading reports just one ore."
 		"Found copper pieces but got no reading? Right-click a different block. The tool can miss ore, and a vein may be deeper than your scan. Mark several stronger readings before choosing a way down."
+		""
+		"Short of quartz for andesite alloy? Cast a &6Mineral Prospector&r. Copper will do. Put Charcoal Powder in your off hand, sneak and right-click the ground. Walk a dozen blocks and try again. Down from 64 blocks to 32? Keep going that way."
 	]
 	quest.1005BE3C28B3739A.quest_desc: [
 		"Right-click a stripped log with a copper ingot for a copper casing. Then right-click the finished pipe with the casing."
@@ -723,7 +727,7 @@
 	]
 	quest.1005BE3C28B3739A.quest_subtitle: "Never leaks"
 	quest.10177654911AEBF1.quest_desc: [
-		"Don't rush to compress your first batch. Once you reach the Iron Age, a coke oven takes five minutes to turn 16 bituminous coal or 16 lignite into one coal coke and 500 mB of creosote. Drain the oil before the tank fills."
+		"Don't rush to compress your first batch. Once you reach the Iron Age, a coke oven takes five minutes per batch. Load up to 16 pieces of bituminous coal or lignite, all of one kind. Each piece gives one coal coke and 500 mB of creosote. Drain the oil before the tank fills."
 		"{image:kubejs:textures/quests/atlas/heat_coke.png width:200 height:113 align:center fit:true}"
 		"Coal coke is on the left, a block of coke in the middle. Both reach 1550 °C in a charcoal forge. A block burns longer, at the same heat. The fuel on the right comes from the Nether."
 		"Need a higher temperature? Fit bellows. The TFC blast furnace still takes only charcoal for fuel."
@@ -1179,6 +1183,7 @@
 		"Look at the walls of your mine. If you see gneiss, marble, quartzite or schist, try the mineral prospector."
 		"{image:kubejs:textures/quests/atlas/sample_graphite.png width:200 height:113 align:center fit:true}"
 		"I'd revisit old tunnels first. Graphite veins are set to generate at &6Y −30 to 60&r, so try valley walls too. Surface rocks won't tell you for certain what's underneath."
+		"The mineral prospector reaches 22 blocks above and below the block you tap. No sign of graphite up on the ridge? Try again down in a cave."
 	]
 	quest.1B4D5C533AA2E5AF.title: "Prospecting Graphite"
 	quest.1BEFEAB3F8B3817A.quest_desc: [
@@ -1228,6 +1233,7 @@
 		"You get two ingot molds. For the pick head, cut the groove in the upper half and keep the clay below it."
 		"{image:kubejs:textures/quests/atlas/ui_pickaxe_head_mold_en_us.png width:200 height:113 align:center fit:true}"
 		"Search for “unfired” to find the shaping recipes. Once this quest counts the blank, remember to fire it."
+		"Keep an unfired mold in your inventory until the objective ticks off. If you fire the whole batch first, you’ll have to shape another one."
 	]
 	quest.1D8A3B061E9F7EA8.title: "A mold for copper"
 	quest.1D8D0D09087A335F.quest_desc: [
@@ -1403,8 +1409,13 @@
 	quest.1DFA57F00DCEED01.title: "Low memory and integrated graphics"
 	quest.219E58F012A1322A.quest_desc: [
 		"Welcome to TerraFirma Rebirth 2 · 1.1.0!"
+		"Thirsty already? Empty your hand and right-click fresh water in a river. If you started on a beach, leave the seawater alone. It’ll only make you thirstier."
+		"Ready to pick up some stones? Tick the box on the left and head to Chapter 1. You can come back for the rest of this chapter later."
+		"{\"text\":\"↗ Go to Chapter 1\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4C42A21E7B59CC9F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"Meeting a friend? Agree on a city first. Once you confirm, you can’t change your choice. Travelling solo? Look for fresh water and mark your camp on the map."
-		"Missed a tip? Press &6Shift + F7&r to read it again. When a furnace gives you trouble, open the TFC field guide and build along with the projection."
+		"Missed a tip? Press &6Shift + F7&r to read it again. Pick a tip, then use the gold button at the bottom right to open its quest."
+		"{image:kubejs:textures/quests/atlas/ui_tip_stone_en_us.png width:200 height:146 align:center fit:true}"
+		"When a furnace gives you trouble, open the TFC field guide and build along with the projection."
 		"&c&lDo NOT install ScalableLux yourself!"
 		"Back up older saves before opening them. See Feedback and Suggestions for what to include in a bug report."
 		"Report issues on our Discord."
@@ -1656,6 +1667,7 @@
 		"Before your first hunt, pick an escape route. Even grazers can fight back. Don’t chase a wounded animal blindly into the woods."
 		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"Planning a thatch bed? Check the size of the hide and keep a large raw one. Get the meat home and processed before heading out for more."
+		"You can claim a large raw hide here before you have a copper knife. Later, if your kill leaves a carcass, wait until it stops moving and right-click it three times with a skinning knife. Try an axe and you may end up with scraps."
 	]
 	quest.288B45ED152DEEB8.title: "Hunting Animals"
 	quest.28E17A2BBCF31633.quest_desc: [
@@ -1816,6 +1828,7 @@
 	quest.2C8CA898AC4C8DFE.quest_desc: [
 		"One wrought iron ingot gives you nine iron nuggets. Put iron nuggets in the four corners, quartz in the middle and loose andesite in the remaining slots. You get two alloy pieces."
 		"{image:kubejs:textures/quests/atlas/ui_kit_andesite_en_us.png width:200 height:113 align:center fit:true}"
+		"Quartz geodes can lie well below your feet. Hold a &6Mineral Prospector&r with Charcoal Powder in your off hand, sneak and right-click the ground. Mine the full-grown cluster for two Nether Quartz. Leave the budding block in place."
 		"&6Short on iron?&r Feed 19 portions of magmatite powder and 1 small hematite to a crucible in batches. Set aside the twentieth portion. Reach 1535 °C to melt the ore as well, then pour the metal into an ingot mold to make one ingot."
 		"{image:kubejs:textures/quests/atlas/ui_avg_mag_one_mix_en_us.png width:200 height:113 align:center fit:true}"
 		"For five ingots, switch to one piece of normal hematite and 96 portions of powder. Feed them into a crucible in batches. Ore takes one slot in a small vessel. The three left hold just 48 portions of powder, so you’ll get unknown metal."
@@ -1954,8 +1967,8 @@
 	quest.3010455F84F0E7AA.title: "Energy and frequency meters"
 	quest.308C74C2017D7D52.quest_desc: [
 		"Sailing east and the map suddenly puts you in the far west? Keep going east. The two edges of the Overworld meet there. The north and south edges don't."
-		"The usable strip narrows near the poles. If the game asks you to head inland, bring your X coordinate closer to zero."
-		"Opening a Nether portal takes a special ritual. A later quest shows you how. Be careful with Nether shortcuts. Coordinates scale between worlds and your return trip can land outside the map. Move inwards, find solid ground and rebuild the portal. Pack fire protection and check your footing on arrival."
+		"Head south at the North Pole and north at the South Pole. The map narrows near the poles. If you see “Back at the map edge”, move closer to X = 0."
+		"Opening a Nether portal takes a special ritual. A later quest shows you how. Be careful with Nether shortcuts. Coordinates scale between worlds. If the exit would be outside the Overworld map, the portal won’t let you through. Stay in the Nether and find solid ground where both X and Z are closer to zero. Build another portal there. Pack fire protection and check your footing on arrival."
 		"{\"text\":\"↗ Open your first Nether portal\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2D159EE393AECF97/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"Balloons and propellers lose lift as the air thins. To climb past &6Y 20,000&r into deep space, bring a drive that keeps pushing even when there's hardly any air."
 		"{\"text\":\"↗ Fit a rocket engine\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"269CABDFE57142E2/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -2346,7 +2359,7 @@
 		"&6Make room for 27 stacks.&r Put string, leather and string across the top. In the middle row put a wooden chest between two more string. Fill the bottom row with leather. That’s 4 string, 4 leather and a wooden chest."
 		"{image:kubejs:textures/quests/atlas/ui_box_hike_en_us.png width:200 height:113 align:center fit:true}"
 		"&6Tool swapper&r Install the basic tool swapper upgrade and put a pick in the pack. Hold an axe and left-click a TFC raw rock block. The pick moves to your hand and the axe goes into your pack."
-		"&6No swap?&r Hold a tool. An empty hand or food will not trigger the swap. Check that the pack holds a suitable tool for the target, such as a shovel for dirt."
+		"&6No swap?&r Tapping stone with a hammer, knife, prospector’s pick, food or an empty hand won’t switch to a pickaxe. Put the pickaxe inside the upgraded backpack. The next hotbar slot won’t do."
 	]
 	quest.37121B8A35C25813.quest_desc: [
 		"Looking for a lost page? Check the corners of narrow corridors in Nether fortresses for chests. Loot the chests in bastion remnants and at ruined portals too. All three can yield tomes and lost pages. Save two inventory slots and bring your own cut amethyst, shown on the right."
@@ -2377,6 +2390,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_kit_cannon_en_us.png width:200 height:113 align:center fit:true}"
 		"Load the cannon, put materials in an adjacent chest and bring gunpowder. Check the &6replacement mode&r and clear the site before starting."
 		"The server checks uploaded schematics. TFC blocks may be filtered out. Test a small section before gathering everything. Place crops, storage and working machinery by hand."
+		"If the cannon asks for vanilla oak planks, even a chestful of TFC oak planks won’t help. “Skip missing Blocks” leaves a gap for every block you’re short of. Fill those in by hand. For vanilla stone bricks, put four raw TFC rock blocks in a square. You can mix rock types."
 		"{\"text\":\"Blueprint System\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.3868F993DA506EFB.quest_subtitle: "Absolutely divine"
@@ -2680,6 +2694,7 @@
 		"&6Check in the field&r The map’s yearly average helps you pick a region. Crops experience the temperature where they’re planted at the time. Inspect them with a hoe by day, again at night and when the season turns. Keep the bed out of deep shade."
 		"{image:kubejs:textures/quests/atlas/farm_tomato.png width:200 height:113 align:center fit:true}"
 		"&6Save seed&r Bring home wild seeds. To expand a wheat field, let a few mature plants die and break them for seed. Harvest the wheat you want to eat while it’s ripe."
+		"We planted two rows of carrots on an airship. The carrots we left alone were fine at 51 moisture. The ones next to water hit 91 and died. Carrots can only take 85. Check again with a hoe after you fly somewhere new."
 	]
 	quest.3F1BA95908C2732B.title: "Crops"
 	quest.3F3AF995356D9D26.quest_desc: [
@@ -2705,7 +2720,7 @@
 		"Leave the centre of the chimney open all the way down."
 		"{image:kubejs:textures/quests/atlas/blast_input.png width:200 height:113 align:center fit:true}"
 		"Start with one chimney layer. Drop in four pieces of ore that melt into cast iron and four pieces of flux from above. Add charcoal and light the furnace. Watch both gauges and pump the bellows near the heat limit of charcoal."
-		"If nothing goes in, check for a blocked flue and count one flux per ore. Work the resulting pig iron on an anvil."
+		"Did the charcoal go in but some ore stayed on top? Four pieces of ore and three flux leave one piece behind. Add the missing flux. If even the charcoal stays put, check for a blocked flue or a full furnace. Work the resulting pig iron on an anvil."
 	]
 	quest.4073B1CE55962375.quest_desc: [
 		"Make a 2×2 square of lumber with a stick directly below its bottom-left corner for a TFC paddle. It’s a glassworking tool. Use a boat paddle for boating. Weave a piece of wool cloth too. This task needs both."
@@ -2727,7 +2742,8 @@
 		"{image:kubejs:textures/quests/atlas/ridge_on.png width:200 height:113 align:center fit:true}"
 		"Voxy is off by default."
 		"{\"text\":\"↗ Voxy controls\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6A11B10000000C01/1\"},\"underlined\":true,\"color\":\"aqua\"}"
-		"In Video Settings, find Voxy's Render Distance. Try raising it from 64 to 96. If the game stutters, turn it back down."
+		"Want to see farther? Open Video Settings and pick Rendering under Voxy. Try moving Render distance from 64 to 96 and click Apply. If the game stutters, turn it back down."
+		"{image:kubejs:textures/quests/atlas/ui_voxy_range_en_us.png width:200 height:111 align:center fit:true}"
 		"The view is for navigation. Seeing your factory miles away doesn't keep its machines running."
 	]
 	quest.4097F05E5EEADD26.quest_subtitle: "VOXY Distant Terrain"
@@ -2966,6 +2982,8 @@
 	quest.47893AFAA75E6084.quest_desc: [
 		"Place your wrought iron backpack in the middle and surround it with eight steel ingots."
 		"{image:kubejs:textures/quests/atlas/ui_kit_sack_steel_en_us.png width:200 height:113 align:center fit:true}"
+		"Got a long trip ahead? Fit a Fridge Upgrade and put your food in its slots. The rest of the backpack stays warm."
+		"Switch on, but the meat still says “Fridge storage”? You can’t craft the Battery Upgrade here. Meat that would keep for two days still lasts about five in those slots."
 	]
 	quest.47893AFAA75E6084.title: "Backpack Upgrade"
 	quest.478AAC782ABD463B.quest_desc: [
@@ -3039,6 +3057,8 @@
 		"Press &6J&r by default to open JourneyMap. Mark water and home on day one. When you find ore, add the ore and surface rock names to the waypoint."
 		"{image:kubejs:textures/quests/atlas/ui_journey_map_en_us.png width:200 height:113 align:center fit:true}"
 		"What teammates see depends on sharing settings. Check claims on the FTB Chunks map if you want to protect your land. A waypoint alone won’t claim it."
+		"Looking for a river or a mountain range in singleplayer? Find Open World Viewer in Key Binds and give it a free key. Press it and pick TFC (Grid Scale). The white arrow is you."
+		"{image:kubejs:textures/quests/atlas/ui_viewer_en_us.png width:200 height:111 align:center fit:true}"
 	]
 	quest.489B226BA26DF7F0.title: "Minimap"
 	quest.48E61577434BAE55.quest_desc: [
@@ -3205,6 +3225,8 @@
 		"{image:kubejs:textures/quests/atlas/ui_joining_en_us.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_joined_en_us.png width:200 height:113 align:center fit:true}"
 		"Two ingots, one piece. It’s still hot. Set it aside if you’re saving up for an anvil."
+		""
+		"Take both copper ingots out as soon as they are weldable, before they melt. If you need a hotter forge later, aim the bellows just above it. Pumping burns through fuel faster. See “Strong Winds Blowing” nearby."
 	]
 	quest.4BFBFADA2F05761D.quest_subtitle: "Two ingots make a double"
 	quest.4BFBFADA2F05761D.title: "Welding"
@@ -3395,6 +3417,7 @@
 		"This step checks TFC’s hunting advancement. Hunt an animal yourself. Picking up meat from a friend won’t count."
 		"{image:kubejs:textures/quests/atlas/forest_game.png width:200 height:113 align:center fit:true}"
 		"A deer like this one counts. Hold back and throw your stone javelin before it bolts."
+		"Before you throw that javelin, aim at a deer and press the period key (.) to add it to your field journal."
 	]
 	quest.51463A1030EFCD0D.quest_desc: [
 		"Got logs but no planks in the crafting grid? Keep a few for fires and stack the rest in log piles. Once you have a metal saw you can cut lumber and make a workbench."
@@ -3992,6 +4015,7 @@
 	quest.5B932369EEB60656.quest_desc: [
 		"Use a knife on grass like this to get straw. Set aside 8 for a pit kiln and cut some more if you’re planning a bed."
 		"{image:kubejs:textures/quests/atlas/straw.png width:200 height:113 align:center fit:true}"
+		"Cut one piece, then click the reward on the right. Those 16 pieces of straw will line two pit kilns."
 	]
 	quest.5B932369EEB60656.quest_subtitle: "Can I have some grass?"
 	quest.5B932369EEB60656.title: "Cutting Straw"
@@ -4064,6 +4088,7 @@
 		"Each section of &6horizontal beam&r supports 4 blocks out in each direction and 2 blocks above and below. Two posts on their own won’t hold up the roof."
 		"{image:kubejs:textures/quests/atlas/support3.png width:200 height:113 align:center fit:true}"
 		"Build the next frame from under the last one before extending the tunnel. Fill any loose part of the ceiling with planks. Smooth stone won’t fall on its own, but it won’t stop a cave-in."
+		"Found rich ore? Go ahead and mine it. A Fortune pick won’t get you extra pieces of TFC ore. Poor, normal and rich blocks each drop one piece. The difference is how much metal you get when you melt it. A Fortune shovel does help if you need flint from gravel."
 	]
 	quest.5D6BE2A315BFBD2A.quest_subtitle: "Posts need a crossbeam"
 	quest.5D6BE2A315BFBD2A.title: "&cMining Essentials"
@@ -4585,7 +4610,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_layout.png width:200 height:113 align:center fit:true}"
 		"Pipe creosote into the metal tank and connect power at the top on the opposite side. Send a metal rod mold and four HOP graphite dust down the belt. For 1,000 mB of oil you'll get a graphite electrode and your mold back."
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_ready.png width:200 height:113 align:center fit:true}"
-		"Use the same mold twice more for a set of three. Feed the dust straight in. Electrodes wear out. If you automate spares, stop the input when the output chest fills up. The machine keeps running and drops the rest on the ground."
+		"Use the same mold twice more for a set of three. Feed the dust straight in. Leave two slots free in the output chest, one for the electrode and one for the mold. If you pipe the electrodes to the arc furnace, keep the mold out of that line."
 	]
 	quest.69A8552ABEA84FCD.quest_desc: [
 		"Put 18 small native copper pieces in the vessel, 16 in one slot and 2 in the next. Put 2 small cassiterite pieces in the third. Leave the fourth empty, however tempting that rich ore looks."
@@ -4593,6 +4618,8 @@
 		"Each piece gives 5 mB, for 90 mB of copper and 10 mB of tin. That’s 90% copper, within the 88–92% range for bronze. Recalculate if the grade changes. Ratios use &6metal volume&r. The mold is already filling here. The 64 mB is what’s left in the vessel."
 		"{image:kubejs:textures/quests/atlas/ui_bronze_pour46_en_us.png width:200 height:113 align:center fit:true}"
 		"When the pit goes out, check the molten metal’s name before adding the mold. If it says unknown, leave it in the vessel and try adjusting the ratio in a charcoal forge. Any unknown alloy you pour into a mold is lost."
+		""
+		"A small vessel is enough for bronze. Save any graphite and kaolin clay you find for fire clay. Shape 5 lumps into a crucible and fire it in a pit kiln. Set it on a charcoal forge to check the proportions as you add metal. Chapter V covers the details."
 	]
 	quest.69A8552ABEA84FCD.title: "Eighteen copper, two tin"
 	quest.69D9F9E88DEDCC2E.quest_desc: [
@@ -4651,12 +4678,14 @@
 	quest.6A6C0FDCD2335D38.quest_desc: [
 		"Netherite has more uses but performs worse than red or blue steel. The Immersive Engineering arc furnace eats a lot of steel for one netherite ingot. Put 8 red steel ingots in the main input. Place 8 blue steel ingots and 32 nether wart in separate additive slots."
 		"{image:kubejs:textures/quests/atlas/ui_ingot_arc_steel_en_us.png width:200 height:113 align:center fit:true}"
+		"Fit all three graphite electrodes on top. The red and blue steel recipe uses 102,400 FE. With steady power it takes 20 seconds. Leave the electrodes in for the next batch."
 		"Already have netherite scrap? Use 4 scrap as the main input and 4 gold ingots as the additive. Inferior gold won't work."
 		"{image:kubejs:textures/quests/atlas/ui_ingot_arc_scrap_en_us.png width:200 height:113 align:center fit:true}"
 	]
 	quest.6ACB2CD1D0982CA2.quest_desc: [
 		"Set a depot or belt two blocks under the spout, leaving one air block between them. The spout needs no shaft. A mechanical pump feeding it does need power."
 		"{image:kubejs:textures/quests/atlas/pipe_spout.png width:200 height:113 align:center fit:true}"
+		"The spout uses 250 mB of honey per Honeyed Apple. A fresh red or green apple from TFC works, as does a fresh vanilla apple. Save the dried ones for the road."
 		"Try making pulp. Run one kapok log through a mechanical press, then move the unfinished pulp under the spout. Add 200 mB of fresh water per piece to finish it."
 		"Palm, hevea and rubber fig logs also work. River water works, salt water and hot spring water do not. Check the spout’s fluid and the pressing step if the item stalls."
 		"When you start on trains, try filling powdered obsidian with 500 mB of lava. The two presses on the right finish the sturdy sheet."
@@ -5068,6 +5097,7 @@
 		"Let the copper set. Sneak and right-click with the mold in hand, or put it in the crafting grid to remove the casting."
 		"Cast a pick head? Put it above a stick and take the finished pick into your inventory. The head alone won’t count. A copper ingot works too."
 		"{image:kubejs:textures/quests/atlas/ui_kit_pick_en_us.png width:200 height:113 align:center fit:true}"
+		"Claim the 8 copper ingots on the right before you move on. The first copper task in Chapter 3 only gives XP."
 	]
 	quest.753C2B6BEDE760E6.title: "Your First Copper"
 	quest.7543C21A5ED4064D.quest_desc: [
@@ -6136,6 +6166,7 @@
 		"A fireproof door makes loading easier. Saving your cast iron? Brick up the opening and knock it out after firing."
 		"{image:kubejs:textures/quests/atlas/kiln_doorok.png width:200 height:113 align:center fit:true}"
 		"Feed and light the firebox from below. If nothing heats up, check the door, roof and walls. I tried basalt bricks for the shell. The fire kept burning and the kiln stayed cold."
+		"Open the firebox to see how long the whole kiln has left. Firing kaolin clay? Check the vessel too. The clay has to reach 500°C for a chance at powder."
 		"The limit is 64 spaces below bright red and 128 from bright red up. Several pots can share one space."
 	]
 	quest.436FA5779CCC1FE4.quest_subtitle: "How much fits depends on how you load it"
@@ -6701,6 +6732,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_world_en_us.png width:200 height:113 align:center fit:true}"
 		"If there’s nowhere safe to land on an island, you can pick a different place when the map reopens. Stay in the world. The original ten-minute timer keeps running."
 		"Landing sets your personal respawn point. If you choose to stay put, leave the world or run out of time, you won’t get another chance to pick a city. It works the same way in single-player and on servers, with no special permissions."
+		"How long from your first loose rock to the Moon? Playing solo, allow roughly 100–190 hours if you’re new to TFC, or 45–90 if you’ve played it before. That assumes you have a rocket design and flight controls to copy."
 	]
 	quest.72AAB40005000001.title: "Follow the samples"
 	quest.72AAB40005000001.quest_subtitle: "Look down for loose ore"
@@ -7020,6 +7052,7 @@
 		"Try 100 mB of crude. Normal heat takes 3 seconds and gives 50 mB of each fuel. Need more diesel? Turn the flame blue. In 2 seconds you get 60 mB of diesel and 40 mB of gasoline."
 		"{image:kubejs:textures/quests/atlas/fuel_blue.png width:200 height:113 align:center fit:true}"
 		"{\"text\":\"↗ Getting a blue flame\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"73B13479C0974BB1/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"{\"text\":\"↗ Run an Immersive Engineering generator on diesel\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"057BFABF2D5AED4C/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB4000D000004.title: "First diesel engine"
 	quest.72AAB4000D000004.quest_subtitle: "Start with seed oil and save diesel for heavy loads"
@@ -7266,77 +7299,6 @@
 	]
 	quest.3D4A2683955E9A3E.quest_subtitle: "Leave room for the vinegar"
 	quest.6ACB2CD1D0982CA2.title: "Spout"
-	chapter.72AABA0000000000.title: "Ice Age · Night Relay"
-	quest.72AABA0000000001.title: "First tinder"
-	quest.72AABA0000000001.quest_subtitle: "Try a low latitude on your first run"
-	quest.72AABA0000000001.quest_desc: [
-		"Open your log while your fingers are still warm. In an Ice Age world, your first arrival in Overworld Survival gives you an Expedition Log, a firestarter, 8 sticks, 2 straw and 2 pine logs. You also get 15 minutes of temperature protection."
-		"&6First stamp.&r Hold the log and right-click the air. Keep it in your hotbar or main inventory. Even if a teammate has finished the route, open your own log. Your stamps and coordinates are personal."
-		"&6Pick a warm place first.&r At sea level and above, the air is 16°C colder than in an ordinary world at the same time. Every sixth day, a cold front takes off another 6°C. Check the forecast at the bottom of your log and settle near the equator while the weather holds."
-		"{image:kubejs:textures/quests/atlas/out_shelter.png width:200 height:113 align:center fit:true}"
-		"Lost the log? Craft a replacement with 2 paper, 1 jute fiber and 1 charcoal. Your records stay with you."
-	]
-	quest.72AABA0000000002.title: "Warm hands"
-	quest.72AABA0000000002.quest_subtitle: "Spend 8 seconds at the fire"
-	quest.72AABA0000000002.quest_desc: [
-		"&6Start a fire.&r Drop 3 sticks, 1 pine log and 1 straw together on a flat block. Aim the firestarter at that block and hold right-click. Save the other log for your next fire."
-		"{image:kubejs:textures/quests/atlas/kb_kindling.png width:200 height:113 align:center fit:true}"
-		"&6Warm your hands.&r Once you see flames, stand on dry ground a block or two away for 8 seconds. Keep a clear line to the fire. A firepit with a pot or grill works too."
-		"{image:kubejs:textures/quests/atlas/kb_lit.png width:200 height:113 align:center fit:true}"
-		"Open the log again to check your warmth. A full charge lowers your freezing threshold by 10°C and usually lasts 180 seconds away from the fire. Warm up in two winter pieces for 360 seconds. Rain drains it twice as fast and immersion six times as fast. Look for a bridge."
-	]
-	quest.72AABA0000000003.title: "Three walls"
-	quest.72AABA0000000003.quest_subtitle: "Keep the fire going for 30 seconds"
-	quest.72AABA0000000003.quest_desc: [
-		"&6Leave room inside.&r A 5×5 interior with 3 blocks of headroom works well. Build the left, right and back walls first. Leave the front open. The pale floor tile marks where to stand. Light the fire one block away."
-		"{image:kubejs:textures/quests/atlas/kb_shelter.png width:200 height:113 align:center fit:true}"
-		"&6Check from the pale tile.&r Look along the four cardinal directions. At least three need a wall within 4 blocks, solid at both foot and head height. A closed door counts. An open one lets the wind in."
-		"&6Add the roof.&r Count 2 to 5 blocks up from your feet. Cover the block you stand on and at least three of its four neighbors at a height in that range."
-		"{image:kubejs:textures/quests/atlas/kb_camp.png width:200 height:113 align:center fit:true}"
-		"Carry the log and stay on the ground beside the lit fire for 30 seconds. Reopen the log to check what’s missing. Losing the fire, leaving camp or logging out resets an unfinished count."
-	]
-	quest.72AABA0000000004.title: "Dress for the road"
-	quest.72AABA0000000004.quest_subtitle: "Equip two warm pieces"
-	quest.72AABA0000000004.quest_desc: [
-		"&6Start with the two pieces on the left.&r A leather tunic and leather boots take one leather each. Right-click the air with leather to cut it. For the tunic, remove only the middle 3 squares in the top row."
-		"&6Cut the boots.&r Keep the leftmost 2 squares of each of the first three rows, the leftmost 4 in the fourth row and the entire bottom row."
-		"{image:kubejs:textures/quests/atlas/kb_kit.png width:200 height:113 align:center fit:true}"
-		"Equip both in armor slots. You can mix leather, goat fur and wool. Check the count in your log and fill up on warmth again. The other three items are the log, a thermometer and a firestarter. You’ll need them at the next stop."
-	]
-	quest.72AABA0000000005.title: "Light the home station"
-	quest.72AABA0000000005.quest_subtitle: "Pack first, then sneak and use the log"
-	quest.72AABA0000000005.quest_desc: [
-		"&6Check your kit.&r Wear two winter pieces. Put the log, a thermometer, a firestarter and 4 fresh portions of food in your hotbar or main inventory. Flint and steel or flint and pyrite work in place of a firestarter."
-		"&6Make a TFC thermometer.&r Put a TFC glass bottle in the center of the grid, a glass pane above, redstone dust on each side and a brass sheet below. Leave the corners empty."
-		"&6What counts as a portion?&r Food has to restore hunger and still be good. A stack of 4 apples works. For variety, one Travel Lunchbox holds 4 portions. Pick food up with the cursor and right-click the box to add one portion at a time."
-		"{image:kubejs:textures/quests/atlas/ui_box_lunch_en_us.png width:200 height:113 align:center fit:true}"
-		"&6Register home.&r Stand on the floor by the fire in your shelter. Sneak and right-click the air with the log. Check for home coordinates before leaving. Take extra food so you still have 4 portions at the freezing line. A blue ice cellar is handy for reserves and entirely optional."
-	]
-	quest.72AABA0000000006.title: "The freezing line"
-	quest.72AABA0000000006.quest_subtitle: "At least 512 blocks from home"
-	quest.72AABA0000000006.quest_desc: [
-		"&6Go 512 blocks from home.&r The log checks horizontal distance in a straight line. Climbing cools the air but adds nothing to that distance. Make sure you have 4 portions of fresh food left. All 4 fit in one Travel Lunchbox. You also still need two winter pieces on, a thermometer and a way to start a fire."
-		"{image:kubejs:textures/quests/atlas/kb_meal.png width:200 height:113 align:center fit:true}"
-		"&6Find open sky.&r Dismount, get out of the water and stand on the ground beyond any roof. Right-click the air with your log. Check the current temperature in the upper right. It must be 0°C or colder. The annual average on your map won’t tell you that."
-		"Still no stamp at 0.0°C? The display rounds to one decimal place. The air may still be slightly too warm. Climb a little higher or wait for a cold front."
-		"After the stamp, turn to page seven. Those coordinates mark your reading. Build your next shelter within 64 horizontal blocks of that spot."
-	]
-	quest.72AABA0000000007.title: "A light at the pass"
-	quest.72AABA0000000007.quest_subtitle: "Stand watch by the second fire for 45 seconds"
-	quest.72AABA0000000007.quest_desc: [
-		"&6Finish the roof before dark.&r On page seven of the log, check that you’re within 64 horizontal blocks of the spot where you took the reading. Copy your first shelter with three walls and a roof. Leave a place to stand near the fire."
-		"{image:kubejs:textures/quests/atlas/kb_watch.png width:200 height:113 align:center fit:true}"
-		"&6Take the night watch.&r Use the clock in the log. The watch runs from 20:00 until just before 05:00. Wear two winter pieces, keep the log on you and stay on the floor by the lit fire for 45 uninterrupted seconds. The thermometer and four portions are no longer checked. Keep one portion until you get the stamp back home."
-		"Add fuel before the fire dies. Dawn at 05:00, losing the fire, leaving range, removing a required layer or logging out resets an unfinished watch. Fix the shelter by day and try again at night. Stamps you’ve earned stay in the log."
-	]
-	quest.72AABA0000000008.title: "Supper for the way home"
-	quest.72AABA0000000008.quest_subtitle: "File the route at the home station"
-	quest.72AABA0000000008.quest_desc: [
-		"Time to go home. The last page points back to your home station. Get within 64 horizontal blocks of it and light the fire in a shelter with a roof and three walls."
-		"&6Keep supper for yourself.&r One fresh portion that restores hunger is enough. Food in your Travel Lunchbox counts. Stand on the floor by the fire, sneak and right-click the air with the log. Daylight is fine for this stamp."
-		"{image:kubejs:textures/quests/atlas/ui_box_lunch_en_us.png width:200 height:113 align:center fit:true}"
-		"You keep the meal. The last page records the round trip in calendar days and the temperature at the pass. Page seven marks where you took the temperature. To stand watch in your shelter, a friend needs their own freezing line stamp and a reading within 64 horizontal blocks of the shelter."
-	]
 	quest.081423E323406D0D.title: "Stainless steel vat"
 	quest.081423E323406D0D.quest_subtitle: "Test the heat with one egg"
 	quest.7FEDA6C95FF9F710.title: "Jarring station"
@@ -7556,70 +7518,44 @@
 	task.7B2E000000000153.title: "Mass reading received on the ground"
 	task.7B2E000000000162.title: "Please read the following, then click Confirm"
 	task.7D3E4A5B6C7D8EA0.title: "Please read the following, then click Confirm"
-	chapter.72AABC0000000000.title: "Two Summers Left"
-	quest.72AABC0000000001.title: "Weather wire"
-	quest.72AABC0000000001.quest_subtitle: "You'll see another spring"
-	quest.72AABC0000000001.quest_desc: [
-		"“It's spring and the river is still frozen.” That's all the station sent. Plant early. Keep seed and put food away. You have two years to reach the Moon."
-		"{image:kubejs:textures/quests/atlas/ui_last_log_en_us.png width:200 height:113 align:center fit:true}"
-		"Right-click the air with the field log. The clock starts at world creation. Each month lasts 15 days, each year 180. Everyone shares those 360 days. Sleep through a night and the clock skips it too."
-		"After one year the surface is 12°C colder than usual for the season. In the last 36 days just standing outside hurts. Set foot on the Moon before the freeze. No coat or mineshaft will save you afterwards."
-		"Each day takes 24 minutes. Without sleep you get 144 hours. The clock stops when the server is empty."
+	quest.72AAB40004000002.title: "Story mode"
+	task.72AAB40004010002.title: "Read (this box does not switch modes)"
+	quest.72AAB40004000002.quest_desc: [
+		"Story mode starts on. Anyone can check the current mode below."
+		"{\"text\":\"[Check the current mode]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory status\"},\"underlined\":true,\"bold\":true,\"color\":\"aqua\"}"
+		"Open the calendar in your inventory and select Days left. The button only appears when story mode is on."
+		"{image:kubejs:textures/quests/atlas/ui_story_days_en_us.png width:200 height:113 align:center fit:true}"
+		"Only server admins and singleplayer world owners can switch modes. The change affects everyone. With the story off, the seasons continue and the story clock pauses. Turn it back on to pick up where you left off."
+		"{\"text\":\"[Turn off the story and pause the clock]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
+		"{\"text\":\"[Turn on the story and resume the clock]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory on\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 	]
-	task.72AABC0000010001.title: "Weather wire"
-	quest.72AABC0000000002.title: "A roof over the fire"
-	quest.72AABC0000000002.quest_subtitle: "Keep wood clear of the fire"
-	quest.72AABC0000000002.quest_desc: [
-		"On Earth, stand by a lit hearth for 15 seconds. Cover the space above and around you. Build three walls two blocks high within four blocks. This buys time until the final freeze."
-		"{image:kubejs:textures/quests/atlas/fire_lit.png width:200 height:113 align:center fit:true}"
-		"Warm up before heading out. The heat lasts a few minutes. A greenhouse helps in winter, but don't count on that last harvest. Earth's crops stop growing when the freeze hits."
+	quest.6A11B10000000C48.title: "Mind the windows"
+	quest.6A11B10000000C48.quest_subtitle: "Fit two skids under the hull"
+	quest.6A11B10000000C48.quest_desc: [
+		"Crouch and take a look underneath. If the first thing to touch the ground is the cockpit window, enjoy the view while it lasts."
+		""
+		"No steel yet? Use &6Andesite Casings&r or Metal Girders. Run a strip down each side, a block lower than the glass. For a view straight down, try a Panzerglass Window from Immersive Engineering."
+		""
+		"A casing on the ship can take the hit. The same casing in your dock can still break. Ease off the throttle."
 	]
-	task.72AABC0000010002.title: "A roof over the fire"
-	quest.72AABC0000000003.title: "Old cargo hold"
-	quest.72AABC0000000003.quest_subtitle: "Save one seed"
-	quest.72AABC0000000003.quest_desc: [
-		"Keep one steel ingot in your inventory on Earth. Save the upgrade template for a backtank. Pack the potato seed for the Moon."
-		"You get this parcel once, when you first carry steel. Check the ground if your bags are full. Lost the seed? Harvest another before launch."
+	quest.4DD2379CAC620588.quest_desc: [
+		"Set aside four identical powders before you make pellets."
+		"Seal four Native Copper Powder with 1,000 mB of fresh water in a barrel. Pour the slurry into a pot and put in an empty gold pan."
+		"Keep the pot at 300 °C or hotter. You get four refined powders and your pan back."
 	]
-	task.72AABC0000010003.title: "Old cargo hold"
-	quest.72AABC0000000004.title: "Air check"
-	quest.72AABC0000000004.quest_subtitle: "A roof won't give you air"
-	quest.72AABC0000000004.quest_desc: [
-		"Wear the space helmet with a charged backtank or a lava-filled jetpack. Carry four unspoiled meals and open the log. Bring a second tank so you can charge one while breathing from the other."
-		"{image:kubejs:textures/quests/atlas/jd_visor.png width:200 height:113 align:center fit:true}"
-		"Set a copper backtank on dry ground and drive it from the top. A hand crank fits in your luggage. Pack a spare tank and a crank separately from anything you bolt to the ship."
+	quest.4DD2379CAC620588.title: "Refined powder"
+	task.32E41F9F69DB5220.title: "Any refined ore powder"
+	quest.5D06EA3B48B40C83.quest_desc: [
+		"Craft four matching refined powders together."
+		"Those four copper powders would have given you 20 mB. Refining brings that up to 40 mB. Compressing just saves space. Keep the fire going for the next step."
 	]
-	task.72AABC0000010004.title: "Air check"
-	quest.72AABC0000000005.title: "Last look back"
-	quest.72AABC0000000005.quest_subtitle: "Plan your braking burn"
-	quest.72AABC0000000005.quest_desc: [
-		"Climb past 20,000 blocks. Wait for the ship to enter deep space. The clock keeps running while you turn and brake."
-		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
-		"Read the propulsion and fuel pages of Cosmonautics. Test with the cabin, freight and crew aboard. An empty rocket can give you a very misleading first flight."
+	quest.5D06EA3B48B40C83.title: "Compressed powder"
+	task.0908CB9D0D874E08.title: "Any compressed ore powder"
+	quest.113A4B9527F59D59.quest_desc: [
+		"Put one compressed powder and 100 mB of fresh water in the pot. Bring it to 300 °C. Leave the pan out this time."
+		"One roasted native copper brick melts down to 50 mB of copper. Two will fill a pickaxe head mold."
+		"A mechanical mixer over a heated basin can make the slurry, refine it and roast the compressed powder. You still need an empty pan to refine the slurry."
 	]
-	task.72AABC0000010005.title: "Last look back"
-	quest.72AABC0000000006.title: "Boot prints"
-	quest.72AABC0000000006.quest_subtitle: "Step off the ship"
-	quest.72AABC0000000006.quest_desc: [
-		"Keep your suit on. Everyone must leave the ship and stand on lunar ground before the freeze. Your first landing sets your respawn point."
-		"{image:kubejs:textures/quests/atlas/jd_samples.png width:200 height:113 align:center fit:true}"
-		"A piece of regolith in your bag won't count. A teammate can light up the quest. Look for your own landing day in the log. The bottom line tells you how long Earth has left."
-	]
-	task.72AABC0000010006.title: "Boot prints"
-	quest.72AABC0000000007.title: "One small bed"
-	quest.72AABC0000000007.quest_subtitle: "Room for a garden"
-	quest.72AABC0000000007.quest_desc: [
-		"In a lunar hut put a full block of regolith over a magma block. Stand on top in block light 8 or more. Log in your main hand, potato seed in the other. Sneak and right-click the air. One bed per person."
-		"{image:kubejs:textures/quests/atlas/last_bed.png width:200 height:113 align:center fit:true}"
-		"Bring a TFC magma block, a potato seed, a fired jug and a lamp. Dig up regolith nearby. Use the same roof and wall layout as on Earth. Keep your helmet on. Planting sets a new respawn point."
-	]
-	task.72AABC0000010007.title: "One small bed"
-	quest.72AABC0000000008.title: "First supper"
-	quest.72AABC0000000008.quest_subtitle: "Grown here"
-	quest.72AABC0000000008.quest_desc: [
-		"Come back in six game hours. Stand on the same bed holding the log and an empty ceramic jug in your off hand. Sneak and right-click the air for four potatoes and 100 mB of water. The next crop is already growing."
-		"{image:kubejs:textures/quests/atlas/last_supper.png width:200 height:113 align:center fit:true}"
-		"Last time you dug up a potato, you were standing on Earth. Come back in six hours with the empty jug. Moving costs another seed and leaves the old crop behind."
-	]
-	task.72AABC0000010008.title: "First supper"
+	quest.113A4B9527F59D59.title: "Roasted ore bricks"
+	task.34D0D89F492ED505.title: "Any roasted ore brick"
 }

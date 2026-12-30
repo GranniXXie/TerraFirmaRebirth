@@ -46,7 +46,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Consulta la temperatura actual en la pestaña de clima. Para medirla en el huerto, apunta al cultivo con una azada.$(br2)En la Edad de hielo, a partir de Y=63 hace 16 °C menos en la superficie. Un día de cada seis llega una ola de frío y la diferencia total es de 22 °C. El efecto disminuye bajo tierra. La media anual se mantiene."
+      "text": "Consulta la temperatura actual en la pestaña de clima. Para medirla en el huerto, apunta al cultivo con una azada.$(br2)En el modo normal las estaciones siguen su curso. Con la historia activa, la superficie se enfría poco a poco. Al cumplirse el primer año, a partir de Y=63 hace 12 °C menos de lo habitual. Después seguirá enfriándose. La media anual se mantiene. Para ver cuántos días faltan para la helada final, abre el calendario del inventario y pulsa «Plazo»."
     },
     {
       "type": "patchouli:text",

@@ -204,5 +204,65 @@
 			x: 3.0d
 			y: 0.5d
 		}
+		{
+			dependencies: ["3E20E2E7B5C1A827"]
+			icon: { id: "tfcoreprocessing_ce:refined/native_copper" }
+			id: "4DD2379CAC620588"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "026FDA4AD7991048"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "32E41F9F69DB5220"
+				icon: { id: "tfcoreprocessing_ce:refined/native_copper" }
+				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcr:ore_processing/refined)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4DD2379CAC620588"]
+			icon: { id: "tfcoreprocessing_ce:compressed/native_copper" }
+			id: "5D06EA3B48B40C83"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "607351DCD5FB9516"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0908CB9D0D874E08"
+				icon: { id: "tfcoreprocessing_ce:compressed/native_copper" }
+				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcr:ore_processing/compressed)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5D06EA3B48B40C83"]
+			icon: { id: "tfcoreprocessing_ce:roasted_brick/native_copper" }
+			id: "113A4B9527F59D59"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6FB0571AE57F715F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "34D0D89F492ED505"
+				icon: { id: "tfcoreprocessing_ce:roasted_brick/native_copper" }
+				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcr:ore_processing/roasted_brick)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.0d
+		}
 	]
 }

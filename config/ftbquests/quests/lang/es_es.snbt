@@ -309,7 +309,8 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_layout.png width:200 height:113 align:center fit:true}"
 		"Las tres se reparten una potencia total de 4096 FE/t. Conecta un acumulador que admita carga antes de abrir el paso de combustible. Si nadie acepta energía, el generador se para para ahorrar."
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_ports.png width:200 height:113 align:center fit:true}"
-		"Un cubo de biodiésel normal dura 250 ticks. Reserva carga para volver a arrancar la exprimidora y el fermentador. Para mover un eje, busca el motor diésel de Create."
+		"En un generador recién montado, el primer cubo de biodiésel da unos 987 000 FE. Si tienes una torre de destilación, también sirve el diésel del depósito central. El primer cubo rinde unos 1 151 000 FE. Reserva carga para volver a arrancar la exprimidora y el fermentador. Para mover un eje, busca el motor diésel de Create."
+		"{\"text\":\"↗ La torre de destilación de tres depósitos\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"72AAB4000D000003/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.057BFABF2D5AED4C.quest_subtitle: "4096 FE/t entre tres conexiones"
 	quest.057BFABF2D5AED4C.title: "Del combustible a la electricidad"
@@ -699,6 +700,7 @@
 		"{image:kubejs:textures/quests/atlas/clay_finder.png width:200 height:113 align:center fit:true}"
 		"La hierba tapa la arcilla. Quita un bloque al lado para ver la capa de perfil."
 		"Si no ves estas flores, sigue por la orilla o busca suelo húmedo tierra adentro. La lluvia anual por sí sola dice poco sobre la arcilla de la ribera."
+		"En cuanto saques la primera bola de arcilla, recoge las 32 que te esperan a la derecha en las recompensas."
 	]
 	quest.0F9D093B94BB5654.title: "Recolección de arcilla"
 	quest.0FE8624158DB509E.quest_desc: [
@@ -714,6 +716,8 @@
 		"{image:kubejs:textures/quests/atlas/ui_propick_head_mold_es_es.png width:200 height:113 align:center fit:true}"
 		"Haz clic derecho en la roca. Se examinan 12 bloques en cada dirección desde el bloque elegido, un cubo de 25×25×25. Cada lectura indica un solo mineral."
 		"¿Encontraste cobre en el suelo pero no hay señal? Prueba otro bloque. El pico puede pasar por alto una mena y la veta puede estar más abajo. Marca varios puntos con lecturas fuertes antes de bajar."
+		""
+		"¿Te falta cuarzo para la aleación de andesita? Hazte un &6prospector de minerales no metálicos&r. Con uno de cobre basta. Lleva polvo de carbón en la otra mano, agáchate y haz clic derecho en el suelo. Avanza unos doce bloques y repite. ¿Ha bajado de 64 a 32? Sigue por ahí."
 	]
 	quest.1005BE3C28B3739A.quest_desc: [
 		"Haz clic derecho con un lingote de cobre en un tronco pelado. Luego usa la carcasa de cobre sobre el tubo."
@@ -723,7 +727,7 @@
 	]
 	quest.1005BE3C28B3739A.quest_subtitle: "Nunca gotea"
 	quest.10177654911AEBF1.quest_desc: [
-		"No te apresures a compactar el primer lote. A partir de la Edad del Hierro, el horno de coque tarda cinco minutos en convertir 16 unidades de hulla o 16 de lignito en una de coque y 500 mB de creosota. Extrae el aceite antes de llenar el depósito."
+		"No te apresures a compactar el primer lote. A partir de la Edad del Hierro, el horno de coque tarda cinco minutos por tanda. Admite hasta 16 unidades de hulla o de lignito, todas del mismo tipo. Cada una produce una unidad de coque y 500 mB de creosota. Extrae el aceite antes de que se llene el depósito."
 		"{image:kubejs:textures/quests/atlas/heat_coke.png width:200 height:113 align:center fit:true}"
 		"A la izquierda hay coque y en el centro un bloque de coque. Ambos alcanzan 1550 °C en la forja de carbón. El bloque dura más a la misma temperatura. El combustible de la derecha viene del Nether."
 		"Si te falta calor, instala un fuelle. El alto horno de TFC sigue aceptando solo carbón vegetal."
@@ -1179,6 +1183,7 @@
 		"Mira las paredes de tu mina. Si ves gneis, mármol, cuarcita o esquisto, prueba el prospector de minerales no metálicos."
 		"{image:kubejs:textures/quests/atlas/sample_graphite.png width:200 height:113 align:center fit:true}"
 		"Yo volvería primero a las galerías viejas. Las vetas de grafito se generan entre &6Y −30 y 60&r. Echa un vistazo también a las laderas de los valles. La roca de la superficie no te dice con certeza qué hay debajo."
+		"El prospector de minerales no metálicos alcanza 22 bloques por encima y por debajo del bloque que toques. Si no detecta grafito en la cima, prueba otra vez dentro de una cueva."
 	]
 	quest.1B4D5C533AA2E5AF.title: "Prospección de grafito"
 	quest.1BEFEAB3F8B3817A.quest_desc: [
@@ -1228,6 +1233,7 @@
 		"Salen dos moldes para lingotes. Para la cabeza del pico, recorta el hueco en la mitad de arriba y conserva la arcilla de abajo."
 		"{image:kubejs:textures/quests/atlas/ui_pickaxe_head_mold_es_es.png width:200 height:113 align:center fit:true}"
 		"Busca la receta del molde sin cocer. En cuanto te cuente para la misión, llévalo al horno."
+		"Guarda un molde sin cocer en el inventario hasta que se marque el objetivo. Si los cueces todos antes de tiempo, te tocará hacer otro."
 	]
 	quest.1D8A3B061E9F7EA8.title: "Un molde para el cobre"
 	quest.1D8D0D09087A335F.quest_desc: [
@@ -1403,8 +1409,13 @@
 	quest.1DFA57F00DCEED01.title: "Poca memoria o gráfica integrada"
 	quest.219E58F012A1322A.quest_desc: [
 		"¡Te damos la bienvenida a TerraFirma Rebirth 2 · 1.1.0!"
+		"¿Ya tienes sed? Deja la mano vacía y haz clic derecho en el agua dulce de un río. Si has aparecido en la playa, olvídate del agua del mar. Te dará aún más sed."
+		"¿Vamos a por piedras? Marca la casilla de la izquierda y pasa al capítulo 1. El resto de estas páginas puede esperar."
+		"{\"text\":\"↗ Ir al capítulo 1\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4C42A21E7B59CC9F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"¿Vas a jugar con amigos? Elegid la misma ciudad antes de confirmar. Luego ya no se puede cambiar. Si vas por tu cuenta, busca agua dulce y marca el campamento en el mapa."
-		"¿Se te pasó un consejo? Pulsa &6Shift + F7&r para volver a verlo. Si te atascas al construir un horno, abre la guía de TFC y sigue la proyección."
+		"¿Se te pasó un consejo? Pulsa &6Shift + F7&r para volver a verlo. Elige un consejo y pulsa el botón dorado de abajo a la derecha para abrir la misión."
+		"{image:kubejs:textures/quests/atlas/ui_tip_stone_es_es.png width:200 height:146 align:center fit:true}"
+		"Si te atascas al construir un horno, abre la guía de TFC y sigue la proyección."
 		"&c&l¡No instales ScalableLux por tu cuenta!"
 		"Haz una copia de seguridad de tus mundos antiguos antes de abrirlos. En la misión de comentarios y sugerencias verás cómo informar de un fallo."
 		"Informa de los errores en nuestro Discord."
@@ -1656,6 +1667,7 @@
 		"Antes de cazar, piensa por dónde escapar. Hasta los herbívoros se defienden. No persigas a ciegas a un animal herido entre los árboles."
 		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"¿Quieres hacer una cama de paja? Aparta una piel sin procesar grande. Lleva la carne a casa y prepárala antes de salir a por más."
+		"Puedes recoger una piel cruda grande aquí sin tener aún un cuchillo de cobre. Más adelante, si queda un cuerpo que puedas desollar, espera a que deje de moverse y haz clic derecho tres veces con el cuchillo de desollar. Con un hacha puede que solo saques retales."
 	]
 	quest.288B45ED152DEEB8.title: "Caza de animales"
 	quest.28E17A2BBCF31633.quest_desc: [
@@ -1816,6 +1828,7 @@
 	quest.2C8CA898AC4C8DFE.quest_desc: [
 		"De un lingote de hierro forjado sacas nueve pepitas de hierro. Pon pepitas de hierro en las esquinas y cuarzo en el centro. Llena los cuatro huecos restantes con andesita suelta. Salen dos piezas de aleación."
 		"{image:kubejs:textures/quests/atlas/ui_kit_andesite_es_es.png width:200 height:113 align:center fit:true}"
+		"Muchas geodas de cuarzo quedan ocultas bajo tierra. Equipa el &6prospector de minerales no metálicos&r, lleva polvo de carbón en la otra mano y haz clic derecho en el suelo agachado. El cúmulo maduro da dos unidades de cuarzo del Nether. Deja el cuarzo en ciernes donde está."
 		"&6Si te falta hierro,&r echa en el crisol por tandas 19 porciones de polvo de roca magmática y 1 hematita pequeña. Reserva la porción que sobra al moler. Al llegar a 1535 °C se funde también el mineral y tendrás suficiente metal para llenar un molde de lingote."
 		"{image:kubejs:textures/quests/atlas/ui_avg_mag_one_mix_es_es.png width:200 height:113 align:center fit:true}"
 		"Para cinco lingotes, usa una pieza de hematita normal y 96 porciones de polvo. Échalas en el crisol por tandas. El mineral ocupa un hueco de la vasija pequeña. En los otros tres solo caben 48 porciones de polvo y te saldrá metal desconocido."
@@ -1954,8 +1967,8 @@
 	quest.3010455F84F0E7AA.title: "Contador y frecuencímetro"
 	quest.308C74C2017D7D52.quest_desc: [
 		"¿Navegabas al este y de repente estás en el extremo oeste? Sigue hacia el este. Esos dos bordes del mundo se unen. Los del norte y del sur, en cambio, tienen un límite."
-		"El mapa se estrecha cerca de los polos. Si aparece un aviso para volver al interior, dirígete hacia X = 0."
-		"Para abrir un portal al Nether necesitas un ritual especial. En una misión posterior aprenderás a hacerlo. En el Nether cambia la escala de las coordenadas. El portal de vuelta puede dejarte fuera del mapa. Acércate al centro y busca suelo firme para montar otro portal. Lleva protección contra el fuego y mira dónde pisas al salir."
+		"En el polo norte, vuelve hacia el sur. En el polo sur, vuelve hacia el norte. El mapa se estrecha cerca de los polos. Si ves el aviso «Estás en el borde», dirígete hacia X = 0."
+		"Para abrir un portal al Nether necesitas un ritual especial. En una misión posterior aprenderás a hacerlo. En el Nether cambia la escala de las coordenadas. Si la salida queda fuera del mapa del mundo principal, el portal no te dejará pasar. Busca suelo firme en el Nether donde tanto X como Z estén más cerca de cero y abre allí otro portal. Lleva protección contra el fuego y mira dónde pisas al salir."
 		"{\"text\":\"↗ Abre tu primer portal al Nether\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2D159EE393AECF97/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"Los globos y las hélices pierden sustentación con la altura. Para pasar de &6Y 20.000&r y entrar en el espacio profundo, busca un motor que siga dando empuje aunque apenas quede aire."
 		"{\"text\":\"↗ Monta un motor de cohete\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"269CABDFE57142E2/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -2346,7 +2359,7 @@
 		"&6Una mochila de 27 huecos.&r Arriba pon cuero entre dos hilos. En el centro, un cofre de madera entre otros dos hilos. Llena la fila inferior de cuero. En total necesitas 4 hilos, 4 unidades de cuero y un cofre de madera."
 		"{image:kubejs:textures/quests/atlas/ui_box_hike_es_es.png width:200 height:113 align:center fit:true}"
 		"&6Cambio de herramienta&r Instala la mejora básica de cambio de herramientas y guarda un pico en la mochila. Con un hacha en la mano haz clic izquierdo sobre roca natural de TFC. El pico pasará a tu mano y el hacha a la mochila."
-		"&6¿No cambia?&r Empuña una herramienta. Con la mano vacía o con comida no se activa. Comprueba que guardas la herramienta adecuada, por ejemplo una pala para la tierra."
+		"&6¿No cambia?&r Si golpeas la piedra con un martillo, un cuchillo, un pico del buscador, comida o la mano vacía, no cambiarás de herramienta. Guarda el pico dentro de la mochila con la mejora. Dejarlo al lado en la barra de acceso rápido no sirve."
 	]
 	quest.37121B8A35C25813.quest_desc: [
 		"¿Buscas una página perdida? En las fortalezas del Nether, mira si hay cofres en las esquinas de los pasillos estrechos. Revisa también los cofres de los bastiones y los portales en ruinas. En los tres sitios pueden aparecer tomos y páginas perdidas. Reserva dos huecos y lleva tu propia amatista tallada, como la de la derecha."
@@ -2377,6 +2390,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_kit_cannon_es_es.png width:200 height:113 align:center fit:true}"
 		"Carga el cañón, coloca un cofre con materiales pegado a él y prepara pólvora. Comprueba el &6modo de sustitución&r y despeja el terreno."
 		"El servidor revisa los planos que subes. Puede filtrar bloques de TFC. Comprueba una muestra antes de reunir todo. Coloca a mano los cultivos, los contenedores y las máquinas en marcha."
+		"Si el cañón pide tablones de roble de Minecraft, ni un cofre entero de tablones de roble de TFC te sirve. Si marcas «Omitir los bloques que faltan», tendrás que rellenar todos los huecos a mano. Para hacer ladrillos de piedra de Minecraft, coloca cuatro bloques de roca en bruto de TFC en un cuadrado. Puedes mezclar varios tipos de roca."
 		"{\"text\":\"Sistema de planos\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.3868F993DA506EFB.quest_subtitle: "Absolutamente divino"
@@ -2680,6 +2694,7 @@
 		"&6Compruébalo en el campo&r La media anual del mapa ayuda a elegir una región. Para crecer cuenta la temperatura que hace en ese momento junto a la planta. Apunta al cultivo con la azada de día, de noche y al cambiar la estación. Evita la sombra densa."
 		"{image:kubejs:textures/quests/atlas/farm_tomato.png width:200 height:113 align:center fit:true}"
 		"&6Guarda semillas&r Recoge semillas silvestres. Para ampliar el trigal, deja secar algunas plantas maduras y rómpelas para recoger semillas. Cosecha a tiempo el trigo que quieras comer."
+		"Plantamos dos hileras de zanahorias en un dirigible. La que no regamos creció bien con 51 de humedad. Junto al agua, la humedad subió a 91 y se nos murieron todas. Las zanahorias aguantan hasta 85. Al cambiar de zona, vuelve a mirar la humedad con la azada."
 	]
 	quest.3F1BA95908C2732B.title: "Cultivos"
 	quest.3F3AF995356D9D26.quest_desc: [
@@ -2705,7 +2720,7 @@
 		"Deja libre el centro de la chimenea de arriba abajo."
 		"{image:kubejs:textures/quests/atlas/blast_input.png width:200 height:113 align:center fit:true}"
 		"Empieza con un piso de chimenea. Echa por arriba cuatro trozos de mineral que den hierro fundido y cuatro unidades de fundente. Añade carbón vegetal y enciende el horno. Vigila los indicadores y acciona el fuelle al acercarte al límite de temperatura del carbón."
-		"Si no entra la carga, comprueba que el conducto esté libre y que haya una unidad de fundente por cada pieza de mineral. Trabaja el arrabio en el yunque."
+		"¿Entró el carbón pero quedó mineral arriba? Con cuatro trozos de mineral y tres de fundente se queda uno fuera. Añade el fundente que falta. Si tampoco entra el carbón, mira si la chimenea está obstruida o el horno está lleno. Trabaja el arrabio en el yunque."
 	]
 	quest.4073B1CE55962375.quest_desc: [
 		"Forma un cuadrado de 2×2 con madera aserrada y añade un palo debajo de la esquina inferior izquierda para fabricar la pala de TFC. Sirve para trabajar el vidrio. Para navegar busca un remo. Teje también una pieza de tela de lana. La misión pide ambas cosas."
@@ -2727,7 +2742,8 @@
 		"{image:kubejs:textures/quests/atlas/ridge_on.png width:200 height:113 align:center fit:true}"
 		"Voxy está desactivado por defecto."
 		"{\"text\":\"↗ Controles de Voxy\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6A11B10000000C01/1\"},\"underlined\":true,\"color\":\"aqua\"}"
-		"Busca la distancia de renderizado de Voxy en los ajustes de vídeo. Prueba a subirla de 64 a 96. Si el juego va a tirones, vuelve al valor anterior."
+		"¿Quieres ver más lejos? En los ajustes de vídeo, busca Voxy y abre «Renderizado». Sube «Distancia de Voxy» de 64 a 96 y pulsa «Aplicar». Si el juego va a tirones, vuelve a 64."
+		"{image:kubejs:textures/quests/atlas/ui_voxy_range_es_es.png width:200 height:111 align:center fit:true}"
 		"El terreno lejano sirve para orientarte. Ver tu fábrica en el horizonte no mantiene las máquinas en marcha."
 	]
 	quest.4097F05E5EEADD26.quest_subtitle: "Terreno lejano con VOXY"
@@ -2966,6 +2982,8 @@
 	quest.47893AFAA75E6084.quest_desc: [
 		"Pon la mochila de hierro forjado en el centro y rodéala con ocho lingotes de acero."
 		"{image:kubejs:textures/quests/atlas/ui_kit_sack_steel_es_es.png width:200 height:113 align:center fit:true}"
+		"Si vas a pasar unos días fuera, ponle una nevera a la mochila. Guarda la comida en las casillas de la nevera. En el resto de la mochila se estropea como siempre."
+		"¿Has encendido el interruptor y la carne sigue marcando «Conservación en nevera»? Aquí no puedes fabricar una batería para la mochila. Aun así, la carne que te duraba dos días aguanta unos cinco."
 	]
 	quest.47893AFAA75E6084.title: "Mejora de mochila"
 	quest.478AAC782ABD463B.quest_desc: [
@@ -3039,6 +3057,8 @@
 		"Por defecto, &6J&r abre JourneyMap. El primer día marca el agua y tu casa. Cuando encuentres mineral, apunta en el marcador su nombre y el de la roca superficial."
 		"{image:kubejs:textures/quests/atlas/ui_journey_map_es_es.png width:200 height:113 align:center fit:true}"
 		"Lo que ve tu equipo depende de los ajustes para compartir. Si quieres proteger un terreno, consulta el mapa de FTB Chunks. Poner un marcador no reclama la zona."
+		"¿Buscas un río o una sierra en tu partida de un jugador? En los controles, asigna una tecla libre a «Abrir el visor del mundo». Púlsala y elige «TFC (cuadrícula)». La flecha blanca indica dónde estás."
+		"{image:kubejs:textures/quests/atlas/ui_viewer_es_es.png width:200 height:111 align:center fit:true}"
 	]
 	quest.489B226BA26DF7F0.title: "Minimapa"
 	quest.48E61577434BAE55.quest_desc: [
@@ -3205,6 +3225,8 @@
 		"{image:kubejs:textures/quests/atlas/ui_joining_es_es.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_joined_es_es.png width:200 height:113 align:center fit:true}"
 		"De dos lingotes sale uno doble. Aún está caliente. Déjalo enfriar si lo vas a usar para hacer un yunque."
+		""
+		"Retira los dos lingotes de cobre en cuanto se puedan soldar, antes de que se fundan. Si luego necesitas más calor, apunta la boquilla del fuelle al espacio justo encima de la fragua. El carbón se gastará más deprisa. Mira la misión «Vientos fuertes soplando» que tienes al lado."
 	]
 	quest.4BFBFADA2F05761D.quest_subtitle: "Dos lingotes para uno doble"
 	quest.4BFBFADA2F05761D.title: "Soldadura"
@@ -3395,6 +3417,7 @@
 		"Aquí se comprueba el progreso de caza de TFC. Caza un animal tú mismo. Recoger la carne que dejó un amigo no cuenta."
 		"{image:kubejs:textures/quests/atlas/forest_game.png width:200 height:113 align:center fit:true}"
 		"Un ciervo como este cuenta. Lanza la jabalina de piedra desde lejos, antes de que eche a correr."
+		"Antes de lanzar la jabalina, apunta a un ciervo y pulsa la tecla de punto (.) para anotarlo en el cuaderno de campo."
 	]
 	quest.51463A1030EFCD0D.quest_desc: [
 		"¿Tienes troncos pero no salen tablas? Reserva unos cuantos para el fuego y apila el resto. Con una sierra de metal podrás cortar madera y hacer una mesa de trabajo."
@@ -3992,6 +4015,7 @@
 	quest.5B932369EEB60656.quest_desc: [
 		"Corta hierba como esta con un cuchillo para obtener paja. Reserva 8 unidades para el horno de fosa y corta más si quieres hacer una cama."
 		"{image:kubejs:textures/quests/atlas/straw.png width:200 height:113 align:center fit:true}"
+		"Corta una unidad y haz clic en la recompensa de la derecha. Las 16 unidades de paja que te dan bastan para dos hornos de fosa."
 	]
 	quest.5B932369EEB60656.quest_subtitle: "¿Puedo tomar un poco de hierba?"
 	quest.5B932369EEB60656.title: "Corte de paja"
@@ -4064,6 +4088,7 @@
 		"Cada tramo de &6viga horizontal&r sostiene 4 bloques hacia cada lado y 2 por arriba y por abajo. Los postes solos no sujetan el techo."
 		"{image:kubejs:textures/quests/atlas/support3.png width:200 height:113 align:center fit:true}"
 		"Monta el siguiente marco desde la zona apuntalada antes de seguir excavando. Refuerza las partes sueltas del techo con bloques de tablones. La piedra lisa no cae por sí sola, pero tampoco evita los derrumbes."
+		"¿Has encontrado mena rica? Pícala sin esperar a tener un pico con Fortuna. Cada bloque de mena de TFC suelta una sola pieza, sea pobre, normal o rica. Al fundirla verás cuánto metal da cada una. Para sacar pedernal de la grava sí que viene bien una pala con Fortuna."
 	]
 	quest.5D6BE2A315BFBD2A.quest_subtitle: "Une los postes con una viga"
 	quest.5D6BE2A315BFBD2A.title: "&cFundamentos de minería"
@@ -4585,7 +4610,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_layout.png width:200 height:113 align:center fit:true}"
 		"Mete la creosota en el depósito metálico y lleva energía a la parte superior del lado contrario. Envía por la cinta un molde de varillas y cuatro porciones de polvo de grafito HOP. La máquina gastará 1000 mB de aceite y te devolverá el molde junto con un electrodo de grafito."
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_ready.png width:200 height:113 align:center fit:true}"
-		"Pasa el molde dos veces más y ya tienes los tres. Usa el polvo tal cual. Los electrodos se gastan. Si vas a fabricar repuestos, corta la entrada cuando se llene el cofre de salida. La máquina sigue trabajando y lo que no cabe acaba en el suelo."
+		"Pasa el molde dos veces más y ya tienes los tres electrodos. Echa el polvo directamente en la cinta. Deja dos huecos en el cofre de salida, uno para el electrodo y otro para el molde. Si mandas los electrodos al horno de arco, procura que el molde no se vaya con ellos."
 	]
 	quest.69A8552ABEA84FCD.quest_desc: [
 		"Reparte 18 trocitos de cobre nativo entre dos casillas de la vasija, 16 y 2. En la tercera pon 2 trocitos de casiterita. Deja la cuarta vacía, por muy tentador que sea añadir mena rica."
@@ -4593,6 +4618,8 @@
 		"Cada trocito da 5 mB. Son 90 mB de cobre y 10 mB de estaño. El cobre supone un 90 % del total, dentro del 88–92 % que admite el bronce. Si cambia la calidad de la mena, vuelve a calcular según el &6volumen de metal&r. El molde ya se está llenando y quedan 64 mB en la vasija."
 		"{image:kubejs:textures/quests/atlas/ui_bronze_pour46_es_es.png width:200 height:113 align:center fit:true}"
 		"Al apagarse el fuego, lee el nombre de la mezcla antes de colocar el molde. Si pone metal desconocido, déjalo en la vasija e intenta ajustar la proporción en la fragua de carbón vegetal. La parte de la aleación desconocida que viertas en un molde se pierde."
+		""
+		"Para hacer bronce basta con una vasija pequeña. Guarda el grafito y la arcilla de caolín que encuentres para preparar arcilla de fuego. Con 5 bolas puedes moldear un crisol y cocerlo en un horno de fosa. Ponlo sobre la fragua para ver las proporciones al añadir metal. El capítulo V explica cómo hacerlo."
 	]
 	quest.69A8552ABEA84FCD.title: "Dieciocho de cobre y dos de estaño"
 	quest.69D9F9E88DEDCC2E.quest_desc: [
@@ -4651,12 +4678,14 @@
 	quest.6A6C0FDCD2335D38.quest_desc: [
 		"La netherita tiene más usos, pero rinde menos que el acero rojo o el azul. Un solo lingote de netherita sale caro en el horno de arco de Immersive Engineering. Pon 8 lingotes de acero rojo en la entrada principal. Separa 8 lingotes de acero azul y 32 verrugas del Nether en dos huecos de aditivos."
 		"{image:kubejs:textures/quests/atlas/ui_ingot_arc_steel_es_es.png width:200 height:113 align:center fit:true}"
+		"Coloca los tres electrodos de grafito en la parte superior. Con acero rojo y azul, cada lingote necesita 102 400 FE. Si no falta corriente, tarda 20 segundos. Los electrodos te sirven para la siguiente tanda."
 		"¿Ya tienes fragmentos de netherita? Usa 4 como materia prima y añade 4 lingotes de oro. El oro de calidad inferior no sirve."
 		"{image:kubejs:textures/quests/atlas/ui_ingot_arc_scrap_es_es.png width:200 height:113 align:center fit:true}"
 	]
 	quest.6ACB2CD1D0982CA2.quest_desc: [
 		"Coloca un depósito o una cinta dos bloques por debajo del surtidor y deja un bloque de aire entre ambos. El surtidor funciona sin eje. La bomba mecánica que le lleva el agua sí necesita giro."
 		"{image:kubejs:textures/quests/atlas/pipe_spout.png width:200 height:113 align:center fit:true}"
+		"Para hacer una manzana con miel, el surtidor gasta 250 mB de miel. Sirven las manzanas rojas y verdes de TFC y las de Minecraft, siempre que estén frescas. Las secas no valen."
 		"Prueba a fabricar pulpa. Pasa un tronco de ceiba por una prensa mecánica y lleva la pulpa sin terminar bajo el surtidor. Añade 200 mB de agua dulce por unidad."
 		"También sirven troncos de palmera, hevea e higuera de caucho. El agua de río sirve. La salada y la termal no. Si se atasca, revisa el líquido y el paso de prensado."
 		"Cuando te pongas con los trenes, añade 500 mB de lava a la obsidiana en polvo. Las dos prensas de la derecha terminan la lámina resistente."
@@ -5068,6 +5097,7 @@
 		"Deja que se solidifique el cobre. Agáchate y haz clic derecho con el molde en la mano o ponlo en la cuadrícula de fabricación para desmoldar la pieza."
 		"¿Fundiste una cabeza de pico? Ponla encima de un palo y guarda el pico terminado en el inventario. La cabeza sola no cuenta. También sirve un lingote de cobre."
 		"{image:kubejs:textures/quests/atlas/ui_kit_pick_es_es.png width:200 height:113 align:center fit:true}"
+		"Recoge los 8 lingotes de cobre de la derecha. La primera misión de cobre del capítulo 3 solo da experiencia."
 	]
 	quest.753C2B6BEDE760E6.title: "Tu primer cobre"
 	quest.7543C21A5ED4064D.quest_desc: [
@@ -6136,6 +6166,7 @@
 		"Una puerta ignífuga facilita la carga. ¿Prefieres ahorrar hierro fundido? Tapia el hueco y quita los ladrillos al acabar."
 		"{image:kubejs:textures/quests/atlas/kiln_doorok.png width:200 height:113 align:center fit:true}"
 		"Alimenta y enciende el fogón por debajo. Si nada se calienta, revisa la puerta, el techo y las paredes. Probé con ladrillos de basalto. El fuego seguía ardiendo y el horno no calentaba."
+		"Abre el fogón para ver cuánto le queda al horno. Si estás cociendo arcilla de caolín, comprueba también la vasija. La arcilla tiene que llegar a 500 °C para que pueda salir polvo."
 		"El límite es de 64 espacios antes del rojo vivo y 128 a partir de ahí. En cada espacio caben varias piezas."
 	]
 	quest.436FA5779CCC1FE4.quest_subtitle: "Cuántas piezas caben en el horno"
@@ -6701,6 +6732,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_world_es_es.png width:200 height:113 align:center fit:true}"
 		"¿No hay un sitio seguro en esa isla? Cuando se abra de nuevo el mapa, prueba con otro lugar. Quédate en el mundo. El plazo inicial de diez minutos sigue corriendo."
 		"Al llegar se fija tu punto de reaparición. Si decides quedarte, sales del mundo o se acaba el tiempo, pierdes la opción de elegir. Funciona igual en solitario y en servidores, sin permisos especiales."
+		"¿Cuánto se tarda en llegar a la Luna desde que recoges la primera piedra? Si juegas en solitario, calcula unas 100–190 horas si es tu primera partida de TFC y 45–90 si ya lo conoces bien. Eso con un diseño de cohete y un programa de vuelo que puedas copiar."
 	]
 	quest.72AAB40005000001.title: "Sigue las muestras"
 	quest.72AAB40005000001.quest_subtitle: "Busca mena suelta"
@@ -7020,6 +7052,7 @@
 		"Prueba con 100 mB de crudo. Con calor normal salen 50 mB de cada combustible en 3 segundos. Si falta diésel, sube a llama azul. En 2 segundos salen 60 mB de diésel y 40 mB de gasolina."
 		"{image:kubejs:textures/quests/atlas/fuel_blue.png width:200 height:113 align:center fit:true}"
 		"{\"text\":\"↗ Cómo conseguir la llama azul\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"73B13479C0974BB1/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"{\"text\":\"↗ Cómo llevar el diésel al generador de Immersive Engineering\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"057BFABF2D5AED4C/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB4000D000004.title: "Primer motor diésel"
 	quest.72AAB4000D000004.quest_subtitle: "Empieza con aceite y reserva el diésel para cargas pesadas"
@@ -7266,77 +7299,6 @@
 	]
 	quest.3D4A2683955E9A3E.quest_subtitle: "Deja espacio para el vinagre"
 	quest.6ACB2CD1D0982CA2.title: "Surtidor"
-	chapter.72AABA0000000000.title: "Edad de hielo · El relevo nocturno"
-	quest.72AABA0000000001.title: "Primera yesca"
-	quest.72AABA0000000001.quest_subtitle: "Empieza cerca del ecuador"
-	quest.72AABA0000000001.quest_desc: [
-		"Abre el diario mientras aún sientas los dedos. Al llegar por primera vez a la superficie en supervivencia en un mundo de la Edad de Hielo, recibirás un diario de expedición, un iniciador de fuego, 8 palos, 2 unidades de paja y 2 troncos de pino. Tendrás 15 minutos de protección térmica."
-		"&6Primer sello.&r Con el diario en la mano, haz clic derecho al aire. Guárdalo en la barra rápida o el inventario principal. Aunque un compañero haya terminado la ruta, abre tu propio diario. Los sellos y las coordenadas son personales."
-		"&6Busca un lugar templado.&r A nivel del mar y por encima, el aire está 16°C más frío que en un mundo normal a la misma hora. Cada sexto día baja otros 6°C. Consulta el pronóstico al pie del diario y aprovecha el buen tiempo para instalarte cerca del ecuador."
-		"{image:kubejs:textures/quests/atlas/out_shelter.png width:200 height:113 align:center fit:true}"
-		"¿Has perdido el diario? Haz otro con 2 hojas de papel, 1 fibra de yute y 1 carbón vegetal. Conservarás tus anotaciones."
-	]
-	quest.72AABA0000000002.title: "Manos calientes"
-	quest.72AABA0000000002.quest_subtitle: "Pasa 8 segundos junto al fuego"
-	quest.72AABA0000000002.quest_desc: [
-		"&6Enciende el fuego.&r Deja juntos 3 palos, 1 tronco de pino y 1 unidad de paja sobre un bloque llano. Apunta al suelo bajo los materiales y mantén el clic derecho con el iniciador de fuego. Reserva el otro tronco para la siguiente hoguera."
-		"{image:kubejs:textures/quests/atlas/kb_kindling.png width:200 height:113 align:center fit:true}"
-		"&6Caliéntate las manos.&r Cuando veas las llamas, pasa 8 segundos en suelo seco a uno o dos bloques del fuego, sin una pared de por medio. También vale una hoguera con olla o parrilla."
-		"{image:kubejs:textures/quests/atlas/kb_lit.png width:200 height:113 align:center fit:true}"
-		"Abre de nuevo el diario para ver cuánto calor te queda. Una carga completa baja tu umbral de congelación 10°C y suele durar 180 segundos lejos del fuego. Si te calientas con dos prendas de abrigo, dura 360 segundos. La lluvia duplica el consumo y el agua lo multiplica por seis. Busca un puente."
-	]
-	quest.72AABA0000000003.title: "Tres paredes"
-	quest.72AABA0000000003.quest_subtitle: "Mantén el fuego 30 segundos"
-	quest.72AABA0000000003.quest_desc: [
-		"&6Deja sitio dentro.&r Prueba con un interior de 5×5 bloques y 3 de altura libre. Levanta las paredes de la izquierda, la derecha y el fondo. Deja la entrada abierta. La baldosa clara señala dónde situarte. Enciende la hoguera en el bloque de al lado."
-		"{image:kubejs:textures/quests/atlas/kb_shelter.png width:200 height:113 align:center fit:true}"
-		"&6Comprueba las paredes.&r Desde esa baldosa mira en los cuatro puntos cardinales. En al menos tres debe haber una pared a 4 bloques o menos que te cubra de pies a cabeza. Una puerta cerrada cuenta. Abierta deja pasar el viento."
-		"&6Pon el techo.&r Cuenta entre 2 y 5 bloques hacia arriba desde tus pies. Cubre tu posición y al menos tres de las cuatro casillas contiguas a una altura dentro de ese intervalo."
-		"{image:kubejs:textures/quests/atlas/kb_camp.png width:200 height:113 align:center fit:true}"
-		"Lleva el diario y permanece en tierra junto al fuego encendido durante 30 segundos. Vuelve a abrirlo para ver qué falta. Si el fuego se apaga, sales del campamento o te desconectas, la cuenta empieza de cero."
-	]
-	quest.72AABA0000000004.title: "Abrígate bien"
-	quest.72AABA0000000004.quest_subtitle: "Equipa dos prendas de abrigo"
-	quest.72AABA0000000004.quest_desc: [
-		"&6Empieza por las dos prendas de la izquierda.&r La túnica y las botas gastan una pieza de cuero cada una. Haz clic derecho al aire con el cuero para recortarlo. Para la túnica quita solo las 3 casillas centrales de la fila superior."
-		"&6Recorta las botas.&r En las tres primeras filas conserva las 2 casillas de la izquierda. En la cuarta deja las 4 de la izquierda y en la última conserva toda la fila."
-		"{image:kubejs:textures/quests/atlas/kb_kit.png width:200 height:113 align:center fit:true}"
-		"Equipa ambas prendas en las ranuras de armadura. Puedes combinar cuero, piel de cabra y lana. Comprueba el recuento en el diario y vuelve a calentarte. A la derecha están el diario, el termómetro y el iniciador de fuego. Los usarás en la siguiente parada."
-	]
-	quest.72AABA0000000005.title: "Enciende la estación de origen"
-	quest.72AABA0000000005.quest_subtitle: "Reúne el equipo y agáchate para abrir el diario"
-	quest.72AABA0000000005.quest_desc: [
-		"&6Revisa el equipo.&r Ponte dos prendas de abrigo. Guarda el diario, un termómetro, un iniciador de fuego y 4 raciones frescas en el inventario principal o la barra rápida. También sirve el mechero o el pedernal con pirita."
-		"&6Fabrica el termómetro de TFC.&r Pon una botella de vidrio de TFC en el centro. Coloca un panel de cristal encima, polvo de redstone a ambos lados y una lámina de latón debajo. Deja las esquinas libres."
-		"&6¿Qué cuenta como ración?&r La comida debe saciar el hambre y estar en buen estado. Una pila de 4 manzanas sirve. Para variar, una sola fiambrera de viaje admite 4 raciones. Toma la comida con el cursor y haz clic derecho en la fiambrera para añadir una ración cada vez."
-		"{image:kubejs:textures/quests/atlas/ui_box_lunch_es_es.png width:200 height:113 align:center fit:true}"
-		"&6Registra la base.&r Pisa suelo firme junto al fuego del refugio. Agáchate y haz clic derecho al aire con el diario. Comprueba que aparezcan las coordenadas de la base. Lleva comida de sobra para que al medir la temperatura aún te queden 4 raciones. La bodega de hielo azul es opcional."
-	]
-	quest.72AABA0000000006.title: "La línea de congelación"
-	quest.72AABA0000000006.quest_subtitle: "Al menos 512 bloques desde la base"
-	quest.72AABA0000000006.quest_desc: [
-		"&6Aléjate 512 bloques de la base.&r Solo cuenta la distancia horizontal en línea recta. Subir una montaña ayuda a buscar frío, pero la altura no suma distancia. Deben quedarte 4 raciones de comida fresca. Las 4 caben en una sola fiambrera de viaje. Aún necesitas dos prendas de abrigo puestas, el termómetro y algo para encender fuego."
-		"{image:kubejs:textures/quests/atlas/kb_meal.png width:200 height:113 align:center fit:true}"
-		"&6Busca cielo abierto.&r Desmonta, sal del agua y pisa suelo firme lejos de cualquier techo. Haz clic derecho al aire con el diario. Mira la temperatura actual arriba a la derecha. Debe ser de 0°C o menos. La media anual del mapa no sirve para esta prueba."
-		"¿Marca 0,0°C y sigues sin sello? El diario redondea a un decimal. Puede que aún haga un poco más de calor. Sube algo más o espera a que llegue una ola de frío."
-		"Tras recibir el sello, abre la séptima página. Verás las coordenadas de la medición. Levanta el segundo refugio a 64 bloques horizontales o menos de ese punto."
-	]
-	quest.72AABA0000000007.title: "Una luz en el puerto de montaña"
-	quest.72AABA0000000007.quest_subtitle: "Haz guardia 45 segundos en el segundo refugio"
-	quest.72AABA0000000007.quest_desc: [
-		"&6Acaba el techo antes de que anochezca.&r Consulta la séptima página del diario. El refugio debe quedar a 64 bloques horizontales o menos del punto de medición. Repite las tres paredes y el techo de la base. Deja sitio para estar junto al fuego."
-		"{image:kubejs:textures/quests/atlas/kb_watch.png width:200 height:113 align:center fit:true}"
-		"&6Haz guardia de noche.&r Mira el reloj del diario. La guardia cuenta desde las 20:00 hasta antes de las 05:00. Con dos prendas de abrigo puestas y el diario encima, permanece en el suelo junto al fuego encendido 45 segundos seguidos. Aquí ya no se comprueban el termómetro ni las cuatro raciones. Guarda una hasta conseguir el sello en la base."
-		"Añade leña antes de que se apague el fuego. La cuenta se reinicia a las 05:00 o si se apaga la hoguera, te alejas, te quitas una prenda necesaria o te desconectas. Arregla el refugio de día y vuelve a probar de noche. Conservarás tus sellos."
-	]
-	quest.72AABA0000000008.title: "Una cena para el regreso"
-	quest.72AABA0000000008.quest_subtitle: "Cierra la ruta en la estación de origen"
-	quest.72AABA0000000008.quest_desc: [
-		"Hora de volver a casa. La última página vuelve a señalar la base. Acércate a 64 bloques horizontales o menos y enciende una hoguera en un refugio con techo y tres paredes."
-		"&6Guárdate la cena.&r Basta una ración fresca que sacie el hambre. También cuenta la comida de la fiambrera de viaje. Ponte sobre suelo firme junto al fuego, agáchate y haz clic derecho al aire con el diario. Puedes conseguir este sello de día."
-		"{image:kubejs:textures/quests/atlas/ui_box_lunch_es_es.png width:200 height:113 align:center fit:true}"
-		"La cena sigue siendo tuya. La última página conserva los días de calendario que duró el viaje y la temperatura del puerto. La séptima página indica dónde mediste la temperatura. Para hacer guardia en tu refugio, tu compañero debe conseguir su propio sello de la línea de congelación a 64 bloques horizontales o menos del refugio."
-	]
 	quest.081423E323406D0D.title: "Cuba de acero inoxidable"
 	quest.081423E323406D0D.quest_subtitle: "Prueba el fuego con un huevo"
 	quest.7FEDA6C95FF9F710.title: "Envasadora"
@@ -7556,70 +7518,44 @@
 	task.7B2E000000000153.title: "Lectura de masa recibida en tierra"
 	task.7B2E000000000162.title: "Lee lo siguiente y luego haz clic en Confirmar"
 	task.7D3E4A5B6C7D8EA0.title: "Lee lo siguiente y luego haz clic en Confirmar"
-	chapter.72AABC0000000000.title: "Quedan dos veranos"
-	quest.72AABC0000000001.title: "El parte"
-	quest.72AABC0000000001.quest_subtitle: "Volverá la primavera"
-	quest.72AABC0000000001.quest_desc: [
-		"«Ya es primavera y el río sigue helado». Es todo lo que llegó de la estación. Siembra pronto, guarda semillas y llena la despensa. Tienes dos años para llegar a la Luna."
-		"{image:kubejs:textures/quests/atlas/ui_last_log_es_es.png width:200 height:113 align:center fit:true}"
-		"Haz clic derecho al aire con el diario. El reloj arranca al crear el mundo. Cada mes dura 15 días y cada año 180. Los 360 días son para todos. Las noches que pasas durmiendo también cuentan."
-		"Al cabo de un año hará 12 °C menos de lo habitual. Durante los últimos 36 días perderás vida a la intemperie. Pisa la Luna antes de la helada final. Después, ni el abrigo ni una mina te salvarán."
-		"El día dura 24 minutos. Sin dormir tenéis 144 horas. El reloj se para cuando no queda nadie en el servidor."
+	quest.72AAB40004000002.title: "Modo historia"
+	task.72AAB40004010002.title: "Leído (la casilla no cambia el modo)"
+	quest.72AAB40004000002.quest_desc: [
+		"La historia está activa por defecto. Cualquiera puede consultar el modo actual aquí."
+		"{\"text\":\"[Consultar el modo actual]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory status\"},\"underlined\":true,\"bold\":true,\"color\":\"aqua\"}"
+		"Abre el calendario del inventario y pulsa «Plazo» para ver cuántos días quedan. El botón solo aparece en el modo historia."
+		"{image:kubejs:textures/quests/atlas/ui_story_days_es_es.png width:200 height:113 align:center fit:true}"
+		"El cambio afecta a todos. Solo puede hacerlo un administrador del servidor o el dueño del mundo en una partida individual. Al desactivar la historia, las estaciones siguen su curso y la cuenta atrás se detiene. Al activarla de nuevo, la cuenta continúa donde se quedó."
+		"{\"text\":\"[Desactivar la historia y pausar la cuenta atrás]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
+		"{\"text\":\"[Activar la historia y reanudar la cuenta atrás]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory on\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 	]
-	task.72AABC0000010001.title: "El parte"
-	quest.72AABC0000000002.title: "Bajo techo"
-	quest.72AABC0000000002.quest_subtitle: "Aleja el fuego de la madera"
-	quest.72AABC0000000002.quest_desc: [
-		"En la Tierra, quédate junto al fuego 15 segundos. Pon techo encima y alrededor. Levanta tres paredes de dos bloques de alto a cuatro bloques como máximo. La última helada traspasará las paredes."
-		"{image:kubejs:textures/quests/atlas/fire_lit.png width:200 height:113 align:center fit:true}"
-		"Caliéntate junto al fuego antes de salir. El calor dura unos minutos. El invernadero ayuda en invierno, pero no cuentes con la última cosecha. Cuando se congele la Tierra, los cultivos dejarán de crecer."
+	quest.6A11B10000000C48.title: "Que el cristal no toque suelo"
+	quest.6A11B10000000C48.quest_subtitle: "Dos patines bajo el casco"
+	quest.6A11B10000000C48.quest_desc: [
+		"Agáchate y mira debajo de la cabina. Si la ventanilla va a tocar suelo antes que nada, disfruta de las vistas mientras puedas."
+		""
+		"¿Todavía no tienes acero? Usa &6revestimientos de andesita&r o vigas de metal. Pon una fila a cada lado, un bloque por debajo del cristal. Para mirar hacia abajo tienes la ventana blindada de Immersive Engineering."
+		""
+		"El revestimiento de la nave aguanta el golpe. El del muelle sí puede romperse. Afloja el acelerador al atracar."
 	]
-	task.72AABC0000010002.title: "Bajo techo"
-	quest.72AABC0000000003.title: "La bodega"
-	quest.72AABC0000000003.quest_subtitle: "Guarda una semilla"
-	quest.72AABC0000000003.quest_desc: [
-		"Lleva un lingote de acero en el inventario en la Tierra. Guarda la plantilla para el depósito y lleva la semilla de patata a la Luna."
-		"El envío llega una sola vez, al llevar acero por primera vez. Si no cabe, mira al suelo. Si pierdes la semilla, recoge otra antes del despegue."
+	quest.4DD2379CAC620588.quest_desc: [
+		"Antes de hacer gránulos, aparta cuatro porciones del mismo polvo."
+		"Sella cuatro porciones de polvo de cobre nativo y 1000 mB de agua dulce en un barril. Vierte la pulpa en una olla y añade una batea vacía."
+		"Mantén la olla a 300 °C o más. Sacarás cuatro porciones de polvo refinado y recuperarás la batea."
 	]
-	task.72AABC0000010003.title: "La bodega"
-	quest.72AABC0000000004.title: "Prueba de aire"
-	quest.72AABC0000000004.quest_subtitle: "Tampoco hay aire bajo techo"
-	quest.72AABC0000000004.quest_desc: [
-		"Ponte el casco espacial y un depósito con aire o una mochila propulsora con lava. Lleva cuatro raciones sin pudrir y abre el diario. Con dos depósitos puedes cargar uno mientras respiras del otro."
-		"{image:kubejs:textures/quests/atlas/jd_visor.png width:200 height:113 align:center fit:true}"
-		"Pon un depósito de cobre en suelo seco y dale giro por arriba. Basta una manivela. Guarda un depósito de repuesto y la manivela en el equipaje, sin fijarlos a la nave."
+	quest.4DD2379CAC620588.title: "Polvo refinado"
+	task.32E41F9F69DB5220.title: "Cualquier polvo de mineral refinado"
+	quest.5D06EA3B48B40C83.quest_desc: [
+		"Junta cuatro porciones iguales de polvo refinado en la cuadrícula de fabricación."
+		"Las cuatro porciones de cobre sin refinar darían 20 mB. Tras el refinado dan 40 mB. Comprimirlas solo te ahorra espacio. Deja el fuego encendido un poco más."
 	]
-	task.72AABC0000010004.title: "Prueba de aire"
-	quest.72AABC0000000005.title: "Adiós, Tierra"
-	quest.72AABC0000000005.quest_subtitle: "Reserva combustible para frenar"
-	quest.72AABC0000000005.quest_desc: [
-		"Sube por encima de los 20 000 bloques y espera a que la nave entre en el espacio profundo. Reserva tiempo para girar y frenar."
-		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
-		"Consulta los motores y combustibles en Cosmonáutica. Prueba la nave con cabina, tripulación y carga. En vacío vuela de otra manera."
+	quest.5D06EA3B48B40C83.title: "Polvo comprimido"
+	task.0908CB9D0D874E08.title: "Cualquier polvo de mineral comprimido"
+	quest.113A4B9527F59D59.quest_desc: [
+		"Pon una porción de polvo comprimido y 100 mB de agua dulce en la olla. Caliéntala a 300 °C. Esta vez no hace falta la batea."
+		"Un ladrillo de cobre nativo tostado da 50 mB de cobre al fundirlo. Con dos llenas un molde de cabeza de pico."
+		"También puedes preparar la pulpa, refinarla y tostar el polvo comprimido con una mezcladora mecánica y una cubeta calentada. Para refinar la pulpa necesitas la batea vacía."
 	]
-	task.72AABC0000010005.title: "Adiós, Tierra"
-	quest.72AABC0000000006.title: "Huellas"
-	quest.72AABC0000000006.quest_subtitle: "Baja de la nave"
-	quest.72AABC0000000006.quest_desc: [
-		"No te quites el traje. Todos tienen que bajar de la nave y pisar la Luna antes de la helada. Reaparecerás donde aterrices."
-		"{image:kubejs:textures/quests/atlas/jd_samples.png width:200 height:113 align:center fit:true}"
-		"Un poco de regolito en la mochila no cuenta. Tu equipo puede completar la misión. Comprueba tu propia fecha de aterrizaje en el diario. Abajo verás cuánto tiempo le queda a la Tierra."
-	]
-	task.72AABC0000010006.title: "Huellas"
-	quest.72AABC0000000007.title: "Un bancal"
-	quest.72AABC0000000007.quest_subtitle: "Un rincón para sembrar"
-	quest.72AABC0000000007.quest_desc: [
-		"Pon un bloque de regolito sobre magma dentro de una casa lunar. Súbete y pon una lámpara para llegar a nivel 8 de luz de bloque. Con el diario en la mano principal y la semilla en la otra, agáchate y haz clic derecho al aire. Un bancal por persona."
-		"{image:kubejs:textures/quests/atlas/last_bed.png width:200 height:113 align:center fit:true}"
-		"Lleva un bloque de magma de TFC, una semilla de patata, una jarra cocida y una lámpara. Recoge regolito allí. Monta techo y paredes como en la Tierra. No te quites el casco. Al sembrar, cambiará tu punto de reaparición."
-	]
-	task.72AABC0000010007.title: "Un bancal"
-	quest.72AABC0000000008.title: "La primera cena"
-	quest.72AABC0000000008.quest_subtitle: "La primera cosecha lunar"
-	quest.72AABC0000000008.quest_desc: [
-		"Seis horas de juego después, vuelve al bancal con el diario y una jarra de cerámica vacía en la mano secundaria. Agáchate y haz clic derecho al aire. Recogerás cuatro patatas y 100 mB de agua. La próxima cosecha ya crece."
-		"{image:kubejs:textures/quests/atlas/last_supper.png width:200 height:113 align:center fit:true}"
-		"La última vez que desenterraste una patata estabas en la Tierra. Vuelve en seis horas con la jarra vacía. Si cambias de bancal perderás la cosecha anterior y gastarás otra semilla."
-	]
-	task.72AABC0000010008.title: "La primera cena"
+	quest.113A4B9527F59D59.title: "Ladrillo de mineral tostado"
+	task.34D0D89F492ED505.title: "Cualquier ladrillo de mineral tostado"
 }

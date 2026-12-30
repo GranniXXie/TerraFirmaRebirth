@@ -46,7 +46,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Check the current reading on the Climate tab. To check a crop, point a hoe at it.$(br2)In Ice Age worlds, the Overworld is 16°C colder at Y=63 and above. One day in six brings a cold snap, with a total drop of 22°C. The effect fades underground. The annual average stays the same."
+      "text": "Check the current reading on the Climate tab. To check a crop, point a hoe at it.$(br2)Normal mode follows the seasons as usual. In story mode the Overworld gets colder as time passes. Exactly one year in, it’s 12°C colder than usual at Y=63 and above. The temperature keeps falling. The annual average stays the same. To check how long you have before the freeze, open your inventory, go to the calendar and select Days left."
     },
     {
       "type": "patchouli:text",

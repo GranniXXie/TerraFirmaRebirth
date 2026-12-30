@@ -318,7 +318,8 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_layout.png width:200 height:113 align:center fit:true}"
 		"整台柴油发电机合计出 4,096 FE/t，三个口一起分。先把线接到还有空位的蓄电池，再把油管接到发电机这头左下角的左侧面，接右下角的右侧面也行。没有地方收电，它宁可停着省油。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_diesel_generator_ports.png width:200 height:113 align:center fit:true}"
-		"普通生物柴油一桶能跑 250 刻。刚开张时，给挤压机和发酵机留点启动电，别把最后一滴油也烧光了。要带转轴，去找机械动力那边的柴油引擎。"
+		"新搭的发电机，第一桶普通生物柴油能发约 99 万 FE。家里有蒸馏塔的话，中间那层的柴油也能用，头一桶能发约 115 万 FE。刚开张时，给挤压机和发酵机留点启动电，别把最后一滴油也烧光了。要带转轴，去找机械动力那边的柴油引擎。"
+		"{\"text\":\"↗ 三层蒸馏塔\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"72AAB4000D000003/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.057BFABF2D5AED4C.quest_subtitle: "不仅有废气污染，还有噪音污染"
 	quest.057BFABF2D5AED4C.title: "污染环境"
@@ -723,6 +724,7 @@
 		"图中这种一枝黄花就经常长在黏土上。"
 		""
 		"寻找黏土并不难，但如果你连续寻找了快一个小时都找不到黏土，使用辅助mod或尽早重开新档将会是一个不错的选择。"
+		"挖到第一团黏土，先点一下右边的奖励。白送的32个黏土球也够你捏好一阵子了。"
 	]
 	quest.0F9D093B94BB5654.title: "收集黏土"
 	quest.0FE8624158DB509E.quest_desc: [
@@ -739,6 +741,8 @@
 		"低等级的勘矿镐有几率误报，但它只可能把有矿说成没矿，却绝对不会把没矿说成有矿，更高级的勘矿镐误报概率更低。"
 		""
 		"在地面上勘矿有一个小技巧，只要寻找巨量和大量的分界点，将它们连接在一起，寻找围成图形的中心向下挖就有大概率找到矿物。"
+		""
+		"做安山合金缺石英的话，得另浇一把&6非金属勘矿镐&r，铜的就行。副手拿木炭粉，蹲下右键敲地，隔个十来格再敲一下。刚才还说 64 格，这回变成 32 格了？那就接着往前走。"
 	]
 	quest.1005BE3C28B3739A.quest_desc: [
 		"铜机壳用于给管道套壳子，还用于制造后续的机器。"
@@ -748,7 +752,7 @@
 	]
 	quest.1005BE3C28B3739A.quest_subtitle: "绝不漏水"
 	quest.10177654911AEBF1.quest_desc: [
-		"最强大的燃料之一，燃烧温度高的同时燃烧时间也不错。到了铁器时代，往焦炉里放 16 份烟煤或 16 份褐煤就能制得。"
+		"最强大的燃料之一，燃烧温度高的同时燃烧时间也不错。到了铁器时代，往焦炉里放一块烟煤或褐煤，就能烧出一份焦煤和 500 mB 杂酚油。一炉最多烧 16 块同种煤。"
 		"{image:kubejs:textures/quests/atlas/heat_coke.png width:200 height:113 align:center fit:true}"
 		"左边是任务要的焦煤，中间是焦炭块。放进木炭炉都能烧到 1550 ℃。块能烧得久，炉子却不会更热。右边那份得下界才有。"
 		"熔点够不着就装风箱。群峦高炉的燃料格仍然只认木炭。"
@@ -763,9 +767,9 @@
 	quest.102E427D31CED155.quest_subtitle: "违反常理的逆天容积"
 	quest.1059656A3A30BD26.quest_desc: [
 		"高岭土一般生成在高原、高地和原始山脉。按 E 翻到气候那一页，年均温至少要有 18℃，地下水至少 300。"
-		"高岭土草方块会隐藏在普通的草方块中，使其相当难以分辨，你需要寻找一种叫做火球花的植物。有火球花，下面一定有高岭土，有可能在表层，有可能在20格以下。"
+		"高岭土上面也长草，混在草地里还真看不出来。找高岭土的时候，先找图里这种橙红色的火球花。"
 		"{image:kubejs:textures/quests/atlas/lily_bank.png width:200 height:113 align:center fit:true}"
-		"花长在上面，矿体可能偏到一旁。沿着花丛铲开草皮，露出颜色特别浅的土就往两边多挖几格。"
+		"别逮着花底下那一格使劲往下挖。高岭土有时偏在一边，铲开旁边的草皮就能看见，有时得往下找二十多格。"
 		"{image:kubejs:textures/quests/atlas/sample_kaolin.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1059656A3A30BD26.title: "寻找高岭土"
@@ -1186,7 +1190,7 @@
 	quest.1AE74184E202E553.title: "任务类型与阶段"
 	quest.1AF92C46694147BF.quest_desc: [
 		"手推磨磨碎碱化玉米就可以得到玛萨面粉了，它跟其他面粉一样需要制成面团。"
-		"一份碱化玉米能磨四份粉。这四份粉分四格放，再放一只装了淡水的陶壶，合成八份面团要 100 mB 水。用木桶也行，不过哪怕装满一桶，拿回来的也是空桶。"
+		"一份碱化玉米能磨四份粉。这四份粉分四格放，再放一只装了淡水的陶罐，合成八份面团要 100 mB 水。用木桶也行，不过哪怕装满一桶，拿回来的也是空桶。"
 		"{image:kubejs:textures/quests/atlas/ui_jf_masa_jug_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
 	quest.1B05E693BBFE6443.quest_desc: [
@@ -1219,7 +1223,7 @@
 	quest.1B4D5C533AA2E5AF.quest_desc: [
 		"石墨生成在片麻岩、大理岩、石英岩和片岩中，生成高度为 Y=-30 到 60。以前挖矿时遇到过这几种岩石的话，可以回去找找。"
 		"{image:kubejs:textures/quests/atlas/sample_graphite.png width:200 height:113 align:center fit:true}"
-		"你可以使用非金属勘矿镐来帮你找到所有非金属矿物，包括石墨。"
+		"非金属勘矿镐从你敲的那一格往上、往下各探 22 格。山顶上没敲出石墨，进矿洞再试试。"
 	]
 	quest.1B4D5C533AA2E5AF.title: "勘探石墨"
 	quest.1BEFEAB3F8B3817A.quest_desc: [
@@ -1270,6 +1274,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_ingot_mold_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_pickaxe_head_mold_zh_cn.png width:200 height:113 align:center fit:true}"
 		"目前推荐制作的模具有：镐、斧、锭、锯、凿、勘矿镐"
+		"捏好的模具先往背包里放一下，等左边打勾再下窑。都烧熟了才想起交任务，那就得再捏一个了。"
 	]
 	quest.1D8A3B061E9F7EA8.title: "继续制陶"
 	quest.1D8D0D09087A335F.quest_desc: [
@@ -1452,9 +1457,14 @@
 	quest.1DFA57F00DCEED01.title: "低内存与集显"
 	quest.219E58F012A1322A.quest_desc: [
 		"欢迎您游玩群峦:重生(简称TFCR) !"
+		"渴了就先去喝水。腾出手，对着河里的淡水右键。海边出生的可别图近，喝海水越喝越渴。"
+		"急着去捡石头的话，勾上左边这个框就能去第一章了。这一章剩下的几页有空再看。"
+		"{\"text\":\"↗ 去第一章\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4C42A21E7B59CC9F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		""
 		"您正在游玩的版本为群峦重生2 · 1.1.0。几个人一起玩的记得商量好出生地，选完就不能再选了。"
-		"错过了刚才的小提示？按 &6Shift + F7&r 翻一翻。碰到搭不来的炉子，打开群峦手册，照着里面的投影摆。"
+		"错过了刚才的小提示？按 &6Shift + F7&r 翻一翻。选中一条，点右下角的「打开对应任务」。"
+		"{image:kubejs:textures/quests/atlas/ui_tip_stone_zh_cn.png width:200 height:146 align:center fit:true}"
+		"碰到搭不来的炉子，打开群峦手册，照着里面的投影摆。"
 		""
 		"&c&l请勿私自安装 ScalableLux！"
 		""
@@ -1715,6 +1725,7 @@
 		"需要注意的是，一些草食动物会做出反击，而大部分食肉动物都会主动出击。在打猎的同时，也要保护好自己的生命安全。"
 		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"如果还没做干草床，记得留一张大块生兽皮。"
+		"还没铜刀也能交这个任务，右边就能领一张大块生兽皮。有了剥皮刀再去打鹿，等鹿倒地不动了，拿剥皮刀对着尸体右键三次。别拿石斧试，剥下来的可能就剩碎皮了。"
 	]
 	quest.288B45ED152DEEB8.title: "猎杀动物"
 	quest.28E17A2BBCF31633.quest_desc: [
@@ -1881,6 +1892,7 @@
 	quest.2C8CA898AC4C8DFE.quest_desc: [
 		"安山合金有两条入门路线。手搓路线：把锻铁锭一锭拆成九粒，用4个铁粒、4块松散安山岩和1个石英即可合成2个安山合金，省心但费铁。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_andesite_zh_cn.png width:200 height:113 align:center fit:true}"
+		"石英晶洞埋得深，地面上看不见也正常。用&6非金属勘矿镐&r，副手拿木炭粉，蹲下右键找。挖长大的石英簇就有两颗下界石英，母岩留着。"
 		"&6省铁的做法。&r坩埚里分批放 19 份岩浆岩粉和 1 颗赤铁矿粒。磨一块石头有 20 份粉，记得留一份在外面。烧到 1535 ℃，等矿粒也熔了，就能用锭模浇出一锭。"
 		"{image:kubejs:textures/quests/atlas/ui_avg_mag_one_mix_zh_cn.png width:200 height:113 align:center fit:true}"
 		"想一次浇五锭？换成一块普通赤铁矿，配 96 份粉。这一炉用坩埚，分批加料。小缸放一块矿就只剩三格，最多再装 48 份粉，炼出来会是未知金属。"
@@ -2020,8 +2032,8 @@
 	quest.308C74C2017D7D52.quest_desc: [
 		"很可惜，群峦传说中并没有提供前往末地的方法，但是地狱门仍可以通过一种特殊的仪式开启。具体方式会在后续的任务中详细说明。"
 		""
-		"主世界的东西两端是相连的，南北两端则不然。越靠近两极地图越窄，收到边界提示就往X坐标接近0的方向走。"
-		"下界的路别照搬。两边坐标按比例换算，回程可能落在主世界边界外。先退到内侧的安全地面再立门，进门前备好防火的东西，出来先看脚下。"
+		"主世界的东西两端是相连的，往东绕到西边，还能继续往东走。到北极就得往南折返，到南极就往北。越靠近两极地图越窄，看到“已回到地图边缘”时，往 X 坐标接近 0 的方向走。"
+		"下界门两头的坐标是按比例换算的。要是出口在主世界地图外，门就过不去。在下界往 X、Z 都更接近 0 的方向走，找块安全的地面另立一座门。进门前备好防火的东西，出来先看脚下。"
 		"{\"text\":\"↗ 第一次开下界门\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2D159EE393AECF97/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 		"机械动力的宇航学附属还允许你乘坐物理化载具前往太空。入轨高度为&6Y=20000&r，热气球和螺旋桨到不了这么高。"
 		"{\"text\":\"↗ 给火箭装发动机\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"269CABDFE57142E2/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -2428,7 +2440,7 @@
 		"四根线、四张皮革和一个木箱就够了，用不着等到铁器时代。"
 		"{image:kubejs:textures/quests/atlas/ui_box_hike_zh_cn.png width:200 height:113 align:center fit:true}"
 		"&6工具替换&r　装上基础工具替换升级，往包里放镐。自己拿一把斧头，用左键敲群峦原石试试。镐会到手里，原来的斧头进包。"
-		"&6没切换？&r　先检查手里有没有工具。空手或拿食物时不会触发。再确认包里有适合目标方块的工具，例如挖土用铲。"
+		"&6没切换？&r　空手敲石头，或是拿着吃的、锤子、小刀、勘矿镐，都不会换。还有，镐得放进装了升级的背包，摆在旁边那格快捷栏里没用。"
 	]
 	quest.37121B8A35C25813.quest_desc: [
 		"下界的两个结构：下界要塞和猪灵堡垒和原版没有太大的差别，唯一改变的是它们的箱子战利品，其变得更加群峦化，移除了下界合金有关物品，还增加了一种新物品：失落残页。"
@@ -2457,6 +2469,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_kit_cannon_zh_cn.png width:200 height:113 align:center fit:true}"
 		"把蓝图放进炮里，旁边贴个材料箱，备好火药。开工前看清&6替换模式&r，先清掉场地上的杂物。家底下那层石头可别拿来试炮。"
 		"服务器会校验上传的蓝图。群峦的方块有可能被过滤，先核对小样再备料。作物、容器和正在工作的设备，留着自己摆。"
+		"炮要原版橡木木板，给它一箱群峦的橡木木板也白搭。勾上「跳过缺少的方块」，缺料的地方就全空着了，打完记得自己补。要是缺原版石砖，倒好办，四块群峦原石摆个田字就行，石头还能混着用。"
 		"{\"text\":\"蓝图系统\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5A304CBBF873084F/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.3868F993DA506EFB.quest_subtitle: "神中神"
@@ -2765,6 +2778,7 @@
 		"&6站到田里看&r　地图上的年平均气温能帮你找地方，作物生长看的是当地当时的温度。白天拿锄头对准作物，再看夜里和换季后的读数。别让树荫挡了光。"
 		"{image:kubejs:textures/quests/atlas/farm_tomato.png width:200 height:113 align:center fit:true}"
 		"&6多留种&r　野外找到种子记得带回来。想扩大麦田，也能特意留几株成熟小麦等它们枯死，打掉后捡种子。想吃的那批可得趁熟收。"
+		"&6谁把胡萝卜浇死了？&r　我们在飞艇上种了两畦。没引水的那畦湿度 51，长得好好的。挨着水的那畦 91，胡萝卜全死了。它最多受得了 85。飞艇换了地方，记得再拿锄头看一眼。"
 	]
 	quest.3F1BA95908C2732B.title: "农作物"
 	quest.3F3AF995356D9D26.quest_desc: [
@@ -2790,7 +2804,7 @@
 		"烟囱里要留一道从上通到底的空格。"
 		"{image:kubejs:textures/quests/atlas/blast_input.png width:200 height:113 align:center fit:true}"
 		"先搭一层烟囱试火。从顶部投入 4 份能熔成铸铁的矿石和 4 份助焊剂，再加木炭点火。看炉内的矿料和燃料表，接近木炭温度上限时再鼓风。"
-		"没收料就先看烟道有没有堵，再看矿石和助焊剂数量是否相等。接到的是生铁，还需在砧上继续加工。"
+		"炭都进去了，矿还浮在上面？丢了 4 块矿，只丢 3 份助焊剂，就会剩一块。补一份就行。要是连炭也不收，先看烟道堵没堵，炉子装满了没。接到的是生铁，还需在砧上继续加工。"
 	]
 	quest.4073B1CE55962375.quest_desc: [
 		"主手持玻璃吹管，副手持玻璃压板将执行压平，羊毛布则是翻转。"
@@ -2812,7 +2826,8 @@
 		"{image:kubejs:textures/quests/atlas/ridge_on.png width:200 height:113 align:center fit:true}"
 		"Voxy默认关闭。"
 		"{\"text\":\"↗ 远景开关\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6A11B10000000C01/1\"},\"underlined\":true,\"color\":\"aqua\"}"
-		"想看得更远，可以在视频设置里把Voxy的渲染距离从64调到96试试，卡的话就调回来。"
+		"还想看远点，进视频设置，左边往下翻到 Voxy。点「渲染」，把「远景距离」从 64 拉到 96，点应用。卡了就调回来。"
+		"{image:kubejs:textures/quests/atlas/ui_voxy_range_zh_cn.png width:200 height:111 align:center fit:true}"
 		"远处能看见的机器不一定会工作，机器所在的区块得有人加载。"
 	]
 	quest.4097F05E5EEADD26.quest_subtitle: "VOXY 远景渲染"
@@ -2910,6 +2925,7 @@
 		"想进出方便就装防火门。暂时舍不得用铸铁？先拿砖堵上，烧完再拆。"
 		"{image:kubejs:textures/quests/atlas/kiln_doorok.png width:200 height:113 align:center fit:true}"
 		"从下面给火箱添燃料、点火。屋里没升温，先查门、屋顶和墙。外墙要是用的玄武岩砖，火倒是点得着，窑烧不了。"
+		"打开火箱就能看这窑还得烧多久。烧高岭土的时候还得看小缸，里面要热到 500℃ 才有机会出粉。"
 		"低于亮红时最多认 64 格，到了亮红能认 128 格。数的是窑内空间，一格上摆几件陶坯得另算。"
 	]
 	quest.436FA5779CCC1FE4.quest_subtitle: "烧到亮红，窑内空间上限是128格"
@@ -3101,6 +3117,8 @@
 	quest.47893AFAA75E6084.quest_desc: [
 		"将锻铁背包用钢锭团团围住，就能升级为钢背包。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_sack_steel_zh_cn.png width:200 height:113 align:center fit:true}"
+		"出门怕肉坏了，可以给背包装个冰箱。吃的得放进冰箱那几格，搁在背包里可不管用。"
+		"开关都开了，怎么还写着「冰箱封存」？咱们这儿做不了背包电池。封存就够用了，原本能放两天的肉，放进去能撑五天。"
 	]
 	quest.47893AFAA75E6084.title: "背包升级"
 	quest.478AAC782ABD463B.quest_desc: [
@@ -3173,6 +3191,8 @@
 		"整合包使用的小地图为Journeymap，与群峦传说模组存在一定的联动，你可以按J来打开大地图。"
 		"{image:kubejs:textures/quests/atlas/ui_journey_map_zh_cn.png width:200 height:113 align:center fit:true}"
 		"多人游戏的领地需要在FTB区块地图中认领，在旅行地图上标个点可不算圈地。"
+		"单人档里想看看附近哪儿有山，哪儿有河？到按键设置里找「打开世界视图器」，给它换个没占用的键。按一下，选「TFC（网格尺度）」。白箭头就是你。"
+		"{image:kubejs:textures/quests/atlas/ui_viewer_zh_cn.png width:200 height:111 align:center fit:true}"
 	]
 	quest.489B226BA26DF7F0.title: "小地图"
 	quest.48E61577434BAE55.quest_desc: [
@@ -3242,7 +3262,7 @@
 	]
 	quest.4A3E47C3873C7F23.title: "平滑岩石"
 	quest.4A494F83E795394C.quest_desc: [
-		"产毛动物有羊驼、绵羊和麝牛，三种都吃谷物，羊驼额外可以吃水果，但它们都不会吃腐烂的食物。"
+		"产毛动物有羊驼、绵羊、麝牛和双峰骆驼。四种都吃新鲜谷粒，羊驼和双峰骆驼还吃水果。腐烂的就别拿去喂了。"
 		"{image:kubejs:textures/quests/atlas/barn_coats.png width:200 height:113 align:center fit:true}"
 		"都是剪出群峦羊毛，等下一茬的时间差得可不少。麝牛等 96,000 刻，羊驼 120,000 刻，绵羊 168,000 刻，双峰骆驼 201,600 刻。"
 		"刚起步攒不够一块羊毛布？轮着剪几只，在「手工艺指南」里接着学纺线。"
@@ -3342,6 +3362,8 @@
 		"{image:kubejs:textures/quests/atlas/ui_joining_zh_cn.png width:200 height:113 align:center fit:true}"
 		"{image:kubejs:textures/quests/atlas/ui_joined_zh_cn.png width:200 height:113 align:center fit:true}"
 		"以铜双锭为例，将两块可焊接的铜锭放入石砧，放入锤子和一份助焊剂。点击左边助焊剂槽下方的焊接按钮即可焊接。助焊剂由锤子和一些含碳酸钙物品——如石灰岩、白云岩、白垩岩石子——合成得到。"
+		""
+		"两块铜锭都显示“可焊接”就赶紧往砧上放，再烧可就化了。以后碰到木炭炉温度不够的情况，记得用风箱，风口对准炉子正上方那一格。怎么摆可以看旁边的「强风吹拂」。鼓风挺费炭的。"
 	]
 	quest.4BFBFADA2F05761D.quest_subtitle: "“锻造指南”支线章节中有同名任务"
 	quest.4BFBFADA2F05761D.title: "焊接"
@@ -3540,6 +3562,7 @@
 		"这是一个可选任务，在你没完成上一章的任务时可以完成该任务以解锁后续。"
 		"{image:kubejs:textures/quests/atlas/forest_game.png width:200 height:113 align:center fit:true}"
 		"图中这头鹿就可以。"
+		"碰到鹿先别急着扔标枪。瞄准它按一下句号键（默认 .），顺手把图鉴也记了。打猎得自己来，光捡块肉可不算。"
 	]
 	quest.51463A1030EFCD0D.quest_desc: [
 		"有了石斧就可以获得原木，不过目前也仅限于原木了。想要获得木板则需要更高的阶段。"
@@ -4130,7 +4153,7 @@
 	quest.5B2FCE4917369975.quest_subtitle: "你就是传奇耐冷耐热王"
 	quest.5B2FCE4917369975.title: "体温"
 	quest.5B6105124524CE66.quest_desc: [
-		"高炉同样需要木炭作为燃料，有充足燃料的高炉会一直保持燃烧而不熄灭。将等量的含铁物品和助焊剂丢进烟囱即可开始炼钢。"
+		"先烧一炉试试。往烟囱里丢木炭，再丢铁矿石和助焊剂。&6一块铁矿石配一份助焊剂&r，贫矿富矿都一样。装上鼓风口，点火，压风箱。"
 		"{image:kubejs:textures/quests/atlas/blast_input.png width:200 height:113 align:center fit:true}"
 		"有东西浮在炉口不肯下去，先数数助焊剂，再看看这一层是不是已经塞满了。"
 		"{image:kubejs:textures/quests/atlas/blast_warm.png width:200 height:113 align:center fit:true}"
@@ -4154,6 +4177,7 @@
 	quest.5B932369EEB60656.quest_desc: [
 		"用刀破坏随处可见的草可以获得干草。其用途极其广泛，建议多多收集。"
 		"{image:kubejs:textures/quests/atlas/straw.png width:200 height:113 align:center fit:true}"
+		"割一份就能领右边的16份干草，正好够你铺两次坑窑。"
 	]
 	quest.5B932369EEB60656.quest_subtitle: "你可以给我草吗"
 	quest.5B932369EEB60656.title: "割干草"
@@ -4227,6 +4251,7 @@
 		"真正起到支撑作用的是&6横梁&r。每一截横梁的支撑范围都是向四周各4格，上下各2格。光插两根柱子是没用的。"
 		"{image:kubejs:textures/quests/atlas/support3.png width:200 height:113 align:center fit:true}"
 		"往前掘的时候，站在撑好的范围里搭下一架，再接着挖。顶上还有松动的岩石，就用木板补好。平滑石虽然不会自己掉下来，可挡不住塌方。"
+		"挖到富矿就挖吧，不用等时运镐。群峦的贫矿、普通矿、富矿都是一块掉一块，差在能炼出多少金属。要攒燧石，倒是可以拿把时运铲去挖砂砾。"
 	]
 	quest.5D6BE2A315BFBD2A.quest_subtitle: "当你发现你在坑里了，就别再挖了。——维尔 罗格"
 	quest.5D6BE2A315BFBD2A.title: "&c挖矿要诀"
@@ -4785,7 +4810,7 @@
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_layout.png width:200 height:113 align:center fit:true}"
 		"金属罐这边接杂酚油，对面顶上接电。往带上送一块金属棒模具和 4 份高定向热解石墨粉，机器会用掉 1,000 mB 油，送出一根石墨电极，模具也会跟着出来。"
 		"{image:kubejs:textures/quests/atlas/jd_ie_bottling_machine_ready.png width:200 height:113 align:center fit:true}"
-		"模具再用两回，三根电极就齐了。粉直接上带，省得烧锭。电极用久了会磨损，想多做几根的话，记得给进料端加个满仓停机。出料箱塞满了，机器可不会等你，东西全掉地上。"
+		"模具再用两回，三根电极就齐了。粉直接上带，省得烧锭。给出料箱留两个空位，一个收电极，另一个收模具。别把模具也送去给电弧炉了。"
 	]
 	quest.69A8552ABEA84FCD.quest_desc: [
 		"熔炼合金需要将几种金属材料按比例混合在一起。例如青铜，用18颗原生铜粒和2颗锡石粒，每颗5 mB，正好熔出100 mB青铜（铜占90%，恰好在88%~92%的区间内）。"
@@ -4793,6 +4818,8 @@
 		"原生铜粒一格装不下，分成16颗和2颗，再拿一格放锡石粒。下图已经往模具里浇了一会儿，小缸里还剩64 mB。"
 		"{image:kubejs:textures/quests/atlas/ui_bronze_pour46_zh_cn.png width:200 height:113 align:center fit:true}"
 		"如果你弄错了比例，就只能炼成未知合金。你可以尝试将其放入木炭炉中补救，只要将比例调整正确即可。可如果将它倒进了模具，倒出来的这一部分金属就全废掉了。"
+		""
+		"嫌小缸里算比例麻烦？碰见石墨和高岭土就先带点回来，做出 5 份耐火黏土就能捏个坩埚，放坑窑里烧。往木炭炉上一搁，哪种金属少了就补哪种，比例随时看得见。做法在第五章「铁器时代」，有材料现在就能做。"
 	]
 	quest.69A8552ABEA84FCD.title: "合金"
 	quest.69D9F9E88DEDCC2E.quest_desc: [
@@ -4853,6 +4880,7 @@
 		"其实下界合金锭的性能是不如红蓝钢的，但因为它太泛用了，所以我们选择用红蓝钢做配方。"
 		"这锭下界合金挺费钢。用沉浸工程的电弧炉，主料槽放 8 锭红钢，添加剂槽分开放 8 锭蓝钢和 32 个下界疣。一炉只出 1 锭。"
 		"{image:kubejs:textures/quests/atlas/ui_ingot_arc_steel_zh_cn.png width:200 height:113 align:center fit:true}"
+		"炉顶三根石墨电极都插好了吗？用红蓝钢炼这一锭要 102,400 FE。电供得上，等 20 秒就能出炉，电极还能接着用。"
 		"手里攒了下界合金碎片？那就用 4 块碎片做主料，另加 4 锭金。金锭挑正常的，带劣质标记的放进去不认。"
 		"{image:kubejs:textures/quests/atlas/ui_ingot_arc_scrap_zh_cn.png width:200 height:113 align:center fit:true}"
 	]
@@ -4861,6 +4889,7 @@
 		""
 		"供液的动力泵需要动力。"
 		"{image:kubejs:textures/quests/atlas/pipe_spout.png width:200 height:113 align:center fit:true}"
+		"蜂蜜倒多了也没事，做一个蜜渍苹果只用 250 mB。红苹果、青苹果和原版苹果都能用，挑新鲜的，晒过的就不行了。"
 		"试做纸浆。用动力冲压机把一根木棉原木压成未完成的纸浆，送到注液器下方。每份注入 200 mB 淡水，成品才是纸浆。"
 		"棕榈、橡胶树和橡皮树的原木也可以。河水能用，咸水和温泉水不能用。先看注液器里的液体，再看半成品是否已经冲压。"
 		"等你开始做列车，再试试给黑曜石粉末注 500 mB 岩浆。右边两台冲压机接着把它压成坚固板。"
@@ -4902,7 +4931,7 @@
 		"高炉要八张双层薄板，鼓风口要一张，光这两个就用掉了十八张单板。"
 		"{image:kubejs:textures/quests/atlas/ui_sm_tu_join_before_zh_cn.png width:200 height:113 align:center fit:true}"
 		"普通烟囱每层还得加八张。搭一层一共要 &626 张&r，五层要 58 张。"
-		"用保温板的话，一块用三张板和一份助焊剂。每层四块，合十二张薄板。"
+		"用保温板的话，一块用三张板和一份助焊剂。每层四块，合十二张薄板。搭了普通烟囱，保温板那一项就可以跳过了。"
 	]
 	quest.6B782E8668D1B1DC.quest_subtitle: "接着炼铁接着打"
 	quest.6B782E8668D1B1DC.title: "更多锻铁"
@@ -5298,6 +5327,7 @@
 		""
 		"铜工具头部需要和石工具头部一样与木棍或树枝合成，不过金属工具不需要额外的材料来加固。光拿着铜镐头还不算，得装上柄做成铜镐。浇个铜锭也行。"
 		"{image:kubejs:textures/quests/atlas/ui_kit_pick_zh_cn.png width:200 height:113 align:center fit:true}"
+		"别忘了领右边那8个铜锭。第三章开头也有个认铜的任务，那个只给经验。"
 	]
 	quest.753C2B6BEDE760E6.title: "第一块铜"
 	quest.7543C21A5ED4064D.quest_desc: [
@@ -6146,7 +6176,7 @@
 		"一次最多烧 8 根原木或 16 块同种煤。油满了炉子就停，放空桶接油，或者从炉壁往外抽。"
 	]
 	quest.7E2FC20911AAC17A.quest_desc: [
-		"加热高岭土可以得到高岭石粉，这个配方有20%的概率，其他80%什么都不会得到。鉴于高岭石的巨大需求量，推荐使用小缸和坑窑批量加热。"
+		"高岭土烧到 500℃，每团有 20% 的机会出一份高岭石粉。一次只烧五团，也有可能连一份都烧不出来。做坩埚用量大，推荐用小缸和坑窑一批一批地烧。"
 		"{image:kubejs:textures/quests/atlas/ui_card_kaolin_zh_cn.png width:200 height:113 align:center fit:true}"
 		"以后有了机械动力，把搅拌器下面的烈焰人燃烧室烧到超级加热，三团就能稳出一份。"
 	]
@@ -6944,6 +6974,7 @@
 		"{image:kubejs:textures/quests/atlas/ui_world_zh_cn.png width:200 height:113 align:center fit:true}"
 		"有些小岛上实在找不到能站人的地方，选城界面会重新弹出来，换个地方就行了。倒计时不会重置。"
 		"选好以后会设置个人重生点。单人和服务器都是第一次进来才可以选，不需要管理员权限。选留在原地、中途退出或超时都算你选过了。"
+		"一个人从捡石头玩到登月，头一回玩群峦，估摸着要 100～190 个小时。熟手大概 45～90 个小时。这还得有现成的火箭和飞控给你照着搭。"
 	]
 	quest.72AAB40005000001.title: "顺着碎矿找矿脉"
 	quest.72AAB40005000001.quest_subtitle: "看脚下的样品"
@@ -7264,6 +7295,7 @@
 		"100 mB 原油用普通火焰加热 3 秒，能得到柴油和汽油各 50 mB。缺柴油的话，可以把燃烧室烧到蓝火。同样多的原油只要 2 秒就能蒸馏完，可以得到 60 mB 柴油，不过汽油也会少 10 mB。"
 		"{image:kubejs:textures/quests/atlas/fuel_blue.png width:200 height:113 align:center fit:true}"
 		"{\"text\":\"↗ 怎么把火烧蓝\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"73B13479C0974BB1/1\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"{\"text\":\"↗ 把柴油接到沉浸工程的发电机\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"057BFABF2D5AED4C/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.72AAB4000D000004.title: "第一台柴油引擎"
 	quest.72AAB4000D000004.quest_subtitle: "从菜籽油起步，给重载留柴油"
@@ -7509,77 +7541,6 @@
 	]
 	quest.3D4A2683955E9A3E.quest_subtitle: "大桶先留一桶空位"
 	quest.6ACB2CD1D0982CA2.title: "注液器"
-	chapter.72AABA0000000000.title: "冰河纪 · 长夜驿站"
-	quest.72AABA0000000001.title: "第一把火种"
-	quest.72AABA0000000001.quest_subtitle: "低纬度更适合第一次尝试"
-	quest.72AABA0000000001.quest_desc: [
-		"如果创建世界时开启了冰河纪，你第一次以生存模式进入主世界时会有 15 分钟的体温保护。物品栏里多出来的起火器、8 根木棍、2 把干草和 2 根松木原木正好用来生火。另外还有一本远征手记。"
-		"手持&6远征手记&r对空右键就能盖上第一枚章。平时把它放在物品栏或快捷栏里就行。即使组了队，每个人也有各自的进度和坐标。"
-		"海平面及以上的气温比普通世界低 16°C，每 6 天还有 1 天&6寒潮&r，额外降温 6°C。手记下方有寒潮预报。第一次玩冰河纪最好找个纬度低些的地方安家。"
-		"{image:kubejs:textures/quests/atlas/out_shelter.png width:200 height:113 align:center fit:true}"
-		"把手记弄丢了也没什么，2 张纸、1 份黄麻纤维和 1 块木炭可以再合成一本，原来的进度还在。"
-	]
-	quest.72AABA0000000002.title: "掌心的余温"
-	quest.72AABA0000000002.quest_subtitle: "靠近火堆 8 秒"
-	quest.72AABA0000000002.quest_desc: [
-		"从刚才给你的东西里拿出&63 根木棍、1 根松木原木和 1 把干草&r，丢在同一格平地上。手持起火器对着这格地面按住右键。另一根原木可以留着下次生火。"
-		"{image:kubejs:textures/quests/atlas/kb_kindling.png width:200 height:113 align:center fit:true}"
-		"离篝火一两格，站在地上烤&68 秒&r就可以了。篝火上架了烤架或陶锅也能取暖，隔着堵实心墙就不行了。"
-		"{image:kubejs:textures/quests/atlas/kb_lit.png width:200 height:113 align:center fit:true}"
-		"手记下方能看到还剩多少余温。烤暖以后耐寒下限降低 10°C，离开火堆能维持 180 秒。穿着两件冬衣烤火可以延长到 360 秒。淋雨时余温消耗加倍，泡在水里则是平时的六倍。"
-	]
-	quest.72AABA0000000003.title: "三面挡风"
-	quest.72AABA0000000003.quest_subtitle: "守住炉火 30 秒"
-	quest.72AABA0000000003.quest_desc: [
-		"下图这间小屋里面有 5×5 格，高 3 格。正面没砌墙，留着进出。营地有&6三面墙&r就够了。浅色地砖是人站的位置，在旁边那一格生火。"
-		"{image:kubejs:textures/quests/atlas/kb_shelter.png width:200 height:113 align:center fit:true}"
-		"检查墙的位置时，从&6你站的那一格&r往前后左右看。至少有三个方向能在 4 格内碰到墙，脚和头这两格都得挡住。关着的门也算墙，打开就不算了。"
-		"&6屋顶&r得盖在脚往上数第 2 到第 5 格之间。除了自己头顶这一格，前后左右相邻的四格也得有至少三格盖上顶。"
-		"{image:kubejs:textures/quests/atlas/kb_camp.png width:200 height:113 align:center fit:true}"
-		"带上手记，在屋里的篝火旁站满 30 秒。一直盖不上章的话，翻开手记看看缺的是墙、屋顶还是火。中途离开、火灭了或者下线都得重新计时。"
-	]
-	quest.72AABA0000000004.title: "穿暖再出门"
-	quest.72AABA0000000004.quest_subtitle: "两件冬衣要穿在身上"
-	quest.72AABA0000000004.quest_desc: [
-		"皮革外套和皮革靴子各用一张皮革。手持皮革对空右键就可以裁剪。做&6皮革外套&r只需要去掉第一排中间 3 格。"
-		"&6皮革靴子&r的前三排各留最左边 2 格，第四排留左边 4 格，最后一排全留。"
-		"{image:kubejs:textures/quests/atlas/kb_kit.png width:200 height:113 align:center fit:true}"
-		"皮甲、山羊毛皮衣和羊毛衣可以混着穿。穿在护甲栏里的才算，手记里能看到件数。出门前穿好冬衣再烤一会儿火，余温能留得更久。右边的手记、温度计和起火器待会儿都要用到。"
-	]
-	quest.72AABA0000000005.title: "点亮母站"
-	quest.72AABA0000000005.quest_subtitle: "备齐物资再潜行翻开手记"
-	quest.72AABA0000000005.quest_desc: [
-		"从这里出发，还得回到这里来，所以母站最好就设在家里。穿上两件冬衣，带好远征手记、温度计、起火器和&64 份新鲜食物&r，放在物品栏或快捷栏里。起火器也可以换成打火石或燧石火镰。"
-		"合成&6群峦温度计&r用的是群峦的玻璃瓶。瓶子放在工作台正中间，上面放玻璃板，左右各放 1 份红石粉，下面放黄铜薄板，四角留空。"
-		"能恢复饥饿值又没腐烂的食物都可以，一摞 4 个苹果就够了。装在&6旅行饭盒&r里也算。用鼠标拿起食物右键饭盒，一次放 1 份，1 只饭盒能装 4 份。"
-		"{image:kubejs:textures/quests/atlas/ui_box_lunch_zh_cn.png width:200 height:113 align:center fit:true}"
-		"站在屋里的篝火旁，手持手记对空&6潜行右键&r，手记上就会记下母站的坐标。家里的蓝冰地窖做不做都行，吃的倒是得多带点。到零度线时你身上还要有 4 份，路上吃掉的可不算。"
-	]
-	quest.72AABA0000000006.title: "零度线"
-	quest.72AABA0000000006.quest_subtitle: "离开母站至少 512 格"
-	quest.72AABA0000000006.quest_desc: [
-		"爬山确实凉快些，不过离母站的 512 格算的是&6水平直线距离&r，高度不算在内。两件冬衣照旧穿着，温度计和点火工具都要带，身上还得有 4 份新鲜食物。这 4 份用 1 只旅行饭盒就装得下。"
-		"{image:kubejs:textures/quests/atlas/kb_meal.png width:200 height:113 align:center fit:true}"
-		"找个露天的地方，在地上站稳，别骑着马、坐在船上或泡在水里，拿手记对空右键。看手记右上角的&6当地气温&r，降到 0°C 或以下就可以了。地图上写的是年均温。"
-		"手记只显示一位小数，有时显示 0.0°C，实际还在零上。碰到这种情况再往山上走一点，或者等寒潮来了再测。"
-		"盖好章，手记第七页就会记下测温时的坐标。第二座营地要搭在这个地方水平 64 格以内。"
-	]
-	quest.72AABA0000000007.title: "把灯留在山口"
-	quest.72AABA0000000007.quest_subtitle: "在第二座火堆前值守 45 秒"
-	quest.72AABA0000000007.quest_desc: [
-		"第二间小屋的搭法和家里一样，三面墙、屋顶，再生一堆火。小屋到手记第七页&6测温点&r的水平距离别超过 64 格，火旁边给自己留块站的地方。"
-		"{image:kubejs:textures/quests/atlas/kb_watch.png width:200 height:113 align:center fit:true}"
-		"从晚上 20 时到次日 5 时以前，带着手记在屋里的火边连续站满&645 秒&r。两件冬衣得穿着。这回不查温度计和四份口粮，不过回到母站盖章时，身上还得有一份吃的。"
-		"到第二天 5 时就算天亮了。如果还没站够 45 秒，只好等下个晚上。中途火灭了、走远了、脱了冬衣或下线也会重新计时，前面盖过的章不会丢。"
-	]
-	quest.72AABA0000000008.title: "带一份晚饭回来"
-	quest.72AABA0000000008.quest_subtitle: "在母站封存这条路线"
-	quest.72AABA0000000008.quest_desc: [
-		"该回家了。手记最后一页写着母站的坐标。回到出发前生火的那间小屋就行。原来的屋子拆了，在母站水平 64 格内另搭一间有屋顶、三面挡风的也可以。"
-		"生好火，站在火边，手持手记对空&6潜行右键&r。白天也能交，只要身上还剩一份没坏、能填肚子的食物。放在旅行饭盒里同样算数。"
-		"{image:kubejs:textures/quests/atlas/ui_box_lunch_zh_cn.png width:200 height:113 align:center fit:true}"
-		"这份晚饭是留给你自己吃的。手记末页还会记下这次往返花了几个日历日、山口那天有多冷。第七页的测温坐标可以给同伴指路。他想借你的小屋值夜，得先盖上零度线的章，自己的测温点到小屋的水平距离也不能超过 64 格。"
-	]
 	quest.081423E323406D0D.title: "不锈钢大锅"
 	quest.081423E323406D0D.quest_subtitle: "先用一颗蛋试火"
 	quest.7FEDA6C95FF9F710.title: "装罐台"
@@ -7799,70 +7760,44 @@
 	task.7B2E000000000153.title: "地面收到机载机发来的质量读数"
 	task.7B2E000000000162.title: "请在阅读以下内容后点击确认"
 	task.7D3E4A5B6C7D8EA0.title: "请在阅读以下内容后点击确认"
-	chapter.72AABC0000000000.title: "最后两个夏天"
-	quest.72AABC0000000001.title: "气象站来电"
-	quest.72AABC0000000001.quest_subtitle: "第一个冬天还能过去"
-	quest.72AABC0000000001.quest_desc: [
-		"“今年的河，开春了还没化。”手记里只有这么一句。第一年尽量多种点地，留种，入冬前存够粮。没登月的人过不了第二个年头。"
-		"{image:kubejs:textures/quests/atlas/ui_last_log_zh_cn.png width:200 height:113 align:center fit:true}"
-		"握住远征手记，对着天右键。电台从开档那一刻就开始报时。我们这儿一个月 15 天，一年 180 天。你和朋友共用这 360 天，睡一觉，少一夜。"
-		"第一年过完，同样的天气，地表会比平常低 12°C。等到最后 36 天，露天就会掉血。封冻那一刻还没亲脚踩上月球，穿再厚、钻再深都活不了。"
-		"一天 24 分钟。没人睡觉的话，两年能玩 144 小时。专服没人在线时不走表。"
+	quest.72AAB40004000002.title: "剧情模式"
+	task.72AAB40004010002.title: "我已读过（打勾不切换模式）"
+	quest.72AAB40004000002.quest_desc: [
+		"剧情模式默认开启。点下面这行，谁都能查到这个世界现在用哪种模式。"
+		"{\"text\":\"[查看当前模式]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory status\"},\"underlined\":true,\"bold\":true,\"color\":\"aqua\"}"
+		"开着剧情时，打开物品栏，翻到日历，点「余日」就能看到还剩几天。关掉剧情，这个按钮也会收起来。"
+		"{image:kubejs:textures/quests/atlas/ui_story_days_zh_cn.png width:200 height:113 align:center fit:true}"
+		"开关剧情会影响全服，只有管理员或单人世界的房主能改。关掉以后照常过四季，剧情计时暂停。再开时从上次停下的地方接着算。"
+		"{\"text\":\"[关闭剧情，暂停计时]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory off\"},\"underlined\":true,\"bold\":true,\"color\":\"red\"}"
+		"{\"text\":\"[开启剧情，继续计时]\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/tfcrstory on\"},\"underlined\":true,\"bold\":true,\"color\":\"green\"}"
 	]
-	task.72AABC0000010001.title: "气象站来电"
-	quest.72AABC0000000002.title: "屋檐下"
-	quest.72AABC0000000002.quest_subtitle: "篝火别挨着木头"
-	quest.72AABC0000000002.quest_desc: [
-		"在地球生火，靠近火堆站稳 15 秒。头顶和身边要有屋顶，四步内至少三面墙，两格高。屋里能熬过寒潮，熬不过最后一天。"
-		"{image:kubejs:textures/quests/atlas/fire_lit.png width:200 height:113 align:center fit:true}"
-		"贴着火堆烤一会儿，出门还能暖上几分钟。温室过冬管用，可别把最后一茬菜也算进路粮里。封冻后地球上的作物就不长了。"
+	quest.6A11B10000000C48.title: "别让玻璃先着地"
+	quest.6A11B10000000C48.quest_subtitle: "给机腹垫两条安山机壳"
+	quest.6A11B10000000C48.quest_desc: [
+		"蹲下来往机腹底下瞅一眼。要是落地先磕着窗户，那这窗户也就用这一回了。"
+		""
+		"手头没钢，拿&6安山机壳&r垫底就行，金属梁也成。两边各垫一排，比窗户低一格。要留个往下看的窗，试试沉浸工程的钢化玻璃窗。"
+		""
+		"机壳装在船上经得住磕，码头上铺的机壳可照样会坏。靠岸记得收油。"
 	]
-	task.72AABC0000010002.title: "屋檐下"
-	quest.72AABC0000000003.title: "旧货舱"
-	quest.72AABC0000000003.quest_subtitle: "给月球留一粒"
-	quest.72AABC0000000003.quest_desc: [
-		"在地球上把一锭钢放进随身物品栏。收到的升级模板可以留给背罐。马铃薯种子装进行李，到了月球再拆。"
-		"第一次带着钢锭时，东西会直接交到你手上。包满了就看看脚底下。要是弄丢了种子，出发前再从地里收一粒。"
+	quest.4DD2379CAC620588.quest_desc: [
+		"矿粉先别全搓成矿块，留四份一样的试试。"
+		"往大桶里倒 1 000 mB 淡水，放四份原生铜粉末，封上。等大桶里变成了原生铜浆液，舀出来倒进锅里，再放个空淘金盘。"
+		"烧到 300 ℃，等一会儿就能捞出四份精制原生铜粉。淘金盘也还给你，下回接着用。"
 	]
-	task.72AABC0000010003.title: "旧货舱"
-	quest.72AABC0000000004.title: "先试气"
-	quest.72AABC0000000004.quest_subtitle: "月球的房子里也没空气"
-	quest.72AABC0000000004.quest_desc: [
-		"戴上航天头盔，胸口穿充过气的背罐或装过熔岩的喷气背包。带四份没坏的食物，打开手记。罐子空了怎么办？再带一只，轮着充。"
-		"{image:kubejs:textures/quests/atlas/jd_visor.png width:200 height:113 align:center fit:true}"
-		"把铜背罐放在干地上，从顶部接入转动。最省事的办法是带上手摇曲柄。背罐和曲柄得留在行李里，别一股脑全装到船身上。"
+	quest.4DD2379CAC620588.title: "精制矿粉"
+	task.32E41F9F69DB5220.title: "任意精制矿粉"
+	quest.5D06EA3B48B40C83.quest_desc: [
+		"将精制矿粉四合一得到压缩矿粉。"
+		"还是刚才那四份，没精制就拿去炼只有 20 mB 铜，做成精制矿粉就有 40 mB 了。压在一起还是 40 mB，想再多拿点儿，锅里的火先别灭。"
 	]
-	task.72AABC0000010004.title: "先试气"
-	quest.72AABC0000000005.title: "告别地球"
-	quest.72AABC0000000005.quest_subtitle: "上去以后，先想好怎么停"
-	quest.72AABC0000000005.quest_desc: [
-		"把火箭送到两万格以上。看见星星还早，得等整艘船进深空。倒计时没停，给转向和减速也留点时间。"
-		"{image:kubejs:textures/quests/atlas/jd_single.png width:200 height:113 align:center fit:true}"
-		"第一次造火箭，先翻「宇航学」里讲推进和燃料的几页。等你把操纵室和货舱都装上，空船能飞可算不得数。试飞时就把货带齐。"
+	quest.5D06EA3B48B40C83.title: "压缩矿粉"
+	task.0908CB9D0D874E08.title: "任意压缩矿粉"
+	quest.113A4B9527F59D59.quest_desc: [
+		"往锅里加 100 mB 淡水，放一份压缩矿粉，烧到 300 ℃。这回就不用淘金盘了。"
+		"一块烧结原生铜砖能炼出 50 mB 铜。再烧一块，正好够浇个镐头。"
+		"有动力搅拌机的话，制浆、淘粉和烧砖都能在加热的工作盆里做。淘粉的时候别忘了放空淘金盘。"
 	]
-	task.72AABC0000010005.title: "告别地球"
-	quest.72AABC0000000006.title: "脚印"
-	quest.72AABC0000000006.quest_subtitle: "人得下船"
-	quest.72AABC0000000006.quest_desc: [
-		"下船，穿好装备，在月面站稳。每个人都得下来。谁赶在封冻前落地，谁就能留下。首次着陆处会成为你的重生点。"
-		"{image:kubejs:textures/quests/atlas/jd_samples.png width:200 height:113 align:center fit:true}"
-		"在背包里翻出一块月壤交不了差。队友到了，任务书可能先亮，自己还得看手记里有没有着陆日期。地球那边再过多久封冻，也写在手记底下。"
-	]
-	task.72AABC0000010006.title: "脚印"
-	quest.72AABC0000000007.title: "一垄月壤"
-	quest.72AABC0000000007.quest_subtitle: "把一块地带上天"
-	quest.72AABC0000000007.quest_desc: [
-		"月球小屋里，岩浆块上铺一整块月壤，脚边放灯，方块光照至少 8。站上去，主手手记，副手马铃薯种子，蹲下对空右键。一人一垄。"
-		"{image:kubejs:textures/quests/atlas/last_bed.png width:200 height:113 align:center fit:true}"
-		"记得带一块群峦的岩浆块、一粒马铃薯种子、一只烧好的陶壶和灯。月壤就地取。墙和屋顶照地球上的小屋搭。头盔别摘，种下去的地方也会成为新重生点。"
-	]
-	task.72AABC0000010007.title: "一垄月壤"
-	quest.72AABC0000000008.title: "月球开饭"
-	quest.72AABC0000000008.quest_subtitle: "这顿饭，地球没搭把手"
-	quest.72AABC0000000008.quest_desc: [
-		"过 6 个游戏小时再站回原处，副手换成空陶壶，主手还是手记。蹲下对空右键，接 100 mB 水，收四个马铃薯。下茬已经种上了。"
-		"{image:kubejs:textures/quests/atlas/last_supper.png width:200 height:113 align:center fit:true}"
-		"上回吃到刚挖出来的马铃薯，脚底下还是地球。壶空了，再过六小时回来就行。要换地方种得再用一粒种子，原来那垄就收不着了。"
-	]
-	task.72AABC0000010008.title: "月球开饭"
+	quest.113A4B9527F59D59.title: "烧结矿砖"
+	task.34D0D89F492ED505.title: "任意烧结矿砖"
 }

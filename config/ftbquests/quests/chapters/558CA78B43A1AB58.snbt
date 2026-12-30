@@ -14,7 +14,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["4525DB7844975EC1"]
+			dependencies: ["219E58F012A1322A"]
 			hide_until_deps_visible: true
 			icon: {
 				components: {

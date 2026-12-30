@@ -878,7 +878,9 @@
 		}
 		{
 			dependencies: ["72AAB4000C00000E"]
-			icon: { id: "create_aeronautics_automated_logistics:logistics_terminal" }
+			icon: {
+				id: "create_aeronautics_automated_logistics:logistics_terminal"
+			}
 			id: "72AAB4000C00000F"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -891,7 +893,9 @@
 		}
 		{
 			dependencies: ["6A11B10000000005"]
-			icon: { id: "freeze_staff:freeze_staff" }
+			icon: {
+				id: "freeze_staff:freeze_staff"
+			}
 			id: "72AAB4000C000010"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -966,6 +970,19 @@
 			}]
 			x: -4.5d
 			y: 1.5d
+		}
+		{
+			dependencies: ["0E9454F2656BBB89"]
+			id: "6A11B10000000C48"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A11B11000000C48"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
 		}
 	]
 }

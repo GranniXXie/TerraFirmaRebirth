@@ -248,5 +248,17 @@
 			x: -4.0d
 			y: -3.0d
 		}
+		{
+			icon: { id: "minecraft:clock" }
+			id: "72AAB40004000002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72AAB40004010002"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
 	]
 }
