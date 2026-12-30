@@ -1,0 +1,35 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "tfcoreprocessing_ce:compressed/magnetite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/magnetite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/magnetite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/magnetite"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 100,
+      "tag": "tfcoreprocessing_ce:fresh_water"
+    }
+  ],
+  "results": [
+    {
+      "id": "tfcoreprocessing_ce:roasted_brick/magnetite",
+      "count": 4
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}
