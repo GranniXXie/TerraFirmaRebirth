@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 173,
+  "count": 174,
   "items": [
     {
       "id": "F121",
@@ -3905,6 +3905,26 @@
         "../../codex/2026-12-30/regression.md"
       ],
       "resolution_or_next_step": "只在当前玩家已确认、同维且仍有效的痕迹中判断。保留 160 条上限与血迹优先，双人异机网络另验。"
+    },
+    {
+      "id": "F145",
+      "source": "烧结矿加工链复查",
+      "priority_section": "P1 金属加工",
+      "title": "工作盆放四份矿粉加水时优先压成矿块",
+      "codex_evidence_status": "15 种矿各做有过滤和无过滤两组。单份原生铜粉搅 250 mB 样液后用木桶设置过滤，另在游戏内检查两张任务卡和手册跨页。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F143"
+      ],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "bb19947ac71205294386cb86981ad5b70599b521"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "补了工作盆侧面白框的实机图。保留矿块和浆液两条配方，换工序时清空过滤。"
     }
   ]
 }
