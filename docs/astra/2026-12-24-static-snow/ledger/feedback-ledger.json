@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 165,
+  "count": 169,
   "items": [
     {
       "id": "F121",
@@ -1532,18 +1532,19 @@
       "source": "玩家反馈表/B站/QQ",
       "priority_section": "P1 进度与性能（63）",
       "title": "桶无法装水与缺少铁桶（P263、Q05）",
-      "codex_evidence_status": "信息有分歧",
-      "current_audit_status": "not_a_bug_or_question_only",
+      "codex_evidence_status": "追加核对，证据范围见 12 月 30 日回归记录。",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F005",
         "F017",
         "F019",
         "F059"
       ],
-      "code_status": "committed_partial_fix",
-      "runtime_status": "test_queued",
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
       "commit_shas": [
-        "611959fe362717a3cc34f4ceeae1c69e4d3b4ec5"
+        "611959fe362717a3cc34f4ceeae1c69e4d3b4ec5",
+        "b70ce91fc25a51db7a755a4e6321901229204d98"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
@@ -1553,9 +1554,10 @@
         "RESULT-FB-02.md#f062",
         "RESULT-ENV-AUDIT.md#f062",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/lab-tests.md"
+        "../../codex/2026-12-27/lab-tests.md",
+        "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "专用服模拟生存取液全部 24 次命中。三种桶取三种水共 18 次均装入 1,000 mB，河水转普通水。两种钢桶可取熔岩，木桶不可。铁桶已注册，原版同名配方缺席。第一人称命中反馈及机器灌装未验。"
+      "resolution_or_next_step": "专用服模拟生存取液全部 24 次命中。三种桶取三种水共 18 次均装入 1,000 mB，河水转普通水。两种钢桶可取熔岩，木桶不可。铁桶已注册，原版同名配方缺席。第一人称命中反馈及机器灌装未验。 另查注液器，木桶不再空耗 1000 mB 熔岩，红钢和蓝钢仍各装一桶。此项为 12 月 28 日对照。"
     },
     {
       "id": "F063",
@@ -1919,18 +1921,21 @@
       "source": "玩家反馈表/B站/QQ",
       "priority_section": "P2 一般问题（36）",
       "title": "创造移动结构时发生碰撞破坏（P049）",
-      "codex_evidence_status": "待实测",
-      "current_audit_status": "runtime_reproduction_required",
+      "codex_evidence_status": "追加核对，证据范围见 12 月 30 日回归记录。",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "test_failed",
-      "commit_shas": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "c9203ce3632813b091069d02739bb6cba00c548e"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/lab-tests.md"
+        "../../codex/2026-12-27/lab-tests.md",
+        "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "同一台结构拖过 12 格，8 刻拖完撞墙，两次各坏一块铁和一块石。分 16、32 或 64 刻拖，六次都停在墙前且没坏块。实测能区分这次碰撞的两面，仍未覆盖两车相撞与多人操作。自由落下另测，不把观察值当安全高度。"
+      "resolution_or_next_step": "同一台结构拖过 12 格，8 刻拖完撞墙，两次各坏一块铁和一块石。分 16、32 或 64 刻拖，六次都停在墙前且没坏块。实测能区分这次碰撞的两面，仍未覆盖两车相撞与多人操作。自由落下另测，不把观察值当安全高度。 新版本的离线专服两名模拟玩家测试通过，抓握时保护，松手、离开创造模式与断线时恢复。仍需实测公网高延迟。"
     },
     {
       "id": "F071",
@@ -2308,19 +2313,21 @@
       "source": "玩家反馈表/B站/QQ",
       "priority_section": "P2 一般问题（36）",
       "title": "注液配方图示与实物不符（P331）",
-      "codex_evidence_status": "待补证",
-      "current_audit_status": "already_changed_current_snapshot",
+      "codex_evidence_status": "追加核对，证据范围见 12 月 30 日回归记录。",
+      "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "not_assessed",
-      "runtime_status": "not_tested",
+      "code_status": "committed_partial_fix",
+      "runtime_status": "test_queued",
       "commit_shas": [
-        "adacd34d1f8fac75d569797eb80a571b05c33ba1"
+        "adacd34d1f8fac75d569797eb80a571b05c33ba1",
+        "39002ca5756134328b8d8f38ec6d555d74a616a2"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "注液机实景与木桶图示分开。保留液量、流体和状态提示。"
+      "resolution_or_next_step": "注液机实景与木桶图示分开。保留液量、流体和状态提示。 蜜渍苹果 250 mB 配方沿用已测版本。旧图对应的装置仍待逐项对照。"
     },
     {
       "id": "F091",
@@ -2347,18 +2354,21 @@
       "source": "玩家反馈表/B站/QQ",
       "priority_section": "P2 一般问题（36）",
       "title": "箱子整理、AFC 按钮、时运与残留配方（P391）",
-      "codex_evidence_status": "待补证",
-      "current_audit_status": "evidence_insufficient",
+      "codex_evidence_status": "追加核对，证据范围见 12 月 30 日回归记录。",
+      "current_audit_status": "open_actionable",
       "related_ids": [],
-      "code_status": "not_assessed",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "de82238176833e4f9dfa20ba91a49f60fb0d0f6d"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/lab-tests.md"
+        "../../codex/2026-12-27/lab-tests.md",
+        "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "十四种 AFC 木按钮原本都没法给硅玻璃瓶做塞子，现在都能换出原版玻璃瓶。只给这条合成列明按钮，不改公共标签。箱子整理、时运和其他配方另查。"
+      "resolution_or_next_step": "十四种 AFC 木按钮原本都没法给硅玻璃瓶做塞子，现在都能换出原版玻璃瓶。只给这条合成列明按钮，不改公共标签。箱子整理、时运和其他配方另查。 增加两幅画与蓝色垂灯的可得材料方案。普通箱子整理单独排期。"
     },
     {
       "id": "F099",
@@ -2436,17 +2446,20 @@
       "source": "玩家反馈表/B站/QQ",
       "priority_section": "P2 一般问题（36）",
       "title": "生存载具撞地破坏能否调整（B12）",
-      "codex_evidence_status": "有线索",
-      "current_audit_status": "not_a_bug_or_question_only",
+      "codex_evidence_status": "追加核对，证据范围见 12 月 30 日回归记录。",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [],
-      "code_status": "no_change_by_design",
-      "runtime_status": "not_tested",
-      "commit_shas": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "c9203ce3632813b091069d02739bb6cba00c548e"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "不全局关闭碰撞破坏。先用小载具检查落地速度及连接。"
+      "resolution_or_next_step": "不全局关闭碰撞破坏。先用小载具检查落地速度及连接。 已验证机壳、黑曜石、钢块在载具上能免受撞毁，普通材料和地面仍受损，未改碰撞力。名单的其余材料尚未逐项实撞。"
     },
     {
       "id": "F110",
@@ -3317,21 +3330,24 @@
       "source": "Discord",
       "priority_section": "渲染、设计与模组建议",
       "title": "裸枝模型仍着色，秋色混入浅绿。玩家猜测是 Voxy 兼容资源包或模组冲突。[Discord 原消息](https://discord.com/channels/1331817771008397434/1544267771322564629/1546040803988869130)",
-      "codex_evidence_status": "",
+      "codex_evidence_status": "追加核对，证据范围见 12 月 30 日回归记录。",
       "current_audit_status": "runtime_reproduction_required",
       "related_ids": [],
-      "code_status": "no_change_by_design",
+      "code_status": "committed_partial_fix",
       "runtime_status": "test_queued",
-      "commit_shas": [],
+      "commit_shas": [
+        "c9203ce3632813b091069d02739bb6cba00c548e"
+      ],
       "evidence_links": [
         "context/feedback/1.1.0-discord-astra.md",
         "context/environment/CURRENT-ENVIRONMENT.json",
         "RESULT-FB-04.md#d18",
         "../../../config/roxy-compat.json",
         "../../codex/2026-12-26/feedback-review.md",
-        "../../codex/2026-12-27/lab-tests.md"
+        "../../codex/2026-12-27/lab-tests.md",
+        "../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "大幅跳时后近处枫树、橡树留着上个季节的颜色，关闭 Voxy 也能复现。1.8.18 分批刷新含树叶的区段，复测一月枫树和橡树与强制重建后的画面差异各为 0.01%。尚未确认玩家原图的混绿来自哪种纹理。"
+      "resolution_or_next_step": "大幅跳时后近处枫树、橡树留着上个季节的颜色，关闭 Voxy 也能复现。1.8.18 分批刷新含树叶的区段，复测一月枫树和橡树与强制重建后的画面差异各为 0.01%。尚未确认玩家原图的混绿来自哪种纹理。 南洋杉远景另测。树冠中位色差缩小，边缘和其他树种仍要验证。"
     },
     {
       "id": "D19",
@@ -3744,6 +3760,78 @@
         "../RESULT-CE-RACK-20261230.md"
       ],
       "resolution_or_next_step": "客户端拆分金属桶壳与桶架模型。704 个缺失状态恢复，另外 1,776 个状态通过对照。随 4.2.17 和社区版一起应用。"
+    },
+    {
+      "id": "F137",
+      "source": "12 月专服崩溃记录",
+      "priority_section": "P0 专服",
+      "title": "瞬时开关失效后仍读取原方块朝向",
+      "codex_evidence_status": "空气、石头替换和合法设备三类对照，卸载及重开核过。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "c9203ce3632813b091069d02739bb6cba00c548e"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "保护延迟动作，不修改存档设备。未在生产服验证。"
+    },
+    {
+      "id": "F138",
+      "source": "12 月专服崩溃记录",
+      "priority_section": "P0 专服",
+      "title": "管道阀门更换方块时访问无效状态",
+      "codex_evidence_status": "正常与错配状态通过方向检查，拆换后重开。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "c9203ce3632813b091069d02739bb6cba00c548e"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "拒绝错误状态的通流请求，保留合法方向规则。"
+    },
+    {
+      "id": "F139",
+      "source": "玩家报告和专服对照",
+      "priority_section": "P0 物品保全",
+      "title": "炒锅盛熟果的容器检查和保存",
+      "codex_evidence_status": "五组锅重开核对。未复现当场崩溃，已复现并修正错误取餐导致的保存异常。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "c9203ce3632813b091069d02739bb6cba00c548e"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "错误容器原样保留，正确的碗只给一份。"
+    },
+    {
+      "id": "F140",
+      "source": "玩家反馈",
+      "priority_section": "P1 物品检索",
+      "title": "醋栗与鹅莓的搜寻结果不一致",
+      "codex_evidence_status": "EMI 与 JEI 桥接均核过两种拼法，各返回五种目标。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "c9203ce3632813b091069d02739bb6cba00c548e"
+      ],
+      "evidence_links": [
+        "../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "名称统一为醋栗，手册首处标明旧名。网页、图鉴检索单独验收。"
     }
   ]
 }
