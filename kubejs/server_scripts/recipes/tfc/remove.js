@@ -28,6 +28,12 @@ ServerEvents.recipes(event => {
         'tfcorewashing:crafting/powders/hammering/copper_from_nugget',
         'tfcorewashing:crafting/powders/hammering/gold_from_nugget',
         'tfcorewashing:crafting/powders/hammering/silver_from_nugget',
+        // 金属粒已经精炼过，再把它当原矿粉洗一次会额外产出金属。保留普通矿石制粉。
+        'tfcorewashing:crafting/powders/hammering/zinc_from_nugget',
+        'tfcorewashing:crafting/powders/hammering/nickel_from_nugget',
+        'tfcorewashing:crafting/powders/hammering/aluminum_from_nugget_tfcieaddon',
+        'tfcorewashing:crafting/powders/hammering/lead_from_nugget_tfcieaddon',
+        'tfcorewashing:crafting/powders/hammering/uranite_from_nugget_tfcieaddon',
 
         // 注意：tfc:crafting/metal/block/copper 是薄板+锤子合成铜块的正路配方，不能删
 
