@@ -150,6 +150,13 @@ ServerEvents.recipes(event => {
         return recipes
     }
 
+    // 附属也给这三种矿注册了手推磨配方，每档多一份粉。只撤那十二条，手推磨和石磨都走下方的 1、2、4、6。
+    ;['bauxite', 'galena', 'uraninite'].forEach(ore => {
+        ;['small', 'poor', 'normal', 'rich'].forEach(grade => {
+            event.remove({id: `tfc_ie_addon:quern/powder/${ore}_${grade}`})
+        })
+    })
+
     tfc_milling_recipes.forEach(r => {
         quern(`tfc:powder/${r}`, `tfc:ore/small_${r}`).id(`tfc:ore/quern/small_${r}`)
         quern(`2x tfc:powder/${r}`, `tfc:ore/poor_${r}`).id(`tfc:ore/quern/poor_${r}`)
