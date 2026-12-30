@@ -1,0 +1,34 @@
+{
+  "type": "tfc:pot",
+  "duration": 2000,
+  "temperature": 300,
+  "ingredients": [
+    {
+      "item": "tfcoreprocessing_ce:compressed/bauxite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/bauxite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/bauxite"
+    }
+  ],
+  "fluid_ingredient": {
+    "tag": "tfcoreprocessing_ce:fresh_water",
+    "amount": 100
+  },
+  "item_output": [
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/bauxite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/bauxite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/bauxite"
+    }
+  ]
+}

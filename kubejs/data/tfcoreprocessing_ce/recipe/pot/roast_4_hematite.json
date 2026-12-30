@@ -1,0 +1,41 @@
+{
+  "type": "tfc:pot",
+  "duration": 2000,
+  "temperature": 300,
+  "ingredients": [
+    {
+      "item": "tfcoreprocessing_ce:compressed/hematite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/hematite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/hematite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/hematite"
+    }
+  ],
+  "fluid_ingredient": {
+    "tag": "tfcoreprocessing_ce:fresh_water",
+    "amount": 100
+  },
+  "item_output": [
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/hematite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/hematite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/hematite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/hematite"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "type": "tfc:pot",
+  "duration": 2000,
+  "temperature": 300,
+  "ingredients": [
+    {
+      "item": "tfcoreprocessing_ce:compressed/malachite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/malachite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/malachite"
+    },
+    {
+      "item": "tfcoreprocessing_ce:compressed/malachite"
+    }
+  ],
+  "fluid_ingredient": {
+    "tag": "tfcoreprocessing_ce:fresh_water",
+    "amount": 100
+  },
+  "item_output": [
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/malachite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/malachite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/malachite"
+    },
+    {
+      "count": 1,
+      "id": "tfcoreprocessing_ce:roasted_brick/malachite"
+    }
+  ]
+}
