@@ -10,8 +10,8 @@ Minecraft 1.21.1，NeoForge 21.1.268，Java 21，群峦传说 4.2.17，烧结矿
 | --- | --- |
 | [客户端](client.sha256) | 273 个模组及 1 个光影文件 |
 | [专服](server.sha256) | 219 个模组，文件与客户端同名且同哈希 |
-| [客户端设置](client-settings.sha256) | 4,874 个配置、脚本和资源文件 |
-| [专服设置](server-settings.sha256) | 客户端设置中双端共用的 2,470 个文件 |
+| [客户端设置](client-settings.sha256) | 4,876 个配置、脚本和资源文件 |
+| [专服设置](server-settings.sha256) | 客户端设置中双端共用的 2,472 个文件 |
 | [文件来源](sources.json) | 236 个 CurseForge 文件、14 个 Modrinth 文件、23 个本地构建 |
 
 第一方模组的[源码和构建说明](https://github.com/GranniXXie/tfcr-fixes/tree/216eec942509bda6d2f9790e288d44e2302cb12e/pack-modules)与这份清单对应。部分旧本地构建只有摘要，仍需维护者提供原文件。[本地依赖说明](../../../local-mods/README.md)列有安装条件。不要把个人选项、存档、服务器地址、登录信息或测量探针放进发行包。

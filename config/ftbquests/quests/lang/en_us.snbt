@@ -1176,6 +1176,10 @@
 		"&6Start with a horse.&r Horses, donkeys and mules take fresh grain and fruit. Raise familiarity above 15%, then right-click an adult with an empty hand to mount and claim it. Equip a saddle to steer."
 		"{image:kubejs:textures/quests/atlas/barn_rides.png width:200 height:113 align:center fit:true}"
 		"&6Cut a saddle from leather.&r In the leatherworking grid keep just the center cell in the top and bottom rows. Keep all three middle rows intact. Donkeys and mules can also carry a wooden chest or TFC barrel."
+		"&6Where did my horse go?&r Craft a bone whistle with one bone, one piece of TFC straw and a knife. Once the horse is yours, dismount, take off the lead and right-click it with the whistle. Right-click the air to call it."
+		"{image:kubejs:textures/quests/atlas/horse_whistle.png width:200 height:113 align:center fit:true}"
+		"Open the gate first. Less than 64 blocks away, the horse has to walk to you. From 64 blocks or more, leave room beside you for it to land. A successful long call starts a 5-minute wait for the next one. Short calls still work."
+		"Stay in the same dimension and get off the ship, horse and all. To clear the binding, sneak and right-click the air."
 		"A horse and donkey can produce a mule. Mules are sterile. For desert journeys, try a dromedary or Bactrian camel. Both eat fresh grain and fruit. You can shear the two-humped one, too."
 	]
 	quest.1B4770643123E26F.title: "Rideable Animals"
@@ -6828,6 +6832,9 @@
 		"Start with a TFC deer. Aim at it and press period (.) to record. If a wall blocks your view or it is over 26 blocks away, try another angle. Keep your distance from predators. Tick after your first animal entry."
 		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"Look for TFC cows, deer and boars. In warmer places, keep an eye out for rhinos, hippos, monitor lizards and snakes too. Aim at an animal to check the mod name in the tooltip."
+		"Lost the deer in the trees? Look down. Empty your main hand, sneak and right-click the top of a block with a hoofprint or a bloodstain."
+		"{image:kubejs:textures/quests/atlas/hunt_track.png width:200 height:113 align:center fit:true}"
+		"The deer in this picture just went south. If the trail is old, you could be following it till dark."
 		"&6Pack two knives.&r Forge a separate copper ingot for each blade. Finish the skinning knife blade with Draw, Draw, Hit. For the butcher knife blade use Draw, Bend, Hit. Craft each with a stick directly below it for a handle. Leave a few inventory slots free."
 	]
 	quest.72AAB4000A000002.title: "Take the hide first"
@@ -7560,7 +7567,7 @@
 	quest.113A4B9527F59D59.quest_desc: [
 		"Take the pan out. Add 100 mB of fresh water and heat the pot above 300 °C. Use one slot per compressed powder. Five of the same kind give you five bricks."
 		"One roasted native copper brick melts down to 50 mB of copper. Two will fill a pickaxe head mold."
-		"Using a mixer? Take out the pan and the refined powder. Heat one compressed powder with 100 mB of fresh water in the basin."
+		"Using a mixer? Take out the pan and refined powder. Heat 1–5 portions of the same compressed powder in the basin. You get one brick per portion. The whole batch uses 100 mB of fresh water."
 	]
 	quest.113A4B9527F59D59.title: "Roasted ore bricks"
 	task.34D0D89F492ED505.title: "Any roasted ore brick"

@@ -1176,6 +1176,10 @@
 		"&6Empieza con un caballo.&r Caballos, burros y mulas comen grano y fruta frescos. Supera el 15% de familiaridad y haz clic derecho con la mano vacía en un adulto para montarlo y hacerte su dueño. Equípale una silla de montar para dirigirlo."
 		"{image:kubejs:textures/quests/atlas/barn_rides.png width:200 height:113 align:center fit:true}"
 		"&6Recorta la silla en cuero.&r Conserva solo la casilla central de las filas superior e inferior. Deja enteras las tres filas del medio. Burros y mulas también pueden llevar un cofre de madera o un barril de TFC."
+		"&6¿Dónde se habrá metido mi caballo?&r Con un cuchillo, un hueso y una unidad de paja de TFC puedes hacer un silbato. Cuando el caballo te reconozca como dueño, desmonta, quítale la rienda y haz clic derecho sobre él con el silbato. Para llamarlo, haz clic derecho al aire."
+		"{image:kubejs:textures/quests/atlas/horse_whistle.png width:200 height:113 align:center fit:true}"
+		"Abre la puerta del corral primero. A menos de 64 bloques tiene que venir por su cuenta. A partir de 64 bloques deja espacio a tu lado. Si viene de lejos, espera 5 minutos para repetir la llamada a distancia. De cerca puedes seguir llamándolo."
+		"Los dos debéis estar en la misma dimensión y fuera del barco. Para quitar el vínculo, agáchate y haz clic derecho al aire."
 		"Del cruce de caballo y burro nace una mula. Las mulas son estériles. Para viajar por el desierto prueba un dromedario o un camello bactriano. Los dos comen grano y fruta frescos. También puedes esquilar al de dos jorobas."
 	]
 	quest.1B4770643123E26F.title: "Animales montables"
@@ -6828,6 +6832,9 @@
 		"Empieza con un ciervo de TFC. Apunta y pulsa la tecla de punto (.) para registrarlo. Si hay un muro o está a más de 26 bloques, cambia de posición. Mantén la distancia con los depredadores. Marca tras tu primera observación."
 		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"En la fauna de TFC encontrarás vacas, ciervos y jabalíes. En lugares cálidos busca también rinocerontes, hipopótamos, varanos y serpientes. Apunta al animal para ver el nombre del mod en la descripción."
+		"¿Perdiste al ciervo entre los árboles? Mira al suelo. Deja libre la mano principal, agáchate y haz clic derecho en la cara superior del bloque con la huella o la mancha de sangre."
+		"{image:kubejs:textures/quests/atlas/hunt_track.png width:200 height:113 align:center fit:true}"
+		"El ciervo de la imagen acaba de irse hacia el sur. Si sigues un rastro viejo, puede que anochezca antes de que lo alcances."
 		"&6Prepara dos cuchillos.&r Forja cada hoja con un lingote de cobre. Termina la de desollar con dos estirados y un golpe. Para la de carnicero, termina estirando, doblando y golpeando. Pon un palo justo debajo de cada hoja en la cuadrícula para añadir el mango. Deja varios huecos libres en el inventario."
 	]
 	quest.72AAB4000A000002.title: "Primero la piel"
@@ -7560,7 +7567,7 @@
 	quest.113A4B9527F59D59.quest_desc: [
 		"Retira la bandeja. Pon 100 mB de agua dulce en la olla y caliéntala a más de 300 °C. Pon una porción de polvo comprimido del mismo tipo en cada hueco. Con cinco porciones salen cinco ladrillos."
 		"Un ladrillo de cobre nativo tostado da 50 mB de cobre al fundirlo. Con dos llenas un molde de cabeza de pico."
-		"Si usas la mezcladora, retira la bandeja y el polvo refinado. Calienta en la cuenca una porción de polvo comprimido con 100 mB de agua dulce cada vez."
+		"Si usas la mezcladora, retira la bandeja y el polvo refinado. Calienta en la cuenca 1–5 porciones del mismo polvo comprimido. Sale un ladrillo por porción. Bastan 100 mB de agua dulce para todo el lote."
 	]
 	quest.113A4B9527F59D59.title: "Ladrillo de mineral tostado"
 	task.34D0D89F492ED505.title: "Cualquier ladrillo de mineral tostado"
