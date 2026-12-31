@@ -2555,7 +2555,9 @@
         "e0bee9733d8cef6380b432e8cc3e3d1110403a81",
         "ef5b0ab95a161d4e5bb1fc8034a5edcd83b40891",
         "8809967127c6eefcac908b36f5d8a214ff70881b",
-        "adacd34d1f8fac75d569797eb80a571b05c33ba1"
+        "adacd34d1f8fac75d569797eb80a571b05c33ba1",
+        "940ecd0e0bd7f6d80667ae3802fcd0377e5cbbbb",
+        "113d2bd490cfc8876fe59308bcfe19bb8acb9329"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
@@ -2563,9 +2565,10 @@
         "../../../config/ftbquests/quests/chapters/770B76471F7F0E60.snbt",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfcr/flight_plans.json",
         "../../codex/2026-12-25/arrival-and-progression.md",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "RESULT-FILM-20261231.md"
       ],
-      "resolution_or_next_step": "实机按五步打印及投放，补手稿、胶卷、材料和操作图。"
+      "resolution_or_next_step": "实机按五步打印及投放，补手稿、胶卷、材料和操作图。已按小艇、基础火箭的实测同步四语任务书、网页与手册。空白客户端的联机投放仍待验证。"
     },
     {
       "id": "F127",
@@ -2582,15 +2585,18 @@
       "runtime_status": "test_passed",
       "commit_shas": [
         "da9cda256f19601e149737fd42da78c58d527538",
-        "e0bee9733d8cef6380b432e8cc3e3d1110403a81"
+        "e0bee9733d8cef6380b432e8cc3e3d1110403a81",
+        "940ecd0e0bd7f6d80667ae3802fcd0377e5cbbbb",
+        "113d2bd490cfc8876fe59308bcfe19bb8acb9329"
       ],
       "evidence_links": [
         "context/feedback/1.1.0-feedback.md",
         "RESULT-QUEST-MANUAL-1_1.md",
         "../../../kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfcr/flight_plans.json",
-        "../../codex/2026-12-26/feedback-review.md"
+        "../../codex/2026-12-26/feedback-review.md",
+        "RESULT-FILM-20261231.md"
       ],
-      "resolution_or_next_step": "投放先查地形与净空。小艇和大件的放置、重进另有记录。"
+      "resolution_or_next_step": "投放先查地形与净空。小艇和大件的放置、重进另有记录。没找到幕布或地形阻挡时不扣卷，开始显形就扣一卷。"
     },
     {
       "id": "F129",
