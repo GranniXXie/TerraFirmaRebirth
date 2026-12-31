@@ -27,7 +27,7 @@
       "test_blocked"
     ]
   },
-  "count": 176,
+  "count": 178,
   "items": [
     {
       "id": "F121",
@@ -3974,6 +3974,44 @@
         "../../codex/2026-12-30/regression.md"
       ],
       "resolution_or_next_step": "只验收教学和中文显示。近处唤马有一场未在观察时限内到达，其他语言的游戏内版面也需继续核对。"
+    },
+    {
+      "id": "F148",
+      "source": "骨哨近召平地对照",
+      "priority_section": "P1 畜牧与驯马",
+      "title": "原路再吹骨哨立即提示无法到达",
+      "codex_evidence_status": "whorse37_repeat12 第 4 次，旧路已走完，新路相同被拒。whorse37_fix12 同路复测 3 次成功，整组 12 次到达。",
+      "current_audit_status": "already_changed_current_snapshot",
+      "related_ids": [
+        "F147"
+      ],
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "cd0bdb158003473c42070b4b6a7c0dfdd6390325"
+      ],
+      "evidence_links": [
+        "../../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "0.1.2 双端只清已走完的同一路径。到达后允许自由活动。"
+    },
+    {
+      "id": "F149",
+      "source": "骨哨近召平地对照",
+      "priority_section": "P1 畜牧与驯马",
+      "title": "近召途中马改去闲逛",
+      "codex_evidence_status": "whorse37_repeat12 第 7、11 次，原版闲逛目标接管寻路，最近距离分别约 10.18 和 4.38 格。",
+      "current_audit_status": "open_actionable",
+      "related_ids": [
+        "F148"
+      ],
+      "code_status": "not_assessed",
+      "runtime_status": "test_queued",
+      "commit_shas": [],
+      "evidence_links": [
+        "../../../codex/2026-12-30/regression.md"
+      ],
+      "resolution_or_next_step": "只在隔离场观察到达前的打断。已到达后走开不算失败。"
     }
   ]
 }
