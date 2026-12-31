@@ -4000,18 +4000,18 @@
       "source": "骨哨近召平地对照",
       "priority_section": "P1 畜牧与驯马",
       "title": "近召途中马改去闲逛",
-      "codex_evidence_status": "whorse37_repeat12 第 7、11 次，原版闲逛目标接管寻路，最近距离分别约 10.18 和 4.38 格。",
+      "codex_evidence_status": "whorse39_stroll 用 0.1.2 重现。12 次都接下了路线，4 次途中被原版闲逛接管，3 次在 220 刻内没到。到达后自行走开的 5 次不算失败。",
       "current_audit_status": "open_actionable",
       "related_ids": [
         "F148"
       ],
       "code_status": "not_assessed",
-      "runtime_status": "test_queued",
+      "runtime_status": "test_failed",
       "commit_shas": [],
       "evidence_links": [
         "../../../codex/2026-12-30/regression.md"
       ],
-      "resolution_or_next_step": "只在隔离场观察到达前的打断。已到达后走开不算失败。"
+      "resolution_or_next_step": "F148 的重复路径修复继续保留。F149 暂未改动，隔离验证途中闲逛保护须另确认。"
     }
   ]
 }
