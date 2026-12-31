@@ -6471,7 +6471,7 @@
 		"Put a Create Empty Schematic in the centre with paper on each of the four sides. Right-click the Blueprint Manuscript, choose the local plan you just saved and confirm with the arrow at the top left. Close the window and check the name on the manuscript."
 		"{image:kubejs:textures/quests/flight/manuscript.png width:174 height:134 align:center fit:true}"
 		"Fill the top and bottom rows with six sheets of paper. Put polished rose quartz between two golden sheets in the middle row for eight blank films. Take the manuscript and blank film to the Film Printer. The blueprint table won’t accept the manuscript."
-		"Keep the manuscript for more prints. Each successful deployment uses one recorded film. You'll need building materials each time. The original chest contents won't be duplicated."
+		"Keep the manuscript for more prints. If the projector can’t find the screen or the terrain is in the way, you keep the film. The moment the ship starts to appear, the projector uses it up. You'll need building materials each time. The original chest contents won't be duplicated."
 	]
 	quest.6A11B10000000003.title: "Flight plans ③ Quote and print"
 	quest.6A11B10000000003.quest_desc: [

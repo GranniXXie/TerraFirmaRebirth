@@ -6471,7 +6471,7 @@
 		"Coloca un esquema vacío de Create en el centro y una hoja de papel en cada uno de sus cuatro lados. Abre el manuscrito de plano con clic derecho, elige el plano local recién guardado y confirma con la flecha superior izquierda. Cierra la ventana y revisa el nombre en el manuscrito."
 		"{image:kubejs:textures/quests/flight/manuscript.png width:174 height:134 align:center fit:true}"
 		"Llena las filas superior e inferior con seis hojas de papel. En la central pon cuarzo rosa pulido entre dos láminas de oro para obtener ocho películas en blanco. Lleva el manuscrito y la película virgen a la impresora de película. La mesa de planos no acepta el manuscrito."
-		"Guarda el manuscrito para imprimir más copias. Cada despliegue correcto gasta una película grabada. Necesitarás los materiales cada vez. El contenido de los cofres originales no se duplica."
+		"Guarda el manuscrito para imprimir más copias. Si el proyector no encuentra la pantalla o el terreno estorba, conservas la película. Se gasta en cuanto empieza a aparecer el barco. Necesitarás los materiales cada vez. El contenido de los cofres originales no se duplica."
 	]
 	quest.6A11B10000000003.title: "Planos aéreos ③ Presupuesto e impresión"
 	quest.6A11B10000000003.quest_desc: [
