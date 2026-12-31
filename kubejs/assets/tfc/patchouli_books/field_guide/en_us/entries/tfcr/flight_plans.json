@@ -23,7 +23,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:film",
-      "text": "Stalled? Check the plan, chest access, pause button and redstone signal. Output blocked? Free the output slot. Take the recorded film. Each successful deployment consumes one roll."
+      "text": "Stalled? Check the plan, chest access, pause button and redstone signal. Output blocked? Free the output slot. Take the recorded film. No screen? Terrain in the way? The roll is only spent once the ship starts to appear."
     },
     {
       "type": "patchouli:spotlight",

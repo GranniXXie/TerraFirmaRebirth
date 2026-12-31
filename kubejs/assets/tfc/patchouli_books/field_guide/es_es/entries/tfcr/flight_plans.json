@@ -23,7 +23,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "sable_schematic_api:film",
-      "text": "Si se para, revisa el plano, el acceso al cofre, la pausa y la redstone. Si la salida está bloqueada, vacíala. Retira el rollo grabado. Cada despliegue correcto consume uno."
+      "text": "Si se para, revisa el plano, el acceso al cofre, la pausa y la redstone. Si la salida está bloqueada, vacíala. Retira el rollo grabado. ¿Falta la pantalla o estorba el terreno? El rollo se gasta al empezar a aparecer el barco."
     },
     {
       "type": "patchouli:spotlight",
