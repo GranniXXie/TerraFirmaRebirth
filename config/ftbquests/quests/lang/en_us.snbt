@@ -6829,10 +6829,10 @@
 	quest.72AAB4000A000001.title: "Tracks across the river"
 	quest.72AAB4000A000001.quest_subtitle: "Observe a living animal in the Overworld"
 	quest.72AAB4000A000001.quest_desc: [
-		"Start with a TFC deer. Aim at it and press period (.) to record. If a wall blocks your view or it is over 26 blocks away, try another angle. Keep your distance from predators. Tick after your first animal entry."
+		"Start with a TFC deer. Aim at it and press period (.) to record. If a wall blocks your view or it is over 26 blocks away, try another angle. Keep your distance from predators. Tick after your first animal entry. Once the deer is ready to skin, it’s too late to record it."
 		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"Look for TFC cows, deer and boars. In warmer places, keep an eye out for rhinos, hippos, monitor lizards and snakes too. Aim at an animal to check the mod name in the tooltip."
-		"Lost the deer in the trees? Look down. Empty your main hand, sneak and right-click the top of a block with a hoofprint or a bloodstain."
+		"Lost the deer in the trees? Look down. Empty your main hand, sneak and right-click the top of a block with a hoofprint or a bloodstain. If nothing happens, aim closer to the middle of the print or bloodstain."
 		"{image:kubejs:textures/quests/atlas/hunt_track.png width:200 height:113 align:center fit:true}"
 		"The deer in this picture just went south. If the trail is old, you could be following it till dark."
 		"&6Pack two knives.&r Forge a separate copper ingot for each blade. Finish the skinning knife blade with Draw, Draw, Hit. For the butcher knife blade use Draw, Bend, Hit. Craft each with a stick directly below it for a handle. Leave a few inventory slots free."
@@ -6849,7 +6849,7 @@
 	quest.72AAB4000A000003.quest_desc: [
 		"Once the hide is off, switch to the butcher knife in your main hand. Right-click twice at each of four cuts, eight clicks total. The carcass disappears after the last cut. Pick up the meat, bones and other drops."
 		"{image:kubejs:textures/quests/atlas/barn_hide0.png width:200 height:113 align:center fit:true}"
-		"An unsuitable tool yields about 30% of the meat on average and can lose small cuts entirely. Rhino and hippo meat spoils too. Cook or preserve it promptly."
+		"An unsuitable tool yields about 30% of the meat on average and can lose small cuts entirely. Rhino and hippo meat spoils too. Cook or preserve it promptly. If your first arrow hits the gut, the last cut yields just two pieces of regular venison, even if your next arrow hits the heart."
 	]
 	quest.72AAB4000B000001.title: "Letters home"
 	quest.72AAB4000B000001.quest_subtitle: "Start with an address"

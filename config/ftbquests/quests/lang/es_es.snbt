@@ -6829,10 +6829,10 @@
 	quest.72AAB4000A000001.title: "Huellas en la otra orilla"
 	quest.72AAB4000A000001.quest_subtitle: "Observa un animal vivo en el mundo principal"
 	quest.72AAB4000A000001.quest_desc: [
-		"Empieza con un ciervo de TFC. Apunta y pulsa la tecla de punto (.) para registrarlo. Si hay un muro o está a más de 26 bloques, cambia de posición. Mantén la distancia con los depredadores. Marca tras tu primera observación."
+		"Empieza con un ciervo de TFC. Apunta y pulsa la tecla de punto (.) para registrarlo. Si hay un muro o está a más de 26 bloques, cambia de posición. Mantén la distancia con los depredadores. Marca tras tu primera observación. Si ya puedes despellejar al ciervo, es tarde para anotarlo en la guía."
 		"{image:kubejs:textures/quests/atlas/barn_doe.png width:200 height:113 align:center fit:true}"
 		"En la fauna de TFC encontrarás vacas, ciervos y jabalíes. En lugares cálidos busca también rinocerontes, hipopótamos, varanos y serpientes. Apunta al animal para ver el nombre del mod en la descripción."
-		"¿Perdiste al ciervo entre los árboles? Mira al suelo. Deja libre la mano principal, agáchate y haz clic derecho en la cara superior del bloque con la huella o la mancha de sangre."
+		"¿Perdiste al ciervo entre los árboles? Mira al suelo. Deja libre la mano principal, agáchate y haz clic derecho en la cara superior del bloque con la huella o la mancha de sangre. Si no pasa nada, apunta un poco más al centro de la huella o de la mancha de sangre."
 		"{image:kubejs:textures/quests/atlas/hunt_track.png width:200 height:113 align:center fit:true}"
 		"El ciervo de la imagen acaba de irse hacia el sur. Si sigues un rastro viejo, puede que anochezca antes de que lo alcances."
 		"&6Prepara dos cuchillos.&r Forja cada hoja con un lingote de cobre. Termina la de desollar con dos estirados y un golpe. Para la de carnicero, termina estirando, doblando y golpeando. Pon un palo justo debajo de cada hoja en la cuadrícula para añadir el mango. Deja varios huecos libres en el inventario."
@@ -6849,7 +6849,7 @@
 	quest.72AAB4000A000003.quest_desc: [
 		"Tras retirar la piel, equipa el cuchillo de carnicero en la mano principal. Haz dos clics derechos en cada uno de los cuatro cortes, ocho en total. Tras el último desaparece el cuerpo. Recoge la carne, los huesos y los demás recursos."
 		"{image:kubejs:textures/quests/atlas/barn_hide0.png width:200 height:113 align:center fit:true}"
-		"Con la herramienta equivocada obtendrás de media un 30 % de la carne. Los cortes pequeños pueden perderse. La carne de rinoceronte e hipopótamo también se estropea. Cocínala o consérvala pronto."
+		"Con la herramienta equivocada obtendrás de media un 30 % de la carne. Los cortes pequeños pueden perderse. La carne de rinoceronte e hipopótamo también se estropea. Cocínala o consérvala pronto. Si la primera flecha le da al ciervo en la barriga, en el último corte solo sacarás dos porciones de carne de venado, aunque la segunda flecha le dé en el corazón."
 	]
 	quest.72AAB4000B000001.title: "Cartas a casa"
 	quest.72AAB4000B000001.quest_subtitle: "Primero una dirección"
