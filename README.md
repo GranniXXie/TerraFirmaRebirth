@@ -64,7 +64,7 @@ balance feedback, and bug reports. Please read
 
 | Mod | Repository |
 |---|---|
-| TFCR Fixes, Field Notes and pack modules | [Pinned sources](https://github.com/GranniXXie/tfcr-fixes/tree/829a70759b0163a67d7553c48e537b05fc6c9e43) |
+| TFCR Fixes, Field Notes and pack modules | [Pinned sources](https://github.com/GranniXXie/tfcr-fixes/tree/d686613a7af4559328c3af4e140838322d4bb0ea) |
 | woodencog TFCR fork (TFC × Create compat) | https://github.com/GranniXXie/woodencog-TFCR |
 | electroenergetics TFCR build | https://github.com/GranniXXie/electroenergetics-TFCR |
 | TFCBetterBlastFurnace TFCR build | https://github.com/GranniXXie/tfcbetterbf-TFCR |
@@ -73,7 +73,7 @@ balance feedback, and bug reports. Please read
 | tfc-ability-fix | https://github.com/GranniXXie/tfc-ability-fix |
 | cosmo-return-clamp | https://github.com/GranniXXie/cosmo-return-clamp |
 
-Use the [same source revision](https://github.com/GranniXXie/tfcr-fixes/tree/829a70759b0163a67d7553c48e537b05fc6c9e43) for the TFCR modules. Some builds require local dependencies.
+Use the [same source revision](https://github.com/GranniXXie/tfcr-fixes/tree/d686613a7af4559328c3af4e140838322d4bb0ea) for the TFCR modules. Some builds require local dependencies.
 
 ## License
 
