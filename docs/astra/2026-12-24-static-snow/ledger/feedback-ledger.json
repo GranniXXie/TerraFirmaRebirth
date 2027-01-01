@@ -4001,17 +4001,20 @@
       "priority_section": "P1 畜牧与驯马",
       "title": "近召途中马改去闲逛",
       "codex_evidence_status": "whorse39_stroll 用 0.1.2 重现。12 次都接下了路线，4 次途中被原版闲逛接管，3 次在 220 刻内没到。到达后自行走开的 5 次不算失败。",
-      "current_audit_status": "open_actionable",
+      "current_audit_status": "already_changed_current_snapshot",
       "related_ids": [
         "F148"
       ],
-      "code_status": "not_assessed",
-      "runtime_status": "test_failed",
-      "commit_shas": [],
-      "evidence_links": [
-        "../../../codex/2026-12-30/regression.md"
+      "code_status": "committed_static_fix",
+      "runtime_status": "test_passed",
+      "commit_shas": [
+        "6d498a495b1d91f521baa3c18c9b1af29a80fc69"
       ],
-      "resolution_or_next_step": "F148 的重复路径修复继续保留。F149 暂未改动，隔离验证途中闲逛保护须另确认。"
+      "evidence_links": [
+        "../../../codex/2026-12-30/regression.md",
+        "../RESULT-WHISTLE-20270101.md"
+      ],
+      "resolution_or_next_step": "0.1.3 只拦截近召原路上的闲逛。平地近召 12 次全到。换路、骑乘和受惊另用带记录的测试版验证。未覆盖多人同时唤马。"
     }
   ]
 }

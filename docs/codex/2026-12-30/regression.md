@@ -77,6 +77,20 @@ wpages25_b 在中文客户端用测试物料和勾选完成 14 项前置，打�
 | 7 | 9 | 9.37 | 是 |
 | 10 | 4 | 10.59 | 否 |
 
-四次都是马还没到，原路径也没走完时，`RandomStrollGoal.start` 换掉了路径。第 7 回仍到了，不能把所有换路都算作召唤失败。另有 5 回马抵达后又走开，保留自由活动。F148 只清理已经走完的重复路径，F149 本轮验收未通过，尚未加途中保护。
+四次都是马还没到，原路径也没走完时，`RandomStrollGoal.start` 换掉了路径。第 7 回仍到了，不能把所有换路都算作召唤失败。另有 5 回马抵达后又走开，保留自由活动。F148 只清理已经走完的重复路径，这一组用的 0.1.2 尚无途中保护。
 
 逐次记录 `whistle39-stroll.json` 的 SHA-256 为 `2f5be8f8b85f10e83741db7a773b703b8bab96087e84857445840acf0f439221`。原始记录 `horse26.jsonl` 的 SHA-256 为 `336afecfb4c434fa4a4b1bbf752d8d15fe97365874d9c62b3b65097fe51811a9`。
+
+## F149　骨哨 0.1.3（1 月 1 日）
+
+隔离客户端用 5 GiB 堆，召唤同一匹马走平地。成品的 12 次近召都进入了玩家身边 3 格，途中没有被闲逛带走。抵达后记录到 9 次闲逛，6 回离开玩家身边。马仍可自由活动。
+
+另用带观测的构建分别更换路线、骑上马和让马受惊。三轮都在下一刻解除保护，其中骑乘记录持续 6 刻，受惊逃跑记录有 84 个样本。这三项与上面的成品测试分开计。
+
+| 本地证据 | SHA-256 |
+| --- | --- |
+| whistle42-interrupt.json | 71c187ab6f914a2fce0c6bfd4384d34f827e640994072b6b4ffc1d1432e0ccef |
+| whistle43-candidate.json | 27989a4c3761d1a7c954bdef99d303bced89d257a058ff741b95b674e3123dd9 |
+| tfcr-whistle-0.1.3-neoforge-1.21.1.jar | a7b6fad1dd613bcee99dd92a601518d4e66099e52f91e4d651650d53a53282fb |
+
+[源码](https://github.com/GranniXXie/tfcr-fixes/commit/d686613a7af4559328c3af4e140838322d4bb0ea) · [双端清单](https://github.com/GranniXXie/TerraFirmaRebirth/commit/6d498a495b1d91f521baa3c18c9b1af29a80fc69)。本轮没有重测远召、多人并发或复杂地形。
